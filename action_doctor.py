@@ -3,7 +3,7 @@ import importlib.util
 import json
 import shutil
 from pathlib import Path
-from project_config import ROOT
+from project_config import CONFIG, ROOT
 
 def diagnose():
     checks={}
@@ -18,6 +18,16 @@ def diagnose():
     checks['inkscape']=shutil.which('inkscape') or (str(Path('C:/Program Files/Inkscape/bin/inkscape.exe')) if Path('C:/Program Files/Inkscape/bin/inkscape.exe').exists() else False)
     from kicad_agents.kicad_cli import supports_project_import
     checks['optional_capabilities']={'eagle_project_import':supports_project_import() if checks['kicad'] else False}
+    from kicad_agents.interactive_html_bom_action import pcbnew_runtime
+    runtime = pcbnew_runtime()
+    checks['optional_capabilities']['ibom_python'] = str(runtime[0]) if runtime else False
+    parts = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    checks['optional_capabilities']['oomp_model_parts'] = str(parts) if parts.is_dir() else False
+    from kicad_agents.oomp_assembly import blender_executable
+    try:
+        checks['optional_capabilities']['blender'] = blender_executable()
+    except FileNotFoundError:
+        checks['optional_capabilities']['blender'] = False
     return checks
 
 if __name__=='__main__':

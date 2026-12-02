@@ -1289,16 +1289,8 @@ def _mounting_hole_items(mounting_holes):
     return items
 
 
-def process_project(project_directory, parts_directory, output_directory=None, log_missing_schematic=True):
+def extract_project(project_directory, output_directory, log_missing_schematic=True):
     project_directory = Path(project_directory).resolve()
-    from project_config import component_parts
-    parts_directory = component_parts(parts_directory)
-    if output_directory is None:
-        output_directory = project_directory / "data" / "generated_data"
-    else:
-        output_directory = Path(output_directory).resolve()
-    output_directory.mkdir(parents=True, exist_ok=True)
-
     canonical_schematic_path = project_directory / "data" / "kicad_file.kicad_sch"
     canonical_pcb_path = project_directory / "data" / "kicad_file.kicad_pcb"
     if canonical_schematic_path.is_file():
@@ -1333,7 +1325,7 @@ def process_project(project_directory, parts_directory, output_directory=None, l
         message = f"No modern .kicad_pcb files found under {project_directory}"
         _log_run_error("kicad_processing_agent", message)
         print(message)
-        return None, output_directory
+        return None
 
     project_uuid = value(load(schematic_paths[0]), "uuid", "") if schematic_paths else ""
     parsed_schematics = [_parse_schematic(path, project_directory, project_uuid) for path in schematic_paths]
@@ -1345,6 +1337,33 @@ def process_project(project_directory, parts_directory, output_directory=None, l
         components,
         root_schematic=parsed_schematics[0]["source_file"] if parsed_schematics else "",
     )
+
+    return {
+        "components": components,
+        "schematic_files": [{k: v for k, v in data.items() if k != "symbols"} for data in parsed_schematics],
+        "pcb_files": [{k: v for k, v in data.items() if k != "footprints"} for data in parsed_pcbs],
+        "schematic_symbol_count": sum(len(data["symbols"]) for data in parsed_schematics),
+        "pcb_footprint_count": sum(len(data["footprints"]) for data in parsed_pcbs),
+    }
+
+
+def process_project(project_directory, parts_directory, output_directory=None, log_missing_schematic=True, extracted=None):
+    project_directory = Path(project_directory).resolve()
+    from project_config import component_parts
+    parts_directory = component_parts(parts_directory)
+    if output_directory is None:
+        output_directory = project_directory / "data" / "generated_data"
+    else:
+        output_directory = Path(output_directory).resolve()
+    output_directory.mkdir(parents=True, exist_ok=True)
+
+    if extracted is None:
+        extracted = extract_project(project_directory, output_directory, log_missing_schematic)
+    if extracted is None:
+        return None, output_directory
+    components = extracted["components"]
+    parsed_schematics = extracted["schematic_files"]
+    parsed_pcbs = extracted["pcb_files"]
 
     overrides_path = output_directory / "match_overrides.yaml"
     if not overrides_path.exists():
@@ -1404,8 +1423,8 @@ def process_project(project_directory, parts_directory, output_directory=None, l
         },
         "summary": {
             "component_count": len(components),
-            "schematic_symbol_count": sum(len(file_data["symbols"]) for file_data in parsed_schematics),
-            "pcb_footprint_count": sum(len(file_data["footprints"]) for file_data in parsed_pcbs),
+            "schematic_symbol_count": extracted["schematic_symbol_count"],
+            "pcb_footprint_count": extracted["pcb_footprint_count"],
             "matched_component_count": len(matched),
             "unmatched_physical_component_count": len(unmatched),
             "non_physical_symbol_count": len(not_applicable),

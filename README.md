@@ -62,6 +62,7 @@ without changing the checkout.
 | KiCad CLI and libraries | Conversion and production output |
 | KiCad's Python with `pcbnew` | InteractiveHtmlBom |
 | Inkscape | PNG rendering |
+| Blender | Studio renders of OOMP-matched assemblies |
 | Git | Explicit upstream-source refreshes |
 
 KiCad 10 supports Eagle PCB import, but its CLI does not import an Eagle
@@ -70,8 +71,15 @@ providing `kicad-cli import`; otherwise it fails explicitly. Use KiCad's
 **File → Import Non-KiCad Project** for paired Eagle conversion, then save native
 inputs. The migrated native KiCad inputs build without refreshing Eagle sources.
 
-The committed `component_catalog` snapshot supplies component metadata and
-assets. Ordinary builds do not access an electronics checkout.
+InteractiveHtmlBom uses Python with KiCad’s `pcbnew` bindings. Set
+`KICAD_PYTHON` to that interpreter when it is installed separately. For newer
+PCB formats the BOM stage asks KiCad to export a compatible temporary copy.
+
+The committed component snapshot supplies matching metadata and existing artwork.
+New catalogue syncs copy text records and KiCad text library definitions. They
+save checksums for shared artwork. When the electronics checkout is available,
+drawings read those verified SVGs in place. An offline build can draw the actual PCB pads.
+Set `OOMP_ARTWORK_PARTS` when the shared parts folder is in another location.
 Its compiled matching index contains the same IDs and explicit generic rules as
 the saved component records, avoiding thousands of metadata reads per board.
 
@@ -103,6 +111,72 @@ failed stages must be resolved before claiming a complete build.
 | Run the project test suite | `python -m pytest` |
 | Check independence from sibling repositories | `python -S tools/run_isolated_tests.py -q` |
 
+### Work on the collection in batches
+
+Each board folder is a workbook. Its source, per-reference text records, review
+notes, generated drawings and production files stay together. The queue can stop
+between jobs and resume from local checkpoints under `build/workbooks/`.
+
+```powershell
+# Give all ready matching and asset stages a 20-minute window to start jobs.
+.\action_generate.bat --work-minutes 20 --seed 42
+
+# Build or refresh only the Blender pipeline for one board.
+.\action_generate.bat --filter hanqaqa_easyduino_esp32_current --stage blender
+
+# Select several outputs, including their prerequisites.
+.\action_generate.bat --filter hanqaqa_easyduino_esp32_current --stage docs --stage production
+```
+
+The weighted draw favours new jobs, edited boards and work that has waited longer.
+A running job finishes before the worker stops. The default unbudgeted command
+builds documentation. `--blender` adds a studio render to that build.
+`--force` reruns the selected graph. Upstream refresh still requires
+`--refresh-sources`. One worker owns a checkout at a time.
+
+`report/build_result.json` records the seed, job order, reasons, failures and
+remaining work. Save a copy and pass it to `--replay <report.json>` to visit
+those jobs in that order. Matching decisions still come from the existing rules
+and reviewed overrides. `report/matching_research.json` groups outstanding
+identities across visited boards and links them to their references. The
+existing one-repository intake and ambiguity-review procedure is described in
+the [project import guide](kicad_agents/PROJECT_IMPORT_AGENT.md).
+
+### Blender studio renders
+
+Run `--stage blender` with KiCad 10.99, Blender and the electronics checkout.
+The default model source is the `parts` directory of the electronics repository
+configured in `project_config.json`. Pass `--model-parts <directory>` for a
+different checkout. `BLENDER_CLI` and `KICAD_CLI` can override executable discovery.
+
+The renderer strips upstream component models from a temporary PCB. Each
+populated placement needs an accepted OOMP match and an OOMP model registered
+against numbered pad centres. It supports OOMP’s centred straight-header STEP
+geometry and STEP references in OOMP machine- or hand-solder footprints. A
+matching display recipe checksum is verified when supplied. Model placement
+uses the PCB side, origin and rotation, including the KiCad 10.99 transform
+form. Do-not-populate references and physical holes remain visible on the
+board as appropriate.
+
+Each workbook saves `images/pcb_studio.png` and `data/blender/coverage.json`.
+The coverage report lists missing models, unresolved placements, exclusions
+and the source hashes for placed models. The intermediate GLB stays in the
+local build cache. Edit [the studio preset](styles/blender_studio.json) to
+adjust the softboxes, solder-mask reflections, component finishes, camera or sample count.
+Editing the preset reruns just the studio render.
+
+| Example render | Placed OOMP models | Placement report |
+| --- | ---: | --- |
+| [Easyduino ESP32](parts/oomp_project_github_hanqaqa_easyduino_esp32_current/images/pcb_studio.png) | 27 | [Coverage](parts/oomp_project_github_hanqaqa_easyduino_esp32_current/data/blender/coverage.json) |
+| [Bus Pirate 5](parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/images/pcb_studio.png) | 168 | [Coverage](parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/data/blender/coverage.json) |
+| [Adafruit joystick breakout](parts/oomp_project_github_adafruit_2_axis_joystick_breakout_board_with_mounting_holes_2_axis_joystick_current/images/pcb_studio.png) | 1 | [Coverage](parts/oomp_project_github_adafruit_2_axis_joystick_breakout_board_with_mounting_holes_2_axis_joystick_current/data/blender/coverage.json) |
+
+For a model whose coordinate frame has been reviewed, a workbook can store
+`data/blender/model_bindings.json` keyed by accepted OOMP ID. Each entry has
+a `path` relative to the electronics checkout, a pinned `sha256`, and optional
+KiCad model `offset` (mm), `rotate` (degrees) and `scale` triples in the OOMP
+footprint frame. It still must pass pad registration.
+
 ### Add a board
 
 Edit `project_data/<owner>/working.yaml`; follow the
@@ -121,8 +195,7 @@ python action_sync_component_catalog.py --source C:\gh\oomp_electronic_version_5
 ```
 
 The default source is configured in [`project_config.json`](project_config.json)
-and can point to a different location. It is used only by
-the explicit sync command. Updates are copied and checksum-verified in staging,
+and can point to a different location. The sync command and optional shared asset readers use that location. Updates are copied and checksum-verified in staging,
 then installed as a complete snapshot. A previous snapshot is retained at
 `component_catalog.previous`; archive it before another update. Inspect the
 snapshot manifest and matching changes before committing an update.

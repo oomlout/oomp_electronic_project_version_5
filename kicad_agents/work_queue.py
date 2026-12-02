@@ -1,0 +1,158 @@
+"""A resumable, weighted queue of dependency-ordered board jobs."""
+import contextlib
+import hashlib
+import heapq
+import json
+import os
+from pathlib import Path
+import random
+import time
+
+
+def save_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + '.tmp')
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    temporary.replace(path)
+
+
+def load_json(path, default=None):
+    return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else default
+
+
+@contextlib.contextmanager
+def queue_lock(cache):
+    """The OS releases the lock even if a worker is killed."""
+    cache.mkdir(parents=True, exist_ok=True)
+    with (cache / 'worker.lock').open('a+b') as lock:
+        lock.seek(0)
+        try:
+            if os.name == 'nt':
+                import msvcrt
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as error:
+            raise RuntimeError('Another workbook queue is active in this checkout') from error
+        yield
+
+
+class FileHashes:
+    def __init__(self):
+        self.known = {}
+
+    def get(self, path):
+        path = Path(path)
+        if not path.is_file():
+            return None
+        info = path.stat()
+        key = (path, info.st_mtime_ns, info.st_size, info.st_ctime_ns)
+        if key not in self.known:
+            with path.open('rb') as stream:
+                self.known[key] = hashlib.file_digest(stream, 'sha256').hexdigest()
+        return self.known[key]
+
+
+def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=None, clock=time.monotonic):
+    """Stage objects supply dependencies, input fingerprints, output files and execution."""
+    started = clock()
+    rng = random.Random(seed)
+    cache.mkdir(parents=True, exist_ok=True)
+    state = {board.name: load_json(cache / board.name / 'jobs.json', {}) for board in boards}
+    pending = {(board.name, name) for board in boards for name in stages}
+    paths = {board.name: board for board in boards}
+    complete = set()
+    failed = set()
+    report = {'seed': seed, 'jobs': [], 'failures': [], 'projects': len(boards)}
+    now = time.time()
+    last_edit = {}
+    for directory in boards:
+        sources = [directory/'working.yaml', directory/'data/kicad_file.kicad_pcb', directory/'data/kicad_file.kicad_sch']
+        last_edit[directory.name] = max((p.stat().st_mtime for p in sources if p.is_file()), default=0)
+    for board, name in sorted(pending):
+        state.setdefault(board, {}).setdefault(name, {'waiting_since': now})
+    for board in boards:
+        if not (cache / board.name / "jobs.json").exists():
+            save_json(cache / board.name / "jobs.json", state[board.name])
+    files = FileHashes()
+    order = iter(replay) if replay is not None else None
+    ready = set()
+    lottery = []
+    draw_time = 0.0
+
+    def enqueue(job):
+        if job in ready or job not in pending:
+            return
+        board, name = job
+        if not all((board, dep) in complete for dep in stages[name].dependencies):
+            return
+        record = state[board][name]
+        age_days = max(0, now - record.get('waiting_since', now)) / 86400
+        weight = 3 if 'inputs' not in record else 1
+        if last_edit[board] > record.get('completed_at', now):
+            weight = 4
+        ready.add(job)
+        # Exponential arrival times draw proportionally to weight without rescanning the queue.
+        heapq.heappush(lottery, (draw_time + rng.expovariate(weight + age_days), job))
+
+    for job in sorted(pending):
+        enqueue(job)
+    while ready and (minutes is None or clock() - started < minutes * 60):
+        if order is None:
+            draw_time, (board, name) = heapq.heappop(lottery)
+        else:
+            job = next(order, None)
+            if job is None:
+                break
+            board, name = job['project'], job['stage']
+            if (board, name) not in ready:
+                raise ValueError(f'Replay dependency or selection differs for {board} {name}')
+        ready.remove((board, name))
+        pending.remove((board, name))
+        stage = stages[name]
+        directory = paths[board]
+        record = state[board][name]
+        event = {'project': board, 'stage': name}
+        try:
+            inputs = stage.inputs(directory, files)
+            old = record.get('inputs', {})
+            reasons = sorted(k for k in set(inputs) | set(old) if old.get(k) != inputs.get(k))
+            try:
+                missing = [p.name for p in stage.outputs(directory) if not p.is_file()]
+            except (json.JSONDecodeError, KeyError):
+                missing = ['invalid generated manifest']
+            if reasons or missing or name in force or 'inputs' not in record:
+                event['reason'] = (['first run or retry'] if not old else
+                                   [Path(label).name for label in reasons] or missing or ['requested rebuild'])
+                print(f"{board} | {name} | {', '.join(event['reason'])}", flush=True)
+                record.pop('inputs', None)
+                save_json(cache / board / "jobs.json", state[board])
+                stage.execute(directory)
+                missing = [str(p) for p in stage.outputs(directory) if not p.is_file()]
+                if missing:
+                    raise RuntimeError('Missing stage output: ' + ', '.join(missing[:3]))
+                record.update(inputs=inputs, waiting_since=now, completed_at=time.time())
+                save_json(cache / board / "jobs.json", state[board])
+                event['status'] = 'ran'
+            else:
+                event['status'] = 'current'
+            complete.add((board, name))
+            for successor in stages:
+                if name in stages[successor].dependencies:
+                    enqueue((board, successor))
+        except Exception as error:
+            record.pop('inputs', None)
+            save_json(cache / board / "jobs.json", state[board])
+            event.update(status='failed', error=str(error))
+            report['failures'].append(event.copy())
+            failed.add((board, name))
+            print(f'{board} | {name} failed | {error}', flush=True)
+        report['jobs'].append(event)
+    report['pending'] = len(pending)
+    blocked = set(failed)
+    for _ in stages:
+        blocked.update((board, name) for board, name in pending
+                       if any((board, dep) in blocked for dep in stages[name].dependencies))
+    report['blocked'] = [{'project': board, 'stage': name} for board, name in sorted(blocked - failed)]
+    return report

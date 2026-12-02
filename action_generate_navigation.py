@@ -63,14 +63,7 @@ def generate(filter_text=""):
     source_parts = _collect_part_rows(parts_directory, filter_text=filter_text)
     navigation_parts = working_oomp_metadata.add_navigation_parts(list(source_parts))
 
-    # Only a full (unfiltered) build may sweep existing pages: a filtered run
-    # regenerates just its own pages and must leave other categories intact.
-    if NAVIGATION_ROOT.exists() and filter_text == "":
-        for path in sorted(NAVIGATION_ROOT.rglob("README.md"), key=lambda item: len(item.relative_to(NAVIGATION_ROOT).parts), reverse=True):
-            path.unlink()
-        for path in sorted(NAVIGATION_ROOT.rglob("*"), key=lambda item: (len(item.relative_to(NAVIGATION_ROOT).parts), str(item)), reverse=True):
-            if path.is_dir() and not any(path.iterdir()):
-                path.rmdir()
+    stale = set(NAVIGATION_ROOT.rglob("README.md")) if not filter_text else set()
     NAVIGATION_ROOT.mkdir(parents=True, exist_ok=True)
 
     for part in navigation_parts:
@@ -83,7 +76,12 @@ def generate(filter_text=""):
         )
         page_path = NAVIGATION_ROOT / relative_path
         page_path.parent.mkdir(parents=True, exist_ok=True)
-        page_path.write_text(_render_navigation_page(part["navigation"]), encoding="utf-8")
+        stale.discard(page_path)
+        text = _render_navigation_page(part["navigation"])
+        if not page_path.is_file() or page_path.read_text(encoding="utf-8") != text:
+            page_path.write_text(text, encoding="utf-8")
+    for obsolete in stale:
+        obsolete.unlink()
 
     return NAVIGATION_ROOT
 

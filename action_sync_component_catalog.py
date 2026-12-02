@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 import yaml
 from project_config import ROOT, CONFIG
 
-ASSETS = ('working.yaml', 'data/working_svg_assembly.svg',
+ARTWORK = ('data/working_svg_assembly.svg',
           'data/working_svg_assembly_pins.svg', 'data/working_svg_square_pins.svg',
           'data/working_svg_outline.svg')
 
@@ -47,17 +47,20 @@ def sync(source):
         raise ValueError('Expected an electronics checkout containing parts/')
     stage = Path(tempfile.mkdtemp(prefix='component_catalog_stage_', dir=ROOT))
     try:
-        paths=[]; availability={}
+        paths=[]; availability={}; artwork = {}
         for part in sorted((source/'parts').iterdir()):
             if not part.name.startswith(('electronic_', 'mechanical_')) or not (part/'working.yaml').is_file():
                 continue
             availability[part.name]={'missing_assets':[]}
-            for name in ASSETS:
+            paths.append(part/'working.yaml')
+            for name in ARTWORK:
                 path=part/name
-                if path.is_file(): paths.append(path)
+                if path.is_file(): artwork[path.relative_to(source/'parts').as_posix()] = digest(path)
                 else: availability[part.name]['missing_assets'].append(name)
             library=part/'data/kicad'
-            if library.is_dir(): paths.extend(p for p in library.rglob('*') if p.is_file())
+            if library.is_dir():
+                text_types = {'.md', '.yaml', '.json', '.kicad_mod', '.kicad_sym'}
+                paths.extend(p for p in library.rglob('*') if p.is_file() and p.suffix.lower() in text_types)
         def copy(path):
             relative=path.relative_to(source)
             target=stage/relative
@@ -70,6 +73,9 @@ def sync(source):
         with ThreadPoolExecutor(max_workers=6) as workers:
             files=list(workers.map(copy,paths))
         files.append(write_matching_index(stage,files))
+        art_index = stage/'artwork_index.json'
+        art_index.write_text(json.dumps(artwork, indent=2, sort_keys=True)+'\n', encoding='utf-8')
+        files.append({'path': art_index.name, 'size': art_index.stat().st_size, 'sha256': digest(art_index)})
         revision=subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip()
         # Hashes describe the actual working snapshot, including local changes;
         # the commit is provenance and is not claimed to identify every byte.

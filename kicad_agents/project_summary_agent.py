@@ -22,7 +22,7 @@ from .schematic_svg import build_symbol_preview_svg, build_schematic_svg
 ROOT_DIRECTORY = Path(__file__).resolve().parents[1]
 SUMMARY_TEMPLATE = ROOT_DIRECTORY / "source_file" / "template_jinja" / "project_summary" / "working.md.j2"
 STYLE_TEMPLATE = ROOT_DIRECTORY / "styles" / "style_project_summary.yaml"
-from project_config import PROJECT_URL, COMPONENT_URL, PAGES_URL
+from project_config import PROJECT_URL, COMPONENT_URL, PAGES_URL, component_artwork
 OOMP_REPOSITORY_URL = PROJECT_URL
 PROJECT_RAW_URL = PROJECT_URL.replace('https://github.com/', 'https://raw.githubusercontent.com/')
 OOMP_REPOSITORY_BRANCH = "main"
@@ -686,6 +686,8 @@ def _orientation_rotation(
 def _read_assembly_svg(svg_path):
     """Read the small set of assembly SVG fields used by board placement."""
     svg_text = svg_path.read_text(encoding="utf-8")
+    # Remove the catalogue sheet background before compositing neighbouring parts.
+    svg_text = re.sub(r'(?m)^[ \t]*<rect(?=[^>]*stroke="none")(?=[^>]*fill="#FFFFFF")[^>]*?/>[ \t]*$', "", svg_text, count=1)
     view_box_match = re.search(r'viewBox\s*=\s*"([^"]+)"', svg_text)
     width_match = re.search(r'width\s*=\s*"([0-9.]+)mm"', svg_text)
     height_match = re.search(r'height\s*=\s*"([0-9.]+)mm"', svg_text)
@@ -918,7 +920,7 @@ def _make_board_svg(
             f'data-oomp-id="{oomp_attribute}" tabindex="0" '
             f'transform="translate({x:.4f} {y:.4f}) rotate({rotation:.4f})">'
         )
-        svg_part_path = component_asset_directory / oomp_id / component_svg_filename if oomp_id else None
+        svg_part_path = component_artwork(component_asset_directory, oomp_id, component_svg_filename) if oomp_id else None
         if svg_part_path is not None and svg_part_path.is_file() and local_bounds_record is not None:
             inline_svg = _inline_svg(svg_part_path, local_bounds_record, row["pads"])
             if inline_svg != "":
@@ -1313,6 +1315,16 @@ def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=
         output_height = int(maximum_dimension)
         output_width = max(1, round(maximum_dimension * view_width / view_height))
 
+    # Downsample the board image already rasterised in this pass.
+    full_size = svg_path.with_suffix(".png")
+    if png_path != full_size and full_size.is_file() and full_size.stat().st_mtime_ns >= svg_path.stat().st_mtime_ns:
+        from PIL import Image
+        with Image.open(full_size) as source:
+            if source.width >= output_width and source.height >= output_height:
+                thumbnail = source.convert("RGBA").resize((output_width, output_height), Image.Resampling.LANCZOS)
+                thumbnail.save(png_path)
+                return {"available": True, "image_file": image_file, "width_px": output_width, "height_px": output_height}
+
     # The on-disk SVG themes itself through CSS custom properties so the
     # board explorer can re-ink it per page theme; rasterisers only
     # understand the literal fallbacks, so flatten the vars before drawing.
@@ -1371,86 +1383,18 @@ def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=
 
 
 def _copy_project_sources(components, parts_directory, project_source_directory, component_asset_directory):
-    # These short arrays are intentionally explicit.  Add another filename
-    # here when the project compiler begins consuming another part asset.
-    source_filenames = [
-        "working.yaml",
-        "working_svg_assembly.svg",
-        "working_svg_assembly_pins.svg",
-        "working_svg_square_pins.svg",
-        "working_svg_outline.svg",
-    ]
-    image_filenames = [
-        "working_svg_assembly.svg",
-        "working_svg_assembly_pins.svg",
-        "working_svg_square_pins.svg",
-    ]
-
-    oomp_ids = []
-    for component in components:
-        oomp_id = _oomp_description(component)
-        if oomp_id != "" and oomp_id not in oomp_ids:
-            oomp_ids.append(oomp_id)
-    oomp_ids.sort()
-
-    manifest_parts = []
-    for oomp_id in oomp_ids:
-        source_part_directory = parts_directory / oomp_id
-        copied_source_files = []
-        copied_image_files = []
-
-        for source_filename in source_filenames:
-            if source_filename == "working.yaml":
-                source_file = source_part_directory / source_filename
-            else:
-                source_file = source_part_directory / "data" / source_filename
-            if source_file.is_file():
-                destination_file = project_source_directory / oomp_id / source_filename
-                destination_file.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(source_file, destination_file)
-                copied_source_files.append(source_filename)
-
-        for image_filename in image_filenames:
-            source_file = source_part_directory / "data" / image_filename
-            if source_file.is_file():
-                destination_file = component_asset_directory / oomp_id / image_filename
-                destination_file.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(source_file, destination_file)
-                # Component sheets use a white page rectangle.  That is right
-                # for standalone diagrams but would hide neighboring items on
-                # a board composite, so remove only that page-background line
-                # from the local project image copy.
-                source_lines = destination_file.read_text(encoding="utf-8").splitlines()
-                board_lines = []
-                removed_background = False
-                for source_line in source_lines:
-                    is_page_rectangle = (
-                        not removed_background
-                        and "<rect" in source_line
-                        and 'stroke="none"' in source_line
-                        and 'fill="#FFFFFF"' in source_line
-                    )
-                    if is_page_rectangle:
-                        removed_background = True
-                    else:
-                        board_lines.append(source_line)
-                destination_file.write_text("\n".join(board_lines) + "\n", encoding="utf-8")
-                copied_image_files.append(image_filename)
-
-        manifest_parts.append(
-            {
-                "oomp_id": oomp_id,
-                "project_source_files": copied_source_files,
-                "generated_image_files": copied_image_files,
-            }
-        )
-
-    manifest = {
-        "format_version": 1,
-        "source_filenames": source_filenames,
-        "image_filenames": image_filenames,
-        "parts": manifest_parts,
-    }
+    """Keep workbook metadata local and read component artwork from the shared catalogue."""
+    parts = []
+    for identifier in sorted({_oomp_description(component) for component in components} - {""}):
+        source = parts_directory / identifier / "working.yaml"
+        files = []
+        if source.is_file():
+            target = project_source_directory / identifier / "working.yaml"
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+            files.append("working.yaml")
+        parts.append({"oomp_id": identifier, "project_source_files": files, "generated_image_files": []})
+    manifest = {"format_version": 2, "source_filenames": ["working.yaml"], "image_filenames": [], "parts": parts}
     _write_yaml(project_source_directory / "manifest.yaml", manifest)
     _write_yaml(component_asset_directory / "manifest.yaml", manifest)
     return manifest
@@ -1621,7 +1565,7 @@ def generate_project_summary(
         project_data,
         components,
         style,
-        component_asset_directory,
+        parts_directory,
     )
     board_pins = _make_board_svg(
         asset_directory / "board_pins.svg",
@@ -1629,7 +1573,7 @@ def generate_project_summary(
         project_data,
         components,
         style,
-        component_asset_directory,
+        parts_directory,
         component_svg_filename="working_svg_assembly_pins.svg",
         image_file="data/generated_data/src/board_pins.svg",
     )
@@ -1639,7 +1583,7 @@ def generate_project_summary(
         project_data,
         components,
         style,
-        component_asset_directory,
+        parts_directory,
         image_file="data/generated_data/src/board_bottom.svg",
         board_side="back",
         mirror_view=True,
@@ -1650,7 +1594,7 @@ def generate_project_summary(
         project_data,
         components,
         style,
-        component_asset_directory,
+        parts_directory,
         component_svg_filename="working_svg_assembly_pins.svg",
         image_file="data/generated_data/src/board_pins_bottom.svg",
         board_side="back",

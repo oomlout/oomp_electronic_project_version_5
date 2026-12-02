@@ -26,12 +26,16 @@ def reference_sort_key(reference):
     return [int(piece) if piece.isdigit() else piece.lower() for piece in re.split(r"(\d+)", reference)]
 
 
-def build_usage_index(parts_directory="parts"):
+def build_usage_index(parts_directory="parts", projects=None):
     """Return one entry per part/project, plus projects not extracted yet."""
     parts_directory = Path(parts_directory).resolve()
     index = {}
     unavailable = []
-    for working_file in sorted(parts_directory.glob("oomp_project_*/working.yaml")):
+    if projects is None:
+        records = parts_directory.glob("oomp_project_*/working.yaml")
+    else:
+        records = (directory / "working.yaml" for directory in projects)
+    for working_file in sorted(records):
         project_directory = working_file.parent
         metadata = yaml.safe_load(working_file.read_text(encoding="utf-8")) or {}
         project_file = project_directory / "data" / "generated_data" / "project.json"

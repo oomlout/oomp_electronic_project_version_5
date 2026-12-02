@@ -4,6 +4,9 @@ import argparse
 import importlib.util
 import json
 import os
+import re
+import tempfile
+from functools import lru_cache
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -46,6 +49,43 @@ def _candidate_python_executables():
         if candidate_resolved not in unique_candidates:
             unique_candidates.append(candidate_resolved)
     return unique_candidates
+
+
+@lru_cache(maxsize=16)
+def _binding_version(executable, modified):
+    probe = "import pcbnew; print(pcbnew.Version(), getattr(pcbnew, 'SEXPR_BOARD_FILE_VERSION', 0))"
+    try:
+        run = subprocess.run([str(executable), '-c', probe], capture_output=True, text=True, timeout=30)
+        if run.returncode == 0:
+            version, board_format = run.stdout.strip().splitlines()[-1].rsplit(' ', 1)
+            return '.'.join(version.split('.')[:2]), int(board_format)
+    except (OSError, ValueError, IndexError, subprocess.TimeoutExpired):
+        pass
+    return None
+
+
+def pcbnew_runtime():
+    for path in _candidate_python_executables():
+        if path.is_file():
+            version = _binding_version(path, path.stat().st_mtime_ns)
+            if version:
+                return path, *version
+    return None
+
+
+def _compatible_board(pcb_file, temporary, target, supported_format, cli):
+    with pcb_file.open('rb') as stream:
+        header = re.search(rb'\(version\s+(\d+)\)', stream.read(2048))
+    if not header or not supported_format or int(header[1]) <= supported_format:
+        return pcb_file
+    from kicad_agents.kicad_cli import find_kicad_cli
+    converted = temporary/pcb_file.name
+    command = [find_kicad_cli(cli), 'pcb', 'downgrade', '--target', target,
+               '--output', str(converted), str(pcb_file)]
+    run = subprocess.run(command, capture_output=True, text=True, timeout=300)
+    if run.returncode or not converted.is_file():
+        raise RuntimeError(f'KiCad could not export an iBOM copy for {target}: {run.stderr or run.stdout}')
+    return converted
 
 
 def _write_status(output_directory, status, message, command=None):
@@ -107,13 +147,8 @@ def generate_interactive_html_bom(details):
         print(message)
         return None
 
-    python_executable = None
-    for candidate in _candidate_python_executables():
-        if candidate.is_file():
-            python_executable = candidate
-            break
-
-    if python_executable is None:
+    runtime = pcbnew_runtime()
+    if runtime is None:
         message = (
             "InteractiveHtmlBom requires KiCad's bundled Python with the pcbnew module. "
             "Install KiCad or set KICAD_PYTHON to that python.exe, then rerun this action."
@@ -125,42 +160,31 @@ def generate_interactive_html_bom(details):
         return None
 
     output_directory.mkdir(parents=True, exist_ok=True)
-    command = [
-        str(python_executable),
-        str(INTERACTIVE_HTML_BOM_SCRIPT),
-        "--no-browser",
-        "--dest-dir",
-        "interactivehtmlbom",
-        "--name-format",
-        "ibom",
-        str(pcb_file),
-    ]
-    completed = subprocess.run(
-        command,
-        cwd=str(data_directory),
-        env={**os.environ, "INTERACTIVE_HTML_BOM_NO_DISPLAY": "1"},
-        capture_output=True,
-        text=True,
-        timeout=1100,
-    )
-    if completed.stdout.strip() != "":
-        print(completed.stdout.strip())
-    if completed.returncode != 0:
-        message = completed.stderr.strip() or "InteractiveHtmlBom generation failed"
-        _write_status(output_directory, "failed", message, command=command)
+    python_executable, target, board_format = runtime
+    command = None
+    try:
+        with tempfile.TemporaryDirectory(dir=output_directory) as directory:
+            temporary = Path(directory)
+            source = _compatible_board(pcb_file, temporary, target, board_format, details.get('project_kicad_cli'))
+            command = [str(python_executable), str(INTERACTIVE_HTML_BOM_SCRIPT), "--no-browser",
+                       "--dest-dir", str(temporary), "--name-format", "ibom", str(source)]
+            completed = subprocess.run(command, cwd=data_directory,
+                env={**os.environ, "INTERACTIVE_HTML_BOM_NO_DISPLAY": "1"},
+                capture_output=True, text=True, timeout=1100)
+            result = temporary/"ibom.html"
+            if completed.returncode or not result.is_file() or not result.stat().st_size:
+                raise RuntimeError(completed.stderr.strip() or completed.stdout.strip() or "InteractiveHtmlBom produced no HTML")
+            result.replace(output_file)
+            message = "InteractiveHtmlBom generated successfully."
+            if source != pcb_file:
+                message += f" KiCad exported a temporary {target} copy for the Python bindings."
+    except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+        _write_status(output_directory, "failed", str(error), command=command)
         if record_run_errors:
-            _write_run_error("interactive_html_bom_action", message, command=command)
-        print(message)
-        return None
-    if not output_file.is_file():
-        message = f"InteractiveHtmlBom exited successfully but did not create {output_file}"
-        _write_status(output_directory, "failed", message, command=command)
-        if record_run_errors:
-            _write_run_error("interactive_html_bom_action", message, command=command)
-        print(message)
+            _write_run_error("interactive_html_bom_action", str(error), command=command)
         return None
 
-    _write_status(output_directory, "generated", "InteractiveHtmlBom generated successfully.", command=command)
+    _write_status(output_directory, "generated", message)
     print(f"InteractiveHtmlBom: {output_file}")
     return output_file
 

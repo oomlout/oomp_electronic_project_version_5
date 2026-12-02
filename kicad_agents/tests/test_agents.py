@@ -440,7 +440,7 @@ class ProjectPartTests(unittest.TestCase):
                     board = version.get('board', project['github_repository'])
                     versions_by_board.setdefault(board, []).append(version)
                 for board, versions in versions_by_board.items():
-                    self.assertEqual(len(versions), 1, f'{definition_file}: {project['github_repository']}/{board}')
+                    self.assertEqual(len(versions), 1, f"{definition_file}: {project['github_repository']}/{board}")
                     self.assertEqual(versions[0].get('version', 'current'), 'current')
 
     def test_bus_pirate_explorer_is_self_contained_and_linked_to_oomp_parts(self):

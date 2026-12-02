@@ -46,3 +46,24 @@ def test_vendored_ibom_and_project_templates_exist():
     from project_config import ROOT
     assert (ROOT/'tools/interactive_html_bom/InteractiveHtmlBom/generate_interactive_bom.py').is_file()
     assert (ROOT/'source_file/template_jinja/project_summary/working.md.j2').is_file()
+
+def test_ibom_uses_a_temporary_compatible_board(tmp_path):
+    from kicad_agents.interactive_html_bom_action import _compatible_board
+    import subprocess
+
+    board = tmp_path/'board.kicad_pcb'
+    board.write_text('(kicad_pcb (version 20260831))')
+    scratch = tmp_path/'converted'
+    scratch.mkdir()
+    assert _compatible_board(board, scratch, '11.0', 20260831, 'cli') == board
+
+    def convert(command, **kwargs):
+        assert command[:5] == ['cli', 'pcb', 'downgrade', '--target', '10.0']
+        assert '--force' not in command and command[-1] == str(board)
+        Path(command[command.index('--output')+1]).write_text('(kicad_pcb (version 20260206))')
+        return subprocess.CompletedProcess(command, 0, '', '')
+
+    with patch('kicad_agents.interactive_html_bom_action.subprocess.run', side_effect=convert):
+        result = _compatible_board(board, scratch, '10.0', 20260206, 'cli')
+    assert result.parent == scratch and '20260206' in result.read_text()
+    assert '20260831' in board.read_text()

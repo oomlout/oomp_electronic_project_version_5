@@ -12,7 +12,7 @@ import yaml
 from kicad_agents.pcb_copper import add_copper_svg, copper_svg, explorer_copper
 
 
-from project_config import COMPONENT_URL
+from project_config import COMPONENT_URL, COMPONENT_PARTS, component_artwork
 OOMP_PARTS_URL = COMPONENT_URL + "/tree/main/parts"
 
 
@@ -24,10 +24,12 @@ def _svg_without_declaration(svg_text):
     return re.sub(r"^\s*<\?xml[^>]*>\s*", "", svg_text, count=1)
 
 
-def _part_pinout_svg(asset_directory, oomp_id):
+def _part_pinout_svg(asset_directory, oomp_id, parts_directory=COMPONENT_PARTS):
     if oomp_id == "":
         return ""
     candidates = [
+        component_artwork(parts_directory, oomp_id, "working_svg_square_pins.svg"),
+        component_artwork(parts_directory, oomp_id, "working_svg_assembly_pins.svg"),
         asset_directory / "components" / oomp_id / "working_svg_square_pins.svg",
         asset_directory / "components" / oomp_id / "working_svg_assembly_pins.svg",
     ]
@@ -131,7 +133,7 @@ def _lcsc_search_value(component, part_metadata):
     return value
 
 
-def _component_record(component, asset_directory, part_metadata=None):
+def _component_record(component, asset_directory, part_metadata=None, parts_directory=COMPONENT_PARTS):
     pcb = component.get("pcb") or {}
     oomp = component.get("oomp") or {}
     oomp_id = str(oomp.get("oomp_id") or "")
@@ -171,7 +173,7 @@ def _component_record(component, asset_directory, part_metadata=None):
         "lcsc_search": _lcsc_search_value(component, part_metadata or {}),
         "supplier": str(properties.get("Supplier") or "").strip(),
         "pads": pads,
-        "pinout_svg": _part_pinout_svg(asset_directory, oomp_id),
+        "pinout_svg": _part_pinout_svg(asset_directory, oomp_id, parts_directory),
         "symbol_svg": _part_symbol_svg(asset_directory, str(component.get("reference") or "")),
     }
 
@@ -1722,7 +1724,7 @@ setSide('front', false);
 """
 
 
-def generate_board_explorer(project_directory, project_data, summary_data, output_directory=None):
+def generate_board_explorer(project_directory, project_data, summary_data, output_directory=None, parts_directory=COMPONENT_PARTS):
     """Embed generated assets into the project part's root-level explorer."""
     project_directory = Path(project_directory).resolve()
     if output_directory is None:
@@ -1765,7 +1767,7 @@ def generate_board_explorer(project_directory, project_data, summary_data, outpu
             part_metadata_cache[oomp_id] = {}
             if metadata_path.is_file():
                 part_metadata_cache[oomp_id] = yaml.safe_load(_read_text(metadata_path)) or {}
-        component_records.append(_component_record(component, asset_directory, part_metadata_cache.get(oomp_id, {})))
+        component_records.append(_component_record(component, asset_directory, part_metadata_cache.get(oomp_id, {}), parts_directory))
 
     copper = explorer_copper(project_data)
     for component in component_records:

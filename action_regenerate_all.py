@@ -24,5 +24,5 @@ def _normal_gate_is_complete(part_directory, mode_details):
 
 if __name__=='__main__':
     from action_generate import main
-    sys.argv.extend(['--regenerate-pngs','--production','--images','--ibom'])
+    sys.argv.extend(['--force','--regenerate-pngs','--production','--images','--ibom','--blender'])
     main()

@@ -254,7 +254,9 @@ def convert_project(details):
         source = (parts_directory / part_id).resolve()
         if not source.is_relative_to(parts_directory) or not source.is_dir():
             raise ValueError('Invalid component dependency: ' + part_id)
-        shutil.copytree(source, library_work / part_id, dirs_exist_ok=True)
+        target = library_work / part_id
+        target.mkdir(exist_ok=True)
+        shutil.copyfile(source / "working.yaml", target / "working.yaml")
     parts_directory = library_work
     manifests = {}
     for part_id in sorted(set(parts_by_reference.values())):

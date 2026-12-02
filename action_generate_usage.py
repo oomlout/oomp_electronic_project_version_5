@@ -4,19 +4,27 @@ from html import escape
 from urllib.parse import quote
 from project_config import ROOT, COMPONENT_PARTS, PROJECT_PARTS, COMPONENT_URL, PROJECT_URL
 
-def generate_usage():
+def generate_usage(projects=None):
     from kicad_agents.project_usage_action import build_usage_index
-    index,unavailable=build_usage_index(PROJECT_PARTS)
     target=ROOT/'usage'
     target.mkdir(exist_ok=True)
     previous=target/'index.json'
+    if not previous.is_file():
+        projects = None
+    selected = {path.name for path in projects} if projects is not None else None
+    index, unavailable = build_usage_index(PROJECT_PARTS, projects)
     if previous.is_file():
-        saved=json.loads(previous.read_text(encoding='utf-8'))
-        for identifier,rows in saved.get('usage',{}).items():
+        saved = json.loads(previous.read_text(encoding="utf-8"))
+        if selected is not None:
+            unavailable = sorted(set(unavailable) | (set(saved.get("unavailable_projects", [])) - selected))
+        for identifier, rows in saved.get("usage", {}).items():
             for row in rows:
-                if row['project_id'] in unavailable:
-                    row=dict(row,extraction_available=False)
-                    index.setdefault(identifier,[]).append(row)
+                if selected is not None and row["project_id"] not in selected:
+                    index.setdefault(identifier, []).append(row)
+                elif row["project_id"] in unavailable:
+                    index.setdefault(identifier, []).append(dict(row, extraction_available=False))
+    for rows in index.values():
+        rows.sort(key=lambda row: row["project_id"])
     # A single landing page supports every ID, including future components.
     payload={'schema_version':1,'usage':index,'unavailable_projects':unavailable}
     (target/'index.json').write_text(json.dumps(payload,indent=2),encoding='utf-8')

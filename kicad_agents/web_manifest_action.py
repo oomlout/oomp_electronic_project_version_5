@@ -11,6 +11,7 @@ import argparse
 import copy
 import fnmatch
 import json
+import os
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
@@ -210,21 +211,29 @@ def _declared_outputs(working: dict, part_directory: Path, config: dict) -> list
     return [outputs[path] for path in sorted(outputs)]
 
 
-def _inventory(part_directory: Path, output_filename: str, config: dict) -> tuple[list[dict], dict]:
-    inventory_config = config.get("inventory", {})
-    excluded = list(inventory_config.get("exclude", []))
-    if output_filename not in excluded:
-        excluded.append(output_filename)
-    include_hidden = bool(inventory_config.get("include_hidden", False))
-    files = []
+def inventory_paths(part_directory: Path, output_filename: str, config: dict):
+    inventory = config.get("inventory", {})
+    excluded = [*inventory.get("exclude", []), output_filename]
+    excluded_dirs = [p[:-3] for p in excluded if p.endswith("/**")]
+    include_hidden = inventory.get("include_hidden", False)
     root = part_directory.resolve()
+    for directory, dirs, names in os.walk(part_directory):
+        parent = Path(directory)
+        dirs[:] = sorted(d for d in dirs if (include_hidden or not d.startswith("."))
+                         and not _matches((parent/d).relative_to(part_directory).as_posix(), excluded_dirs)
+                         and (parent/d).resolve().is_relative_to(root))
+        for name in sorted(names):
+            path = parent/name
+            relative = path.relative_to(part_directory).as_posix()
+            if (include_hidden or not name.startswith(".")) and not _matches(relative, excluded):
+                if path.is_file() and (not path.is_symlink() or path.resolve().is_relative_to(root)):
+                    yield path
 
-    for path in sorted(part_directory.rglob("*"), key=lambda item: item.as_posix().lower()):
-        if not path.is_file() or not path.resolve().is_relative_to(root):
-            continue
+
+def _inventory(part_directory: Path, output_filename: str, config: dict) -> tuple[list[dict], dict]:
+    files = []
+    for path in sorted(inventory_paths(part_directory, output_filename, config), key=lambda item: item.as_posix().lower()):
         relative_path = path.relative_to(part_directory).as_posix()
-        if (not include_hidden and any(piece.startswith(".") for piece in Path(relative_path).parts)) or _matches(relative_path, excluded):
-            continue
         category = _category_for(relative_path, config)
         urls = _github_urls(config, part_directory.name, relative_path)
         files.append(

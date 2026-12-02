@@ -56,7 +56,7 @@ def _project_sources_ready(part_directory):
     return True
 
 
-def compile_project_part(details):
+def _workbook(details):
     part_directory = Path(details["directory"]).resolve()
     if not _project_sources_ready(part_directory):
         raise RuntimeError(f"Missing or failed upstream project inputs: {part_directory}")
@@ -64,7 +64,6 @@ def compile_project_part(details):
     parts_directory = component_parts(parts_directory_value)
     output_directory = part_directory / "data" / "generated_data"
     output_directory.mkdir(parents=True, exist_ok=True)
-    regenerate_pngs = _as_boolean(details.get("regenerate_pngs", False))
 
     part_metadata = {}
     working_yaml = part_directory / "working.yaml"
@@ -74,6 +73,11 @@ def compile_project_part(details):
             part_metadata.update(loaded_metadata)
     part_metadata.update(details)
 
+    return part_directory, parts_directory, output_directory, part_metadata
+
+
+def match_project_part(details, extracted=None):
+    part_directory, parts_directory, output_directory, part_metadata = _workbook(details)
     match_overrides = details.get("project_match_overrides", {})
     match_override_data = {
         "matches": match_overrides if isinstance(match_overrides, dict) else {},
@@ -87,10 +91,16 @@ def compile_project_part(details):
     project_data, output_directory = process_project(
         part_directory,
         parts_directory,
-        output_directory=output_directory,
+        output_directory=output_directory, extracted=extracted,
     )
     if project_data is None:
         raise RuntimeError(f"Project extraction failed: {part_directory}")
+    return project_data
+
+
+def document_project_part(details, project_data):
+    part_directory, parts_directory, output_directory, part_metadata = _workbook(details)
+    regenerate_pngs = _as_boolean(details.get("regenerate_pngs", False))
     write_lcsc_review(project_data, output_directory)
     write_browser_research_queue(project_data, output_directory)
     summary_data = generate_project_summary(
@@ -113,12 +123,16 @@ def compile_project_part(details):
         part_directory,
         project_data,
         summary_data,
-        output_directory=output_directory,
+        output_directory=output_directory, parts_directory=parts_directory,
     )
     print(f"compiled {summary_data['project']['display_name']}")
     print(f"README: {part_directory / 'README.md'}")
     print(f"assets: {output_directory / 'src'}")
     print(f"explorer: {explorer_path}")
+
+
+def compile_project_part(details):
+    document_project_part(details, match_project_part(details))
 
 
 def main():
