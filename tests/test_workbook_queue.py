@@ -4,6 +4,23 @@ from kicad_agents.work_queue import run_queue
 from kicad_agents.workbook_stages import Stage
 from kicad_agents.match_research import update_research
 from kicad_agents.work_queue import load_json, save_json
+from kicad_agents.workbook_readme import COVERAGE, SETTINGS, workbook_snapshot
+
+
+def test_readme_score_tracks_physical_placements(tmp_path):
+    (tmp_path/SETTINGS).parent.mkdir()
+    (tmp_path/SETTINGS).write_text('title: Test board\ndescription: Test description\n')
+    assert workbook_snapshot(tmp_path, [])['score'] is None
+    rows = [{'reference': 'H1', 'status': 'excluded', 'oomp_id': 'hole'}]
+    save_json(tmp_path/COVERAGE, {'placements': rows})
+    assert workbook_snapshot(tmp_path, [])['score'] is None
+    rows += [{'reference': ref, 'status': 'missing_model', 'oomp_id': 'chip'} for ref in ('U1', 'U2')]
+    rows += [{'reference': 'R1', 'status': 'placed', 'oomp_id': 'resistor'},
+             {'reference': 'SW1', 'status': 'unmatched', 'oomp_id': None}]
+    save_json(tmp_path/COVERAGE, {'placements': rows})
+    snapshot = workbook_snapshot(tmp_path, [])
+    assert (snapshot['matched'], snapshot['placed'], snapshot['total'], snapshot['score']) == (3, 1, 4, 50)
+    assert snapshot['gaps'][0]['refs'] == ['U1', 'U2']
 
 
 def test_budget_resume_failure_and_replay(tmp_path):

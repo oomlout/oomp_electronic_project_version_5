@@ -1,0 +1,112 @@
+# {{ workbook.title }}
+
+{% if workbook.render %}
+<img src="images/pcb_studio.png" alt="Studio render of {{ workbook.title | e }} with the placed OOMP models" width="640">
+
+{% endif %}
+{{ workbook.description }}
+
+## Workbook snapshot
+
+{% if workbook.score is not none %}
+**Assembly completeness · {{ workbook.score }}/100** &nbsp; `{{ workbook.bar }}`
+
+| Milestone | Progress |
+| --- | ---: |
+| Parts identified in OOMP | {{ workbook.matched }} / {{ workbook.total }} |
+| 3D models placed | {{ workbook.placed }} / {{ workbook.total }} |
+
+{% if workbook.gaps %}
+{% set next = workbook.gaps[0] %}
+**Next milestone** · {% if next.status == 'unmatched' %}Match the part at{% elif next.status == 'placement_review' %}Check the model alignment at{% elif next.reason == 'No OOMP footprint for placement' %}Add an OOMP placement footprint for{% else %}Resolve the model for{% endif %} `{{ next.refs[0] }}`{% if next.label %} ({{ next.label }}){% endif %}.{% if next.refs | length > 1 %} This would help fill {{ next.refs | length }} positions on the board.{% endif %}{{ '\n' }}
+{% else %}
+**Milestone reached** · Every eligible placement has an identified part and a placed model.
+
+{% endif %}
+{% elif workbook.coverage %}
+**Assembly completeness** · No eligible placements in the saved assembly.
+
+{% else %}
+**Assembly completeness** · Awaiting the first placement report.
+
+{% endif %}
+{% if workbook.explorer %}[Board explorer]({{ repository_links.explorer }}) · {% endif %}{% if workbook.ibom %}[Interactive BOM]({{ repository_links.interactivehtmlbom }}) · {% endif %}[Upstream design]({{ project.github_url }})
+
+## Board details
+
+| Board record | Saved detail |
+| --- | --- |
+| {% if board.get('bounds_source') == 'placed component extents' %}Placement span{% else %}Board dimensions{% endif %} | {% if board.available %}{{ '%.2f' | format(board.width_mm) }} × {{ '%.2f' | format(board.height_mm) }} mm ({{ board.bounds_source }}){% else %}Unavailable{% endif %} |
+| Placements by side | {{ placement.front_count }} front · {{ placement.back_count }} back |
+| Extracted design | {{ summary.schematic_symbol_count }} schematic symbols · {{ summary.pcb_footprint_count }} PCB footprints · {{ summary.component_count }} component records |
+| Mounting and locating holes | {{ mounting_holes.count }} total · {{ summary.mounting_hole_oomp_item_count }} identified in OOMP |
+| Upstream revision | `{{ project.git_ref }}` · {{ project.version }} |
+
+{% if workbook.coverage %}
+<details>
+<summary>Assembly score and outstanding placements</summary>
+
+Each eligible placement earns one point for an accepted OOMP match and one for a placed 3D model. The score scales those points to 100.{% if workbook.excluded %} The placement report excludes {{ workbook.excluded }} footprint{{ 's' if workbook.excluded != 1 else '' }} from both milestones, including holes and other non-populated features.{% endif %}{{ '\n' }}
+{% if workbook.gaps is defined and workbook.gaps %}
+| Reference(s) | Component | Open work |
+| --- | --- | --- |
+{% for gap in workbook.gaps %}
+| {{ gap.refs | join(', ') }} | {{ (gap.label or '—') | replace('|', '\\|') }} | {{ gap.reason or 'Identify the OOMP part' }} |
+{% endfor %}
+
+{% endif %}
+[Placement report](data/blender/coverage.json)
+
+</details>
+
+{% endif %}
+<details>
+<summary>Bill of materials · {{ bom | length }} groups</summary>
+
+| References | Qty | Component | Footprint | OOMP identity |
+| --- | ---: | --- | --- | --- |
+{% for row in bom %}
+| {{ row.references | join(', ') }} | {{ row.quantity }} | {{ (row.description or row.value) | replace('|', '\\|') }}{% if row.value and row.value != row.description %} ({{ row.value | replace('|', '\\|') }}){% endif %} | `{{ row.footprint }}` | {% if row.oomp_id %}`{{ row.oomp_id }}`{% else %}Unmatched{% endif %} |
+{% endfor %}
+
+</details>
+
+<details>
+<summary>Mechanical details · {{ mounting_holes.count }} holes</summary>
+
+{% if mounting_holes.count %}
+Hole centres are in millimetres from the board drawing’s upper-left origin. X increases to the right and Y increases downward.
+
+| Hole | Reference | Drill | Role | Board X, Y | KiCad X, Y | OOMP match |
+| --- | --- | --- | --- | --- | --- | --- |
+{% for hole in mounting_holes.holes %}
+| {{ hole.id }} | {{ hole.reference }} | {{ hole.size_text }} · {{ hole.plating }} | {{ hole.role | replace('_', ' ') }} | {{ '%.3f, %.3f' | format(hole.position_board_mm.x, hole.position_board_mm.y) }} | {{ '%.3f, %.3f' | format(hole.position_kicad_mm.x, hole.position_kicad_mm.y) }} | {{ hole.oomp_status }} |
+{% endfor %}
+{% if workbook.mechanical %}
+
+[Mechanical drawing](data/generated_data/src/board_mechanical.svg)
+{% endif %}
+{% else %}
+No mounting or locating holes were extracted.
+{% endif %}
+
+</details>
+
+<details>
+<summary>Main nets and design review</summary>
+
+{% if nets %}
+| Net | Pads | Connected references |
+| --- | ---: | --- |
+{% for net in nets %}
+| `{{ net.name | replace('|', '\\|') }}` | {{ net.pad_count }} | {{ net.references | join(', ') }} |
+{% endfor %}
+
+{% endif %}
+{% for note in generated_text.review_notes %}
+- {{ note }}
+{% else %}
+No open review notes in the saved extraction.
+{% endfor %}
+
+</details>

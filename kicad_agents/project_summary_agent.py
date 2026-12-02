@@ -1720,7 +1720,18 @@ def generate_project_summary(
     _write_json(output_directory / "project_summary_data.json", summary_data)
     _write_yaml(output_directory / "project_summary_data.yaml", summary_data)
 
+    write_project_readme(project_directory, summary_data, readme_output, summary_template)
+    return summary_data
+
+
+def write_project_readme(project_directory, summary_data, readme_output=None, summary_template=None):
+    from .workbook_readme import SETTINGS, TEMPLATE, workbook_snapshot
+
     selected_template = Path(summary_template).resolve() if summary_template else SUMMARY_TEMPLATE
+    context = summary_data
+    if not summary_template and (project_directory / SETTINGS).is_file():
+        selected_template = ROOT_DIRECTORY / TEMPLATE
+        context = {**summary_data, 'workbook': workbook_snapshot(project_directory, summary_data['bom'])}
     environment = Environment(
         loader=FileSystemLoader(str(selected_template.parent)),
         undefined=StrictUndefined,
@@ -1730,13 +1741,12 @@ def generate_project_summary(
         lstrip_blocks=True,
     )
     template = environment.get_template(selected_template.name)
-    markdown = template.render(**summary_data)
+    markdown = template.render(**context)
     if readme_output is None:
         readme_output = project_directory / "README.md"
     else:
         readme_output = Path(readme_output).resolve()
     _write_text(readme_output, markdown)
-    return summary_data
 
 
 def main():

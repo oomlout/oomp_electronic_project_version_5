@@ -9,6 +9,7 @@ import yaml
 from project_config import COMPONENT_PARTS, ROOT
 from .work_queue import load_json, save_json
 from .kicad_cli import find_kicad_cli
+from . import workbook_readme
 
 GENERATED = Path('data/generated_data')
 PROJECT = GENERATED / 'project.json'
@@ -96,6 +97,12 @@ class WorkbookStages:
         paths = [Path(__file__), ROOT/'project_config.json', ROOT/'project_config.py']
         paths.extend(ROOT/'kicad_agents'/f'{module}.py' for module in CODE[name])
         values = {}
+        if name == 'manifest' and (board/workbook_readme.SETTINGS).is_file():
+            paths.extend([board/workbook_readme.SETTINGS, board/workbook_readme.COVERAGE,
+                          ROOT/workbook_readme.TEMPLATE, Path(workbook_readme.__file__),
+                          ROOT/'kicad_agents/project_summary_agent.py', board/GENERATED/'project_summary_data.json'])
+            for asset in (workbook_readme.RENDER, workbook_readme.EXPLORER, workbook_readme.IBOM):
+                values[asset.as_posix()] = (board/asset).is_file()
         if name in ('extract', 'production', 'ibom', 'assembly'):
             paths.extend([board/PCB, board/'data/kicad_file.kicad_sch', board/'data/kicad_file.kicad_pro',
                           board/'data/error.txt', *sorted((board/'data/kicad_file_sheets').glob('**/*.kicad_sch'))])
@@ -181,4 +188,9 @@ class WorkbookStages:
             render_studio(board, cache)
         elif name == 'manifest':
             from .web_manifest_action import build_web_manifest
+            # A render or BOM may finish after docs, or run on its own.
+            summary = data/'project_summary_data.json'
+            if (board/workbook_readme.SETTINGS).is_file() and summary.is_file():
+                from .project_summary_agent import write_project_readme
+                write_project_readme(board, load_json(summary))
             build_web_manifest(details)
