@@ -87,7 +87,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | IC1 | 1 | MPR121 | MPR121 | `MPR121-Cap-Touch-Keypad-import-fps:QFN-20-0.4MM-V2` | unmatched |
 | JP9 | 1 | Connector Header PH2.54-1X5P-H25 |  | `MPR121-Cap-Touch-Keypad-import-fps:1X05` | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) |
 | R1 | 1 | Resistor 75000 Ohm 0603 | 75k | `MPR121-Cap-Touch-Keypad-import-fps:0603-RES` | [`electronic_resistor_0603_75000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_75000_ohm) |
-| R2 | 1 | electronic resistor 0603 10000 ohm | 10K | `MPR121-Cap-Touch-Keypad-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R2 | 1 | Resistor 10000 Ohm 0603 | 10K | `MPR121-Cap-Touch-Keypad-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 
 ## Main nets
 

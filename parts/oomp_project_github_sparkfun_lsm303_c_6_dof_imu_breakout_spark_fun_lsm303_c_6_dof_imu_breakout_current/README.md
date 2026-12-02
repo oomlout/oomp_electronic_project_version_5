@@ -93,7 +93,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | JP2 | 1 | Connector Header 2.54-1x6P直针 |  | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:1X06` | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
 | R1 | 1 | Resistor 68 Ohm 0603 | 68 | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:0603-RES` | [`electronic_resistor_0603_68_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_68_ohm) |
 | R2, R5 | 2 | Resistor 4700 Ohm 0603 | 4.7K | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:0603-RES` | [`electronic_resistor_0603_4700_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_4700_ohm) |
-| R3, R4 | 2 | electronic resistor 0603 10000 ohm | 10K | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R3, R4 | 2 | Resistor 10000 Ohm 0603 | 10K | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | U1 | 1 | LSM303C | LSM303C | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:LGA-12` | unmatched |
 | U2 | 1 | LM3880 | LM3880 | `SparkFun_LSM303C_6_DOF_IMU_Breakout-import-fps:SOT23-6` | unmatched |
 
