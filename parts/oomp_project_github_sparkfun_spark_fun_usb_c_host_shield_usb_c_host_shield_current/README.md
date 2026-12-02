@@ -103,7 +103,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | LOGO7 | 1 | REVISION | REVISION | `USB-C_Host_Shield-import-fps:REVISION` | unmatched |
 | R1 | 1 | Resistor 1000 Ohm 0603 | 1k | `USB-C_Host_Shield-import-fps:0603` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
 | R2, R3 | 2 | Resistor 33 Ohm 0603 | 33 | `USB-C_Host_Shield-import-fps:0603` | [`electronic_resistor_0603_33_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_33_ohm) |
-| R4, R5 | 2 | electronic resistor 0603 10000 ohm | 10k | `USB-C_Host_Shield-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R4, R5 | 2 | Resistor 10000 Ohm 0603 | 10k | `USB-C_Host_Shield-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R6 | 1 | Resistor 2200 Ohm 0603 | 2.2k | `USB-C_Host_Shield-import-fps:0603` | [`electronic_resistor_0603_2200_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm) |
 | R7 | 1 | 715 | 715 | `USB-C_Host_Shield-import-fps:0603` | unmatched |
 | R8 | 1 | 240 | 240 | `USB-C_Host_Shield-import-fps:0603` | unmatched |

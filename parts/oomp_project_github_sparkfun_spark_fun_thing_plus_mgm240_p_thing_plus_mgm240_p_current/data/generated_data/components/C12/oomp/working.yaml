@@ -191,6 +191,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0402_4_7_micro_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -337,6 +351,20 @@ oomlout_ai_roboclick_3:
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0402_4_7_micro_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
         retries_until_complete: 0
       part_id: C1
       part_number_lcsc: C368809
@@ -640,6 +668,17 @@ oomlout_ai_roboclick_3:
       taxonomy_9: ''
       url_chat: ''
       used_in_projects:
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/board_explorer.html
+        board_url: https://github.com/adafruit/kicad-libraries/blob/main/design_blocks/Espressif.kicad_blocks/Minimal%20P4%20V3.kicad_block/Minimal%20P4%20V3.kicad_pcb
+        github_url: https://github.com/adafruit/kicad-libraries
+        name: Project adafruit/kicad-libraries Minimal P4 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current
+        project_id: oomp_project_github_adafruit_kicad_libraries_minimal_p4_current
+        quantity: 2
+        references:
+        - C1
+        - C42
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/board_explorer.html
         board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
         github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
@@ -865,6 +904,40 @@ oomlout_ai_roboclick_3:
         references:
         - C6
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+        name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        quantity: 3
+        references:
+        - C12
+        - C15
+        - C16
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+        name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        quantity: 2
+        references:
+        - C7
+        - C10
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic/blob/main/Hardware/SparkFun_Tsunami_Qwiic.brd
+        github_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic
+        name: Project sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic Spark Fun
+          Tsunami Qwiic current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+        project_id: oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+        quantity: 1
+        references:
+        - C14
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -872,7 +945,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -1241,9 +1340,19 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/board_explorer.html
+  board_url: https://github.com/adafruit/kicad-libraries/blob/main/design_blocks/Espressif.kicad_blocks/Minimal%20P4%20V3.kicad_block/Minimal%20P4%20V3.kicad_pcb
+  github_url: https://github.com/adafruit/kicad-libraries
+  name: Project adafruit/kicad-libraries Minimal P4 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current
+  project_id: oomp_project_github_adafruit_kicad_libraries_minimal_p4_current
+  quantity: 2
+  references:
+  - C1
+  - C42
+  version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/board_explorer.html
   board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
   github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
@@ -1465,4 +1574,38 @@ used_in_projects:
   quantity: 1
   references:
   - C6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+  name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  quantity: 3
+  references:
+  - C12
+  - C15
+  - C16
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+  name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  quantity: 2
+  references:
+  - C7
+  - C10
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic/blob/main/Hardware/SparkFun_Tsunami_Qwiic.brd
+  github_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic
+  name: Project sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic Spark Fun Tsunami
+    Qwiic current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+  project_id: oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+  quantity: 1
+  references:
+  - C14
   version: current

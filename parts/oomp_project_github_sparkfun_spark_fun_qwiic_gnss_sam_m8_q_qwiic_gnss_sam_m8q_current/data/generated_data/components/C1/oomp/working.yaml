@@ -36,6 +36,10 @@ dimensions_mm:
 directory: parts/electronic_capacitor_0603_1_micro_farad
 distributors:
 - key: lcsc
+  part_number: C15849
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C15849.html
+- key: lcsc
   part_number: C5673
   product_name: 1uF ±10% 25V Ceramic Capacitor X5R 0603
   title: LCSC
@@ -50,10 +54,44 @@ distributors:
   product_name: 1uF ±10% 50V Ceramic Capacitor X7R 0603
   title: LCSC
   url: https://www.lcsc.com/product-detail/C5199872.html
+- key: jlcpcb
+  part_number: C15849
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
 id: electronic_capacitor_0603_1_micro_farad
 id_no_class: electronic_capacitor_0603_1_micro_farad
 id_no_size: electronic_capacitor_0603_1_micro_farad
 id_no_type: electronic_capacitor_0603_1_micro_farad
+jlcpcb_selection:
+  compatibility_notes: Existing generic 0603 1 uF capacitor. Samsung C15849 is 50
+    V X5R +/-10%; previous Samsung C5673 was 25 V X5R +/-10%. Preserve C5673 and other
+    alternatives. Effective capacitance at DC bias needs project-specific full review.
+  datasheet_pages:
+    class_characteristics:
+    - 5
+    dimensions:
+    - 6
+    document: Samsung MLCC data sheet, November 2015 (shared family copy)
+    part_number_system:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    capacitance: 1 uF
+    dielectric: X5R
+    rated_voltage: 50 V
+    tolerance: +/-10%
+  stock_observed: 6225070
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+    exemplar renders of the same 0603 resistor template (Device:R_Small, Capacitor_SMD:C_0603_1608Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: (see batch report).'
 kicad:
   hand_solder: ''
   machine_solder: Capacitor_SMD:C_0603_1608Metric
@@ -64,6 +102,8 @@ link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad
 manufacturer: Samsung Electro-Mechanics
 manufacturers:
+- manufacturer: Samsung Electro-Mechanics
+  part_number: CL10A105KB8NNNC
 - manufacturer: Samsung Electro-Mechanics
   part_number: CL10A105KA8NNNC
 - manufacturer: Samsung Electro-Mechanics
@@ -191,6 +231,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0603_1_micro_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -202,6 +256,10 @@ oomlout_ai_roboclick_3:
         width: 0.8
       directory: parts\electronic_capacitor_0603_1_micro_farad
       distributors:
+      - key: lcsc
+        part_number: C15849
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C15849.html
       - key: lcsc
         part_number: C5673
         product_name: 1uF ±10% 25V Ceramic Capacitor X5R 0603
@@ -217,6 +275,41 @@ oomlout_ai_roboclick_3:
         product_name: 1uF ±10% 50V Ceramic Capacitor X7R 0603
         title: LCSC
         url: https://www.lcsc.com/product-detail/C5199872.html
+      - key: jlcpcb
+        part_number: C15849
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+      jlcpcb_selection:
+        compatibility_notes: Existing generic 0603 1 uF capacitor. Samsung C15849
+          is 50 V X5R +/-10%; previous Samsung C5673 was 25 V X5R +/-10%. Preserve
+          C5673 and other alternatives. Effective capacitance at DC bias needs project-specific
+          full review.
+        datasheet_pages:
+          class_characteristics:
+          - 5
+          dimensions:
+          - 6
+          document: Samsung MLCC data sheet, November 2015 (shared family copy)
+          part_number_system:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          capacitance: 1 uF
+          dielectric: X5R
+          rated_voltage: 50 V
+          tolerance: +/-10%
+        stock_observed: 6225070
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+          exemplar renders of the same 0603 resistor template (Device:R_Small, Capacitor_SMD:C_0603_1608Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: (see batch report).'
       kicad:
         hand_solder: ''
         machine_solder: Capacitor_SMD:C_0603_1608Metric
@@ -224,6 +317,8 @@ oomlout_ai_roboclick_3:
       lcsc_search: 0603 1uF
       manufacturer: Samsung Electro-Mechanics
       manufacturers:
+      - manufacturer: Samsung Electro-Mechanics
+        part_number: CL10A105KB8NNNC
       - manufacturer: Samsung Electro-Mechanics
         part_number: CL10A105KA8NNNC
       - manufacturer: Samsung Electro-Mechanics
@@ -338,10 +433,29 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0603_1_micro_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_capacitor_0402_100_nano_farad
       part_id: C1
-      part_number_lcsc: C5673
-      part_number_manufacturer: CL10A105KA8NNNC
+      part_number_jlcpcb: C15849
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+      part_number_lcsc: C15849
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C15849.html
+      part_number_manufacturer: CL10A105KB8NNNC
       part_numbers_lcsc:
+      - part_number: C15849
       - part_number: C5673
         product_name: 1uF ±10% 25V Ceramic Capacitor X5R 0603
       - part_number: C1592
@@ -349,6 +463,8 @@ oomlout_ai_roboclick_3:
       - part_number: C5199872
         product_name: 1uF ±10% 50V Ceramic Capacitor X7R 0603
       part_numbers_manufacturer:
+      - manufacturer: Samsung Electro-Mechanics
+        part_number: CL10A105KB8NNNC
       - manufacturer: Samsung Electro-Mechanics
         part_number: CL10A105KA8NNNC
       - manufacturer: Samsung Electro-Mechanics
@@ -421,11 +537,14 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
-          value: CL10A105KA8NNNC
+          value: CL10A105KB8NNNC
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C15849.html
+          value: C15849
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C5673.html
           value: C5673
@@ -435,6 +554,9 @@ oomlout_ai_roboclick_3:
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C5199872.html
           value: C5199872
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+          value: C15849
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -465,7 +587,7 @@ oomlout_ai_roboclick_3:
           value: '0603'
         - level: 4
           value: 1_micro_farad
-      product_url: https://www.lcsc.com/product-detail/C5673.html
+      product_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
       regenerate_pngs: false
       research_notes:
       - 'LCSC stock research 2026-09: highest-stock listing first (C5673, 4,609,150
@@ -2690,6 +2812,144 @@ oomlout_ai_roboclick_3:
         - C1
         - C9
         version: v0.1
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus/blob/master/Hardware/RedVThingPlus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus
+        name: Project sparkfun/SparkFun_Red-V_Thing_Plus Red VThing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+        quantity: 3
+        references:
+        - C4
+        - C9
+        - C16
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_EVK/blob/main/Hardware/SparkFun_RTK_EVK.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_EVK
+        name: Project sparkfun/SparkFun_RTK_EVK Spark Fun RTK EVK current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current
+        quantity: 2
+        references:
+        - C12
+        - C24
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/SparkFun%20RTK%20Facet%20-%20Display%20SD.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+        quantity: 3
+        references:
+        - C4
+        - C6
+        - C7
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/KiCad/SparkFun%20RTK%20Facet%20-%20Display%20SD.kicad_pcb
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+        quantity: 3
+        references:
+        - C4
+        - C6
+        - C7
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Main-LBand/SparkFun%20RTK%20Facet%20L-Band%20-%20Main.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet L Band Main
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current
+        quantity: 9
+        references:
+        - C2
+        - C4
+        - C6
+        - C17
+        - C18
+        - C25
+        - C27
+        - C30
+        - C31
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Main/SparkFun%20RTK%20Facet%20-%20Main.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Main current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current
+        quantity: 7
+        references:
+        - C2
+        - C4
+        - C6
+        - C17
+        - C18
+        - C25
+        - C27
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Reference_Station/blob/main/Hardware/Reference_Station.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Reference_Station
+        name: Project sparkfun/SparkFun_RTK_Reference_Station Reference Station current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current
+        quantity: 1
+        references:
+        - C24
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor/blob/main/Hardware/SparkFun%20GPS%20RTK%20Surveyor.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor
+        name: Project sparkfun/SparkFun_RTK_Surveyor Spark Fun GPS RTK Surveyor current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+        quantity: 5
+        references:
+        - C2
+        - C4
+        - C6
+        - C17
+        - C18
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138/blob/main/Hardware/Satellite_Transceiver_Breakout__Swarm_M138.brd
+        github_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138
+        name: Project sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138 Satellite
+          Transceiver Breakout Swarm M138 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+        project_id: oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+        quantity: 1
+        references:
+        - C8
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+        name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        quantity: 1
+        references:
+        - C7
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S/blob/main/Hardware/SparkFun%20u-blox%20GNSS%20MAX-M10S.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S
+        name: Project sparkfun/SparkFun_u-blox_MAX-M10S Spark Fun u blox GNSS MAX
+          M10 S current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+        quantity: 1
+        references:
+        - C3
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-F10N
         github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-F10N
@@ -2701,6 +2961,130 @@ oomlout_ai_roboclick_3:
         - C3
         - C8
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U/blob/master/Hardware/SparkFun%20NEO-M8U.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U
+        name: Project sparkfun/SparkFun_u-blox_NEO-M8U Spark Fun NEO M8 U current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+        quantity: 3
+        references:
+        - C1
+        - C2
+        - C4
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_Chip_Antenna/SparkFun%20GPS%20NEO_M9N_ANT.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N ANT
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+        quantity: 3
+        references:
+        - C3
+        - C4
+        - C6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_SMA/SparkFun%20GPS%20NEO_M9N_SMA.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N SMA
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+        quantity: 3
+        references:
+        - C3
+        - C4
+        - C6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_uFL/SparkFun%20GPS%20NEO_M9N_uFL.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N u FL
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+        quantity: 3
+        references:
+        - C3
+        - C4
+        - C6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+        board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+        github_url: https://github.com/sparkfun/tsunami
+        name: Project sparkfun/tsunami Tapestry current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+        project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+        quantity: 15
+        references:
+        - C13
+        - C15
+        - C17
+        - C19
+        - C20
+        - C21
+        - C22
+        - C23
+        - C24
+        - C25
+        - C26
+        - C27
+        - C28
+        - C37
+        - C38
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tsunami_current/board_explorer.html
+        board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/tsunami.brd
+        github_url: https://github.com/sparkfun/tsunami
+        name: Project sparkfun/tsunami tsunami current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tsunami_current
+        project_id: oomp_project_github_sparkfun_tsunami_tsunami_current
+        quantity: 15
+        references:
+        - C29
+        - C30
+        - C32
+        - C33
+        - C34
+        - C36
+        - C38
+        - C39
+        - C40
+        - C41
+        - C42
+        - C43
+        - C44
+        - C45
+        - C46
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+        github_url: https://github.com/sparkfun/VoiceBox_Shield
+        name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        quantity: 4
+        references:
+        - C5
+        - C6
+        - C10
+        - C11
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+        github_url: https://github.com/sparkfun/WAV_Trigger
+        name: Project sparkfun/WAV_Trigger wavtrigger current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        quantity: 3
+        references:
+        - C11
+        - C30
+        - C31
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -2708,7 +3092,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -2721,11 +3131,16 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_capacitor_0402_100_nano_farad
 oomp_key: oomp_electronic_capacitor_0603_1_micro_farad
 part_id: C1
-part_number_lcsc: C5673
-part_number_manufacturer: CL10A105KA8NNNC
+part_number_jlcpcb: C15849
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+part_number_lcsc: C15849
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C15849.html
+part_number_manufacturer: CL10A105KB8NNNC
 part_numbers_lcsc:
+- part_number: C15849
 - part_number: C5673
   product_name: 1uF ±10% 25V Ceramic Capacitor X5R 0603
 - part_number: C1592
@@ -2733,6 +3148,8 @@ part_numbers_lcsc:
 - part_number: C5199872
   product_name: 1uF ±10% 50V Ceramic Capacitor X7R 0603
 part_numbers_manufacturer:
+- manufacturer: Samsung Electro-Mechanics
+  part_number: CL10A105KB8NNNC
 - manufacturer: Samsung Electro-Mechanics
   part_number: CL10A105KA8NNNC
 - manufacturer: Samsung Electro-Mechanics
@@ -2805,11 +3222,14 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
-    value: CL10A105KA8NNNC
+    value: CL10A105KB8NNNC
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C15849.html
+    value: C15849
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C5673.html
     value: C5673
@@ -2819,6 +3239,9 @@ part_page:
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C5199872.html
     value: C5199872
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
+    value: C15849
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -2848,7 +3271,7 @@ part_page:
     value: '0603'
   - level: 4
     value: 1_micro_farad
-product_url: https://www.lcsc.com/product-detail/C5673.html
+product_url: https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849
 regenerate_pngs: false
 research_notes:
 - 'LCSC stock research 2026-09: highest-stock listing first (C5673, 4,609,150 in stock
@@ -3077,7 +3500,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_ads7128_8_channel_adc_and_gpio_expander_pcb_adafruit_ads7128_8_channel_adc_and_gpio_expander_current/board_explorer.html
@@ -5102,6 +5524,143 @@ used_in_projects:
   - C1
   - C9
   version: v0.1
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus/blob/master/Hardware/RedVThingPlus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus
+  name: Project sparkfun/SparkFun_Red-V_Thing_Plus Red VThing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+  quantity: 3
+  references:
+  - C4
+  - C9
+  - C16
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_EVK/blob/main/Hardware/SparkFun_RTK_EVK.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_EVK
+  name: Project sparkfun/SparkFun_RTK_EVK Spark Fun RTK EVK current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current
+  quantity: 2
+  references:
+  - C12
+  - C24
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/SparkFun%20RTK%20Facet%20-%20Display%20SD.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+  quantity: 3
+  references:
+  - C4
+  - C6
+  - C7
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/KiCad/SparkFun%20RTK%20Facet%20-%20Display%20SD.kicad_pcb
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+  quantity: 3
+  references:
+  - C4
+  - C6
+  - C7
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Main-LBand/SparkFun%20RTK%20Facet%20L-Band%20-%20Main.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet L Band Main current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current
+  quantity: 9
+  references:
+  - C2
+  - C4
+  - C6
+  - C17
+  - C18
+  - C25
+  - C27
+  - C30
+  - C31
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Main/SparkFun%20RTK%20Facet%20-%20Main.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Main current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current
+  quantity: 7
+  references:
+  - C2
+  - C4
+  - C6
+  - C17
+  - C18
+  - C25
+  - C27
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Reference_Station/blob/main/Hardware/Reference_Station.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Reference_Station
+  name: Project sparkfun/SparkFun_RTK_Reference_Station Reference Station current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current
+  quantity: 1
+  references:
+  - C24
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor/blob/main/Hardware/SparkFun%20GPS%20RTK%20Surveyor.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor
+  name: Project sparkfun/SparkFun_RTK_Surveyor Spark Fun GPS RTK Surveyor current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  quantity: 5
+  references:
+  - C2
+  - C4
+  - C6
+  - C17
+  - C18
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138/blob/main/Hardware/Satellite_Transceiver_Breakout__Swarm_M138.brd
+  github_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138
+  name: Project sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138 Satellite Transceiver
+    Breakout Swarm M138 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+  project_id: oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+  quantity: 1
+  references:
+  - C8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+  name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  quantity: 1
+  references:
+  - C7
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S/blob/main/Hardware/SparkFun%20u-blox%20GNSS%20MAX-M10S.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S
+  name: Project sparkfun/SparkFun_u-blox_MAX-M10S Spark Fun u blox GNSS MAX M10 S
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+  quantity: 1
+  references:
+  - C3
+  version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-F10N
   github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-F10N
@@ -5112,4 +5671,125 @@ used_in_projects:
   references:
   - C3
   - C8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U/blob/master/Hardware/SparkFun%20NEO-M8U.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U
+  name: Project sparkfun/SparkFun_u-blox_NEO-M8U Spark Fun NEO M8 U current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+  quantity: 3
+  references:
+  - C1
+  - C2
+  - C4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_Chip_Antenna/SparkFun%20GPS%20NEO_M9N_ANT.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N ANT current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+  quantity: 3
+  references:
+  - C3
+  - C4
+  - C6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_SMA/SparkFun%20GPS%20NEO_M9N_SMA.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N SMA current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+  quantity: 3
+  references:
+  - C3
+  - C4
+  - C6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_uFL/SparkFun%20GPS%20NEO_M9N_uFL.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N u FL current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+  quantity: 3
+  references:
+  - C3
+  - C4
+  - C6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+  board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+  github_url: https://github.com/sparkfun/tsunami
+  name: Project sparkfun/tsunami Tapestry current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+  project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+  quantity: 15
+  references:
+  - C13
+  - C15
+  - C17
+  - C19
+  - C20
+  - C21
+  - C22
+  - C23
+  - C24
+  - C25
+  - C26
+  - C27
+  - C28
+  - C37
+  - C38
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tsunami_current/board_explorer.html
+  board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/tsunami.brd
+  github_url: https://github.com/sparkfun/tsunami
+  name: Project sparkfun/tsunami tsunami current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tsunami_current
+  project_id: oomp_project_github_sparkfun_tsunami_tsunami_current
+  quantity: 15
+  references:
+  - C29
+  - C30
+  - C32
+  - C33
+  - C34
+  - C36
+  - C38
+  - C39
+  - C40
+  - C41
+  - C42
+  - C43
+  - C44
+  - C45
+  - C46
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+  github_url: https://github.com/sparkfun/VoiceBox_Shield
+  name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  quantity: 4
+  references:
+  - C5
+  - C6
+  - C10
+  - C11
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+  github_url: https://github.com/sparkfun/WAV_Trigger
+  name: Project sparkfun/WAV_Trigger wavtrigger current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  quantity: 3
+  references:
+  - C11
+  - C30
+  - C31
   version: current
