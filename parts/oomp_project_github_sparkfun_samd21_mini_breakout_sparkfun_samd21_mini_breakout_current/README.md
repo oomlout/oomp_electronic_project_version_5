@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/SAMD21_Mini_Breakout sparkfun samd21 mini breakout current is a KiCad project containing 72 extracted component records. The catalogue matcher linked 23 physical placements to OOMP parts.
+Project sparkfun/SAMD21_Mini_Breakout sparkfun samd21 mini breakout current is a KiCad project containing 72 extracted component records. The catalogue matcher linked 24 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/SAMD21_Mini_Breakout sparkfun samd21 mini breakout current is a
 | Mounting and locating holes | 2 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 73 |
-| Matched OOMP components | 23 |
-| Unmatched physical components | 12 |
+| Matched OOMP components | 24 |
+| Unmatched physical components | 11 |
 | Front-side placements | 35 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -82,7 +82,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | --- | ---: | --- | --- | --- | --- |
 | C1, C2, C3, C4 | 4 | Capacitor 100 nF 0402 | 0.1uF | `sparkfun-samd21-mini-breakout-import-fps:0402-CAP` | [`electronic_capacitor_0402_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) |
 | C5, C6 | 2 | Capacitor 15 pF 0402 | 15pF | `sparkfun-samd21-mini-breakout-import-fps:0402-CAP` | [`electronic_capacitor_0402_15_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_pico_farad) |
-| C7 | 1 | 1.0uF | 1.0uF | `sparkfun-samd21-mini-breakout-import-fps:0805-CAP` | unmatched |
+| C7 | 1 | Capacitor 1 uF 0805 | 1.0uF | `sparkfun-samd21-mini-breakout-import-fps:0805-CAP` | [`electronic_capacitor_0805_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_1_micro_farad) |
 | C8 | 1 | Capacitor 2.2 uF 0603 | 2.2uF | `sparkfun-samd21-mini-breakout-import-fps:0603-CAP` | [`electronic_capacitor_0603_2_2_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_2_2_micro_farad) |
 | D1 | 1 | LED Green 0603 | GREEN | `sparkfun-samd21-mini-breakout-import-fps:LED-0603` | [`electronic_led_0603_green`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_green) |
 | D2 | 1 | LED Red 0603 | RED | `sparkfun-samd21-mini-breakout-import-fps:LED-0603` | [`electronic_led_0603_red`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_red) |
@@ -97,7 +97,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | L1 | 1 | FB - 30Ohm | FB - 30Ohm | `sparkfun-samd21-mini-breakout-import-fps:0603` | unmatched |
 | Q1 | 1 | 2N7002PW | 2N7002PW | `sparkfun-samd21-mini-breakout-import-fps:SOT323` | unmatched |
 | Q2 | 1 | 2.5A/30V | 2.5A/30V | `sparkfun-samd21-mini-breakout-import-fps:SOT23-3` | unmatched |
-| R1 | 1 | electronic resistor 0603 10000 ohm | 10K | `sparkfun-samd21-mini-breakout-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R1 | 1 | Resistor 10000 Ohm 0603 | 10K | `sparkfun-samd21-mini-breakout-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R2, R3, R5, R6, R8 | 5 | Resistor 330 Ohm 0603 | 330 | `sparkfun-samd21-mini-breakout-import-fps:0603-RES` | [`electronic_resistor_0603_330_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_330_ohm) |
 | R4 | 1 | Resistor 100000 Ohm 0603 | 100k | `sparkfun-samd21-mini-breakout-import-fps:0603-RES` | [`electronic_resistor_0603_100000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_100000_ohm) |
 | R7 | 1 | Resistor 47000 Ohm 0603 | 47K | `sparkfun-samd21-mini-breakout-import-fps:0603-RES` | [`electronic_resistor_0603_47000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_47000_ohm) |
@@ -139,7 +139,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 12 physical component records are not yet matched to an OOMP part.
+- 11 physical component records are not yet matched to an OOMP part.
 - The extractor reports 1 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current/data/generated_data/lcsc_review.yaml)
@@ -149,7 +149,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 14
+- Matched OOMP source parts copied: 15
 
 ## Source files
 

@@ -109,7 +109,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | L1 | 1 | 3.9UH | 3.9UH | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:INDUCTOR_3.9UH` | unmatched |
 | LOGO4 | 1 | SPECIAL_INSTRUCTIONS-ORDERING | SPECIAL_INSTRUCTIONS-ORDERING | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:ORDERING_INSTRUCTIONS` | unmatched |
 | R2, R12, R14, R15 | 4 | Resistor 2200 Ohm 0603 | 2.2k | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:0603` | [`electronic_resistor_0603_2200_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm) |
-| R3 | 1 | electronic resistor 0603 10000 ohm | 10k | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R3 | 1 | Resistor 10000 Ohm 0603 | 10k | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R7, R8 | 2 | Resistor 5100 Ohm 0603 | 5.1k | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:0603` | [`electronic_resistor_0603_5100_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_5100_ohm) |
 | R11 | 1 | Resistor 4700 Ohm 0603 | 4.7k | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:0603` | [`electronic_resistor_0603_4700_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_4700_ohm) |
 | S1, S2 | 2 | SparkFun_Digi_XBee_Explorer_USB-C-import-fps:TACTILE_SWITCH_SMD_5.2MM |  | `SparkFun_Digi_XBee_Explorer_USB-C-import-fps:TACTILE_SWITCH_SMD_5.2MM` | unmatched |
