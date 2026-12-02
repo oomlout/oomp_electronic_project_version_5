@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from kicad_agents.work_queue import run_queue
+from kicad_agents.work_queue import print_checkpoint_status, run_queue
 from kicad_agents.workbook_stages import Stage
 from kicad_agents.match_research import update_research
 from kicad_agents.work_queue import load_json, save_json
@@ -69,3 +69,29 @@ def test_cross_board_research_drops_resolved_references(tmp_path):
     save_json(boards[0]/file, {'components':[]})
     update_research(report, boards[:1])
     assert [r['project'] for r in load_json(report)['groups'][0]['references']] == ['two']
+
+
+def test_render_progress_distinguishes_saved_reused_and_incomplete(tmp_path, capsys):
+    board = tmp_path/'example'
+    board.mkdir()
+    cache = tmp_path/'cache'
+    output = board/'studio.png'
+    stages = {'blender': Stage((), lambda *_: {}, lambda _: [output],
+                               lambda _: output.write_bytes(b'render'))}
+    run_queue([board], stages, cache, seed=1)
+    console = capsys.readouterr().out
+    assert '[1/1] example | blender | running' in console
+    assert 'completed in' in console and f'Saved {output}' in console
+    run_queue([board], stages, cache, seed=1)
+    assert 'already current, reused' in capsys.readouterr().out
+
+    # A failed retry can retain a previous completion time after its inputs are cleared.
+    path = cache/'example/jobs.json'
+    record = load_json(path)
+    record['images'] = {'completed_at': 1}
+    save_json(path, record)
+    before = path.read_bytes()
+    print_checkpoint_status(cache)
+    console = capsys.readouterr().out
+    assert 'blender      1 complete' in console and 'images       0 complete' in console
+    assert 'Latest studio render checkpoint:' in console and path.read_bytes() == before

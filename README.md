@@ -121,6 +121,12 @@ between jobs and resume from local checkpoints under `build/workbooks/`.
 # Give all ready matching and asset stages a 20-minute window to start jobs.
 .\action_generate.bat --work-minutes 20 --seed 42
 
+# Check saved progress from a second terminal while the queue runs.
+.\action_generate.bat --status
+
+# Refresh the AI review report, including after stopping a run.
+.\action_generate.bat --review-log
+
 # Build or refresh only the Blender pipeline for one board.
 .\action_generate.bat --filter hanqaqa_easyduino_esp32_current --stage blender
 
@@ -141,6 +147,20 @@ and reviewed overrides. `report/matching_research.json` groups outstanding
 identities across visited boards and links them to their references. The
 existing one-repository intake and ambiguity-review procedure is described in
 the [project import guide](kicad_agents/PROJECT_IMPORT_AGENT.md).
+
+Give a reviewing agent `report/quick_wins.json`. It ranks outstanding groups by
+affected references (including schematic-only records), boards and available identity evidence. Each reference
+includes its workbook, source file and reasons. Match records include the
+manufacturer part number when available and the catalogue candidates with their
+scores. The report also covers missing models, placement problems and suspected
+artwork exclusions. Explicitly blocked matches and stage failures have separate
+lists. Each completed match or assembly stage contributes its latest saved
+result. Running `--review-log` refreshes the report without starting a worker.
+
+During a build, `report/review_events.jsonl` records completed and failed jobs.
+Match and assembly events contain the board's complete review list for that
+stage, including an empty list when every issue clears. Retries add history.
+The ranked report counts each current issue once.
 
 ### Blender studio renders
 
