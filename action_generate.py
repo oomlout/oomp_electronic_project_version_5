@@ -3,8 +3,22 @@ import argparse
 import json
 from pathlib import Path
 import os
+import sys
 import yaml
 from project_config import ROOT, PROJECT_PARTS, COMPONENT_PARTS, PROJECT_URL
+
+def attach_batch_console():
+    # KiCad's Windows venv can launch pythonw, which drops console streams.
+    # Redirected streams already work and must continue to go to their caller.
+    if os.name != 'nt' or (sys.stdout is not None and sys.stderr is not None):
+        return
+    import ctypes
+    kernel = ctypes.windll.kernel32
+    if not kernel.GetConsoleCP() and not kernel.AttachConsole(-1):
+        return
+    for name in ('stdout', 'stderr'):
+        if getattr(sys, name) is None:
+            setattr(sys, name, open('CONOUT$', 'w', encoding='utf-8', buffering=1))
 
 def project_identifier(option):
     return '_'.join(str(option.get(f'taxonomy_{i}', '')).strip().replace(' ', '_').replace('.', '_')
@@ -111,8 +125,11 @@ def generate_assets(details, *, ibom=False, images=False, production=False):
             raise RuntimeError('Production generation did not complete')
 
 def main():
+    attach_batch_console()
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--filter',default='')
+    p.add_argument('--status', action='store_true', help='Show saved stage counts and recent completions, including during an active run')
+    p.add_argument('--review-log', action='store_true', help='Export outstanding matches and model gaps ranked across completed workbooks')
     p.add_argument('--populate-only',action='store_true')
     p.add_argument('--refresh-sources',action='store_true')
     p.add_argument('--production',action='store_true')
@@ -120,7 +137,7 @@ def main():
     p.add_argument('--ibom',action='store_true')
     p.add_argument('--regenerate-pngs',action='store_true')
     from kicad_agents.workbook_stages import DEPS, WorkbookStages
-    from kicad_agents.work_queue import queue_lock, run_queue, save_json, load_json, FileHashes
+    from kicad_agents.work_queue import activity, progress, print_checkpoint_status, queue_lock, run_queue, save_json, load_json, FileHashes
     from project_config import CONFIG
     import math
     import secrets
@@ -133,6 +150,16 @@ def main():
     p.add_argument('--work-minutes', type=float, help='Time available to start jobs; the current job finishes')
     p.add_argument('--force', action='store_true', help='Rebuild the selected stages and prerequisites')
     args = p.parse_args()
+    cache = ROOT/'build/workbooks'
+    from kicad_agents.review_log import export_review, log_job
+    from functools import partial
+    if args.review_log:
+        with activity('Ranking review items from saved checkpoints'):
+            export_review(ROOT/'report', cache, PROJECT_PARTS)
+        return
+    if args.status:
+        print_checkpoint_status(cache, args.filter)
+        return
     if args.work_minutes is not None and (not math.isfinite(args.work_minutes) or args.work_minutes <= 0):
         p.error('--work-minutes must be positive and finite')
     previous_run = load_json(args.replay.resolve()) if args.replay else None
@@ -142,29 +169,32 @@ def main():
         args.filter = previous_run.get('filter', '')
     model_parts = (args.model_parts or ROOT/CONFIG['component_sync_source']/'parts').resolve()
     os.chdir(ROOT)
-    cache = ROOT/'build/workbooks'
     with queue_lock(cache):
         navigation_changes = set()
-        selected = populate(args.filter, navigation_changes)
+        with activity(f'Preparing project records | selection: {args.filter or "all workbooks"}'):
+            selected = populate(args.filter, navigation_changes)
         if not selected:
             raise SystemExit('No matching project definitions')
         from action_generate_navigation import generate
         from action_generate_usage import generate_usage
-        index_state = load_json(cache/'publication.json', {})
-        files = FileHashes()
-        metadata = {board.name: files.get(board/'working.yaml') for board in selected}
-        changed = [board for board in selected if index_state.get(board.name, {}).get('metadata') != metadata[board.name]]
-        for board in changed:
-            record = yaml.safe_load((board/'working.yaml').read_text(encoding='utf-8'))
-            fields = navigation_fields(record)
-            leaf = ROOT/'navigation'/Path(*[str(v) for v in fields[1:] if v][:-1])/'README.md'
-            previous = index_state.get(board.name, {}).get('navigation', fields)
-            if fields != previous or not leaf.is_file():
-                navigation_changes.add(board.name)
+        with activity(f'Checking metadata and navigation for {len(selected)} workbooks'):
+            index_state = load_json(cache/'publication.json', {})
+            files = FileHashes()
+            metadata = {board.name: files.get(board/'working.yaml') for board in selected}
+            changed = [board for board in selected if index_state.get(board.name, {}).get('metadata') != metadata[board.name]]
+            for board in changed:
+                record = yaml.safe_load((board/'working.yaml').read_text(encoding='utf-8'))
+                fields = navigation_fields(record)
+                leaf = ROOT/'navigation'/Path(*[str(v) for v in fields[1:] if v][:-1])/'README.md'
+                previous = index_state.get(board.name, {}).get('navigation', fields)
+                if fields != previous or not leaf.is_file():
+                    navigation_changes.add(board.name)
         if navigation_changes or not (ROOT/'navigation/README.md').exists():
-            generate()
+            with activity('Updating navigation pages'):
+                generate()
         if args.populate_only:
-            generate_usage(selected)
+            with activity('Updating the component usage index'):
+                generate_usage(selected)
             return
         if not (COMPONENT_PARTS.parent/'manifest.json').is_file():
             raise SystemExit('Missing component snapshot')
@@ -179,16 +209,18 @@ def main():
         if args.refresh_sources:
             from kicad_agents.project_git_action import refresh_project_files
             for board in selected:
-                details = yaml.safe_load((board/'working.yaml').read_text(encoding='utf-8'))
-                refresh_project_files({**details, 'directory': str(board)})
+                with activity(f'Refreshing upstream sources for {board.name}'):
+                    details = yaml.safe_load((board/'working.yaml').read_text(encoding='utf-8'))
+                    refresh_project_files({**details, 'directory': str(board)})
         stages = WorkbookStages(cache, model_parts, args.regenerate_pngs).make(requested)
         seed = previous_run['seed'] if previous_run else args.seed
         if seed is None:
             seed = secrets.randbits(63)
-        print(f'Queue seed {seed}', flush=True)
+        progress(f'Loading queue checkpoints | seed {seed}')
         force = stages if args.force else (['docs', 'images'] if args.regenerate_pngs else [])
         report = run_queue(selected, stages, cache, seed=seed, minutes=args.work_minutes, force=force,
-                           replay=previous_run['jobs'] if previous_run else None)
+                           replay=previous_run['jobs'] if previous_run else None,
+                           on_result=partial(log_job, ROOT/'report'))
         report.update(requested=requested, filter=args.filter)
         save_json(ROOT/'report/build_result.json', report)
         # Keep the publication checkpoint separate so an interrupted publication is retried.
@@ -208,14 +240,22 @@ def main():
                 updates.append(board)
                 index_state[board.name] = entry
         if updates or not (ROOT/'usage/index.json').exists():
-            generate_usage(updates)
+            with activity('Updating the component usage index'):
+                generate_usage(updates)
         research_path = ROOT/'report/matching_research.json'
         if updates or not research_path.exists():
             from kicad_agents.match_research import update_research
-            update_research(research_path, updates or selected)
+            with activity('Updating the matching research report'):
+                update_research(research_path, updates or selected)
         save_json(cache/'publication.json', index_state)
+        if 'match' in stages or 'assembly' in stages or report['failures']:
+            with activity('Ranking outstanding matches and model gaps'):
+                export_review(ROOT/'report', cache, PROJECT_PARTS)
         ran = sum(job['status'] == 'ran' for job in report['jobs'])
-        print(f"{ran} jobs ran, {report['pending']} pending, {len(report['failures'])} failures", flush=True)
+        reused = sum(job['status'] == 'current' for job in report['jobs'])
+        progress(f"{ran} completed, {reused} reused, {len(report['failures'])} failed, "
+                 f"{report['pending']} pending (including {len(report['blocked'])} blocked). "
+                 f"Report: {ROOT/'report/build_result.json'}")
         if report['failures']:
             raise SystemExit(1)
 

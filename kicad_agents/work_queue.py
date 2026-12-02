@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import random
+import threading
 import time
 
 
@@ -20,8 +21,60 @@ def load_json(path, default=None):
     return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else default
 
 
+def progress(message):
+    print(f"[{time.strftime('%H:%M:%S')}] {message}", flush=True)
+
+
 @contextlib.contextmanager
-def queue_lock(cache):
+def activity(message):
+    """Keep slow preparation steps and external renderers visible in the console."""
+    started = time.monotonic()
+    finished = threading.Event()
+
+    def heartbeat():
+        while not finished.wait(30):
+            progress(f'{message} | still running ({time.monotonic() - started:.0f}s)')
+
+    progress(message)
+    worker = threading.Thread(target=heartbeat, daemon=True)
+    worker.start()
+    try:
+        yield
+    finally:
+        finished.set()
+        worker.join()
+
+
+def print_checkpoint_status(cache, filter_text=''):
+    counts = {}
+    last = []
+    workbooks = 0
+    for path in cache.glob('*/jobs.json'):
+        board = path.parent.name
+        if filter_text not in board:
+            continue
+        workbooks += 1
+        for stage, record in load_json(path).items():
+            counts.setdefault(stage, 0)
+            if 'inputs' in record and 'completed_at' in record:
+                counts[stage] += 1
+                last.append((record['completed_at'], board, stage))
+    progress(f'Saved checkpoints across {workbooks} workbooks (all runs)')
+    for stage, count in sorted(counts.items()):
+        print(f'  {stage:<12} {count} complete')
+    recent = sorted(last, reverse=True)
+    for timestamp, board, stage in recent[:3]:
+        when = time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(timestamp))
+        print(f'  {when} | {board} | {stage}')
+    for timestamp, board, stage in recent:
+        if stage == 'blender':
+            when = time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(timestamp))
+            print(f'Latest studio render checkpoint: {when} | parts/{board}/images/pcb_studio.png')
+            break
+
+
+@contextlib.contextmanager
+def queue_lock(cache, *, wait=False):
     """The OS releases the lock even if a worker is killed."""
     cache.mkdir(parents=True, exist_ok=True)
     with (cache / 'worker.lock').open('a+b') as lock:
@@ -29,10 +82,10 @@ def queue_lock(cache):
         try:
             if os.name == 'nt':
                 import msvcrt
-                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK if wait else msvcrt.LK_NBLCK, 1)
             else:
                 import fcntl
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                fcntl.flock(lock, fcntl.LOCK_EX if wait else fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError as error:
             raise RuntimeError('Another workbook queue is active in this checkout') from error
         yield
@@ -54,13 +107,16 @@ class FileHashes:
         return self.known[key]
 
 
-def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=None, clock=time.monotonic):
+def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=None, clock=time.monotonic,
+              on_result=None):
     """Stage objects supply dependencies, input fingerprints, output files and execution."""
     started = clock()
     rng = random.Random(seed)
     cache.mkdir(parents=True, exist_ok=True)
     state = {board.name: load_json(cache / board.name / 'jobs.json', {}) for board in boards}
     pending = {(board.name, name) for board in boards for name in stages}
+    total = len(pending)
+    progress(f'{len(boards)} workbooks | {total} jobs | stages: {", ".join(stages)}')
     paths = {board.name: board for board in boards}
     complete = set()
     failed = set()
@@ -114,6 +170,9 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
         directory = paths[board]
         record = state[board][name]
         event = {'project': board, 'stage': name}
+        label = f'[{len(report["jobs"]) + 1}/{total}] {board} | {name}'
+        job_started = time.monotonic()
+        progress(f'{label} | checking checkpoint')
         try:
             inputs = stage.inputs(directory, files)
             old = record.get('inputs', {})
@@ -125,30 +184,45 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
             if reasons or missing or name in force or 'inputs' not in record:
                 event['reason'] = (['first run or retry'] if not old else
                                    [Path(label).name for label in reasons] or missing or ['requested rebuild'])
-                print(f"{board} | {name} | {', '.join(event['reason'])}", flush=True)
                 record.pop('inputs', None)
                 save_json(cache / board / "jobs.json", state[board])
-                stage.execute(directory)
-                missing = [str(p) for p in stage.outputs(directory) if not p.is_file()]
+                reasons = event['reason']
+                detail = ', '.join(reasons[:3])
+                if len(reasons) > 3:
+                    detail += f' (+{len(reasons) - 3} more)'
+                with activity(f'{label} | running ({detail})'):
+                    stage.execute(directory)
+                outputs = stage.outputs(directory)
+                missing = [str(p) for p in outputs if not p.is_file()]
                 if missing:
                     raise RuntimeError('Missing stage output: ' + ', '.join(missing[:3]))
                 record.update(inputs=inputs, waiting_since=now, completed_at=time.time())
+                record.pop('error', None)
+                record.pop('failed_at', None)
                 save_json(cache / board / "jobs.json", state[board])
                 event['status'] = 'ran'
+                progress(f'{label} | completed in {time.monotonic() - job_started:.1f}s')
+                if name in ('images', 'blender'):
+                    for output in outputs:
+                        progress(f'Saved {output}')
             else:
                 event['status'] = 'current'
+                progress(f'{label} | already current, reused')
             complete.add((board, name))
             for successor in stages:
                 if name in stages[successor].dependencies:
                     enqueue((board, successor))
         except Exception as error:
             record.pop('inputs', None)
+            record.update(error=str(error), failed_at=time.time())
             save_json(cache / board / "jobs.json", state[board])
             event.update(status='failed', error=str(error))
             report['failures'].append(event.copy())
             failed.add((board, name))
-            print(f'{board} | {name} failed | {error}', flush=True)
+            progress(f'{label} | failed after {time.monotonic() - job_started:.1f}s | {error}')
         report['jobs'].append(event)
+        if on_result is not None:
+            on_result(directory, event, record)
     report['pending'] = len(pending)
     blocked = set(failed)
     for _ in stages:
