@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -12,8 +12,8 @@ summary:
   component_count: 82
   schematic_symbol_count: 84
   pcb_footprint_count: 37
-  matched_component_count: 27
-  unmatched_physical_component_count: 9
+  matched_component_count: 29
+  unmatched_physical_component_count: 7
   non_physical_symbol_count: 46
   mounting_hole_count: 0
   dedicated_mounting_hole_count: 0
@@ -28334,10 +28334,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0402_10_pico_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0402_10_pico_farad
     inferred:
       kind: capacitor
@@ -28345,40 +28345,10 @@ components:
       value: 10p
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0402_120_pico_farad
-      score: 0.2994
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_15_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_18_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_micro_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_8_pico_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C10
 - reference: C11
@@ -30298,10 +30268,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0402_10_pico_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0402_10_pico_farad
     inferred:
       kind: capacitor
@@ -30309,40 +30279,10 @@ components:
       value: 10p
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0402_120_pico_farad
-      score: 0.2994
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_15_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_18_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_micro_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_8_pico_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C12
 - reference: C13
@@ -59458,20 +59398,20 @@ components:
       score: 0.1395
       reasons:
       - same component family
+    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr
+      score: 0.1207
+      reasons:
+      - same component family
+    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_25_mhz_12_pf_50_ohm_esr
+      score: 0.1207
+      reasons:
+      - same component family
     - oomp_id: electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf
       score: 0.1205
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf
-      score: 0.0941
-      reasons:
-      - same component family
-    - oomp_id: electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf
-      score: 0.086
-      reasons:
-      - same component family
-    - oomp_id: electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf
-      score: 0.0639
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_3_6864_mhz_20_pf_160_ohm_esr
+      score: 0.0978
       reasons:
       - same component family
   category: crystal

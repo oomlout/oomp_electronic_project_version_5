@@ -219,6 +219,20 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -390,6 +404,20 @@ oomlout_ai_roboclick_4:
         description: Build component diagrams and proportional 300-pixel README previews
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
+        retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
         retries_until_complete: 0
       package_drawing:
         body:
@@ -1265,6 +1293,66 @@ oomlout_ai_roboclick_4:
         - Q1
         - Q2
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/board_explorer.html
+        board_url: https://github.com/adafruit/RP2040-Based-Tester-Brains-PCB/blob/main/Adafruit%20RP2040%20Tester%20Brains%20rev%20A.brd
+        github_url: https://github.com/adafruit/RP2040-Based-Tester-Brains-PCB
+        name: Project adafruit/RP2040-Based-Tester-Brains-PCB Adafruit RP2040 Tester
+          Brains current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current
+        project_id: oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current
+        quantity: 3
+        references:
+        - Q3
+        - Q4
+        - Q5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/board_explorer.html
+        board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_5V_REV-A.brd
+        github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+        name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 5V Rev A current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+        project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+        quantity: 2
+        references:
+        - Q1
+        - Q2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Electric_Imp_Shield/blob/master/Hardware/electric-imp-shield.brd
+        github_url: https://github.com/sparkfun/Electric_Imp_Shield
+        name: Project sparkfun/Electric_Imp_Shield electric imp shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current
+        project_id: oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current
+        quantity: 2
+        references:
+        - Q2
+        - Q3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Logic_Level_Bidirectional/blob/master/Hardware/Logic_Level_Bidirectional.brd
+        github_url: https://github.com/sparkfun/Logic_Level_Bidirectional
+        name: Project sparkfun/Logic_Level_Bidirectional Logic Level Bidirectional
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current
+        project_id: oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current
+        quantity: 4
+        references:
+        - Q1
+        - Q2
+        - Q3
+        - Q4
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/board_explorer.html
+        board_url: https://github.com/sparkfun/OBD-II_UART/blob/master/Hardware/OBD-II-UART.brd
+        github_url: https://github.com/sparkfun/OBD-II_UART
+        name: Project sparkfun/OBD-II_UART OBD II UART current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current
+        project_id: oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current
+        quantity: 2
+        references:
+        - Q9
+        - Q10
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S
         github_url: https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S
@@ -1293,7 +1381,33 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -1801,7 +1915,6 @@ taxonomy_8_upper_length_3: '220'
 taxonomy_8_upper_length_4: '220_'
 taxonomy_8_upper_length_5: 220_M
 taxonomy_9: ''
-threaded_workers: 6
 transistor_dimensions_mm:
   body_height_maximum: 1.11
   body_height_minimum: 0.89
@@ -2315,6 +2428,65 @@ used_in_projects:
   references:
   - Q1
   - Q2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/board_explorer.html
+  board_url: https://github.com/adafruit/RP2040-Based-Tester-Brains-PCB/blob/main/Adafruit%20RP2040%20Tester%20Brains%20rev%20A.brd
+  github_url: https://github.com/adafruit/RP2040-Based-Tester-Brains-PCB
+  name: Project adafruit/RP2040-Based-Tester-Brains-PCB Adafruit RP2040 Tester Brains
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current
+  project_id: oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current
+  quantity: 3
+  references:
+  - Q3
+  - Q4
+  - Q5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/board_explorer.html
+  board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_5V_REV-A.brd
+  github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+  name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 5V Rev A current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+  project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+  quantity: 2
+  references:
+  - Q1
+  - Q2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Electric_Imp_Shield/blob/master/Hardware/electric-imp-shield.brd
+  github_url: https://github.com/sparkfun/Electric_Imp_Shield
+  name: Project sparkfun/Electric_Imp_Shield electric imp shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current
+  project_id: oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current
+  quantity: 2
+  references:
+  - Q2
+  - Q3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Logic_Level_Bidirectional/blob/master/Hardware/Logic_Level_Bidirectional.brd
+  github_url: https://github.com/sparkfun/Logic_Level_Bidirectional
+  name: Project sparkfun/Logic_Level_Bidirectional Logic Level Bidirectional current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current
+  project_id: oomp_project_github_sparkfun_logic_level_bidirectional_logic_level_bidirectional_current
+  quantity: 4
+  references:
+  - Q1
+  - Q2
+  - Q3
+  - Q4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/board_explorer.html
+  board_url: https://github.com/sparkfun/OBD-II_UART/blob/master/Hardware/OBD-II-UART.brd
+  github_url: https://github.com/sparkfun/OBD-II_UART
+  name: Project sparkfun/OBD-II_UART OBD II UART current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current
+  project_id: oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current
+  quantity: 2
+  references:
+  - Q9
+  - Q10
   version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S

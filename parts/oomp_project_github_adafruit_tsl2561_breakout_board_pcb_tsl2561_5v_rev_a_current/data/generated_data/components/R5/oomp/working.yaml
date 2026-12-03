@@ -37,13 +37,50 @@ directory: parts/electronic_resistor_0805_10000_ohm
 distributors:
 - key: lcsc
   part_number: C17414
-  product_name: 10kΩ ±1% 125mW 0805 Thick Film Resistor
   title: LCSC
   url: https://www.lcsc.com/product-detail/C17414.html
+- key: jlcpcb
+  part_number: C17414
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
 id: electronic_resistor_0805_10000_ohm
 id_no_class: electronic_resistor_0805_10000_ohm
 id_no_size: electronic_resistor_0805_10000_ohm
 id_no_type: electronic_resistor_0805_10000_ohm
+jlcpcb_selection:
+  compatibility_notes: Existing generic 0805 10kΩ resistor already prefers exact UNI-ROYAL
+    MPN 0805W8F1002T5E and C17414. The live JLC listing verifies this Basic purchasing
+    identity. Datasheet derating and pad geometry remain for the full pass.
+  datasheet_pages:
+    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
+      family copy)
+    marking:
+    - 3
+    part_number_system:
+    - 2
+    resistance_range_dimensions:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    Operating Temperature: -55℃~+155℃
+    Power(Watts): 125mW
+    Resistance: 10kΩ
+    Temperature Coefficient: ±100ppm/℃
+    Tolerance: ±1%
+    Type: Thick Film Resistor
+    Voltage-Supply(Max): 150V
+  stock_observed: 51433185
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+    exemplar renders of the same 0805 resistor template (Device:R_Small, Resistor_SMD:R_0805_2012Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: (see batch report).'
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0805_2012Metric
@@ -52,9 +89,9 @@ lcsc_search: 0805 10kΩ
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_10000_ohm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_10000_ohm
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0805_10000_ohm
-manufacturer: UNI-ROYAL
+manufacturer: UNI-ROYAL(Uniroyal Elec)
 manufacturers:
-- manufacturer: UNI-ROYAL
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
   part_number: 0805W8F1002T5E
 md5: 231e3bb5f9ad13dc1bdde838e2850d71
 md5_10: 231e3bb5f9
@@ -177,6 +214,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0805_10000_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -190,17 +241,55 @@ oomlout_ai_roboclick_3:
       distributors:
       - key: lcsc
         part_number: C17414
-        product_name: 10kΩ ±1% 125mW 0805 Thick Film Resistor
         title: LCSC
         url: https://www.lcsc.com/product-detail/C17414.html
+      - key: jlcpcb
+        part_number: C17414
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
+      jlcpcb_selection:
+        compatibility_notes: Existing generic 0805 10kΩ resistor already prefers exact
+          UNI-ROYAL MPN 0805W8F1002T5E and C17414. The live JLC listing verifies this
+          Basic purchasing identity. Datasheet derating and pad geometry remain for
+          the full pass.
+        datasheet_pages:
+          document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3
+            (shared family copy)
+          marking:
+          - 3
+          part_number_system:
+          - 2
+          resistance_range_dimensions:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          Operating Temperature: -55℃~+155℃
+          Power(Watts): 125mW
+          Resistance: 10kΩ
+          Temperature Coefficient: ±100ppm/℃
+          Tolerance: ±1%
+          Type: Thick Film Resistor
+          Voltage-Supply(Max): 150V
+        stock_observed: 51433185
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+          exemplar renders of the same 0805 resistor template (Device:R_Small, Resistor_SMD:R_0805_2012Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: (see batch report).'
       kicad:
         hand_solder: ''
         machine_solder: Resistor_SMD:R_0805_2012Metric
         symbol: Device:R_Small
       lcsc_search: 0805 10kΩ
-      manufacturer: UNI-ROYAL
+      manufacturer: UNI-ROYAL(Uniroyal Elec)
       manufacturers:
-      - manufacturer: UNI-ROYAL
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
         part_number: 0805W8F1002T5E
       name: electronic_resistor_0805_10000_ohm
       name_proper: Resistor 10000 Ohm 0805
@@ -310,14 +399,31 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0805_10000_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
       part_id: R1
+      part_number_jlcpcb: C17414
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
       part_number_lcsc: C17414
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C17414.html
       part_number_manufacturer: 0805W8F1002T5E
       part_numbers_lcsc:
       - part_number: C17414
-        product_name: 10kΩ ±1% 125mW 0805 Thick Film Resistor
       part_numbers_manufacturer:
-      - manufacturer: UNI-ROYAL
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
         part_number: 0805W8F1002T5E
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -385,13 +491,16 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
           value: 0805W8F1002T5E
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C17414.html
+          value: C17414
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
           value: C17414
         main_image:
           png: data/working_svg_square_pins.png
@@ -423,11 +532,8 @@ oomlout_ai_roboclick_3:
           value: 0805
         - level: 4
           value: 10000_ohm
-      product_url: https://www.lcsc.com/product-detail/C17414.html
+      product_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
       regenerate_pngs: false
-      research_notes:
-      - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query
-        "0805 10KΩ" (47,609,400 in stock at capture).'
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -1729,6 +1835,30 @@ oomlout_ai_roboclick_3:
         - R5
         - R8
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/board_explorer.html
+        board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_5V_REV-A.brd
+        github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+        name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 5V Rev A current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+        project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+        quantity: 4
+        references:
+        - R2
+        - R3
+        - R4
+        - R5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current/board_explorer.html
+        board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_v0.1.brd
+        github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+        name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 v0.1 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current
+        project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current
+        quantity: 2
+        references:
+        - R1
+        - R2
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -1736,7 +1866,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -1749,15 +1905,18 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
 oomp_key: oomp_electronic_resistor_0805_10000_ohm
 part_id: R1
+part_number_jlcpcb: C17414
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
 part_number_lcsc: C17414
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C17414.html
 part_number_manufacturer: 0805W8F1002T5E
 part_numbers_lcsc:
 - part_number: C17414
-  product_name: 10kΩ ±1% 125mW 0805 Thick Film Resistor
 part_numbers_manufacturer:
-- manufacturer: UNI-ROYAL
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
   part_number: 0805W8F1002T5E
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -1825,13 +1984,16 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
     value: 0805W8F1002T5E
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C17414.html
+    value: C17414
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
     value: C17414
   main_image:
     png: data/working_svg_square_pins.png
@@ -1862,11 +2024,8 @@ part_page:
     value: 0805
   - level: 4
     value: 10000_ohm
-product_url: https://www.lcsc.com/product-detail/C17414.html
+product_url: https://jlcpcb.com/partdetail/18102-0805W8F1002T5E/C17414
 regenerate_pngs: false
-research_notes:
-- 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0805
-  10KΩ" (47,609,400 in stock at capture).'
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -2091,7 +2250,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_2_8_tft_breakout_current/board_explorer.html
@@ -3203,4 +3361,28 @@ used_in_projects:
   - R2
   - R5
   - R8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/board_explorer.html
+  board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_5V_REV-A.brd
+  github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+  name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 5V Rev A current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+  project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current
+  quantity: 4
+  references:
+  - R2
+  - R3
+  - R4
+  - R5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current/board_explorer.html
+  board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_v0.1.brd
+  github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+  name: Project adafruit/TSL2561-breakout-board-PCB TSL2561 v0.1 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current
+  project_id: oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_v0_1_current
+  quantity: 2
+  references:
+  - R1
+  - R2
   version: current
