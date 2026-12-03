@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/ATmega128RFA1_Dev ATmega128 RFA1 Dev Board current is a KiCad project containing 92 extracted component records. The catalogue matcher linked 23 physical placements to OOMP parts.
+Project sparkfun/ATmega128RFA1_Dev ATmega128 RFA1 Dev Board current is a KiCad project containing 92 extracted component records. The catalogue matcher linked 27 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/ATmega128RFA1_Dev ATmega128 RFA1 Dev Board current is a KiCad p
 | Mounting and locating holes | 6 |
 | Matched OOMP mounting-hole items | 4 |
 | Schematic symbols | 93 |
-| Matched OOMP components | 23 |
-| Unmatched physical components | 22 |
+| Matched OOMP components | 27 |
+| Unmatched physical components | 18 |
 | Front-side placements | 45 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -92,7 +92,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | A1 | 1 | ANTENNA2SMD5 | ANTENNA2SMD5 | `ATmega128RFA1-DevBoard-import-fps:ANTENNA-CHIP5` | unmatched |
 | B1 | 1 | 748421245 | 748421245 | `ATmega128RFA1-DevBoard-import-fps:BALUN` | unmatched |
 | C1, C2, C3, C4, C12 | 5 | Capacitor 1 uF 0402 | 1uF | `ATmega128RFA1-DevBoard-import-fps:0402-CAP` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
-| C5, C6, C7, C8 | 4 | 12pF | 12pF | `ATmega128RFA1-DevBoard-import-fps:0402-CAP` | unmatched |
+| C5, C6, C7, C8 | 4 | Capacitor 12 pF 0402 | 12pF | `ATmega128RFA1-DevBoard-import-fps:0402-CAP` | [`electronic_capacitor_0402_12_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_12_pico_farad) |
 | C9 | 1 | 0.75pF | 0.75pF | `ATmega128RFA1-DevBoard-import-fps:0402-CAP` | unmatched |
 | C10, C14 | 2 | Capacitor 10 uF 1206 | 10uF | `ATmega128RFA1-DevBoard-import-fps:EIA3216` | [`electronic_capacitor_1206_10_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1206_10_micro_farad) |
 | C11 | 1 | Capacitor 22 pF 0402 | 22pF | `ATmega128RFA1-DevBoard-import-fps:0402-CAP` | [`electronic_capacitor_0402_22_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_22_pico_farad) |
@@ -153,7 +153,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 22 physical component records are not yet matched to an OOMP part.
+- 18 physical component records are not yet matched to an OOMP part.
 - The extractor reports 3 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/data/generated_data/lcsc_review.yaml)
@@ -163,7 +163,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 13
+- Matched OOMP source parts copied: 14
 
 ## Source files
 

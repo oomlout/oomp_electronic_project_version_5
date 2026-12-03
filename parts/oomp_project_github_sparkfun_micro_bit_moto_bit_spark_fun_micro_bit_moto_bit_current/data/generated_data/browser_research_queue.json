@@ -12,7 +12,7 @@
     "Record uncertain results as unresolved instead of guessing.",
     "Download PDFs with the browser, then import them with the import-datasheet command documented in AGENT_GUIDE.md."
   ],
-  "task_count": 12,
+  "task_count": 11,
   "tasks": [
     {
       "task_id": "component_research_1",
@@ -36,9 +36,9 @@
       "candidate_oomp_ids": [
         "electronic_connector_sma_edge_mount",
         "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
-        "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
-        "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
-        "electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma"
+        "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+        "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
+        "electronic_connector_ph_2_mm_pitch_through_hole_2_pin"
       ],
       "required_result": {
         "manufacturer": "",
@@ -82,24 +82,24 @@
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
-        "R1",
-        "R3"
+        "C10",
+        "C3"
       ],
-      "value": "1",
-      "footprint": "SparkFun_Micro_Bit_Moto_Bit-import-fps:0603",
-      "query": "1 SparkFun_Micro_Bit_Moto_Bit-import-fps:0603",
+      "value": "10uF",
+      "footprint": "SparkFun_Micro_Bit_Moto_Bit-import-fps:1210",
+      "query": "10uF SparkFun_Micro_Bit_Moto_Bit-import-fps:1210",
       "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=1+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A0603",
-        "datasheet_search": "https://www.google.com/search?q=1+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A0603+datasheet+pdf"
+        "lcsc_search": "https://www.lcsc.com/search?q=10uF+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A1210",
+        "datasheet_search": "https://www.google.com/search?q=10uF+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A1210+datasheet+pdf"
       },
       "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_resistor_0603_1_ohm",
+      "proposed_oomp_id": "electronic_capacitor_1210_10_micro_farad",
       "candidate_oomp_ids": [
-        "electronic_resistor_0603_5_6_ohm",
-        "electronic_resistor_0603_10_ohm",
-        "electronic_resistor_0603_12_ohm",
-        "electronic_resistor_0603_15_ohm",
-        "electronic_resistor_0603_18_ohm"
+        "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
+        "electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej",
+        "electronic_capacitor_6_3_mm_diameter_11_mm_tall_electrolytic_10_micro_farad_100_volt",
+        "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
+        "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_25_volt_avx_tajb106k025rnej"
       ],
       "required_result": {
         "manufacturer": "",
@@ -116,24 +116,23 @@
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
-        "C10",
-        "C3"
+        "L1"
       ],
-      "value": "10uF",
-      "footprint": "SparkFun_Micro_Bit_Moto_Bit-import-fps:1210",
-      "query": "10uF SparkFun_Micro_Bit_Moto_Bit-import-fps:1210",
+      "value": "2.2µH",
+      "footprint": "SparkFun_Micro_Bit_Moto_Bit-import-fps:INDUCTOR_2.2UH",
+      "query": "2.2µH SparkFun_Micro_Bit_Moto_Bit-import-fps:INDUCTOR_2.2UH",
       "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=10uF+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A1210",
-        "datasheet_search": "https://www.google.com/search?q=10uF+SparkFun_Micro_Bit_Moto_Bit-import-fps%3A1210+datasheet+pdf"
+        "lcsc_search": "https://www.lcsc.com/search?q=2.2%C2%B5H+SparkFun_Micro_Bit_Moto_Bit-import-fps%3AINDUCTOR_2.2UH",
+        "datasheet_search": "https://www.google.com/search?q=2.2%C2%B5H+SparkFun_Micro_Bit_Moto_Bit-import-fps%3AINDUCTOR_2.2UH+datasheet+pdf"
       },
       "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_1210_10_micro_farad",
+      "proposed_oomp_id": "",
       "candidate_oomp_ids": [
-        "electronic_capacitor_0402_4_7_micro_farad",
-        "electronic_capacitor_0603_4_7_micro_farad",
-        "electronic_capacitor_0805_4_7_micro_farad",
-        "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-        "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt"
+        "electronic_inductor_0805_2_2_micro_henry",
+        "electronic_inductor_0806_2_2_micro_henry",
+        "electronic_inductor_1206_2_2_micro_henry",
+        "electronic_inductor_0603_30_ohm",
+        "electronic_inductor_0603_470_ohm"
       ],
       "required_result": {
         "manufacturer": "",
@@ -147,39 +146,6 @@
     },
     {
       "task_id": "component_research_5",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "L1"
-      ],
-      "value": "2.2µH",
-      "footprint": "SparkFun_Micro_Bit_Moto_Bit-import-fps:INDUCTOR_2.2UH",
-      "query": "2.2µH SparkFun_Micro_Bit_Moto_Bit-import-fps:INDUCTOR_2.2UH",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=2.2%C2%B5H+SparkFun_Micro_Bit_Moto_Bit-import-fps%3AINDUCTOR_2.2UH",
-        "datasheet_search": "https://www.google.com/search?q=2.2%C2%B5H+SparkFun_Micro_Bit_Moto_Bit-import-fps%3AINDUCTOR_2.2UH+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "",
-      "candidate_oomp_ids": [
-        "electronic_inductor_0806_2_2_micro_henry",
-        "electronic_inductor_0603_30_ohm",
-        "electronic_inductor_0603_470_ohm",
-        "electronic_inductor_0603_33_nano_henry",
-        "electronic_inductor_0603_10_micro_henry"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_6",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -206,7 +172,7 @@
       }
     },
     {
-      "task_id": "component_research_7",
+      "task_id": "component_research_6",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -233,7 +199,7 @@
       }
     },
     {
-      "task_id": "component_research_8",
+      "task_id": "component_research_7",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -260,7 +226,7 @@
       }
     },
     {
-      "task_id": "component_research_9",
+      "task_id": "component_research_8",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -287,7 +253,7 @@
       }
     },
     {
-      "task_id": "component_research_10",
+      "task_id": "component_research_9",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -320,7 +286,7 @@
       }
     },
     {
-      "task_id": "component_research_11",
+      "task_id": "component_research_10",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -347,7 +313,7 @@
       }
     },
     {
-      "task_id": "component_research_12",
+      "task_id": "component_research_11",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [

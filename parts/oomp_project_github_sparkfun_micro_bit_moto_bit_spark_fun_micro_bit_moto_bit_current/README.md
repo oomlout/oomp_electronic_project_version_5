@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/Micro_Bit_Moto_Bit Spark Fun Micro Bit Moto Bit current is a KiCad project containing 101 extracted component records. The catalogue matcher linked 20 physical placements to OOMP parts.
+Project sparkfun/Micro_Bit_Moto_Bit Spark Fun Micro Bit Moto Bit current is a KiCad project containing 101 extracted component records. The catalogue matcher linked 22 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/Micro_Bit_Moto_Bit Spark Fun Micro Bit Moto Bit current is a Ki
 | Mounting and locating holes | 12 |
 | Matched OOMP mounting-hole items | 4 |
 | Schematic symbols | 102 |
-| Matched OOMP components | 20 |
-| Unmatched physical components | 17 |
+| Matched OOMP components | 22 |
+| Unmatched physical components | 15 |
 | Front-side placements | 33 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -107,7 +107,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | J4, J5 | 2 | Connector Header PZ254V-11-02P |  | `SparkFun_Micro_Bit_Moto_Bit-import-fps:1X02_RA_FEMALE` | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) |
 | J6, J7, J8, J9 | 4 | SparkFun_Micro_Bit_Moto_Bit-import-fps:2X3_SMT_POSTS |  | `SparkFun_Micro_Bit_Moto_Bit-import-fps:2X3_SMT_POSTS` | unmatched |
 | L1 | 1 | 2.2µH | 2.2µH | `SparkFun_Micro_Bit_Moto_Bit-import-fps:INDUCTOR_2.2UH` | unmatched |
-| R1, R3 | 2 | 1 | 1 | `SparkFun_Micro_Bit_Moto_Bit-import-fps:0603` | unmatched |
+| R1, R3 | 2 | Resistor 1 Ohm 0603 | 1 | `SparkFun_Micro_Bit_Moto_Bit-import-fps:0603` | [`electronic_resistor_0603_1_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1_ohm) |
 | R2 | 1 | Resistor 470 Ohm 0603 | 470 | `SparkFun_Micro_Bit_Moto_Bit-import-fps:0603` | [`electronic_resistor_0603_470_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_470_ohm) |
 | R4, R5 | 2 | Resistor 4700 Ohm 0603 | 4.7k | `SparkFun_Micro_Bit_Moto_Bit-import-fps:0603` | [`electronic_resistor_0603_4700_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_4700_ohm) |
 | S1 | 1 | SparkFun_Micro_Bit_Moto_Bit-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM |  | `SparkFun_Micro_Bit_Moto_Bit-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM` | unmatched |
@@ -148,7 +148,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 17 physical component records are not yet matched to an OOMP part.
+- 15 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/data/generated_data/browser_research_queue.md)
@@ -157,7 +157,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 9
+- Matched OOMP source parts copied: 10
 
 ## Source files
 

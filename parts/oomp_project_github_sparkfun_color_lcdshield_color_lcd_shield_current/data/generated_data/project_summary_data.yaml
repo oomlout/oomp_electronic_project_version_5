@@ -8,7 +8,7 @@ project:
   github_url: https://github.com/sparkfun/ColorLCDShield/blob/master/hardware/Color-LCD-Shield.brd
   version: current
   git_ref: master
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -17,8 +17,8 @@ summary:
   component_count: 48
   schematic_symbol_count: 50
   pcb_footprint_count: 32
-  matched_component_count: 11
-  unmatched_physical_component_count: 28
+  matched_component_count: 12
+  unmatched_physical_component_count: 27
   non_physical_symbol_count: 9
   mounting_hole_count: 0
   dedicated_mounting_hole_count: 0
@@ -449,7 +449,7 @@ placement:
     x: 57.15
     y: -21.59
     rotation: 0.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0402_1_nano_farad
     bounds:
       min_x: 55.6516
       min_y: -22.0984
@@ -6686,6 +6686,7 @@ board_png:
   image_file: data/generated_data/src/board.png
   width_px: 1600
   height_px: 1458
+  skipped_existing: true
 board_pins:
   available: true
   image_file: data/generated_data/src/board_pins.svg
@@ -6706,6 +6707,7 @@ board_pins_png:
   image_file: data/generated_data/src/board_pins.png
   width_px: 1600
   height_px: 1458
+  skipped_existing: true
 board_bottom:
   available: true
   image_file: data/generated_data/src/board_bottom.svg
@@ -6726,6 +6728,7 @@ board_bottom_png:
   image_file: data/generated_data/src/board_bottom.png
   width_px: 1600
   height_px: 1458
+  skipped_existing: true
 board_pins_bottom:
   available: true
   image_file: data/generated_data/src/board_pins_bottom.svg
@@ -6746,6 +6749,7 @@ board_pins_bottom_png:
   image_file: data/generated_data/src/board_pins_bottom.png
   width_px: 1600
   height_px: 1458
+  skipped_existing: true
 board_mechanical:
   available: true
   image_file: data/generated_data/src/board_mechanical.svg
@@ -6771,6 +6775,7 @@ board_mechanical_png:
   image_file: data/generated_data/src/board_mechanical.png
   width_px: 1600
   height_px: 1466
+  skipped_existing: true
 schematic:
   available: true
   image_file: data/generated_data/src/schematic.svg
@@ -6807,11 +6812,11 @@ bom:
   - ANALOG0
   - POWER0
   quantity: 2
-- description: 1nF
+- description: Capacitor 1 nF 0402
   value: 1nF
   footprint: Color-LCD-Shield-import-fps:0402-CAP
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0402_1_nano_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_nano_farad
   references:
   - C1
   quantity: 1
@@ -7049,13 +7054,13 @@ nets:
   - R8
 generated_text:
   overview: Project sparkfun/ColorLCDShield Color LCD Shield current is a KiCad project
-    containing 48 extracted component records. The catalogue matcher linked 11 physical
+    containing 48 extracted component records. The catalogue matcher linked 12 physical
     placements to OOMP parts.
   design_notes:
   - The extracted board outline is approximately 59.69 mm by 53.34 mm.
   - Placement data contains 25 front-side and 0 back-side components.
   review_notes:
-  - 28 physical component records are not yet matched to an OOMP part.
+  - 27 physical component records are not yet matched to an OOMP part.
   - The extractor reports 34 named-net comparisons that differ between schematic and
     PCB data.
 style:
@@ -7091,64 +7096,33 @@ style:
     leader_stroke_width_mm: 0.12
     origin_axis_length_mm: 5.0
 source_manifest:
-  format_version: 1
+  format_version: 2
   source_filenames:
   - working.yaml
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
-  - working_svg_outline.svg
-  image_filenames:
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
+  image_filenames: []
   parts:
+  - oomp_id: electronic_capacitor_0402_1_nano_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_15000_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_1800_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_180_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_3300_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
 repository_links:
-  repository: https://github.com/oomlout/oomp_electronic_version_5
+  repository: https://github.com/oomlout/oomp_electronic_project_version_5
   part: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current
   kicad_original: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/data/original
   kicad_oomp: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/data/oomp_design

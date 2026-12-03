@@ -12,7 +12,7 @@
     "Record uncertain results as unresolved instead of guessing.",
     "Download PDFs with the browser, then import them with the import-datasheet command documented in AGENT_GUIDE.md."
   ],
-  "task_count": 35,
+  "task_count": 33,
   "tasks": [
     {
       "task_id": "component_research_1",
@@ -94,11 +94,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
       "candidate_oomp_ids": [
+        "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
+        "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
         "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-        "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
-        "electronic_capacitor_0402_4_7_micro_farad",
-        "electronic_capacitor_0603_4_7_micro_farad",
-        "electronic_capacitor_0805_4_7_micro_farad"
+        "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
+        "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej"
       ],
       "required_result": {
         "manufacturer": "",
@@ -128,10 +128,10 @@
       "proposed_oomp_id": "",
       "candidate_oomp_ids": [
         "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
-        "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
-        "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
-        "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
-        "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf"
+        "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr",
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_7_3728_mhz_20_pf_70_ohm_esr",
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_22_1184_mhz_20_pf_45_ohm_esr",
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_8_mhz_20_pf_70_ohm_esr"
       ],
       "required_result": {
         "manufacturer": "",
@@ -148,42 +148,6 @@
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
-        "C30",
-        "C31",
-        "C32",
-        "C33"
-      ],
-      "value": "1nF",
-      "footprint": "LilyPad-MP3-v15a-import-fps:0402-CAP",
-      "query": "1nF LilyPad-MP3-v15a-import-fps:0402-CAP",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=1nF+LilyPad-MP3-v15a-import-fps%3A0402-CAP",
-        "datasheet_search": "https://www.google.com/search?q=1nF+LilyPad-MP3-v15a-import-fps%3A0402-CAP+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_0402_1_nano_farad",
-      "candidate_oomp_ids": [
-        "electronic_capacitor_0402_15_pico_farad",
-        "electronic_capacitor_0402_18_pico_farad",
-        "electronic_capacitor_0402_8_pico_farad",
-        "electronic_capacitor_0402_120_pico_farad",
-        "electronic_capacitor_0402_33_pico_farad"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_6",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
         "R10",
         "R11"
       ],
@@ -197,11 +161,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "electronic_resistor_0402_20_ohm",
       "candidate_oomp_ids": [
-        "electronic_resistor_quarter_watt_through_hole_22_ohm",
-        "electronic_resistor_quarter_watt_through_hole_18_ohm",
-        "electronic_resistor_quarter_watt_through_hole_15_ohm",
-        "electronic_resistor_quarter_watt_through_hole_27_ohm",
-        "electronic_resistor_2512_13_3_ohm"
+        "electronic_resistor_0402_24_9_ohm",
+        "electronic_resistor_0402_9_1_ohm",
+        "electronic_resistor_0402_8_2_ohm",
+        "electronic_resistor_0402_49_9_ohm",
+        "electronic_resistor_quarter_watt_through_hole_22_ohm"
       ],
       "required_result": {
         "manufacturer": "",
@@ -214,7 +178,7 @@
       }
     },
     {
-      "task_id": "component_research_7",
+      "task_id": "component_research_6",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -241,40 +205,7 @@
       }
     },
     {
-      "task_id": "component_research_8",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "C17"
-      ],
-      "value": "470pF",
-      "footprint": "LilyPad-MP3-v15a-import-fps:0402-CAP",
-      "query": "470pF LilyPad-MP3-v15a-import-fps:0402-CAP",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=470pF+LilyPad-MP3-v15a-import-fps%3A0402-CAP",
-        "datasheet_search": "https://www.google.com/search?q=470pF+LilyPad-MP3-v15a-import-fps%3A0402-CAP+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_0402_470_pico_farad",
-      "candidate_oomp_ids": [
-        "electronic_capacitor_0402_27_pico_farad",
-        "electronic_capacitor_0402_8_pico_farad",
-        "electronic_capacitor_0402_120_pico_farad",
-        "electronic_capacitor_0402_33_pico_farad",
-        "electronic_capacitor_0402_18_pico_farad"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_9",
+      "task_id": "component_research_7",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -290,11 +221,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "electronic_capacitor_0402_47_nano_farad",
       "candidate_oomp_ids": [
-        "electronic_capacitor_0402_10_nano_farad",
-        "electronic_capacitor_0402_22_nano_farad",
-        "electronic_capacitor_0402_100_nano_farad",
-        "electronic_capacitor_0402_4_7_micro_farad",
-        "electronic_capacitor_0402_27_pico_farad"
+        "electronic_capacitor_3216_avx_a_tantalum_100_nano_farad_35_volt_avx_taja104k035rnej",
+        "electronic_capacitor_0402_6_8_nano_farad",
+        "electronic_capacitor_0402_5_6_nano_farad",
+        "electronic_capacitor_0402_1_nano_farad",
+        "electronic_capacitor_0402_10_nano_farad"
       ],
       "required_result": {
         "manufacturer": "",
@@ -307,7 +238,7 @@
       }
     },
     {
-      "task_id": "component_research_10",
+      "task_id": "component_research_8",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -323,11 +254,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "",
       "candidate_oomp_ids": [
-        "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
-        "electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_8_mm_diameter_6_5_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_0402_1_micro_farad"
+        "electronic_capacitor_5_mm_diameter_5_4_mm_tall_electrolytic_47_micro_farad_16_volt",
+        "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+        "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+        "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+        "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej"
       ],
       "required_result": {
         "manufacturer": "",
@@ -340,7 +271,7 @@
       }
     },
     {
-      "task_id": "component_research_11",
+      "task_id": "component_research_9",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -367,7 +298,7 @@
       }
     },
     {
-      "task_id": "component_research_12",
+      "task_id": "component_research_10",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -394,7 +325,7 @@
       }
     },
     {
-      "task_id": "component_research_13",
+      "task_id": "component_research_11",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -421,7 +352,7 @@
       }
     },
     {
-      "task_id": "component_research_14",
+      "task_id": "component_research_12",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -454,7 +385,7 @@
       }
     },
     {
-      "task_id": "component_research_15",
+      "task_id": "component_research_13",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -481,7 +412,7 @@
       }
     },
     {
-      "task_id": "component_research_16",
+      "task_id": "component_research_14",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -508,7 +439,7 @@
       }
     },
     {
-      "task_id": "component_research_17",
+      "task_id": "component_research_15",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -535,7 +466,7 @@
       }
     },
     {
-      "task_id": "component_research_18",
+      "task_id": "component_research_16",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -562,7 +493,7 @@
       }
     },
     {
-      "task_id": "component_research_19",
+      "task_id": "component_research_17",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -589,7 +520,7 @@
       }
     },
     {
-      "task_id": "component_research_20",
+      "task_id": "component_research_18",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -616,7 +547,7 @@
       }
     },
     {
-      "task_id": "component_research_21",
+      "task_id": "component_research_19",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -643,7 +574,7 @@
       }
     },
     {
-      "task_id": "component_research_22",
+      "task_id": "component_research_20",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -670,7 +601,7 @@
       }
     },
     {
-      "task_id": "component_research_23",
+      "task_id": "component_research_21",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -697,7 +628,7 @@
       }
     },
     {
-      "task_id": "component_research_24",
+      "task_id": "component_research_22",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -724,7 +655,7 @@
       }
     },
     {
-      "task_id": "component_research_25",
+      "task_id": "component_research_23",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -751,7 +682,7 @@
       }
     },
     {
-      "task_id": "component_research_26",
+      "task_id": "component_research_24",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -778,7 +709,7 @@
       }
     },
     {
-      "task_id": "component_research_27",
+      "task_id": "component_research_25",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -805,7 +736,7 @@
       }
     },
     {
-      "task_id": "component_research_28",
+      "task_id": "component_research_26",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -832,7 +763,7 @@
       }
     },
     {
-      "task_id": "component_research_29",
+      "task_id": "component_research_27",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -859,7 +790,7 @@
       }
     },
     {
-      "task_id": "component_research_30",
+      "task_id": "component_research_28",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -886,7 +817,7 @@
       }
     },
     {
-      "task_id": "component_research_31",
+      "task_id": "component_research_29",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -913,7 +844,7 @@
       }
     },
     {
-      "task_id": "component_research_32",
+      "task_id": "component_research_30",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -940,7 +871,7 @@
       }
     },
     {
-      "task_id": "component_research_33",
+      "task_id": "component_research_31",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -967,7 +898,7 @@
       }
     },
     {
-      "task_id": "component_research_34",
+      "task_id": "component_research_32",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -994,7 +925,7 @@
       }
     },
     {
-      "task_id": "component_research_35",
+      "task_id": "component_research_33",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [

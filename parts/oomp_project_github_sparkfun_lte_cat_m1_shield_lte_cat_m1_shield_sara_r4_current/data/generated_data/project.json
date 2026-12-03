@@ -3,7 +3,7 @@
   "generated_by": "kicad_agents.kicad_processing_agent",
   "project": {
     "name": "kicad_file",
-    "directory": "C:\\gh\\oomp_electronic_version_5\\parts\\oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current",
+    "directory": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current",
     "schematic_files": [
       "data/kicad_file.kicad_sch"
     ],
@@ -16,8 +16,8 @@
     "component_count": 228,
     "schematic_symbol_count": 82,
     "pcb_footprint_count": 193,
-    "matched_component_count": 36,
-    "unmatched_physical_component_count": 27,
+    "matched_component_count": 39,
+    "unmatched_physical_component_count": 24,
     "non_physical_symbol_count": 165,
     "mounting_hole_count": 7,
     "dedicated_mounting_hole_count": 3,
@@ -62225,10 +62225,10 @@
         "incomplete_count": 2
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_capacitor_0603_15_pico_farad",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_capacitor_0603_15_pico_farad",
         "inferred": {
           "kind": "capacitor",
@@ -62237,58 +62237,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0603_10_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_1_micro_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_27_pico_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "capacitor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Capacitor",
       "generated_directory": "components/C10"
     },
@@ -63202,10 +63156,10 @@
         "incomplete_count": 2
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_capacitor_0603_68_pico_farad",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_capacitor_0603_68_pico_farad",
         "inferred": {
           "kind": "capacitor",
@@ -63214,58 +63168,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.3352,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_10_pico_farad",
-            "score": 0.3339,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.3339,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_27_pico_farad",
-            "score": 0.3338,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_33_pico_farad",
-            "score": 0.3338,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "capacitor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Capacitor",
       "generated_directory": "components/C11"
     },
@@ -64213,43 +64121,43 @@
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_capacitor_8_mm_diameter_6_5_mm_tall_electrolytic_220_micro_farad_10_volt",
-            "score": 0.4893,
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7317,
             "reasons": [
               "same component family",
-              "nearby normalized value"
+              "same normalized value"
             ]
           },
           {
-            "oomp_id": "electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_220_micro_farad_10_volt",
-            "score": 0.4889,
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_63_volt",
+            "score": 0.7317,
             "reasons": [
               "same component family",
-              "nearby normalized value"
+              "same normalized value"
             ]
           },
           {
-            "oomp_id": "electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt",
-            "score": 0.4889,
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_100_micro_farad_100_volt",
+            "score": 0.7312,
             "reasons": [
               "same component family",
-              "nearby normalized value"
+              "same normalized value"
             ]
           },
           {
-            "oomp_id": "electronic_capacitor_0402_10_micro_farad",
-            "score": 0.3226,
+            "oomp_id": "electronic_capacitor_18_mm_diameter_30_mm_tall_electrolytic_100_micro_farad_400_volt",
+            "score": 0.7312,
             "reasons": [
               "same component family",
-              "nearby normalized value"
+              "same normalized value"
             ]
           },
           {
-            "oomp_id": "electronic_capacitor_0402_1_micro_farad",
-            "score": 0.322,
+            "oomp_id": "electronic_capacitor_8_mm_diameter_10_2_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7312,
             "reasons": [
               "same component family",
-              "nearby normalized value"
+              "same normalized value"
             ]
           }
         ]
@@ -66460,10 +66368,10 @@
         "incomplete_count": 2
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_capacitor_0603_15_pico_farad",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_capacitor_0603_15_pico_farad",
         "inferred": {
           "kind": "capacitor",
@@ -66472,58 +66380,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0603_10_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_1_micro_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_27_pico_farad",
-            "score": 0.2974,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "capacitor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Capacitor",
       "generated_directory": "components/C15"
     },
@@ -69640,32 +69502,32 @@
             ]
           },
           {
-            "oomp_id": "electronic_capacitor_0603_470_pico_farad",
+            "oomp_id": "electronic_capacitor_0603_20_pico_farad",
+            "score": 0.2994,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_30_pico_farad",
+            "score": 0.2994,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_50_pico_farad",
+            "score": 0.2994,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_0_5_pico_farad",
             "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.2981,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_2200_pico_farad",
-            "score": 0.2981,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.2981,
             "reasons": [
               "same component family",
               "same package size"
@@ -104549,10 +104411,11 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-            "score": 0.3595,
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.4587,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           }
         ]
@@ -106558,29 +106421,29 @@
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1158,
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
+            "score": 0.1231,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
-            "score": 0.1134,
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
+            "score": 0.1211,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215",
-            "score": 0.0994,
+            "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
+            "score": 0.1204,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
-            "score": 0.0993,
+            "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_400_volt_2_amp_vishay_intertech_irf710pbf",
+            "score": 0.1181,
             "reasons": [
               "same component family"
             ]
@@ -107570,29 +107433,29 @@
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.0952,
+            "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
+            "score": 0.1009,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0936,
+            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
+            "score": 0.1006,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0936,
+            "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
+            "score": 0.1003,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k",
-            "score": 0.0804,
+            "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
+            "score": 0.0986,
             "reasons": [
               "same component family"
             ]
@@ -112738,9 +112601,9 @@
         ],
         "candidates": []
       },
-      "category": "other",
+      "category": "resistor",
       "category_source": "oomp_populate",
-      "category_name": "Other",
+      "category_name": "Resistor",
       "generated_directory": "components/R4"
     },
     {
@@ -113848,9 +113711,9 @@
         ],
         "candidates": []
       },
-      "category": "other",
+      "category": "resistor",
       "category_source": "oomp_populate",
-      "category_name": "Other",
+      "category_name": "Resistor",
       "generated_directory": "components/R6"
     },
     {

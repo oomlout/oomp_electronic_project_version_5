@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -12,8 +12,8 @@ summary:
   component_count: 69
   schematic_symbol_count: 68
   pcb_footprint_count: 42
-  matched_component_count: 20
-  unmatched_physical_component_count: 9
+  matched_component_count: 22
+  unmatched_physical_component_count: 7
   non_physical_symbol_count: 40
   mounting_hole_count: 0
   dedicated_mounting_hole_count: 0
@@ -26903,10 +26903,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0402_220_nano_farad
     inferred:
       kind: capacitor
@@ -26914,38 +26914,10 @@ components:
       value: 0.22uF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0402_22_nano_farad
-      score: 0.8159
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_nano_farad
-      score: 0.8148
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_100_nano_farad
-      score: 0.8142
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_10_nano_farad
-      score: 0.439
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_100_nano_farad
-      score: 0.4384
-      reasons:
-      - same component family
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C2
 - reference: C3
@@ -33881,10 +33853,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0402_1_nano_farad
     inferred:
       kind: capacitor
@@ -33892,40 +33864,10 @@ components:
       value: 1.0nF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0402_15_pico_farad
-      score: 0.7185
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_18_pico_farad
-      score: 0.7185
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_8_pico_farad
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_120_pico_farad
-      score: 0.7179
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_33_pico_farad
-      score: 0.7174
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C28
 - reference: D2

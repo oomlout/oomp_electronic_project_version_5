@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/LilyPad_MP3_Player Lily Pad MP3a current is a KiCad project containing 157 extracted component records. The catalogue matcher linked 63 physical placements to OOMP parts.
+Project sparkfun/LilyPad_MP3_Player Lily Pad MP3a current is a KiCad project containing 157 extracted component records. The catalogue matcher linked 68 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/LilyPad_MP3_Player Lily Pad MP3a current is a KiCad project con
 | Mounting and locating holes | 8 |
 | Matched OOMP mounting-hole items | 2 |
 | Schematic symbols | 80 |
-| Matched OOMP components | 63 |
-| Unmatched physical components | 43 |
+| Matched OOMP components | 68 |
+| Unmatched physical components | 38 |
 | Front-side placements | 104 |
 | Back-side placements | 1 |
 | Project version | `current` |
@@ -109,9 +109,9 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C11, C12 | 2 | Capacitor 22 pF 0402 | 22pF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | [`electronic_capacitor_0402_22_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_22_pico_farad) |
 | C14, C15 | 2 | Capacitor 10 nF 0402 | 10nF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | [`electronic_capacitor_0402_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_nano_farad) |
 | C16 | 1 | 47nF | 47nF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | unmatched |
-| C17 | 1 | 470pF | 470pF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | unmatched |
+| C17 | 1 | Capacitor 470 pF 0402 | 470pF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | [`electronic_capacitor_0402_470_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_470_pico_farad) |
 | C22 | 1 | 10uF | 10uF | `LilyPad-MP3-v15a-import-fps:EIA3216` | unmatched |
-| C30, C31, C32, C33 | 4 | 1nF | 1nF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | unmatched |
+| C30, C31, C32, C33 | 4 | Capacitor 1 nF 0402 | 1nF | `LilyPad-MP3-v15a-import-fps:0402-CAP` | [`electronic_capacitor_0402_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_nano_farad) |
 | D1 | 1 | LilyPad-MP3-v15a-import-fps:SOD-523 |  | `LilyPad-MP3-v15a-import-fps:SOD-523` | unmatched |
 | JP1 | 1 | LiPo | LiPo | `LilyPad-MP3-v15a-import-fps:JST-2-SMD` | unmatched |
 | JP2 | 1 | Connector Header 2.54-1x6P直针 | FTDI | `LilyPad-MP3-v15a-import-fps:1X06-SMD` | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) |
@@ -199,7 +199,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 43 physical component records are not yet matched to an OOMP part.
+- 38 physical component records are not yet matched to an OOMP part.
 - The extractor reports 2 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/data/generated_data/lcsc_review.yaml)
@@ -209,7 +209,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 19
+- Matched OOMP source parts copied: 21
 
 ## Source files
 

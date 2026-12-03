@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/MicroMod_Artemis_Processor Micro Mod Artemis Processor Board current is a KiCad project containing 69 extracted component records. The catalogue matcher linked 20 physical placements to OOMP parts.
+Project sparkfun/MicroMod_Artemis_Processor Micro Mod Artemis Processor Board current is a KiCad project containing 69 extracted component records. The catalogue matcher linked 22 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/MicroMod_Artemis_Processor Micro Mod Artemis Processor Board cu
 | Mounting and locating holes | 0 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 68 |
-| Matched OOMP components | 20 |
-| Unmatched physical components | 9 |
+| Matched OOMP components | 22 |
+| Unmatched physical components | 7 |
 | Front-side placements | 8 |
 | Back-side placements | 20 |
 | Project version | `current` |
@@ -74,12 +74,12 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | References | Quantity | Description | Value | Footprint | OOMP part |
 | --- | ---: | --- | --- | --- | --- |
 | C1, C18, C20, C21 | 4 | Capacitor 100 nF 0402 | 0.1uF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) |
-| C2 | 1 | 0.22uF | 0.22uF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | unmatched |
+| C2 | 1 | Capacitor 220 nF 0402 | 0.22uF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_220_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_220_nano_farad) |
 | C3 | 1 | Capacitor 1 uF 0402 | 1.0uF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
 | C4 | 1 | Capacitor 10 uF 0603 | 10uF | `MicroMod-Artemis-ProcessorBoard-import-fps:0603` | [`electronic_capacitor_0603_10_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_micro_farad) |
 | C11, C13 | 2 | Capacitor 15 pF 0402 | 15pF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_15_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_pico_farad) |
 | C17 | 1 | Capacitor 10 nF 0402 | 10nF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_nano_farad) |
-| C28 | 1 | 1.0nF | 1.0nF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | unmatched |
+| C28 | 1 | Capacitor 1 nF 0402 | 1.0nF | `MicroMod-Artemis-ProcessorBoard-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_nano_farad) |
 | D2 | 1 | LED Blue 0603 | BLUE | `MicroMod-Artemis-ProcessorBoard-import-fps:LED-0603` | [`electronic_led_0603_blue`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_blue) |
 | D7 | 1 | 1A/23V/620mV | 1A/23V/620mV | `MicroMod-Artemis-ProcessorBoard-import-fps:SOD-323` | unmatched |
 | FRAME1 | 1 | FRAME-LEDGER | FRAME-LEDGER | `MicroMod-Artemis-ProcessorBoard-import-fps:CREATIVE_COMMONS` | unmatched |
@@ -126,7 +126,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 9 physical component records are not yet matched to an OOMP part.
+- 7 physical component records are not yet matched to an OOMP part.
 - The extractor reports 2 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current/data/generated_data/lcsc_review.yaml)
@@ -136,7 +136,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_mod_artemis_processor_micro_mod_artemis_processor_board_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 11
+- Matched OOMP source parts copied: 13
 
 ## Source files
 

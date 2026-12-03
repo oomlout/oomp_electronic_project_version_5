@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/ColorLCDShield Color LCD Shield current is a KiCad project containing 48 extracted component records. The catalogue matcher linked 11 physical placements to OOMP parts.
+Project sparkfun/ColorLCDShield Color LCD Shield current is a KiCad project containing 48 extracted component records. The catalogue matcher linked 12 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/ColorLCDShield Color LCD Shield current is a KiCad project cont
 | Mounting and locating holes | 0 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 50 |
-| Matched OOMP components | 11 |
-| Unmatched physical components | 28 |
+| Matched OOMP components | 12 |
+| Unmatched physical components | 27 |
 | Front-side placements | 25 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -74,7 +74,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | References | Quantity | Description | Value | Footprint | OOMP part |
 | --- | ---: | --- | --- | --- | --- |
 | ANALOG0, POWER0 | 2 | Color-LCD-Shield-import-fps:1X06 |  | `Color-LCD-Shield-import-fps:1X06` | unmatched |
-| C1 | 1 | 1nF | 1nF | `Color-LCD-Shield-import-fps:0402-CAP` | unmatched |
+| C1 | 1 | Capacitor 1 nF 0402 | 1nF | `Color-LCD-Shield-import-fps:0402-CAP` | [`electronic_capacitor_0402_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_nano_farad) |
 | C2 | 1 | .1uF | .1uF | `Color-LCD-Shield-import-fps:0402-CAP` | unmatched |
 | C3 | 1 | 100uF | 100uF | `Color-LCD-Shield-import-fps:EIA7343` | unmatched |
 | D1 | 1 | MBRA140 | MBRA140 | `Color-LCD-Shield-import-fps:SMA-DIODE` | unmatched |
@@ -120,7 +120,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 28 physical component records are not yet matched to an OOMP part.
+- 27 physical component records are not yet matched to an OOMP part.
 - The extractor reports 34 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/data/generated_data/lcsc_review.yaml)
@@ -130,7 +130,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 4
+- Matched OOMP source parts copied: 5
 
 ## Source files
 

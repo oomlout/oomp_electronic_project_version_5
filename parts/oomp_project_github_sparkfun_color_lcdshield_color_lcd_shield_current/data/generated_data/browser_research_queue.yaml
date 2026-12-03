@@ -12,7 +12,7 @@ instructions:
 - Record uncertain results as unresolved instead of guessing.
 - Download PDFs with the browser, then import them with the import-datasheet command
   documented in AGENT_GUIDE.md.
-task_count: 10
+task_count: 9
 tasks:
 - task_id: component_research_1
   status: needs_browser_research
@@ -53,10 +53,10 @@ tasks:
   proposed_oomp_id: ''
   candidate_oomp_ids:
   - electronic_diode_schottky_0402
+  - electronic_diode_zener_do_27_onsemi_1n5338brlg
+  - electronic_diode_zener_do_27_onsemi_1n5350brlg
   - electronic_diode_rectifier_sma_m4
   - electronic_diode_switching_sod_123_onsemi_1n4148w
-  - electronic_diode_switching_sod_323_onsemi_1n4148ws
-  - electronic_diode_switching_sod_523f_onsemi_1n4148wt
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -103,11 +103,11 @@ tasks:
   current_match_status: unmatched
   proposed_oomp_id: ''
   candidate_oomp_ids:
+  - electronic_capacitor_0402_30_pico_farad
+  - electronic_capacitor_0402_1_nano_farad
+  - electronic_capacitor_0402_1_pico_farad
   - electronic_capacitor_0402_10_nano_farad
-  - electronic_capacitor_0402_15_pico_farad
-  - electronic_capacitor_0402_18_pico_farad
-  - electronic_capacitor_0402_1_micro_farad
-  - electronic_capacitor_0402_100_nano_farad
+  - electronic_capacitor_0402_10_pico_farad
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -131,10 +131,10 @@ tasks:
   proposed_oomp_id: ''
   candidate_oomp_ids:
   - electronic_resistor_0402_27_ohm
+  - electronic_resistor_0402_24_9_ohm
   - electronic_resistor_0201_27_ohm
   - electronic_resistor_0402_47_ohm
   - electronic_resistor_0402_75_ohm
-  - electronic_resistor_0603_27_ohm
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -157,11 +157,11 @@ tasks:
   current_match_status: unmatched
   proposed_oomp_id: ''
   candidate_oomp_ids:
-  - electronic_capacitor_8_mm_diameter_6_5_mm_tall_electrolytic_220_micro_farad_10_volt
-  - electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_220_micro_farad_10_volt
-  - electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt
-  - electronic_capacitor_0402_10_micro_farad
-  - electronic_capacitor_0402_1_micro_farad
+  - electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt
+  - electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_63_volt
+  - electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_100_micro_farad_100_volt
+  - electronic_capacitor_18_mm_diameter_30_mm_tall_electrolytic_100_micro_farad_400_volt
+  - electronic_capacitor_3528_avx_b_tantalum_100_micro_farad_10_volt_avx_tajb107m010rnej
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -171,33 +171,6 @@ tasks:
     confidence: ''
     evidence_notes: ''
 - task_id: component_research_7
-  status: needs_browser_research
-  priority: high
-  references:
-  - C1
-  value: 1nF
-  footprint: Color-LCD-Shield-import-fps:0402-CAP
-  query: 1nF Color-LCD-Shield-import-fps:0402-CAP
-  browser_urls:
-    lcsc_search: https://www.lcsc.com/search?q=1nF+Color-LCD-Shield-import-fps%3A0402-CAP
-    datasheet_search: https://www.google.com/search?q=1nF+Color-LCD-Shield-import-fps%3A0402-CAP+datasheet+pdf
-  current_match_status: unmatched
-  proposed_oomp_id: electronic_capacitor_0402_1_nano_farad
-  candidate_oomp_ids:
-  - electronic_capacitor_0402_15_pico_farad
-  - electronic_capacitor_0402_18_pico_farad
-  - electronic_capacitor_0402_8_pico_farad
-  - electronic_capacitor_0402_120_pico_farad
-  - electronic_capacitor_0402_33_pico_farad
-  required_result:
-    manufacturer: ''
-    manufacturer_part_number: ''
-    lcsc_part_number: ''
-    datasheet_url: ''
-    confirmed_oomp_id: ''
-    confidence: ''
-    evidence_notes: ''
-- task_id: component_research_8
   status: needs_browser_research
   priority: high
   references:
@@ -211,11 +184,11 @@ tasks:
   current_match_status: unmatched
   proposed_oomp_id: ''
   candidate_oomp_ids:
+  - electronic_inductor_1206_10_micro_henry
+  - electronic_inductor_0805_2_2_micro_henry
   - electronic_inductor_0806_2_2_micro_henry
+  - electronic_inductor_1206_2_2_micro_henry
   - electronic_inductor_0603_30_ohm
-  - electronic_inductor_0603_470_ohm
-  - electronic_inductor_0603_33_nano_henry
-  - electronic_inductor_0603_10_micro_henry
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -224,7 +197,7 @@ tasks:
     confirmed_oomp_id: ''
     confidence: ''
     evidence_notes: ''
-- task_id: component_research_9
+- task_id: component_research_8
   status: needs_browser_research
   priority: high
   references:
@@ -242,7 +215,7 @@ tasks:
   - electronic_diode_schottky_sod_523_1ss400
   - electronic_diode_rectifier_sma_m4
   - electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
-  - electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg
+  - electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13
   required_result:
     manufacturer: ''
     manufacturer_part_number: ''
@@ -251,7 +224,7 @@ tasks:
     confirmed_oomp_id: ''
     confidence: ''
     evidence_notes: ''
-- task_id: component_research_10
+- task_id: component_research_9
   status: needs_browser_research
   priority: high
   references:

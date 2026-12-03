@@ -110,10 +110,10 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | Q1 | 1 | 12MHz | 12MHz | `Logomatic-import-fps:CRYSTAL-SMD-5X3` | unmatched |
 | Q2 | 1 | 32kHz | 32kHz | `Logomatic-import-fps:CRYSTAL-32KHZ-SMD` | unmatched |
 | Q4 | 1 | TRANSISTOR_PNPSMD | TRANSISTOR_PNPSMD | `Logomatic-import-fps:SOT23-3` | unmatched |
-| R1, R6, R7 | 3 | electronic resistor 0603 10000 ohm | 10K | `Logomatic-import-fps:0603-RES@1` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R1, R6, R7 | 3 | Resistor 10000 Ohm 0603 | 10K | `Logomatic-import-fps:0603-RES@1` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R2 | 1 | Resistor 2000 Ohm 0603 | 2.0k | `Logomatic-import-fps:0603-RES` | [`electronic_resistor_0603_2000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2000_ohm) |
 | R3, R4, R5, R15 | 4 | Resistor 330 Ohm 0603 | 330 | `Logomatic-import-fps:0603-RES` | [`electronic_resistor_0603_330_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_330_ohm) |
-| R8, R13 | 2 | electronic resistor 0603 10000 ohm | 10k | `Logomatic-import-fps:0603-RES@1` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R8, R13 | 2 | Resistor 10000 Ohm 0603 | 10k | `Logomatic-import-fps:0603-RES@1` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R9, R10 | 2 | Resistor 33 Ohm 0603 | 33 | `Logomatic-import-fps:0603-RES` | [`electronic_resistor_0603_33_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_33_ohm) |
 | R11 | 1 | Resistor 1500 Ohm 0603 | 1.5k | `Logomatic-import-fps:0603` | [`electronic_resistor_0603_1500_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1500_ohm) |
 | R12 | 1 | Resistor 1000 Ohm 0603 | 1k | `Logomatic-import-fps:0603-RES@1` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
