@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -12,8 +12,8 @@ summary:
   component_count: 211
   schematic_symbol_count: 183
   pcb_footprint_count: 129
-  matched_component_count: 47
-  unmatched_physical_component_count: 31
+  matched_component_count: 52
+  unmatched_physical_component_count: 26
   non_physical_symbol_count: 133
   mounting_hole_count: 4
   dedicated_mounting_hole_count: 0
@@ -113085,10 +113085,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0603_68_pico_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0603_68_pico_farad
     inferred:
       kind: capacitor
@@ -113096,40 +113096,10 @@ components:
       value: 68pF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_18_pico_farad
-      score: 0.3352
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_10_pico_farad
-      score: 0.3339
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_22_pico_farad
-      score: 0.3339
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_27_pico_farad
-      score: 0.3338
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_33_pico_farad
-      score: 0.3338
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C20
 - reference: C21
@@ -115000,32 +114970,35 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej
+      score: 0.9925
+      reasons:
+      - same component family
+      - same package size
+      - same normalized value
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej
+      score: 0.8743
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
     - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt
       score: 0.7685
       reasons:
       - same component family
       - same package size
       - nearby normalized value
-    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt
-      score: 0.7579
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej
+      score: 0.762
       reasons:
       - same component family
       - same package size
       - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_4_7_micro_farad
-      score: 0.5051
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej
+      score: 0.7606
       reasons:
       - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_4_7_micro_farad
-      score: 0.5051
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0805_4_7_micro_farad
-      score: 0.5041
-      reasons:
-      - same component family
+      - same package size
       - nearby normalized value
   category: capacitor
   category_source: unmatched_kicad_hint
@@ -117102,10 +117075,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0603_15_pico_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0603_15_pico_farad
     inferred:
       kind: capacitor
@@ -117113,40 +117086,10 @@ components:
       value: 15pF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_18_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_1_micro_farad
-      score: 0.2974
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_22_pico_farad
-      score: 0.2974
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_27_pico_farad
-      score: 0.2974
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C22
 - reference: C23
@@ -118992,10 +118935,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0603_220_nano_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0603_220_nano_farad
     inferred:
       kind: capacitor
@@ -119003,37 +118946,10 @@ components:
       value: 0.22uF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_nano_farad
-      score: 0.6915
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_100_nano_farad
-      score: 0.6909
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_22_nano_farad
-      score: 0.5634
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_nano_farad
-      score: 0.5622
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_100_nano_farad
-      score: 0.5617
-      reasons:
-      - same component family
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C23
 - reference: C24
@@ -121107,10 +121023,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0603_8_2_pico_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0603_8_2_pico_farad
     inferred:
       kind: capacitor
@@ -121118,40 +121034,10 @@ components:
       value: 8.2pF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_18_pico_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_22_pico_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_27_pico_farad
-      score: 0.2981
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_2200_pico_farad
-      score: 0.2969
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_2_2_micro_farad
-      score: 0.2969
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C24
 - reference: C25
@@ -127173,10 +127059,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
+    status: matched
+    accepted: true
+    oomp_id: electronic_capacitor_0603_220_nano_farad
+    confidence: 1.0
     proposed_oomp_id: electronic_capacitor_0603_220_nano_farad
     inferred:
       kind: capacitor
@@ -127184,37 +127070,10 @@ components:
       value: 0.22uF
       mpn: null
     reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_nano_farad
-      score: 0.6915
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_100_nano_farad
-      score: 0.6909
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_22_nano_farad
-      score: 0.5634
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_nano_farad
-      score: 0.5622
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_100_nano_farad
-      score: 0.5617
-      reasons:
-      - same component family
-      - nearby normalized value
+    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    candidates: []
   category: capacitor
-  category_source: unmatched_kicad_hint
+  category_source: oomp_populate
   category_name: Capacitor
   generated_directory: components/C30
 - reference: C32
@@ -149763,12 +149622,12 @@ components:
       score: 0.1704
       reasons:
       - same component family
-    - oomp_id: electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg
-      score: 0.1626
+    - oomp_id: electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7
+      score: 0.1671
       reasons:
       - same component family
-    - oomp_id: electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu
-      score: 0.135
+    - oomp_id: electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg
+      score: 0.1626
       reasons:
       - same component family
   category: diode
@@ -187935,20 +187794,20 @@ components:
       score: 0.3596
       reasons:
       - same component family
+    - oomp_id: electronic_inductor_0805_2_2_micro_henry
+      score: 0.3336
+      reasons:
+      - same component family
     - oomp_id: electronic_inductor_0806_2_2_micro_henry
       score: 0.3336
       reasons:
       - same component family
-    - oomp_id: electronic_inductor_0603_10_micro_henry
-      score: 0.3282
+    - oomp_id: electronic_inductor_0805_1_micro_henry
+      score: 0.332
       reasons:
       - same component family
-    - oomp_id: electronic_inductor_0603_30_ohm
-      score: 0.3138
-      reasons:
-      - same component family
-    - oomp_id: electronic_inductor_0603_470_ohm
-      score: 0.31
+    - oomp_id: electronic_inductor_0805_5_6_micro_henry
+      score: 0.3305
       reasons:
       - same component family
   category: inductor
@@ -194584,24 +194443,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_1_9_amp_onsemi_fqd2n60ctm
+      score: 0.1431
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
+      score: 0.1333
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_800_volt_1_8_amp_vishay_intertech_irfbe20pbf
+      score: 0.1282
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
       score: 0.1259
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
-      score: 0.1188
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050
-      score: 0.1185
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1167
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k
-      score: 0.1119
+    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf
+      score: 0.1257
       reasons:
       - same component family
   category: transistor
@@ -196505,24 +196364,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_1_9_amp_onsemi_fqd2n60ctm
+      score: 0.1431
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
+      score: 0.1333
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_800_volt_1_8_amp_vishay_intertech_irfbe20pbf
+      score: 0.1282
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
       score: 0.1259
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
-      score: 0.1188
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050
-      score: 0.1185
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1167
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k
-      score: 0.1119
+    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf
+      score: 0.1257
       reasons:
       - same component family
   category: transistor
@@ -198445,24 +198304,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_1_9_amp_onsemi_fqd2n60ctm
+      score: 0.1431
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
+      score: 0.1333
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_800_volt_1_8_amp_vishay_intertech_irfbe20pbf
+      score: 0.1282
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
       score: 0.1259
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
-      score: 0.1188
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050
-      score: 0.1185
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1167
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k
-      score: 0.1119
+    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf
+      score: 0.1257
       reasons:
       - same component family
   category: transistor
@@ -200385,24 +200244,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_1_9_amp_onsemi_fqd2n60ctm
+      score: 0.1431
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_223_mosfet_p_channel_enhancement_mode_60_volt_1_8_amp_vishay_intertech_irfl9014trpbf
+      score: 0.1333
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_800_volt_1_8_amp_vishay_intertech_irfbe20pbf
+      score: 0.1282
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
       score: 0.1259
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
-      score: 0.1188
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050
-      score: 0.1185
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1167
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k
-      score: 0.1119
+    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf
+      score: 0.1257
       reasons:
       - same component family
   category: transistor
@@ -216044,7 +215903,19 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_resistor_0603_20_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
     - oomp_id: electronic_resistor_0603_2400_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
+    - oomp_id: electronic_resistor_0603_24_ohm
       score: 0.719
       reasons:
       - same component family
@@ -216057,18 +215928,6 @@ components:
       - same package size
       - nearby normalized value
     - oomp_id: electronic_resistor_0603_120_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_200_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_220_ohm
       score: 0.7183
       reasons:
       - same component family

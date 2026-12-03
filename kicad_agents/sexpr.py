@@ -104,6 +104,10 @@ def children(node, child_tag):
     return [item for item in node[1:] if isinstance(item, list) and tag(item) == child_tag]
 
 
+def board_footprints(root):
+    return [node for node in root[1:] if tag(node) in ("footprint", "module")]
+
+
 def child(node, child_tag):
     for item in node[1:]:
         if isinstance(item, list) and tag(item) == child_tag:

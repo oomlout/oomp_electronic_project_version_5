@@ -129,7 +129,7 @@ oomlout_ai_roboclick_2:
     delete_before_copy: true
     exit_on_missing: true
     file_destination: data/datasheet.pdf
-    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/datasheet.pdf
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
@@ -246,6 +246,20 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -333,7 +347,7 @@ oomlout_ai_roboclick_4:
           delete_before_copy: true
           exit_on_missing: true
           file_destination: data/datasheet.pdf
-          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/datasheet.pdf
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
@@ -449,6 +463,21 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
       part_id: J1
       part_number_lcsc: C42431795
       part_number_manufacturer: PZ2.54-S04P-A60
@@ -2228,6 +2257,75 @@ oomlout_ai_roboclick_4:
         - J5
         - J6
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic/blob/master/Hardware/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic.brd
+        github_url: https://github.com/sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic
+        name: Project sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic Spark
+          Fun Differential I2 C Breakout PCA9615 Qwiic current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current
+        project_id: oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current
+        quantity: 3
+        references:
+        - J1
+        - J2
+        - J6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC/blob/main/Hardware/SparkFun_ENS160_BME280_Breakout.brd
+        github_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+        name: Project sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+          Spark Fun ENS160 BME280 Breakout current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current
+        project_id: oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current
+        quantity: 1
+        references:
+        - J4
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S/blob/main/Hardware/ZED-F9P_NEO-D9S_Combo.brd
+        github_url: https://github.com/sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S
+        name: Project sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S ZED F9
+          P NEO D9 S Combo current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current
+        project_id: oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current
+        quantity: 2
+        references:
+        - J9
+        - J10
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T/blob/main/Hardware/SparkFun_GNSS_Timing-ZED-F9T.brd
+        github_url: https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T
+        name: Project sparkfun/SparkFun_GNSS_Timing-ZED-F9T Spark Fun GNSS Timing
+          ZED F9 T current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current
+        project_id: oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S/blob/main/Hardware/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S.brd
+        github_url: https://github.com/sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S
+        name: Project sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S Spark Fun LTE
+          GNSS Breakout SARA R510 M8 S current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current
+        project_id: oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current
+        quantity: 1
+        references:
+        - J14
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single/blob/main/Hardware/SparkFun_Main_Board_Single_v21.brd
+        github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single
+        name: Project sparkfun/SparkFun_MicroMod_Main_Board_Single Spark Fun Main
+          Board Single current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+        project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+        quantity: 1
+        references:
+        - J7
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Qwiic_ADC_ADS1219
         github_url: https://github.com/sparkfun/SparkFun_Qwiic_ADC_ADS1219
@@ -2237,6 +2335,28 @@ oomlout_ai_roboclick_4:
         quantity: 1
         references:
         - J6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/main/Hardware/SCD40/SparkFun_Qwiic_CO2_Sensor_SCD40.brd
+        github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X
+        name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X Spark Fun Qwiic CO2
+          Sensor SCD40 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current
+        project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/main/Hardware/SCD41/SparkFun_Qwiic_CO2_Sensor_SCD41.brd
+        github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X
+        name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X Spark Fun Qwiic CO2
+          Sensor SCD41 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current
+        project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current
+        quantity: 1
+        references:
+        - J3
         version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Qwiic_Directional_Pad
@@ -2249,6 +2369,17 @@ oomlout_ai_roboclick_4:
         references:
         - J2
         - J5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Qwiic_LED_Stick/blob/main/Hardware/Qwiic%20LED%20Stick.brd
+        github_url: https://github.com/sparkfun/SparkFun_Qwiic_LED_Stick
+        name: Project sparkfun/SparkFun_Qwiic_LED_Stick Qwiic LED Stick current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current
+        project_id: oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current
+        quantity: 2
+        references:
+        - J5
+        - J7
         version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Qwiic_Navigation_Switch
@@ -2273,6 +2404,74 @@ oomlout_ai_roboclick_4:
         references:
         - J1
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Connector/SparkFun%20RTK%20Facet%20-%20External%20Connector.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet External Connector
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current
+        quantity: 2
+        references:
+        - J11
+        - J12
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/SparkFun%20RTK%20Facet%20-%20Display%20SD.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/KiCad/SparkFun%20RTK%20Facet%20-%20Display%20SD.kicad_pcb
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Connector/KiCad/SparkFun%20RTK%20Facet%20-%20External%20Connector.kicad_pcb
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+        name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet External Connector
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current
+        quantity: 2
+        references:
+        - J11
+        - J12
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor/blob/main/Hardware/SparkFun%20GPS%20RTK%20Surveyor.brd
+        github_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor
+        name: Project sparkfun/SparkFun_RTK_Surveyor Spark Fun GPS RTK Surveyor current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+        project_id: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+        quantity: 4
+        references:
+        - J1
+        - J11
+        - J12
+        - J17
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138/blob/main/Hardware/Satellite_Transceiver_Breakout__Swarm_M138.brd
+        github_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138
+        name: Project sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138 Satellite
+          Transceiver Breakout Swarm M138 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+        project_id: oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+        quantity: 1
+        references:
+        - J2
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/tree/main/Hardware/Qwiic%201x1
         github_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
@@ -2284,6 +2483,163 @@ oomlout_ai_roboclick_4:
         references:
         - J4
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S/blob/main/Hardware/SparkFun%20u-blox%20GNSS%20MAX-M10S.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S
+        name: Project sparkfun/SparkFun_u-blox_MAX-M10S Spark Fun u blox GNSS MAX
+          M10 S current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U/blob/master/Hardware/SparkFun%20NEO-M8U.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U
+        name: Project sparkfun/SparkFun_u-blox_NEO-M8U Spark Fun NEO M8 U current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+        quantity: 2
+        references:
+        - J1
+        - J2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_Chip_Antenna/SparkFun%20GPS%20NEO_M9N_ANT.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N ANT
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+        quantity: 2
+        references:
+        - J5
+        - JP15
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_SMA/SparkFun%20GPS%20NEO_M9N_SMA.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N SMA
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+        quantity: 2
+        references:
+        - J5
+        - JP15
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_uFL/SparkFun%20GPS%20NEO_M9N_uFL.brd
+        github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+        name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N u FL
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+        project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+        quantity: 2
+        references:
+        - J5
+        - JP15
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/blob/main/Hardware/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd
+        github_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC
+        name: Project sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC Spark Fun VR
+          IMU Breakout BNO086 QWIIC current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+        project_id: oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+        quantity: 1
+        references:
+        - J3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SSOP-DIP_Adapter_8-Pin/blob/master/Hardware/SparkFun_adapter-ssop8-v10.brd
+        github_url: https://github.com/sparkfun/SSOP-DIP_Adapter_8-Pin
+        name: Project sparkfun/SSOP-DIP_Adapter_8-Pin Spark Fun adapter ssop8 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current
+        project_id: oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current
+        quantity: 2
+        references:
+        - JP2
+        - JP3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/THAT_1646_Breakout/blob/master/Hardware/THAT_1646_Breakout.brd
+        github_url: https://github.com/sparkfun/THAT_1646_Breakout
+        name: Project sparkfun/THAT_1646_Breakout THAT 1646 Breakout current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current
+        project_id: oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current
+        quantity: 1
+        references:
+        - J1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Tiny-AVR-Programmer/blob/master/Hardware/Tiny_Programmer.brd
+        github_url: https://github.com/sparkfun/Tiny-AVR-Programmer
+        name: Project sparkfun/Tiny-AVR-Programmer Tiny Programmer current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+        project_id: oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+        quantity: 4
+        references:
+        - JP1
+        - JP2
+        - JP3
+        - JP4
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS/blob/master/Hardware/SparkFun_Touch_Screen_Connector_Breakout_DS.brd
+        github_url: https://github.com/sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS
+        name: Project sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS Spark Fun
+          Touch Screen Connector Breakout DS current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current
+        project_id: oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current
+        quantity: 1
+        references:
+        - JP1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/TRRS_3.5mm_Jack_Breakout/blob/master/Hardware/SparkFun_TRRS_3.5mm_Jack_Breakout.brd
+        github_url: https://github.com/sparkfun/TRRS_3.5mm_Jack_Breakout
+        name: Project sparkfun/TRRS_3.5mm_Jack_Breakout Spark Fun TRRS 3.5mm Jack
+          Breakout current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current
+        project_id: oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current
+        quantity: 1
+        references:
+        - JP1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+        board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+        github_url: https://github.com/sparkfun/tsunami
+        name: Project sparkfun/tsunami Tapestry current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+        project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+        quantity: 1
+        references:
+        - TP3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103/blob/master/Hardware/SparkFun_CP2103_Breakout.brd
+        github_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103
+        name: Project sparkfun/USB_Serial_GPIO_Breakout-CP2103 Spark Fun CP2103 Breakout
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+        project_id: oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+        quantity: 2
+        references:
+        - JP3
+        - JP5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+        github_url: https://github.com/sparkfun/WAV_Trigger
+        name: Project sparkfun/WAV_Trigger wavtrigger current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        quantity: 1
+        references:
+        - J8
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -2291,7 +2647,33 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -2304,6 +2686,7 @@ oomlout_ai_roboclick_5:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
 oomp_key: oomp_electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
 part_id: J1
 part_number_lcsc: C42431795
@@ -2735,7 +3118,6 @@ taxonomy_6_upper_length_5: 4_PIN
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/board_explorer.html
@@ -4151,6 +4533,75 @@ used_in_projects:
   - J5
   - J6
   version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic/blob/master/Hardware/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic.brd
+  github_url: https://github.com/sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic
+  name: Project sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic Spark Fun
+    Differential I2 C Breakout PCA9615 Qwiic current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current
+  project_id: oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current
+  quantity: 3
+  references:
+  - J1
+  - J2
+  - J6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC/blob/main/Hardware/SparkFun_ENS160_BME280_Breakout.brd
+  github_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+  name: Project sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+    Spark Fun ENS160 BME280 Breakout current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current
+  project_id: oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current
+  quantity: 1
+  references:
+  - J4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S/blob/main/Hardware/ZED-F9P_NEO-D9S_Combo.brd
+  github_url: https://github.com/sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S
+  name: Project sparkfun/SparkFun_GNSS_Combo_Breakout-ZED-F9P_NEO-D9S ZED F9 P NEO
+    D9 S Combo current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current
+  project_id: oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current
+  quantity: 2
+  references:
+  - J9
+  - J10
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T/blob/main/Hardware/SparkFun_GNSS_Timing-ZED-F9T.brd
+  github_url: https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T
+  name: Project sparkfun/SparkFun_GNSS_Timing-ZED-F9T Spark Fun GNSS Timing ZED F9
+    T current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current
+  project_id: oomp_project_github_sparkfun_spark_fun_gnss_timing_zed_f9_t_spark_fun_gnss_timing_zed_f9_t_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S/blob/main/Hardware/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S.brd
+  github_url: https://github.com/sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S
+  name: Project sparkfun/SparkFun_LTE_GNSS_Breakout_SARA-R510M8S Spark Fun LTE GNSS
+    Breakout SARA R510 M8 S current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current
+  project_id: oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current
+  quantity: 1
+  references:
+  - J14
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single/blob/main/Hardware/SparkFun_Main_Board_Single_v21.brd
+  github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single
+  name: Project sparkfun/SparkFun_MicroMod_Main_Board_Single Spark Fun Main Board
+    Single current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+  project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+  quantity: 1
+  references:
+  - J7
+  version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Qwiic_ADC_ADS1219
   github_url: https://github.com/sparkfun/SparkFun_Qwiic_ADC_ADS1219
@@ -4160,6 +4611,28 @@ used_in_projects:
   quantity: 1
   references:
   - J6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/main/Hardware/SCD40/SparkFun_Qwiic_CO2_Sensor_SCD40.brd
+  github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X
+  name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X Spark Fun Qwiic CO2 Sensor
+    SCD40 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current
+  project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd40_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X/blob/main/Hardware/SCD41/SparkFun_Qwiic_CO2_Sensor_SCD41.brd
+  github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X
+  name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_SCD4X Spark Fun Qwiic CO2 Sensor
+    SCD41 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current
+  project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_scd4_x_spark_fun_qwiic_co2_sensor_scd41_current
+  quantity: 1
+  references:
+  - J3
   version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Qwiic_Directional_Pad
@@ -4171,6 +4644,17 @@ used_in_projects:
   references:
   - J2
   - J5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Qwiic_LED_Stick/blob/main/Hardware/Qwiic%20LED%20Stick.brd
+  github_url: https://github.com/sparkfun/SparkFun_Qwiic_LED_Stick
+  name: Project sparkfun/SparkFun_Qwiic_LED_Stick Qwiic LED Stick current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current
+  project_id: oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current
+  quantity: 2
+  references:
+  - J5
+  - J7
   version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Qwiic_Navigation_Switch
@@ -4195,6 +4679,74 @@ used_in_projects:
   references:
   - J1
   version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Connector/SparkFun%20RTK%20Facet%20-%20External%20Connector.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet External Connector
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current
+  quantity: 2
+  references:
+  - J11
+  - J12
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/SparkFun%20RTK%20Facet%20-%20Display%20SD.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_display_spark_fun_rtk_facet_display_sd_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/KiCad/SparkFun%20RTK%20Facet%20-%20Display%20SD.kicad_pcb
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Connector/KiCad/SparkFun%20RTK%20Facet%20-%20External%20Connector.kicad_pcb
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+  name: Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet External Connector
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_external_connector_current
+  quantity: 2
+  references:
+  - J11
+  - J12
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor/blob/main/Hardware/SparkFun%20GPS%20RTK%20Surveyor.brd
+  github_url: https://github.com/sparkfun/SparkFun_RTK_Surveyor
+  name: Project sparkfun/SparkFun_RTK_Surveyor Spark Fun GPS RTK Surveyor current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  project_id: oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current
+  quantity: 4
+  references:
+  - J1
+  - J11
+  - J12
+  - J17
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138/blob/main/Hardware/Satellite_Transceiver_Breakout__Swarm_M138.brd
+  github_url: https://github.com/sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138
+  name: Project sparkfun/SparkFun_Satellite_Transceiver-Swarm_M138 Satellite Transceiver
+    Breakout Swarm M138 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+  project_id: oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current
+  quantity: 1
+  references:
+  - J2
+  version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/tree/main/Hardware/Qwiic%201x1
   github_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
@@ -4205,4 +4757,158 @@ used_in_projects:
   quantity: 1
   references:
   - J4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S/blob/main/Hardware/SparkFun%20u-blox%20GNSS%20MAX-M10S.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-blox_MAX-M10S
+  name: Project sparkfun/SparkFun_u-blox_MAX-M10S Spark Fun u blox GNSS MAX M10 S
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U/blob/master/Hardware/SparkFun%20NEO-M8U.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-blox_NEO-M8U
+  name: Project sparkfun/SparkFun_u-blox_NEO-M8U Spark Fun NEO M8 U current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current
+  quantity: 2
+  references:
+  - J1
+  - J2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_Chip_Antenna/SparkFun%20GPS%20NEO_M9N_ANT.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N ANT current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current
+  quantity: 2
+  references:
+  - J5
+  - JP15
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_SMA/SparkFun%20GPS%20NEO_M9N_SMA.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N SMA current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current
+  quantity: 2
+  references:
+  - J5
+  - JP15
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N/blob/master/Hardware/SparkFun%20GPS%20NEO_M9N_uFL/SparkFun%20GPS%20NEO_M9N_uFL.brd
+  github_url: https://github.com/sparkfun/SparkFun_u-Blox_NEO_M9N
+  name: Project sparkfun/SparkFun_u-Blox_NEO_M9N Spark Fun GPS NEO M9 N u FL current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+  project_id: oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_u_fl_current
+  quantity: 2
+  references:
+  - J5
+  - JP15
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/blob/main/Hardware/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd
+  github_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC
+  name: Project sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC Spark Fun VR IMU Breakout
+    BNO086 QWIIC current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+  project_id: oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+  quantity: 1
+  references:
+  - J3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SSOP-DIP_Adapter_8-Pin/blob/master/Hardware/SparkFun_adapter-ssop8-v10.brd
+  github_url: https://github.com/sparkfun/SSOP-DIP_Adapter_8-Pin
+  name: Project sparkfun/SSOP-DIP_Adapter_8-Pin Spark Fun adapter ssop8 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current
+  project_id: oomp_project_github_sparkfun_ssop_dip_adapter_8_pin_spark_fun_adapter_ssop8_current
+  quantity: 2
+  references:
+  - JP2
+  - JP3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/THAT_1646_Breakout/blob/master/Hardware/THAT_1646_Breakout.brd
+  github_url: https://github.com/sparkfun/THAT_1646_Breakout
+  name: Project sparkfun/THAT_1646_Breakout THAT 1646 Breakout current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current
+  project_id: oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current
+  quantity: 1
+  references:
+  - J1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Tiny-AVR-Programmer/blob/master/Hardware/Tiny_Programmer.brd
+  github_url: https://github.com/sparkfun/Tiny-AVR-Programmer
+  name: Project sparkfun/Tiny-AVR-Programmer Tiny Programmer current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+  project_id: oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+  quantity: 4
+  references:
+  - JP1
+  - JP2
+  - JP3
+  - JP4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS/blob/master/Hardware/SparkFun_Touch_Screen_Connector_Breakout_DS.brd
+  github_url: https://github.com/sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS
+  name: Project sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS Spark Fun Touch
+    Screen Connector Breakout DS current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current
+  project_id: oomp_project_github_sparkfun_touch_screen_connector_breakout_nintendo_ds_spark_fun_touch_screen_connector_breakout_ds_current
+  quantity: 1
+  references:
+  - JP1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/TRRS_3.5mm_Jack_Breakout/blob/master/Hardware/SparkFun_TRRS_3.5mm_Jack_Breakout.brd
+  github_url: https://github.com/sparkfun/TRRS_3.5mm_Jack_Breakout
+  name: Project sparkfun/TRRS_3.5mm_Jack_Breakout Spark Fun TRRS 3.5mm Jack Breakout
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current
+  project_id: oomp_project_github_sparkfun_trrs_3_5mm_jack_breakout_spark_fun_trrs_3_5mm_jack_breakout_current
+  quantity: 1
+  references:
+  - JP1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+  board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+  github_url: https://github.com/sparkfun/tsunami
+  name: Project sparkfun/tsunami Tapestry current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+  project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+  quantity: 1
+  references:
+  - TP3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103/blob/master/Hardware/SparkFun_CP2103_Breakout.brd
+  github_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103
+  name: Project sparkfun/USB_Serial_GPIO_Breakout-CP2103 Spark Fun CP2103 Breakout
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+  project_id: oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+  quantity: 2
+  references:
+  - JP3
+  - JP5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+  github_url: https://github.com/sparkfun/WAV_Trigger
+  name: Project sparkfun/WAV_Trigger wavtrigger current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  quantity: 1
+  references:
+  - J8
   version: current

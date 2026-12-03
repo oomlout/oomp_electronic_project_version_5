@@ -19,14 +19,14 @@ DEPS = {'extract': (), 'match': ('extract',), 'docs': ('match',),
         'assembly': ('match',), 'blender': ('assembly',)}
 CODE = {
     'extract': ['kicad_processing_agent', 'sexpr', 'geometry', 'pcb_copper'],
-    'match': ['kicad_processing_agent', 'oomp_matching_agent', 'project_readme_action'],
+    'match': ['kicad_processing_agent', 'oomp_matching_agent', 'pad_registration', 'project_readme_action'],
     'docs': ['project_readme_action', 'project_summary_agent', 'project_html_agent', 'schematic_svg',
              'pcb_copper', 'browser_research_agent', 'project_review_agent'],
     'images': ['project_images_action', 'kicad_cli'],
     'ibom': ['interactive_html_bom_action', 'kicad_cli'],
     'production': ['kicad_project_action', 'kicad_library_agent', 'kicad_pcb_compare',
-                   'kicad_sexpr', 'kicad_validation_agent', 'production_jlc_agent'],
-    'assembly': ['oomp_assembly', 'kicad_sexpr', 'kicad_cli'],
+                   'kicad_sexpr', 'kicad_validation_agent', 'production_jlc_agent', 'oomp_matching_agent', 'sexpr'],
+    'assembly': ['oomp_assembly', 'pad_registration', 'kicad_sexpr', 'kicad_cli'],
     'blender': ['blender_studio'],
     'manifest': ['web_manifest_action'],
 }
@@ -97,6 +97,8 @@ class WorkbookStages:
         paths = [Path(__file__), ROOT/'project_config.json', ROOT/'project_config.py']
         paths.extend(ROOT/'kicad_agents'/f'{module}.py' for module in CODE[name])
         values = {}
+        if name == 'extract':
+            values['legacy_modules'] = True
         if name == 'manifest' and (board/workbook_readme.SETTINGS).is_file():
             paths.extend([board/workbook_readme.SETTINGS, board/workbook_readme.COVERAGE,
                           ROOT/workbook_readme.TEMPLATE, Path(workbook_readme.__file__),

@@ -34,6 +34,7 @@ from kicad_agents.oomp_matching_agent import (
 from kicad_agents.run_error_report import log_run_error
 from kicad_agents.pcb_copper import extract_copper
 from kicad_agents.sexpr import (
+    board_footprints,
     as_bool,
     as_float,
     as_int,
@@ -844,7 +845,7 @@ def _parse_pcb(pcb_path, project_directory):
         "generator_version": value(root, "generator_version", ""),
         "footprints": [
             _footprint_record(footprint_node, pcb_path, project_directory)
-            for footprint_node in children(root, "footprint")
+            for footprint_node in board_footprints(root)
         ],
         "copper": extract_copper(root),
     }

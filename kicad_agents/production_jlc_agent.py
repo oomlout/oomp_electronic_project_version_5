@@ -21,8 +21,9 @@ from pathlib import Path
 import yaml
 
 from kicad_agents.kicad_processing_agent import _parse_pcb
+from kicad_agents.oomp_matching_agent import component_fields, is_board_feature
 from kicad_agents.run_error_report import log_run_error
-from kicad_agents.sexpr import child, children, load, tag, value
+from kicad_agents.sexpr import board_footprints, child, children, load, tag, value
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
@@ -85,7 +86,7 @@ def _board_flags(board_path):
     """Return native DNP/BOM/position flags not all exposed by older parsers."""
     root = load(board_path)
     flags = {}
-    for footprint_node in children(root, "footprint"):
+    for footprint_node in board_footprints(root):
         properties = _properties(footprint_node)
         reference = properties.get("Reference", "")
         attributes_node = child(footprint_node, "attr")
@@ -298,14 +299,16 @@ def _automatic_skip_reasons(reference, footprint):
     reasons = []
     reference_upper = str(reference).strip().upper()
     value_upper = str(footprint.get("value", "")).strip().upper()
-    if value_upper == "DNF":
-        reasons.append("value is DNF")
+    if value_upper in ("DNF", "DNP"):
+        reasons.append(f"value is {value_upper}")
     if footprint.get("is_mounting_hole", False):
         reasons.append("dedicated mounting-hole footprint")
     for prefix in ["SJ", "FID", "LOGO"]:
         if reference_upper.startswith(prefix):
             reasons.append(f"reference starts with {prefix}")
             break
+    if not reasons and is_board_feature(component_fields({"reference": reference, "pcb": footprint}), footprint):
+        reasons.append("board artwork or non-purchased PCB feature")
     return reasons
 
 

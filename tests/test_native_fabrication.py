@@ -5,6 +5,7 @@ import zipfile
 from pathlib import Path
 import pytest
 from kicad_agents.kicad_library_agent import Masters
+from kicad_agents.interactive_html_bom_action import pcbnew_runtime
 from kicad_agents.production_jlc_agent import generate_jlc_production_files, PUBLIC_OUTPUT_FILENAMES
 
 def test_native_fabrication_preserves_inputs_and_reports_missing_purchasing(tmp_path):
@@ -12,6 +13,9 @@ def test_native_fabrication_preserves_inputs_and_reports_missing_purchasing(tmp_
         masters=Masters()
     except FileNotFoundError as error:
         pytest.skip(str(error))
+    runtime = pcbnew_runtime()
+    if not runtime:
+        pytest.skip('KiCad Python bindings unavailable')
     data=tmp_path/'board/data'; data.mkdir(parents=True)
     board=data/'kicad_file.kicad_pcb'
     script='''import pcbnew,sys
@@ -29,7 +33,7 @@ fp.SetReference('R1'); fp.SetValue('2k2')
 fp.SetPosition(pcbnew.VECTOR2I(pcbnew.FromMM(20),pcbnew.FromMM(20)))
 pcbnew.SaveBoard(sys.argv[2],b)
 '''
-    subprocess.run([str(masters.root/'bin/python.exe'),'-c',script,
+    subprocess.run([str(runtime[0]),'-c',script,
                     str(masters.library_root/'footprints/Resistor_SMD.pretty'),str(board)],
                    check=True,capture_output=True,text=True,timeout=120)
     original=board.read_bytes()

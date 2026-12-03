@@ -15,6 +15,7 @@ import tempfile
 from project_config import ROOT
 from . import kicad_sexpr as sx
 from .kicad_processing_agent import _position
+from .pad_registration import JST_SH4, fit_pads, sh4_centres
 from .kicad_cli import find_kicad_cli, installation_directories
 from .work_queue import load_json, save_json
 
@@ -60,32 +61,29 @@ def approved(component):
     return match.get('oomp_id') if match.get('status') == 'matched' and match.get('accepted') is True else None
 
 
-def numbered_pads(footprint):
+def pad_groups(footprint):
     positions = defaultdict(list)
     for pad in sx.children(footprint, 'pad'):
         at = sx.child(pad, 'at')
         if pad[1] and at:
             positions[str(pad[1])].append(complex(float(at[1]), float(at[2])))
-    return {name: sum(values)/len(values) for name, values in positions.items()}
+    return positions
 
 
-def registration(master, placed):
+def registration(master, placed, identifier=''):
     """Fit numbered pad centres by rigid rotation and translation in footprint-local mm."""
-    source, target = numbered_pads(master), numbered_pads(placed)
-    if len(source) < 2 or source.keys() != target.keys():
-        raise ValueError('Numbered pad sets do not establish placement')
-    if sx.value(placed, 'layer') == 'B.Cu':
-        source = {key: point.conjugate() for key, point in source.items()}
-    a, b = sum(source.values())/len(source), sum(target.values())/len(target)
-    moment = sum((target[k]-b) * (source[k]-a).conjugate() for k in source)
-    if abs(moment) < 1e-8:
-        raise ValueError('Degenerate pad layout')
-    rotation = moment/abs(moment)
-    offset = b - a * rotation
-    error = max(abs(source[k]*rotation + offset - target[k]) for k in source)
-    if error > 0.25:
-        raise ValueError(f'Pad registration differs by {error:.3f} mm')
-    return offset, math.degrees(cmath.phase(rotation)), round(error, 4)
+    groups = pad_groups(placed)
+    footprint = str(placed[1]).split(':')[-1].upper()
+    back = sx.value(placed, 'layer') == 'B.Cu'
+    if identifier == JST_SH4 and footprint in ('JST_SH4', 'JST04_1MM_RA'):
+        return fit_pads(sh4_centres(pad_groups(master)), sh4_centres(groups), back)
+    if (re.fullmatch(r'electronic_led_0603(?:_(?:blue|green|red|white|yellow))?', identifier)
+            and footprint in ('LED-0603', 'CHIPLED_0603', 'CHIPLED_0603_NOOUTLINE')
+            and set(groups) == {'A', 'C'} and all(len(p) == 1 for p in groups.values())):
+        groups = {'1': groups['C'], '2': groups['A']}
+    source = {k: sum(v)/len(v) for k, v in pad_groups(master).items()}
+    target = {k: sum(v)/len(v) for k, v in groups.items()}
+    return fit_pads(source, target, back)
 
 
 def part_model(parts, identifier, binding=None):
@@ -220,7 +218,7 @@ def prepare_board(board, parts, target):
             row.update(status='missing_model', reason=reason)
             continue
         try:
-            delta, spin, residual = registration(master, fp)
+            delta, spin, residual = registration(master, fp, identifier)
         except ValueError as error:
             row.update(status='placement_review', reason=str(error))
             continue

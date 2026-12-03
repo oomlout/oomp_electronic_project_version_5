@@ -1,6 +1,7 @@
 """Explainable OOMP component matcher intended for use by an AI agent or pipeline."""
 
 from component_taxonomy import package_token
+from kicad_agents.pad_registration import JST_SH4, SH4_LAYOUT, array_layout, fit_pads, sh4_centres
 import argparse
 import json
 import math
@@ -394,8 +395,12 @@ def infer_kind(fields):
     )
     if reference.startswith("LED") or "led" in evidence or "ws2812" in evidence:
         return "led"
-    if "r_array" in evidence or reference.startswith("RN"):
+    if "cap_4pack" in evidence:
+        return "capacitor_array"
+    if "respack_" in evidence or "r_array" in evidence or "resistor_4pack" in evidence or reference.startswith("RN"):
         return "resistor_array"
+    if normalize_text(fields["footprint"]) == "jst04_1mm_ra":
+        return "connector"
     if reference.startswith("R") and not reference.startswith("REF"):
         return "resistor"
     # Inductors first: an explicit inductance unit beats any footprint or
@@ -487,12 +492,76 @@ def infer_led_color(fields):
     return ""
 
 
+def _array_package(footprint):
+    name = normalize_text(str(footprint).split(":")[-1])
+    match = re.fullmatch(r"(?:respack_|r_array_convex_)4x(0402|0603)(?:_no)?(?:_smd)?", name)
+    return match.group(1) if match else ""
+
+
+def _verified_layout(component, size=None):
+    pcb = component.get("pcb") or {}
+    groups = {}
+    for pad in pcb.get("pads", []):
+        xy = pad.get("local_position") or {}
+        if pad.get("type") != "smd" or not all(isinstance(xy.get(k), (int, float)) for k in ("x", "y")):
+            return False
+        groups.setdefault(str(pad.get("number", "")), []).append(complex(xy["x"], xy["y"]))
+    try:
+        if size:
+            if any(len(points) != 1 for points in groups.values()):
+                return False
+            source = array_layout(size)
+            target = {key: values[0] for key, values in groups.items()}
+        else:
+            source, target = SH4_LAYOUT, sh4_centres(groups)
+        fit_pads(source, target, pcb.get("layer") == "B.Cu")
+    except ValueError:
+        return False
+    return True
+
+
+def _isolated_resistors(units):
+    symbols = {str(u.get("library_id", "")).split(":")[-1].lower() for u in units}
+    if symbols == {"r_pack04"} and len(units) == 1:
+        # KiCad's combined symbol names the two ends of each resistor Rn.1/Rn.2.
+        pins = units[0].get("pins", [])
+        expected = {str(i): f"R{i}.1" for i in range(1, 5)}
+        expected.update({str(9-i): f"R{i}.2" for i in range(1, 5)})
+        return len(pins) == 8 and {str(p.get("number")): p.get("name") for p in pins} == expected
+    if not symbols <= {"r_pack04_split", "resistor_4pack", "resistor_4pack_us",
+                        "resistor_4pack_no", "microbuilder_resistor_4pack"}:
+        return False
+    pairs = [sorted(str(p.get("number")) for p in u.get("pins", [])) for u in units]
+    return sorted(pairs) == [["1", "8"], ["2", "7"], ["3", "6"], ["4", "5"]]
+
+
+def _array_match(component, fields):
+    pcb = component.get("pcb") or {}
+    size = _array_package(fields["footprint"])
+    if not size or size != _array_package(pcb.get("library_id")):
+        return ""
+    units = (component.get("schematic") or {}).get("units", [])
+    if not _isolated_resistors(units):
+        return ""
+    value = re.sub(r"\s+pack$", "", fields["value"].strip(), flags=re.I)
+    if not re.fullmatch(r"\d+(?:\.\d+)?(?:[rkm]\d*)?(?:\s*(?:ohms?|Ω))?", value, re.I):
+        return ""
+    resistance = resistance_taxonomy(re.sub(r"\s*(?:ohms?|Ω)$", "", value, flags=re.I))
+    if resistance and _verified_layout(component, size):
+        return f"electronic_resistor_array_4_x_{size}_convex_{resistance}_ohm_8_pin"
+    return ""
+
+
 def proposed_oomp_id(component):
     fields = component_fields(component)
     kind = infer_kind(fields)
     package_size = infer_package_size(fields)
 
     pcb = component.get("pcb") or {}
+    if kind == "capacitor_array":
+        return ""
+    if kind == "resistor_array":
+        return _array_match(component, fields)
     mounting_holes = pcb.get("mounting_holes") or []
     if pcb.get("is_mounting_hole", False) and len(mounting_holes) > 0:
         return str(mounting_holes[0].get("oomp_id", ""))
@@ -514,6 +583,13 @@ def proposed_oomp_id(component):
     # Footprint-qualified identities: the bare schematic value is ambiguous
     # across packages, so the footprint picks the catalogue part.
     footprint_name = normalize_text(fields["footprint"])
+    if footprint_name == "jst04_1mm_ra":
+        pcb_name = normalize_text(str(pcb.get("library_id", "")).split(":")[-1])
+        if (pcb_name == footprint_name and value_normalized in {"qwiic_ra", "qwiic_right_angle"}
+                and mpn_normalized in {"", "sm04b_srss_tb"} and normalize_text(fields["manufacturer"]) in {"", "jst"}
+                and _verified_layout(component)):
+            return JST_SH4
+        return ""
     if value_normalized == "26mhz" and "xtal_4p_2016" in footprint_name:
         return "electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd"
     if "mlt_8530" in footprint_name:
@@ -615,11 +691,6 @@ def proposed_oomp_id(component):
         resistance = resistance_taxonomy(fields["value"])
         if package_size and resistance != "":
             return f"electronic_resistor_{package_size}_{resistance}_ohm"
-
-    if kind == "resistor_array":
-        resistance = resistance_taxonomy(fields["value"])
-        if resistance != "":
-            return f"electronic_resistor_array_4_x_0402_convex_{resistance}_ohm_8_pin"
 
     if kind == "capacitor":
         capacitance = capacitance_taxonomy(fields["value"])
@@ -876,7 +947,7 @@ class OompPartIndex:
         return []
 
 
-def _is_board_feature(fields):
+def is_board_feature(fields, pcb):
     """Silkscreen art, fiducials, test points, standoffs and solder-jumper
     traces live on the board but are never purchased, like DNF parts."""
     footprint = normalize_text(fields["footprint"])
@@ -922,10 +993,10 @@ def _is_board_feature(fields):
     # CHIPLED_0603_NOOUTLINE are ordinary two-pad parts), so it must not count.
     if re.search(r"(?<!no)outline", board_feature_evidence):
         return True
-    # Eagle-import boards carry silkscreen art and board graphics as U$-numbered
-    # footprints (logos, revision features, connector artwork); real parts keep
-    # lettered references.
-    if reference_upper.startswith("U$"):
+    # Eagle uses U$ for both imported artwork and working electronic parts.
+    # Only a saved empty pad list establishes that the footprint has no pads.
+    if pcb.get("pads") == [] and (reference_upper.startswith("U$") or
+            (re.fullmatch(r"PLABEL\d+", reference_upper) and re.fullmatch(r"plabel\d+", footprint))):
         return True
     if value in ("measure",) and "jumper" in board_feature_evidence:
         return True
@@ -951,9 +1022,9 @@ def _is_physical_component(component):
     if reference.startswith("#"):
         return False
     value_upper = str(fields.get("value", "")).strip().upper()
-    if value_upper in ("DNF", "DNP"):
+    if value_upper in ("DNF", "DNP") or "dnp" in pcb.get("attributes", []):
         return False
-    if _is_board_feature(fields):
+    if is_board_feature(fields, pcb):
         return False
     if component.get("pcb"):
         return True
@@ -1052,13 +1123,10 @@ def match_component(index, component, overrides=None, blocked=None):
         reference_upper = reference.upper()
         footprint = normalize_text(fields["footprint"])
         value_upper = str(fields.get("value", "")).strip().upper()
-        if value_upper in ("DNF", "DNP"):
+        if value_upper in ("DNF", "DNP") or "dnp" in pcb.get("attributes", []):
             result["reasons"].append("Component is marked do-not-fit / do-not-populate and has no purchased OOMP part requirement.")
-        elif _is_board_feature(fields):
-            if reference_upper.startswith("U$"):
-                result["reasons"].append("Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.")
-            else:
-                result["reasons"].append("Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.")
+        elif is_board_feature(fields, pcb):
+            result["reasons"].append("PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.")
         elif reference_upper.startswith("SJ"):
             result["reasons"].append("PCB solder jumpers are board features, not purchased OOMP parts.")
         elif reference_upper.startswith("UNK_HOLE") or footprint.startswith("dummyfp"):
@@ -1106,6 +1174,12 @@ def match_component(index, component, overrides=None, blocked=None):
             result.update(status="ambiguous", reasons=["Conflicting or unavailable explicit OOMP library identifiers."])
         return result
 
+    pads = [p for p in pcb.get("pads", []) if p.get("number")]
+    if (kind == "resistor" and len({p["number"] for p in pads}) > 2) or (
+            proposed_id and "_through_hole_" in proposed_id and pads and all(p.get("type") == "smd" for p in pads)):
+        result.update(proposed_oomp_id=None, reasons=["PCB pad count or mounting type conflicts with the inferred part."])
+        return result
+
     if proposed_id and proposed_id in index.by_id:
         result.update(
             {
@@ -1118,6 +1192,22 @@ def match_component(index, component, overrides=None, blocked=None):
                 ],
             }
         )
+        if kind == "resistor_array":
+            result["reasons"] = ["Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."]
+        if normalize_text(fields["footprint"]) == "jst04_1mm_ra":
+            result["reasons"] = ["Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs."]
+            if not fields["mpn"]:
+                result["identity_scope"] = "generic_family"
+        return result
+
+    if kind == "resistor_array" and not proposed_id:
+        result["reasons"].append("Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance.")
+        return result
+    if kind == "capacitor_array":
+        result["reasons"].append("Capacitor network requires a verified array identity and topology.")
+        return result
+    if normalize_text(fields["footprint"]) == "jst04_1mm_ra" and not proposed_id:
+        result["reasons"].append("JST SH match requires a right-angle identity and compatible signal pads and mounting tabs.")
         return result
 
     generic_matches = index.generic_matches(fields)
