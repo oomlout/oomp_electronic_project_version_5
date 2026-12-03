@@ -30,11 +30,27 @@ bip_39_full_space: salon coach dawn error witness split hat siren need belt reop
 bip_39_full_underscore: salon_coach_dawn_error_witness_split_hat_siren_need_belt_reopen_quit
 category: capacitor
 category_name: Capacitor
+datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8770987757659807744-C1549.pdf
+dimension_reference:
+  document: Fenghua General Series MLCC specification (C1549)
+  notes: '0402/1005 metric CA: L 1.00+-0.05 mm, W 0.50+-0.05 mm, T 0.50+-0.05 mm,
+    terminal WB 0.25+-0.05 mm. C0G 0402 table lists 18 pF at 50 V with the CA thickness
+    code (page 6).'
+  pages:
+  - 4
+  - 5
+  - 6
 dimensions_mm:
+  height: 0.5
   length: 1.0
   width: 0.5
 directory: parts/electronic_capacitor_0402_18_pico_farad
 distributors:
+- key: lcsc
+  part_number: C1549
+  product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C1549.html
 - key: lcsc
   part_number: C106202
   product_name: 18pF ±5% 50V Ceramic Capacitor NP0 0402
@@ -45,25 +61,70 @@ distributors:
   product_name: 18pF ±10% 50V Ceramic Capacitor C0G 0402
   title: LCSC
   url: https://www.lcsc.com/product-detail/C7393840.html
-- key: lcsc
+- key: jlcpcb
   part_number: C1549
-  product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
-  title: LCSC
-  url: https://www.lcsc.com/product-detail/C1549.html
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+electrical:
+  capacitance: 18 pF (180)
+  dielectric: C0G (Class I)
+  polarized: false
+  rated_voltage: 50 V
+  temperature_characteristic: 0+-30 ppm/C referenced to 25 C (C0G)
+  temperature_range: -55 to +125 C
+  tolerance: +-5% (J)
+file_copy:
+- file_destination: datasheet.pdf
+  file_source: parts_source/electronic_capacitor_0402_18_pico_farad/datasheet.pdf
 id: electronic_capacitor_0402_18_pico_farad
 id_no_class: electronic_capacitor_0402_18_pico_farad
 id_no_size: electronic_capacitor_0402_18_pico_farad
 id_no_type: electronic_capacitor_0402_18_pico_farad
+jlcpcb_selection:
+  compatibility_notes: Existing generic 0402 18 pF capacitor. FH C1549 is 50 V C0G
+    +/-5%; previous YAGEO C106202 is 50 V NP0 +/-5%. C0G/NP0 are the same Class I
+    temperature characteristic. Preserve C106202 and other alternatives; project-specific
+    RF/Q requirements need full review. Full-pass datasheet evidence confirms the
+    identity and ratings.
+  datasheet_pages:
+    capacitance_voltage:
+    - 10
+    dimensions:
+    - 5
+    document: Fenghua General Series MLCC specification (shared family copy)
+    how_to_order:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    capacitance: 18 pF
+    dielectric: C0G
+    rated_voltage: 50 V
+    tolerance: +/-5%
+  stock_observed: 727917
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-10-01'
+  visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+    exemplar renders of the same 0402 resistor template (Device:R_Small, Capacitor_SMD:C_0402_1005Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: (see batch report).'
 kicad:
-  hand_solder: ''
+  allow_project_fallback: false
+  hand_solder: Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
   machine_solder: Capacitor_SMD:C_0402_1005Metric
   symbol: Device:C_Small
 lcsc_search: 0402 18pF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad
-manufacturer: YAGEO
+manufacturer: FH (Guangdong Fenghua Advanced Tech)
 manufacturers:
+- manufacturer: FH (Guangdong Fenghua Advanced Tech)
+  part_number: 0402CG180J500NT
 - manufacturer: YAGEO
   part_number: CC0402JRNPO9BN180
 - manufacturer: CCTC
@@ -100,6 +161,16 @@ oomlout_ai_roboclick_1:
   file_test: data/kicad/manifest.yaml
   retries_until_complete: 0
 oomlout_ai_roboclick_2:
+  actions:
+  - command: file_copy
+    delete_before_copy: true
+    exit_on_missing: true
+    file_destination: data/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf
+  description: Copy part-specific source files into the working data directory.
+  file_test: data/datasheet.pdf
+  retries_until_complete: 0
+oomlout_ai_roboclick_3:
   actions:
   - command: run_python
     description: Generate this component's standard SVG and PNG diagrams with working_svg.py.
@@ -189,7 +260,21 @@ oomlout_ai_roboclick_2:
     with deterministic Python actions.
   file_test: data/working_svg_square_pins_300.png
   retries_until_complete: 0
-oomlout_ai_roboclick_3:
+oomlout_ai_roboclick_4:
+  actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0402_18_pico_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
   actions:
   - command: text_jinja_template
     convert_to_pdf: false
@@ -197,11 +282,27 @@ oomlout_ai_roboclick_3:
     dict_data:
       category: capacitor
       category_name: Capacitor
+      datasheet_url: https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8770987757659807744-C1549.pdf
+      dimension_reference:
+        document: Fenghua General Series MLCC specification (C1549)
+        notes: '0402/1005 metric CA: L 1.00+-0.05 mm, W 0.50+-0.05 mm, T 0.50+-0.05
+          mm, terminal WB 0.25+-0.05 mm. C0G 0402 table lists 18 pF at 50 V with the
+          CA thickness code (page 6).'
+        pages:
+        - 4
+        - 5
+        - 6
       dimensions_mm:
+        height: 0.5
         length: 1.0
         width: 0.5
       directory: parts\electronic_capacitor_0402_18_pico_farad
       distributors:
+      - key: lcsc
+        part_number: C1549
+        product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C1549.html
       - key: lcsc
         part_number: C106202
         product_name: 18pF ±5% 50V Ceramic Capacitor NP0 0402
@@ -212,18 +313,63 @@ oomlout_ai_roboclick_3:
         product_name: 18pF ±10% 50V Ceramic Capacitor C0G 0402
         title: LCSC
         url: https://www.lcsc.com/product-detail/C7393840.html
-      - key: lcsc
+      - key: jlcpcb
         part_number: C1549
-        product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
-        title: LCSC
-        url: https://www.lcsc.com/product-detail/C1549.html
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+      electrical:
+        capacitance: 18 pF (180)
+        dielectric: C0G (Class I)
+        polarized: false
+        rated_voltage: 50 V
+        temperature_characteristic: 0+-30 ppm/C referenced to 25 C (C0G)
+        temperature_range: -55 to +125 C
+        tolerance: +-5% (J)
+      file_copy:
+      - file_destination: datasheet.pdf
+        file_source: parts_source/electronic_capacitor_0402_18_pico_farad/datasheet.pdf
+      jlcpcb_selection:
+        compatibility_notes: Existing generic 0402 18 pF capacitor. FH C1549 is 50
+          V C0G +/-5%; previous YAGEO C106202 is 50 V NP0 +/-5%. C0G/NP0 are the same
+          Class I temperature characteristic. Preserve C106202 and other alternatives;
+          project-specific RF/Q requirements need full review. Full-pass datasheet
+          evidence confirms the identity and ratings.
+        datasheet_pages:
+          capacitance_voltage:
+          - 10
+          dimensions:
+          - 5
+          document: Fenghua General Series MLCC specification (shared family copy)
+          how_to_order:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          capacitance: 18 pF
+          dielectric: C0G
+          rated_voltage: 50 V
+          tolerance: +/-5%
+        stock_observed: 727917
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-10-01'
+        visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+          exemplar renders of the same 0402 resistor template (Device:R_Small, Capacitor_SMD:C_0402_1005Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: (see batch report).'
       kicad:
-        hand_solder: ''
+        allow_project_fallback: false
+        hand_solder: Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
         machine_solder: Capacitor_SMD:C_0402_1005Metric
         symbol: Device:C_Small
       lcsc_search: 0402 18pF
-      manufacturer: YAGEO
+      manufacturer: FH (Guangdong Fenghua Advanced Tech)
       manufacturers:
+      - manufacturer: FH (Guangdong Fenghua Advanced Tech)
+        part_number: 0402CG180J500NT
       - manufacturer: YAGEO
         part_number: CC0402JRNPO9BN180
       - manufacturer: CCTC
@@ -248,6 +394,16 @@ oomlout_ai_roboclick_3:
         file_test: data/kicad/manifest.yaml
         retries_until_complete: 0
       oomlout_ai_roboclick_2:
+        actions:
+        - command: file_copy
+          delete_before_copy: true
+          exit_on_missing: true
+          file_destination: data/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_capacitor_0402_100_pico_farad/datasheet.pdf
+        description: Copy part-specific source files into the working data directory.
+        file_test: data/datasheet.pdf
+        retries_until_complete: 0
+      oomlout_ai_roboclick_3:
         actions:
         - command: run_python
           description: Generate this component's standard SVG and PNG diagrams with
@@ -338,17 +494,38 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0402_18_pico_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_capacitor_0402_100_pico_farad
+      package_name_manufacturer: 0402 (1005 metric, CA thickness code)
       part_id: C1
-      part_number_lcsc: C106202
-      part_number_manufacturer: CC0402JRNPO9BN180
+      part_number_jlcpcb: C1549
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+      part_number_lcsc: C1549
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C1549.html
+      part_number_manufacturer: 0402CG180J500NT
       part_numbers_lcsc:
+      - part_number: C1549
+        product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
       - part_number: C106202
         product_name: 18pF ±5% 50V Ceramic Capacitor NP0 0402
       - part_number: C7393840
         product_name: 18pF ±10% 50V Ceramic Capacitor C0G 0402
-      - part_number: C1549
-        product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
       part_numbers_manufacturer:
+      - manufacturer: FH (Guangdong Fenghua Advanced Tech)
+        part_number: 0402CG180J500NT
       - manufacturer: YAGEO
         part_number: CC0402JRNPO9BN180
       - manufacturer: CCTC
@@ -421,19 +598,22 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
-          value: CC0402JRNPO9BN180
+          value: 0402CG180J500NT
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C1549.html
+          value: C1549
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C106202.html
           value: C106202
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C7393840.html
           value: C7393840
-        - title: LCSC
-          url: https://www.lcsc.com/product-detail/C1549.html
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
           value: C1549
         main_image:
           png: data/working_svg_square_pins.png
@@ -442,7 +622,13 @@ oomlout_ai_roboclick_3:
           title: Pinout
         navigation_link: ../../navigation/electronic/capacitor/0402/README.md
         oomp_id: electronic_capacitor_0402_18_pico_farad
-        pins: []
+        pins:
+        - name: '1'
+          number: '1'
+          type: passive
+        - name: '2'
+          number: '2'
+          type: passive
         quick_facts:
         - title: OOMP ID
           value: electronic_capacitor_0402_18_pico_farad
@@ -452,10 +638,12 @@ oomlout_ai_roboclick_3:
           value: '0402'
         - title: Nominal size
           value: 1.0 × 0.5 mm
+        - title: Documented pins
+          value: 2
         repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad
         summary: Capacitor 18 pF 0402 is an OOMP electronic capacitor definition.
           It uses the 0402 package or form factor. Its nominal drawing size is 1.0
-          × 0.5 mm.
+          × 0.5 mm. The definition includes 2 documented pins.
         taxonomy:
         - level: 1
           value: electronic
@@ -465,11 +653,27 @@ oomlout_ai_roboclick_3:
           value: '0402'
         - level: 4
           value: 18_pico_farad
-      product_url: https://www.lcsc.com/product-detail/C106202.html
+      pins:
+        pin_1:
+          name: '1'
+          number: '1'
+          type: passive
+        pin_2:
+          name: '2'
+          number: '2'
+          type: passive
+      product_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
       regenerate_pngs: false
       research_notes:
       - 'LCSC stock research 2026-09: highest-stock listing first (C106202, 2,093,000
         in stock at capture); runners-up follow.'
+      - 'The official JLC page lists Basic Fenghua 0402CG180J500NT (C1549): 18 pF,
+        50 V, C0G, +-5% in 0402; reconfirmed live 2026-10-01.'
+      - The Fenghua ordering code decodes exactly to that suffix (CG = C0G, 180 =
+        18 pF, J = +-5%, 500 = 50 V), and the C0G 0402 table covers 18 pF at 50 V
+        (page 6).
+      - Non-polarized two-terminal chip; the standard built-in 0402 chip renderer
+        draws the package from the verified dimensions.
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -675,6 +879,28 @@ oomlout_ai_roboclick_3:
         - C2
         - C4
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/board_explorer.html
+        board_url: https://github.com/sparkfun/UBW32/blob/master/Hardware/UBW32_MX460_v262.brd
+        github_url: https://github.com/sparkfun/UBW32
+        name: Project sparkfun/UBW32 UBW32 MX460 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+        project_id: oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+        quantity: 2
+        references:
+        - C14
+        - C15
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WiFly-Shield/blob/master/Hardware/SparkFun_WiFly_Shield.brd
+        github_url: https://github.com/sparkfun/WiFly-Shield
+        name: Project sparkfun/WiFly-Shield WiFly Shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+        project_id: oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+        quantity: 2
+        references:
+        - C3
+        - C4
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -682,7 +908,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -695,18 +947,25 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_capacitor_0402_100_pico_farad
 oomp_key: oomp_electronic_capacitor_0402_18_pico_farad
+package_name_manufacturer: 0402 (1005 metric, CA thickness code)
 part_id: C1
-part_number_lcsc: C106202
-part_number_manufacturer: CC0402JRNPO9BN180
+part_number_jlcpcb: C1549
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
+part_number_lcsc: C1549
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C1549.html
+part_number_manufacturer: 0402CG180J500NT
 part_numbers_lcsc:
+- part_number: C1549
+  product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
 - part_number: C106202
   product_name: 18pF ±5% 50V Ceramic Capacitor NP0 0402
 - part_number: C7393840
   product_name: 18pF ±10% 50V Ceramic Capacitor C0G 0402
-- part_number: C1549
-  product_name: 18pF ±5% 50V Ceramic Capacitor C0G 0402
 part_numbers_manufacturer:
+- manufacturer: FH (Guangdong Fenghua Advanced Tech)
+  part_number: 0402CG180J500NT
 - manufacturer: YAGEO
   part_number: CC0402JRNPO9BN180
 - manufacturer: CCTC
@@ -779,19 +1038,22 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
-    value: CC0402JRNPO9BN180
+    value: 0402CG180J500NT
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C1549.html
+    value: C1549
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C106202.html
     value: C106202
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C7393840.html
     value: C7393840
-  - title: LCSC
-    url: https://www.lcsc.com/product-detail/C1549.html
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
     value: C1549
   main_image:
     png: data/working_svg_square_pins.png
@@ -800,7 +1062,13 @@ part_page:
     title: Pinout
   navigation_link: ../../navigation/electronic/capacitor/0402/README.md
   oomp_id: electronic_capacitor_0402_18_pico_farad
-  pins: []
+  pins:
+  - name: '1'
+    number: '1'
+    type: passive
+  - name: '2'
+    number: '2'
+    type: passive
   quick_facts:
   - title: OOMP ID
     value: electronic_capacitor_0402_18_pico_farad
@@ -810,9 +1078,12 @@ part_page:
     value: '0402'
   - title: Nominal size
     value: 1.0 × 0.5 mm
+  - title: Documented pins
+    value: 2
   repository_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_18_pico_farad
   summary: Capacitor 18 pF 0402 is an OOMP electronic capacitor definition. It uses
-    the 0402 package or form factor. Its nominal drawing size is 1.0 × 0.5 mm.
+    the 0402 package or form factor. Its nominal drawing size is 1.0 × 0.5 mm. The
+    definition includes 2 documented pins.
   taxonomy:
   - level: 1
     value: electronic
@@ -822,11 +1093,26 @@ part_page:
     value: '0402'
   - level: 4
     value: 18_pico_farad
-product_url: https://www.lcsc.com/product-detail/C106202.html
+pins:
+  pin_1:
+    name: '1'
+    number: '1'
+    type: passive
+  pin_2:
+    name: '2'
+    number: '2'
+    type: passive
+product_url: https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549
 regenerate_pngs: false
 research_notes:
 - 'LCSC stock research 2026-09: highest-stock listing first (C106202, 2,093,000 in
   stock at capture); runners-up follow.'
+- 'The official JLC page lists Basic Fenghua 0402CG180J500NT (C1549): 18 pF, 50 V,
+  C0G, +-5% in 0402; reconfirmed live 2026-10-01.'
+- The Fenghua ordering code decodes exactly to that suffix (CG = C0G, 180 = 18 pF,
+  J = +-5%, 500 = 50 V), and the C0G 0402 table covers 18 pF at 50 V (page 6).
+- Non-polarized two-terminal chip; the standard built-in 0402 chip renderer draws
+  the package from the verified dimensions.
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -1051,7 +1337,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/board_explorer.html
@@ -1087,5 +1372,27 @@ used_in_projects:
   quantity: 2
   references:
   - C2
+  - C4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/board_explorer.html
+  board_url: https://github.com/sparkfun/UBW32/blob/master/Hardware/UBW32_MX460_v262.brd
+  github_url: https://github.com/sparkfun/UBW32
+  name: Project sparkfun/UBW32 UBW32 MX460 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+  project_id: oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+  quantity: 2
+  references:
+  - C14
+  - C15
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WiFly-Shield/blob/master/Hardware/SparkFun_WiFly_Shield.brd
+  github_url: https://github.com/sparkfun/WiFly-Shield
+  name: Project sparkfun/WiFly-Shield WiFly Shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+  project_id: oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+  quantity: 2
+  references:
+  - C3
   - C4
   version: current

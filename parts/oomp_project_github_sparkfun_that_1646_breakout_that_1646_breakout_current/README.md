@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/THAT_1646_Breakout THAT 1646 Breakout current is a KiCad project containing 45 extracted component records. The catalogue matcher linked 10 physical placements to OOMP parts.
+Project sparkfun/THAT_1646_Breakout THAT 1646 Breakout current is a KiCad project containing 45 extracted component records. The catalogue matcher linked 12 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/THAT_1646_Breakout THAT 1646 Breakout current is a KiCad projec
 | Mounting and locating holes | 2 |
 | Matched OOMP mounting-hole items | 2 |
 | Schematic symbols | 46 |
-| Matched OOMP components | 10 |
-| Unmatched physical components | 11 |
+| Matched OOMP components | 12 |
+| Unmatched physical components | 9 |
 | Front-side placements | 19 |
 | Back-side placements | 2 |
 | Project version | `current` |
@@ -82,7 +82,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | --- | ---: | --- | --- | --- | --- |
 | C1, C2 | 2 | Capacitor 100 nF 0603 | 0.1uF | `THAT_1646_Breakout-import-fps:0603-CAP` | [`electronic_capacitor_0603_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) |
 | C3, C4 | 2 | 10uf NP | 10uf NP | `THAT_1646_Breakout-import-fps:PANASONIC_D` | unmatched |
-| C5, C6 | 2 | 100pF | 100pF | `THAT_1646_Breakout-import-fps:0603-CAP` | unmatched |
+| C5, C6 | 2 | Capacitor 100 pF 0603 | 100pF | `THAT_1646_Breakout-import-fps:0603-CAP` | [`electronic_capacitor_0603_100_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_pico_farad) |
 | D1, D2 | 2 | BAV99 | BAV99 | `THAT_1646_Breakout-import-fps:SOT23-3` | unmatched |
 | FRAME1 | 1 | FRAME-LETTER | FRAME-LETTER | `THAT_1646_Breakout-import-fps:CREATIVE_COMMONS` | unmatched |
 | IC1 | 1 | THAT1646 | THAT1646 | `THAT_1646_Breakout-import-fps:SO08` | unmatched |
@@ -123,7 +123,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 11 physical component records are not yet matched to an OOMP part.
+- 9 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/data/generated_data/browser_research_queue.md)
@@ -132,7 +132,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 3
+- Matched OOMP source parts copied: 4
 
 ## Source files
 

@@ -1,111 +1,5 @@
-count: 37
+count: 34
 components:
-- reference: C1
-  fields:
-    reference: C1
-    value: 12pF
-    footprint: 0603-CAP
-    library_id: kicad_file-eagle-import:12PF-50V-5%(0603)
-    mpn: ''
-    manufacturer: ''
-  match:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
-    proposed_oomp_id: electronic_capacitor_0603_12_pico_farad
-    inferred:
-      kind: capacitor
-      package_size: '0603'
-      value: 12pF
-      mpn: null
-    reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_18_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_22_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_27_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_2200_pico_farad
-      score: 0.2975
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-  generated_directory: components/C1
-- reference: C2
-  fields:
-    reference: C2
-    value: 12pF
-    footprint: 0603-CAP
-    library_id: kicad_file-eagle-import:12PF-50V-5%(0603)
-    mpn: ''
-    manufacturer: ''
-  match:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
-    proposed_oomp_id: electronic_capacitor_0603_12_pico_farad
-    inferred:
-      kind: capacitor
-      package_size: '0603'
-      value: 12pF
-      mpn: null
-    reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_18_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_22_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_27_pico_farad
-      score: 0.2987
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_2200_pico_farad
-      score: 0.2975
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-  generated_directory: components/C2
 - reference: D2
   fields:
     reference: D2
@@ -128,24 +22,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14
+      score: 0.19
+      reasons:
+      - same component family
+    - oomp_id: electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110
+      score: 0.1894
+      reasons:
+      - same component family
+    - oomp_id: electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210
+      score: 0.1894
+      reasons:
+      - same component family
     - oomp_id: electronic_diode_schottky_0402
       score: 0.1868
       reasons:
       - same component family
-    - oomp_id: electronic_diode_rectifier_sma_m4
-      score: 0.1707
-      reasons:
-      - same component family
-    - oomp_id: electronic_diode_schottky_sod_523_1ss400
-      score: 0.1679
-      reasons:
-      - same component family
-    - oomp_id: electronic_diode_schottky_sod_123_ss14
-      score: 0.155
-      reasons:
-      - same component family
-    - oomp_id: electronic_diode_schottky_sod_323_bat54w
-      score: 0.153
+    - oomp_id: electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12
+      score: 0.18
       reasons:
       - same component family
   generated_directory: components/D2
@@ -894,24 +788,27 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_inductor_0805_1_micro_henry
+      score: 0.4538
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_inductor_0805_2_2_micro_henry
+      score: 0.4362
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_inductor_0805_5_6_micro_henry
+      score: 0.4278
+      reasons:
+      - same component family
+      - same package size
     - oomp_id: electronic_inductor_0603_10_micro_henry
       score: 0.3821
       reasons:
       - same component family
-    - oomp_id: electronic_inductor_0806_2_2_micro_henry
-      score: 0.369
-      reasons:
-      - same component family
-    - oomp_id: electronic_inductor_0603_33_nano_henry
-      score: 0.3318
-      reasons:
-      - same component family
-    - oomp_id: electronic_inductor_0603_30_ohm
-      score: 0.3142
-      reasons:
-      - same component family
-    - oomp_id: electronic_inductor_0603_470_ohm
-      score: 0.3105
+    - oomp_id: electronic_inductor_1206_10_micro_henry
+      score: 0.3731
       reasons:
       - same component family
   generated_directory: components/L4
@@ -937,24 +834,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
+    - oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf
+      score: 0.1185
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a
       score: 0.1154
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf
+      score: 0.1148
       reasons:
       - same component family
     - oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
       score: 0.1143
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1085
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
-      score: 0.1084
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138
-      score: 0.1003
+    - oomp_id: electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf
+      score: 0.1142
       reasons:
       - same component family
   generated_directory: components/Q1
@@ -1006,59 +903,6 @@ components:
       - same component family
       - nearby normalized value
   generated_directory: components/R14
-- reference: R17
-  fields:
-    reference: R17
-    value: '2.2'
-    footprint: 0603-RES
-    library_id: kicad_file-eagle-import:2.2OHM-1/10W-5%(0603)
-    mpn: ''
-    manufacturer: ''
-  match:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
-    proposed_oomp_id: electronic_resistor_0603_2_2_ohm
-    inferred:
-      kind: resistor
-      package_size: '0603'
-      value: '2.2'
-      mpn: null
-    reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_resistor_0603_5_6_ohm
-      score: 0.7128
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_22_ohm
-      score: 0.2992
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_220_ohm
-      score: 0.2984
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_2200_ohm
-      score: 0.2977
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_12_ohm
-      score: 0.2976
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-  generated_directory: components/R17
 - reference: R18
   fields:
     reference: R18
@@ -1081,7 +925,19 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_resistor_0603_20_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
     - oomp_id: electronic_resistor_0603_2400_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
+    - oomp_id: electronic_resistor_0603_24_ohm
       score: 0.719
       reasons:
       - same component family
@@ -1094,18 +950,6 @@ components:
       - same package size
       - nearby normalized value
     - oomp_id: electronic_resistor_0603_120_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_200_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_220_ohm
       score: 0.7183
       reasons:
       - same component family
@@ -1134,7 +978,19 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_resistor_0603_20_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
     - oomp_id: electronic_resistor_0603_2400_ohm
+      score: 0.719
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
+    - oomp_id: electronic_resistor_0603_24_ohm
       score: 0.719
       reasons:
       - same component family
@@ -1147,18 +1003,6 @@ components:
       - same package size
       - nearby normalized value
     - oomp_id: electronic_resistor_0603_120_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_200_ohm
-      score: 0.7183
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_resistor_0603_220_ohm
       score: 0.7183
       reasons:
       - same component family
@@ -1325,24 +1169,24 @@ components:
     reasons:
     - Component family was inferred, but package size was not.
     candidates:
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf
-      score: 0.0916
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr
+      score: 0.0968
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf
-      score: 0.0809
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_11_0592_mhz_20_pf_50_ohm_esr
+      score: 0.0963
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf
-      score: 0.0801
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr
+      score: 0.0929
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd
-      score: 0.0782
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_8_mhz_20_pf_70_ohm_esr
+      score: 0.0929
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf
-      score: 0.0743
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr
+      score: 0.0924
       reasons:
       - same component family
   generated_directory: components/Y1

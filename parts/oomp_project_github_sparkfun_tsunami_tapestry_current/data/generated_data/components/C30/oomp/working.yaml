@@ -36,14 +36,48 @@ dimensions_mm:
 directory: parts/electronic_capacitor_0603_10_nano_farad
 distributors:
 - key: lcsc
-  part_number: C5137477
-  product_name: 10nF ±10% 50V Ceramic Capacitor X7R 0603
+  part_number: C57112
   title: LCSC
-  url: https://www.lcsc.com/product-detail/C5137477.html
+  url: https://www.lcsc.com/product-detail/C57112.html
+- key: jlcpcb
+  part_number: C57112
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
 id: electronic_capacitor_0603_10_nano_farad
 id_no_class: electronic_capacitor_0603_10_nano_farad
 id_no_size: electronic_capacitor_0603_10_nano_farad
 id_no_type: electronic_capacitor_0603_10_nano_farad
+jlcpcb_selection:
+  compatibility_notes: Existing generic 0603 10 nF capacitor. FH C57112 is 50 V X7R
+    +/-10%; previous FOJAN C5137477 was also listed as 50 V X7R +/-10%. Preserve C5137477
+    and other alternatives; DC-bias-dependent effective capacitance requires full
+    project-specific review.
+  datasheet_pages:
+    capacitance_voltage:
+    - 10
+    dimensions:
+    - 5
+    document: Fenghua General Series MLCC specification (shared family copy)
+    how_to_order:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    capacitance: 10 nF
+    dielectric: X7R
+    rated_voltage: 50 V
+    tolerance: +/-10%
+  stock_observed: 7112018
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+    exemplar renders of the same 0603 resistor template (Device:R_Small, Capacitor_SMD:C_0603_1608Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: (see batch report).'
 kicad:
   hand_solder: ''
   machine_solder: Capacitor_SMD:C_0603_1608Metric
@@ -52,10 +86,10 @@ lcsc_search: 0603 10nF
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad
-manufacturer: FOJAN
+manufacturer: FH (Guangdong Fenghua Advanced Tech)
 manufacturers:
-- manufacturer: FOJAN
-  part_number: FCC0603B103K500CT
+- manufacturer: FH (Guangdong Fenghua Advanced Tech)
+  part_number: 0603B103K500NT
 md5: 33c290430a925ac7c87bd31db1d1a8b7
 md5_10: 33c290430a
 md5_10_upper: 33C290430A
@@ -177,6 +211,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0603_10_nano_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -189,19 +237,53 @@ oomlout_ai_roboclick_3:
       directory: parts\electronic_capacitor_0603_10_nano_farad
       distributors:
       - key: lcsc
-        part_number: C5137477
-        product_name: 10nF ±10% 50V Ceramic Capacitor X7R 0603
+        part_number: C57112
         title: LCSC
-        url: https://www.lcsc.com/product-detail/C5137477.html
+        url: https://www.lcsc.com/product-detail/C57112.html
+      - key: jlcpcb
+        part_number: C57112
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+      jlcpcb_selection:
+        compatibility_notes: Existing generic 0603 10 nF capacitor. FH C57112 is 50
+          V X7R +/-10%; previous FOJAN C5137477 was also listed as 50 V X7R +/-10%.
+          Preserve C5137477 and other alternatives; DC-bias-dependent effective capacitance
+          requires full project-specific review.
+        datasheet_pages:
+          capacitance_voltage:
+          - 10
+          dimensions:
+          - 5
+          document: Fenghua General Series MLCC specification (shared family copy)
+          how_to_order:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          capacitance: 10 nF
+          dielectric: X7R
+          rated_voltage: 50 V
+          tolerance: +/-10%
+        stock_observed: 7112018
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+          exemplar renders of the same 0603 resistor template (Device:R_Small, Capacitor_SMD:C_0603_1608Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: (see batch report).'
       kicad:
         hand_solder: ''
         machine_solder: Capacitor_SMD:C_0603_1608Metric
         symbol: Device:C_Small
       lcsc_search: 0603 10nF
-      manufacturer: FOJAN
+      manufacturer: FH (Guangdong Fenghua Advanced Tech)
       manufacturers:
-      - manufacturer: FOJAN
-        part_number: FCC0603B103K500CT
+      - manufacturer: FH (Guangdong Fenghua Advanced Tech)
+        part_number: 0603B103K500NT
       name: electronic_capacitor_0603_10_nano_farad
       name_proper: Capacitor 10 nF 0603
       name_readable: Capacitor 10 nF 0603
@@ -310,15 +392,31 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0603_10_nano_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
       part_id: C1
-      part_number_lcsc: C5137477
-      part_number_manufacturer: FCC0603B103K500CT
+      part_number_jlcpcb: C57112
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+      part_number_lcsc: C57112
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C57112.html
+      part_number_manufacturer: 0603B103K500NT
       part_numbers_lcsc:
-      - part_number: C5137477
-        product_name: 10nF ±10% 50V Ceramic Capacitor X7R 0603
+      - part_number: C57112
       part_numbers_manufacturer:
-      - manufacturer: FOJAN
-        part_number: FCC0603B103K500CT
+      - manufacturer: FH (Guangdong Fenghua Advanced Tech)
+        part_number: 0603B103K500NT
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams:
@@ -385,14 +483,17 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
-          value: FCC0603B103K500CT
+          value: 0603B103K500NT
         - title: LCSC
-          url: https://www.lcsc.com/product-detail/C5137477.html
-          value: C5137477
+          url: https://www.lcsc.com/product-detail/C57112.html
+          value: C57112
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+          value: C57112
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -423,11 +524,8 @@ oomlout_ai_roboclick_3:
           value: '0603'
         - level: 4
           value: 10_nano_farad
-      product_url: https://www.lcsc.com/product-detail/C5137477.html
+      product_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
       regenerate_pngs: false
-      research_notes:
-      - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query
-        "0603 10nF" (6,127,400 in stock at capture).'
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -1019,6 +1117,17 @@ oomlout_ai_roboclick_3:
         references:
         - C1
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+        github_url: https://github.com/sparkfun/VoiceBox_Shield
+        name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        quantity: 2
+        references:
+        - C4
+        - C7
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -1026,7 +1135,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -1041,14 +1176,16 @@ oomlout_ai_roboclick_4:
   retries_until_complete: 0
 oomp_key: oomp_electronic_capacitor_0603_10_nano_farad
 part_id: C1
-part_number_lcsc: C5137477
-part_number_manufacturer: FCC0603B103K500CT
+part_number_jlcpcb: C57112
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+part_number_lcsc: C57112
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C57112.html
+part_number_manufacturer: 0603B103K500NT
 part_numbers_lcsc:
-- part_number: C5137477
-  product_name: 10nF ±10% 50V Ceramic Capacitor X7R 0603
+- part_number: C57112
 part_numbers_manufacturer:
-- manufacturer: FOJAN
-  part_number: FCC0603B103K500CT
+- manufacturer: FH (Guangdong Fenghua Advanced Tech)
+  part_number: 0603B103K500NT
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams:
@@ -1115,14 +1252,17 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
-    value: FCC0603B103K500CT
+    value: 0603B103K500NT
   - title: LCSC
-    url: https://www.lcsc.com/product-detail/C5137477.html
-    value: C5137477
+    url: https://www.lcsc.com/product-detail/C57112.html
+    value: C57112
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
+    value: C57112
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -1152,11 +1292,8 @@ part_page:
     value: '0603'
   - level: 4
     value: 10_nano_farad
-product_url: https://www.lcsc.com/product-detail/C5137477.html
+product_url: https://jlcpcb.com/partdetail/58143-0603B103K500NT/C57112
 regenerate_pngs: false
-research_notes:
-- 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0603
-  10nF" (6,127,400 in stock at capture).'
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -1381,7 +1518,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/board_explorer.html
@@ -1801,4 +1937,15 @@ used_in_projects:
   quantity: 1
   references:
   - C1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+  github_url: https://github.com/sparkfun/VoiceBox_Shield
+  name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  quantity: 2
+  references:
+  - C4
+  - C7
   version: current

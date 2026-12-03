@@ -3,7 +3,7 @@
   "generated_by": "kicad_agents.kicad_processing_agent",
   "project": {
     "name": "kicad_file",
-    "directory": "C:\\gh\\oomp_electronic_version_5\\parts\\oomp_project_github_sparkfun_tsunami_tapestry_current",
+    "directory": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_sparkfun_tsunami_tapestry_current",
     "schematic_files": [
       "data/kicad_file.kicad_sch"
     ],
@@ -16,8 +16,8 @@
     "component_count": 179,
     "schematic_symbol_count": 180,
     "pcb_footprint_count": 122,
-    "matched_component_count": 77,
-    "unmatched_physical_component_count": 37,
+    "matched_component_count": 80,
+    "unmatched_physical_component_count": 34,
     "non_physical_symbol_count": 65,
     "mounting_hole_count": 17,
     "dedicated_mounting_hole_count": 15,
@@ -114380,10 +114380,10 @@
         "incomplete_count": 1
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_capacitor_0603_12_pico_farad",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_capacitor_0603_12_pico_farad",
         "inferred": {
           "kind": "capacitor",
@@ -114392,58 +114392,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0603_10_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_27_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_2200_pico_farad",
-            "score": 0.2975,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "capacitor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Capacitor",
       "generated_directory": "components/C1"
     },
@@ -116766,10 +116720,10 @@
         "incomplete_count": 1
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_capacitor_0603_12_pico_farad",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_capacitor_0603_12_pico_farad",
         "inferred": {
           "kind": "capacitor",
@@ -116778,58 +116732,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0603_10_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_18_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_22_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_27_pico_farad",
-            "score": 0.2987,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0603_2200_pico_farad",
-            "score": 0.2975,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "capacitor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Capacitor",
       "generated_directory": "components/C2"
     },
@@ -213681,6 +213589,27 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
+            "score": 0.19,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
+            "score": 0.1894,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
+            "score": 0.1894,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_0402",
             "score": 0.1868,
             "reasons": [
@@ -213688,29 +213617,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_rectifier_sma_m4",
-            "score": 0.1707,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.1679,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.155,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-            "score": 0.153,
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
+            "score": 0.18,
             "reasons": [
               "same component family"
             ]
@@ -265048,6 +264956,30 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0805_1_micro_henry",
+            "score": 0.4538,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.4362,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_5_6_micro_henry",
+            "score": 0.4278,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0603_10_micro_henry",
             "score": 0.3821,
             "reasons": [
@@ -265055,29 +264987,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-            "score": 0.369,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_33_nano_henry",
-            "score": 0.3318,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_30_ohm",
-            "score": 0.3142,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_470_ohm",
-            "score": 0.3105,
+            "oomp_id": "electronic_inductor_1206_10_micro_henry",
+            "score": 0.3731,
             "reasons": [
               "same component family"
             ]
@@ -266711,8 +266622,22 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
+            "score": 0.1185,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
             "score": 0.1154,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
+            "score": 0.1148,
             "reasons": [
               "same component family"
             ]
@@ -266725,22 +266650,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
-            "score": 0.1085,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1084,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-            "score": 0.1003,
+            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf",
+            "score": 0.1142,
             "reasons": [
               "same component family"
             ]
@@ -273417,9 +273328,9 @@
         ],
         "candidates": []
       },
-      "category": "other",
+      "category": "resistor",
       "category_source": "oomp_populate",
-      "category_name": "Other",
+      "category_name": "Resistor",
       "generated_directory": "components/R5"
     },
     {
@@ -274759,9 +274670,9 @@
         ],
         "candidates": []
       },
-      "category": "other",
+      "category": "resistor",
       "category_source": "oomp_populate",
-      "category_name": "Other",
+      "category_name": "Resistor",
       "generated_directory": "components/R6"
     },
     {
@@ -296787,10 +296698,10 @@
         "incomplete_count": 1
       },
       "oomp": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_resistor_0603_2_2_ohm",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_resistor_0603_2_2_ohm",
         "inferred": {
           "kind": "resistor",
@@ -296799,58 +296710,12 @@
           "mpn": null
         },
         "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
+          "Exact OOMP ID constructed from component type, package size, and normalized value."
         ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0603_5_6_ohm",
-            "score": 0.7128,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_22_ohm",
-            "score": 0.2992,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_220_ohm",
-            "score": 0.2984,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_2200_ohm",
-            "score": 0.2977,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_12_ohm",
-            "score": 0.2976,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
+        "candidates": []
       },
       "category": "resistor",
-      "category_source": "unmatched_kicad_hint",
+      "category_source": "oomp_populate",
       "category_name": "Resistor",
       "generated_directory": "components/R17"
     },
@@ -297629,7 +297494,25 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_resistor_0603_20_ohm",
+            "score": 0.719,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
             "oomp_id": "electronic_resistor_0603_2400_ohm",
+            "score": 0.719,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_24_ohm",
             "score": 0.719,
             "reasons": [
               "same component family",
@@ -297648,24 +297531,6 @@
           },
           {
             "oomp_id": "electronic_resistor_0603_120_ohm",
-            "score": 0.7183,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_200_ohm",
-            "score": 0.7183,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_220_ohm",
             "score": 0.7183,
             "reasons": [
               "same component family",
@@ -299000,7 +298865,25 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_resistor_0603_20_ohm",
+            "score": 0.719,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
             "oomp_id": "electronic_resistor_0603_2400_ohm",
+            "score": 0.719,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_24_ohm",
             "score": 0.719,
             "reasons": [
               "same component family",
@@ -299019,24 +298902,6 @@
           },
           {
             "oomp_id": "electronic_resistor_0603_120_ohm",
-            "score": 0.7183,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_200_ohm",
-            "score": 0.7183,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_220_ohm",
             "score": 0.7183,
             "reasons": [
               "same component family",
@@ -312448,9 +312313,9 @@
         ],
         "candidates": []
       },
-      "category": "other",
+      "category": "resistor",
       "category_source": "oomp_populate",
-      "category_name": "Other",
+      "category_name": "Resistor",
       "generated_directory": "components/R28"
     },
     {
@@ -379716,36 +379581,36 @@
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
-            "score": 0.0916,
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr",
+            "score": 0.0968,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
-            "score": 0.0809,
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_11_0592_mhz_20_pf_50_ohm_esr",
+            "score": 0.0963,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
-            "score": 0.0801,
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.0929,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd",
-            "score": 0.0782,
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_8_mhz_20_pf_70_ohm_esr",
+            "score": 0.0929,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf",
-            "score": 0.0743,
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+            "score": 0.0924,
             "reasons": [
               "same component family"
             ]
