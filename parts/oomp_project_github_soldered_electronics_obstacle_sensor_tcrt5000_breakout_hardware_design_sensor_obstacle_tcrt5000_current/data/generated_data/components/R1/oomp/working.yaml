@@ -34,11 +34,52 @@ dimensions_mm:
   length: 1.6
   width: 0.8
 directory: parts/electronic_resistor_0603_300_ohm
-distributors: []
+distributors:
+- key: lcsc
+  part_number: C23025
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C23025.html
+- key: jlcpcb
+  part_number: C23025
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
 id: electronic_resistor_0603_300_ohm
 id_no_class: electronic_resistor_0603_300_ohm
 id_no_size: electronic_resistor_0603_300_ohm
 id_no_type: electronic_resistor_0603_300_ohm
+jlcpcb_selection:
+  compatibility_notes: Generic 0603 300Ω resistor has no established preferred LCSC/MPN.
+    Promote verified Basic C23025. Full pass checks derating and pad geometry.
+  datasheet_pages:
+    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
+      family copy)
+    marking:
+    - 3
+    part_number_system:
+    - 2
+    resistance_range_dimensions:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    Operating Temperature: -55℃~+155℃
+    Power(Watts): 100mW
+    Resistance: 300Ω
+    Temperature Coefficient: ±100ppm/℃
+    Tolerance: ±1%
+    Type: Thick Film Resistor
+    Voltage-Supply(Max): 75V
+  stock_observed: 1672574
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+    exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0603_1608Metric
@@ -47,7 +88,10 @@ lcsc_search: 0603 300Ω
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_300_ohm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_300_ohm
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_300_ohm
-manufacturers: []
+manufacturer: UNI-ROYAL(Uniroyal Elec)
+manufacturers:
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0603WAF3000T5E
 md5: 4445a5ef477f316047e6902e4b59551a
 md5_10: 4445a5ef47
 md5_10_upper: 4445A5EF47
@@ -169,6 +213,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0603_300_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -179,13 +237,58 @@ oomlout_ai_roboclick_3:
         length: 1.6
         width: 0.8
       directory: parts\electronic_resistor_0603_300_ohm
-      distributors: []
+      distributors:
+      - key: lcsc
+        part_number: C23025
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C23025.html
+      - key: jlcpcb
+        part_number: C23025
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+      jlcpcb_selection:
+        compatibility_notes: Generic 0603 300Ω resistor has no established preferred
+          LCSC/MPN. Promote verified Basic C23025. Full pass checks derating and pad
+          geometry.
+        datasheet_pages:
+          document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3
+            (shared family copy)
+          marking:
+          - 3
+          part_number_system:
+          - 2
+          resistance_range_dimensions:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          Operating Temperature: -55℃~+155℃
+          Power(Watts): 100mW
+          Resistance: 300Ω
+          Temperature Coefficient: ±100ppm/℃
+          Tolerance: ±1%
+          Type: Thick Film Resistor
+          Voltage-Supply(Max): 75V
+        stock_observed: 1672574
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+          exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
       kicad:
         hand_solder: ''
         machine_solder: Resistor_SMD:R_0603_1608Metric
         symbol: Device:R_Small
       lcsc_search: 0603 300Ω
-      manufacturers: []
+      manufacturer: UNI-ROYAL(Uniroyal Elec)
+      manufacturers:
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0603WAF3000T5E
       name: electronic_resistor_0603_300_ohm
       name_proper: Resistor 300 Ohm 0603
       name_readable: Resistor 300 Ohm 0603
@@ -294,7 +397,32 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0603_300_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
       part_id: R1
+      part_number_jlcpcb: C23025
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+      part_number_lcsc: C23025
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C23025.html
+      part_number_manufacturer: 0603WAF3000T5E
+      part_numbers_lcsc:
+      - part_number: C23025
+      part_numbers_manufacturer:
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0603WAF3000T5E
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams:
@@ -361,8 +489,17 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
-        identifiers: []
+        has_datasheet: true
+        identifiers:
+        - title: Manufacturer part number
+          url: ''
+          value: 0603WAF3000T5E
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C23025.html
+          value: C23025
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+          value: C23025
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -393,6 +530,7 @@ oomlout_ai_roboclick_3:
           value: '0603'
         - level: 4
           value: 300_ohm
+      product_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
       regenerate_pngs: false
       svg_details:
       - filename_extra: assembly
@@ -619,6 +757,21 @@ oomlout_ai_roboclick_3:
         references:
         - R1
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Digital_Sandbox/blob/master/Hardware/DigitalSandbox.brd
+        github_url: https://github.com/sparkfun/Digital_Sandbox
+        name: Project sparkfun/Digital_Sandbox Digital Sandbox current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current
+        project_id: oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current
+        quantity: 6
+        references:
+        - R8
+        - R9
+        - R10
+        - R11
+        - R12
+        - R17
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -626,7 +779,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -639,8 +818,19 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
 oomp_key: oomp_electronic_resistor_0603_300_ohm
 part_id: R1
+part_number_jlcpcb: C23025
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+part_number_lcsc: C23025
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C23025.html
+part_number_manufacturer: 0603WAF3000T5E
+part_numbers_lcsc:
+- part_number: C23025
+part_numbers_manufacturer:
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0603WAF3000T5E
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams:
@@ -707,8 +897,17 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
-  identifiers: []
+  has_datasheet: true
+  identifiers:
+  - title: Manufacturer part number
+    url: ''
+    value: 0603WAF3000T5E
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C23025.html
+    value: C23025
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
+    value: C23025
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -738,6 +937,7 @@ part_page:
     value: '0603'
   - level: 4
     value: 300_ohm
+product_url: https://jlcpcb.com/partdetail/23752-0603WAF3000T5E/C23025
 regenerate_pngs: false
 svg_details:
 - filename_extra: assembly
@@ -963,7 +1163,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/board_explorer.html
@@ -1020,4 +1219,19 @@ used_in_projects:
   quantity: 1
   references:
   - R1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Digital_Sandbox/blob/master/Hardware/DigitalSandbox.brd
+  github_url: https://github.com/sparkfun/Digital_Sandbox
+  name: Project sparkfun/Digital_Sandbox Digital Sandbox current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current
+  project_id: oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current
+  quantity: 6
+  references:
+  - R8
+  - R9
+  - R10
+  - R11
+  - R12
+  - R17
   version: current

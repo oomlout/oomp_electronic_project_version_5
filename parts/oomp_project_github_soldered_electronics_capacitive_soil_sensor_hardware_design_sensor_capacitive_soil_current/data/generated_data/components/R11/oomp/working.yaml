@@ -36,14 +36,51 @@ dimensions_mm:
 directory: parts/electronic_resistor_0603_47000_ohm
 distributors:
 - key: lcsc
-  part_number: C2907042
-  product_name: 47kΩ ±1% 100mW 0603 Thick Film Resistor
+  part_number: C25819
   title: LCSC
-  url: https://www.lcsc.com/product-detail/C2907042.html
+  url: https://www.lcsc.com/product-detail/C25819.html
+- key: jlcpcb
+  part_number: C25819
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
 id: electronic_resistor_0603_47000_ohm
 id_no_class: electronic_resistor_0603_47000_ohm
 id_no_size: electronic_resistor_0603_47000_ohm
 id_no_type: electronic_resistor_0603_47000_ohm
+jlcpcb_selection:
+  compatibility_notes: Generic 0603 47kΩ resistor formerly preferred C2907042. Promote
+    verified Basic C25819 and retain C2907042 as an alternative. Full pass checks
+    derating and pad geometry.
+  datasheet_pages:
+    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
+      family copy)
+    marking:
+    - 3
+    part_number_system:
+    - 2
+    resistance_range_dimensions:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    Operating Temperature: -55℃~+155℃
+    Power(Watts): 100mW
+    Resistance: 47kΩ
+    Temperature Coefficient: ±100ppm/℃
+    Tolerance: ±1%
+    Type: Thick Film Resistor
+    Voltage-Supply(Max): 75V
+  stock_observed: 1769862
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+    exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0603_1608Metric
@@ -52,10 +89,10 @@ lcsc_search: 0603 47kΩ
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_47000_ohm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_47000_ohm
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_47000_ohm
-manufacturer: FOJAN
+manufacturer: UNI-ROYAL(Uniroyal Elec)
 manufacturers:
-- manufacturer: FOJAN
-  part_number: FRC0603F4702TS
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0603WAF4702T5E
 md5: cb6d6ecee78f82a38c256f006416138b
 md5_10: cb6d6ecee7
 md5_10_upper: CB6D6ECEE7
@@ -177,6 +214,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0603_47000_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -189,19 +240,56 @@ oomlout_ai_roboclick_3:
       directory: parts\electronic_resistor_0603_47000_ohm
       distributors:
       - key: lcsc
-        part_number: C2907042
-        product_name: 47kΩ ±1% 100mW 0603 Thick Film Resistor
+        part_number: C25819
         title: LCSC
-        url: https://www.lcsc.com/product-detail/C2907042.html
+        url: https://www.lcsc.com/product-detail/C25819.html
+      - key: jlcpcb
+        part_number: C25819
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+      jlcpcb_selection:
+        compatibility_notes: Generic 0603 47kΩ resistor formerly preferred C2907042.
+          Promote verified Basic C25819 and retain C2907042 as an alternative. Full
+          pass checks derating and pad geometry.
+        datasheet_pages:
+          document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3
+            (shared family copy)
+          marking:
+          - 3
+          part_number_system:
+          - 2
+          resistance_range_dimensions:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          Operating Temperature: -55℃~+155℃
+          Power(Watts): 100mW
+          Resistance: 47kΩ
+          Temperature Coefficient: ±100ppm/℃
+          Tolerance: ±1%
+          Type: Thick Film Resistor
+          Voltage-Supply(Max): 75V
+        stock_observed: 1769862
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+          exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
       kicad:
         hand_solder: ''
         machine_solder: Resistor_SMD:R_0603_1608Metric
         symbol: Device:R_Small
       lcsc_search: 0603 47kΩ
-      manufacturer: FOJAN
+      manufacturer: UNI-ROYAL(Uniroyal Elec)
       manufacturers:
-      - manufacturer: FOJAN
-        part_number: FRC0603F4702TS
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0603WAF4702T5E
       name: electronic_resistor_0603_47000_ohm
       name_proper: Resistor 47000 Ohm 0603
       name_readable: Resistor 47000 Ohm 0603
@@ -310,15 +398,32 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0603_47000_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
       part_id: R1
-      part_number_lcsc: C2907042
-      part_number_manufacturer: FRC0603F4702TS
+      part_number_jlcpcb: C25819
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+      part_number_lcsc: C25819
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C25819.html
+      part_number_manufacturer: 0603WAF4702T5E
       part_numbers_lcsc:
-      - part_number: C2907042
-        product_name: 47kΩ ±1% 100mW 0603 Thick Film Resistor
+      - part_number: C25819
       part_numbers_manufacturer:
-      - manufacturer: FOJAN
-        part_number: FRC0603F4702TS
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0603WAF4702T5E
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams:
@@ -385,14 +490,17 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
-          value: FRC0603F4702TS
+          value: 0603WAF4702T5E
         - title: LCSC
-          url: https://www.lcsc.com/product-detail/C2907042.html
-          value: C2907042
+          url: https://www.lcsc.com/product-detail/C25819.html
+          value: C25819
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+          value: C25819
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -423,11 +531,8 @@ oomlout_ai_roboclick_3:
           value: '0603'
         - level: 4
           value: 47000_ohm
-      product_url: https://www.lcsc.com/product-detail/C2907042.html
+      product_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
       regenerate_pngs: false
-      research_notes:
-      - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query
-        "0603 47KΩ" (8,713,000 in stock at capture).'
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -894,6 +999,97 @@ oomlout_ai_roboclick_3:
         references:
         - R6
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/board_explorer.html
+        board_url: https://github.com/sparkfun/LTC4150_Coulomb_Counter_BOB/blob/master/Hardware/LTC4150_BOB.brd
+        github_url: https://github.com/sparkfun/LTC4150_Coulomb_Counter_BOB
+        name: Project sparkfun/LTC4150_Coulomb_Counter_BOB LTC4150 BOB current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current
+        project_id: oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current
+        quantity: 2
+        references:
+        - R4
+        - R8
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/board_explorer.html
+        board_url: https://github.com/sparkfun/LTE_Cat_M1_Shield/blob/main/Hardware/lte_cat_m1_shield_sara-r4.brd
+        github_url: https://github.com/sparkfun/LTE_Cat_M1_Shield
+        name: Project sparkfun/LTE_Cat_M1_Shield lte cat m1 shield sara r4 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+        project_id: oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+        quantity: 1
+        references:
+        - R1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Pi_Servo_Hat/blob/master/Hardware/Pi_Servo_pHAT.brd
+        github_url: https://github.com/sparkfun/Pi_Servo_Hat
+        name: Project sparkfun/Pi_Servo_Hat Pi Servo p HAT current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current
+        project_id: oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current
+        quantity: 4
+        references:
+        - R3
+        - R7
+        - R9
+        - R14
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Hardware/SparkFun_Transparent_Graphical_OLED_Breakout.brd
+        github_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED
+        name: Project sparkfun/Qwiic_Transparent_Graphical_OLED Spark Fun Transparent
+          Graphical OLED Breakout current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current
+        project_id: oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current
+        quantity: 1
+        references:
+        - R1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SAMD21_Dev_Breakout/blob/master/Hardware/sparkfun-samd21-pro-breakout.brd
+        github_url: https://github.com/sparkfun/SAMD21_Dev_Breakout
+        name: Project sparkfun/SAMD21_Dev_Breakout sparkfun samd21 pro breakout current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current
+        project_id: oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current
+        quantity: 1
+        references:
+        - R5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SAMD21_Mini_Breakout/blob/master/Hardware/sparkfun-samd21-mini-breakout.brd
+        github_url: https://github.com/sparkfun/SAMD21_Mini_Breakout
+        name: Project sparkfun/SAMD21_Mini_Breakout sparkfun samd21 mini breakout
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current
+        project_id: oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current
+        quantity: 1
+        references:
+        - R7
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS/blob/main/Hardware/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS.brd
+        github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS
+        name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS Spark Fun Qwiic
+          CO2 Sensor XENSIV PAS current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current
+        project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current
+        quantity: 1
+        references:
+        - R1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+        github_url: https://github.com/sparkfun/WAV_Trigger
+        name: Project sparkfun/WAV_Trigger wavtrigger current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        quantity: 5
+        references:
+        - R1
+        - R2
+        - R3
+        - R4
+        - R5
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -901,7 +1097,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -914,16 +1136,19 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
 oomp_key: oomp_electronic_resistor_0603_47000_ohm
 part_id: R1
-part_number_lcsc: C2907042
-part_number_manufacturer: FRC0603F4702TS
+part_number_jlcpcb: C25819
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+part_number_lcsc: C25819
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C25819.html
+part_number_manufacturer: 0603WAF4702T5E
 part_numbers_lcsc:
-- part_number: C2907042
-  product_name: 47kΩ ±1% 100mW 0603 Thick Film Resistor
+- part_number: C25819
 part_numbers_manufacturer:
-- manufacturer: FOJAN
-  part_number: FRC0603F4702TS
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0603WAF4702T5E
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams:
@@ -990,14 +1215,17 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
-    value: FRC0603F4702TS
+    value: 0603WAF4702T5E
   - title: LCSC
-    url: https://www.lcsc.com/product-detail/C2907042.html
-    value: C2907042
+    url: https://www.lcsc.com/product-detail/C25819.html
+    value: C25819
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
+    value: C25819
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -1027,11 +1255,8 @@ part_page:
     value: '0603'
   - level: 4
     value: 47000_ohm
-product_url: https://www.lcsc.com/product-detail/C2907042.html
+product_url: https://jlcpcb.com/partdetail/26562-0603WAF4702T5E/C25819
 regenerate_pngs: false
-research_notes:
-- 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0603
-  47KΩ" (8,713,000 in stock at capture).'
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -1256,7 +1481,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_ch334_f_breakout_pcb_adafruit_ch334_f_mini_2_port_usb_hub_breakout_current/board_explorer.html
@@ -1549,4 +1773,94 @@ used_in_projects:
   quantity: 1
   references:
   - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/board_explorer.html
+  board_url: https://github.com/sparkfun/LTC4150_Coulomb_Counter_BOB/blob/master/Hardware/LTC4150_BOB.brd
+  github_url: https://github.com/sparkfun/LTC4150_Coulomb_Counter_BOB
+  name: Project sparkfun/LTC4150_Coulomb_Counter_BOB LTC4150 BOB current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current
+  project_id: oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current
+  quantity: 2
+  references:
+  - R4
+  - R8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/board_explorer.html
+  board_url: https://github.com/sparkfun/LTE_Cat_M1_Shield/blob/main/Hardware/lte_cat_m1_shield_sara-r4.brd
+  github_url: https://github.com/sparkfun/LTE_Cat_M1_Shield
+  name: Project sparkfun/LTE_Cat_M1_Shield lte cat m1 shield sara r4 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+  project_id: oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current
+  quantity: 1
+  references:
+  - R1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Pi_Servo_Hat/blob/master/Hardware/Pi_Servo_pHAT.brd
+  github_url: https://github.com/sparkfun/Pi_Servo_Hat
+  name: Project sparkfun/Pi_Servo_Hat Pi Servo p HAT current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current
+  project_id: oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current
+  quantity: 4
+  references:
+  - R3
+  - R7
+  - R9
+  - R14
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED/blob/master/Hardware/SparkFun_Transparent_Graphical_OLED_Breakout.brd
+  github_url: https://github.com/sparkfun/Qwiic_Transparent_Graphical_OLED
+  name: Project sparkfun/Qwiic_Transparent_Graphical_OLED Spark Fun Transparent Graphical
+    OLED Breakout current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current
+  project_id: oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current
+  quantity: 1
+  references:
+  - R1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SAMD21_Dev_Breakout/blob/master/Hardware/sparkfun-samd21-pro-breakout.brd
+  github_url: https://github.com/sparkfun/SAMD21_Dev_Breakout
+  name: Project sparkfun/SAMD21_Dev_Breakout sparkfun samd21 pro breakout current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current
+  project_id: oomp_project_github_sparkfun_samd21_dev_breakout_sparkfun_samd21_pro_breakout_current
+  quantity: 1
+  references:
+  - R5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SAMD21_Mini_Breakout/blob/master/Hardware/sparkfun-samd21-mini-breakout.brd
+  github_url: https://github.com/sparkfun/SAMD21_Mini_Breakout
+  name: Project sparkfun/SAMD21_Mini_Breakout sparkfun samd21 mini breakout current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current
+  project_id: oomp_project_github_sparkfun_samd21_mini_breakout_sparkfun_samd21_mini_breakout_current
+  quantity: 1
+  references:
+  - R7
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS/blob/main/Hardware/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS.brd
+  github_url: https://github.com/sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS
+  name: Project sparkfun/SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS Spark Fun Qwiic CO2
+    Sensor XENSIV PAS current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current
+  project_id: oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current
+  quantity: 1
+  references:
+  - R1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+  github_url: https://github.com/sparkfun/WAV_Trigger
+  name: Project sparkfun/WAV_Trigger wavtrigger current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  quantity: 5
+  references:
+  - R1
+  - R2
+  - R3
+  - R4
+  - R5
   version: current
