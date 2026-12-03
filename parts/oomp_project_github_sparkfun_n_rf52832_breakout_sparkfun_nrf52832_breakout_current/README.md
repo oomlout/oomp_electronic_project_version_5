@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/nRF52832_Breakout sparkfun nrf52832 breakout current is a KiCad project containing 81 extracted component records. The catalogue matcher linked 18 physical placements to OOMP parts.
+Project sparkfun/nRF52832_Breakout sparkfun nrf52832 breakout current is a KiCad project containing 81 extracted component records. The catalogue matcher linked 23 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/nRF52832_Breakout sparkfun nrf52832 breakout current is a KiCad
 | Mounting and locating holes | 0 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 82 |
-| Matched OOMP components | 18 |
-| Unmatched physical components | 15 |
+| Matched OOMP components | 23 |
+| Unmatched physical components | 10 |
 | Front-side placements | 33 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -76,10 +76,10 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C1 | 1 | Capacitor 1 uF 0603 | 1.0uF | `sparkfun-nrf52832-breakout-import-fps:0603` | [`electronic_capacitor_0603_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad) |
 | C2 | 1 | Capacitor 2.2 uF 0603 | 2.2uF | `sparkfun-nrf52832-breakout-import-fps:0603` | [`electronic_capacitor_0603_2_2_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_2_2_micro_farad) |
 | C3, C15, C16 | 3 | Capacitor 100 nF 0402 | 0.1uF | `sparkfun-nrf52832-breakout-import-fps:0402` | [`electronic_capacitor_0402_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) |
-| C5 | 1 | 100pF | 100pF | `sparkfun-nrf52832-breakout-import-fps:0402` | unmatched |
+| C5 | 1 | Capacitor 100 pF 0402 | 100pF | `sparkfun-nrf52832-breakout-import-fps:0402` | [`electronic_capacitor_0402_100_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_pico_farad) |
 | C6 | 1 | Capacitor 1 uF 0402 | 1.0uF | `sparkfun-nrf52832-breakout-import-fps:0402` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
-| C7, C8 | 2 | 180pF | 180pF | `sparkfun-nrf52832-breakout-import-fps:0603` | unmatched |
-| C9, C10 | 2 | 6pF | 6pF | `sparkfun-nrf52832-breakout-import-fps:0402` | unmatched |
+| C7, C8 | 2 | Capacitor 180 pF 0603 | 180pF | `sparkfun-nrf52832-breakout-import-fps:0603` | [`electronic_capacitor_0603_180_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_180_pico_farad) |
+| C9, C10 | 2 | Capacitor 6 pF 0402 | 6pF | `sparkfun-nrf52832-breakout-import-fps:0402` | [`electronic_capacitor_0402_6_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_6_pico_farad) |
 | C11 | 1 | 0.8pF | 0.8pF | `sparkfun-nrf52832-breakout-import-fps:0402` | unmatched |
 | C13, C14 | 2 | Capacitor 15 pF 0402 | 15pF | `sparkfun-nrf52832-breakout-import-fps:0402` | [`electronic_capacitor_0402_15_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_pico_farad) |
 | C17 | 1 | Capacitor 4.7 uF 0603 | 4.7uF | `sparkfun-nrf52832-breakout-import-fps:0603` | [`electronic_capacitor_0603_4_7_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_7_micro_farad) |
@@ -131,7 +131,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 15 physical component records are not yet matched to an OOMP part.
+- 10 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/generated_data/browser_research_queue.md)
@@ -140,7 +140,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 13
+- Matched OOMP source parts copied: 16
 
 ## Source files
 

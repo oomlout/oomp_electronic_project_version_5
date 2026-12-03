@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/OpenPIR Spark Fun Open PIR NCS36000 current is a KiCad project containing 51 extracted component records. The catalogue matcher linked 17 physical placements to OOMP parts.
+Project sparkfun/OpenPIR Spark Fun Open PIR NCS36000 current is a KiCad project containing 51 extracted component records. The catalogue matcher linked 18 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/OpenPIR Spark Fun Open PIR NCS36000 current is a KiCad project 
 | Mounting and locating holes | 7 |
 | Matched OOMP mounting-hole items | 5 |
 | Schematic symbols | 52 |
-| Matched OOMP components | 17 |
-| Unmatched physical components | 9 |
+| Matched OOMP components | 18 |
+| Unmatched physical components | 8 |
 | Front-side placements | 21 |
 | Back-side placements | 1 |
 | Project version | `current` |
@@ -102,11 +102,11 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | FRAME1 | 1 | FRAME-LETTER | FRAME-LETTER | `SparkFun-OpenPIR-NCS36000-import-fps:CREATIVE_COMMONS` | unmatched |
 | J2 | 1 | SparkFun-OpenPIR-NCS36000-import-fps:JST-4-PTH-VERT-NS |  | `SparkFun-OpenPIR-NCS36000-import-fps:JST-4-PTH-VERT-NS` | unmatched |
 | J8 | 1 | Connector Header PZ2.54-S04P-A60 |  | `SparkFun-OpenPIR-NCS36000-import-fps:1X04_NO_SILK_ALL_ROUND` | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
-| R1, R3 | 2 | electronic resistor 0603 10000 ohm | 10k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R1, R3 | 2 | Resistor 10000 Ohm 0603 | 10k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R2 | 1 | Resistor 560000 Ohm 0603 | 560k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | [`electronic_resistor_0603_560000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_560000_ohm) |
 | R4, R7 | 2 | 1M | 1M | `SparkFun-OpenPIR-NCS36000-import-fps:TRIMPOT-TC33X` | unmatched |
 | R5 | 1 | 43k | 43k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | unmatched |
-| R6 | 1 | 51k | 51k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | unmatched |
+| R6 | 1 | Resistor 51000 Ohm 0603 | 51k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | [`electronic_resistor_0603_51000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_51000_ohm) |
 | R8 | 1 | Resistor 1000 Ohm 0603 | 1k | `SparkFun-OpenPIR-NCS36000-import-fps:0603` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
 | S1 | 1 | SparkFun-OpenPIR-NCS36000-import-fps:SWITCH-SPST-SMD-A |  | `SparkFun-OpenPIR-NCS36000-import-fps:SWITCH-SPST-SMD-A` | unmatched |
 | U1 | 1 | NCS36000 | NCS36000 | `SparkFun-OpenPIR-NCS36000-import-fps:SO14` | unmatched |
@@ -141,7 +141,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 9 physical component records are not yet matched to an OOMP part.
+- 8 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/data/generated_data/browser_research_queue.md)
@@ -150,7 +150,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 9
+- Matched OOMP source parts copied: 10
 
 ## Source files
 

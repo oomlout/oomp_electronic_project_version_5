@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/OpenLog_Artemis Spark Fun Artemis Open Log current is a KiCad project containing 213 extracted component records. The catalogue matcher linked 58 physical placements to OOMP parts.
+Project sparkfun/OpenLog_Artemis Spark Fun Artemis Open Log current is a KiCad project containing 213 extracted component records. The catalogue matcher linked 59 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/OpenLog_Artemis Spark Fun Artemis Open Log current is a KiCad p
 | Mounting and locating holes | 10 |
 | Matched OOMP mounting-hole items | 6 |
 | Schematic symbols | 174 |
-| Matched OOMP components | 58 |
-| Unmatched physical components | 30 |
+| Matched OOMP components | 59 |
+| Unmatched physical components | 29 |
 | Front-side placements | 37 |
 | Back-side placements | 42 |
 | Project version | `current` |
@@ -106,7 +106,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C29, C30 | 2 | Capacitor 15 pF 0402 | 15pF | `SparkFun_Artemis_OpenLog-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_15_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_15_pico_farad) |
 | C32 | 1 | Capacitor 10 uF 0402 | 10uF | `SparkFun_Artemis_OpenLog-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_10_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_micro_farad) |
 | C40 | 1 | Capacitor 10 nF 0402 | 10nF | `SparkFun_Artemis_OpenLog-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_nano_farad) |
-| C44 | 1 | 1.0nF | 1.0nF | `SparkFun_Artemis_OpenLog-import-fps:0402-TIGHT` | unmatched |
+| C44 | 1 | Capacitor 1 nF 0402 | 1.0nF | `SparkFun_Artemis_OpenLog-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_nano_farad) |
 | D1, D3 | 2 | 3A/10V/280mV | 3A/10V/280mV | `SparkFun_Artemis_OpenLog-import-fps:SOD-323` | unmatched |
 | D2, D11 | 2 | LED Yellow 0603 | Yellow | `SparkFun_Artemis_OpenLog-import-fps:LED-0603` | [`electronic_led_0603_yellow`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_yellow) |
 | D6 | 1 | 1A/23V/620mV | 1A/23V/620mV | `SparkFun_Artemis_OpenLog-import-fps:SOD-323` | unmatched |
@@ -177,7 +177,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 30 physical component records are not yet matched to an OOMP part.
+- 29 physical component records are not yet matched to an OOMP part.
 - The extractor reports 20 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/data/generated_data/lcsc_review.yaml)
@@ -187,7 +187,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 26
+- Matched OOMP source parts copied: 27
 
 ## Source files
 

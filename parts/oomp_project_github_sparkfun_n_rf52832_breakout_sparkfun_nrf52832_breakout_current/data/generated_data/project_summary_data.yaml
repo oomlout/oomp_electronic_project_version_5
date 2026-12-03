@@ -8,7 +8,7 @@ project:
   github_url: https://github.com/sparkfun/nRF52832_Breakout/blob/main/Hardware/sparkfun-nrf52832-breakout.brd
   version: current
   git_ref: main
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -17,8 +17,8 @@ summary:
   component_count: 81
   schematic_symbol_count: 82
   pcb_footprint_count: 48
-  matched_component_count: 18
-  unmatched_physical_component_count: 15
+  matched_component_count: 23
+  unmatched_physical_component_count: 10
   non_physical_symbol_count: 48
   mounting_hole_count: 0
   dedicated_mounting_hole_count: 0
@@ -713,7 +713,7 @@ placement:
     x: 6.5024
     y: -41.91
     rotation: 90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0402_100_pico_farad
     bounds:
       min_x: 5.827
       min_y: -43.1354
@@ -1143,7 +1143,7 @@ placement:
     x: 5.715
     y: -24.13
     rotation: -90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0603_180_pico_farad
     bounds:
       min_x: 4.9896
       min_y: -25.7554
@@ -1358,7 +1358,7 @@ placement:
     x: 12.7
     y: -24.13
     rotation: -90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0603_180_pico_farad
     bounds:
       min_x: 11.9746
       min_y: -25.7554
@@ -1573,7 +1573,7 @@ placement:
     x: 4.445
     y: -43.18
     rotation: -180.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0402_6_pico_farad
     bounds:
       min_x: 3.2196
       min_y: -43.8554
@@ -1790,7 +1790,7 @@ placement:
     x: 4.445
     y: -39.4716
     rotation: -180.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0402_6_pico_farad
     bounds:
       min_x: 3.2196
       min_y: -40.147
@@ -13771,6 +13771,7 @@ board_png:
   image_file: data/generated_data/src/board.png
   width_px: 744
   height_px: 1600
+  skipped_existing: true
 board_pins:
   available: true
   image_file: data/generated_data/src/board_pins.svg
@@ -13791,6 +13792,7 @@ board_pins_png:
   image_file: data/generated_data/src/board_pins.png
   width_px: 744
   height_px: 1600
+  skipped_existing: true
 board_bottom:
   available: true
   image_file: data/generated_data/src/board_bottom.svg
@@ -13811,6 +13813,7 @@ board_bottom_png:
   image_file: data/generated_data/src/board_bottom.png
   width_px: 744
   height_px: 1600
+  skipped_existing: true
 board_pins_bottom:
   available: true
   image_file: data/generated_data/src/board_pins_bottom.svg
@@ -13831,6 +13834,7 @@ board_pins_bottom_png:
   image_file: data/generated_data/src/board_pins_bottom.png
   width_px: 744
   height_px: 1600
+  skipped_existing: true
 board_mechanical:
   available: true
   image_file: data/generated_data/src/board_mechanical.svg
@@ -13856,6 +13860,7 @@ board_mechanical_png:
   image_file: data/generated_data/src/board_mechanical.png
   width_px: 794
   height_px: 1600
+  skipped_existing: true
 schematic:
   available: true
   image_file: data/generated_data/src/schematic.svg
@@ -13909,11 +13914,11 @@ bom:
   - C15
   - C16
   quantity: 3
-- description: 100pF
+- description: Capacitor 100 pF 0402
   value: 100pF
   footprint: sparkfun-nrf52832-breakout-import-fps:0402
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0402_100_pico_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_pico_farad
   references:
   - C5
   quantity: 1
@@ -13925,20 +13930,20 @@ bom:
   references:
   - C6
   quantity: 1
-- description: 180pF
+- description: Capacitor 180 pF 0603
   value: 180pF
   footprint: sparkfun-nrf52832-breakout-import-fps:0603
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0603_180_pico_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_180_pico_farad
   references:
   - C7
   - C8
   quantity: 2
-- description: 6pF
+- description: Capacitor 6 pF 0402
   value: 6pF
   footprint: sparkfun-nrf52832-breakout-import-fps:0402
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0402_6_pico_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_6_pico_farad
   references:
   - C9
   - C10
@@ -14249,12 +14254,12 @@ nets:
 generated_text:
   overview: Project sparkfun/nRF52832_Breakout sparkfun nrf52832 breakout current
     is a KiCad project containing 81 extracted component records. The catalogue matcher
-    linked 18 physical placements to OOMP parts.
+    linked 23 physical placements to OOMP parts.
   design_notes:
   - The extracted board outline is approximately 17.78 mm by 52.07 mm.
   - Placement data contains 33 front-side and 0 back-side components.
   review_notes:
-  - 15 physical component records are not yet matched to an OOMP part.
+  - 10 physical component records are not yet matched to an OOMP part.
 style:
   format_version: 1
   name: OOMP project summary
@@ -14288,163 +14293,77 @@ style:
     leader_stroke_width_mm: 0.12
     origin_axis_length_mm: 5.0
 source_manifest:
-  format_version: 1
+  format_version: 2
   source_filenames:
   - working.yaml
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
-  - working_svg_outline.svg
-  image_filenames:
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
+  image_filenames: []
   parts:
   - oomp_id: electronic_capacitor_0402_100_nano_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0402_100_pico_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0402_15_pico_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0402_1_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0402_6_pico_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0603_180_pico_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_1_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_2_2_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_4_7_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_17_pin
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_led_0603_blue
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_led_0603_red
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0603_1000_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
 repository_links:
-  repository: https://github.com/oomlout/oomp_electronic_version_5
+  repository: https://github.com/oomlout/oomp_electronic_project_version_5
   part: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current
   kicad_original: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/original
   kicad_oomp: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/data/oomp_design

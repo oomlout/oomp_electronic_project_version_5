@@ -106,7 +106,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | J1 | 1 | MICROVIEW-16ND | MICROVIEW-16ND | `SparkFun_MicroViewUSB-import-fps:MV-DIP16-NODIMENSION` | unmatched |
 | JP1 | 1 | USBA-SMD-MALE | USBA-SMD-MALE | `SparkFun_MicroViewUSB-import-fps:USB-A-SMT-MALE` | unmatched |
 | Q1 | 1 | 2N7002PW | 2N7002PW | `SparkFun_MicroViewUSB-import-fps:SOT323` | unmatched |
-| R1, R2 | 2 | electronic resistor 0603 10000 ohm | 10K | `SparkFun_MicroViewUSB-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R1, R2 | 2 | Resistor 10000 Ohm 0603 | 10K | `SparkFun_MicroViewUSB-import-fps:0603-RES` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R3, R4, R5 | 3 | Resistor 1000 Ohm 0603 | 1K | `SparkFun_MicroViewUSB-import-fps:0603-RES` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
 | R6, R7 | 2 | Resistor 27 Ohm 0603 | 27 | `SparkFun_MicroViewUSB-import-fps:0603-RES` | [`electronic_resistor_0603_27_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_27_ohm) |
 | U1 | 1 | FT231XS | FT231XS | `SparkFun_MicroViewUSB-import-fps:SSOP20_L` | unmatched |

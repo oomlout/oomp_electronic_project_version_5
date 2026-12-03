@@ -12,7 +12,7 @@
     "Record uncertain results as unresolved instead of guessing.",
     "Download PDFs with the browser, then import them with the import-datasheet command documented in AGENT_GUIDE.md."
   ],
-  "task_count": 19,
+  "task_count": 14,
   "tasks": [
     {
       "task_id": "component_research_1",
@@ -31,11 +31,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "",
       "candidate_oomp_ids": [
-        "electronic_capacitor_8_mm_diameter_6_5_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_6_3_mm_diameter_5_4_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_6_3_mm_diameter_7_7_mm_tall_electrolytic_220_micro_farad_10_volt",
-        "electronic_capacitor_0402_10_micro_farad",
-        "electronic_capacitor_0402_1_micro_farad"
+        "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+        "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_63_volt",
+        "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_100_micro_farad_100_volt",
+        "electronic_capacitor_18_mm_diameter_30_mm_tall_electrolytic_100_micro_farad_400_volt",
+        "electronic_capacitor_3528_avx_b_tantalum_100_micro_farad_10_volt_avx_tajb107m010rnej"
       ],
       "required_result": {
         "manufacturer": "",
@@ -85,23 +85,23 @@
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
-        "C19"
+        "Q5"
       ],
-      "value": "1nF",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:1206",
-      "query": "1nF MicroMod-Ethernet-Function-Board-W5500-import-fps:1206",
+      "value": "20V/4.2A/52mΩ/1.4W",
+      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3",
+      "query": "20V/4.2A/52mΩ/1.4W MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3",
       "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=1nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A1206",
-        "datasheet_search": "https://www.google.com/search?q=1nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A1206+datasheet+pdf"
+        "lcsc_search": "https://www.lcsc.com/search?q=20V%2F4.2A%2F52m%CE%A9%2F1.4W+MicroMod-Ethernet-Function-Board-W5500-import-fps%3ASOT23-3",
+        "datasheet_search": "https://www.google.com/search?q=20V%2F4.2A%2F52m%CE%A9%2F1.4W+MicroMod-Ethernet-Function-Board-W5500-import-fps%3ASOT23-3+datasheet+pdf"
       },
       "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_1206_1_nano_farad",
+      "proposed_oomp_id": "",
       "candidate_oomp_ids": [
-        "electronic_capacitor_0603_18_pico_farad",
-        "electronic_capacitor_0603_10_pico_farad",
-        "electronic_capacitor_0603_47_pico_farad",
-        "electronic_capacitor_0603_22_pico_farad",
-        "electronic_capacitor_0603_27_pico_farad"
+        "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
+        "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_1_9_amp_onsemi_fqd2n60ctm",
+        "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
+        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+        "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf"
       ],
       "required_result": {
         "manufacturer": "",
@@ -118,72 +118,6 @@
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
-        "L1"
-      ],
-      "value": "2.2uH",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:0805-WIDE",
-      "query": "2.2uH MicroMod-Ethernet-Function-Board-W5500-import-fps:0805-WIDE",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=2.2uH+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0805-WIDE",
-        "datasheet_search": "https://www.google.com/search?q=2.2uH+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0805-WIDE+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-      "candidate_oomp_ids": [
-        "electronic_inductor_0806_2_2_micro_henry",
-        "electronic_inductor_0603_10_micro_henry",
-        "electronic_inductor_0603_33_nano_henry",
-        "electronic_inductor_0603_30_ohm",
-        "electronic_inductor_0603_470_ohm"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_5",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "Q5"
-      ],
-      "value": "20V/4.2A/52mΩ/1.4W",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3",
-      "query": "20V/4.2A/52mΩ/1.4W MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=20V%2F4.2A%2F52m%CE%A9%2F1.4W+MicroMod-Ethernet-Function-Board-W5500-import-fps%3ASOT23-3",
-        "datasheet_search": "https://www.google.com/search?q=20V%2F4.2A%2F52m%CE%A9%2F1.4W+MicroMod-Ethernet-Function-Board-W5500-import-fps%3ASOT23-3+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "",
-      "candidate_oomp_ids": [
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-        "electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050",
-        "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_6",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
         "Q1"
       ],
       "value": "220mA/50V/3.5Ω",
@@ -197,10 +131,10 @@
       "proposed_oomp_id": "",
       "candidate_oomp_ids": [
         "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+        "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_200_volt_9_3_amp_infineon_technologies_irf630npbf",
+        "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
         "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138",
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-        "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002"
+        "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf"
       ],
       "required_result": {
         "manufacturer": "",
@@ -213,40 +147,7 @@
       }
     },
     {
-      "task_id": "component_research_7",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "C23"
-      ],
-      "value": "22nF",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "query": "22nF MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=22nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603",
-        "datasheet_search": "https://www.google.com/search?q=22nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_0603_22_nano_farad",
-      "candidate_oomp_ids": [
-        "electronic_capacitor_0603_2_2_nano_farad",
-        "electronic_capacitor_0603_10_nano_farad",
-        "electronic_capacitor_0603_100_nano_farad",
-        "electronic_capacitor_0603_22_pico_farad",
-        "electronic_capacitor_0603_22_micro_farad"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_8",
+      "task_id": "component_research_5",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -264,9 +165,9 @@
       "candidate_oomp_ids": [
         "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
         "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
-        "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
-        "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
-        "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf"
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+        "electronic_crystal_hc_49s_smd_surface_mount_2_pin_8_mhz_20_pf_70_ohm_esr"
       ],
       "required_result": {
         "manufacturer": "",
@@ -279,7 +180,7 @@
       }
     },
     {
-      "task_id": "component_research_9",
+      "task_id": "component_research_6",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -306,7 +207,7 @@
       }
     },
     {
-      "task_id": "component_research_10",
+      "task_id": "component_research_7",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -339,43 +240,7 @@
       }
     },
     {
-      "task_id": "component_research_11",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "R13",
-        "R18",
-        "R19",
-        "R20"
-      ],
-      "value": "49.9",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "query": "49.9 MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=49.9+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603",
-        "datasheet_search": "https://www.google.com/search?q=49.9+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_resistor_0603_49_9_ohm",
-      "candidate_oomp_ids": [
-        "electronic_resistor_quarter_watt_through_hole_47_ohm",
-        "electronic_resistor_quarter_watt_through_hole_56_ohm",
-        "electronic_resistor_quarter_watt_through_hole_39_ohm",
-        "electronic_resistor_quarter_watt_through_hole_68_ohm",
-        "electronic_resistor_quarter_watt_through_hole_75_ohm"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_12",
+      "task_id": "component_research_8",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -391,11 +256,11 @@
       "current_match_status": "unmatched",
       "proposed_oomp_id": "electronic_resistor_1206_49_91_ohm",
       "candidate_oomp_ids": [
+        "electronic_resistor_0603_49_9_ohm",
+        "electronic_resistor_0402_49_9_ohm",
+        "electronic_resistor_0805_49_9_ohm",
         "electronic_resistor_quarter_watt_through_hole_47_ohm",
-        "electronic_resistor_quarter_watt_through_hole_56_ohm",
-        "electronic_resistor_quarter_watt_through_hole_39_ohm",
-        "electronic_resistor_quarter_watt_through_hole_68_ohm",
-        "electronic_resistor_quarter_watt_through_hole_75_ohm"
+        "electronic_resistor_quarter_watt_through_hole_56_ohm"
       ],
       "required_result": {
         "manufacturer": "",
@@ -408,41 +273,7 @@
       }
     },
     {
-      "task_id": "component_research_13",
-      "status": "needs_browser_research",
-      "priority": "high",
-      "references": [
-        "C21",
-        "C22"
-      ],
-      "value": "6.8nF",
-      "footprint": "MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "query": "6.8nF MicroMod-Ethernet-Function-Board-W5500-import-fps:0603",
-      "browser_urls": {
-        "lcsc_search": "https://www.lcsc.com/search?q=6.8nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603",
-        "datasheet_search": "https://www.google.com/search?q=6.8nF+MicroMod-Ethernet-Function-Board-W5500-import-fps%3A0603+datasheet+pdf"
-      },
-      "current_match_status": "unmatched",
-      "proposed_oomp_id": "electronic_capacitor_0603_6_8_nano_farad",
-      "candidate_oomp_ids": [
-        "electronic_capacitor_0603_2_2_nano_farad",
-        "electronic_capacitor_0603_10_nano_farad",
-        "electronic_capacitor_0603_100_nano_farad",
-        "electronic_capacitor_0603_18_pico_farad",
-        "electronic_capacitor_0603_2_2_micro_farad"
-      ],
-      "required_result": {
-        "manufacturer": "",
-        "manufacturer_part_number": "",
-        "lcsc_part_number": "",
-        "datasheet_url": "",
-        "confirmed_oomp_id": "",
-        "confidence": "",
-        "evidence_notes": ""
-      }
-    },
-    {
-      "task_id": "component_research_14",
+      "task_id": "component_research_9",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -469,7 +300,7 @@
       }
     },
     {
-      "task_id": "component_research_15",
+      "task_id": "component_research_10",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -502,7 +333,7 @@
       }
     },
     {
-      "task_id": "component_research_16",
+      "task_id": "component_research_11",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -535,7 +366,7 @@
       }
     },
     {
-      "task_id": "component_research_17",
+      "task_id": "component_research_12",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -562,7 +393,7 @@
       }
     },
     {
-      "task_id": "component_research_18",
+      "task_id": "component_research_13",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [
@@ -589,7 +420,7 @@
       }
     },
     {
-      "task_id": "component_research_19",
+      "task_id": "component_research_14",
       "status": "needs_browser_research",
       "priority": "high",
       "references": [

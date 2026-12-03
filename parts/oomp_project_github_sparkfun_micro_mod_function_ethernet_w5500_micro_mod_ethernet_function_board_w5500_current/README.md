@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/MicroMod_Function_Ethernet-W5500 Micro Mod Ethernet Function Board W5500 current is a KiCad project containing 172 extracted component records. The catalogue matcher linked 45 physical placements to OOMP parts.
+Project sparkfun/MicroMod_Function_Ethernet-W5500 Micro Mod Ethernet Function Board W5500 current is a KiCad project containing 172 extracted component records. The catalogue matcher linked 54 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/MicroMod_Function_Ethernet-W5500 Micro Mod Ethernet Function Bo
 | Mounting and locating holes | 2 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 145 |
-| Matched OOMP components | 45 |
-| Unmatched physical components | 24 |
+| Matched OOMP components | 54 |
+| Unmatched physical components | 15 |
 | Front-side placements | 68 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -88,9 +88,9 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C13, C24 | 2 | Capacitor 1 uF 0603 | 1.0uF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_capacitor_0603_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad) |
 | C17, C20 | 2 | Capacitor 10 nF 0603 | 10nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_capacitor_0603_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad) |
 | C18 | 1 | Capacitor 4.7 uF 0603 | 4.7uF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_capacitor_0603_4_7_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_7_micro_farad) |
-| C19 | 1 | 1nF | 1nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:1206` | unmatched |
-| C21, C22 | 2 | 6.8nF | 6.8nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | unmatched |
-| C23 | 1 | 22nF | 22nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | unmatched |
+| C19 | 1 | Capacitor 1 nF 1206 | 1nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:1206` | [`electronic_capacitor_1206_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1206_1_nano_farad) |
+| C21, C22 | 2 | Capacitor 6.8 nF 0603 | 6.8nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_capacitor_0603_6_8_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_6_8_nano_farad) |
+| C23 | 1 | Capacitor 22 nF 0603 | 22nF | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_capacitor_0603_22_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_22_nano_farad) |
 | D1 | 1 | 3A/10V/280mV | 3A/10V/280mV | `MicroMod-Ethernet-Function-Board-W5500-import-fps:SOD-323` | unmatched |
 | D2 | 1 | LED Red 0603 | RED | `MicroMod-Ethernet-Function-Board-W5500-import-fps:LED-0603` | [`electronic_led_0603_red`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_red) |
 | D5 | 1 | LED Yellow 0603 | Yellow | `MicroMod-Ethernet-Function-Board-W5500-import-fps:LED-0603` | [`electronic_led_0603_yellow`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_yellow) |
@@ -99,16 +99,16 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | FRAME1 | 1 | FRAME-LEDGER | FRAME-LEDGER | `MicroMod-Ethernet-Function-Board-W5500-import-fps:CREATIVE_COMMONS` | unmatched |
 | J1 | 1 | MAGJACK-POE | MAGJACK-POE | `MicroMod-Ethernet-Function-Board-W5500-import-fps:MAGJACK-SYM_LED` | unmatched |
 | J11 | 1 | MICROMOD_STANDARD | MICROMOD_STANDARD | `MicroMod-Ethernet-Function-Board-W5500-import-fps:M.2-CARD-E-22_FUNCTION_STANDARD` | unmatched |
-| L1 | 1 | 2.2uH | 2.2uH | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0805-WIDE` | unmatched |
+| L1 | 1 | Inductor CMI201209U2R2KT 0805 | 2.2uH | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0805-WIDE` | [`electronic_inductor_0805_2_2_micro_henry`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_2_2_micro_henry) |
 | LOGO2 | 1 | SPECIAL_INSTRUCTIONS-ORDERING | SPECIAL_INSTRUCTIONS-ORDERING | `MicroMod-Ethernet-Function-Board-W5500-import-fps:ORDERING_INSTRUCTIONS` | unmatched |
 | Q1 | 1 | 220mA/50V/3.5Ω | 220mA/50V/3.5Ω | `MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3` | unmatched |
 | Q5 | 1 | 20V/4.2A/52mΩ/1.4W | 20V/4.2A/52mΩ/1.4W | `MicroMod-Ethernet-Function-Board-W5500-import-fps:SOT23-3` | unmatched |
 | R1 | 1 | Resistor 1e+06 Ohm 0603 | 1M | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_1000000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000000_ohm) |
 | R2 | 1 | 49.9 1/2W | 49.9 1/2W | `MicroMod-Ethernet-Function-Board-W5500-import-fps:1206` | unmatched |
 | R3, R5, R11, R25 | 4 | Resistor 1000 Ohm 0603 | 1k | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
-| R4, R6, R7, R9, R10, R12, R22, R23, R24, R30 | 10 | electronic resistor 0603 10000 ohm | 10k | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R4, R6, R7, R9, R10, R12, R22, R23, R24, R30 | 10 | Resistor 10000 Ohm 0603 | 10k | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R8 | 1 | 12.4k | 12.4k | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | unmatched |
-| R13, R18, R19, R20 | 4 | 49.9 | 49.9 | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | unmatched |
+| R13, R18, R19, R20 | 4 | Resistor 49.9 Ohm 0603 | 49.9 | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_49_9_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_49_9_ohm) |
 | R14, R15, R16, R17 | 4 | Resistor 33 Ohm 0603 | 33 | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_33_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_33_ohm) |
 | R21 | 1 | Resistor 10 Ohm 0603 | 10 | `MicroMod-Ethernet-Function-Board-W5500-import-fps:0603` | [`electronic_resistor_0603_10_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10_ohm) |
 | U1 | 1 | EEPROM | EEPROM | `MicroMod-Ethernet-Function-Board-W5500-import-fps:SO08` | unmatched |
@@ -149,7 +149,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 24 physical component records are not yet matched to an OOMP part.
+- 15 physical component records are not yet matched to an OOMP part.
 - The extractor reports 3 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/data/generated_data/lcsc_review.yaml)
@@ -159,7 +159,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 16
+- Matched OOMP source parts copied: 21
 
 ## Source files
 
