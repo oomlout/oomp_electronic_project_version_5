@@ -38,6 +38,10 @@ distributors:
   part_number: C2040
   title: LCSC
   url: https://www.lcsc.com/product-detail/C2040.html
+- key: jlcpcb
+  part_number: C2040
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
 file_copy:
 - file_destination: datasheet.pdf
   file_source: parts_source/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040/datasheet.pdf
@@ -45,6 +49,30 @@ id: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_m
 id_no_class: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
 id_no_size: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
 id_no_type: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+jlcpcb_selection:
+  compatibility_notes: 'Reuse the existing exact Raspberry Pi RP2040 OOMP ID: the live JLC page and LCSC C2040 page agree on full MPN RP2040 and package LQFN-56(7x7). The datasheet identifies the 56 perimeter leads and separate central GND pad (terminal 57); existing population pin map matches. Keep JLC class Extended as preferred_extended.'
+  datasheet_pages: []
+  footprint_checked: false
+  official_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
+  pcba_min_qty_observed: null
+  pinout_checked: false
+  purchase_moq_observed: '1'
+  ratings:
+    ADC (Bit): 12bit
+    CPU Core: ARM Cortex-M0+
+    CPU Maximum Speed: 133MHz
+    Core Size: 32 Bit
+    Number of I/O: '30'
+    Operating Temperature: -20℃~+85℃
+    Oscillator Type: Built-in+External
+    Program Memory Type: External
+    RAM Size: 264KB
+    Voltage - Supply: 1.8V~3.3V
+  stock_observed: 72,761
+  tier: preferred_extended
+  tier_label_observed: Extended
+  verified_on: '2026-09-27'
+  visual_review: pending
 kicad:
   hand_solder: ''
   machine_solder: ''
@@ -53,7 +81,10 @@ lcsc_search: RP2040
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+manufacturer: Raspberry Pi
 manufacturers:
+- manufacturer: Raspberry Pi
+  part_number: RP2040
 - manufacturer: ''
   part_number: RP2040
 md5: c418cf9aea4275dc36d10bd260cae65e
@@ -200,15 +231,46 @@ oomlout_ai_roboclick_4:
         part_number: C2040
         title: LCSC
         url: https://www.lcsc.com/product-detail/C2040.html
+      - key: jlcpcb
+        part_number: C2040
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
       file_copy:
       - file_destination: datasheet.pdf
         file_source: parts_source/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040/datasheet.pdf
+      jlcpcb_selection:
+        compatibility_notes: 'Reuse the existing exact Raspberry Pi RP2040 OOMP ID: the live JLC page and LCSC C2040 page agree on full MPN RP2040 and package LQFN-56(7x7). The datasheet identifies the 56 perimeter leads and separate central GND pad (terminal 57); existing population pin map matches. Keep JLC class Extended as preferred_extended.'
+        datasheet_pages: []
+        footprint_checked: false
+        official_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
+        pcba_min_qty_observed: null
+        pinout_checked: false
+        purchase_moq_observed: '1'
+        ratings:
+          ADC (Bit): 12bit
+          CPU Core: ARM Cortex-M0+
+          CPU Maximum Speed: 133MHz
+          Core Size: 32 Bit
+          Number of I/O: '30'
+          Operating Temperature: -20℃~+85℃
+          Oscillator Type: Built-in+External
+          Program Memory Type: External
+          RAM Size: 264KB
+          Voltage - Supply: 1.8V~3.3V
+        stock_observed: 72,761
+        tier: preferred_extended
+        tier_label_observed: Extended
+        verified_on: '2026-09-27'
+        visual_review: pending
       kicad:
         hand_solder: ''
         machine_solder: ''
         symbol: ''
       lcsc_search: RP2040
+      manufacturer: Raspberry Pi
       manufacturers:
+      - manufacturer: Raspberry Pi
+        part_number: RP2040
       - manufacturer: ''
         part_number: RP2040
       name: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
@@ -327,8 +389,18 @@ oomlout_ai_roboclick_4:
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
       part_id: U1
+      part_number_jlcpcb: C2040
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
       part_number_lcsc: C2040
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C2040.html
       part_number_manufacturer: RP2040
+      part_numbers_lcsc:
+      - part_number: C2040
+      part_numbers_manufacturer:
+      - manufacturer: Raspberry Pi
+        part_number: RP2040
+      - manufacturer: ''
+        part_number: RP2040
       part_page:
         datasheet_path: data/datasheet.pdf
         diagrams:
@@ -402,6 +474,9 @@ oomlout_ai_roboclick_4:
           value: RP2040
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C2040.html
+          value: C2040
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
           value: C2040
         main_image:
           png: data/working_svg_square_pins.png
@@ -839,6 +914,7 @@ oomlout_ai_roboclick_4:
           name: gpio7
           number: '9'
           type: signal
+      product_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
       regenerate_pngs: false
       svg_details:
       - filename_extra: assembly
@@ -1077,6 +1153,16 @@ oomlout_ai_roboclick_4:
         references:
         - U2
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+        name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        quantity: 1
+        references:
+        - U5
+        version: current
       taxonomy_5: qfn_56_7_mm_x_7_mm
       taxonomy_3: microcontroller
       taxonomy_4: dual_core_arm_cortex_m0_plus
@@ -1090,6 +1176,31 @@ oomlout_ai_roboclick_4:
 oomlout_ai_roboclick_5:
   actions:
   - command: run_python
+    description: Read current component details and prepare drawer labels; remove stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
     description: Summarize working.yaml and inventory every available part file for website generators.
     file_output: web.yaml
     file_python: kicad_agents/web_manifest_action.py
@@ -1101,8 +1212,18 @@ oomlout_ai_roboclick_5:
   retries_until_complete: 0
 oomp_key: oomp_electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
 part_id: U1
+part_number_jlcpcb: C2040
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
 part_number_lcsc: C2040
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C2040.html
 part_number_manufacturer: RP2040
+part_numbers_lcsc:
+- part_number: C2040
+part_numbers_manufacturer:
+- manufacturer: Raspberry Pi
+  part_number: RP2040
+- manufacturer: ''
+  part_number: RP2040
 part_page:
   datasheet_path: data/datasheet.pdf
   diagrams:
@@ -1176,6 +1297,9 @@ part_page:
     value: RP2040
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C2040.html
+    value: C2040
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
     value: C2040
   main_image:
     png: data/working_svg_square_pins.png
@@ -1613,6 +1737,7 @@ pins:
     name: gpio7
     number: '9'
     type: signal
+product_url: https://jlcpcb.com/partdetail/RaspberryPi-RP2040/C2040
 regenerate_pngs: false
 svg_details:
 - filename_extra: assembly
@@ -1835,7 +1960,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/board_explorer.html
@@ -1907,6 +2031,16 @@ used_in_projects:
   quantity: 1
   references:
   - U2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+  name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  quantity: 1
+  references:
+  - U5
   version: current
 taxonomy_5: qfn_56_7_mm_x_7_mm
 taxonomy_5_capital: Qfn 56.7 mm x 7 mm

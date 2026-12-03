@@ -100,7 +100,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | R3 | 1 | Resistor 100000 Ohm 0603 | 100k | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:0603` | [`electronic_resistor_0603_100000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_100000_ohm) |
 | R4, R5 | 2 | Resistor 2200 Ohm 0603 | 2.2k | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:0603` | [`electronic_resistor_0603_2200_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm) |
 | R6 | 1 | Resistor 4700 Ohm 0603 | 4.7k | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:0603` | [`electronic_resistor_0603_4700_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_4700_ohm) |
-| R7 | 1 | electronic resistor 0603 10000 ohm | 10k | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R7 | 1 | Resistor 10000 Ohm 0603 | 10k | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | U1 | 1 | PASCO2V01BUMA1 | PASCO2V01BUMA1 | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:LG-MLGA-14-1_Z8B00206105` | unmatched |
 | U2 | 1 | AP3012 | AP3012 | `SparkFun_Qwiic_CO2_Sensor_XENSIV_PAS-import-fps:SOT95P280X145-5M` | unmatched |
 

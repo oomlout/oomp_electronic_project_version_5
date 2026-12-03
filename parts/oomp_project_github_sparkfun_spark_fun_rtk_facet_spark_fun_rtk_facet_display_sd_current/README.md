@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current is a KiCad project containing 66 extracted component records. The catalogue matcher linked 13 physical placements to OOMP parts.
+Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current is a KiCad project containing 66 extracted component records. The catalogue matcher linked 16 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/SparkFun_RTK_Facet Spark Fun RTK Facet Display SD current is a 
 | Mounting and locating holes | 5 |
 | Matched OOMP mounting-hole items | 5 |
 | Schematic symbols | 54 |
-| Matched OOMP components | 13 |
-| Unmatched physical components | 7 |
+| Matched OOMP components | 16 |
+| Unmatched physical components | 4 |
 | Front-side placements | 1 |
 | Back-side placements | 19 |
 | Project version | `current` |
@@ -93,8 +93,8 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 | References | Quantity | Description | Value | Footprint | OOMP part |
 | --- | ---: | --- | --- | --- | --- |
-| C1 | 1 | 2.2uF | 2.2uF | `SparkFun-Capacitor:C_0805_2012Metric` | unmatched |
-| C2, C3 | 2 | 1.0uF | 1.0uF | `SparkFun-Capacitor:C_0805_2012Metric` | unmatched |
+| C1 | 1 | Capacitor 2.2 uF 0805 | 2.2uF | `SparkFun-Capacitor:C_0805_2012Metric` | [`electronic_capacitor_0805_2_2_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_2_2_micro_farad) |
+| C2, C3 | 2 | Capacitor 1 uF 0805 | 1.0uF | `SparkFun-Capacitor:C_0805_2012Metric` | [`electronic_capacitor_0805_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_1_micro_farad) |
 | C4, C6, C7 | 3 | Capacitor 1 uF 0603 | 1.0uF | `SparkFun-Capacitor:C_0603_1608Metric` | [`electronic_capacitor_0603_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad) |
 | C5 | 1 | Capacitor 4.7 uF 0603 | 4.7uF | `SparkFun-Capacitor:C_0603_1608Metric` | [`electronic_capacitor_0603_4_7_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_7_micro_farad) |
 | C16 | 1 | Capacitor 100 nF 0603 | 0.1uF | `SparkFun-Capacitor:C_0603_1608Metric` | [`electronic_capacitor_0603_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) |
@@ -104,7 +104,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | J3 | 1 | Connector Header PZ2.54-S04P-A60 | I2C | `SparkFun-Connector:1x04` | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) |
 | J4 | 1 | Conn_01x06_FPC_1.0mm | Conn_01x06_FPC_1.0mm | `SparkFun-Connector:FPC_1.0mm-6_LIF` | unmatched |
 | R1 | 1 | Resistor 390000 Ohm 0603 | 390k | `SparkFun-Resistor:R_0603_1608Metric` | [`electronic_resistor_0603_390000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_390000_ohm) |
-| R2, R3, R4 | 3 | electronic resistor 0603 10000 ohm | 10k | `SparkFun-Resistor:R_0603_1608Metric` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R2, R3, R4 | 3 | Resistor 10000 Ohm 0603 | 10k | `SparkFun-Resistor:R_0603_1608Metric` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R5 | 1 | Resistor 1000 Ohm 0402 | 1k | `SparkFun-Resistor:R_0402_1005Metric` | [`electronic_resistor_0402_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000_ohm) |
 | SW1 | 1 | SMD_5.2x5.2mm_h2.5mm | SMD_5.2x5.2mm_h2.5mm | `SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm` | unmatched |
 | U1 | 1 | OLED_0.66" | OLED_0.66" | `SparkFun-Display:OLED_0.66-SMD` | unmatched |
@@ -141,7 +141,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 7 physical component records are not yet matched to an OOMP part.
+- 4 physical component records are not yet matched to an OOMP part.
 - The extractor reports 8 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/data/generated_data/lcsc_review.yaml)
@@ -151,7 +151,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_display_sd_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 9
+- Matched OOMP source parts copied: 11
 
 ## Source files
 

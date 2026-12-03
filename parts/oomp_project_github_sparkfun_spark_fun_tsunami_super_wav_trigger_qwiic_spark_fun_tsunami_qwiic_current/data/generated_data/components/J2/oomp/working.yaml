@@ -129,7 +129,7 @@ oomlout_ai_roboclick_2:
     delete_before_copy: true
     exit_on_missing: true
     file_destination: data/datasheet.pdf
-    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin/datasheet.pdf
+    file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/datasheet.pdf
   description: Copy part-specific source files into the working data directory.
   file_test: data/datasheet.pdf
   retries_until_complete: 0
@@ -246,6 +246,20 @@ oomlout_ai_roboclick_3:
   retries_until_complete: 0
 oomlout_ai_roboclick_4:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_5:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -334,7 +348,7 @@ oomlout_ai_roboclick_4:
           delete_before_copy: true
           exit_on_missing: true
           file_destination: data/datasheet.pdf
-          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin/datasheet.pdf
+          file_source: C:\gh\oomp_electronic_version_5\parts_source/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/datasheet.pdf
         description: Copy part-specific source files into the working data directory.
         file_test: data/datasheet.pdf
         retries_until_complete: 0
@@ -450,6 +464,21 @@ oomlout_ai_roboclick_4:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_4:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
       part_id: J1
       part_number_lcsc: C492401
       part_number_manufacturer: PZ254V-11-02P
@@ -2119,6 +2148,101 @@ oomlout_ai_roboclick_4:
         - J1
         - J2
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/blob/main/Hardware/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd
+        github_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC
+        name: Project sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC Spark Fun VR
+          IMU Breakout BNO086 QWIIC current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+        project_id: oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+        quantity: 2
+        references:
+        - J7
+        - J8
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Sparkpunk_Sequencer/blob/master/hardware/sparkpunk_sequencer.brd
+        github_url: https://github.com/sparkfun/Sparkpunk_Sequencer
+        name: Project sparkfun/Sparkpunk_Sequencer sparkpunk sequencer current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current
+        project_id: oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current
+        quantity: 9
+        references:
+        - JP200
+        - JP300
+        - JP400
+        - JP500
+        - JP600
+        - JP700
+        - JP800
+        - JP900
+        - JP1000
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+        board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+        github_url: https://github.com/sparkfun/tsunami
+        name: Project sparkfun/tsunami Tapestry current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+        project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+        quantity: 1
+        references:
+        - TP1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tsunami_current/board_explorer.html
+        board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/tsunami.brd
+        github_url: https://github.com/sparkfun/tsunami
+        name: Project sparkfun/tsunami tsunami current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tsunami_current
+        project_id: oomp_project_github_sparkfun_tsunami_tsunami_current
+        quantity: 2
+        references:
+        - J1
+        - J2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/board_explorer.html
+        board_url: https://github.com/sparkfun/UBW32/blob/master/Hardware/UBW32_MX460_v262.brd
+        github_url: https://github.com/sparkfun/UBW32
+        name: Project sparkfun/UBW32 UBW32 MX460 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+        project_id: oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+        quantity: 2
+        references:
+        - J1
+        - JP1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/board_explorer.html
+        board_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103/blob/master/Hardware/SparkFun_CP2103_Breakout.brd
+        github_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103
+        name: Project sparkfun/USB_Serial_GPIO_Breakout-CP2103 Spark Fun CP2103 Breakout
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+        project_id: oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+        quantity: 2
+        references:
+        - JP1
+        - JP2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+        github_url: https://github.com/sparkfun/VoiceBox_Shield
+        name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+        quantity: 1
+        references:
+        - JP3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+        github_url: https://github.com/sparkfun/WAV_Trigger
+        name: Project sparkfun/WAV_Trigger wavtrigger current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+        quantity: 2
+        references:
+        - J5
+        - J9
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -2126,7 +2250,33 @@ oomlout_ai_roboclick_4:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_5:
+oomlout_ai_roboclick_6:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_7:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -2139,6 +2289,7 @@ oomlout_ai_roboclick_5:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
 oomp_key: oomp_electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
 part_id: J1
 part_number_lcsc: C492401
@@ -2570,7 +2721,6 @@ taxonomy_6_upper_length_5: 2_PIN
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/board_explorer.html
@@ -3874,4 +4024,99 @@ used_in_projects:
   references:
   - J1
   - J2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC/blob/main/Hardware/SparkFun_VR_IMU_Breakout_BNO086_QWIIC.brd
+  github_url: https://github.com/sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC
+  name: Project sparkfun/SparkFun_VR_IMU_Breakout_BNO086_QWIIC Spark Fun VR IMU Breakout
+    BNO086 QWIIC current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+  project_id: oomp_project_github_sparkfun_spark_fun_vr_imu_breakout_bno086_qwiic_spark_fun_vr_imu_breakout_bno086_qwiic_current
+  quantity: 2
+  references:
+  - J7
+  - J8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Sparkpunk_Sequencer/blob/master/hardware/sparkpunk_sequencer.brd
+  github_url: https://github.com/sparkfun/Sparkpunk_Sequencer
+  name: Project sparkfun/Sparkpunk_Sequencer sparkpunk sequencer current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current
+  project_id: oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current
+  quantity: 9
+  references:
+  - JP200
+  - JP300
+  - JP400
+  - JP500
+  - JP600
+  - JP700
+  - JP800
+  - JP900
+  - JP1000
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tapestry_current/board_explorer.html
+  board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/deprecated/Tapestry.brd
+  github_url: https://github.com/sparkfun/tsunami
+  name: Project sparkfun/tsunami Tapestry current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tapestry_current
+  project_id: oomp_project_github_sparkfun_tsunami_tapestry_current
+  quantity: 1
+  references:
+  - TP1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tsunami_tsunami_current/board_explorer.html
+  board_url: https://github.com/sparkfun/tsunami/blob/master/Hardware/tsunami.brd
+  github_url: https://github.com/sparkfun/tsunami
+  name: Project sparkfun/tsunami tsunami current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tsunami_tsunami_current
+  project_id: oomp_project_github_sparkfun_tsunami_tsunami_current
+  quantity: 2
+  references:
+  - J1
+  - J2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/board_explorer.html
+  board_url: https://github.com/sparkfun/UBW32/blob/master/Hardware/UBW32_MX460_v262.brd
+  github_url: https://github.com/sparkfun/UBW32
+  name: Project sparkfun/UBW32 UBW32 MX460 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+  project_id: oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current
+  quantity: 2
+  references:
+  - J1
+  - JP1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current/board_explorer.html
+  board_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103/blob/master/Hardware/SparkFun_CP2103_Breakout.brd
+  github_url: https://github.com/sparkfun/USB_Serial_GPIO_Breakout-CP2103
+  name: Project sparkfun/USB_Serial_GPIO_Breakout-CP2103 Spark Fun CP2103 Breakout
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+  project_id: oomp_project_github_sparkfun_usb_serial_gpio_breakout_cp2103_spark_fun_cp2103_breakout_current
+  quantity: 2
+  references:
+  - JP1
+  - JP2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/VoiceBox_Shield/blob/master/Hardware/SparkFun_VoiceBox_Shield.brd
+  github_url: https://github.com/sparkfun/VoiceBox_Shield
+  name: Project sparkfun/VoiceBox_Shield Spark Fun Voice Box Shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  project_id: oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current
+  quantity: 1
+  references:
+  - JP3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WAV_Trigger/blob/master/hardware/wavtrigger.brd
+  github_url: https://github.com/sparkfun/WAV_Trigger
+  name: Project sparkfun/WAV_Trigger wavtrigger current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  project_id: oomp_project_github_sparkfun_wav_trigger_wavtrigger_current
+  quantity: 2
+  references:
+  - J5
+  - J9
   version: current

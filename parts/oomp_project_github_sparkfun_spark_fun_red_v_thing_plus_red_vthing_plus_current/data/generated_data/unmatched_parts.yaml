@@ -1,55 +1,5 @@
-count: 22
+count: 21
 components:
-- reference: C7
-  fields:
-    reference: C7
-    value: 470nF
-    footprint: '0603'
-    library_id: ''
-    mpn: ''
-    manufacturer: ''
-  match:
-    status: unmatched
-    accepted: false
-    oomp_id: null
-    confidence: 0.0
-    proposed_oomp_id: electronic_capacitor_0603_470_nano_farad
-    inferred:
-      kind: capacitor
-      package_size: '0603'
-      value: 470nF
-      mpn: null
-    reasons:
-    - The exact normalized component is not present in the OOMP parts directory.
-    candidates:
-    - oomp_id: electronic_capacitor_0603_10_nano_farad
-      score: 0.9223
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_100_nano_farad
-      score: 0.9217
-      reasons:
-      - same component family
-      - same package size
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_10_nano_farad
-      score: 0.6981
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_100_nano_farad
-      score: 0.6976
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_22_nano_farad
-      score: 0.697
-      reasons:
-      - same component family
-      - nearby normalized value
-  generated_directory: components/C7
 - reference: C15
   fields:
     reference: C15
@@ -72,32 +22,35 @@ components:
     reasons:
     - The exact normalized component is not present in the OOMP parts directory.
     candidates:
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej
+      score: 0.9925
+      reasons:
+      - same component family
+      - same package size
+      - same normalized value
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej
+      score: 0.8743
+      reasons:
+      - same component family
+      - same package size
+      - nearby normalized value
     - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt
       score: 0.7685
       reasons:
       - same component family
       - same package size
       - nearby normalized value
-    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt
-      score: 0.7579
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej
+      score: 0.762
       reasons:
       - same component family
       - same package size
       - nearby normalized value
-    - oomp_id: electronic_capacitor_0402_4_7_micro_farad
-      score: 0.5051
+    - oomp_id: electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej
+      score: 0.7606
       reasons:
       - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0603_4_7_micro_farad
-      score: 0.5051
-      reasons:
-      - same component family
-      - nearby normalized value
-    - oomp_id: electronic_capacitor_0805_4_7_micro_farad
-      score: 0.5041
-      reasons:
-      - same component family
+      - same package size
       - nearby normalized value
   generated_directory: components/C15
 - reference: D1
@@ -165,6 +118,10 @@ components:
     reasons:
     - The component value could not be normalized into an OOMP ID.
     candidates:
+    - oomp_id: electronic_diode_tvs_smb_hongjiacheng_smbj6_5ca
+      score: 0.114
+      reasons:
+      - same component family
     - oomp_id: electronic_diode_tvs_array_sot_23_6_protek_srv054pt7
       score: 0.1121
       reasons:
@@ -177,12 +134,8 @@ components:
       score: 0.1063
       reasons:
       - same component family
-    - oomp_id: electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg
-      score: 0.1045
-      reasons:
-      - same component family
-    - oomp_id: electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so
-      score: 0.1018
+    - oomp_id: electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13
+      score: 0.1058
       reasons:
       - same component family
   generated_directory: components/D2
@@ -208,6 +161,10 @@ components:
     reasons:
     - The component value could not be normalized into an OOMP ID.
     candidates:
+    - oomp_id: electronic_diode_tvs_smb_hongjiacheng_smbj6_5ca
+      score: 0.114
+      reasons:
+      - same component family
     - oomp_id: electronic_diode_tvs_array_sot_23_6_protek_srv054pt7
       score: 0.1121
       reasons:
@@ -220,12 +177,8 @@ components:
       score: 0.1063
       reasons:
       - same component family
-    - oomp_id: electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg
-      score: 0.1045
-      reasons:
-      - same component family
-    - oomp_id: electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so
-      score: 0.1018
+    - oomp_id: electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13
+      score: 0.1058
       reasons:
       - same component family
   generated_directory: components/D4
@@ -413,20 +366,20 @@ components:
       score: 0.1259
       reasons:
       - same component family
+    - oomp_id: electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf
+      score: 0.1253
+      reasons:
+      - same component family
+    - oomp_id: electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf
+      score: 0.1238
+      reasons:
+      - same component family
     - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode
       score: 0.1188
       reasons:
       - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138
-      score: 0.1017
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
-      score: 0.1017
-      reasons:
-      - same component family
-    - oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215
-      score: 0.1011
+    - oomp_id: electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_10_amp_infineon_technologies_irf7416trpbf
+      score: 0.1148
       reasons:
       - same component family
   generated_directory: components/Q1
@@ -640,20 +593,20 @@ components:
       score: 0.1478
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf
-      score: 0.0966
+    - oomp_id: electronic_crystal_dt_26_through_hole_2_pin_32_768_khz_12_5_pf_50000_ohm_esr
+      score: 0.1241
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf
-      score: 0.0956
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr
+      score: 0.0988
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf
-      score: 0.0887
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_7_3728_mhz_20_pf_70_ohm_esr
+      score: 0.0988
       reasons:
       - same component family
-    - oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf
-      score: 0.0848
+    - oomp_id: electronic_crystal_hc_49s_smd_surface_mount_2_pin_3_6864_mhz_20_pf_160_ohm_esr
+      score: 0.0983
       reasons:
       - same component family
   generated_directory: components/Y1

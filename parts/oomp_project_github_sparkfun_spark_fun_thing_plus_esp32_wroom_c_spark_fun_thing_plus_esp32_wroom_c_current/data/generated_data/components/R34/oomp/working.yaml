@@ -36,6 +36,10 @@ dimensions_mm:
 directory: parts/electronic_resistor_0402_1000_ohm
 distributors:
 - key: lcsc
+  part_number: C11702
+  title: LCSC
+  url: https://www.lcsc.com/product-detail/C11702.html
+- key: lcsc
   part_number: C2906864
   product_name: 1kΩ ±1% 62.5mW 0402 Thick Film Resistor
   title: LCSC
@@ -51,10 +55,48 @@ distributors:
     - Surface Mount RoHS
   title: LCSC
   url: https://www.lcsc.com/product-detail/C106235.html
+- key: jlcpcb
+  part_number: C11702
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
 id: electronic_resistor_0402_1000_ohm
 id_no_class: electronic_resistor_0402_1000_ohm
 id_no_size: electronic_resistor_0402_1000_ohm
 id_no_type: electronic_resistor_0402_1000_ohm
+jlcpcb_selection:
+  compatibility_notes: Generic 0402 1 kohm resistor formerly preferred FOJAN C2906864
+    at 62.5 mW and +/-1%. Basic C11702 lists 62.5 mW, 50 V, +/-1%, +/-100ppm/C. Preserve
+    former choices as alternatives; complete electrical equivalence needs full-pass
+    verification. Full pass checks derating and pad geometry.
+  datasheet_pages:
+    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
+      family copy)
+    marking:
+    - 3
+    part_number_system:
+    - 2
+    resistance_range_dimensions:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    max_voltage: 50 V
+    operating_temperature: -55 to +155 C
+    power: 62.5 mW
+    resistance: 1 kohm
+    temperature_coefficient: +/-100 ppm/C
+    tolerance: +/-1%
+  stock_observed: 8707376
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+    exemplar renders of the same 0402 resistor template (Device:R_Small, Resistor_SMD:R_0402_1005Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: C25530,C4109.'
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0402_1005Metric
@@ -63,8 +105,10 @@ lcsc_search: 0402 1kΩ
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000_ohm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000_ohm
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000_ohm
-manufacturer: FOJAN
+manufacturer: UNI-ROYAL(Uniroyal Elec)
 manufacturers:
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0402WGF1001TCE
 - manufacturer: FOJAN
   part_number: FRC0402F1001TS
 - manufacturer: YAGEO
@@ -192,6 +236,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0402_1000_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -203,6 +261,10 @@ oomlout_ai_roboclick_3:
         width: 0.5
       directory: parts\electronic_resistor_0402_1000_ohm
       distributors:
+      - key: lcsc
+        part_number: C11702
+        title: LCSC
+        url: https://www.lcsc.com/product-detail/C11702.html
       - key: lcsc
         part_number: C2906864
         product_name: 1kΩ ±1% 62.5mW 0402 Thick Film Resistor
@@ -219,13 +281,54 @@ oomlout_ai_roboclick_3:
           - Surface Mount RoHS
         title: LCSC
         url: https://www.lcsc.com/product-detail/C106235.html
+      - key: jlcpcb
+        part_number: C11702
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+      jlcpcb_selection:
+        compatibility_notes: Generic 0402 1 kohm resistor formerly preferred FOJAN
+          C2906864 at 62.5 mW and +/-1%. Basic C11702 lists 62.5 mW, 50 V, +/-1%,
+          +/-100ppm/C. Preserve former choices as alternatives; complete electrical
+          equivalence needs full-pass verification. Full pass checks derating and
+          pad geometry.
+        datasheet_pages:
+          document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3
+            (shared family copy)
+          marking:
+          - 3
+          part_number_system:
+          - 2
+          resistance_range_dimensions:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          max_voltage: 50 V
+          operating_temperature: -55 to +155 C
+          power: 62.5 mW
+          resistance: 1 kohm
+          temperature_coefficient: +/-100 ppm/C
+          tolerance: +/-1%
+        stock_observed: 8707376
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+          exemplar renders of the same 0402 resistor template (Device:R_Small, Resistor_SMD:R_0402_1005Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: C25530,C4109.'
       kicad:
         hand_solder: ''
         machine_solder: Resistor_SMD:R_0402_1005Metric
         symbol: Device:R_Small
       lcsc_search: 0402 1kΩ
-      manufacturer: FOJAN
+      manufacturer: UNI-ROYAL(Uniroyal Elec)
       manufacturers:
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0402WGF1001TCE
       - manufacturer: FOJAN
         part_number: FRC0402F1001TS
       - manufacturer: YAGEO
@@ -340,10 +443,29 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0402_1000_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
       part_id: R1
-      part_number_lcsc: C2906864
-      part_number_manufacturer: FRC0402F1001TS
+      part_number_jlcpcb: C11702
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+      part_number_lcsc: C11702
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C11702.html
+      part_number_manufacturer: 0402WGF1001TCE
       part_numbers_lcsc:
+      - part_number: C11702
       - part_number: C2906864
         product_name: 1kΩ ±1% 62.5mW 0402 Thick Film Resistor
       - part_number: C105637
@@ -352,6 +474,8 @@ oomlout_ai_roboclick_3:
         product_name: 50V Thick Film Resistor 62.5mW 1kΩ ±1% ±100ppm/℃ 0402 Chip Resistor
           - Surface Mount RoHS
       part_numbers_manufacturer:
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
+        part_number: 0402WGF1001TCE
       - manufacturer: FOJAN
         part_number: FRC0402F1001TS
       - manufacturer: YAGEO
@@ -424,11 +548,14 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
-          value: FRC0402F1001TS
+          value: 0402WGF1001TCE
+        - title: LCSC
+          url: https://www.lcsc.com/product-detail/C11702.html
+          value: C11702
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C2906864.html
           value: C2906864
@@ -438,6 +565,9 @@ oomlout_ai_roboclick_3:
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C106235.html
           value: C106235
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+          value: C11702
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -468,7 +598,7 @@ oomlout_ai_roboclick_3:
           value: '0402'
         - level: 4
           value: 1000_ohm
-      product_url: https://www.lcsc.com/product-detail/C2906864.html
+      product_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
       regenerate_pngs: false
       research_notes:
       - 'LCSC stock research 2026-09: highest-stock listing first (C2906864, 15,276,400
@@ -1208,6 +1338,97 @@ oomlout_ai_roboclick_3:
         references:
         - R5
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+        name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+          Thing Plus AW CU488 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        quantity: 2
+        references:
+        - R2
+        - R15
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+        name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus
+          ESP32 WROOM C current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        quantity: 3
+        references:
+        - R3
+        - R4
+        - R34
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+        name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        quantity: 3
+        references:
+        - R1
+        - R13
+        - R18
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+        name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus
+          NORA W306 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        quantity: 2
+        references:
+        - R15
+        - R22
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+        name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        quantity: 5
+        references:
+        - R2
+        - R3
+        - R5
+        - R8
+        - R11
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/board_explorer.html
+        board_url: https://github.com/sparkfun/WiFly-Shield/blob/master/Hardware/SparkFun_WiFly_Shield.brd
+        github_url: https://github.com/sparkfun/WiFly-Shield
+        name: Project sparkfun/WiFly-Shield WiFly Shield current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+        project_id: oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+        quantity: 2
+        references:
+        - R8
+        - R10
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current/board_explorer.html
+        board_url: https://github.com/sparkfun/XBee_Explorer_Regulated/blob/master/Hardware/XBee-Regulated.brd
+        github_url: https://github.com/sparkfun/XBee_Explorer_Regulated
+        name: Project sparkfun/XBee_Explorer_Regulated XBee Regulated current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current
+        project_id: oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current
+        quantity: 8
+        references:
+        - R1
+        - R3
+        - R4
+        - R5
+        - R6
+        - R7
+        - R8
+        - R11
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -1215,7 +1436,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -1228,11 +1475,16 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
 oomp_key: oomp_electronic_resistor_0402_1000_ohm
 part_id: R1
-part_number_lcsc: C2906864
-part_number_manufacturer: FRC0402F1001TS
+part_number_jlcpcb: C11702
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+part_number_lcsc: C11702
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C11702.html
+part_number_manufacturer: 0402WGF1001TCE
 part_numbers_lcsc:
+- part_number: C11702
 - part_number: C2906864
   product_name: 1kΩ ±1% 62.5mW 0402 Thick Film Resistor
 - part_number: C105637
@@ -1241,6 +1493,8 @@ part_numbers_lcsc:
   product_name: 50V Thick Film Resistor 62.5mW 1kΩ ±1% ±100ppm/℃ 0402 Chip Resistor
     - Surface Mount RoHS
 part_numbers_manufacturer:
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
+  part_number: 0402WGF1001TCE
 - manufacturer: FOJAN
   part_number: FRC0402F1001TS
 - manufacturer: YAGEO
@@ -1313,11 +1567,14 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
-    value: FRC0402F1001TS
+    value: 0402WGF1001TCE
+  - title: LCSC
+    url: https://www.lcsc.com/product-detail/C11702.html
+    value: C11702
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C2906864.html
     value: C2906864
@@ -1327,6 +1584,9 @@ part_page:
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C106235.html
     value: C106235
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
+    value: C11702
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -1356,7 +1616,7 @@ part_page:
     value: '0402'
   - level: 4
     value: 1000_ohm
-product_url: https://www.lcsc.com/product-detail/C2906864.html
+product_url: https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702
 regenerate_pngs: false
 research_notes:
 - 'LCSC stock research 2026-09: highest-stock listing first (C2906864, 15,276,400
@@ -1585,7 +1845,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_feather_rp2040_adalogger_pcb_adafruit_feather_rp2040_adalogger_current/board_explorer.html
@@ -2146,4 +2405,95 @@ used_in_projects:
   quantity: 1
   references:
   - R5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+  name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+    Thing Plus AW CU488 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  quantity: 2
+  references:
+  - R2
+  - R15
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+  name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus ESP32
+    WROOM C current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  quantity: 3
+  references:
+  - R3
+  - R4
+  - R34
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+  name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  quantity: 3
+  references:
+  - R1
+  - R13
+  - R18
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+  name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus NORA W306
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  quantity: 2
+  references:
+  - R15
+  - R22
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+  name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  quantity: 5
+  references:
+  - R2
+  - R3
+  - R5
+  - R8
+  - R11
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/board_explorer.html
+  board_url: https://github.com/sparkfun/WiFly-Shield/blob/master/Hardware/SparkFun_WiFly_Shield.brd
+  github_url: https://github.com/sparkfun/WiFly-Shield
+  name: Project sparkfun/WiFly-Shield WiFly Shield current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+  project_id: oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current
+  quantity: 2
+  references:
+  - R8
+  - R10
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current/board_explorer.html
+  board_url: https://github.com/sparkfun/XBee_Explorer_Regulated/blob/master/Hardware/XBee-Regulated.brd
+  github_url: https://github.com/sparkfun/XBee_Explorer_Regulated
+  name: Project sparkfun/XBee_Explorer_Regulated XBee Regulated current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current
+  project_id: oomp_project_github_sparkfun_xbee_explorer_regulated_xbee_regulated_current
+  quantity: 8
+  references:
+  - R1
+  - R3
+  - R4
+  - R5
+  - R6
+  - R7
+  - R8
+  - R11
   version: current
