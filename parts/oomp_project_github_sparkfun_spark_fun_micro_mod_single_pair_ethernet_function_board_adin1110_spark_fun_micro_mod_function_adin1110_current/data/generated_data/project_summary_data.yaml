@@ -9,7 +9,7 @@ project:
   github_url: https://github.com/sparkfun/SparkFun_MicroMod_Single_Pair_Ethernet_Function_Board_ADIN1110/blob/main/Hardware/SparkFun_MicroMod_Function_ADIN1110.brd
   version: current
   git_ref: main
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -18,8 +18,8 @@ summary:
   component_count: 183
   schematic_symbol_count: 152
   pcb_footprint_count: 129
-  matched_component_count: 46
-  unmatched_physical_component_count: 23
+  matched_component_count: 53
+  unmatched_physical_component_count: 16
   non_physical_symbol_count: 114
   mounting_hole_count: 0
   dedicated_mounting_hole_count: 0
@@ -39,7 +39,7 @@ placement:
     x: 21.861778
     y: -45.356781
     rotation: -90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0603_220_nano_farad
     bounds:
       min_x: 21.136378
       min_y: -46.982181
@@ -198,7 +198,7 @@ placement:
     x: 20.403818
     y: -45.356781
     rotation: -90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0603_220_nano_farad
     bounds:
       min_x: 19.678418
       min_y: -46.982181
@@ -1387,7 +1387,7 @@ placement:
     x: 7.0
     y: -53.0
     rotation: 90.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0603_3_3_nano_farad
     bounds:
       min_x: 6.2746
       min_y: -54.6254
@@ -4926,7 +4926,7 @@ placement:
     x: 15.130778
     y: -51.361343
     rotation: -180.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_1206_1_nano_farad
     bounds:
       min_x: 12.705378
       min_y: -52.486743
@@ -5408,7 +5408,7 @@ placement:
     x: 17.421859
     y: -46.103543
     rotation: -180.0
-    oomp_id: ''
+    oomp_id: electronic_capacitor_0805_470_nano_farad
     bounds:
       min_x: 15.896459
       min_y: -46.928943
@@ -13347,7 +13347,7 @@ placement:
     x: 18.206721
     y: -41.600125
     rotation: 90.0
-    oomp_id: ''
+    oomp_id: electronic_resistor_0603_49_9_ohm
     bounds:
       min_x: 17.481321
       min_y: -43.225525
@@ -13508,7 +13508,7 @@ placement:
     x: 23.43404
     y: -39.283634
     rotation: -180.0
-    oomp_id: ''
+    oomp_id: electronic_resistor_0603_49_9_ohm
     bounds:
       min_x: 21.80864
       min_y: -40.009034
@@ -24888,6 +24888,7 @@ board_png:
   image_file: data/generated_data/src/board.png
   width_px: 1028
   height_px: 1600
+  skipped_existing: true
 board_pins:
   available: true
   image_file: data/generated_data/src/board_pins.svg
@@ -24908,6 +24909,7 @@ board_pins_png:
   image_file: data/generated_data/src/board_pins.png
   width_px: 1028
   height_px: 1600
+  skipped_existing: true
 board_bottom:
   available: true
   image_file: data/generated_data/src/board_bottom.svg
@@ -24928,6 +24930,7 @@ board_bottom_png:
   image_file: data/generated_data/src/board_bottom.png
   width_px: 1028
   height_px: 1600
+  skipped_existing: true
 board_pins_bottom:
   available: true
   image_file: data/generated_data/src/board_pins_bottom.svg
@@ -24948,6 +24951,7 @@ board_pins_bottom_png:
   image_file: data/generated_data/src/board_pins_bottom.png
   width_px: 1028
   height_px: 1600
+  skipped_existing: true
 board_mechanical:
   available: true
   image_file: data/generated_data/src/board_mechanical.svg
@@ -24973,6 +24977,7 @@ board_mechanical_png:
   image_file: data/generated_data/src/board_mechanical.png
   width_px: 1057
   height_px: 1600
+  skipped_existing: true
 schematic:
   available: true
   image_file: data/generated_data/src/schematic.svg
@@ -25000,11 +25005,11 @@ mounting_holes:
 interactivehtmlbom:
   available: false
 bom:
-- description: 0.22uF
+- description: Capacitor 220 nF 0603
   value: 0.22uF
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:0603
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0603_220_nano_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_220_nano_farad
   references:
   - C1
   - C2
@@ -25027,11 +25032,11 @@ bom:
   - C5
   - C6
   quantity: 2
-- description: 3.3nF
+- description: Capacitor 3.3 nF 0603
   value: 3.3nF
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:0603
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0603_3_3_nano_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_3_3_nano_farad
   references:
   - C7
   quantity: 1
@@ -25083,11 +25088,11 @@ bom:
   references:
   - C19
   quantity: 1
-- description: 1.0nF/2kV
+- description: Capacitor 1 nF 1206
   value: 1.0nF/2kV
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:1206
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_1206_1_nano_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1206_1_nano_farad
   references:
   - C20
   quantity: 1
@@ -25099,11 +25104,11 @@ bom:
   references:
   - C21
   quantity: 1
-- description: 470nF/100V
+- description: Capacitor 470 nF 0805
   value: 470nF/100V
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:0805
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_capacitor_0805_470_nano_farad
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_470_nano_farad
   references:
   - C22
   quantity: 1
@@ -25187,11 +25192,11 @@ bom:
   references:
   - Q2
   quantity: 1
-- description: '49.9'
+- description: Resistor 49.9 Ohm 0603
   value: '49.9'
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:0603
-  oomp_id: ''
-  oomp_link: ''
+  oomp_id: electronic_resistor_0603_49_9_ohm
+  oomp_link: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_49_9_ohm
   references:
   - R1
   - R2
@@ -25214,7 +25219,7 @@ bom:
   - R5
   - R6
   quantity: 2
-- description: electronic resistor 0603 10000 ohm
+- description: Resistor 10000 Ohm 0603
   value: 10k
   footprint: SparkFun_MicroMod_Function_ADIN1110-import-fps:0603
   oomp_id: electronic_resistor_0603_10000_ohm
@@ -25534,13 +25539,13 @@ nets:
 generated_text:
   overview: Project sparkfun/SparkFun_MicroMod_Single_Pair_Ethernet_Function_Board_ADIN1110
     Spark Fun Micro Mod Function ADIN1110 current is a KiCad project containing 183
-    extracted component records. The catalogue matcher linked 46 physical placements
+    extracted component records. The catalogue matcher linked 53 physical placements
     to OOMP parts.
   design_notes:
   - The extracted board outline is approximately 37.4904 mm by 65.0 mm.
   - Placement data contains 68 front-side and 0 back-side components.
   review_notes:
-  - 23 physical component records are not yet matched to an OOMP part.
+  - 16 physical component records are not yet matched to an OOMP part.
   - The extractor reports 1 named-net comparisons that differ between schematic and
     PCB data.
 style:
@@ -25576,218 +25581,105 @@ style:
     leader_stroke_width_mm: 0.12
     origin_axis_length_mm: 5.0
 source_manifest:
-  format_version: 1
+  format_version: 2
   source_filenames:
   - working.yaml
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
-  - working_svg_outline.svg
-  image_filenames:
-  - working_svg_assembly.svg
-  - working_svg_assembly_pins.svg
-  - working_svg_square_pins.svg
+  image_filenames: []
   parts:
   - oomp_id: electronic_capacitor_0402_100_nano_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0402_10_nano_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0402_1_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_100_nano_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_10_pico_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_capacitor_0603_1_micro_farad
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0603_220_nano_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0603_3_3_nano_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_0805_470_nano_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
+  - oomp_id: electronic_capacitor_1206_1_nano_farad
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
   - oomp_id: electronic_led_0603_blue
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_led_0603_green
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_led_0603_red
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_led_0603_yellow
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_100000_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_1000_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_4700_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0402_5100_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0603_10000_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0603_100_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0603_1500_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
   - oomp_id: electronic_resistor_0603_4700_ohm
     project_source_files:
     - working.yaml
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
-    - working_svg_outline.svg
-    generated_image_files:
-    - working_svg_assembly.svg
-    - working_svg_assembly_pins.svg
-    - working_svg_square_pins.svg
+    generated_image_files: []
+  - oomp_id: electronic_resistor_0603_49_9_ohm
+    project_source_files:
+    - working.yaml
+    generated_image_files: []
 repository_links:
-  repository: https://github.com/oomlout/oomp_electronic_version_5
+  repository: https://github.com/oomlout/oomp_electronic_project_version_5
   part: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current
   kicad_original: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/data/original
   kicad_oomp: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/data/oomp_design

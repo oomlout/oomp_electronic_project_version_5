@@ -37,13 +37,53 @@ directory: parts/electronic_resistor_0603_2000_ohm
 distributors:
 - key: lcsc
   part_number: C22975
-  product_name: 2kΩ ±1% 100mW 0603 Thick Film Resistor
   title: LCSC
   url: https://www.lcsc.com/product-detail/C22975.html
+- key: jlcpcb
+  part_number: C22975
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
 id: electronic_resistor_0603_2000_ohm
 id_no_class: electronic_resistor_0603_2000_ohm
 id_no_size: electronic_resistor_0603_2000_ohm
 id_no_type: electronic_resistor_0603_2000_ohm
+jlcpcb_selection:
+  compatibility_notes: 'Generic passive with matching value/package: the queue hint
+    electronic_resistor_0603_2000_ohm did not yet exist because 2 kohm is outside
+    the E12 grid, so one explicit size/value pair [''0603'', 2000] was added to the
+    resistor family extra_values list, creating exactly the hinted generic ID. Verified
+    compatibility: 2 kohm, 0603, +/-1%, 100 mW, 75 V, +/-100 ppm/deg C thick film;
+    recorded as purchasing-choice ratings for the UNI-ROYAL SKU.'
+  datasheet_pages:
+    document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3 (shared
+      family copy)
+    marking:
+    - 3
+    part_number_system:
+    - 2
+    resistance_range_dimensions:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    Operating Temperature: -55℃~+155℃
+    Power(Watts): 100mW
+    Resistance: 2kΩ
+    Temperature Coefficient: ±100ppm/℃
+    Tolerance: ±1%
+    Type: Thick Film Resistor
+    Voltage-Supply(Max): 75V
+  stock_observed: 14128384
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-25'
+  visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+    exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
 kicad:
   hand_solder: ''
   machine_solder: Resistor_SMD:R_0603_1608Metric
@@ -52,9 +92,9 @@ lcsc_search: 0603 2kΩ
 link_github: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2000_ohm
 link_main: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2000_ohm
 link_redirect: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2000_ohm
-manufacturer: UNI-ROYAL
+manufacturer: UNI-ROYAL(Uniroyal Elec)
 manufacturers:
-- manufacturer: UNI-ROYAL
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
   part_number: 0603WAF2001T5E
 md5: 3de9431ad75dc2618cdf407a8776c163
 md5_10: 3de9431ad7
@@ -177,6 +217,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_resistor_0603_2000_ohm
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -190,17 +244,58 @@ oomlout_ai_roboclick_3:
       distributors:
       - key: lcsc
         part_number: C22975
-        product_name: 2kΩ ±1% 100mW 0603 Thick Film Resistor
         title: LCSC
         url: https://www.lcsc.com/product-detail/C22975.html
+      - key: jlcpcb
+        part_number: C22975
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
+      jlcpcb_selection:
+        compatibility_notes: 'Generic passive with matching value/package: the queue
+          hint electronic_resistor_0603_2000_ohm did not yet exist because 2 kohm
+          is outside the E12 grid, so one explicit size/value pair [''0603'', 2000]
+          was added to the resistor family extra_values list, creating exactly the
+          hinted generic ID. Verified compatibility: 2 kohm, 0603, +/-1%, 100 mW,
+          75 V, +/-100 ppm/deg C thick film; recorded as purchasing-choice ratings
+          for the UNI-ROYAL SKU.'
+        datasheet_pages:
+          document: UNI-ROYAL Thick Film Chip Resistors data sheet, Feb.12 2019 V.3
+            (shared family copy)
+          marking:
+          - 3
+          part_number_system:
+          - 2
+          resistance_range_dimensions:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          Operating Temperature: -55℃~+155℃
+          Power(Watts): 100mW
+          Resistance: 2kΩ
+          Temperature Coefficient: ±100ppm/℃
+          Tolerance: ±1%
+          Type: Thick Film Resistor
+          Voltage-Supply(Max): 75V
+        stock_observed: 14128384
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-25'
+        visual_review: 'Family-inherited review 2026-10-03: layout identical to completed
+          exemplar renders of the same 0603 resistor template (Device:R_Small, Resistor_SMD:R_0603_1608Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: C22765,C22775,C23162,C21189.'
       kicad:
         hand_solder: ''
         machine_solder: Resistor_SMD:R_0603_1608Metric
         symbol: Device:R_Small
       lcsc_search: 0603 2kΩ
-      manufacturer: UNI-ROYAL
+      manufacturer: UNI-ROYAL(Uniroyal Elec)
       manufacturers:
-      - manufacturer: UNI-ROYAL
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
         part_number: 0603WAF2001T5E
       name: electronic_resistor_0603_2000_ohm
       name_proper: Resistor 2000 Ohm 0603
@@ -310,14 +405,31 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_resistor_0603_2000_ohm
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
+      oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
       part_id: R1
+      part_number_jlcpcb: C22975
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
       part_number_lcsc: C22975
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C22975.html
       part_number_manufacturer: 0603WAF2001T5E
       part_numbers_lcsc:
       - part_number: C22975
-        product_name: 2kΩ ±1% 100mW 0603 Thick Film Resistor
       part_numbers_manufacturer:
-      - manufacturer: UNI-ROYAL
+      - manufacturer: UNI-ROYAL(Uniroyal Elec)
         part_number: 0603WAF2001T5E
       part_page:
         datasheet_path: data/datasheet.pdf
@@ -385,13 +497,16 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
           value: 0603WAF2001T5E
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C22975.html
+          value: C22975
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
           value: C22975
         main_image:
           png: data/working_svg_square_pins.png
@@ -423,11 +538,8 @@ oomlout_ai_roboclick_3:
           value: '0603'
         - level: 4
           value: 2000_ohm
-      product_url: https://www.lcsc.com/product-detail/C22975.html
+      product_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
       regenerate_pngs: false
-      research_notes:
-      - 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query
-        "0603 2KΩ" (11,988,500 in stock at capture).'
       svg_details:
       - filename_extra: assembly
         make_a4: false
@@ -743,6 +855,122 @@ oomlout_ai_roboclick_3:
         references:
         - R3
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/board_explorer.html
+        board_url: https://github.com/sparkfun/RedBoard_Artemis_Nano/blob/master/Hardware/RedBoard-Artemis-Nano.brd
+        github_url: https://github.com/sparkfun/RedBoard_Artemis_Nano
+        name: Project sparkfun/RedBoard_Artemis_Nano Red Board Artemis Nano current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current
+        project_id: oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current
+        quantity: 1
+        references:
+        - R5
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/RP2040_mikroBUS_Dev_Board/blob/main/Hardware/RP2040_MikroBUS.brd
+        github_url: https://github.com/sparkfun/RP2040_mikroBUS_Dev_Board
+        name: Project sparkfun/RP2040_mikroBUS_Dev_Board RP2040 Mikro BUS current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current
+        project_id: oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SAMD51_Thing_Plus/blob/master/Hardware/SAMD51_Thing_Plus.brd
+        github_url: https://github.com/sparkfun/SAMD51_Thing_Plus
+        name: Project sparkfun/SAMD51_Thing_Plus SAMD51 Thing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current
+        project_id: oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Digi_XBee_Development_Board/blob/main/Hardware/SparkFun_Digi_XBee_Development_Board.brd
+        github_url: https://github.com/sparkfun/SparkFun_Digi_XBee_Development_Board
+        name: Project sparkfun/SparkFun_Digi_XBee_Development_Board Spark Fun Digi
+          XBee Development Board current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current
+        project_id: oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Double/blob/main/Hardware/SparkFun_Main_Board_Double_v22.brd
+        github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Double
+        name: Project sparkfun/SparkFun_MicroMod_Main_Board_Double Spark Fun Main
+          Board Double current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current
+        project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current
+        quantity: 1
+        references:
+        - R3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single/blob/main/Hardware/SparkFun_Main_Board_Single_v21.brd
+        github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single
+        name: Project sparkfun/SparkFun_MicroMod_Main_Board_Single Spark Fun Main
+          Board Single current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+        project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+        quantity: 1
+        references:
+        - R3
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus/blob/master/Hardware/RedVThingPlus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus
+        name: Project sparkfun/SparkFun_Red-V_Thing_Plus Red VThing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+        quantity: 1
+        references:
+        - R12
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+        name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+          Thing Plus AW CU488 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+        name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus
+          ESP32 WROOM C current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+        name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus
+          NORA W306 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        quantity: 1
+        references:
+        - R6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+        name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+        quantity: 1
+        references:
+        - R6
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -750,7 +978,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -763,15 +1017,18 @@ oomlout_ai_roboclick_4:
   description: Regenerate the deterministic web.yaml after every other part action.
   file_test: ''
   retries_until_complete: 0
+oomp_datasheet_common_with: electronic_resistor_0402_0_ohm
 oomp_key: oomp_electronic_resistor_0603_2000_ohm
 part_id: R1
+part_number_jlcpcb: C22975
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
 part_number_lcsc: C22975
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C22975.html
 part_number_manufacturer: 0603WAF2001T5E
 part_numbers_lcsc:
 - part_number: C22975
-  product_name: 2kΩ ±1% 100mW 0603 Thick Film Resistor
 part_numbers_manufacturer:
-- manufacturer: UNI-ROYAL
+- manufacturer: UNI-ROYAL(Uniroyal Elec)
   part_number: 0603WAF2001T5E
 part_page:
   datasheet_path: data/datasheet.pdf
@@ -839,13 +1096,16 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
     value: 0603WAF2001T5E
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C22975.html
+    value: C22975
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
     value: C22975
   main_image:
     png: data/working_svg_square_pins.png
@@ -876,11 +1136,8 @@ part_page:
     value: '0603'
   - level: 4
     value: 2000_ohm
-product_url: https://www.lcsc.com/product-detail/C22975.html
+product_url: https://jlcpcb.com/partdetail/23702-0603WAF2001T5E/C22975
 regenerate_pngs: false
-research_notes:
-- 'LCSC stock research 2026-09 (batch): highest-stock in-stock listing for query "0603
-  2KΩ" (11,988,500 in stock at capture).'
 svg_details:
 - filename_extra: assembly
   make_a4: false
@@ -1105,7 +1362,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/board_explorer.html
@@ -1250,4 +1506,120 @@ used_in_projects:
   quantity: 1
   references:
   - R3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/board_explorer.html
+  board_url: https://github.com/sparkfun/RedBoard_Artemis_Nano/blob/master/Hardware/RedBoard-Artemis-Nano.brd
+  github_url: https://github.com/sparkfun/RedBoard_Artemis_Nano
+  name: Project sparkfun/RedBoard_Artemis_Nano Red Board Artemis Nano current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current
+  project_id: oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current
+  quantity: 1
+  references:
+  - R5
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/RP2040_mikroBUS_Dev_Board/blob/main/Hardware/RP2040_MikroBUS.brd
+  github_url: https://github.com/sparkfun/RP2040_mikroBUS_Dev_Board
+  name: Project sparkfun/RP2040_mikroBUS_Dev_Board RP2040 Mikro BUS current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current
+  project_id: oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SAMD51_Thing_Plus/blob/master/Hardware/SAMD51_Thing_Plus.brd
+  github_url: https://github.com/sparkfun/SAMD51_Thing_Plus
+  name: Project sparkfun/SAMD51_Thing_Plus SAMD51 Thing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current
+  project_id: oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Digi_XBee_Development_Board/blob/main/Hardware/SparkFun_Digi_XBee_Development_Board.brd
+  github_url: https://github.com/sparkfun/SparkFun_Digi_XBee_Development_Board
+  name: Project sparkfun/SparkFun_Digi_XBee_Development_Board Spark Fun Digi XBee
+    Development Board current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current
+  project_id: oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Double/blob/main/Hardware/SparkFun_Main_Board_Double_v22.brd
+  github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Double
+  name: Project sparkfun/SparkFun_MicroMod_Main_Board_Double Spark Fun Main Board
+    Double current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current
+  project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current
+  quantity: 1
+  references:
+  - R3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single/blob/main/Hardware/SparkFun_Main_Board_Single_v21.brd
+  github_url: https://github.com/sparkfun/SparkFun_MicroMod_Main_Board_Single
+  name: Project sparkfun/SparkFun_MicroMod_Main_Board_Single Spark Fun Main Board
+    Single current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+  project_id: oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current
+  quantity: 1
+  references:
+  - R3
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus/blob/master/Hardware/RedVThingPlus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Red-V_Thing_Plus
+  name: Project sparkfun/SparkFun_Red-V_Thing_Plus Red VThing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_red_v_thing_plus_red_vthing_plus_current
+  quantity: 1
+  references:
+  - R12
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+  name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+    Thing Plus AW CU488 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+  name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus ESP32
+    WROOM C current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+  name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus NORA W306
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  quantity: 1
+  references:
+  - R6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040/blob/main/Hardware/RP2040_Thing_Plus.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus-RP2040
+  name: Project sparkfun/SparkFun_Thing_Plus-RP2040 RP2040 Thing Plus current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_rp2040_rp2040_thing_plus_current
+  quantity: 1
+  references:
+  - R6
   version: current

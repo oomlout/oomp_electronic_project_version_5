@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/RedBoard_Artemis_Nano Red Board Artemis Nano current is a KiCad project containing 160 extracted component records. The catalogue matcher linked 37 physical placements to OOMP parts.
+Project sparkfun/RedBoard_Artemis_Nano Red Board Artemis Nano current is a KiCad project containing 160 extracted component records. The catalogue matcher linked 40 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/RedBoard_Artemis_Nano Red Board Artemis Nano current is a KiCad
 | Mounting and locating holes | 3 |
 | Matched OOMP mounting-hole items | 3 |
 | Schematic symbols | 76 |
-| Matched OOMP components | 37 |
-| Unmatched physical components | 17 |
+| Matched OOMP components | 40 |
+| Unmatched physical components | 14 |
 | Front-side placements | 34 |
 | Back-side placements | 20 |
 | Project version | `current` |
@@ -89,11 +89,11 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C1, C19 | 2 | Capacitor 100 nF 0402 | 0.1uF | `RedBoard-Artemis-Nano-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) |
 | C5, C6 | 2 | Capacitor 4.7 uF 0603 | 4.7uF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_4_7_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_4_7_micro_farad) |
 | C8, C9, C23 | 3 | Capacitor 1 uF 0402 | 1.0uF | `RedBoard-Artemis-Nano-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
-| C12, C13 | 2 | 15pF | 15pF | `RedBoard-Artemis-Nano-import-fps:0603` | unmatched |
+| C12, C13 | 2 | Capacitor 15 pF 0603 | 15pF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_15_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_15_pico_farad) |
 | C17 | 1 | Capacitor 10 nF 0603 | 10nF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_nano_farad) |
 | C18, C20, C21 | 3 | Capacitor 100 nF 0603 | 0.1uF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) |
 | C22 | 1 | Capacitor 10 uF 0603 | 10uF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_10_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_micro_farad) |
-| C28 | 1 | 1nF | 1nF | `RedBoard-Artemis-Nano-import-fps:0603` | unmatched |
+| C28 | 1 | Capacitor 1 nF 0603 | 1nF | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_capacitor_0603_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_nano_farad) |
 | D1 | 1 | LED Blue 0603 | BLUE | `RedBoard-Artemis-Nano-import-fps:LED-0603` | [`electronic_led_0603_blue`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_blue) |
 | D2, D5 | 2 | LED Yellow 0603 | Yellow | `RedBoard-Artemis-Nano-import-fps:LED-0603` | [`electronic_led_0603_yellow`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_yellow) |
 | D3, D4 | 2 | 1A/23V/620mV | 1A/23V/620mV | `RedBoard-Artemis-Nano-import-fps:SOD-323` | unmatched |
@@ -109,7 +109,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | J7, J9 | 2 | Connector Header PH2.54-01-07PZD |  | `RedBoard-Artemis-Nano-import-fps:1X07_NO_SILK` | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) |
 | J10 | 1 | USB Female Type C Connector | USB Female Type C Connector | `RedBoard-Artemis-Nano-import-fps:USB-C-16P-4LAYER-ISOLATED` | unmatched |
 | J11 | 1 | CORTEX_DEBUG | CORTEX_DEBUG | `RedBoard-Artemis-Nano-import-fps:2X5-PTH-1.27MM-NO_SILK` | unmatched |
-| R1 | 1 | electronic resistor 0603 10000 ohm | 10k | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R1 | 1 | Resistor 10000 Ohm 0603 | 10k | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R3, R6, R10, R12, R16 | 5 | Resistor 1000 Ohm 0603 | 1k | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
 | R5 | 1 | Resistor 2000 Ohm 0603 | 2.0k | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_resistor_0603_2000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2000_ohm) |
 | R11, R13 | 2 | Resistor 5100 Ohm 0603 | 5.1k | `RedBoard-Artemis-Nano-import-fps:0603` | [`electronic_resistor_0603_5100_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_5100_ohm) |
@@ -154,7 +154,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 17 physical component records are not yet matched to an OOMP part.
+- 14 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/data/generated_data/browser_research_queue.md)
@@ -163,7 +163,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 20
+- Matched OOMP source parts copied: 22
 
 ## Source files
 

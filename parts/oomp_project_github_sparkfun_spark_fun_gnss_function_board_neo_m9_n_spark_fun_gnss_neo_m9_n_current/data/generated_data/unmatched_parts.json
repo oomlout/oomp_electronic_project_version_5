@@ -1,5 +1,5 @@
 {
-  "count": 14,
+  "count": 13,
   "components": [
     {
       "reference": "B1",
@@ -29,81 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/B1"
-    },
-    {
-      "reference": "C1",
-      "fields": {
-        "reference": "C1",
-        "value": "47pF",
-        "footprint": "0402",
-        "library_id": "kicad_file-eagle-import:47PF-0402-25V-5%-X7R",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_capacitor_0402_47_pico_farad",
-        "inferred": {
-          "kind": "capacitor",
-          "package_size": "0402",
-          "value": "47pF",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_0402_27_pico_farad",
-            "score": 0.346,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0402_8_pico_farad",
-            "score": 0.345,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0402_15_pico_farad",
-            "score": 0.3448,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0402_18_pico_farad",
-            "score": 0.3448,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_0402_22_pico_farad",
-            "score": 0.3448,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/C1"
     },
     {
       "reference": "D1",
@@ -328,6 +253,20 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_ferrite_bead_0603_120_ohm_2_amp_murata_blm18pg121sn1d",
+            "score": 0.2225,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_ferrite_bead_0805_120_ohm_800_milliamp_sunlord_gz2012d121tf",
+            "score": 0.2178,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_ferrite_bead_0603_600_ohm_500_milliamp",
             "score": 0.1809,
             "reasons": [
@@ -344,13 +283,6 @@
           {
             "oomp_id": "electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d",
             "score": 0.1633,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_ferrite_bead_0805_15_ohm_1_5_amp_tdk_mmz2012r150at000",
-            "score": 0.1483,
             "reasons": [
               "same component family"
             ]

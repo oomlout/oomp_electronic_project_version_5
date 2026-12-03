@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/SparkFun_MicroMod_Single_Pair_Ethernet_Function_Board_ADIN1110 Spark Fun Micro Mod Function ADIN1110 current is a KiCad project containing 183 extracted component records. The catalogue matcher linked 46 physical placements to OOMP parts.
+Project sparkfun/SparkFun_MicroMod_Single_Pair_Ethernet_Function_Board_ADIN1110 Spark Fun Micro Mod Function ADIN1110 current is a KiCad project containing 183 extracted component records. The catalogue matcher linked 53 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/SparkFun_MicroMod_Single_Pair_Ethernet_Function_Board_ADIN1110 
 | Mounting and locating holes | 0 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 152 |
-| Matched OOMP components | 46 |
-| Unmatched physical components | 23 |
+| Matched OOMP components | 53 |
+| Unmatched physical components | 16 |
 | Front-side placements | 68 |
 | Back-side placements | 0 |
 | Project version | `current` |
@@ -73,18 +73,18 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 | References | Quantity | Description | Value | Footprint | OOMP part |
 | --- | ---: | --- | --- | --- | --- |
-| C1, C2 | 2 | 0.22uF | 0.22uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | unmatched |
+| C1, C2 | 2 | Capacitor 220 nF 0603 | 0.22uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_220_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_220_nano_farad) |
 | C3, C4 | 2 | Capacitor 100 nF 0603 | 0.1uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) |
 | C5, C6 | 2 | Capacitor 10 pF 0603 | 10pF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_10_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_10_pico_farad) |
-| C7 | 1 | 3.3nF | 3.3nF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | unmatched |
+| C7 | 1 | Capacitor 3.3 nF 0603 | 3.3nF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_3_3_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_3_3_nano_farad) |
 | C8, C9 | 2 | Capacitor 1 uF 0603 | 1.0uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_1_micro_farad) |
 | C10, C13, C15, C16, C18, C23 | 6 | Capacitor 100 nF 0402 | 0.1uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_100_nano_farad) |
 | C11 | 1 | 0.68uF | 0.68uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | unmatched |
 | C12, C14, C17 | 3 | Capacitor 10 nF 0402 | 10nF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_10_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_10_nano_farad) |
 | C19 | 1 | Capacitor 1 uF 0402 | 1.0uF | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
-| C20 | 1 | 1.0nF/2kV | 1.0nF/2kV | `SparkFun_MicroMod_Function_ADIN1110-import-fps:1206` | unmatched |
+| C20 | 1 | Capacitor 1 nF 1206 | 1.0nF/2kV | `SparkFun_MicroMod_Function_ADIN1110-import-fps:1206` | [`electronic_capacitor_1206_1_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_1206_1_nano_farad) |
 | C21 | 1 | Capacitor 100 nF 0603 | 0.1uF/50V | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_capacitor_0603_100_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0603_100_nano_farad) |
-| C22 | 1 | 470nF/100V | 470nF/100V | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0805` | unmatched |
+| C22 | 1 | Capacitor 470 nF 0805 | 470nF/100V | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0805` | [`electronic_capacitor_0805_470_nano_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0805_470_nano_farad) |
 | FRAME1 | 1 | FRAME-LEDGER | FRAME-LEDGER | `SparkFun_MicroMod_Function_ADIN1110-import-fps:CREATIVE_COMMONS` | unmatched |
 | J1 | 1 | IP20(RJ50) | IP20(RJ50) | `SparkFun_MicroMod_Function_ADIN1110-import-fps:T1_INDUSTRIAL_JACK_AH_IP20` | unmatched |
 | J2 | 1 | MICROMOD_FUNCTION_STANDARD | MICROMOD_FUNCTION_STANDARD | `SparkFun_MicroMod_Function_ADIN1110-import-fps:M.2-CARD-E-22_FUNCTION_STANDARD` | unmatched |
@@ -95,10 +95,10 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | PWR0 | 1 | LED Red 0603 | Red | `SparkFun_MicroMod_Function_ADIN1110-import-fps:LED-0603` | [`electronic_led_0603_red`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_led_0603_red) |
 | Q1 | 1 | 220mA/50V/3.5Ω | 220mA/50V/3.5Ω | `SparkFun_MicroMod_Function_ADIN1110-import-fps:SOT23-3` | unmatched |
 | Q2 | 1 | 20V/4.2A/52mΩ/1.4W | 20V/4.2A/52mΩ/1.4W | `SparkFun_MicroMod_Function_ADIN1110-import-fps:SOT23-3` | unmatched |
-| R1, R2 | 2 | 49.9 | 49.9 | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | unmatched |
+| R1, R2 | 2 | Resistor 49.9 Ohm 0603 | 49.9 | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_resistor_0603_49_9_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_49_9_ohm) |
 | R3, R4 | 2 | Resistor 5100 Ohm 0402 | 5.1k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_resistor_0402_5100_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_5100_ohm) |
 | R5, R6 | 2 | 10.2k | 10.2k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | unmatched |
-| R7, R8, R22 | 3 | electronic resistor 0603 10000 ohm | 10k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R7, R8, R22 | 3 | Resistor 10000 Ohm 0603 | 10k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | R9, R11, R20, R21 | 4 | Resistor 1000 Ohm 0402 | 1k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_resistor_0402_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_1000_ohm) |
 | R10, R24 | 2 | Resistor 1500 Ohm 0603 | 1.5k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0603` | [`electronic_resistor_0603_1500_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1500_ohm) |
 | R12, R13, R14, R15, R16, R17, R18, R19, R25 | 9 | Resistor 4700 Ohm 0402 | 4.7k | `SparkFun_MicroMod_Function_ADIN1110-import-fps:0402-TIGHT` | [`electronic_resistor_0402_4700_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_4700_ohm) |
@@ -146,7 +146,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 23 physical component records are not yet matched to an OOMP part.
+- 16 physical component records are not yet matched to an OOMP part.
 - The extractor reports 1 named-net comparisons that differ between schematic and PCB data.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/data/generated_data/lcsc_review.yaml)
@@ -156,7 +156,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 18
+- Matched OOMP source parts copied: 23
 
 ## Source files
 

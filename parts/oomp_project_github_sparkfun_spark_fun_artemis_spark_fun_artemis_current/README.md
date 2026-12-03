@@ -8,7 +8,7 @@
 
 ![PCB component placement](https://raw.githubusercontent.com/oomlout/oomp_electronic_project_version_5/main/parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/data/generated_data/src/board_300.png)
 
-Project sparkfun/SparkFun_Artemis Spark Fun Artemis current is a KiCad project containing 109 extracted component records. The catalogue matcher linked 11 physical placements to OOMP parts.
+Project sparkfun/SparkFun_Artemis Spark Fun Artemis current is a KiCad project containing 109 extracted component records. The catalogue matcher linked 16 physical placements to OOMP parts.
 
 ## Project snapshot
 
@@ -19,8 +19,8 @@ Project sparkfun/SparkFun_Artemis Spark Fun Artemis current is a KiCad project c
 | Mounting and locating holes | 0 |
 | Matched OOMP mounting-hole items | 0 |
 | Schematic symbols | 110 |
-| Matched OOMP components | 11 |
-| Unmatched physical components | 72 |
+| Matched OOMP components | 16 |
+| Unmatched physical components | 67 |
 | Front-side placements | 24 |
 | Back-side placements | 59 |
 | Project version | `current` |
@@ -78,14 +78,14 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | C2 | 1 | Capacitor 4.7 uF 0402 | 4.7uF | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_4_7_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_4_7_micro_farad) |
 | C3, C5, C8, C16 | 4 | Capacitor 2.2 uF 0402 | 2.2uF | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_2_2_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_2_2_micro_farad) |
 | C4, C12, C13, C14, C15 | 5 | Capacitor 1 uF 0402 | 1.0uF | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_1_micro_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_1_micro_farad) |
-| C6, C7 | 2 | 6pF | 6pF | `SparkFun_Artemis-import-fps:0402-TIGHT` | unmatched |
+| C6, C7 | 2 | Capacitor 6 pF 0402 | 6pF | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_6_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_6_pico_farad) |
 | C11 | 1 | 47nF | 47nF | `SparkFun_Artemis-import-fps:0402-TIGHT` | unmatched |
-| C18 | 1 | 0.5pF | 0.5pF | `SparkFun_Artemis-import-fps:0402-TIGHT` | unmatched |
+| C18 | 1 | Capacitor 0.5 pF 0402 | 0.5pF | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_capacitor_0402_0_5_pico_farad`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_capacitor_0402_0_5_pico_farad) |
 | FRAME1 | 1 | FRAME-LETTER | FRAME-LETTER | `SparkFun_Artemis-import-fps:CREATIVE_COMMONS` | unmatched |
 | J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12, J13, J14, J15, J16, J17, J18, J19, J20, J21, J23, J24, J25, J26, J27, J28, J29, J30, J31, J32, J33, J34, J35, J36, J37, J39, J40, J41, J42, J43, J44, J45, J46, J47, J48, J49, J50, J51, J52, J53, J54, J55, J56, J57, J58, J59 | 57 | PAD.4X.6 | PAD.4X.6 | `SparkFun_Artemis-import-fps:MODULE_PAD` | unmatched |
 | J22, J38 | 2 | PAD.35X.35 | PAD.35X.35 | `SparkFun_Artemis-import-fps:MODULE_MINI_PAD` | unmatched |
-| L1 | 1 | 2.2μH | 2.2μH | `SparkFun_Artemis-import-fps:0805-WIDE` | unmatched |
-| L2 | 1 | 1.0μH | 1.0μH | `SparkFun_Artemis-import-fps:0805-WIDE` | unmatched |
+| L1 | 1 | Inductor CMI201209U2R2KT 0805 | 2.2μH | `SparkFun_Artemis-import-fps:0805-WIDE` | [`electronic_inductor_0805_2_2_micro_henry`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_2_2_micro_henry) |
+| L2 | 1 | Inductor SDFL2012Q1R0KTF 0805 | 1.0μH | `SparkFun_Artemis-import-fps:0805-WIDE` | [`electronic_inductor_0805_1_micro_henry`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_inductor_0805_1_micro_henry) |
 | L3 | 1 | 2.7nH/?%/900mA/70mOhm | 2.7nH/?%/900mA/70mOhm | `SparkFun_Artemis-import-fps:0402-TIGHT` | unmatched |
 | L4 | 1 | 2nH/?%/200mA/300mOhm | 2nH/?%/200mA/300mOhm | `SparkFun_Artemis-import-fps:0402-TIGHT` | unmatched |
 | R2 | 1 | Resistor 0 Ohm 0402 | 0 | `SparkFun_Artemis-import-fps:0402-TIGHT` | [`electronic_resistor_0402_0_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0402_0_ohm) |
@@ -124,7 +124,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 ## Review notes
 
-- 72 physical component records are not yet matched to an OOMP part.
+- 67 physical component records are not yet matched to an OOMP part.
 
 - Part identities needing a manufacturer/LCSC decision: [`lcsc_review.yaml`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/data/generated_data/lcsc_review.yaml)
 - Browser-only research and datasheet queue: [`browser_research_queue.md`](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/data/generated_data/browser_research_queue.md)
@@ -133,7 +133,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 
 - Project image assets: [`data/generated_data/src`](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/data/generated_data/src)
 - Copied component source manifest: `data/project_source/manifest.yaml` (generated locally and ignored by Git)
-- Matched OOMP source parts copied: 4
+- Matched OOMP source parts copied: 8
 
 ## Source files
 

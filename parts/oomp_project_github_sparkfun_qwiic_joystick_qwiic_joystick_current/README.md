@@ -101,7 +101,7 @@ The table uses a board-relative origin at the minimum X/Y point of `Edge.Cuts`. 
 | LOGO2 | 1 | REVISION | REVISION | `Qwiic Joystick-import-fps:REVISION` | unmatched |
 | R1, R7 | 2 | Resistor 2200 Ohm 0603 | 2.2k | `Qwiic Joystick-import-fps:0603` | [`electronic_resistor_0603_2200_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_2200_ohm) |
 | R6 | 1 | Resistor 1000 Ohm 0603 | 1k | `Qwiic Joystick-import-fps:0603` | [`electronic_resistor_0603_1000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_1000_ohm) |
-| R8 | 1 | electronic resistor 0603 10000 ohm | 10k | `Qwiic Joystick-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
+| R8 | 1 | Resistor 10000 Ohm 0603 | 10k | `Qwiic Joystick-import-fps:0603` | [`electronic_resistor_0603_10000_ohm`](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_resistor_0603_10000_ohm) |
 | S1 | 1 | JOYSTICK_THUMB | JOYSTICK_THUMB | `Qwiic Joystick-import-fps:JOYSTICK` | unmatched |
 | U2 | 1 | ATTINY85 | ATTINY85 | `Qwiic Joystick-import-fps:ATTINY85` | unmatched |
 

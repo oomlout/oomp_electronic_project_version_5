@@ -50,10 +50,44 @@ distributors:
   product_name: 10uF X5R ±20% 6.3V 0402 Ceramic Capacitors
   title: LCSC
   url: https://www.lcsc.com/product-detail/C48543727.html
+- key: jlcpcb
+  part_number: C15525
+  title: JLCPCB
+  url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
 id: electronic_capacitor_0402_10_micro_farad
 id_no_class: electronic_capacitor_0402_10_micro_farad
 id_no_size: electronic_capacitor_0402_10_micro_farad
 id_no_type: electronic_capacitor_0402_10_micro_farad
+jlcpcb_selection:
+  compatibility_notes: Existing generic 0402 10 uF capacitor already selected this
+    exact Samsung C15525 purchasing choice. JLC confirms 6.3 V X5R +/-20%. Its DC-bias-dependent
+    effective capacitance and temperature limits require full project-specific review.
+  datasheet_pages:
+    class_characteristics:
+    - 5
+    dimensions:
+    - 6
+    document: Samsung MLCC data sheet, November 2015 (shared family copy)
+    part_number_system:
+    - 4
+  footprint_checked: true
+  official_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+  pcba_min_qty_observed: null
+  pinout_checked: true
+  purchase_moq_observed: 1
+  ratings:
+    capacitance: 10 uF
+    dielectric: X5R
+    rated_voltage: 6.3 V
+    tolerance: +/-20%
+  stock_observed: 8682902
+  tier: basic
+  tier_label_observed: Basic
+  verified_on: '2026-09-24'
+  visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+    exemplar renders of the same 0402 resistor template (Device:R_Small, Capacitor_SMD:C_0402_1005Metric
+    + hand variant) already inspected this session; this batch member differs only
+    in value text. Post-build spot checks: (see batch report).'
 kicad:
   hand_solder: ''
   machine_solder: Capacitor_SMD:C_0402_1005Metric
@@ -191,6 +225,20 @@ oomlout_ai_roboclick_2:
   retries_until_complete: 0
 oomlout_ai_roboclick_3:
   actions:
+  - command: run_python
+    description: Render this part's KiCad symbol and footprints to SVG and PNG, and
+      build a labelled contact sheet.
+    file_output: data/kicad/contact_sheet.png
+    file_python: kicad_agents/kicad_render_action.py
+    part_id: electronic_capacitor_0402_10_micro_farad
+    regenerate_pngs: false
+    timeout: '600'
+  description: Render KiCad symbol and footprint SVG and PNG views with a review contact
+    sheet.
+  file_test: data/kicad/contact_sheet.png
+  retries_until_complete: 0
+oomlout_ai_roboclick_4:
+  actions:
   - command: text_jinja_template
     convert_to_pdf: false
     convert_to_png: false
@@ -217,6 +265,41 @@ oomlout_ai_roboclick_3:
         product_name: 10uF X5R ±20% 6.3V 0402 Ceramic Capacitors
         title: LCSC
         url: https://www.lcsc.com/product-detail/C48543727.html
+      - key: jlcpcb
+        part_number: C15525
+        title: JLCPCB
+        url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+      jlcpcb_selection:
+        compatibility_notes: Existing generic 0402 10 uF capacitor already selected
+          this exact Samsung C15525 purchasing choice. JLC confirms 6.3 V X5R +/-20%.
+          Its DC-bias-dependent effective capacitance and temperature limits require
+          full project-specific review.
+        datasheet_pages:
+          class_characteristics:
+          - 5
+          dimensions:
+          - 6
+          document: Samsung MLCC data sheet, November 2015 (shared family copy)
+          part_number_system:
+          - 4
+        footprint_checked: true
+        official_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+        pcba_min_qty_observed: null
+        pinout_checked: true
+        purchase_moq_observed: 1
+        ratings:
+          capacitance: 10 uF
+          dielectric: X5R
+          rated_voltage: 6.3 V
+          tolerance: +/-20%
+        stock_observed: 8682902
+        tier: basic
+        tier_label_observed: Basic
+        verified_on: '2026-09-24'
+        visual_review: 'Family-inherited review 2026-10-04: layout identical to completed
+          exemplar renders of the same 0402 resistor template (Device:R_Small, Capacitor_SMD:C_0402_1005Metric
+          + hand variant) already inspected this session; this batch member differs
+          only in value text. Post-build spot checks: (see batch report).'
       kicad:
         hand_solder: ''
         machine_solder: Capacitor_SMD:C_0402_1005Metric
@@ -338,8 +421,25 @@ oomlout_ai_roboclick_3:
           with deterministic Python actions.
         file_test: data/working_svg_square_pins_300.png
         retries_until_complete: 0
+      oomlout_ai_roboclick_3:
+        actions:
+        - command: run_python
+          description: Render this part's KiCad symbol and footprints to SVG and PNG,
+            and build a labelled contact sheet.
+          file_output: data/kicad/contact_sheet.png
+          file_python: kicad_agents/kicad_render_action.py
+          part_id: electronic_capacitor_0402_10_micro_farad
+          regenerate_pngs: false
+          timeout: '600'
+        description: Render KiCad symbol and footprint SVG and PNG views with a review
+          contact sheet.
+        file_test: data/kicad/contact_sheet.png
+        retries_until_complete: 0
       part_id: C1
+      part_number_jlcpcb: C15525
+      part_number_jlcpcb_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
       part_number_lcsc: C15525
+      part_number_lcsc_url: https://www.lcsc.com/product-detail/C15525.html
       part_number_manufacturer: CL05A106MQ5NUNC
       part_numbers_lcsc:
       - part_number: C15525
@@ -421,7 +521,7 @@ oomlout_ai_roboclick_3:
           title: Dimensions
         - preview: data/working_svg_dimensioned_titles_300.png
           title: Dimensions with labels
-        has_datasheet: false
+        has_datasheet: true
         identifiers:
         - title: Manufacturer part number
           url: ''
@@ -435,6 +535,9 @@ oomlout_ai_roboclick_3:
         - title: LCSC
           url: https://www.lcsc.com/product-detail/C48543727.html
           value: C48543727
+        - title: JLCPCB
+          url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+          value: C15525
         main_image:
           png: data/working_svg_square_pins.png
           preview: data/working_svg_square_pins_300.png
@@ -465,7 +568,7 @@ oomlout_ai_roboclick_3:
           value: '0402'
         - level: 4
           value: 10_micro_farad
-      product_url: https://www.lcsc.com/product-detail/C15525.html
+      product_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
       regenerate_pngs: false
       research_notes:
       - 'LCSC stock research 2026-09: highest-stock listing first (C15525, 6,000,000
@@ -733,6 +836,87 @@ oomlout_ai_roboclick_3:
         references:
         - C4
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100/blob/main/Hardware/NanoBeacon/SparkFun%20NanoBeacon%20Board%20-%20IN100.brd
+        github_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100
+        name: Project sparkfun/SparkFun_NanoBeacon_Board_-_IN100 Spark Fun Nano Beacon
+          Board IN100 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current
+        project_id: oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current
+        quantity: 1
+        references:
+        - C2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100/blob/main/Hardware/NanoBeacon%20Lite/SparkFun%20NanoBeacon%20Lite%20Board%20-%20IN100.brd
+        github_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100
+        name: Project sparkfun/SparkFun_NanoBeacon_Board_-_IN100 Spark Fun Nano Beacon
+          Lite Board IN100 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current
+        project_id: oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current
+        quantity: 1
+        references:
+        - C2
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Pro_Micro-RP2040/blob/main/Hardware/SparkFun_ProMicro-RP2040.brd
+        github_url: https://github.com/sparkfun/SparkFun_Pro_Micro-RP2040
+        name: Project sparkfun/SparkFun_Pro_Micro-RP2040 Spark Fun Pro Micro RP2040
+          current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current
+        project_id: oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current
+        quantity: 2
+        references:
+        - C7
+        - C8
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+        name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+          Thing Plus AW CU488 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+        quantity: 1
+        references:
+        - C1
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+        name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus
+          ESP32 WROOM C current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+        quantity: 2
+        references:
+        - C1
+        - C4
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+        name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+        quantity: 2
+        references:
+        - C1
+        - C6
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+        github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+        name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus
+          NORA W306 current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+        quantity: 3
+        references:
+        - C1
+        - C4
+        - C5
+        version: current
       - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/board_explorer.html
         board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/tree/main/Hardware/Micro
         github_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
@@ -744,6 +928,31 @@ oomlout_ai_roboclick_3:
         references:
         - C4
         version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/board_explorer.html
+        board_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic/blob/main/Hardware/SparkFun_Tsunami_Qwiic.brd
+        github_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic
+        name: Project sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic Spark Fun
+          Tsunami Qwiic current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+        project_id: oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+        quantity: 5
+        references:
+        - C2
+        - C5
+        - C6
+        - C11
+        - C27
+        version: current
+      - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/board_explorer.html
+        board_url: https://github.com/sparkfun/Tiny-AVR-Programmer/blob/master/Hardware/Tiny_Programmer.brd
+        github_url: https://github.com/sparkfun/Tiny-AVR-Programmer
+        name: Project sparkfun/Tiny-AVR-Programmer Tiny Programmer current
+        oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+        project_id: oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+        quantity: 1
+        references:
+        - C3
+        version: current
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: README.md
@@ -751,7 +960,33 @@ oomlout_ai_roboclick_3:
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
-oomlout_ai_roboclick_4:
+oomlout_ai_roboclick_5:
+  actions:
+  - command: run_python
+    description: Read current component details and prepare drawer labels; remove
+      stale label PDFs
+    file_output: data/label_drawer.yaml
+    file_python: C:\gh\oomp_electronic_version_5\working_drawer_labels.py
+    timeout: '120'
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 3x2
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_3x2.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\3x2.svg.j2
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    description: Drawer label 1_5x1
+    dict_data_yaml_files:
+      label_drawer: data/label_drawer.yaml
+    file_output: label_drawer_1_5x1.svg
+    file_template: C:\gh\oomp_electronic_version_5\source_file\template_jinja\label_drawer\1_5x1.svg.j2
+  always_run_on_regeneration: true
+  file_test: ''
+oomlout_ai_roboclick_6:
   actions:
   - command: run_python
     description: Summarize working.yaml and inventory every available part file for
@@ -766,7 +1001,10 @@ oomlout_ai_roboclick_4:
   retries_until_complete: 0
 oomp_key: oomp_electronic_capacitor_0402_10_micro_farad
 part_id: C1
+part_number_jlcpcb: C15525
+part_number_jlcpcb_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
 part_number_lcsc: C15525
+part_number_lcsc_url: https://www.lcsc.com/product-detail/C15525.html
 part_number_manufacturer: CL05A106MQ5NUNC
 part_numbers_lcsc:
 - part_number: C15525
@@ -848,7 +1086,7 @@ part_page:
     title: Dimensions
   - preview: data/working_svg_dimensioned_titles_300.png
     title: Dimensions with labels
-  has_datasheet: false
+  has_datasheet: true
   identifiers:
   - title: Manufacturer part number
     url: ''
@@ -862,6 +1100,9 @@ part_page:
   - title: LCSC
     url: https://www.lcsc.com/product-detail/C48543727.html
     value: C48543727
+  - title: JLCPCB
+    url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+    value: C15525
   main_image:
     png: data/working_svg_square_pins.png
     preview: data/working_svg_square_pins_300.png
@@ -891,7 +1132,7 @@ part_page:
     value: '0402'
   - level: 4
     value: 10_micro_farad
-product_url: https://www.lcsc.com/product-detail/C15525.html
+product_url: https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
 regenerate_pngs: false
 research_notes:
 - 'LCSC stock research 2026-09: highest-stock listing first (C15525, 6,000,000 in
@@ -1120,7 +1361,6 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-threaded_workers: 6
 url_chat: ''
 used_in_projects:
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_electrolama_pt1_current/board_explorer.html
@@ -1214,6 +1454,86 @@ used_in_projects:
   references:
   - C4
   version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100/blob/main/Hardware/NanoBeacon/SparkFun%20NanoBeacon%20Board%20-%20IN100.brd
+  github_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100
+  name: Project sparkfun/SparkFun_NanoBeacon_Board_-_IN100 Spark Fun Nano Beacon Board
+    IN100 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current
+  project_id: oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current
+  quantity: 1
+  references:
+  - C2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100/blob/main/Hardware/NanoBeacon%20Lite/SparkFun%20NanoBeacon%20Lite%20Board%20-%20IN100.brd
+  github_url: https://github.com/sparkfun/SparkFun_NanoBeacon_Board_-_IN100
+  name: Project sparkfun/SparkFun_NanoBeacon_Board_-_IN100 Spark Fun Nano Beacon Lite
+    Board IN100 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current
+  project_id: oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_lite_board_in100_current
+  quantity: 1
+  references:
+  - C2
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Pro_Micro-RP2040/blob/main/Hardware/SparkFun_ProMicro-RP2040.brd
+  github_url: https://github.com/sparkfun/SparkFun_Pro_Micro-RP2040
+  name: Project sparkfun/SparkFun_Pro_Micro-RP2040 Spark Fun Pro Micro RP2040 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current
+  project_id: oomp_project_github_sparkfun_spark_fun_pro_micro_rp2040_spark_fun_pro_micro_rp2040_current
+  quantity: 2
+  references:
+  - C7
+  - C8
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+  name: Project sparkfun/SparkFun_Thing_Plus_AW-CU488 Spark Fun Azure Wave Module
+    Thing Plus AW CU488 current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current
+  quantity: 1
+  references:
+  - C1
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+  name: Project sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C Spark Fun Thing Plus ESP32
+    WROOM C current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current
+  quantity: 2
+  references:
+  - C1
+  - C4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+  name: Project sparkfun/SparkFun_Thing_Plus_MGM240P Thing Plus MGM240 P current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current
+  quantity: 2
+  references:
+  - C1
+  - C6
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+  github_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+  name: Project sparkfun/SparkFun_Thing_Plus_NORA-W306 Spark Fun Thing Plus NORA W306
+    current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  project_id: oomp_project_github_sparkfun_spark_fun_thing_plus_nora_w306_spark_fun_thing_plus_nora_w306_current
+  quantity: 3
+  references:
+  - C1
+  - C4
+  - C5
+  version: current
 - board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_micro_current/board_explorer.html
   board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/tree/main/Hardware/Micro
   github_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
@@ -1224,4 +1544,29 @@ used_in_projects:
   quantity: 1
   references:
   - C4
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/board_explorer.html
+  board_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic/blob/main/Hardware/SparkFun_Tsunami_Qwiic.brd
+  github_url: https://github.com/sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic
+  name: Project sparkfun/SparkFun_Tsunami_Super_WAV_Trigger_Qwiic Spark Fun Tsunami
+    Qwiic current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+  project_id: oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current
+  quantity: 5
+  references:
+  - C2
+  - C5
+  - C6
+  - C11
+  - C27
+  version: current
+- board_explorer_url: https://oomlout.github.io/oomp_electronic_version_5/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/board_explorer.html
+  board_url: https://github.com/sparkfun/Tiny-AVR-Programmer/blob/master/Hardware/Tiny_Programmer.brd
+  github_url: https://github.com/sparkfun/Tiny-AVR-Programmer
+  name: Project sparkfun/Tiny-AVR-Programmer Tiny Programmer current
+  oomp_url: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+  project_id: oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current
+  quantity: 1
+  references:
+  - C3
   version: current
