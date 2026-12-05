@@ -1,4 +1,4 @@
-count: 35
+count: 38
 components:
 - reference: C4
   fields:
@@ -833,6 +833,52 @@ components:
     - No supported OOMP component family could be inferred.
     candidates: []
   generated_directory: components/OSC1
+- reference: R9
+  fields:
+    reference: R9
+    value: 10K
+    footprint: RESPACK_4X0603
+    library_id: ''
+    mpn: ''
+    manufacturer: ''
+  match:
+    status: unmatched
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
+    proposed_oomp_id: null
+    inferred:
+      kind: resistor_array
+      package_size: '0603'
+      value: 10K
+      mpn: null
+    reasons:
+    - Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance.
+    candidates: []
+  generated_directory: components/R9
+- reference: R10
+  fields:
+    reference: R10
+    value: 10K
+    footprint: RESPACK_4X0603
+    library_id: ''
+    mpn: ''
+    manufacturer: ''
+  match:
+    status: unmatched
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
+    proposed_oomp_id: null
+    inferred:
+      kind: resistor_array
+      package_size: '0603'
+      value: 10K
+      mpn: null
+    reasons:
+    - Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance.
+    candidates: []
+  generated_directory: components/R10
 - reference: RIGHTMIC0
   fields:
     reference: RIGHTMIC0
@@ -853,28 +899,8 @@ components:
       value: SPW2430HR5H-B
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: electronic_resistor_1206_43_ohm
-      score: 0.1386
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0201_300_ohm
-      score: 0.1369
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0201_330_ohm
-      score: 0.1369
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0201_390_ohm
-      score: 0.1369
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0201_470_ohm
-      score: 0.1369
-      reasons:
-      - same component family
+    - PCB pad count or mounting type conflicts with the inferred part.
+    candidates: []
   generated_directory: components/RIGHTMIC0
 - reference: RPI1
   fields:
@@ -896,28 +922,8 @@ components:
       value: RASPBERRYPI_BPLUS_HAT_SMTTHM_SLOTS
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: electronic_resistor_0201_0_ohm
-      score: 0.1466
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0402_0_ohm
-      score: 0.1466
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_0_ohm
-      score: 0.1466
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_1_ohm
-      score: 0.1466
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_2_ohm
-      score: 0.1466
-      reasons:
-      - same component family
+    - PCB pad count or mounting type conflicts with the inferred part.
+    candidates: []
   generated_directory: components/RPI1
 - reference: SENSE0
   fields:
@@ -1229,6 +1235,29 @@ components:
     - No supported OOMP component family could be inferred.
     candidates: []
   generated_directory: components/U3
+- reference: U$84
+  fields:
+    reference: U$84
+    value: CON_MOLEX_2P
+    footprint: 53398-0271
+    library_id: ''
+    mpn: ''
+    manufacturer: ''
+  match:
+    status: unmatched
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
+    proposed_oomp_id: null
+    inferred:
+      kind: null
+      package_size: null
+      value: CON_MOLEX_2P
+      mpn: null
+    reasons:
+    - No supported OOMP component family could be inferred.
+    candidates: []
+  generated_directory: components/U_84
 - reference: X1
   fields:
     reference: X1
