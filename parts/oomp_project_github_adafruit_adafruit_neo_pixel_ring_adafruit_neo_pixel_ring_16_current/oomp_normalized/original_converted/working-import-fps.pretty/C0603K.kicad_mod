@@ -1,0 +1,119 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "C0603K"
+		(layer "F.Cu")
+		(descr "Ceramic Chip Capacitor KEMET 0603 reflow solder\n\nMetric Code Size 1608")
+		(property "Reference" "REF**"
+			(at -0.8 -0.65 0)
+			(layer "F.SilkS")
+			(uuid "d1fdbd9a-754d-4e53-8d04-daf3ad3f3f9c")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "C0603K"
+			(at -0.8 1.65 0)
+			(layer "F.Fab")
+			(uuid "d160a452-8ee3-4228-96c3-3e41565c0c96")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bb48bd9-29a3-4ddd-bf68-9fcecea43ba3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8619d383-627c-4391-bc08-0d9ac7ff57cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.725 -0.35)
+			(end 0.725 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0050a1c5-2f26-48a8-81c8-64a861d6222d")
+		)
+		(fp_line
+			(start 0.725 0.35)
+			(end -0.725 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c7cefe7d-3709-404d-b54b-b88d546cbe2b")
+		)
+		(fp_poly
+			(pts
+				(xy -0.8 0.4) (xy -0.45 0.4) (xy -0.45 -0.4) (xy -0.8 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "4abcb475-1dff-4700-bb04-ec3383498fce")
+		)
+		(fp_poly
+			(pts
+				(xy 0.45 0.4) (xy 0.8 0.4) (xy 0.8 -0.4) (xy 0.45 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "11939611-1235-494e-9281-9f046a9a38c6")
+		)
+		(pad "1" smd rect
+			(at -0.875 0)
+			(size 1.05 1.08)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0b490ea6-f593-4016-b2e0-0821b65f33b3")
+		)
+		(pad "2" smd rect
+			(at 0.875 0)
+			(size 1.05 1.08)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0f14d400-0a31-4a68-9d2a-c0ce307893f5")
+		)
+		(embedded_fonts no)
+	)
+)

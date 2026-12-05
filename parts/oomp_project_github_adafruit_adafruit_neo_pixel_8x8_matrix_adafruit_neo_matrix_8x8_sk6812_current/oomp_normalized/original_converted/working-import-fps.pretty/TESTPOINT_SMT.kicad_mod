@@ -1,0 +1,106 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TESTPOINT_SMT"
+		(layer "F.Cu")
+		(descr "Surface Mount Test Point - Compact SMT")
+		(property "Reference" "REF**"
+			(at 3.048 1.143 0)
+			(layer "F.SilkS")
+			(uuid "881afb3b-bb8b-4cee-8df2-711d4faea7e0")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "TESTPOINT_SMT"
+			(at 3.048 1.778 0)
+			(layer "F.SilkS")
+			(uuid "e584b422-3788-480d-b2fe-12f6dbaee2f8")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "754fb8c3-a6af-4a40-a3b6-6af8d30ddf2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59e48a2b-df4c-444d-899f-4d53d1a40909")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.75 -2)
+			(end 2.75 -2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "72be4a91-b032-4097-ae5d-815b38b1e1e0")
+		)
+		(fp_line
+			(start -2.75 2)
+			(end -2.75 -2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "345c0288-f862-423f-929d-eb0a516be222")
+		)
+		(fp_line
+			(start 2.75 -2)
+			(end 2.75 2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca17b01a-2fe3-4c3b-b0bf-c8bdc97bdf2b")
+		)
+		(fp_line
+			(start 2.75 2)
+			(end -2.75 2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6c8735cd-d4d4-42ba-9655-c996d6e5d537")
+		)
+		(pad "P$1" smd rect
+			(at 0 0)
+			(size 4.7 3.4)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "f86feaf4-38dc-41b5-abcb-79edcf29fc27")
+		)
+		(embedded_fonts no)
+	)
+)
