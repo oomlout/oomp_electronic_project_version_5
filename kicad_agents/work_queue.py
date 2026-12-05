@@ -104,8 +104,16 @@ def queue_lock(cache, *, wait=False):
         lock.seek(0)
         try:
             if os.name == 'nt':
+                import errno
                 import msvcrt
-                msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK if wait else msvcrt.LK_NBLCK, 1)
+                while True:
+                    try:
+                        msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK if wait else msvcrt.LK_NBLCK, 1)
+                        break
+                    except OSError as error:
+                        # LK_LOCK gives up after ten seconds, even for a waiting caller.
+                        if not wait or error.errno not in (errno.EACCES, errno.EDEADLK):
+                            raise
             else:
                 import fcntl
                 fcntl.flock(lock, fcntl.LOCK_EX if wait else fcntl.LOCK_EX | fcntl.LOCK_NB)

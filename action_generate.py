@@ -151,10 +151,11 @@ def main():
     p.add_argument('--seed', type=int, help='Seed the weighted order of boards')
     p.add_argument('--work-minutes', type=float, help='Time available to start jobs; the current job finishes')
     p.add_argument('--force', action='store_true', help='Rebuild the selected stages and prerequisites')
+    p.add_argument('--github-checkpoints', action='store_true',
+                   help='Commit and push each group of 100 completed boards to origin/main')
     args = p.parse_args()
     cache = ROOT/'build/workbooks'
     from kicad_agents.review_log import export_review, log_job
-    from functools import partial
     if args.review_log:
         with activity('Ranking review items from saved checkpoints'):
             export_review(ROOT/'report', cache, PROJECT_PARTS)
@@ -171,6 +172,10 @@ def main():
         args.filter = previous_run.get('filter', '')
     model_parts = (args.model_parts or ROOT/CONFIG['component_sync_source']/'parts').resolve()
     os.chdir(ROOT)
+    from kicad_agents.board_checkpoints import BoardCheckpoints
+    checkpoints = BoardCheckpoints(ROOT) if args.github_checkpoints else None
+    if checkpoints:
+        checkpoints.resume()
     with queue_lock(cache):
         navigation_changes = set()
         with activity(f'Preparing project records | selection: {args.filter or "all workbooks"}'):
@@ -197,6 +202,9 @@ def main():
         if args.populate_only:
             with activity('Updating the component usage index'):
                 generate_usage(selected)
+            if checkpoints:
+                for board in selected:
+                    checkpoints.record(board)
             return
         if not (COMPONENT_PARTS.parent/'manifest.json').is_file():
             raise SystemExit('Missing component snapshot')
@@ -220,9 +228,19 @@ def main():
             seed = secrets.randbits(63)
         progress(f'Loading queue checkpoints | seed {seed}')
         force = stages if args.force else (['docs', 'images'] if args.regenerate_pngs else [])
+        rebuilt = set()
+
+        def stage_finished(board, event, record):
+            log_job(ROOT/'report', board, event, record)
+            if checkpoints:
+                if event['status'] == 'ran':
+                    rebuilt.add(board)
+                if event['stage'] == 'manifest' and event['status'] in ('ran', 'current') and board in rebuilt:
+                    checkpoints.record(board)
+
         report = run_queue(selected, stages, cache, seed=seed, minutes=args.work_minutes, force=force,
                            replay=previous_run['jobs'] if previous_run else None,
-                           on_result=partial(log_job, ROOT/'report'))
+                           on_result=stage_finished)
         report.update(requested=requested, filter=args.filter)
         save_json(ROOT/'report/build_result.json', report)
         # Keep the publication checkpoint separate so an interrupted publication is retried.

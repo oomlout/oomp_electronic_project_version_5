@@ -17,9 +17,9 @@ echo Running the full SparkFun ADXL345 Breakout import and generation process...
 echo.
 where py >nul 2>nul
 if not errorlevel 1 (
-    py -u action_generate.py --filter oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current
+    py -u action_generate.py --github-checkpoints --filter oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current
 ) else (
-    python -u action_generate.py --filter oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current
+    python -u action_generate.py --github-checkpoints --filter oomp_project_github_sparkfun_adxl345_breakout_adxl345_breakout_current
 )
 
 set "PROCESS_EXIT_CODE=%ERRORLEVEL%"

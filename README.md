@@ -91,6 +91,18 @@ run `action_main.bat [action] [board-folder]` from Windows. The defaults are
 `action_main.bat --help` prints the parameters. Each run streams timestamped
 progress to the terminal and saves a log under `parts/<board-folder>/log/`.
 
+The board batch launchers share a Git checkpoint counter across runs. Each
+successful board action saves a local snapshot of that board’s `parts/`
+folder. Repeating an action on a pending board updates its snapshot and
+counts once. At 100 distinct boards, the launcher commits the changed board
+files on `main` and pushes to `origin/main`. Smaller groups carry over to the
+next run. Git-ignored logs and scratch files stay local. The multi-board
+generator counts a rebuilt workbook when its final manifest succeeds.
+
+Run the launchers from the main checkout. If a push fails, the launcher
+reports the error and retains the checkpoint. The next run retries it before
+processing another board.
+
 | Action | Shortcut | Inputs and results |
 | --- | --- | --- |
 | `full` | `action_main.bat` | Runs conversion, extraction, matching, documentation, interactive BOM, fabrication, renders and the board README. |

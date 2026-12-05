@@ -13,6 +13,7 @@ Default: full workflow on the Adafruit 2.8 TFT Breakout.
   match    Extract and match the previously converted board. Publish counts and match evidence.
   render   Render the previously matched board and save front, back, isometric, populated and studio views.
   readme   Write the board-root README from the available published results.
+Every 100 distinct successful boards are committed and pushed to origin/main.
 Each shortcut takes an optional board-folder. Each run writes to parts/<board-folder>/log/.
 '@
 $helpFlags = @('help','-h','--help','/?')
@@ -50,7 +51,7 @@ try {
     [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
     # Windows PowerShell represents native stderr as ErrorRecord objects.
     $ErrorActionPreference = 'Continue'
-    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') $board --action $Action 2>&1 |
+    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') $board --action $Action --github-checkpoints 2>&1 |
         ForEach-Object { Write-RunLine ([string]$_) }
     $code = $LASTEXITCODE
 } catch {

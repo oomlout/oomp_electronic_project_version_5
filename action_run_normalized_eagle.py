@@ -228,85 +228,96 @@ def run_stages(work, run, models, mode):
         raise RuntimeError(f'Build incomplete. See {run/"build_result.json"}')
 
 
-def run_action(board, mode):
-    normalized = board/'oomp_normalized'
+def run_action(board, mode, checkpoints=None):
     scratch = board/'data_not_in_git'
+    if checkpoints:
+        checkpoints.resume()
     with queue_lock(scratch):
-        run = Path(tempfile.mkdtemp(prefix='run-', dir=scratch))
-        publish = run/'publish'
-        publish.mkdir()
-        progress(f'Working files: {run}', indent=4)
-        converted = normalized/'original_converted'
-        if mode in ('full', 'convert'):
-            converted = convert_sources(board, run)
-            if mode == 'convert':
-                publish_outputs(board, run, ('original_converted',))
-                return
+        build_action(board, mode, scratch)
+        if checkpoints:
+            checkpoints.record(board)
 
-        if mode in ('render', 'readme'):
-            matches = load_json(normalized/'oomp/matches.json')
-            if matches is None:
-                raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
-        if mode == 'readme':
-            coverage = load_json(normalized/'presentation/coverage.json')
-            if coverage is None and 'analysis_sha256' not in matches and converted.is_dir():
-                # Compatibility with the first normalized full build.
-                try:
-                    analysis = matched_analysis(board, converted, matches, with_coverage=True)
-                except ValueError:
-                    pass
-                else:
-                    coverage = load_json(analysis.parents[1]/'blender/coverage.json')
-            with activity('Writing the board overview from published outputs', indent=4):
-                (publish/'README.md').write_text(board_readme(normalized/'original', normalized,
-                                                             coverage), encoding='utf-8')
-            publish_outputs(board, run, ('README.md',))
+
+def build_action(board, mode, scratch):
+    normalized = board/'oomp_normalized'
+    run = Path(tempfile.mkdtemp(prefix='run-', dir=scratch))
+    publish = run/'publish'
+    publish.mkdir()
+    progress(f'Working files: {run}', indent=4)
+    converted = normalized/'original_converted'
+    if mode in ('full', 'convert'):
+        converted = convert_sources(board, run)
+        if mode == 'convert':
+            publish_outputs(board, run, ('original_converted',))
             return
 
-        work = prepare_workbook(board, run, converted)
-        models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
-        if mode in ('full', 'render'):
-            progress(f'Blender: {blender_executable()} | Model library: {models}', indent=4)
-            if not models.is_dir():
-                raise ValueError(f'Missing electronics model library: {models}')
-        if mode == 'render':
-            analysis = matched_analysis(board, converted, matches)
-            generated = work/'data/generated_data'
-            generated.mkdir()
-            shutil.copy2(analysis, generated/'project.json')
-            with activity('Drawing the front and back from saved matches', indent=4):
-                render_board_faces(work)
-        run_stages(work, run, models, mode)
-        with activity('Publishing ' + mode + ' outputs', indent=4):
-            if mode == 'full':
-                collect_outputs(board, run, work)
-                publish_outputs(board, run)
-                return
-            names = ('oomp', 'presentation') if mode == 'match' else ('presentation',)
-            for name in names:
-                if (normalized/name).is_dir():
-                    shutil.copytree(normalized/name, publish/name)
-                else:
-                    (publish/name).mkdir()
-            if mode == 'match':
-                collect_matches(publish, work)
+    if mode in ('render', 'readme'):
+        matches = load_json(normalized/'oomp/matches.json')
+        if matches is None:
+            raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
+    if mode == 'readme':
+        coverage = load_json(normalized/'presentation/coverage.json')
+        if coverage is None and 'analysis_sha256' not in matches and converted.is_dir():
+            # Compatibility with the first normalized full build.
+            try:
+                analysis = matched_analysis(board, converted, matches, with_coverage=True)
+            except ValueError:
+                pass
             else:
-                shutil.copytree(work/'images', publish/'presentation/images', dirs_exist_ok=True)
-                shutil.copy2(work/'data/blender/coverage.json', publish/'presentation/coverage.json')
-            publish_outputs(board, run, names)
+                coverage = load_json(analysis.parents[1]/'blender/coverage.json')
+        with activity('Writing the board overview from published outputs', indent=4):
+            (publish/'README.md').write_text(board_readme(normalized/'original', normalized,
+                                                         coverage), encoding='utf-8')
+        publish_outputs(board, run, ('README.md',))
+        return
+
+    work = prepare_workbook(board, run, converted)
+    models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    if mode in ('full', 'render'):
+        progress(f'Blender: {blender_executable()} | Model library: {models}', indent=4)
+        if not models.is_dir():
+            raise ValueError(f'Missing electronics model library: {models}')
+    if mode == 'render':
+        analysis = matched_analysis(board, converted, matches)
+        generated = work/'data/generated_data'
+        generated.mkdir()
+        shutil.copy2(analysis, generated/'project.json')
+        with activity('Drawing the front and back from saved matches', indent=4):
+            render_board_faces(work)
+    run_stages(work, run, models, mode)
+    with activity('Publishing ' + mode + ' outputs', indent=4):
+        if mode == 'full':
+            collect_outputs(board, run, work)
+            publish_outputs(board, run)
+            return
+        names = ('oomp', 'presentation') if mode == 'match' else ('presentation',)
+        for name in names:
+            if (normalized/name).is_dir():
+                shutil.copytree(normalized/name, publish/name)
+            else:
+                (publish/name).mkdir()
+        if mode == 'match':
+            collect_matches(publish, work)
+        else:
+            shutil.copytree(work/'images', publish/'presentation/images', dirs_exist_ok=True)
+            shutil.copy2(work/'data/blender/coverage.json', publish/'presentation/coverage.json')
+        publish_outputs(board, run, names)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('board', help='Board folder name under parts')
     parser.add_argument('--action', choices=('full', 'convert', 'match', 'render', 'readme'), default='full')
+    parser.add_argument('--github-checkpoints', action='store_true',
+                        help='Commit and push to origin/main after each 100 distinct completed boards')
     args = parser.parse_args()
     if not args.board.startswith('oomp_project_') or Path(args.board).name != args.board:
         parser.error('Expected a single project folder name')
     board = ROOT/'parts'/args.board
     if not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
-    run_action(board, args.action)
+    from kicad_agents.board_checkpoints import BoardCheckpoints
+    run_action(board, args.action, BoardCheckpoints(ROOT) if args.github_checkpoints else None)
 
 
 if __name__ == '__main__':

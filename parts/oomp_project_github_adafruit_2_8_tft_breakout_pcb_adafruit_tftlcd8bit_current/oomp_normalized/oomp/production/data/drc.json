@@ -1,0 +1,5435 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-05T21:15:10",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 197.0405,
+                        "y": 163.9951
+                    },
+                    "uuid": "3421cb41-3381-4c2e-b4a1-de766790750d"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 198.8185,
+                        "y": 162.7091
+                    },
+                    "uuid": "30d0d32e-ed9d-4ee2-b076-51de7891cd32"
+                }
+            ],
+            "pos": {
+                "x": 197.0405,
+                "y": 163.9951
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 198.8185,
+                        "y": 162.7091
+                    },
+                    "uuid": "30d0d32e-ed9d-4ee2-b076-51de7891cd32"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 199.3265,
+                        "y": 158.1531
+                    },
+                    "uuid": "556a9a75-887f-4aae-8b42-04eb1dcb0d14"
+                }
+            ],
+            "pos": {
+                "x": 198.8185,
+                "y": 162.7091
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 204.6765,
+                        "y": 154.5971
+                    },
+                    "uuid": "264630b2-de16-40d8-8a54-0db999831f73"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "66985b27-4319-4f3c-9d81-02cedef01a36"
+                }
+            ],
+            "pos": {
+                "x": 204.6765,
+                "y": 154.5971
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 146.2151
+                    },
+                    "uuid": "355f0e50-532b-4db1-9eef-0653e94c73d3"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0718 mm",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 149.7203
+                    },
+                    "uuid": "dc705afd-bf7d-46c8-b0d2-63006a5b4a8c"
+                }
+            ],
+            "pos": {
+                "x": 206.6925,
+                "y": 146.4691
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of IC3 on F.Cu",
+                    "pos": {
+                        "x": 218.5035,
+                        "y": 139.4079
+                    },
+                    "uuid": "8f99bd96-334f-4539-a10a-7be29f02695d"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 207.2005,
+                        "y": 146.2151
+                    },
+                    "uuid": "be2e94dd-0e11-495b-a019-8b5e547da21c"
+                }
+            ],
+            "pos": {
+                "x": 218.5035,
+                "y": 139.4079
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of UNK2X10BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 184.0611
+                    },
+                    "uuid": "f5ad4f5f-721f-40cb-a734-71c31c4bf5dd"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.2520 mm",
+                    "pos": {
+                        "x": 210.5205,
+                        "y": 167.2971
+                    },
+                    "uuid": "50995cd5-8504-4852-82e1-ac1a9eaead50"
+                }
+            ],
+            "pos": {
+                "x": 221.4245,
+                "y": 184.0611
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 226.7585,
+                        "y": 155.3431
+                    },
+                    "uuid": "e6d57f03-4caf-4258-a8c6-6bb5535f36a6"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 226.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "c80becd9-7dec-4e7b-9aba-b28bd17f6d11"
+                }
+            ],
+            "pos": {
+                "x": 226.7585,
+                "y": 155.3431
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 227.7905,
+                        "y": 132.4991
+                    },
+                    "uuid": "c56a2d75-aca4-4238-8baa-b7f3cd50ab03"
+                },
+                {
+                    "description": "Pad 10 [GND] of IC3 on F.Cu",
+                    "pos": {
+                        "x": 218.5035,
+                        "y": 139.4079
+                    },
+                    "uuid": "8f99bd96-334f-4539-a10a-7be29f02695d"
+                }
+            ],
+            "pos": {
+                "x": 227.7905,
+                "y": 132.4991
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0762 mm",
+                    "pos": {
+                        "x": 228.7397,
+                        "y": 149.4663
+                    },
+                    "uuid": "9275f04a-3074-4100-86b1-d127a3bc5310"
+                },
+                {
+                    "description": "Pad 10 [GND] of IC3 on F.Cu",
+                    "pos": {
+                        "x": 218.5035,
+                        "y": 139.4079
+                    },
+                    "uuid": "8f99bd96-334f-4539-a10a-7be29f02695d"
+                }
+            ],
+            "pos": {
+                "x": 228.6635,
+                "y": 149.4663
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 126.8811
+                    },
+                    "uuid": "6bf9ccdf-a0d6-4d77-835e-d05f7c8ab38e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 227.7905,
+                        "y": 122.3391
+                    },
+                    "uuid": "487b3314-6752-4588-9677-afbcfdeec8c0"
+                }
+            ],
+            "pos": {
+                "x": 229.0445,
+                "y": 126.8811
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 126.8811
+                    },
+                    "uuid": "6bf9ccdf-a0d6-4d77-835e-d05f7c8ab38e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 227.7905,
+                        "y": 132.4991
+                    },
+                    "uuid": "c56a2d75-aca4-4238-8baa-b7f3cd50ab03"
+                }
+            ],
+            "pos": {
+                "x": 229.0445,
+                "y": 126.8811
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 227.7905,
+                        "y": 122.3391
+                    },
+                    "uuid": "487b3314-6752-4588-9677-afbcfdeec8c0"
+                }
+            ],
+            "pos": {
+                "x": 234.1245,
+                "y": 110.4011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$11)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$11 on F.Cu",
+                    "pos": {
+                        "x": 187.6425,
+                        "y": 120.0531
+                    },
+                    "uuid": "5bed5339-dccb-4659-a50d-30f4fac84d11"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 187.740045,
+                "y": 120.543493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$9)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$9 on F.Cu",
+                    "pos": {
+                        "x": 232.8545,
+                        "y": 186.3471
+                    },
+                    "uuid": "ab66f25e-e310-44b4-aa97-73f6d2fd0d54"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.952045,
+                "y": 186.837493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items shorting two nets (nets <no net> and <no net>)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 158.6611
+                    },
+                    "uuid": "3f1aa4c2-3be4-450e-9cd6-555d84dcb266"
+                },
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 229.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "5f5d58e3-88bd-4956-9560-809f0e9c4585"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 229.4945,
+                "y": 155.7911
+            },
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.3048 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 190.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "1e978204-55f0-4cb5-be2a-ebedebd387aa"
+                },
+                {
+                    "description": "Polygon [<no net>] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 158.6611
+                    },
+                    "uuid": "34ce558a-9f34-4787-b75d-4dfa1d92f4c3"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 190.4945,
+                "y": 155.7911
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 190.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "1e978204-55f0-4cb5-be2a-ebedebd387aa"
+                },
+                {
+                    "description": "Polygon [<no net>] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 158.6611
+                    },
+                    "uuid": "34ce558a-9f34-4787-b75d-4dfa1d92f4c3"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 191.0965,
+                "y": 155.7911
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 158.6611
+                    },
+                    "uuid": "3f1aa4c2-3be4-450e-9cd6-555d84dcb266"
+                },
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 229.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "5f5d58e3-88bd-4956-9560-809f0e9c4585"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 228.8925,
+                "y": 155.7911
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 197.0405,
+                        "y": 163.9951
+                    },
+                    "uuid": "3421cb41-3381-4c2e-b4a1-de766790750d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 197.0405,
+                "y": 163.9951
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.3595,
+                        "y": 141.3129
+                    },
+                    "uuid": "49ef2abb-7bec-4433-80bf-d9243c57d35a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.3595,
+                "y": 141.3129
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of IC3 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.6955,
+                        "y": 141.0589
+                    },
+                    "uuid": "ca465f34-7ffd-49ff-886c-93e499074a21"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 230.6955,
+                "y": 141.0589
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 206.6765,
+                        "y": 155.4721
+                    },
+                    "uuid": "7b87db21-4a2c-43f7-b229-ec3fbe77b39b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.6765,
+                "y": 155.4721
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 200.2015,
+                        "y": 160.9631
+                    },
+                    "uuid": "b3edc0df-6a73-444a-8369-6a94aa61d2fa"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.2015,
+                "y": 160.9631
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 224.5855,
+                        "y": 153.3431
+                    },
+                    "uuid": "d9dafbb0-fee1-41b9-9802-c286a8120680"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 224.5855,
+                "y": 153.3431
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C5",
+                    "pos": {
+                        "x": 232.8385,
+                        "y": 121.9441
+                    },
+                    "uuid": "1547816e-9416-4575-8613-b94497e7f8c2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 232.8385,
+                "y": 121.9441
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 229.7905,
+                        "y": 133.3741
+                    },
+                    "uuid": "0c35bd19-5f99-48b6-a594-4b22a5b7dd1d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 229.7905,
+                "y": 133.3741
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 221.6785,
+                        "y": 178.7271
+                    },
+                    "uuid": "60a029ee-be9d-4d9c-b8b4-8a3b7af0a0e3"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 197.8025,
+                        "y": 175.1711
+                    },
+                    "uuid": "ccc4a1dc-e337-41fb-aaf5-4883953913cd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 221.029483,
+                "y": 175.321972
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 184.5945,
+                        "y": 109.7661
+                    },
+                    "uuid": "5fd284ef-cf1d-495b-a09b-53d4b34696b8"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 185.076997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 185.2295,
+                        "y": 109.1311
+                    },
+                    "uuid": "4923f239-e446-443e-8f87-fd55659d1472"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 185.2295,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 185.2295,
+                        "y": 111.6711
+                    },
+                    "uuid": "93874fad-a3ae-44a7-9350-7723dc90a34b"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 185.2295,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 186.4995,
+                        "y": 111.6711
+                    },
+                    "uuid": "5fa92cff-0587-453d-be46-df8b5e60c046"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 186.4995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 187.7695,
+                        "y": 111.6711
+                    },
+                    "uuid": "1f16b5f0-df87-45e4-ae7b-47731b4b6ce2"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 187.7695,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 186.4995,
+                        "y": 111.6711
+                    },
+                    "uuid": "e446e53d-d071-4d26-aa98-2bff9c2d92f2"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 186.4995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 187.1345,
+                        "y": 109.7661
+                    },
+                    "uuid": "4ab7694e-db3e-439f-8352-3c03f90c7cf1"
+                },
+                {
+                    "description": "PTH pad 20 [LCD_DATA8_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 185.8645,
+                        "y": 110.4011
+                    },
+                    "uuid": "ad924f07-699b-4e28-8b79-46371cc9e5dc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 186.652003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 187.1345,
+                        "y": 109.7661
+                    },
+                    "uuid": "af188d7f-0384-40e4-a005-9d949bd26ddb"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 187.616997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 187.7695,
+                        "y": 109.1311
+                    },
+                    "uuid": "37048828-0604-4732-9fe3-cc4bc0f88057"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 187.7695,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.0395,
+                        "y": 111.6711
+                    },
+                    "uuid": "9316c851-3296-432b-9fa5-c81c66510e22"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 189.0395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.6745,
+                        "y": 109.7661
+                    },
+                    "uuid": "9691a896-491e-4419-b7bf-c9ae0bdf6061"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 189.192003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.6745,
+                        "y": 109.7661
+                    },
+                    "uuid": "21eda893-c131-49f3-af43-18bf22c42cf4"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 190.156997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 190.3095,
+                        "y": 109.1311
+                    },
+                    "uuid": "421d4de3-b8ef-4543-9cf2-eaab9c1062f9"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 190.3095,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 190.3095,
+                        "y": 111.6711
+                    },
+                    "uuid": "1714f0a2-54f6-4ac0-a31e-562b35829bf3"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 190.3095,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 191.5795,
+                        "y": 111.6711
+                    },
+                    "uuid": "36196477-39f2-47a5-a9a2-dd3b76c4971b"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 191.5795,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.0395,
+                        "y": 111.6711
+                    },
+                    "uuid": "bdec47d7-09d7-4db3-87c3-935127801270"
+                },
+                {
+                    "description": "PTH pad 19 [LCD_DATA7_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 188.4045,
+                        "y": 110.4011
+                    },
+                    "uuid": "b1a6fdb5-6949-43d0-bdbb-789c3826ac18"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 189.0395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.1195,
+                        "y": 111.6711
+                    },
+                    "uuid": "84fab333-b9a2-4b97-ae33-45246c1be320"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.1195,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 192.8495,
+                        "y": 111.6711
+                    },
+                    "uuid": "e3705293-4a36-4ed8-a6c6-23c18ddc4f26"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 192.8495,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 192.2145,
+                        "y": 111.0361
+                    },
+                    "uuid": "a56ab8c3-079f-4561-8672-e4e06159f193"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 191.732003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 191.5795,
+                        "y": 109.1311
+                    },
+                    "uuid": "c479f9ca-f2aa-4cac-b6b8-56824d7bfc3d"
+                },
+                {
+                    "description": "PTH pad 18 [LCD_DATA6_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 190.9445,
+                        "y": 110.4011
+                    },
+                    "uuid": "418a2b5b-a36e-4c0b-a318-23c2fb93f07a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 191.5795,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 192.2145,
+                        "y": 109.7661
+                    },
+                    "uuid": "d781639b-dff0-4837-882b-4f64f284ea8a"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 192.696997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 192.8495,
+                        "y": 109.1311
+                    },
+                    "uuid": "d68e59ca-44eb-40b2-843f-678e0b04d55c"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 192.8495,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.1195,
+                        "y": 109.1311
+                    },
+                    "uuid": "fc53b28c-0ba9-448c-aded-3e6639498cc1"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.1195,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.7545,
+                        "y": 109.7661
+                    },
+                    "uuid": "9248c89e-ead0-4a93-b966-19737cc2dc64"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 195.236997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 195.3895,
+                        "y": 111.6711
+                    },
+                    "uuid": "acd0cc0b-34b5-49f8-844f-f069128c4da5"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 195.3895,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.7545,
+                        "y": 111.0361
+                    },
+                    "uuid": "41a96113-5f02-466c-aa4f-02f49250cc2c"
+                },
+                {
+                    "description": "PTH pad 17 [LCD_DATA5_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 193.4845,
+                        "y": 110.4011
+                    },
+                    "uuid": "e01943a1-ae89-44e6-b8b1-8cc5d071e343"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.272003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.6595,
+                        "y": 111.6711
+                    },
+                    "uuid": "5e17d189-b1f6-4143-baeb-f6371ed2176f"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.6595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.6595,
+                        "y": 111.6711
+                    },
+                    "uuid": "0efeda47-c923-434c-9281-162f50c0190a"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.6595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 195.3895,
+                        "y": 109.1311
+                    },
+                    "uuid": "339baf8b-6582-4a21-a68e-f5292b58a34b"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 195.3895,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 109.7661
+                    },
+                    "uuid": "341e8ad2-d418-4ddc-a96d-5fbae4327cc8"
+                },
+                {
+                    "description": "PTH pad 16 [LCD_DATA4_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 110.4011
+                    },
+                    "uuid": "f601430d-9bd8-4409-9998-cf2f90ea4340"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.812003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 109.7661
+                    },
+                    "uuid": "4cf2b1f1-4416-40cc-82cb-411f080a6eba"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.776997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.9295,
+                        "y": 111.6711
+                    },
+                    "uuid": "eb877258-04a9-4408-9b15-5b62fed19e6e"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.9295,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.9295,
+                        "y": 109.1311
+                    },
+                    "uuid": "3741696d-22d2-42cd-826f-b8bde29598b0"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.9295,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.1995,
+                        "y": 109.1311
+                    },
+                    "uuid": "7a51ff64-3645-408d-bc8d-ff4dd21a8636"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.1995,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 109.7661
+                    },
+                    "uuid": "4b3773e4-93ff-4431-8ca3-7958e386d0ce"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 200.316997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 200.4695,
+                        "y": 111.6711
+                    },
+                    "uuid": "cab10a71-a0f7-4ffc-a9eb-2b0f92198842"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 200.4695,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 111.0361
+                    },
+                    "uuid": "2584e4bb-c0b8-4ccc-be44-2bc0ec3195d8"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.352003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.1995,
+                        "y": 111.6711
+                    },
+                    "uuid": "e42ae348-bc1a-4fbe-986a-7758c82a4436"
+                },
+                {
+                    "description": "PTH pad 15 [LCD_DATA3_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 198.5645,
+                        "y": 110.4011
+                    },
+                    "uuid": "8b4f46e3-2a6f-4e47-b157-57dc2298e05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.1995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.2795,
+                        "y": 111.6711
+                    },
+                    "uuid": "e3bd9a90-ec9a-4de3-bfc2-71b8e7b50af8"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.2795,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.7395,
+                        "y": 111.6711
+                    },
+                    "uuid": "515992c8-6e01-467b-9964-4bf6945443ae"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 201.7395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 111.0361
+                    },
+                    "uuid": "65fa4201-110f-4808-8bcd-69f62c4a6e20"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 201.892003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 200.4695,
+                        "y": 109.1311
+                    },
+                    "uuid": "487ef306-a782-42aa-8153-d31c5b6c71ba"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 200.4695,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.7395,
+                        "y": 109.1311
+                    },
+                    "uuid": "050d1183-65d6-4f4b-8dbd-31de70741922"
+                },
+                {
+                    "description": "PTH pad 14 [LCD_DATA2_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 201.1045,
+                        "y": 110.4011
+                    },
+                    "uuid": "119e55d4-937b-418d-b1a5-f7898f35ac62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 201.7395,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 109.7661
+                    },
+                    "uuid": "0e19049e-b5c2-47fc-b379-3203d7f1ccf1"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.856997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.0095,
+                        "y": 111.6711
+                    },
+                    "uuid": "1e19ba4a-9016-423b-bbc2-8a8d5154fcc9"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.0095,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.0095,
+                        "y": 109.1311
+                    },
+                    "uuid": "6d05ab58-222b-4fb9-82be-a67dd545434f"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.0095,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 109.7661
+                    },
+                    "uuid": "3a81687a-0920-49c8-99ac-0d2efc58ce5e"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.432003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 109.7661
+                    },
+                    "uuid": "fef692ec-e468-43e0-8e1c-f2a9afe95444"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.396997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.5495,
+                        "y": 111.6711
+                    },
+                    "uuid": "0e2f8e76-72d5-49bd-b279-f5255a994906"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.5495,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.2795,
+                        "y": 111.6711
+                    },
+                    "uuid": "efcf7423-4dfc-4175-baf6-b28c96bcd090"
+                },
+                {
+                    "description": "PTH pad 13 [LCD_DATA1_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 110.4011
+                    },
+                    "uuid": "04f75749-0e3f-48ec-8db0-9e1981edc29c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.2795,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.8195,
+                        "y": 111.6711
+                    },
+                    "uuid": "37f068ba-1b89-4609-91d4-8371b0e78047"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.8195,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.5495,
+                        "y": 109.1311
+                    },
+                    "uuid": "d01c4aa2-b66a-4384-8482-a0200eec793a"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.5495,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.8195,
+                        "y": 109.1311
+                    },
+                    "uuid": "1fec20a7-3eba-4330-b0ca-de0264e476fc"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.8195,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 111.0361
+                    },
+                    "uuid": "b3f1654c-fdd4-4ed1-939c-f442c6bf4505"
+                },
+                {
+                    "description": "PTH pad 12 [LCD_Y-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 110.4011
+                    },
+                    "uuid": "c9af4bbc-715b-4124-8650-5b9ff8a373f8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.972003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.0895,
+                        "y": 111.6711
+                    },
+                    "uuid": "814a7d47-f752-4af7-bb5f-af111decff67"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.0895,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 109.7661
+                    },
+                    "uuid": "7a3460fd-f1ae-4012-8e86-3140f3fc2d85"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.936997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.0895,
+                        "y": 109.1311
+                    },
+                    "uuid": "572c6935-82b6-4a0d-b56a-6410a2e425bb"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.0895,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.3595,
+                        "y": 109.1311
+                    },
+                    "uuid": "35946751-b18c-4c32-81d7-9e7518dccbff"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.3595,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 111.0361
+                    },
+                    "uuid": "1f705564-7881-4049-ab67-769e464bc383"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.512003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.3595,
+                        "y": 111.6711
+                    },
+                    "uuid": "834535e0-6ec0-45ba-bfaf-a6be7f2fb062"
+                },
+                {
+                    "description": "PTH pad 11 [LCD_X-] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 110.4011
+                    },
+                    "uuid": "e459a643-97b4-4177-847c-c66df84bb89d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.3595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.4665,
+                        "y": 128.9911
+                    },
+                    "uuid": "336b47f4-06a2-443c-a40f-0ac5f30853e1"
+                },
+                {
+                    "description": "Pad 5 [VCC] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.9945,
+                        "y": 129.4811
+                    },
+                    "uuid": "c7fafb74-878e-4065-a82a-173065316b90"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 230.371099,
+                "y": 128.9911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.5665,
+                        "y": 128.9911
+                    },
+                    "uuid": "eeee361b-609b-4931-aeb9-1a316592d426"
+                },
+                {
+                    "description": "Pad 5 [VCC] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.9945,
+                        "y": 129.4811
+                    },
+                    "uuid": "c7fafb74-878e-4065-a82a-173065316b90"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.6179,
+                "y": 128.9911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.5665,
+                        "y": 128.9911
+                    },
+                    "uuid": "eeee361b-609b-4931-aeb9-1a316592d426"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 228.0945,
+                        "y": 129.4811
+                    },
+                    "uuid": "9d1ba414-5e07-4cdd-95d4-d6ceeb97c392"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.471099,
+                "y": 128.9911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.7165,
+                        "y": 128.9911
+                    },
+                    "uuid": "66503d33-8cc6-4113-aa7e-c553afed5590"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 228.0945,
+                        "y": 129.4811
+                    },
+                    "uuid": "9d1ba414-5e07-4cdd-95d4-d6ceeb97c392"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.7179,
+                "y": 128.9911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 111.6711
+                    },
+                    "uuid": "fc348f24-7f0e-4f6a-931f-86cc2816872f"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.8995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 111.6711
+                    },
+                    "uuid": "ae120e33-77da-474b-a6ef-271a3973dce8"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.6295,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 109.7661
+                    },
+                    "uuid": "84f1cb2d-abd6-4c0f-ad9f-1960254b415d"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.476997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 109.1311
+                    },
+                    "uuid": "e045516a-56c6-4fc2-9e7f-6f2f42701e34"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.6295,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 109.7661
+                    },
+                    "uuid": "7ec91e7f-e0e6-464b-88cd-8903b95cd951"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.052003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 111.6711
+                    },
+                    "uuid": "01e7f6c8-4f94-4b91-b385-661aff31efd5"
+                },
+                {
+                    "description": "PTH pad 10 [LCD_Y+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 110.4011
+                    },
+                    "uuid": "85c95c08-679b-410e-940a-5cd1bba26b40"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.8995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 111.6711
+                    },
+                    "uuid": "13b44acc-7bdb-4bec-b9d7-86161266ad29"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.1695,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 109.7661
+                    },
+                    "uuid": "1a5f2ae5-fb33-447f-8b36-f10c5132e7dc"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.016997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 109.1311
+                    },
+                    "uuid": "c6100cdb-7d20-4703-be5f-62301c630cc4"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.1695,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.4395,
+                        "y": 109.1311
+                    },
+                    "uuid": "9124807f-26dc-49e3-92b0-c77f2c1ebf3d"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.4395,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 111.0361
+                    },
+                    "uuid": "3fb1b164-ee08-4100-bb98-934fb0bf8187"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.592003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.4395,
+                        "y": 111.6711
+                    },
+                    "uuid": "f7f2b86d-232f-490b-80e7-056679715c43"
+                },
+                {
+                    "description": "PTH pad 9 [LCD_X+] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 110.4011
+                    },
+                    "uuid": "c276f052-4b4b-4a1f-b30a-dea9f8560595"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.4395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.9795,
+                        "y": 111.6711
+                    },
+                    "uuid": "f4282e5f-816e-45cf-bd24-30f8dc092ea1"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 216.9795,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.7095,
+                        "y": 111.6711
+                    },
+                    "uuid": "ebe422bf-8384-40f5-9a5f-ef28fa9afd5c"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.7095,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 109.7661
+                    },
+                    "uuid": "298c2f6f-6cd0-4078-89ff-ee6e471ffa4a"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.556997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 215.7095,
+                        "y": 109.1311
+                    },
+                    "uuid": "60b25081-6039-4e64-beff-43c2052943ec"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.7095,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 111.0361
+                    },
+                    "uuid": "cf745386-886a-4cfc-8bdf-b6c4e8e2af36"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.132003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.2495,
+                        "y": 111.6711
+                    },
+                    "uuid": "f98a4f0e-4821-455e-8c0c-eb1ad475a780"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.2495,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.9795,
+                        "y": 109.1311
+                    },
+                    "uuid": "e4245701-ab69-487c-813c-4a681fc18a82"
+                },
+                {
+                    "description": "PTH pad 8 [LCD_LITE] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 110.4011
+                    },
+                    "uuid": "fb836323-9a13-44f0-88a1-69c4fea7e576"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 216.9795,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 109.7661
+                    },
+                    "uuid": "1cfc34d8-67a0-495c-b504-a516d8bc55fa"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.096997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.2495,
+                        "y": 109.1311
+                    },
+                    "uuid": "221d407f-fe6d-4cbf-884f-fc4740f185a7"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.2495,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.5195,
+                        "y": 111.6711
+                    },
+                    "uuid": "c9a44b08-59b5-460d-a86b-87016c02e699"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 219.5195,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.0595,
+                        "y": 111.6711
+                    },
+                    "uuid": "cb738826-9817-4b2b-9f54-ef222f06d4fc"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.0595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.7895,
+                        "y": 111.6711
+                    },
+                    "uuid": "5e641337-7540-4e8d-80b8-749df3fe0173"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.7895,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.5195,
+                        "y": 111.6711
+                    },
+                    "uuid": "992fa949-52f3-46b4-a2e0-d92c1ff8297f"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 219.5195,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 109.7661
+                    },
+                    "uuid": "3da7dcfe-d0f0-44e8-8eae-5584a450ca5b"
+                },
+                {
+                    "description": "PTH pad 7 [LCD_RST_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 110.4011
+                    },
+                    "uuid": "32b870a9-1224-4dc8-b3e7-cf5e79d96fb2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 219.672003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 109.7661
+                    },
+                    "uuid": "693cc54c-e51e-4c70-bdc6-ecdb162d6af3"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.636997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.7895,
+                        "y": 109.1311
+                    },
+                    "uuid": "2315b137-0931-445c-a5a9-08a0b930cdef"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.7895,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 111.0361
+                    },
+                    "uuid": "a0666b9d-636c-46f3-ac29-38bcae093ddf"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.212003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.0595,
+                        "y": 109.1311
+                    },
+                    "uuid": "6238bc02-97d0-4a64-829e-ddb9784e7142"
+                },
+                {
+                    "description": "PTH pad 6 [LCD_RD_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8a5fb9d-2e51-4eee-9619-0440db026ea7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.0595,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 109.7661
+                    },
+                    "uuid": "65bf9f1d-f92a-4731-a70a-fa7cf5aa895e"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.176997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.3295,
+                        "y": 109.1311
+                    },
+                    "uuid": "1846817c-eb8e-4408-9c73-c89bfdbd249d"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.3295,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.3295,
+                        "y": 111.6711
+                    },
+                    "uuid": "4960b675-d1d1-4261-8eb7-675964a61170"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.3295,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 224.5995,
+                        "y": 111.6711
+                    },
+                    "uuid": "8bbc19dd-830a-4a2c-bb19-c583815cb890"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.5995,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.8695,
+                        "y": 111.6711
+                    },
+                    "uuid": "6a596d78-e19b-42eb-bb2c-9087f8c6b745"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 225.8695,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.2345,
+                        "y": 111.0361
+                    },
+                    "uuid": "fb1fcf19-f01a-4dbb-878d-5b78cbaf1dc2"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.752003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 224.5995,
+                        "y": 109.1311
+                    },
+                    "uuid": "a68c4a61-b3f3-40cf-96af-352e82ae7ca5"
+                },
+                {
+                    "description": "PTH pad 5 [LCD_WR_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 110.4011
+                    },
+                    "uuid": "81845823-590b-4118-87ed-f52fb529a1f3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.5995,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.2345,
+                        "y": 109.7661
+                    },
+                    "uuid": "5e2294fb-cdc5-42a9-b135-316454413025"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 225.716997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 225.8695,
+                        "y": 109.1311
+                    },
+                    "uuid": "a9e55c19-e6a4-4bef-aaf0-4536464febda"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 225.8695,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.1395,
+                        "y": 111.6711
+                    },
+                    "uuid": "ed9eb4b2-4f20-4a8f-9b57-559242cf917a"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.1395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.7745,
+                        "y": 109.7661
+                    },
+                    "uuid": "6b7eb026-890d-4a64-849f-e23c2347fc6b"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.292003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.7745,
+                        "y": 109.7661
+                    },
+                    "uuid": "b9ac67bd-d822-4086-8ca3-db152b7e4a9c"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.256997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 228.4095,
+                        "y": 109.1311
+                    },
+                    "uuid": "9cef8ae4-b44f-4eae-aaa1-e92f29a7394a"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.4095,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 228.4095,
+                        "y": 111.6711
+                    },
+                    "uuid": "b1b4d6ff-e243-49de-b77f-720ab087138e"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.4095,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.6795,
+                        "y": 111.6711
+                    },
+                    "uuid": "be798c23-b180-49f8-888c-985f45b89a6c"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.6795,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.1395,
+                        "y": 111.6711
+                    },
+                    "uuid": "7cdc4d59-9695-4c7e-bc26-b6df69bd7abe"
+                },
+                {
+                    "description": "PTH pad 4 [LCD_RS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 110.4011
+                    },
+                    "uuid": "75e7c1b3-42f5-40e2-afa5-c4d85d2633ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.1395,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 227.6225,
+                        "y": 127.3711
+                    },
+                    "uuid": "b81d2bc6-3e84-4076-9c21-77b293d6c889"
+                },
+                {
+                    "description": "Pad 3 [+5V] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 228.0945,
+                        "y": 126.8811
+                    },
+                    "uuid": "5b1a9352-b42b-438b-a3dd-eeb9ae90c0a9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.717901,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 228.5225,
+                        "y": 127.3711
+                    },
+                    "uuid": "a60c0cc4-6cd5-4d8a-9060-c5241a7c1967"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 126.8811
+                    },
+                    "uuid": "6bf9ccdf-a0d6-4d77-835e-d05f7c8ab38e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.667901,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 228.5225,
+                        "y": 127.3711
+                    },
+                    "uuid": "a60c0cc4-6cd5-4d8a-9060-c5241a7c1967"
+                },
+                {
+                    "description": "Pad 3 [+5V] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 228.0945,
+                        "y": 126.8811
+                    },
+                    "uuid": "5b1a9352-b42b-438b-a3dd-eeb9ae90c0a9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.4711,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.4725,
+                        "y": 127.3711
+                    },
+                    "uuid": "40dfdec2-9076-4f7f-a48e-7f3cdbe07b4f"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 126.8811
+                    },
+                    "uuid": "6bf9ccdf-a0d6-4d77-835e-d05f7c8ab38e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.4211,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.4725,
+                        "y": 127.3711
+                    },
+                    "uuid": "40dfdec2-9076-4f7f-a48e-7f3cdbe07b4f"
+                },
+                {
+                    "description": "Pad 1 [+5V] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.9945,
+                        "y": 126.8811
+                    },
+                    "uuid": "397a5346-f54b-48fa-af4a-ddb1628affb1"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.617901,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.3725,
+                        "y": 127.3711
+                    },
+                    "uuid": "5f867136-55a0-4807-9547-ff038bf0be85"
+                },
+                {
+                    "description": "Pad 1 [+5V] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 229.9945,
+                        "y": 126.8811
+                    },
+                    "uuid": "397a5346-f54b-48fa-af4a-ddb1628affb1"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 230.3711,
+                "y": 127.3711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 232.2195,
+                        "y": 111.6711
+                    },
+                    "uuid": "ba4ac891-ca31-46d1-8c46-00cd8bd33765"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 232.2195,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.9495,
+                        "y": 111.6711
+                    },
+                    "uuid": "25ba967c-70d1-45b8-ab87-50adcee1fddd"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 230.9495,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.3145,
+                        "y": 111.0361
+                    },
+                    "uuid": "2a775648-6706-462e-8587-d588acea8e7d"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.832003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 229.6795,
+                        "y": 109.1311
+                    },
+                    "uuid": "d8616e48-c934-4c1d-b036-4fb9f9a966c0"
+                },
+                {
+                    "description": "PTH pad 3 [LCD_CS_5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 229.0445,
+                        "y": 110.4011
+                    },
+                    "uuid": "dca2c448-a927-4343-82ca-a775a38eb18f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 229.6795,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.3145,
+                        "y": 109.7661
+                    },
+                    "uuid": "0b60d052-39b0-4ac7-b843-0111c1d1bf5d"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 230.796997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 230.9495,
+                        "y": 109.1311
+                    },
+                    "uuid": "c69e932b-75c1-4654-ae4a-1992f27af0e6"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 230.9495,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 232.2195,
+                        "y": 109.1311
+                    },
+                    "uuid": "10eefb7f-befd-4d94-aa91-c129d5d9e89b"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 232.2195,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 232.8545,
+                        "y": 109.7661
+                    },
+                    "uuid": "7abafc30-e1e8-4368-b602-ebbef701c9b0"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 233.336997,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 233.4895,
+                        "y": 111.6711
+                    },
+                    "uuid": "52426b3e-1f5e-4964-a563-abcf9a0b183b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 233.4895,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 232.8545,
+                        "y": 111.0361
+                    },
+                    "uuid": "c0211df9-ae63-4891-b436-58dd1aebad4a"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 110.4011
+                    },
+                    "uuid": "b8f15b1e-06b5-40d2-b5b1-c9cf4805edfc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 232.372003,
+                "y": 111.518597
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 234.7595,
+                        "y": 111.6711
+                    },
+                    "uuid": "525a1102-499e-4dec-8d13-d876e716f237"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 234.7595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 234.7595,
+                        "y": 111.6711
+                    },
+                    "uuid": "09f7f30f-1eee-4f99-b344-fd03c96c701d"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 234.7595,
+                "y": 111.6711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 233.4895,
+                        "y": 109.1311
+                    },
+                    "uuid": "6501e854-f148-45ac-b865-9b38ac42d392"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 233.4895,
+                "y": 109.1311
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of UNK1X20BREAKOUT0 on F.Silkscreen",
+                    "pos": {
+                        "x": 235.3945,
+                        "y": 109.7661
+                    },
+                    "uuid": "5c50c462-47b7-49fd-82d9-8e5fc8a1d660"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of UNK1X20BREAKOUT0",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 110.4011
+                    },
+                    "uuid": "eac74e19-ad61-4576-9a12-d50779d419de"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 234.912003,
+                "y": 109.283603
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 36 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 192.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "7284a071-0485-4bff-b756-ebb32dc198e6"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 192.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 34 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 194.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "de94ca54-9612-4366-b423-ea46cd5d1f8b"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 194.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 35 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 193.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "167ee8bf-b313-4d5c-a7ef-116630ac6efd"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 193.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 190.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "1e978204-55f0-4cb5-be2a-ebedebd387aa"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 190.4945,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 37 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 191.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "d97abd3e-df19-4810-9da8-b0e656b7aca4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 191.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 27 [LCD_DATA5] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 201.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "5ad7fe17-e638-4ded-9a41-e0c6104cab7d"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 201.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 28 [LCD_DATA6] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 200.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "21da8a0d-e8d9-4e22-94a6-426e29d05fe1"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 200.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 29 [LCD_DATA7] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 199.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "ac4ced48-0291-4e94-af49-2b432805dc7a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 199.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 32 [VCC] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 196.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "01c6f6dd-726c-4c90-a638-8f865e5005b4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 196.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 33 [VCC] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 195.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "ef8e0831-f8ae-40e6-9575-8098925e6af9"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 195.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 31 [LCD_RST] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 197.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "e29e05dc-e563-4fa0-bb9a-fcffbe0c80ff"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 197.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 30 [LCD_DATA8] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 198.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "a7a70b8f-7833-40e0-bb4c-55b883b8a58c"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 198.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 25 [LCD_DATA3] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 203.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "5adeb33d-ab6a-42af-ae3b-513b8432bd7e"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 203.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 26 [LCD_DATA4] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 202.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "11b8b368-2615-4e62-9dad-4ba49bd92304"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 202.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 23 [LCD_DATA1] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 205.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "5c458ece-e01e-4fd8-9588-e71b92a8dbc3"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 205.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 24 [LCD_DATA2] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 204.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "c2d97d5e-8db4-4e7a-9f65-08c8ca146e68"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 204.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 21 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "74a5f223-3da1-4ec8-8e2f-49c81c3d24f4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 207.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 22 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 206.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "90572688-1c2a-4342-823c-d8d1513ed19c"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 206.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 19 [N$4] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "2cd7d130-d64e-4304-ac35-92719993ac6b"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 209.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 20 [N$1] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 208.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "acde55ed-6838-4c24-8f6a-985f6aa73140"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 208.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 18 [N$3] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 210.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "e60c8715-4cfd-4574-a1fa-de386e8aa09f"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 210.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 16 [VCC] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 212.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "de5d55a5-4c62-4260-9cc8-1910bb65dcc4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 212.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 17 [N$2] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "9b5d8503-5b27-4324-ad9d-a4a27ae99963"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 211.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 14 [LCD_X-] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 214.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "863380c2-d5d6-4bb8-a764-f6b36ab9bc7c"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 214.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 15 [LCD_Y-] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 213.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "86e823bb-6d5c-4d89-851a-f91a6f7cd3e4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 12 [LCD_X+] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 216.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "4771d70c-e0a7-4896-9f56-261b528c7e5a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 216.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 13 [LCD_Y+] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 215.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "65a82671-31c9-427e-a1dd-734f8e00f937"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 215.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 8 [LCD_RS] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 220.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "93711b30-9cef-43c2-8794-153dbdff2866"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 220.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 7 [LCD_CS] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 221.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "e76da3a3-6c54-4ad1-8d6e-f179b5b2b0d2"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 221.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 5 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 223.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "e1591bdd-f15c-4cc0-990f-b83a72b487ed"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 223.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 6 [VCC] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 222.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "21b30148-1489-4c92-96cd-650c6800426e"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 222.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 9 [LCD_WR] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 219.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "2aff1e70-ebc6-46b4-b16d-fcfd7e4312b4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 219.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 10 [LCD_RD] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 218.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "e40aeb34-e289-4702-ae69-ab5a3667e386"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 218.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 11 [VCC] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 217.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "27cfa96b-7baa-464a-8b0b-5b5a56393bf5"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 217.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 1 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 227.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "d6cbd0f6-fb05-482c-aade-56419fa2b31e"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 227.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "NPTH pad of CN1",
+                    "pos": {
+                        "x": 229.4945,
+                        "y": 155.7911
+                    },
+                    "uuid": "5f5d58e3-88bd-4956-9560-809f0e9c4585"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 229.4945,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 3 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 225.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "8bffaf28-27b1-45e5-9ba0-0ee5a39331f4"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 225.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 4 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 224.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "5ab9d679-900c-4c3e-900a-8630649b32ee"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 224.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on B.Silkscreen",
+                    "pos": {
+                        "x": 230.3945,
+                        "y": 155.1051
+                    },
+                    "uuid": "ade26600-b600-4ef7-b1f7-e31fdd6bb90b"
+                },
+                {
+                    "description": "Pad 2 [GND] of CN1 on B.Cu",
+                    "pos": {
+                        "x": 226.9945,
+                        "y": 155.0211
+                    },
+                    "uuid": "256445af-d2a0-4b1e-adb3-6d91df72329b"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 226.642901,
+                "y": 155.1051
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
