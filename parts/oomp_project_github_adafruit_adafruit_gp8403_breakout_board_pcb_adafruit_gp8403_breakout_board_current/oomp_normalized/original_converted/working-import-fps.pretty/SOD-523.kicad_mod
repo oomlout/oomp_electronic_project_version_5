@@ -1,0 +1,193 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOD-523"
+		(layer "F.Cu")
+		(descr "SOD-523 (0.8x1.2mm)\n\nSource: http://www.rohm.com/products/databook/di/pdf/rb751s-40.pdf")
+		(property "Reference" "REF**"
+			(at 0.716 -0.016 0)
+			(layer "F.SilkS")
+			(uuid "694f105b-91f7-4a55-b911-7926438d3368")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SOD-523"
+			(at 0.716 0.724 0)
+			(layer "F.Fab")
+			(uuid "a604d0d6-8900-48a6-8c7a-13361d0665cb")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75dd79d1-2c8e-42e1-b5ec-2ebd6fc7f0bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0d48ab0-c7a8-4565-badf-42767ae372bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.4254 0.6)
+			(end -0.4254 -0.6)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1361756d-d66a-4a6b-acf6-526e2dc484e5")
+		)
+		(fp_line
+			(start -0.25 0.2)
+			(end 0 -0.05)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "be272d7c-3a0e-4a9f-986b-2a09107c65fd")
+		)
+		(fp_line
+			(start 0 -0.05)
+			(end 0.25 0.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "89088621-287e-4b63-9396-714923f374c9")
+		)
+		(fp_line
+			(start 0.25 0.2)
+			(end -0.25 0.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f0a5b474-60b5-4125-bfd2-f48c50ef62df")
+		)
+		(fp_line
+			(start 0.4254 -0.6)
+			(end 0.4254 0.6)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2e0237ec-85b8-407f-af31-1ec1ed99b2c6")
+		)
+		(fp_poly
+			(pts
+				(xy 0 -0.05) (xy 0.25 0.2) (xy -0.25 0.2)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "4e884ad8-ae71-4870-9500-00c06eddcea9")
+		)
+		(fp_poly
+			(pts
+				(xy -0.4 -0.2746) (xy -0.4 -0.0746) (xy 0.4 -0.0746) (xy 0.4 -0.2746)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "5a74df42-17c1-4de1-a40a-9c33b4120481")
+		)
+		(fp_line
+			(start -0.4 -0.6)
+			(end 0.4 -0.6)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d90e1376-f2fe-4472-9a9c-de60c3715857")
+		)
+		(fp_line
+			(start 0.4 0.6)
+			(end -0.4 0.6)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e3ea4db8-e52a-49e0-b6d9-ff5b1d71f5e3")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2 -0.75) (xy -0.2 -0.55) (xy 0.2 -0.55) (xy 0.2 -0.75)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "e6c161f2-06b7-4d6b-904b-2f0b59b4fbf9")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2 0.55) (xy -0.2 0.75) (xy 0.2 0.75) (xy 0.2 0.55)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "2883efd2-2891-47df-8871-9074fd27bc5f")
+		)
+		(pad "A" smd rect
+			(at 0 0.75)
+			(size 0.8 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "174ca951-e75f-48a2-83cc-b44f0eb0da46")
+		)
+		(pad "K" smd rect
+			(at 0 -0.75)
+			(size 0.8 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "20d9cef1-05f8-4957-bc54-b7ebe79c7936")
+		)
+		(embedded_fonts no)
+	)
+)
