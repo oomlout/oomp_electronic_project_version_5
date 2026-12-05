@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_adafruit_atmega32u4_breakout_board_atmega32u4_breakout_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_atmega32u4_breakout_board_atmega32u4_breakout_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -12,9 +12,9 @@ summary:
   component_count: 57
   schematic_symbol_count: 45
   pcb_footprint_count: 32
-  matched_component_count: 19
-  unmatched_physical_component_count: 32
-  non_physical_symbol_count: 6
+  matched_component_count: 15
+  unmatched_physical_component_count: 7
+  non_physical_symbol_count: 35
   mounting_hole_count: 6
   dedicated_mounting_hole_count: 4
   mounting_hole_oomp_item_count: 4
@@ -8681,7 +8681,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -8692,12 +8692,11 @@ components:
       value: +3V3
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/_3V1
 - reference: +3V2
   schematic:
     available: true
@@ -8809,7 +8808,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -8820,12 +8819,11 @@ components:
       value: +3V3
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/_3V2
 - reference: BOOT0
   schematic:
     available: true
@@ -10262,7 +10260,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -10887,7 +10885,7 @@ components:
       value: 18pF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -11512,7 +11510,7 @@ components:
       value: 18pF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -12175,7 +12173,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -13245,7 +13243,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -13883,7 +13881,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -15139,7 +15137,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -15150,12 +15148,11 @@ components:
       value: FRAME_A_L''
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/FRAME1
 - reference: GND1
   schematic:
     available: true
@@ -15381,7 +15378,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -15392,12 +15389,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND1
 - reference: GND2
   schematic:
     available: true
@@ -15623,7 +15619,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -15634,12 +15630,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND2
 - reference: GND3
   schematic:
     available: true
@@ -15737,7 +15732,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -15748,12 +15743,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND3
 - reference: GND4
   schematic:
     available: true
@@ -15979,7 +15973,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -15990,12 +15984,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND4
 - reference: GND5
   schematic:
     available: true
@@ -16221,7 +16214,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -16232,12 +16225,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND5
 - reference: GND6
   schematic:
     available: true
@@ -16463,7 +16455,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -16474,12 +16466,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND6
 - reference: GND7
   schematic:
     available: true
@@ -16705,7 +16696,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -16716,12 +16707,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND7
 - reference: GND8
   schematic:
     available: true
@@ -16947,7 +16937,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -16958,12 +16948,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND8
 - reference: GND9
   schematic:
     available: true
@@ -17061,7 +17050,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17072,12 +17061,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND9
 - reference: GND10
   schematic:
     available: true
@@ -17175,7 +17163,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17186,12 +17174,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND10
 - reference: GND12
   schematic:
     available: true
@@ -17417,7 +17404,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17428,12 +17415,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND12
 - reference: GND14
   schematic:
     available: true
@@ -17659,7 +17645,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17670,12 +17656,11 @@ components:
       value: GND
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/GND14
 - reference: IC1
   schematic:
     available: true
@@ -25156,7 +25141,7 @@ components:
       value: Breakout 1
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -26476,7 +26461,7 @@ components:
       value: Breakout 2
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -26926,7 +26911,7 @@ components:
       value: RED
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -27388,7 +27373,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27399,12 +27384,11 @@ components:
       value: VCC
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
-  category: connector
-  category_source: unmatched_kicad_hint
-  category_name: Connector
-  generated_directory: components/P_1
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: P+2
   schematic:
     available: true
@@ -27552,7 +27536,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27563,12 +27547,11 @@ components:
       value: VCC
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
-  category: connector
-  category_source: unmatched_kicad_hint
-  category_name: Connector
-  generated_directory: components/P_2
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: P+3
   schematic:
     available: true
@@ -27716,7 +27699,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27727,12 +27710,11 @@ components:
       value: VCC
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
-  category: connector
-  category_source: unmatched_kicad_hint
-  category_name: Connector
-  generated_directory: components/P_3
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: P+4
   schematic:
     available: true
@@ -27880,7 +27862,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27891,12 +27873,11 @@ components:
       value: VCC
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
-  category: connector
-  category_source: unmatched_kicad_hint
-  category_name: Connector
-  generated_directory: components/P_4
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: PWR0
   schematic:
     available: true
@@ -28388,7 +28369,7 @@ components:
       value: GREEN
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -28831,7 +28812,7 @@ components:
       value: '22'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29274,7 +29255,7 @@ components:
       value: '22'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29740,7 +29721,7 @@ components:
       value: 1K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -30267,7 +30248,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -30768,7 +30749,7 @@ components:
       value: 1K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -32185,7 +32166,7 @@ components:
       value: FIDUCIAL
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -32423,7 +32404,7 @@ components:
       value: FIDUCIAL
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -32594,7 +32575,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -32832,7 +32813,7 @@ components:
       value: FIDUCIAL
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -33137,10 +33118,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -33148,12 +33129,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_0
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_1
   schematic:
     available: false
@@ -33454,10 +33434,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -33465,12 +33445,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_1
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_2
   schematic:
     available: false
@@ -33771,10 +33750,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -33782,12 +33761,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_2
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_3
   schematic:
     available: false
@@ -34088,10 +34066,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -34099,12 +34077,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_3
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: V1
   schematic:
     available: true
@@ -34234,7 +34211,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34245,12 +34222,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V1
 - reference: V2
   schematic:
     available: true
@@ -34380,7 +34356,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34391,12 +34367,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V2
 - reference: V3
   schematic:
     available: true
@@ -34526,7 +34501,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34537,12 +34512,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V3
 - reference: V4
   schematic:
     available: true
@@ -34672,7 +34646,7 @@ components:
     disagree_count: 0
     incomplete_count: 1
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34683,12 +34657,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V4
 - reference: V6
   schematic:
     available: true
@@ -34786,7 +34759,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34797,12 +34770,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V6
 - reference: V7
   schematic:
     available: true
@@ -34900,7 +34872,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -34911,12 +34883,11 @@ components:
       value: +5V
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - The symbol has no physical PCB/OOMP part requirement.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/V7
 - reference: X3
   schematic:
     available: true
@@ -35523,7 +35494,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
   component_reference: UNK_HOLE_0
-  component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: atmega32u4bb-import-fps:dummyfp0
   component_side: front
   dedicated_footprint: true
@@ -35604,7 +35575,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
   component_reference: UNK_HOLE_1
-  component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: atmega32u4bb-import-fps:dummyfp1
   component_side: front
   dedicated_footprint: true
@@ -35685,7 +35656,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
   component_reference: UNK_HOLE_2
-  component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: atmega32u4bb-import-fps:dummyfp2
   component_side: front
   dedicated_footprint: true
@@ -35766,7 +35737,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
   component_reference: UNK_HOLE_3
-  component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: atmega32u4bb-import-fps:dummyfp3
   component_side: front
   dedicated_footprint: true
@@ -36157,7 +36128,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
       component_reference: UNK_HOLE_0
-      component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: atmega32u4bb-import-fps:dummyfp0
       component_side: front
       dedicated_footprint: true
@@ -36326,7 +36297,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
       component_reference: UNK_HOLE_1
-      component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: atmega32u4bb-import-fps:dummyfp1
       component_side: front
       dedicated_footprint: true
@@ -36495,7 +36466,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
       component_reference: UNK_HOLE_2
-      component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: atmega32u4bb-import-fps:dummyfp2
       component_side: front
       dedicated_footprint: true
@@ -36664,7 +36635,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
       component_reference: UNK_HOLE_3
-      component_oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: atmega32u4bb-import-fps:dummyfp3
       component_side: front
       dedicated_footprint: true

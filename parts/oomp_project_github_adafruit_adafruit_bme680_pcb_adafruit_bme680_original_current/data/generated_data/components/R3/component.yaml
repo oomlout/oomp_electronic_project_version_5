@@ -1464,16 +1464,16 @@ connectivity_cross_check:
 oomp:
   status: matched
   accepted: true
-  oomp_id: electronic_resistor_0603_10000_ohm
+  oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
   confidence: 1.0
-  proposed_oomp_id: electronic_resistor_0603_10000_ohm
+  proposed_oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
   inferred:
-    kind: resistor
+    kind: resistor_array
     package_size: '0603'
     value: 10K
     mpn: null
   reasons:
-  - Exact OOMP ID constructed from component type, package size, and normalized value.
+  - Four isolated resistor pairs, eight SMD pad positions, package and resistance agree.
   candidates: []
 category: resistor
 category_source: oomp_populate
