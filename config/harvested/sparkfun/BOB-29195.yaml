@@ -1,0 +1,57 @@
+provider: sparkfun
+product_id: BOB-29195
+title: SparkFun DE9 Breakout - Male
+product_url: https://www.sparkfun.com/sparkfun-de9-breakout-male.html
+board_type: breakout
+description: 'Product Overview The SparkFun Male DE9 Breakout is a simple breakout
+  board featuring a male DE9 (commonly referred to as DB9) connector. The board comes
+  with the male DE9 connector and routes all nine of the connector''s pins, along
+  with two extra ground connections to a 0.1in.-spaced plated through-hole header.
+  The board measures 1.25in. x 0.9in. (31.75mm x 22.86mm) and includes two mounting
+  holes that fit a 4-40 screw. Does not include: Headers'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/4/f/c/4/6/SparkFun_DE9_Male_Breakout.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/9/e/f/7/SparkFun_DE9_Male_Breakout.zip: KiCad
+    Files
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-de9-breakout-male.html
+  candidates: []
+- page: https://github.com/orgs/sparkfun/repositories?q=DE9%20Breakout
+  candidates:
+  - https://github.com/sparkfun/SparkFun_DE9_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_DE9_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Male/SparkFun_DE9_Male_Breakout
+    board: SparkFun_DE9_Male_Breakout
+    board_name: SparkFun DE9 Breakout - Male
+    board_url: https://github.com/sparkfun/SparkFun_DE9_Breakout/blob/main/Hardware/Male/SparkFun_DE9_Male_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=DE9%20Breakout
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=7&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 22
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_de9_breakout
+    git_ref: main
+    path: Hardware/Female/SparkFun_DE9_Female_Breakout.kicad_pcb
+    evidence: []
+    reason: Conflicting connector gender
+  - repository: sparkfun/sparkfun_de9_breakout
+    git_ref: main
+    path: Hardware/Male/SparkFun_DE9_Male_Breakout.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - de9

@@ -1,0 +1,61 @@
+provider: adafruit
+product_id: '6003'
+title: Adafruit Metro RP2350
+product_url: https://www.adafruit.com/product/6003
+board_type: development
+description: 'Description Choo! Choo! This is the RP2350 Metro Line, making all station
+  stops at "Dual Cortex M33 mountain", "528K RAM round-about" and "16 Megabytes of
+  Flash town". This train is piled high with hardware that complements the Raspberry
+  Pi RP2350 chip to make it an excellent development board for projects that want
+  Arduino-shape-compatibility or just need the extra space and debugging ports. RP2350
+  main chip , 150MHz clock, 3.3V logic 16 MB of QSPI flash for program storage 37 Available GPIO:
+  23 on the socket/SPI headers, 12 on HSTX port, and another 2 for USB host. 6 of
+  which are also analog inputs Micro SD card socket wired up for SPI interfacing,
+  also has extra pins connected for advanced-user SDIO interfacing (note that there''s
+  no code for SDIO in Arduino/Python, so this is a super-cutting-edge setup) 5V Buck
+  Converter featuring TPS563201 6~17V DC input and up to 2A output Onboard RGB NeoPixel
+  Onboard #23 LED Stemma QT port for I2C peripherals and sensors 22-pin 3-lane differential
+  HSTX FPC port with ''Pi 5'' compatible pinout, makes for quick DVI video output.
+  Or, this also provides 12 extra GPIO that can be used for more pins. Reset and Boot
+  buttons on PCB edge Pico Probe debug port - 3 pin JST SH compatible USB Type C power
+  and data 5.5mm / 2.1mm DC jack for 6-17VDC power On/off switch for DC jack RX /
+  TX switch for swapping D0 and D1 locations USB Host breakout pads - with controllable
+  5V power and D+/D- for bitbang USB Host. GPIO pin numbers match classic Arduino
+  pins'
+guides:
+- https://learn.adafruit.com/adafruit-metro-rp2350
+links:
+  https://github.com/raspberrypi/pico-sdk: C/C++ support
+  https://github.com/micropython/micropython: MicroPython port
+  https://learn.adafruit.com/adafruit-metro-rp2350: 'Primary Guide: Adafruit Metro
+    RP2350'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-metro-rp2350/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Metro-RP2350-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Metro-RP2350-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Metro RP2350
+    board: Adafruit Metro RP2350
+    board_name: Adafruit Metro RP2350
+    board_url: https://github.com/adafruit/Adafruit-Metro-RP2350-PCB/blob/main/Adafruit%20Metro%20RP2350.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-metro-rp2350/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 213
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-metro-rp2350-pcb
+    git_ref: main
+    path: Adafruit Metro RP2350.brd
+    evidence:
+    - rp2350

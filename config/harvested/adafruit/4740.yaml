@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '4740'
+title: Adafruit MIDI FeatherWing Kit
+product_url: https://www.adafruit.com/product/4740
+board_type: breakout
+description: Description Turn your Feather into a song-bird with this musically-enabled
+  FeatherWing that adds MIDI input and output jacks to just about any Feather. You
+  get both input and output DIN-5 MIDI jacks, a 3V optically isolator so you can interface
+  with MIDI on 3.3V logic/power microcontrollers, and two blinky indicator LEDs underneath
+  the jacks to help you know when data is sent and received. For those who have moved
+  from DIN-5 jacks to "TRS MIDI A" 3.5mm jacks , we provide spots to solder in 3.5mm
+  stereo jacks (optional and not included by default) We use the hardware serial pins
+  RX and TX to send/receive data - you'll need to set these to 31250 baud in your
+  programming language and then send/receive MIDI packet data. MIDI OUT is connected
+  to the UART TX pin, and MIDI IN is connected to the UART RX pin. For example, here's
+  how you would do it in Arduino or a full-featured library with helpers . Here's
+  an example on using a UART for MIDI transport in CircuitPython . Because we use
+  the UART, this works with all Feathers except for those with USB-Serial converters
+  that use the UART pins . Right now that means the ESP8266 Huzzah Feather, 328p Feather
+  and nRF52 Feather don't work because they use the hardware UART for programming.
+  Any other Feathers with native USB will work just fine. Comes as a kit with an assembled
+  PCB that has all the surface-mount components attached, loose headers, and two loose
+  DIN-5 jacks. Some basic soldering is required to assemble the header and DIN jacks
+guides:
+- https://learn.adafruit.com/adafruit-midi-featherwing
+links:
+  https://github.com/FortySevenEffects/arduino_midi_library: a full-featured library
+    with helpers
+  https://learn.adafruit.com/adafruit-midi-featherwing: 'Primary Guide: Adafruit MIDI
+    FeatherWing'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-midi-featherwing/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-midi-featherwing/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 135
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-MIDI-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit MIDI FeatherWing
+    board: Adafruit MIDI FeatherWing
+    board_name: Adafruit MIDI FeatherWing Kit
+    board_url: https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB/blob/master/Adafruit%20MIDI%20FeatherWing.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Kit contents do not establish a single kit PCB
+  candidates:
+  - repository: adafruit/adafruit-midi-featherwing-pcb
+    git_ref: master
+    path: Adafruit MIDI FeatherWing.brd
+    evidence: []
+    reason: Kit contents do not establish a single kit PCB

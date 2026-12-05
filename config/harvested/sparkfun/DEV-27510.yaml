@@ -1,0 +1,61 @@
+provider: sparkfun
+product_id: DEV-27510
+title: SparkFun Portability Shield
+product_url: https://www.sparkfun.com/sparkfun-portability-shield.html
+board_type: breakout
+description: Product Overview The SparkFun Portability Shield adds all the user interface
+  bits needed to take a SparkFun development board into the field. A LiPo battery
+  connector, charger, fuel gauge, and an on/off switch address your power needs. A
+  friction-fit microSD connector allows for data logging. The 1.3in. OLED and a five-way
+  navigation switch provide an excellent user interface. Locking 0.1in. headers along
+  the shield's edge make it easier to solder male pins in place. I 2 C is used to
+  interface with the display, fuel gauge, and five-way navigation switch (GPIO expander
+  PCA9554). SPI is used to communicate with the microSD card. The power switch uses
+  an ideal diode (LM66200) to disconnect the battery from the system for a sleep current
+  of approximately 4μA. SparkFun Portability Shield connected to RTK Postcard The
+  Portability Shield has been designed to be usable with any compatible main board,
+  with the RTK Postcard being the first! It’s important to note that the RTK Postcard
+  is designed to have full functionality when combined with the Portability Shield!
+guides:
+- https://docs.sparkfun.com/SparkFun_Portability_Shield/
+links:
+  https://docs.sparkfun.com/SparkFun_Portability_Shield/: Hookup Guide
+  https://cdn.sparkfun.com/assets/2/6/5/d/a/SparkFun_Portability_Shield_schematic_v10.pdf: Schematic
+  https://cdn.sparkfun.com/assets/a/a/2/1/c/SparkFun_Portability_Shield_KiCadFiles.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Portability_Shield: Hardware GitHub Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-portability-shield.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Portability_Shield
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Portability_Shield
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Portability_Shield
+    board: SparkFun_Portability_Shield
+    board_name: SparkFun Portability Shield
+    board_url: https://github.com/sparkfun/SparkFun_Portability_Shield/blob/main/Hardware/SparkFun_Portability_Shield.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-portability-shield.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=2&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 40
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_portability_shield
+    git_ref: main
+    path: Hardware/SparkFun_Portability_Shield.kicad_pcb
+    evidence:
+    - fun
+    - portability
+    - spark

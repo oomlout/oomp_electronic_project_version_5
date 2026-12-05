@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '5862'
+title: Adafruit Grove and Stemma QT FeatherWing for all Feathers
+product_url: https://www.adafruit.com/product/5862
+board_type: breakout
+description: 'Description The Adafruit Grove and Stemma QT FeatherWing for all Feathers
+  allows folks to use many Grove devices with Feather boards! It fits nicely on top
+  and has 3x Analog/Digital connectors, 1x UART connector and 2x I2C connectors. Not
+  a ton, but enough to get many small projects going! We even managed to fit a vertical
+  Stemma QT port on the end for another I2C connection. Grove is a plug-and-play system
+  from Seeed that features a 4-pin 2mm pitch connector (that is not JST PH). One thing
+  to note is that the same connector is used for analog, digital, I2C, PWM, or UART:
+  power, ground and two signals. So before plugging in a Grove sensor please make
+  sure that you have the right ''matching'' port: UART Groves should only go into
+  UART port. I2C Groves go only into the I2C ports. Also, not every Feather has 6
+  Analog inputs, for example the RP2040 Feathers have only 4, or have hardware UART
+  that''s available for peripheirals, like the ESP8266 - so be aware of the underlying
+  Feather boards'' capabilites! Comes with an assembled FeatherWing and two pieces
+  of 16-pin header. Some light soldering is required to attach the header so it can
+  be plugged into your Feather or doubler . Play video: #NewProducts 12/20/23 Featuring
+  #Adafruit MCP3421 #18Bit #ADC - STEMMA QT! This embedded content is from a site
+  (www.youtube.com, flickr.com, etc) that does not comply with the Do Not Track (DNT)
+  setting now enabled on your browser. Clicking through to the embedded content will
+  allow you to be tracke'
+guides: []
+links:
+  https://github.com/adafruit/Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB: PCB files
+    available on GitHub
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/5862
+  candidates:
+  - https://github.com/adafruit/Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Grove and STEMMA QT FeatherWing
+    board: Adafruit Grove and STEMMA QT FeatherWing
+    board_name: Adafruit Grove and Stemma QT FeatherWing for all Feathers
+    board_url: https://github.com/adafruit/Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB/blob/main/Adafruit%20Grove%20and%20STEMMA%20QT%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://www.adafruit.com/product/5862
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 221
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-grove-and-stemma-qt-featherwing-pcb
+    git_ref: main
+    path: Adafruit Grove and STEMMA QT FeatherWing.brd
+    evidence:
+    - Qwiic / QT connector
+    - grove
+    - wing

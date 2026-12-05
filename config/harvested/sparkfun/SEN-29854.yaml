@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: SEN-29854
+title: SparkFun Fingerprint Sensor - FPC2534 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-fingerprint-sensor-fpc2534-qwiic.html
+board_type: sensor
+description: Product Overview The SparkFun FPC2534 Qwiic Fingerprint Sensor is a dual-purpose
+  breakout that combines professional-grade biometric security with touch navigation.
+  Built around the advanced FPC2534 sensor from Fingerprint Cards AB (FPC), this board
+  handles the complex processing of fingerprint enrollment, encryption, and internal
+  storage, ensuring your data remains secure without bogging down your host microcontroller.
+  This sensor is a complete authentication scanner designed for our Qwiic ecosystem
+  . Whether you are creating a secure access terminal, a hardware password manager,
+  or a smart lock, the FPC2534 Fingerprint Sensor will provide you with reliable security
+  in a low-profile package. Smart Security, On-Board All of the heavy lifting is done
+  by the FPC2534, which automatically enrolls fingerprint templates (taking 12 samples
+  for accuracy) and then encrypts and stores them directly in the device's internal
+  Flash memory. It can store up to 45 unique templates and, because the authentication
+  happens on the sensor itself, your microcontroller doesn't need to handle sensitive
+  biometric data. Additionally, the sensor includes anti-spoofing functionality for
+  added peace of mind! More Than Just a Scanner Beyond biometrics, the sensor supports
+  four-direction navigation control with tap detection. This allows it to function
+  as a mini trackpad or directional button, perfect for scrolling through menus on
+  a display before authenticating a selection. Versatile Connectivity We desi
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534: Hookup Guide
+  https://cdn.sparkfun.com/assets/0/5/d/5/9/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534.pdf: Schematic
+  https://cdn.sparkfun.com/assets/b/7/4/f/6/SPC27317-5_FPC2530.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534: GitHub Repository
+  https://cdn.sparkfun.com/assets/c/c/a/b/f/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_FPC2534_Arduino_Library: SparkFun FPC2534 Arduino
+    Library
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-fingerprint-sensor-fpc2534-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_Fingerprint_Sensor_FPC2534
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534
+    board: SparkFun_Qwiic_Fingerprint_Sensor_FPC2534
+    board_name: SparkFun Fingerprint Sensor - FPC2534 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534/blob/main/Hardware/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-fingerprint-sensor-fpc2534-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 7
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_fingerprint_sensor_fpc2534
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_Fingerprint_Sensor_FPC2534.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - fpc2534
+    - Qwiic / QT connector

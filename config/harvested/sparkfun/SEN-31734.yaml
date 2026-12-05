@@ -1,0 +1,112 @@
+provider: sparkfun
+product_id: SEN-31734
+title: SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-hydrogen-sulfide-gas-sensor-gm-602b-qwiic.html
+board_type: sensor
+description: 'Product Overview The SparkFun Qwiic Hydrogen Sulfide Gas Sensor is a
+  compact and solderless solution for measuring hydrogen sulfide (H 2 S) gas concentrations
+  in indoor environments. Utilizing the Winsen GM-602B MEMS sensor, it detects H 2
+  S levels between 0.5 and 50 parts per million (ppm), routing the sensor''s analog
+  voltage fluctuations into an onboard 10-bit analog-to-digital converter (ADC) that
+  delivers a clean digital signal directly over I 2 C. Qualitative Measurement & Calibration
+  While the GM-602B measures hydrogen sulfide gas concentration, it returns only qualitative
+  data; the data does not represent a specific concentration in ppm. Built-in ADC:
+  The onboard 10-bit analog-to-digital converter takes the sensor''s raw analog voltage
+  output (with a sensitive material resistance of 1KΩ to 30KΩ) and feeds the converted
+  data to your microcontroller over I 2 C (default address 0x58). Sensor Calibration:
+  Because the baseline values are uncalibrated and can experience some crossover with
+  other gases, you''ll need to calibrate the output against known concentrations of
+  H 2 S to extract useful ppm data. Operation Efficiency: Includes an onboard LDO
+  power regulator configured to power the internal sensor heater with an 80Ω ±20Ω
+  room-temperature resistance that consumes less than 40mW of power. This breakout
+  features a pair of Qwiic connectors for a completely solderless setup and works
+  directly with the SparkFun GM-XX2B Arduino Library. For users who prefer a traditional
+  breadb'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Gas_Sensors_GM-X02B
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Gas_Sensors_GM-X02B: Hookup Guide
+  https://cdn.sparkfun.com/assets/b/1/0/b/e/SparkFun_Qwiic_Gas_Sensor_GM-602B.pdf: Schematic
+  https://cdn.sparkfun.com/assets/8/b/8/f/4/GM-602B.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/1/4/8/d/9/SparkFun_Qwiic_Gas_Sensor_GM-602B.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-hydrogen-sulfide-gas-sensor-gm-602b-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_Gas_Sensors_GM-X02B
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/GM-602B/SparkFun_Qwiic_Gas_Sensor_GM-602B
+    board: SparkFun_Qwiic_Gas_Sensor_GM-602B
+    board_name: SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B/blob/main/Hardware/GM-602B/SparkFun_Qwiic_Gas_Sensor_GM-602B.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-hydrogen-sulfide-gas-sensor-gm-602b-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 2
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-102B/SparkFun_Qwiic_Gas_Sensor_GM-102B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-202B/SparkFun_Qwiic_Gas_Sensor_GM-202B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-302B/SparkFun_Qwiic_Gas_Sensor_GM-302B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-402B/SparkFun_Qwiic_Gas_Sensor_GM-402B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-502B/SparkFun_Qwiic_Gas_Sensor_GM-502B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-512B/SparkFun_Qwiic_Gas_Sensor_GM-512B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-602B/SparkFun_Qwiic_Gas_Sensor_GM-602B.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - Qwiic / QT connector
+    - 602b
+    - fun
+    - gas
+    - gm
+    - spark
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-702B/SparkFun_Qwiic_Gas_Sensor_GM-702B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number
+  - repository: sparkfun/sparkfun_qwiic_gas_sensors_gm-x02b
+    git_ref: main
+    path: Hardware/GM-802B/SparkFun_Qwiic_Gas_Sensor_GM-802B.kicad_pcb
+    evidence: []
+    reason: PCB path identifies a different part number

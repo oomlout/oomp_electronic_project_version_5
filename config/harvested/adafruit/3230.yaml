@@ -1,0 +1,68 @@
+provider: adafruit
+product_id: '3230'
+title: Adafruit Radio FeatherWing - RFM69HCW 433MHz - RadioFruit
+product_url: https://www.adafruit.com/product/3230
+board_type: breakout
+description: "Description Add short-hop wireless to your Feather with these RadioFruit\
+  \ Featherwings. These add-ons for any Feather board will let you integrate packetized\
+  \ radio (with the RFM69 radio) or LoRa radio (with the RFM9x's). These radios are\
+  \ good options for kilometer-range radio, and paired with one of our WiFi, cellular,\
+  \ or Bluetooth® Feathers, will let you bridge from 433/900 MHz to the Internet or\
+  \ y\uFEFFour mobile \uFEFFdevice. These radio modules come in four variants (two\
+  \ modulation types and two frequencies) The RFM69's are easiest to work with, and\
+  \ are well known and understood. The LoRa radios are exciting, longer-range and\
+  \ more powerful but also more expensive. RFM69 @ 433 MHz - basic packetized FSK/GFSK/MSK/GMSK/OOK\
+  \ radio at 433 MHz for use in Europe ITU 1 license-free ISM, or for amateur use\
+  \ with restrictions (check your local  amateur regulations!) RFM69 @ 900 MHz - basic\
+  \ packetized FSK/GFSK/MSK/GMSK/OOK radio at 868 or 915 MHz for use in Americas ITU\
+  \ 2 license-free ISM, or for amateur use with restrictions (check your amateur regulations!)\
+  \ RFM98 @ 433 MHz - LoRa capable radio at 433 MHz for use in Europe ITU 1 license-free\
+  \ ISM, or for amateur use with restrictions (check your local amateur regulations!)\
+  \ RFM95 @ 900 MHz - LoRa capable radio at 868 or 915 MHz for use in Americas ITU\
+  \ 2 license-free ISM, or for amateur use with restrictions (check your local amateur\
+  \ regulations!) This is the RFM69 @ 433 MHz version These are +20dBm FSK packet\
+  \ radios that have a lot of nice extras"
+guides: []
+links:
+  https://learn.adafruit.com/radio-featherwing/downloads: EagleCAD PCB files, Fritzing,
+    datasheets, and schematic available in the product tutorial
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/3230
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Radio%20FeatherWing
+  candidates:
+  - https://github.com/adafruit/Adafruit-Radio-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Radio-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Radio FeatherWing
+    board: Adafruit Radio FeatherWing
+    board_name: Adafruit Radio FeatherWing - RFM69HCW 433MHz - RadioFruit
+    board_url: https://github.com/adafruit/Adafruit-Radio-FeatherWing-PCB/blob/master/Adafruit%20Radio%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Radio%20FeatherWing
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 64
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-radio-featherwing-pcb
+    git_ref: master
+    path: Adafruit Radio FeatherWing.brd
+    evidence:
+    - radio
+    - wing
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

@@ -1,0 +1,68 @@
+provider: sparkfun
+product_id: SEN-29529
+title: SparkFun Micro Triple Axis Accelerometer Breakout - LIS3DH (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-micro-triple-axis-accelerometer-breakout-lis3dh-qwiic.html
+board_type: sensor
+description: Product Overview This SparkFun Micro Triple Axis Accelerometer Breakout
+  is an ultra-small, Qwiic-enabled breakout featuring the LIS3DH, a smart, low-power,
+  three-axis, capacitive micro-machined accelerometer with 12-bit resolution, which
+  you can use to add translation detection to your project. This board is classified
+  as a 3DoF or 3 Degrees of Freedom. Inertial Measurement Units (IMUs) can provide
+  additional space location data, such as gyroscopic or magnetometric data. The LIS3DH
+  on this breakout operates under the same principles but offers a few analog inputs
+  to experiment with, and it includes some built-in movement detection capabilities.
+  This micro version of the Qwiic breakout only supports communication with the LIS3DH
+  over I2C and, due to size constraints, breaks out only one of the accelerometer's
+  interrupt pins, along with a single ground pin, to plated-through-hole (PTH) pins.
+  Users who want to use the LIS3DH over SPI and access all the chip's pins should
+  consider either the standard LIS3DH Qwiic breakout or the original LIS3DH Breakout
+  . This product features Qwiic Connectors. LEARN MORE
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/0/4/c/1/1/SparkFun_LIS3DH_Micro.pdf: Schematic
+  https://cdn.sparkfun.com/assets/b/c/1/3/a/CD00274221.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/e/b/f/8/a/SparkFun_LIS3DH_Micro.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_LIS3DH_Arduino_Library: Arduino Library
+  https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH: GitHub Hardware
+    Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-micro-triple-axis-accelerometer-breakout-lis3dh-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Triple_Axis_Acclerometer-LIS3DH
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Micro/SparkFun_LIS3DH_Micro
+    board: SparkFun_LIS3DH_Micro
+    board_name: SparkFun Micro Triple Axis Accelerometer Breakout - LIS3DH (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/blob/main/Hardware/Micro/SparkFun_LIS3DH_Micro.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-micro-triple-axis-accelerometer-breakout-lis3dh-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 16
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_triple_axis_acclerometer-lis3dh
+    git_ref: main
+    path: Hardware/Micro/SparkFun_LIS3DH_Micro.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - lis3dh
+    - micro
+  - repository: sparkfun/sparkfun_triple_axis_acclerometer-lis3dh
+    git_ref: main
+    path: Hardware/Qwiic 1x1/SparkFun_LIS3DH.kicad_pcb
+    evidence: []
+    reason: Conflicting board dimensions or size

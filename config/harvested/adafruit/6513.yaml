@@ -1,0 +1,68 @@
+provider: adafruit
+product_id: '6513'
+title: Adafruit Stereo I2S 3W Amplifier Breakout - Dual MAX98357A
+product_url: https://www.adafruit.com/product/6513
+board_type: breakout
+description: Description Listen to this good news - we now have an all in one digital
+  audio amp breakout board that works incredibly well with the Raspberry Pi or any
+  other microcontroller with I2S output! If you're looking for an easy and low cost
+  way to get your digital sound files bumpin' then the Stereo MAX98357A I2S Amp Breakout
+  is for you. It takes standard I2S digital stereo audio input and, not only decodes
+  it into analog, but also amplifies it directly into a speaker. Perfect for adding
+  compact amplified sound, it takes 2 breakouts (I2S DAC + Amp) and combines them
+  into one. This Stereo MAX98357A takes all the audio goodness you know and doubles
+  up on it. With an additional terminal block and MAX chip your audio projects get
+  to be heard in stereo as it now has separate left and right channels. I2S (not to
+  be confused with I2C) in a digital sound protocol that is used on circuit boards
+  to pass audio data around. Many high end chips and processors manage all of the
+  audio in digital I2S format. Then, to input or output data, three or four pins are
+  used (data in, data out, bit clock and left-right channel select). Usually, for
+  audio devices, there's a DAC chip that will take I2S in and convert it to analog
+  that can drive a headphone. This small stereo amplifier is surprisingly powerful
+  - able to deliver 3.2 Watts of power into each 4 ohm impedance speaker (5V power
+  @ 10% THD). Inside the miniature chip is a class D controller, able to run from
+  2.7V-5.5VDC. Since the amp is a class D,
+guides:
+- https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp
+links:
+  https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp: 'Primary Guide:
+    Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono'
+  https://cdn-shop.adafruit.com/product-files/6513/P6513+MAX98357A-MAX98357B.pdf: Datasheet
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout
+- page: https://github.com/orgs/adafruit/repositories?q=Stereo%20I2S%203W%20Amplifier%20Breakout
+  candidates: []
+project:
+  github_user: adafruit
+  github_repository: Adafruit-MAX98357-I2S-Amp-Breakout
+  version:
+    board: adafruit_max98357_breakout_stereo
+    board_name: Adafruit Stereo I2S 3W Amplifier Breakout - Dual MAX98357A
+    board_url: https://github.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout/blob/master/Adafruit%20MAX98357%20Breakout%20-%20Stereo%20rev%20B.brd
+    version: current
+    git_ref: master
+    sparse_checkout: false
+    project_file_path: Adafruit MAX98357 Breakout - Stereo rev B
+    source_format: eagle
+existing_board: project definition
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-max98357-i2s-amp-breakout
+    git_ref: master
+    path: Adafruit MAX98357 Breakout - Stereo rev B.brd
+    evidence:
+    - i2s
+    - stereo
+  - repository: adafruit/adafruit-max98357-i2s-amp-breakout
+    git_ref: master
+    path: Adafruit MAX98357 Breakout.brd
+    evidence: []
+    reason: Insufficient board model or name evidence
+listing_url: https://www.adafruit.com/new
+listing_position: 27

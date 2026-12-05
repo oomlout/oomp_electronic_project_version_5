@@ -1,0 +1,58 @@
+provider: adafruit
+product_id: '5769'
+title: Adafruit Audio BFF Add-on for QT Py and Xiao
+product_url: https://www.adafruit.com/product/5769
+board_type: development
+description: 'Description Our QT Py boards are a great way to make very small microcontroller
+  projects that pack a ton of power - and now we have a way for you to turn many QT
+  Py boards into powerful audio play projects that are super small! This BFF comes
+  with a MicroSD card slot that can address up to 64 GB of storage and a I2S 3 Watt
+  amplifier, for high-quality audio playback, that can fit on the back of your miniature
+  dev board. All together uses the SPI port plus 4 GPIO pins for card CS, and I2S
+  data, clock and left-right select. We call this the Adafruit Audio BFF - a "Best
+  Friend Forever". When you were a kid, you may have learned about the "buddy" system; well,
+  this product is kinda like that! A board that will watch your QT Py''s back and
+  give it more capabilities. This PCB is designed to fit onto the back of any QT Py
+  or Xiao board, it can be soldered into place or use pin and socket headers to make
+  it removable. Onboard is a MAX98357 audio amplifier and picoblade-compatible connector
+  for plugging in a 4 or 8 ohm speaker. We use A1 for the audio data, A2 for wordselect
+  clock, and A3 for bitclock. The SD card connects over the SPI port: MOSI, MISO and
+  SCK plus A0 for card select. This pinout will work with ESP32 series, nRF52840,
+  and RP2040 chipset boards. It won''t work with the ATSAMD21 ''original ''QT Py because
+  those pins on the SAMD21 are not I2S capable . However, you could cut and rewire
+  the traces to connect to the I2S pads if desired - personally, we recommend just
+  upgrading '
+guides:
+- https://learn.adafruit.com/adafruit-audio-bff
+links:
+  https://learn.adafruit.com/adafruit-audio-bff: 'Primary Guide: Adafruit Audio BFF'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-audio-bff/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Audio-BFF-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-audio-bff/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 136
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-Audio-BFF-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Audio BFF PCB
+    board: Adafruit Audio BFF PCB
+    board_name: Adafruit Audio BFF Add-on for QT Py and Xiao
+    board_url: https://github.com/adafruit/Adafruit-Audio-BFF-PCB/blob/main/Adafruit%20Audio%20BFF%20PCB.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source
+  candidates:
+  - repository: adafruit/adafruit-audio-bff-pcb
+    git_ref: main
+    path: Adafruit Audio BFF PCB.brd
+    evidence: []
+    reason: Board family is missing from the source

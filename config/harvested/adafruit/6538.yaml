@@ -1,0 +1,73 @@
+provider: adafruit
+product_id: '6538'
+title: Adafruit RV-8803 High Accuracy Real Time Clock Breakout Board - STEMMA QT /
+  Qwiic
+product_url: https://www.adafruit.com/product/6538
+board_type: breakout
+description: 'Description For excellent accuracy time-keeping - when your everyday
+  RTC (Real Time Clock) won''t do - the Adafruit RV-8803 Precision Real Time Clock
+  Breakout Board is a tick-tock above the rest with excellent ±1.5 ppm (at 0~50°C)
+  accuracy. Thanks to the built-in crystal with temperature compensation management,
+  classic RTC drift is minimized so you don''t have to do any time correction with
+  WiFi or GPS to keep current. Compare it to the popular DS3231 , with ±2 ppm (0~40°C),
+  you get even tighter spec''d performance, at a better price! This is a great battery-backed
+  real time clock (RTC) that allows your microcontroller project to keep track of
+  time even if it is reprogrammed, or if the power is lost. Perfect for data-logging,
+  clock-building, time stamping, timers, and alarms, etc. Equipped with RV-8803 RTC
+  - it can run from 3.3V or 5V power & logic - and keep excellent time with under
+  50 seconds of drift over a whole year. There''s also some nifty extras like square-wave
+  out, timer alarm, event timestamping (you can use the built in button to activate
+  an event, or use the breakout pads) Works great with an Arduino using our RTC library
+  , with CircuitPython , or with a Raspberry Pi (or similar single board linux computer)
+  thanks to built-in kernel support. Note: This product does not come with a CR1220
+  coin cell battery. We recommend you purchase a coin cell battery to use with this
+  product. The battery is required in order to keep time when power is lost, and will
+  last at least '
+guides:
+- https://learn.adafruit.com/adafruit-rv-8803-high-accuracy-real-time-clock
+links:
+  https://github.com/adafruit/?q=rv8803&type=all&language=&sort=: CircuitPython
+  https://github.com/adafruit/RTClib: Arduino drivers
+  https://cdn-shop.adafruit.com/product-files/6538/P6538+RV-8803-C7.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-rv-8803-high-accuracy-real-time-clock: 'Primary
+    Guide: Adafruit RV-8803 High Accuracy Real Time Clock'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/6538
+  candidates:
+  - https://github.com/adafruit/RTClib
+- page: https://github.com/orgs/adafruit/repositories?q=rv-8803
+  candidates:
+  - https://github.com/adafruit/Adafruit-RV-8803-High-Accuracy-Real-Time-Clock-PCB
+  - https://github.com/adafruit/Adafruit_RV8803
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=rv-8803
+listing_url: https://www.adafruit.com/new
+listing_position: 17
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-RV-8803-High-Accuracy-Real-Time-Clock-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit RV-8803 RTC Breakout Board
+    board: Adafruit RV-8803 RTC Breakout Board
+    board_name: Adafruit RV-8803 High Accuracy Real Time Clock Breakout Board - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-RV-8803-High-Accuracy-Real-Time-Clock-PCB/blob/main/Adafruit%20RV-8803%20RTC%20Breakout%20Board.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: adafruit/adafruit-rv-8803-high-accuracy-real-time-clock-pcb
+    git_ref: main
+    path: Adafruit RV-8803 RTC Breakout Board.brd
+    evidence:
+    - '8803'
+    - accuracy
+    - clock
+    - high
+    - real
+    - rv
+    - time

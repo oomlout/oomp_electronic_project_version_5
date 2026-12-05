@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: SEN-30183
+title: SparkFun Digital Compass - HMC6343 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-digital-compass-hmc6343-qwiic.html
+board_type: breakout
+description: 'Product Overview The SparkFun Qwiic HMC6343 Digital Compass represents
+  the gold standard in compact, easy-to-integrate navigation. No, seriously. This
+  is, quite simply, one of the best digital compasses on the market! While standard
+  magnetometers can be erratic and difficult to calibrate, the HMC6343 is a fully
+  integrated, high-performance electronic compass module that delivers reliable heading
+  data out of the box. By upgrading this top-of-the-line sensor with our solder-free
+  Qwiic system, we’ve made professional-grade navigation accessible for any project.
+  Why Tilt Compensation Matters The defining feature of the HMC6343 is its ability
+  to provide accurate heading data even when the board is not perfectly level. Most
+  low-cost compass modules require the sensor to be held strictly flat; if the device
+  tilts, the heading readings skew wildly. The HMC6343 solves this by combining 3-axis
+  magneto-resistive sensors with 3-axis MEMS accelerometers. The onboard microprocessor
+  fuses this data to calculate a "tilt-compensated" heading, ensuring your project
+  knows exactly which way it is facing, whether it is climbing a hill, banking a turn,
+  or being held in a hand. Onboard Processing & Calibration Beyond just reading raw
+  data, this module handles the heavy lifting so your main microcontroller doesn''t
+  have to. The HMC6343 features a built-in microprocessor running complex firmware
+  algorithms that perform: Heading Computation: It outputs a final heading direction
+  accurate to within a cou'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/f/2/b/2/2/SparkFun_Qwiic_HMC6343.pdf: Schematic
+  https://cdn.sparkfun.com/datasheets/Sensors/Magneto/HMC6343.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/5/f/4/7/3/SparkFun_Qwiic_HMC6343.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_HMC6343_Arduino_Library: Arduino Library
+  https://github.com/sparkfun/SparkFun_Qwiic_Digital_Compass-HMC6343: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-digital-compass-hmc6343-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Digital_Compass-HMC6343
+- page: https://github.com/orgs/sparkfun/repositories?q=hmc6343
+  candidates:
+  - https://github.com/sparkfun/HMC6343_Breakout
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=hmc6343
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 6
+previous_project:
+  github_user: sparkfun
+  github_repository: HMC6343_Breakout
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Hardware/SparkFun_HMC6343_Breakout
+    board: SparkFun_HMC6343_Breakout
+    board_name: SparkFun Digital Compass - HMC6343 (Qwiic)
+    board_url: https://github.com/sparkfun/HMC6343_Breakout/blob/master/Hardware/SparkFun_HMC6343_Breakout.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: sparkfun/hmc6343_breakout
+    git_ref: master
+    path: Hardware/SparkFun_HMC6343_Breakout.brd
+    evidence:
+    - hmc6343
+  - repository: sparkfun/hmc6343_breakout
+    git_ref: master
+    path: Production/HMC6343-Breakout-Panel-v10.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

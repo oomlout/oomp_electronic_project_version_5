@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: WRL-22131
+title: SparkFun Digi XBee® Arduino Shield - USB-C (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-digi-xbeer-arduino-shield-usb-c-qwiic.html
+board_type: breakout
+description: Product Overview The Sparkfun Digi XBee® Arduino Shield is your gateway
+  to a world of wireless innovation on your favorite Arduino device. This shield integrates
+  Digi's cutting-edge XBee 3 Low-Power LTE-M/NB-IoT and Digi XBee RR Pro modules (including
+  LTE cellular, Zigbee, LoRaWAN, 900/868MHz, DigiMesh, and any other through-hole
+  Digi XBee modules) with your trusty Arduino, empowering you to build wireless projects
+  that reach further and do more than ever. Whether you're a seasoned developer or
+  a curious beginner, the SparkFun Digi XBee® Arduino Shield - USB-C (Qwiic) empowers
+  you to bring your wildest IoT ideas to life. It breaks out the functionality of
+  your XBee module and adds the ability to connect to all the different wireless protocols
+  supported by Digi XBee modules, LTE cellular, mesh networking, low-power long-range,
+  and more. This shield includes a USB-C connector, a Qwiic connector for all those
+  lovely I 2 C sensors, as well as a Reset button and a user-defined D0 button, the
+  ability to power your board from the R3/R4 board, and UART selection. Digi Remote
+  Manager® allows users to configure and control devices from a central platform easily.
+  Built-in Digi TrustFence® security, identity, and data privacy features use multiple
+  control layers to protect against new and evolving cyber threats. Standard XBee
+  API frames and AT commands, MicroPython, and XBee Studio simplify setup, configuration,
+  testing, and adding or changing functionality. This shield is populated with
+guides:
+- https://docs.sparkfun.com/SparkFun_Digi_XBee_Arduino_Shield-USB-C
+links:
+  https://docs.sparkfun.com/SparkFun_Digi_XBee_Arduino_Shield-USB-C: Hookup Guide
+  https://cdn.sparkfun.com/assets/9/6/5/f/8/22131_SparkFun_Digi_XBee_Arduino_Shield_Qwiic_Schematic.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_Digi_XBee_Arduino_Shield-USB-C: GitHub Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-digi-xbeer-arduino-shield-usb-c-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Digi_XBee_Arduino_Shield-USB-C
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Digi_XBee_Arduino_Shield-USB-C
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Digi_XBee_Arduino_Shield_Qwiic
+    board: SparkFun_Digi_XBee_Arduino_Shield_Qwiic
+    board_name: SparkFun Digi XBee® Arduino Shield - USB-C (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Digi_XBee_Arduino_Shield-USB-C/blob/main/Hardware/SparkFun_Digi_XBee_Arduino_Shield_Qwiic.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-digi-xbeer-arduino-shield-usb-c-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 24
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_digi_xbee_arduino_shield-usb-c
+    git_ref: main
+    path: Hardware/SparkFun_Digi_XBee_Arduino_Shield_Qwiic.brd
+    evidence:
+    - Qwiic / QT connector
+    - arduino
+    - c
+    - digi
+    - fun
+    - spark
+    - xbee
+  - repository: sparkfun/sparkfun_digi_xbee_arduino_shield-usb-c
+    git_ref: main
+    path: Production/SparkFun_XBee_Arduino_Shield_Qwiic-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

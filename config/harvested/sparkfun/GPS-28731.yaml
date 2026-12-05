@@ -1,0 +1,71 @@
+provider: sparkfun
+product_id: GPS-28731
+title: SparkFun Timing GNSS Breakout - mosaic-T
+product_url: https://www.sparkfun.com/sparkfun-timing-gnss-breakout-mosaic-t.html
+board_type: breakout
+description: 'Product Overview Unlock nanosecond-level timing precision with the SparkFun
+  Timing GNSS Breakout, built around the Septentrio mosaic-T module. This board is
+  engineered for demanding applications requiring high-accuracy time stamping, frequency
+  synchronization, and GPS-disciplined oscillators (GPSDO). At its heart, the mosaic-T
+  is a multi-band, multi-constellation GNSS receiver that delivers impressive performance
+  while maintaining ultra-low power consumption. The mosaic-T features Septentrio’s
+  renowned AIM+ technology for advanced interference mitigation and anti-spoofing,
+  ensuring the highest level of data integrity and reliability. Uncompromising Performance
+  and Reliability Extreme Timing Accuracy: Achieve timing precision down to 5 ns out
+  of the box, with the potential for sub-nanosecond ( < 1 ns ) accuracy using the
+  optional Fugro AtomiChron® L-band service. Event accuracy is better than 20 ns .
+  Disciplined Oscillator Ready: This breakout is designed for creating your own GPSDO.
+  Easily access the RxClkBias data and utilize the external 10MHz reference clock
+  input ( EXT REF ) to discipline a local oscillator for unparalleled stability. The
+  input accepts a 50 Ω , 10 MHz signal from − 14 dBm to + 14 dBm . Robust Signal Integrity:
+  Septentrio’s advanced AIM+ technology actively mitigates interference and thwarts
+  spoofing attempts, guaranteeing the integrity of your timing data in challenging
+  RF environments. Powerful Features, Simplified Operation Intuitive Web Interface:
+  The '
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T/assets/component_documentation/mosaic_hardware_manual_v1.11.0.pdf: mosaic-T
+    Datasheet
+  https://github.com/sparkfun/SparkFun_GNSS_mosaic-T: GitHub Hardware Repository
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-T/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-timing-gnss-breakout-mosaic-t.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_mosaic-T
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_mosaic-T
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_mosaic-T
+    board: SparkFun_GNSS_mosaic-T
+    board_name: SparkFun Timing GNSS Breakout - mosaic-T
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_mosaic-T/blob/main/Hardware/SparkFun_GNSS_mosaic-T.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-timing-gnss-breakout-mosaic-t.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=8&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_mosaic-t
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_mosaic-T.kicad_pcb
+    evidence:
+    - fun
+    - gnss
+    - mosaic
+    - spark
+    - t

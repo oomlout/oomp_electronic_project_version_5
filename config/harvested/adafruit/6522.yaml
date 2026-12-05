@@ -1,0 +1,64 @@
+provider: adafruit
+product_id: '6522'
+title: Adafruit TMF8801 Time of Flight Distance Sensor - 20mm to 2.5m - STEMMA QT
+  / Qwiic
+product_url: https://www.adafruit.com/product/6522
+board_type: sensor
+description: Description The Adafruit TMF8801 Time of Flight Sensor is a great Time
+  of Flight distance sensor from ams Osram in the TMF series of chips. The TMF8801
+  in particular can do 20mm to 2.5 meters at 33 Hz update rate. The sensor contains
+  a very tiny invisible laser source and a matching sensor. The TMF8801 can detect
+  the "time of flight", or how long the light has taken to bounce back to the sensor.
+  Since it uses a very narrow light source, it is good for determining distance of
+  only the surface directly in front of it. Unlike sonars that bounce ultrasonic waves,
+  the 'cone' of sensing is very narrow. Unlike IR distance sensors that try to measure
+  the amount of light bounced, the TMF is much more precise and doesn't have linearity
+  problems or 'double imaging' where you can't tell if an object is very far or very
+  close. One nice thing about this sensor is that while it does require a firmware
+  'patch' on boot and the SRAM usage is also much lighter, so it fits easily in small
+  memory boards like the ATmega328. You can use it on many 8-bit microcontroller devices.
+  The sensor is small and easy to use in any robotics or interactive project. Since
+  it needs 3.3V power and logic we put the little fellow on a breakout board with
+  a regulator and level shifting. You can use it with any 3-5V power or logic microcontroller
+  with no worries. Works great with the 3.3V logic level of a Feather, or the 5V level
+  of a ATmega , this breakout is ready to work with most common microcontrollers or
+  SBCs. a
+guides:
+- https://learn.adafruit.com/adafruit-tmf8801-time-of-flight-distance-sensor
+links:
+  https://github.com/adafruit?q=TMF8801&type=all&language=&sort=: check out our Arduino
+    and CircuitPython/Python code
+  https://cdn-shop.adafruit.com/product-files/6522/6522+TMF8801-EVM.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-tmf8801-time-of-flight-distance-sensor: 'Primary
+    Guide: Adafruit TMF8801 Time of Flight Distance Sensor'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-tmf8801-time-of-flight-distance-sensor/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-TMF8801-Time-of-Flight-Distance-Sensor-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-TMF8801-Time-of-Flight-Distance-Sensor-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit TMF8801 Time of Flight Sensor rev B
+    board: Adafruit TMF8801 Time of Flight Sensor rev B
+    board_name: Adafruit TMF8801 Time of Flight Distance Sensor - 20mm to 2.5m - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-TMF8801-Time-of-Flight-Distance-Sensor-PCB/blob/main/Adafruit%20TMF8801%20Time%20of%20Flight%20Sensor%20rev%20B.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-tmf8801-time-of-flight-distance-sensor/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 26
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-tmf8801-time-of-flight-distance-sensor-pcb
+    git_ref: main
+    path: Adafruit TMF8801 Time of Flight Sensor rev B.brd
+    evidence:
+    - tmf8801

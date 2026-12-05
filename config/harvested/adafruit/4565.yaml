@@ -1,0 +1,89 @@
+provider: adafruit
+product_id: '4565'
+title: Adafruit LSM6DSOX + LIS3MDL FeatherWing - Precision 9-DoF IMU - STEMMA QT /
+  Qwiic
+product_url: https://www.adafruit.com/product/4565
+board_type: breakout
+description: 'Description Upgrade any Feather board with precision motion sensing
+  with the ST 9-DoF IMU, an all-in-one sensing ''Wing. It sports two fantastic sensors
+  from ST to provide 9 degrees of full-motion data. The board includes an LSM6DSOX
+  , a 6-DoF IMU accelerometer + gyro. The 3-axis accelerometer can tell you which
+  direction is down towards the Earth (by measuring gravity) or how fast the board
+  is accelerating in 3D space. The 3-axis gyroscope can measure spin and twist. This
+  new sensor from ST has very low gyro zero rate and noise , compared to the MPU6050
+  or even LSM6DS33 so it''s excellent for orientation fusion usage : you''ll get less
+  drift and faster responses. The LSM6DSOX has flexible data rates and ranges. For
+  the accelerometer: ±2/±4/±8/±16 g at 1.6 Hz to 6.7KHz update rate. For the gyroscope:
+  ±125/±250/±500/±1000/±2000 dps at 12.5 Hz to 6.7 KHz. There are also some nice extras,
+  such as built-in tap detection, activity detection, pedometer/step counter, and
+  a programmable finite state machine / machine learning core that can perform some
+  basic gesture recognition. It also includes a LIS3MDL 3-axis magnetometer that can
+  sense where the strongest magnetic force is coming from, generally used to detect
+  magnetic north. The three triple-axis sensors add up to 9 degrees of freedom, by
+  combining this data you can orient the board. Check out our guide on how to do that!
+  Both sensors are connected over the shared I2C bus, so you can use it with any and
+  all Feathers! We also break '
+guides: []
+links:
+  https://github.com/adafruit/Adafruit_LSM6DS: This library covers the accel/gyro
+  https://github.com/adafruit/Adafruit_LIS3MDL: this library is for the magnetometer
+  https://github.com/stm32duino/LSM6DSOX: ST has their own fully-featured library
+    that includes extras such as FIFO management and tap detection
+  https://github.com/stm32duino/LIS3MDL: LIS3MDL magnetometer
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/4565
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=lsm6dsox
+  candidates:
+  - https://github.com/adafruit/Adafruit-LSM6DSOX-PCB
+  - https://github.com/adafruit/Adafruit-LSM6DSOX-LIS3MDL-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=lsm6dsox
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 218
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-LSM6DSOX-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit_LSM6DSOX
+    board: Adafruit_LSM6DSOX
+    board_name: Adafruit LSM6DSOX + LIS3MDL FeatherWing - Precision 9-DoF IMU - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-LSM6DSOX-PCB/blob/master/Adafruit_LSM6DSOX.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: adafruit/adafruit-lsm6dsox-lis3mdl-pcb
+    git_ref: master
+    path: Adafruit LIS3MDL + LSM6DSOX FeatherWing.brd
+    evidence:
+    - lis3mdl
+    - lsm6dsox
+  - repository: adafruit/adafruit-lsm6dsox-lis3mdl-pcb
+    git_ref: master
+    path: Adafruit LIS3MDL + LSM6DSOX.brd
+    evidence: []
+    reason: Board family is missing from the source
+  - repository: adafruit/adafruit-lsm6dsox-pcb
+    git_ref: master
+    path: Adafruit LSM6DSOW Rev B.brd
+    evidence: []
+    reason: Board family is missing from the source
+  - repository: adafruit/adafruit-lsm6dsox-pcb
+    git_ref: master
+    path: Adafruit_LSM6DSOX.brd
+    evidence: []
+    reason: Board family is missing from the source
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

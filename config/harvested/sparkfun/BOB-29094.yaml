@@ -1,0 +1,56 @@
+provider: sparkfun
+product_id: BOB-29094
+title: SparkFun Roller Encoder Breakout
+product_url: https://www.sparkfun.com/sparkfun-roller-encoder-breakout.html
+board_type: breakout
+description: 'Product Overview This is a breakout board for the enigmatic EVQWGD001
+  by Panasonic. The EVQWGD001 is a roller wheel encoder with a press-to-select switch.
+  It is similar to what you might find on a steering wheel or other circa 2000s automotive
+  input. While the EVQWGD001 is not manufactured anymore, it''s an often sought after
+  user input because of its feel and unique input mode. Note: This is a simple breakout
+  and does not include the roller encoder itself. Does not include: EVQWGD001 Roller
+  Encoder'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/3/3/f/7/e/SparkFun_Roller_Encoder_Breakout_Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/f/8/f/0/5/SparkFun_Roller_Encoder_Breakout_KiCad_Files.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-roller-encoder-breakout.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Roller_Encoder_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Roller_Encoder_Breakout
+    board: SparkFun_Roller_Encoder_Breakout
+    board_name: SparkFun Roller Encoder Breakout
+    board_url: https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout/blob/main/Hardware/SparkFun_Roller_Encoder_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-roller-encoder-breakout.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=2&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 2
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_roller_encoder_breakout
+    git_ref: main
+    path: Hardware/SparkFun_Roller_Encoder_Breakout.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - encoder
+    - fun
+    - roller
+    - spark

@@ -1,0 +1,62 @@
+provider: sparkfun
+product_id: PRT-29920
+title: SparkFun Ethernet Adapter for Teensy
+product_url: https://www.sparkfun.com/sparkfun-ethernet-adapter-for-teensy.html
+board_type: development
+description: 'Product Overview The SparkFun Ethernet Adapter for Teensy lets users
+  connect their Teensy 4.1 to the Internet via Ethernet. Based on the popular Ethernet
+  Kit for Teensy 4.1 , this board combines the kit''s functionality into a single
+  board, requiring minimal assembly. A Streamlined Assembly Unlike the multi-part
+  Ethernet Kit for Teensy 4.1, this adapter board comes with the RJ45 Ethernet connector,
+  the B10601S Ethernet transformer (the "MagJack" equivalent), and a 2x3 2mm header,
+  all pre-soldered, so you don''t have to do the most complex soldering steps. Please
+  be aware that this board only includes the Adapter and will still require additional
+  parts for a full connection. To get your project operational, you will need to supply
+  your own Teensy 4.1 board, a 6-pin (2x3) ribbon cable , and a 2x3 (2mm pitch) male
+  header (the latter will need to be soldered to your Teensy 4.1 ). Once assembled,
+  the adapter provides the perfect hardware link to get your Teensy 4.1 onto your
+  network. Note: Some basic soldering is required to utilize this adapter. Does Not
+  Include: Teensy 4.1 Board Teensy 4.1 Teensy 4.1 (Headers) Teensy 4.1, Lockable Ribbon
+  Cable (2mm, 2x3-Pin) Straight Header - Male (SMD, 2mm, 2x3-Pin) See all Teensy boards
+  and browse helpful resources. LEARN MORE'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/7/b/6/0/b/Teensy_Ethernet.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_Teensy_Ethernet_Adapter: GitHub Repository
+  https://cdn.sparkfun.com/assets/4/1/7/a/b/Teensy_Ethernet.zip: KiCad Files
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-ethernet-adapter-for-teensy.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Teensy_Ethernet_Adapter
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Teensy_Ethernet_Adapter
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Teensy_Ethernet
+    board: Teensy_Ethernet
+    board_name: SparkFun Ethernet Adapter for Teensy
+    board_url: https://github.com/sparkfun/SparkFun_Teensy_Ethernet_Adapter/blob/main/Hardware/Teensy_Ethernet.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-ethernet-adapter-for-teensy.html
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date&product_list_limit=48
+listing_position: 26
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_teensy_ethernet_adapter
+    git_ref: main
+    path: Hardware/Teensy_Ethernet.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - adapter
+    - ethernet
+    - teensy

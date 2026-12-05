@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '4382'
+title: Adafruit Feather STM32F405 Express
+product_url: https://www.adafruit.com/product/4382
+board_type: development
+description: 'Description ST takes flight in this Feather board. The new STM32F405
+  Feather ( video ) that we designed runs CircuitPython at a blistering 168MHz – our
+  fastest CircuitPython board ever! We put a STEMMA QT / Qwiic port on the end, so
+  you can really easily plug and play I2C sensors. This Feather has lots of goodies:
+  STM32F405 Cortex M4 with FPU and 1MB Flash, 168MHz speed 192KB RAM total - 128 KB
+  RAM for general usage + 64 KB program-only/cache RAM 3.3V logic, but almost all
+  pins are 5V compliant! USB C power and data - our first USB C Feather! LiPo connector
+  and charger SD socket on the bottom, connected to SDIO port 2 MB SPI Flash chip
+  Built in NeoPixel indicator I2C, UART, GPIO, ADCs, DACs Qwiic/STEMMA-QT connector
+  for fast I2C connectivity We use the built-in USB DFU bootloader to load firmware.
+  It does not come with a UF2 bootloader. With CircuitPython basics running on this
+  board, it''s fast to get all our drivers working, then use the built in plotter
+  in Mu to instantly get sensor data displaying within 3 minutes of unboxing. You
+  can use MicroPython, CircuitPython or Arduino IDE with this board, with some caveats.
+  This board and chipset is new so expect rapid developments and updates! CircuitPython
+  support is in a good spot. We have digital IO, analog in/out, I2C, SPI, PWM, SDIO,
+  displays, RGB matricies working so far and more on the way. Arduino is supported
+  through STM32duino . There''s no auto-reset bootloader support yet so you have to
+  pull the BOOT0 pin high and manua'
+guides:
+- https://learn.adafruit.com/adafruit-stm32f405-feather-express
+links:
+  https://github.com/stm32duino: Arduino is supported through STM32duino
+  https://github.com/stm32duino/Arduino_Core_STM32/issues/706: no auto-reset bootloader
+    support yet
+  https://cdn-shop.adafruit.com/product-files/4382/4382-schematic.pdf: Schematic
+  https://learn.adafruit.com/adafruit-stm32f405-feather-express: 'Primary Guide: Adafruit
+    STM32F405 Feather Express'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-stm32f405-feather-express/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-STM32F405-Express-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-STM32F405-Express-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Feather STM32F405 Express
+    board: Adafruit Feather STM32F405 Express
+    board_name: Adafruit Feather STM32F405 Express
+    board_url: https://github.com/adafruit/Adafruit-Feather-STM32F405-Express-PCB/blob/master/Adafruit%20Feather%20STM32F405%20Express.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-stm32f405-feather-express/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 120
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-stm32f405-express-pcb
+    git_ref: master
+    path: Adafruit Feather STM32F405 Express.brd
+    evidence:
+    - stm32f405

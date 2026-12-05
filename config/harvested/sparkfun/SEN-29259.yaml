@@ -1,0 +1,64 @@
+provider: sparkfun
+product_id: SEN-29259
+title: SparkFun Power Meter - ACS37800 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-power-meter-acs37800-qwiic.html
+board_type: breakout
+description: 'Product Overview The SparkFun Power Meter is a comprehensive power sensing
+  solution built around the Allegro ACS37800 power monitor IC. Designed to slide seamlessly
+  into your next Qwiic project, this board allows you to monitor voltage (up to 60VDC)
+  and current (up to 30A) simultaneously without cutting traces or managing complex
+  wiring. It is the perfect tool for tracking power consumption in high-demand systems
+  like 3D printers, UAVs, and solar panels. Isolated & Efficient Power Monitoring
+  Unlike traditional sensors that rely on hot, inefficient shunt resistors, the ACS37800
+  uses Hall-effect technology to measure current. Cool Operation: Because there is
+  no shunt resistor, there is no heat generation or voltage drop, meaning the sensor
+  itself doesn''t waste the power it is trying to measure. Galvanic Isolation: The
+  internal construction provides reinforced isolation between the current-carrying
+  conductor and the sensing electronics, keeping your logic-level microcontroller
+  safe from the high-current path. Smart Monitoring This chip does more than just
+  read raw numbers. It offers key power parameters accessed directly through its I
+  2 C interface: Complete Data: Reads Voltage, Current, and Power simultaneously.
+  Onboard Intelligence: Features dedicated pins for zero-crossing detection and fast
+  overcurrent fault reporting. Configurable: You can adjust settings like over/under-voltage
+  thresholds directly via the Qwiic interface and save them to the chip’s onboard
+  EEPROM. Is This '
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Power_Meter_ACS37800
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Power_Meter_ACS37800: Hookup Guide
+  https://cdn.sparkfun.com/assets/1/9/f/6/9/Qwiic_Power_Meter-ACS37800_Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/f/8/5/4/ACS37800-Datasheet.pdf: Datasheet (ACS37800)
+  https://github.com/sparkfun/SparkFun_ACS37800_Power_Monitor_Arduino_Library: SparkFun
+    Arduino Library
+  https://github.com/sparkfunX/Qwiic_Power_Meter-ACS37800: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-power-meter-acs37800-qwiic.html
+  candidates:
+  - https://github.com/sparkfunX/Qwiic_Power_Meter-ACS37800
+project:
+  github_user: sparkfunX
+  github_repository: Qwiic_Power_Meter-ACS37800
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Hardware/Qwiic_Power_Meter-ACS37800
+    board: Qwiic_Power_Meter-ACS37800
+    board_name: SparkFun Power Meter - ACS37800 (Qwiic)
+    board_url: https://github.com/sparkfunX/Qwiic_Power_Meter-ACS37800/blob/master/Hardware/Qwiic_Power_Meter-ACS37800.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-power-meter-acs37800-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 4
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfunx/qwiic_power_meter-acs37800
+    git_ref: master
+    path: Hardware/Qwiic_Power_Meter-ACS37800.brd
+    evidence:
+    - Vendor CAD filename matches
+    - acs37800
+    - Qwiic / QT connector

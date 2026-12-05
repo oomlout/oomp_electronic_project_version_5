@@ -1,0 +1,73 @@
+provider: sparkfun
+product_id: DEV-19957
+title: SparkFun AzureWave Thing Plus - AW-CU488
+product_url: https://www.sparkfun.com/sparkfun-azurewave-thing-plus-aw-cu488.html
+board_type: development
+description: 'Product Overview The SparkFun AzureWave Thing Plus is a Feather form-factor
+  development board equipped with the AW-CU488. The module features the Realtek RTL8721DM
+  integrated single-chip low-power dual-band (2.4GHz and 5GHz) wireless LAN communication
+  controller. It also consists of a dual processor core: Real-M300 CPU (ARMv8-M, Cortex-M33)
+  and Real-M200 CPU (ARMv8-M, Cortex-M23). Connect the SparkFun AzureWave Thing Plus
+  to the cloud to grab current weather conditions in your area, post sensor data to
+  a server, control the lights in your next home automation project, or even calculate
+  the Fast Fourier Transform (FFT) of an input audio signal! Why the name? We lovingly
+  call it the “Thing” because it''s perfect for your Internet of Things project. The
+  Thing does everything from turning on an LED to posting data with your chosen platform
+  and can be programmed just like any microcontroller. You can even program the Thing
+  through the Arduino IDE by installing the Realtek Arduino core . The board includes
+  a USB-C connector for programming and power. Two buttons for reset and boot are
+  also populated on the board. For those that need to go remote with their application,
+  the board includes a 2-pin JST connector and the MCP73831 single cell, LiPo charge
+  IC (set to a default rate of 500mA). Voltage is regulated down for the AW-CU488
+  with the XC6222 3.3V/700mA voltage regulator. Three status LEDs are available for
+  power, charging, and status. Due to the size of the module, the board is s'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/4/2/3/5/d/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488_Schematic-V10.pdf: Schematic
+  https://github.com/ambiot/ambd_arduino: Board Support Files
+  https://github.com/sparkfun/Fritzing_Parts/blob/main/products/19957_SparkFun_AzureWave_Thing_Plus_AW-CU488.fzpz: Fritzing
+    Part
+  https://cdn.sparkfun.com/assets/5/f/8/4/3/SparkFun_AzureWave_Thing_Plus-AW-CU488_v10b1.pdf: Graphical
+    Datasheet
+  https://github.com/sparkfun/AW-CU488: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-azurewave-thing-plus-aw-cu488.html
+  candidates:
+  - https://github.com/sparkfun/AW-CU488
+- page: https://github.com/orgs/sparkfun/repositories?q=aw-cu488
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488
+lookup_errors:
+- 'Could not capture https://github.com/sparkfun/AW-CU488: Expected https://github.com/sparkfun/AW-CU488,
+  found https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488'
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=aw-cu488
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=4&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 46
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_AW-CU488
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488
+    board: SparkFun_AzureWave_Module_Thing_Plus_AW-CU488
+    board_name: SparkFun AzureWave Thing Plus - AW-CU488
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_AW-CU488/blob/main/Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_aw-cu488
+    git_ref: main
+    path: Hardware/Production/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488-Panel_b.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_thing_plus_aw-cu488
+    git_ref: main
+    path: Hardware/SparkFun_AzureWave_Module_Thing_Plus_AW-CU488.brd
+    evidence:
+    - cu488

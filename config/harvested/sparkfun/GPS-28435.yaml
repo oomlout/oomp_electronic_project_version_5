@@ -1,0 +1,66 @@
+provider: sparkfun
+product_id: GPS-28435
+title: SparkFun Dualband L1/L5 GNSS Breakout - DAN-F10N
+product_url: https://www.sparkfun.com/sparkfun-dualband-l1-l5-gnss-breakout-dan-f10n.html
+board_type: breakout
+description: Product Overview The SparkFun DAN-F10N Dualband GNSS Breakout is built
+  around the powerful u-blox F10 engine, offering simultaneous reception of L1 and
+  L5 frequency bands. This board leverages u-blox's advanced multipath mitigation
+  technology to isolate the strongest signals, delivering reliable, meter-level position
+  accuracy even in dense urban canyons. To ensure signal integrity, the module incorporates
+  a robust SAW-LNA-SAW RF front-end with an additional notch filter (LTE B13), providing
+  excellent rejection of interference from nearby cellular modems. This breakout features
+  a compact, integrated 20mm x 20mm x 8mm Right-Hand Circular Polarized (RHCP) dual-band
+  patch antenna, offering a great balance of size and performance. Its wide beamwidth
+  allows for flexible device orientation. For even greater utility, an onboard switch
+  will enable you to easily connect an external dual-band antenna. The DAN-F10N is
+  fully supported by the u-blox u-center-2 software for configuration, data logging,
+  and real-time performance analysis. It is also compatible with AssistNow (Online,
+  Offline, and Autonomous) A-GNSS services for significantly faster satellite acquisition.
+  You can interface with the module using the standard NMEA 4.11 and UBX binary protocols.
+guides: []
+links:
+  https://content.u-blox.com/sites/default/files/documents/DAN-F10N_DataSheet_UBXDOC-963802114-13074.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/d/3/1/4/2/SparkFun_GNSS_DAN-F10N_Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/7/f/9/5/0/SparkFun_GNSS_DAN-F10N_KiCad_Files.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_GNSS_DAN-F10N: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-dualband-l1-l5-gnss-breakout-dan-f10n.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_DAN-F10N
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_DAN-F10N
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_DAN-F10N
+    board: SparkFun_GNSS_DAN-F10N
+    board_name: SparkFun Dualband L1/L5 GNSS Breakout - DAN-F10N
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_DAN-F10N/blob/main/Hardware/SparkFun_GNSS_DAN-F10N.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-dualband-l1-l5-gnss-breakout-dan-f10n.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=7&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_dan-f10n
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_DAN-F10N.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - dan
+    - f10n
+    - fun
+    - gnss
+    - spark

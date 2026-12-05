@@ -1,0 +1,61 @@
+provider: adafruit
+product_id: '5724'
+title: Adafruit RP2040 CAN Bus Feather with MCP2515 CAN Controller - STEMMA QT
+product_url: https://www.adafruit.com/product/5724
+board_type: breakout
+description: Description If you'd like quickly get started with CAN bus interfacing,
+  with no soldering required, our Adafruit RP2040 CAN Bus Feather comes ready-to-rock
+  with a microcontroller, CAN chipset, and terminal blocks for instant gratification.
+  The controller used is the MCP25625 (aka an MCP2515 with built-in transceiver),
+  an extremely popular and well-supported chipset that has drivers in Arduino and
+  CircuitPython and only requires an SPI port and two pins for chip-select and IRQ.
+  Use it to send and receive messages in either standard or extended format at up
+  to 1 Mbps. Feather is the development board specification from Adafruit, and like
+  its namesake, it is thin, light, and lets you fly! We designed Feather to be a new
+  standard for portable microcontroller cores. We have other boards in the Feather
+  family, check'em out here . CAN Bus is a small-scale networking standard , originally
+  designed for cars and, yes, busses, but is now used for many robotics or sensor
+  networks that need better range and addressing than I2C and don't have the pins
+  or computational ability to talk on Ethernet. CAN is 2 wire differential, which
+  means it's good for long distances and noisy environments. Messages are sent at
+  about 1Mbps rate - you set the frequency for the bus and then all 'joiners' must
+  match it, and have an address before the packet so that each node can listen in
+  to messages just for it. New nodes can be attached easily because they just need
+  to connect to the two data lines anywhere in
+guides:
+- https://learn.adafruit.com/adafruit-rp2040-can-bus-feather
+links:
+  https://github.com/adafruit/Adafruit_CircuitPython_MCP2515: CircuitPython
+  https://learn.adafruit.com/adafruit-rp2040-can-bus-feather: 'Primary Guide: Adafruit
+    RP2040 CAN Bus Feather'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-rp2040-can-bus-feather/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-RP2040-CAN-Bus-Feather-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-RP2040-CAN-Bus-Feather-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit RP2040 CAN Bus Feather
+    board: Adafruit RP2040 CAN Bus Feather
+    board_name: Adafruit RP2040 CAN Bus Feather with MCP2515 CAN Controller - STEMMA
+      QT
+    board_url: https://github.com/adafruit/Adafruit-RP2040-CAN-Bus-Feather-PCB/blob/main/Adafruit%20RP2040%20CAN%20Bus%20Feather.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-rp2040-can-bus-feather/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 102
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-rp2040-can-bus-feather-pcb
+    git_ref: main
+    path: Adafruit RP2040 CAN Bus Feather.brd
+    evidence:
+    - rp2040

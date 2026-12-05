@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '3988'
+title: Adafruit Prop-Maker FeatherWing
+product_url: https://www.adafruit.com/product/3988
+board_type: breakout
+description: 'Description The Adafruit Feather series gives you lots of options for
+  a small, portable, rechargeable microcontroller board. Perfect for fitting into
+  your next prop build! This FeatherWing will unlock the prop-maker inside all of
+  us, with tons of stuff packed in to make sabers & swords, props, toys, cosplay pieces,
+  and more. We looked at hundreds of prop builds, and thought about what would make
+  for a great low-cost (but well-designed) add-on for our Feather boards. Here''s
+  what we came up with: Snap-in NeoPixel port - With a 3-pin JST connector, you can
+  plug in one of our JST-wired NeoPixel strips directly , or use a 3-pin JST connector
+  to wire up your favorite shape of addressable NeoPixel LEDs . This port provides
+  high current drive from either the Feather Lipoly or USB port, whichever is higher.
+  A level shifter gives you a clean voltage signal to reduce glitchiness no matter
+  what chip you''re using 3W RGB LED drivers - 3 high current MOSFETs will let you
+  connect a 3W RGB LED for powerful eye-blasting glory . For most Feathers, the 3
+  pins are PWM capable so you can generate any color you like. Available as pin breakouts
+  plus strain-relief holes Triple-Axis Accelerometer with Tap Detection - The LIS3DH
+  is our favorite accelerometer, you can use this for detection motion, tilt or taps.
+  Here''s an example of a light saber that makes sounds when swung or hit. We have
+  code for this chip in both Arduino and CircuitPython. Class D Audio Amplifier -
+  Drive a 8Ω 1Watt speaker or 4Ω 3W '
+guides:
+- https://learn.adafruit.com/adafruit-prop-maker-featherwing
+links:
+  https://github.com/earlephilhower/ESP8266Audio: ESP8266Audio library which can do
+    analog audio on ESP32 (despite the name)
+  https://learn.adafruit.com/adafruit-prop-maker-featherwing: 'Primary Guide: Adafruit
+    Prop-Maker FeatherWing'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-prop-maker-featherwing/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Prop-Maker-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Prop-Maker-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Prop Maker FeatherWing
+    board: Adafruit Prop Maker FeatherWing
+    board_name: Adafruit Prop-Maker FeatherWing
+    board_url: https://github.com/adafruit/Adafruit-Prop-Maker-FeatherWing-PCB/blob/master/Adafruit%20Prop%20Maker%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-prop-maker-featherwing/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 177
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-prop-maker-featherwing-pcb
+    git_ref: master
+    path: Adafruit Prop Maker FeatherWing.brd
+    evidence:
+    - maker
+    - prop
+    - wing

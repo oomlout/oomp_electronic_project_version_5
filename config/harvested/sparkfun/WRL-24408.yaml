@@ -1,0 +1,67 @@
+provider: sparkfun
+product_id: WRL-24408
+title: SparkFun Thing Plus - ESP32-S3
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-esp32-s3.html
+board_type: development
+description: 'Product Overview Offering massive processing power in a compact, user-friendly
+  footprint, the SparkFun ESP32-S3 Thing Plus provides all the essentials you''ll
+  need for demanding connected projects. At its heart lies the ESP32 WROOM-S3 MINI
+  module from Espressif™, built around a Dual-Core Xtensa® 32-bit LX7 processor operating
+  at up to 240 MHz, alongside 4MB of Flash memory and 2MB of dynamic PSRAM. This board
+  unlocks a world of possibilities for your Internet of Things (IoT) projects by giving
+  you access to reliable wireless connectivity and advanced peripheral control: WiFi
+  & Bluetooth® 5 LE: Support for 2.4 GHz WiFi and Bluetooth Low Energy via a built-in
+  PCB antenna for device-to-device and network communication. Advanced Peripherals:
+  Hardware support for native LCD control, an SDIO host, and a TWAI® controller (compatible
+  with ISO 11898-1 CAN Specification 2.0). USB Host Support: The ESP32-S3 chip features
+  a dedicated USB Serial/JTAG controller and a Full-Speed USB OTG interface, allowing
+  it to act as a USB host device through the board''s single physical USB-C port.
+  The Thing Plus Advantage This board is built using the SparkFun Thing Plus form
+  factor , which is 100% compatible with the popular Adafruit Feather footprint. It
+  breaks out 21 of the ESP32-S3''s customizable GPIO pins to standard 0.1-inch spaced
+  headers. Because of the ESP32-S3''s flexible architecture, you can map core interfaces
+  like UART, I 2 C, and SPI to almost any pin, giving your designs the freedom they
+  n'
+guides:
+- https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32-S3/
+links:
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32-S3/: Hookup Guide
+  https://cdn.sparkfun.com/assets/5/e/6/5/0/SparkFun_Thing_Plus_ESP32-S3.pdf: Schematic
+  https://cdn.sparkfun.com/assets/f/7/b/0/0/esp32-s3-mini-1_mini-1u_datasheet_en.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/4/4/d/2/5/SparkFun_Thing_Plus_ESP32-S3.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-esp32-s3.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32-S3
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_ESP32-S3
+    board: SparkFun_Thing_Plus_ESP32-S3
+    board_name: SparkFun Thing Plus - ESP32-S3
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/blob/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-esp32-s3.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32-s3
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - esp32-s3

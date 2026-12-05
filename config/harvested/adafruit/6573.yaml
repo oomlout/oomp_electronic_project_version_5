@@ -1,0 +1,65 @@
+provider: adafruit
+product_id: '6573'
+title: Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6573
+board_type: sensor
+description: 'Description Behold, the ST LSM6DSOW: The latest in a long line of quality
+  Accelerometer+Gyroscope 6-DOF IMUs from ST. This IMU sensor has 6 degrees of freedom
+  - 3 degrees each of linear acceleration and angular velocity at varying rates within
+  a respectable range. For the accelerometer: ±2/±4/±8/±16 g at 1.6 Hz to 6.7KHz update
+  rate. For the gyroscope: ±125/±250/±500/±1000/±2000 dps at 12.5 Hz to 6.7 KHz. There''s
+  also some nice extras, such as built-in tap detection, activity detection, and pedometer/step
+  counter. For interfacing, you can use either SPI or I2C - there are two configurable
+  interrupt pins. The LSM6DSOW is similar to the LSM6DSOX, with the same accelerometer
+  and gyroscope but without the aux. SPI image stabilization port and also does not
+  have a machine learning core / gesture recognizer. If you aren''t using the ML or
+  image stabilization capabilities of the DSOX, the ''DSOW is the same sensor for
+  less! To make getting started fast and easy, we placed the sensors on compact breakout
+  boards with voltage regulation and level-shifted inputs. That way you can use them
+  with 3V or 5V power/logic devices without worry. We also wrote libraries to help
+  you get these sensors integrated with your Arduino/C++ or CircuitPython/Python boards
+  such as Raspberry Pi or other single board computers. Additionally, since it speaks
+  I2C you can easily connect it up with two wires (plus power and ground!).  We''ve
+  even included SparkFun qwiic compatible STEMMA QT connectors for the I2C bu'
+guides:
+- https://learn.adafruit.com/lsm6dsox-and-ism330dhc-6-dof-imu
+links:
+  https://learn.adafruit.com/lsm6dsox-and-ism330dhc-6-dof-imu: 'Primary Guide: LSM6DSOX,
+    LSM6DSOW, ISM330DHC, & LSM6DSO32 6 DoF IMUs'
+  https://learn.adafruit.com/lsm6dsox-and-ism330dhc-6-dof-imu/: Schematics, diagrams,
+    library and code examples, datasheets and more in the learning system guide!
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/lsm6dsox-and-ism330dhc-6-dof-imu/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-LSM6DSOX-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-LSM6DSOX-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit LSM6DSOW Rev B
+    board: Adafruit LSM6DSOW Rev B
+    board_name: Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT /
+      Qwiic
+    board_url: https://github.com/adafruit/Adafruit-LSM6DSOX-PCB/blob/master/Adafruit%20LSM6DSOW%20Rev%20B.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/lsm6dsox-and-ism330dhc-6-dof-imu/downloads
+listing_url: https://www.adafruit.com/new
+listing_position: 9
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-lsm6dsox-pcb
+    git_ref: master
+    path: Adafruit LSM6DSOW Rev B.brd
+    evidence:
+    - lsm6dsow
+  - repository: adafruit/adafruit-lsm6dsox-pcb
+    git_ref: master
+    path: Adafruit_LSM6DSOX.brd
+    evidence: []
+    reason: Insufficient board model or name evidence

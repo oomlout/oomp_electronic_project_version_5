@@ -1,0 +1,71 @@
+provider: adafruit
+product_id: '2772'
+title: Adafruit Feather M0 Basic Proto - ATSAMD21 Cortex M0
+product_url: https://www.adafruit.com/product/2772
+board_type: development
+description: Description Feather is the new development board from Adafruit, and like
+  its namesake it is thin, light, and lets you fly! We designed Feather to be a new
+  standard for portable microcontroller cores. This is the Feather M0 Basic Proto
+  , it has a bunch of prototyping space built right in. We have other boards in the
+  Feather family, check'em out here! At the Feather M0's heart is an ATSAMD21G18 ARM
+  Cortex M0 processor, clocked at 48 MHz and at 3.3V logic, the same one used in the
+  new Arduino Zero . This chip has a whopping 256K of FLASH (8x more than the Atmega328
+  or 32u4) and 32K of RAM (16x as much)! This chip comes with built in USB so it has
+  USB-to-Serial program & debug capability built in with no need for an FTDI-like
+  chip. To make it easy to use for portable projects, we added a connector for any
+  of our 3.7V Lithium polymer batteries and built in battery charging. You don't need
+  a battery, it will run just fine straight from the micro USB connector. But, if
+  you do have a battery, you can take it on the go, then plug in the USB to recharge.
+  The Feather will automatically switch over to USB power when its available. We also
+  tied the battery thru a divider to an analog pin, so you can measure and monitor
+  the battery voltage to detect when you need a recharge. Here's some handy specs!
+  Measures 2.0" x 0.9" x 0.28" (51mm x 23mm x 8mm) without headers soldered in Light
+  as a (large?) feather - 4.6 grams ATSAMD21G18 @ 48MHz with 3.3V logic/power 256KB
+  of FLASH + 32KB of RAM No EE
+guides: []
+links:
+  https://learn.adafruit.com/adafruit-feather-m0-basic-proto/: Check out our tutorial
+    for all sorts of details, including schematics, files, IDE instructions, and mor
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://learn.adafruit.com/adafruit-feather-m0-basic-proto/downloads: Datasheets,
+    schematic, PCB files, and Fritzing available in the product tutorial
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/2772
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Feather%20M0%20Basic%20Proto
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-M0-Basic-Proto-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Feather M0 Basic rev C
+    board: Adafruit Feather M0 Basic rev C
+    board_name: Adafruit Feather M0 Basic Proto - ATSAMD21 Cortex M0
+    board_url: https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Feather%20M0%20Basic%20Proto
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 25
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-m0-basic-proto-pcb
+    git_ref: master
+    path: Adafruit Feather M0 Basic rev C.brd
+    evidence:
+    - basic
+    - m0
+    - proto
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

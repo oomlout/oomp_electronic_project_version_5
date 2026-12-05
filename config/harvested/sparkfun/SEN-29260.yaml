@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: SEN-29260
+title: SparkFun CO2 Sensor - STC31 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html
+board_type: sensor
+description: 'Product Overview Need to measure high concentrations of carbon dioxide?
+  When standard CO 2 sensors won''t cut it, the SparkFun Qwiic STC31 Sensor is your
+  solution. This powerful sensor from Sensirion is designed to measure CO 2 concentrations
+  all the way up to a staggering 100% volume! The STC31 is built for applications
+  where reliability is key. It uses a revolutionary thermal conductivity measurement
+  principle, combined with Sensirion''s patented CMOSens® technology, to deliver superior
+  repeatability and long-term stability. This means the sensor element, signal processing,
+  and digital calibration are all integrated onto a single tiny chip. Expected CO
+  2 Accuracy Ranges Two CO 2 Measurement Ranges: 0 to 25 vol% and 0 to 100 vol% Measurement
+  Repeatability: 0.2 vol% Accuracy (0-25% range): 0.5 vol% + 3% of measured value
+  Accuracy (0-100% range): 1 vol% + 3% of measured value For best-in-class performance,
+  we''ve integrated a separate SHTC3 humidity and temperature sensor right on the
+  board. This allows the STC31 to provide fully compensated CO 2 measurements that
+  also account for atmospheric pressure — a crucial feature for reliable data, which
+  is handy if, like us, you’re up in the mountains! Plug-and-Play with Qwiic As part
+  of the SparkFun Qwiic Connect System, this board is incredibly easy to use. Simply
+  plug it into your development board with a Qwiic cable, and you''re ready to go—no
+  soldering required! For advanced users, the STC31’s I 2 C address can be configured
+  using th'
+guides:
+- https://docs.sparkfun.com/SparkFun_CO2_Sensor-STC31
+links:
+  https://docs.sparkfun.com/SparkFun_CO2_Sensor-STC31: Hookup Guide
+  https://cdn.sparkfun.com/assets/c/9/5/0/b/SparkFun_STC31.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_STC3x_Arduino_Library: Arduino Library
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/e/a/f/8/d/SparkFun_STC31.zip: KiCad Files
+  https://github.com/sparkfun/qwiic_stc3x_py: Python / MicroPython / CircuitPython
+    Package
+  https://github.com/sparkfun/SparkFun_CO2_Sensor-STC31: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_CO2_Sensor-STC31
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_CO2_Sensor-STC31
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_STC31
+    board: SparkFun_STC31
+    board_name: SparkFun CO2 Sensor - STC31 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_CO2_Sensor-STC31/blob/main/Hardware/SparkFun_STC31.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 11
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_co2_sensor-stc31
+    git_ref: main
+    path: Hardware/SparkFun_STC31.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - co2
+    - stc31

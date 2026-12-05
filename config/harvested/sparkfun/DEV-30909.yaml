@@ -1,0 +1,77 @@
+provider: sparkfun
+product_id: DEV-30909
+title: SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)
+product_url: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html
+board_type: development
+description: Product Overview The SparkFun ESP32-P4 & ESP32-C5 IoT RedBoard is a high-performance
+  development board designed for demanding edge computing and human-machine interfacing
+  (HMI) applications. By pairing the processing power of Espressif's ESP32-P4 with
+  the wireless networking of the ESP32-C5 WROOM module, this RedBoard provides a foundation
+  for custom touch displays, camera integration, and advanced IoT projects that require
+  reliable security features. Next-Generation Processing and Memory At the heart of
+  the board lies the ESP32-P4NRW32X (or P4X), an upgraded dual-core RISC-V processor
+  running at up to 400MHz for intensive tasks like image and voice processing. The
+  P4X also includes an integrated low-power RISC-V core that runs at up to 40MHz for
+  standby operations, and brings advanced memory subsystems directly to your workbench.
+  Best of all, it boasts 32MB of PSRAM, Direct Memory Access (DMA) controllers, and
+  AI instruction extensions to handle massive datasets without bogging down the system!
+  Dedicated Wireless Subsystem While the P4X handles the heavy computing, we've included
+  an ESP32-C5 WROOM module dedicated to take care of all your networking needs. The
+  ESP32-C5 provides dual-band 2.4 and 5 GHz WiFi, Bluetooth ™ 5 (LE), Zigbee, and
+  Thread networks. It features an IEEE standard 802.15.4 subsystem to support modern
+  smart home and IoT software stacks. The ESP32-C5's primary use on this board is
+  network connectivity, but the board also includes a 0.1"-spaced serial header
+guides:
+- https://docs.sparkfun.com/SparkFun_IoT_RedBoard-ESP32-P4/
+links:
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-ESP32-P4/: Hookup Guide
+  https://cdn.sparkfun.com/assets/5/7/2/4/e/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.pdf: Schematic
+  https://cdn.sparkfun.com/assets/f/a/9/3/b/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4
+- page: https://github.com/orgs/sparkfun/repositories?q=SparkFun_IoT_RedBoard-ESP32-P4
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_IoT_RedBoard-ESP32-P4
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/WiFi BLE/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE
+    board: SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE
+    board_name: SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)
+    board_url: https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4/blob/main/Hardware/WiFi%20BLE/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html
+verification:
+  method: Matched vendor CAD archive to the inspected GitHub directory
+  archive: https://cdn.sparkfun.com/assets/f/a/9/3/b/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.zip
+  directory: https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4/tree/main/Hardware/WiFi%20BLE
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 8
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_iot_redboard-esp32-p4
+    git_ref: main
+    path: Hardware/PoE/SparkFun_IoT_RedBoard-ESP32-P4_PoE.kicad_pcb
+    evidence:
+    - esp32-p4
+  - repository: sparkfun/sparkfun_iot_redboard-esp32-p4
+    git_ref: main
+    path: Hardware/WiFi BLE/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - esp32-p4

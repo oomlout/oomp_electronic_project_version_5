@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '5960'
+title: Adafruit CH552 QT Py - 8051 Dev Board with STEMMA QT
+product_url: https://www.adafruit.com/product/5960
+board_type: breakout
+description: Description What a cutie pie! Or is it... a QT Py? This diminutive dev
+  board comes with a throwback processor - an 8-bit 8051! This tiny core is a big
+  change from something like the the ESP32-S3 QT Py with two 240MHz 32-bit cores ,
+  but there's lots of folks interested in the CH552 and given the smol size, it is
+  a nice matchup for a smol board. The CH552  is an 'enhanced' E8051 core microcontroller
+  , compatible with MCS51 instruction set but with 8~15 times faster instruction execution
+  speed. You can run this core at 16MHz and 3.3V logic, and it's gotbuilt-in 16K program
+  FLASH memory and, 256-byte internal RAM plus 1K-byte internal xRAM (xRAM supports
+  DMA. It's also got some cute tricks up it's sleeve, like 4 built-in ADC channels,
+  capacitive touch support, 3 timers / PWM channels, hardware UART, SPI, and a full-speed
+  USB device controller. The last one means it can act like a native USB device such
+  as CDC serial or mouse/keyboard HID. If you're interested in playing with this chip,
+  we've wrapped it up in a QT Py format. The pinout and shape is Seeed Xiao compatible,
+  with castellated pads so you can solder it flat to a PCB. It comes with our favorite
+  connector - the STEMMA QT , a chainable I2C port that can be used with any of our
+  STEMMA QT sensors and accessories . We also added an RGB NeoPixel and both a reset
+  button and 'bootloader enter' button. Please note! This is a minimal 8-bit microcontroller,
+  and it definitely does not run CircuitPython or Micropython. It also doesn'
+guides:
+- https://learn.adafruit.com/adafruit-ch552-qt-py
+links:
+  https://github.com/DeqingSun/ch55xduino: There's an Arduino 'board support package'
+  https://learn.adafruit.com/adafruit-ch552-qt-py: 'Primary Guide: Adafruit CH552
+    QT Py'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-ch552-qt-py/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-CH552-QT-Py-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-CH552-QT-Py-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit CH552 QT Py
+    board: Adafruit CH552 QT Py
+    board_name: Adafruit CH552 QT Py - 8051 Dev Board with STEMMA QT
+    board_url: https://github.com/adafruit/Adafruit-CH552-QT-Py-PCB/blob/main/Adafruit%20CH552%20QT%20Py.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-ch552-qt-py/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 230
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-ch552-qt-py-pcb
+    git_ref: main
+    path: Adafruit CH552 QT Py.brd
+    evidence:
+    - ch552
+    - Qwiic / QT connector

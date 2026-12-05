@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: WRL-27708
+title: SparkFun IoT RedBoard - RP2350
+product_url: https://www.sparkfun.com/sparkfun-iot-redboard-rp2350.html
+board_type: development
+description: 'Product Overview Meet the SparkFun RP2350 IoT RedBoard, a powerful and
+  versatile wireless development platform that combines the groundbreaking Raspberry
+  Pi® RP2350 microcontroller with the Raspberry Pi® RM2 radio module. This board is
+  a true game-changer, offering a unique dual-core, dual-architecture configuration
+  that allows you to choose your processing cores, all while fitting the familiar
+  Arduino R4 form factor. The RP2350: Unprecedented Core Flexibility The star of the
+  show is the Raspberry Pi RP2350, which redefines processing flexibility. This microcontroller
+  provides a unique dual-core setup that allows you to select, in software, which
+  cores you want to run: A pair of Arm® Cortex-M33 cores A pair of Hazard3 RISC-V
+  cores Or one of each! All cores are capable of running at up to 150 MHz. This isn''t
+  a quad-core MCU; instead, you select at boot which two processors you want to run,
+  allowing you to develop and test on two different architectures with a single board.
+  This IoT RedBoard uses the RP2350B variant, which is packed with 48 GPIO, eight
+  analog inputs, two UARTs, two SPI controllers, two I 2 C controllers, and a USB
+  1.1 controller for host and device support. Seamless Wireless IoT with the RM2 Module
+  For true IoT capability, the board integrates the Raspberry Pi Radio Module (RM2).
+  Operating over an SPI interface, the RM2 provides robust wireless connectivity with:
+  WiFi 4 Bluetooth® 5.2 (supporting BLE, Basic Data Rate, and Enhanced Data Rate)
+  Fully-Loaded for Pr'
+guides:
+- https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/
+links:
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/assets/board_files/SparkFun_IoT_RedBoard-RP2350.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/assets/component_documentation/rp2350-datasheet.pdf: Datasheet
+    - RP2350
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/assets/board_files/SparkFun_IoT_RedBoard-RP2350.zip: KiCad
+    Files
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/resources/assets/component_documentation/: Datasheet
+  https://github.com/sparkfun/SparkFun_IoT_RedBoard-RP2350: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-iot-redboard-rp2350.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IoT_RedBoard-RP2350
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_IoT_RedBoard-RP2350
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_IoT_RedBoard-RP2350
+    board: SparkFun_IoT_RedBoard-RP2350
+    board_name: SparkFun IoT RedBoard - RP2350
+    board_url: https://github.com/sparkfun/SparkFun_IoT_RedBoard-RP2350/blob/main/Hardware/SparkFun_IoT_RedBoard-RP2350.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-iot-redboard-rp2350.html
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 19
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_iot_redboard-rp2350
+    git_ref: main
+    path: Hardware/SparkFun_IoT_RedBoard-RP2350.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - rp2350

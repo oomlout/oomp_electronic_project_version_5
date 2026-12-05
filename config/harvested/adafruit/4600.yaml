@@ -1,0 +1,58 @@
+provider: adafruit
+product_id: '4600'
+title: Adafruit QT Py - SAMD21 Dev Board with STEMMA QT
+product_url: https://www.adafruit.com/product/4600
+board_type: breakout
+description: 'Description What a cutie pie! Or is it... a QT Py? This diminutive dev
+  board comes with our favorite lil chip, the SAMD21 (as made famous in our GEMMA
+  M0 and Trinket M0 boards). This time it comes with our favorite connector - the
+  STEMMA QT , a chainable I2C port that can be used with any of our STEMMA QT sensors
+  and accessories . OLEDs ! Inertial Measurment Units ! Sensors a-plenty . All plug-and-play
+  thanks to the innovative chainable design: SparkFun Qwiic -compatible STEMMA QT
+  connectors for the I2C bus so you don''t even need to solder! Just plug in a compatible
+  cable and attach it to your MCU of choice, and you’re ready to load up some software
+  and measure some light. Use any SparkFun Qwiic boards! Seeed Grove I2C boards will
+  also work with this adapter cable. Pinout and shape is Seeed Xiao compatible, with
+  castellated pads so you can solder it flat to a PCB. In addition to the QT connector,
+  we also added an RGB NeoPixel (with controllable power pin to allow for ultra-low-power
+  usage), and a reset button (great for restarting your program, or entering the bootloader)
+  Runs Arduino like a dream, and can be used for basic CircuitPython projects. For
+  more advanced usage like datalogging or file storage, solder an SOIC SPI flash chip
+  onto the bottom pads, Same size, form-factor, and pin-out as Seeed Xiao USB Type
+  C connector - If you have only Micro B cables, this adapter will come in handy !
+  ATSAMD21E18 32-bit Cortex M0+ - 48 MHz 32 bit processor with 256KB Flash and 32
+  KB R'
+guides:
+- https://learn.adafruit.com/adafruit-qt-py
+links:
+  https://learn.adafruit.com/adafruit-qt-py: 'Primary Guide: Adafruit QT Py SAMD21'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-qt-py/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-QT-Py-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-qt-py/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 79
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-QT-Py-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit QT Py
+    board: Adafruit QT Py
+    board_name: Adafruit QT Py - SAMD21 Dev Board with STEMMA QT
+    board_url: https://github.com/adafruit/Adafruit-QT-Py-PCB/blob/master/Adafruit%20QT%20Py.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Insufficient board model or name evidence
+  candidates:
+  - repository: adafruit/adafruit-qt-py-pcb
+    git_ref: master
+    path: Adafruit QT Py.brd
+    evidence: []
+    reason: Insufficient board model or name evidence

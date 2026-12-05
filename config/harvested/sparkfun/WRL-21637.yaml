@@ -1,0 +1,78 @@
+provider: sparkfun
+product_id: WRL-21637
+title: SparkFun Thing Plus - NORA-W306
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-nora-w306.html
+board_type: development
+description: 'Product Overview The SparkFun Thing Plus - NORA-W306 is a Feather form-factor
+  development board equipped with the u-blox NORA-W306 module. The module contains
+  a Realtek RTL8720DF, which has an integrated single-chip low-power dual-band (2.4GHz
+  and 5GHz) Wireless LAN (WLAN) and Bluetooth® Low Energy (BLE 5.3) communication
+  microcontroller. It also consists of a dual processor core: Arm Cortex-M33 and Cortex-M23.
+  To complement the module''s low-power options, we''ve optimized components and added
+  the ability to depower all subsystems to conserve as much power as possible for
+  remote battery-powered applications. Why the name? We lovingly call it the “Thing”
+  because it''s perfect for your Internet of Things project. The Thing does everything
+  from turning on an LED to posting data with your chosen platform and can be programmed
+  just like any microcontroller. You can even program the Thing through the Arduino
+  IDE by installing the Realtek Arduino core . The board includes a USB-C connector
+  for programming, data, or power. USB data lines are protected by the ESD protection
+  diodes. These pins are connected to a CP2102N USB-to-serial converter for uploading
+  code or serial. Three general use, reset, and boot buttons are also populated on
+  the board. For those that need to go remote with their application, the board includes
+  a 2-pin JST-style connector and MCP73831 single-cell LiPo charge IC (set to a default
+  rate of 500mA). Not sure how much power you have left on your battery? There''s
+  als'
+guides:
+- https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306
+links:
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/board_files/SparkFun_Thing_Plus_NORA_W306_Schematic_v10.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/component_documentation/NORA-W30_DataSheet_UBX-22021117.pdf: Datasheet
+  https://github.com/ambiot/ambd_arduino: 'Realtek: Arduino Board Support Files'
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/img/SparkFun_Thing_Plus_NORA-W306_u-blox.pdf: Graphical
+    Datasheet
+  ? https://github.com/sparkfun/Fritzing_Parts/blob/main/products/21637_sfe_thing_plus_u-blox_NORA-W306_development_board_lipo_charger_fuel_gauge_qwiic_WS2812.fzpz
+  : Fritzing Part
+  https://github.com/sparkfun/SparkFun_MAX1704x_Fuel_Gauge_Arduino_Library: MAX17048
+  https://github.com/greiman/SdFat: SdFat
+  https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-nora-w306.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_NORA-W306
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_NORA_W306
+    board: SparkFun_Thing_Plus_NORA_W306
+    board_name: SparkFun Thing Plus - NORA-W306
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_NORA-W306/blob/main/Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-nora-w306.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 23
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_nora-w306
+    git_ref: main
+    path: Hardware/Production/SparkFun_Thing_Plus_NORA_W306-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_thing_plus_nora-w306
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_NORA_W306.brd
+    evidence:
+    - fun
+    - nora
+    - plus
+    - spark
+    - thing
+    - w306

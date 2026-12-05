@@ -1,0 +1,56 @@
+provider: sparkfun
+product_id: BOB-28467
+title: SparkFun HSTX PTH Breakout
+product_url: https://www.sparkfun.com/sparkfun-hstx-pth-breakout.html
+board_type: breakout
+description: Product Overview The SparkFun HSTX PTH Breakout is a simple board designed
+  to work with the HSTX connector on the RP2350 IoT RedBoard and the camera and display
+  connectors on a Raspberry Pi 5. It breaks out all 22 pins used on these connectors
+  to a standard 0.1in.-spaced plated through-hole header. These 22-pin connectors
+  interface with a matching flexible cable and normally connect directly to other
+  peripherals (cameras, displays, etc.). This board, intended for prototyping with
+  the RP2350 IoT RedBoard, breaks out all four differential pairs on the connector
+  along with I2C signals (data/clock) and power (3.3V & Ground).
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/a/1/f/4/2/SparkFun_HSTX_PTH_Breakout-Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/a/d/7/d/SparkFun_HSTX_PTH_Breakout.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_HSTX_PTH_Breakout: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-hstx-pth-breakout.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_HSTX_PTH_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_HSTX_PTH_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_HSTX_PTH_Breakout
+    board: SparkFun_HSTX_PTH_Breakout
+    board_name: SparkFun HSTX PTH Breakout
+    board_url: https://github.com/sparkfun/SparkFun_HSTX_PTH_Breakout/blob/main/Hardware/SparkFun_HSTX_PTH_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-hstx-pth-breakout.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=10&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 16
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_hstx_pth_breakout
+    git_ref: main
+    path: Hardware/SparkFun_HSTX_PTH_Breakout.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - fun
+    - hstx
+    - pth
+    - spark

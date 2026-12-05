@@ -1,0 +1,73 @@
+provider: sparkfun
+product_id: GPS-30546
+title: SparkFun GNSS Flex pHAT - mosaic-G5 P3 & IM19 IMU
+product_url: https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3-im19-imu.html
+board_type: sensor
+description: 'Product Overview Equip your Raspberry Pi with survey-grade, millimeter-level
+  precision without compromising on power or space using the SparkFun mosaic-G5 P3
+  & IM19 IMU GNSS Flex pHAT. This all-in-one Raspberry Pi peripheral combines our
+  GNSS Flex pHAT with the SparkPNT mosaic-G5 P3 & IM19 IMU Module, featuring Septentrio''s
+  refined, compact, and energy-efficient receiver and the high-precision IM19 IMU.
+  This kit is the preeminent choice for surveying, robotics, and other IoT applications
+  where size, weight, and power (SWaP) are critical constraints. The GNSS Flex pHAT
+  acts as the bridge between your single-board computer (SBC) and the modular SparkPNT
+  ecosystem. It mounts securely via an extended 40-pin header and connects to the
+  included GNSS module using standardized 2x10-pin headers. Multiple SBC Compatibility:
+  The 40-pin header is designed for a direct connection to a Raspberry Pi, NVIDIA
+  Jetson Orin Nano, Google Coral, or other compatible single-board computers. Native
+  USB Access: A dedicated USB-C port connects directly to the mosaic-G5''s USB hardware
+  for high-speed data access. microSD Card Slot: Perfect for data logging position,
+  velocity, and time data. Mounting Hardware Included: Necessary standoffs, screws,
+  and an extended header for secure assembly. Miniaturized Precision with mosaic-G5
+  At the heart of this kit is the Septentrio mosaic-G5, a receiver that delivers the
+  same performance as the mosaic-X5 but in a 60% smaller package that consumes 40%
+  less power. Mill'
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_Flex_System
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/schematic.pdf: Schematic
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_mosaic-G5_P3-Tilt/assets/board_files/schematic.pdf
+  : Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/kicad_files.zip: KiCad
+    Files
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_mosaic-G5_P3-Tilt/assets/board_files/kicad_files.zip
+  : KiCad Files
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_mosaic-G5_P3-Tilt/assets/component_documentation/mosaic-g5_hardware_manual_v1.1.1.pdf
+  : mosaic-G5 P3 Datasheet
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT: GNSS Flex pHAT
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_System: GNSS Flex Modules
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3-im19-imu.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_System
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3-im19-imu.html
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 18
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_Flex_pHAT
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_Flex_pHAT
+    board: SparkFun_GNSS_Flex_pHAT
+    board_name: SparkFun GNSS Flex pHAT - mosaic-G5 P3 & IM19 IMU
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT/blob/main/Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_flex_phat
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    evidence: []
+    reason: Different board family

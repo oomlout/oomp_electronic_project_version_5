@@ -1,0 +1,73 @@
+provider: adafruit
+product_id: '3133'
+title: Adafruit Ultimate GPS FeatherWing - PA1616D
+product_url: https://www.adafruit.com/product/3133
+board_type: breakout
+description: 'Description Give your Feather a sense of place, with an Ultimate GPS
+  FeatherWing. In 2013 we designed the Ultimate GPS module to satisfy all your GPS
+  desires - and now we have brought its power and versatility plus more to our Feather
+  series with the Adafruit Ultimate GPS FeatherWing ! This FeatherWing plugs right
+  into your Feather board and gives it a precise, sensitive, and low-power GPS module
+  for location identification anywhere in the world. As a bonus, the GPS can also
+  keep track of time once it is synced with the satellites. Works with all Feathers
+  except for those with USB-Serial converters that use the UART pins. Right now that
+  means the Feather 328p, ESP8266 Huzzah Feather and nRF52832 Feather don''t work
+  It has everything you need and more: -165 dBm sensitivity, 10 Hz updates, 33 tracking
+  of 99 channels Only 30mA current draw RTC with coin battery backup Built-in datalogging
+  PPS (pulse per second) output on fix Internal patch antenna + u.FL connector for
+  external active antenna Fix status LED The Wing is built around the MTK3333 chipset,
+  a no-nonsense, high-quality GPS+GLONASS module that can track up to 33 satellites
+  on 99 channels, has an excellent high-sensitivity receiver (-165 dB tracking!),
+  and a built-in antenna. It can do up to 10 location updates a second for high speed,
+  high sensitivity logging, or tracking. Power usage is incredibly low, only 30 mA
+  during navigation. The MTK3333-based module has external antenna functionality.
+  The module has a standard ce'
+guides: []
+links:
+  https://learn.adafruit.com/adafruit-ultimate-gps-featherwing: A full tutorial is
+    also available, which has tons of information about the Wing, schematics, pinout
+    diagrams, how to test and use it, example code for both Arduino & CircuitPython,
+    and more!
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://learn.adafruit.com/adafruit-ultimate-gps-featherwing/downloads: Datasheets,
+    PCB files, Fritzing objects and more available in the tutorial
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/3133
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Ultimate%20GPS%20FeatherWing
+  candidates:
+  - https://github.com/adafruit/Adafruit-Ultimate-GPS-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Ultimate-GPS-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Ultimate GPS FeatherWing
+    board: Adafruit Ultimate GPS FeatherWing
+    board_name: Adafruit Ultimate GPS FeatherWing - PA1616D
+    board_url: https://github.com/adafruit/Adafruit-Ultimate-GPS-FeatherWing-PCB/blob/master/Adafruit%20Ultimate%20GPS%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Ultimate%20GPS%20FeatherWing
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 31
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-ultimate-gps-featherwing-pcb
+    git_ref: master
+    path: Adafruit Ultimate GPS FeatherWing.brd
+    evidence:
+    - gps
+    - ultimate
+    - wing
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

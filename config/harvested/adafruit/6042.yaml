@@ -1,0 +1,67 @@
+provider: adafruit
+product_id: '6042'
+title: LANA TNY - CH32V203 mini microcontroller board by Phyx
+product_url: https://www.adafruit.com/product/6042
+board_type: development
+description: 'Description TNY is Phyx ''s take on our Adafruit QT Py and Seeed studio
+  XIAO bite-sized development boards but with added SMD pins for optional extra IO
+  capabilities and a built-in WS2811 compatible LED output. The LANA TNY is a small
+  development board based around the WCH CH32V203 RISC-V microcontroller. The CH32V203G6
+  has a single 32-bit RISC-V core, running up to 144MHz, with 1-cycle multiply, and
+  hardware divide. Inside is 10KB SRAM, 32KB single-cycle Flash as well as an additional
+  ''external XIP'' 224KB of Flash that can be used for program or data storage but 
+  is not as fast as the 32KB. There''s also extras you expect: ADC, timers, USB device,
+  UART, I2C and SPI. However, please note that the CH32 series is not supported nearly-as-well
+  as ATmega, ESP32, ATSAMD, STM32, or RP2040 chips that have a strong company-led
+  development community. WCH is very "its a low cost chip, you figure it out" kind
+  of company, and while there is some community-led development it is still best used
+  by folks comfortable with having to use Makefiles, clone git repositories, edit
+  configuration files, etc. I t definitely does not run CircuitPython or Micropython,
+  and Arduino support is very early. It''s definitely not good for beginners! Various
+  code options are available, for Embeetle officially supported by Embeetle Arduino
+  core SPI and I²C Master support since version 1.0.2 Platform.io Requires your WCH-Link
+  firmware to be updated to the latest version CH32V003fun Experimental support for
+  the CH32V'
+guides:
+- https://learn.adafruit.com/phyx-lana-tny-ch32v203
+links:
+  https://github.com/openwch/arduino_core_ch32: Arduino core
+  https://github.com/Community-PIO-CH32V/platform-ch32v: Platform.io
+  https://github.com/cnlohr/ch32v003fun: CH32V003fun
+  https://github.com/phyx-be/LANA_TNY: Github documentation
+  https://github.com/phyx-be/LANA_TNY/blob/main/LANA_TNY_01/OUTPUT/LANA_TNY_01.PDF: Schematics
+  https://github.com/phyx-be/LANA_TNY/tree/main/LANA_TNY_01/OUTPUT/BOM: BOM
+  https://learn.adafruit.com/phyx-lana-tny-ch32v203: 'Primary Guide: Phyx LANA TNY
+    CH32V203'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/6042
+  candidates: []
+- page: https://github.com/orgs/adafruit/repositories?q=ch32v203
+  candidates:
+  - https://github.com/adafruit/Adafruit-QT-Py-CH32V203-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=ch32v203
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 238
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-QT-Py-CH32V203-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit QT Py CH32V203
+    board: Adafruit QT Py CH32V203
+    board_name: LANA TNY - CH32V203 mini microcontroller board by Phyx
+    board_url: https://github.com/adafruit/Adafruit-QT-Py-CH32V203-PCB/blob/main/Adafruit%20QT%20Py%20CH32V203.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: adafruit/adafruit-qt-py-ch32v203-pcb
+    git_ref: main
+    path: Adafruit QT Py CH32V203.brd
+    evidence: []
+    reason: Different board family

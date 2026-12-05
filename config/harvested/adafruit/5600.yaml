@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '5600'
+title: Adafruit Metro M7 with microSD - Featuring NXP iMX RT1011
+product_url: https://www.adafruit.com/product/5600
+board_type: development
+description: 'Description Your favorite electronics companies have collaborated to
+  make the fastest Metro ever! For this new product, DigiKey, NXP and Adafruit all
+  contributed the stuff they know best: shipping parts fast (DigiKey), designing microcontrollers
+  (NXP) and crafting great products with tutorials (that''s us, Adafruit!) We teamed
+  up to present to you the Adafruit Metro M7 with microSD ! An NXP iMX RT1011 microcontroller
+  powers this board with a 500 MHz ARM Cortex M7 processor. There''s 8 MB of execute-in-place
+  QSPI for firmware + disk storage and 128KB of SRAM in-chip. Arduino-compatible headers
+  make using any ''shield'' daughterboard easy. And, as you can expect, there''s a
+  micro SD card slot wired up right on board so that you can read files or data log
+  easily to removable, wear-leveled storage. The iMX series of chips is the fastest
+  microcontrollers around, with a Cortex M7 processor that is more powerful than the
+  M0 or M4, and clock speeds of 500MHz+. For pure performance, there''s nothing better! This
+  chip family is well known for being featured in the Teensy 4 dev board series. Now
+  we have a Metro-shaped board so you can use many Arduino shields, that is fully
+  open source so you can adapt the design to create your own custom layouts, and a
+  USB drag-n-drop bootloader plus CircuitPython support for easy development. Beginners
+  and experts alike will enjoy the combination of low cost, roomy memory and storage,
+  and no-soldering quick start. Please note that this board does not have A'
+guides:
+- https://learn.adafruit.com/adafruit-metro-m7-microsd
+links:
+  https://learn.adafruit.com/adafruit-metro-m7-microsd: 'Primary Guide: Adafruit Metro
+    M7 with microSD'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-metro-m7-microsd/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Metro-M7-with-microSD-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Metro-M7-with-microSD-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Metro M7 with microSD
+    board: Adafruit Metro M7 with microSD
+    board_name: Adafruit Metro M7 with microSD - Featuring NXP iMX RT1011
+    board_url: https://github.com/adafruit/Adafruit-Metro-M7-with-microSD-PCB/blob/main/Adafruit%20Metro%20M7%20with%20microSD.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-metro-m7-microsd/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 183
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-metro-m7-with-microsd-pcb
+    git_ref: main
+    path: Adafruit Metro M7 with microSD.brd
+    evidence:
+    - m7
+    - metro
+    - sd

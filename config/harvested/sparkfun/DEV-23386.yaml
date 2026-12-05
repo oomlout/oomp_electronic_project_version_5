@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: DEV-23386
+title: SparkFun Qwiic Pro Mini - ESP32
+product_url: https://www.sparkfun.com/sparkfun-esp32-qwiic-pro-mini.html
+board_type: breakout
+description: 'Product Overview Say hello to the next generation of Pro Mini boards
+  - the SparkFun ESP32 Qwiic Pro Mini houses the powerful ESP32-PICO-MINI-N8R2 from
+  Espressif on our compact Pro Mini footprint with 2MB of PSRAM. With two individually
+  controllable CPU cores, adjustable CPU clock frequency, a co-processor that can
+  be used in situations that require minimal computing power, as well as a rich set
+  of peripherals such as capabilities for an external SD card interface, capacitive
+  touch sensors, ADC, DAC, Two-Wire Automotive Interface, to Ethernet, high-speed
+  SPI, UART, I²S, and I²C, this board is a powerhouse in a tiny little package. Best
+  of all, utilizing our handy Qwiic system, no soldering is required to connect this
+  Pro Mini to the rest of your system. The integration of Bluetooth® (specifically
+  Bluetooth SPP), Bluetooth LE, and WiFi ensures that a wide range of applications
+  can be targeted and that the module is all-around: using WiFi allows an extensive
+  physical range and direct connection to the Internet through a WiFi router while
+  using Bluetooth allows the user to conveniently connect to the phone or broadcast
+  low energy beacons for its detection. The sleep current of the ESP32 chip is less
+  than 5μA, making it suitable for battery-powered and wearable electronics applications.
+  The module supports a data rate of up to 150Mbps and 20dBm output power at the antenna
+  to ensure the most comprehensive physical range. Note: Unlike other ESP32 boards,
+  this device requires user in'
+guides:
+- https://docs.sparkfun.com/SparkFun_ESP32_Qwiic_Pro_Mini
+- https://docs.sparkfun.com/SparkFun_ESP32_Qwiic_Pro_Mini/
+links:
+  https://docs.sparkfun.com/SparkFun_ESP32_Qwiic_Pro_Mini: Hookup Guide
+  https://cdn.sparkfun.com/assets/1/7/6/4/d/SparkFun_ESP32_Qwiic_Pro_Mini_SchematicV12.pdf: Schematic
+  https://cdn.sparkfun.com/assets/e/b/b/1/d/Espressif_Systems_04082021_ESP32_PICO_MINI_02_N8R2-2295871.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/b/2/6/c/8/SparkFun_ESP32_Qwiic_Pro_Mini-KiCAD_V12.zip: KiCAD
+    Files
+  https://docs.sparkfun.com/SparkFun_ESP32_Qwiic_Pro_Mini/: Hookup Guide
+  https://github.com/sparkfun/SparkFun_ESP32_Qwiic_Pro_Mini: GitHub Hardware Respository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-esp32-qwiic-pro-mini.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_ESP32_Qwiic_Pro_Mini
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_ESP32_Qwiic_Pro_Mini
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_ESP32_Qwiic_Pro_Mini
+    board: SparkFun_ESP32_Qwiic_Pro_Mini
+    board_name: SparkFun Qwiic Pro Mini - ESP32
+    board_url: https://github.com/sparkfun/SparkFun_ESP32_Qwiic_Pro_Mini/blob/main/Hardware/SparkFun_ESP32_Qwiic_Pro_Mini.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-esp32-qwiic-pro-mini.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 29
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_esp32_qwiic_pro_mini
+    git_ref: main
+    path: Hardware/SparkFun_ESP32_Qwiic_Pro_Mini.kicad_pcb
+    evidence:
+    - esp32
+    - mini
+    - Qwiic / QT connector

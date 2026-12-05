@@ -1,0 +1,67 @@
+provider: sparkfun
+product_id: SEN-24409
+title: SparkFun Qwiic Soil Moisture Sensor
+product_url: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-1.html
+board_type: sensor
+description: 'Product Overview Keeping your plants perfectly watered shouldn''t require
+  a complex setup. The SparkFun Qwiic Soil Moisture Sensor is a straightforward, easy-to-use
+  breakout board designed to measure soil moisture and similar materials. It operates
+  on a simple principle: the two large exposed pads act as probes, functioning together
+  as a variable resistor. The more water present in the soil, the better the conductivity
+  between the pads. This results in a lower resistance and a higher analog signal
+  (SIG) output, giving you accurate data for your soil''s hydration. The Qwiic Advantage
+  If you''re like us, you probably want the absolute fastest setup possible. This
+  version features an integrated Qwiic connector, powered by an onboard ATtiny85 MCU
+  that acts as an I 2 C gateway. Plug-and-Play I 2 C: Connect the sensor to your compatible
+  development ecosystem without ever touching a soldering iron. Broken-Out Pins: If
+  you haven''t adopted the Qwiic ecosystem yet, or if you want to reprogram the MCU
+  yourself, we have fully broken out the programming pins so you can easily interface
+  using standard I 2 C or SPI protocols. I 2 C Jumper: If you plan to chain multiple
+  Qwiic devices on the same bus, the board includes an easily accessible I 2 C jumper
+  on the back that you can cut with a hobby knife to disable the pull-up resistors.
+  ENIG Finish A notoriously common issue with traditional contact-based soil sensors
+  is their short lifespan in continuously wet, muddy environments. To combat this
+  c'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/d/e/4/b/b/17731-QwiicSoilMoistureSensor-Schematic.pdf: Schematic
+  https://github.com/sparkfun/Zio-Qwiic-Soil-Moisture-Sensor/tree/master/EAGLE: GitHub
+    Hardware Repo
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://github.com/sparkfun/SparkFun_Soil_Moisture_Arduino_Library: Arduino
+  https://github.com/sparkfun/qwiic_soil_moisture_sensor_py: Python / MicroPython
+    / CircuitPython
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-1.html
+  candidates:
+  - https://github.com/sparkfun/Zio-Qwiic-Soil-Moisture-Sensor
+project:
+  github_user: sparkfun
+  github_repository: Zio-Qwiic-Soil-Moisture-Sensor
+  version:
+    version: current
+    git_ref: master
+    project_file_path: EAGLE/SparkFun Qwiic Soil Moisture Sensor
+    board: SparkFun Qwiic Soil Moisture Sensor
+    board_name: SparkFun Qwiic Soil Moisture Sensor
+    board_url: https://github.com/sparkfun/Zio-Qwiic-Soil-Moisture-Sensor/blob/master/EAGLE/SparkFun%20Qwiic%20Soil%20Moisture%20Sensor.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-1.html
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 22
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/zio-qwiic-soil-moisture-sensor
+    git_ref: master
+    path: EAGLE/SparkFun Qwiic Soil Moisture Sensor.brd
+    evidence:
+    - Qwiic / QT connector
+    - fun
+    - moisture
+    - soil
+    - spark

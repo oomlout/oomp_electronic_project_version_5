@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '5937'
+title: Adafruit BNO055 + BMP280 BFF Add-On for QT Py
+product_url: https://www.adafruit.com/product/5937
+board_type: development
+description: 'Description Our QT Py boards are a great way to make very small microcontroller
+  projects that pack a ton of power - and now we have a way for you to turn many QT
+  Py boards into powerful 9 degree-of-freedom (9DoF) motion plus pressure/altitude
+  sensing projects that are super small! We call this the Adafruit BNO055 + BMP280 BFF—a
+  "Best Friend Forever." When you were a kid, you may have learned about the "buddy"
+  system; well, this product is kind of like that! It''s a board that will watch your
+  QT Py''s back and give it more capabilities. This PCB is designed to fit onto the
+  back of any QT Py or Xiao board. It can be soldered into place or made removable
+  using pin and socket headers. Rather than spending weeks or months fiddling with
+  algorithms of varying accuracy and complexity, you can have meaningful sensor data
+  in minutes thanks to the BNO055 . This smart 9-DOF sensor does the sensor fusion
+  all on its own!  You can read the data right over I2C and Bob''s yer uncle. The
+  BNO055 can output the following sensor data: Absolute Orientation (Euler Vector,
+  100Hz) Three axis orientation data based on a 360° sphere Absolute Orientation (Quaternion,
+  100Hz) Four point quaternion output for more accurate data manipulation Angular
+  Velocity Vector (100Hz) Three axis of ''rotation speed'' in rad/s Acceleration Vector
+  (100Hz) Three axis of acceleration (gravity + linear motion) in m/s^2 Magnetic Field
+  Strength Vector (20Hz) Three axis of magnetic field sensing in micro Tesla (uT)
+  Linear Accelerat'
+guides:
+- https://learn.adafruit.com/adafruit-bno055-bmp280-bff
+links:
+  https://learn.adafruit.com/adafruit-bno055-bmp280-bff: 'Primary Guide: Adafruit
+    BNO055 + BMP280 BFF'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-bno055-bmp280-bff/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-BNO055-BMP280-BFF-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-bno055-bmp280-bff/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 185
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-BNO055-BMP280-BFF-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit BNO055 and BMP280 BFF
+    board: Adafruit BNO055 and BMP280 BFF
+    board_name: Adafruit BNO055 + BMP280 BFF Add-On for QT Py
+    board_url: https://github.com/adafruit/Adafruit-BNO055-BMP280-BFF-PCB/blob/main/Adafruit%20BNO055%20and%20BMP280%20BFF.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source
+  candidates:
+  - repository: adafruit/adafruit-bno055-bmp280-bff-pcb
+    git_ref: main
+    path: Adafruit BNO055 and BMP280 BFF.brd
+    evidence: []
+    reason: Board family is missing from the source

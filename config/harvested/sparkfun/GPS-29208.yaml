@@ -1,0 +1,76 @@
+provider: sparkfun
+product_id: GPS-29208
+title: SparkFun Allband GNSS RTK Breakout - mosaic-G5 P3
+product_url: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-mosaic-g5-p3.html
+board_type: breakout
+description: 'Product Overview Achieve survey-grade, millimeter-level precision in
+  your most power-sensitive projects with the SparkFun mosaic-G5 P3 Allband GNSS RTK
+  Breakout. With Septentrio''s mosaic-G5, you''ll receive a compact GNSS peripheral
+  that delivers the same leading performance as the mosaic-X5 but in a package that
+  is 60% smaller and consumes 40% less power. This breakout is the preeminent choice
+  for surveying, robotics, and other IoT applications where size, weight, and power
+  (SWaP) are critical constraints. This is a dedicated, standalone breakout board
+  designed to get you up and running immediately, featuring standard 0.1" headers,
+  Qwiic connectors, and a sturdy SMA antenna connection. Compact Size, Best-in-Class
+  Precision Don''t let the footprint fool you. The mosaic-G5 is a multi-band, multi-constellation
+  receiver capable of tracking all major global systems (GPS, GLONASS, Galileo, BeiDou,
+  QZSS) simultaneously. Millimeter-Level Accuracy: Delivers 6mm horizontal and 1cm
+  vertical accuracy with RTK. Precise Timing: Features a PPS timing resolution of
+  1.4ns and event-trigger accuracy <3ns, making it ideal for exact time-synchronization
+  applications. AIM+ Interference Mitigation: Equipped with Septentrio''s AIM+ technology
+  , which offers some of the best protection against jamming and spoofing on the market,
+  ensures reliability in hostile RF environments. Designed for Integration & Connectivity
+  We''ve designed this breakout to be as versatile as the module itself, giving you
+  access'
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/assets/component_documentation/mosaic-g5_hardware_manual_v1.1.1.pdf: mosaic-G5
+    P3 Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/assets/component_documentation/RT9080.pdf: RT9080
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://docs.sparkfun.com/SparkFun_GNSS_mosaic-G5_P3/assets/component_documentation/JST-GH_datasheet.pdf: JST-GH
+    Connector Datasheet
+  https://github.com/sparkfun/SparkFun_GNSS_mosaic-G5_P3: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-mosaic-g5-p3.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_mosaic-G5_P3
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_mosaic-G5_P3
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_mosaic-G5_P3
+    board: SparkFun_GNSS_mosaic-G5_P3
+    board_name: SparkFun Allband GNSS RTK Breakout - mosaic-G5 P3
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_mosaic-G5_P3/blob/main/Hardware/SparkFun_GNSS_mosaic-G5_P3.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-mosaic-g5-p3.html
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 9
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_mosaic-g5_p3
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_mosaic-G5_P3.kicad_pcb
+    evidence:
+    - fun
+    - g5
+    - gnss
+    - mosaic
+    - p3
+    - spark

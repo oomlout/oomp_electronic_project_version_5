@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: GPS-29890
+title: SparkFun GNSS Flex pHAT - LG580P
+product_url: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg580p.html
+board_type: development
+description: 'Product Overview Determine your Raspberry Pi''s precise position and
+  orientation with the SparkFun LG580P GNSS Flex pHAT. This all-in-one development
+  board is engineered for advanced navigation applications, combining our versatile
+  pHAT carrier with the powerful LG580P module to deliver both centimeter-accurate
+  RTK and real-time heading data. It''s the ideal solution for intelligent robots,
+  precision agriculture, and autonomous vehicle projects. The GNSS Flex pHAT acts
+  as the bridge between your single-board computer (SBC) and the modular SparkPNT
+  ecosystem. It mounts securely via an extended 40-pin header and connects to the
+  included GNSS module using standardized 2x10-pin headers, making it simple to swap
+  modules for future upgrades. This kit includes all the necessary standoffs, screws,
+  and an extended header for a clean, stable setup. Multiple SBC Compatibility: The
+  40-pin header is designed for a direct connection to a Raspberry Pi, NVIDIA Jetson
+  Orin Nano, Google Coral, or other compatible single-board computers. Mounting Hardware
+  Included: Comes with the necessary standoffs, screws, and an extended header for
+  a clean, stable setup. Precision RTK & Heading At the heart of this pHAT is the
+  LG580P, a high-performance receiver that provides a complete navigation solution
+  for dynamic applications. RTK + Heading: Delivers not only centimeter-level position
+  accuracy but also high-precision attitude (orientation) data, crucial for autonomous
+  navigation and control. Quad-Band & M'
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_Flex_System
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_LG580P/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_LG580P/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT: GNSS Flex pHAT
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_System: GNSS Flex Modules
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg580p.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_System
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg580p.html
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 17
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_Flex_pHAT
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_Flex_pHAT
+    board: SparkFun_GNSS_Flex_pHAT
+    board_name: SparkFun GNSS Flex pHAT - LG580P
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT/blob/main/Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_flex_phat
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    evidence: []
+    reason: Different board family

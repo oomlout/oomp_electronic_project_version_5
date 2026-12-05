@@ -1,0 +1,75 @@
+provider: sparkfun
+product_id: KIT-27922
+title: MyoWare 2 Muscle Sensor Wireless Kit
+product_url: https://www.sparkfun.com/myoware-2-muscle-sensor-wireless-kit.html
+board_type: sensor
+description: Product Overview The MyoWare® 2 Muscle Sensor Wireless Kit is an Arduino-compatible,
+  all-in-one electromyography (EMG) sensor kit that provides everything you need from
+  the MyoWare 2 ecosystem to test out wireless configurations for your application.
+  The MyoWare® 2 Wireless Shield is designed to receive readings from the MyoWare
+  2 Muscle Sensor and wirelessly transmit sensor data with the included ESP32-WROOM
+  . This shield also includes a built-in LiPo battery to power the muscle sensor and
+  the ESP32 module remotely. The Wireless Shield is equipped with snap connectors
+  and low-profile pogo pins on the board, allowing you to easily stack it on top of
+  the MyoWare 2 Muscle Sensor. Simply select a Power Source and flip the power switch
+  to the ON position to give the sensor all the power it needs to work its myoelectric
+  magic. The kit also includes 20 biomedical sensor pads, a mini screwdriver for easy
+  removal of shields, a USB A to C cable for recharging the wireless shield or connecting
+  your microcontroller to a computer, a sensor cable for connecting to muscle groups
+  away from the sensor, and a Myoware cable shield. The MyoWare 2 Muscle Sensor included
+  in this kit has been redesigned from the ground up with a new, easy-to-use, compact
+  design and upgraded with the latest and greatest chipset, improving sensor performance
+  and reliability. The sensor measures muscle activity through the electric potential
+  of the muscle, commonly referred to as surface electromyography (EMG or sEMG
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/learn_tutorials/6/9/5/MCP738312.pdf: MCP73831 Datasheet
+  https://github.com/AdvancerTechnologies/MyoWare-Arduino-Library: MyoWare Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_MyoWare_BLE_Arduino_Examples: GitHub Example
+    Repo
+  https://cdn.sparkfun.com/assets/5/9/7/4/1/SparkFun_Thing_Plus_ESP32-WROOM_C_schematic2.pdf: Schematic
+  https://cdn.sparkfun.com/assets/3/9/5/f/e/SparkFun_Thing_Plus_ESP32_WROOM_C_graphical_datasheet2.pdf: Graphical
+    Datasheet
+  https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/myoware-2-muscle-sensor-wireless-kit.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_MyoWare_BLE_Arduino_Examples
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C
+lookup_errors:
+- 'Could not capture https://github.com/sparkfun/SparkFun_MyoWare_BLE_Arduino_Examples:
+  Expected https://github.com/sparkfun/SparkFun_MyoWare_BLE_Arduino_Examples, found
+  https://github.com/sparkfun/SparkFun_MyoWare_Code_Examples'
+repository_evidence: https://www.sparkfun.com/myoware-2-muscle-sensor-wireless-kit.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32_WROOM_C
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C
+    board: SparkFun_Thing_Plus_ESP32_WROOM_C
+    board_name: MyoWare 2 Muscle Sensor Wireless Kit
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_WROOM_C/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Archived, backup or manufacturing copy; Kit contents do not establish a
+    single kit PCB
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32_wroom_c
+    git_ref: main
+    path: Hardware/Production/SparkFun_Thing_Plus_ESP32_WROOM_C-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_thing_plus_esp32_wroom_c
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_ESP32_WROOM_C.brd
+    evidence: []
+    reason: Kit contents do not establish a single kit PCB

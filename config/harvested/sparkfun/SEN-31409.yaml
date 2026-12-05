@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: SEN-31409
+title: SparkFun Non-Invasive Current Sensor - ADE7953 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-non-invasive-current-sensor-ade7953-qwiic.html
+board_type: sensor
+description: 'Product Overview Designed to work with a non-invasive current clamp,
+  the SparkFun Qwiic ADE7953 Non-Invasive Current Sensor makes it easy to monitor
+  the power drawn by AC devices over I 2 C without disconnecting the circuit or cutting
+  or splicing any wires. By simply wrapping a clamp around your live wire and plugging
+  it in, you can safely measure energy consumption and integrate the data directly
+  into your microcontroller projects. Precise Current Metering The ADE7953 at the
+  heart of this Qwiic Current Sensor is a single-phase multifunction metering IC that
+  can also measure neutral current on a second channel. It''s highly accurate with
+  less than 0.1% error in measuring both active and reactive energy over a dynamic
+  range of 3000:1. It also provides an instantaneous IRMS measurement with less than
+  0.2% error. The ADE7953 communicates over I 2 C (Default), SPI, and UART. These
+  interfaces are hardware selectable by adjusting solder jumpers on the board. Hardware
+  Connections and Breakouts To make using this sensor as straightforward as possible,
+  this board provides several physical connection points for your monitoring hardware:
+  Audio Jack Input: A 3.5mm jack connects to the ADE7953''s Current Channel A, allowing
+  users to easily connect a non-invasive current clamp (not included) to the board.
+  Solderless Data: Dual Qwiic connectors provide a simple, daisy-chainable I 2 C connection
+  to your main system. Current Channel Access: The board also breaks out both the
+  A and B current cha'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Current_Sensor_ADE7953/
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Current_Sensor_ADE7953/: Hookup Guide
+  https://cdn.sparkfun.com/assets/8/0/4/8/3/SparkFun_Qwiic_Current_Sensor_ADE7953.pdf: Schematic
+  https://cdn.sparkfun.com/assets/a/2/3/3/2/ADE7953.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/d/5/e/d/0/SparkFun_Qwiic_Current_Sensor_ADE7953.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_ADE7953: GitHub Hardware
+    Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-non-invasive-current-sensor-ade7953-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_ADE7953
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_Current_Sensor_ADE7953
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_Current_Sensor_ADE7953
+    board: SparkFun_Qwiic_Current_Sensor_ADE7953
+    board_name: SparkFun Non-Invasive Current Sensor - ADE7953 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_ADE7953/blob/main/Hardware/SparkFun_Qwiic_Current_Sensor_ADE7953.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-non-invasive-current-sensor-ade7953-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 14
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_current_sensor_ade7953
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_Current_Sensor_ADE7953.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - ade7953
+    - Qwiic / QT connector

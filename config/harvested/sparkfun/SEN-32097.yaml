@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: SEN-32097
+title: SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-bma456-qwiic.html
+board_type: sensor
+description: 'Product Overview The SparkFun BMA456 Triple Axis Accelerometer Qwiic
+  Breakout provides a high-precision movement sensor that measures acceleration and
+  detects motion events on all three axes. Built around the Bosch Sensortec BMA456,
+  this 16-bit sensor draws just 14µA in low-power mode, making it ideal for battery-powered
+  wearables and fitness apps that need continuous monitoring without draining the
+  power supply before you finish your activity tracking. Embedded Intelligence & High
+  Precision With a built-in intelligence engine, the BMA456 handles complex motion
+  recognition internally, which helps your microcontroller avoid constantly needing
+  to process raw data coming from the sensor itself. On-Chip Intelligence: Actively
+  monitors for specific events, including "plug ''n'' play" step counting (drawing
+  just 25µA), activity recognition, wrist tilt/wakeup, and single or double tap detection.
+  Selectable Ranges: Features programmable acceleration measurement ranges of ±2/±4/±8/±16g,
+  enabling measurement resolution as high as 0.06mg in the ±2g range. Reliable Tracking:
+  Delivers accurate readings with a zero-g offset of ±20mg, an output noise density
+  of 120µg/√Hz, and temperature stability for consistent measurements across changing
+  environments. While the BMA456 excels in low-power applications, it also offers
+  a high-performance measurement mode with low-pass filters that make the sensor highly
+  resistant to vibration and aliasing, while drawing only 150μA! Operation and Qwiic
+  Integra'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_BMA456_Accelerometer
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_BMA456_Accelerometer: Hookup Guide
+  https://cdn.sparkfun.com/assets/c/f/0/e/a/Qwiic_BMA456.pdf: Schematic
+  https://cdn.sparkfun.com/assets/5/d/d/4/d/bma456.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/7/b/d/f/1/Qwiic_BMA456.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_BMA456_Arduino_Library: SparkFun BMA456 Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-bma456-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_BMA456_Accelerometer
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Qwiic_BMA456
+    board: Qwiic_BMA456
+    board_name: SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/blob/main/Hardware/Qwiic_BMA456.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-bma456-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 9
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_bma456_accelerometer
+    git_ref: main
+    path: Hardware/Qwiic_BMA456.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - bma456
+    - Qwiic / QT connector

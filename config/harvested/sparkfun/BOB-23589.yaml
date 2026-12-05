@@ -1,0 +1,56 @@
+provider: sparkfun
+product_id: BOB-23589
+title: SparkFun ESLOV to Qwiic Bridge
+product_url: https://www.sparkfun.com/sparkfun-eslov-to-qwiic-bridge.html
+board_type: breakout
+description: Product Overview The SparkFun ESLOV to Qwiic Bridge lets you quickly
+  and easily connect Qwiic breakouts to Arduino boards with an ESLOV connector for
+  I 2 C communication. ESLOV and Qwiic allow for simple assembly of I 2 C circuits
+  without requiring soldering. The ESLOV to Qwiic Bridge includes one Qwiic connector
+  and one ESLOV connector, along with a plated through hole for the interrupt pin
+  on the ESLOV connection. Since the ESLOV connectors have 5V for power, this bridge
+  board includes a voltage regulator to drop that 5V down to 3.3V, making it safe
+  for any Qwiic device. The SparkFun Qwiic Connect System is an ecosystem of I 2 C
+  sensors, actuators, shields and cables that make prototyping faster and less prone
+  to error. All Qwiic-enabled boards use a common 1mm pitch, 4-pin JST connector.
+  This reduces the amount of required PCB space, and polarized connections mean you
+  can’t hook it up wrong. This product features Qwiic Connectors. LEARN MORE
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/6/6/1/0/f/SparkFun_ESLOV_to_Qwiic_Bridge.pdf: Schematic
+  https://cdn.sparkfun.com/assets/b/8/f/1/f/eSR_SZ-new.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-eslov-to-qwiic-bridge.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_ESLOV_to_Qwiic_Bridge
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_ESLOV_to_Qwiic_Bridge
+    board: SparkFun_ESLOV_to_Qwiic_Bridge
+    board_name: SparkFun ESLOV to Qwiic Bridge
+    board_url: https://github.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge/blob/main/Hardware/SparkFun_ESLOV_to_Qwiic_Bridge.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-eslov-to-qwiic-bridge.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 32
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_eslov_to_qwiic_bridge
+    git_ref: main
+    path: Hardware/SparkFun_ESLOV_to_Qwiic_Bridge.brd
+    evidence:
+    - Vendor CAD filename matches
+    - Qwiic / QT connector
+    - bridge
+    - eslov
+    - fun
+    - spark

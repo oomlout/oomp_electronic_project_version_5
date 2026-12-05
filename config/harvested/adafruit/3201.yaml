@@ -1,0 +1,73 @@
+provider: adafruit
+product_id: '3201'
+title: Adafruit Ethernet FeatherWing
+product_url: https://www.adafruit.com/product/3201
+board_type: breakout
+description: Description Wireless is wonderful, but sometimes you want the strong
+  reliability of a wire. If your Feather board is going to be part of a permanent
+  installation, this Ethernet FeatherWing will let you add quick and easy wired Internet.
+  Just plug in a standard ethernet cable , and run the Ethernet2 library for cross-platform
+  networking. Works with all/any of our Feather boards as an Ethernet Client (server
+  not supported at this time)! Ethernet is a tried-and-true networking standard. It's
+  supported by every hub and switch, and because there's a physical connection you
+  don't have to noodle around with SSIDs, passwords, authentication schemes or antennas.
+  It works great with any of our Feathers , the WIZ5500 chip communicates over SPI
+  plus a single CS pin. The Arduino Ethernet2 library works great, and within a few
+  seconds after connecting, will do the DHCP setup for you. As a nice extra, the RJ-45
+  jack has both link and activity lights that will light/blink to let you know the
+  current connection status. This one is designed specifically for use with Feathers,
+  if you want a breadboard friendly version for any other microcontroller check out
+  the Wiz5500 Ethernet Breakout Note this product does not have PoE support, but you
+  can add it by the addition of a PoE splitter. We have a version that provides 5V
+  at 2.4 Amp max into a micro USB connector just plug in your Feather to be powered
+  over the micro USB connection. Each order comes with one assembled and tested FeatherWing,
+  plus s
+guides:
+- https://learn.adafruit.com/adafruit-wiz5500-wiznet-ethernet-featherwing
+links:
+  https://learn.adafruit.com/adafruit-wiz5500-wiznet-ethernet-featherwing/overview: Check
+    out our tutorial for code, schematics, files and more!
+  https://learn.adafruit.com/adafruit-wiz5500-wiznet-ethernet-featherwing/: EagleCAD,
+    Fritzing and datasheet available in the tutorial
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://learn.adafruit.com/adafruit-wiz5500-wiznet-ethernet-featherwing: 'Primary
+    Guide: Adafruit Ethernet FeatherWing'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/3201
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Ethernet%20FeatherWing
+  candidates:
+  - https://github.com/adafruit/Adafruit-Ethernet-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Ethernet-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Ethernet FeatherWing
+    board: Adafruit Ethernet FeatherWing
+    board_name: Adafruit Ethernet FeatherWing
+    board_url: https://github.com/adafruit/Adafruit-Ethernet-FeatherWing-PCB/blob/master/Adafruit%20Ethernet%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Ethernet%20FeatherWing
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 12
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-ethernet-featherwing-pcb
+    git_ref: master
+    path: Adafruit Ethernet FeatherWing.brd
+    evidence:
+    - ethernet
+    - wing
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

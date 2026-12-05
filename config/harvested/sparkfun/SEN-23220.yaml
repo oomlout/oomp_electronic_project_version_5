@@ -1,0 +1,74 @@
+provider: sparkfun
+product_id: SEN-23220
+title: SparkFun Spectral Sensor - AS7343 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-spectral-sensor-as7343-qwiic.html
+board_type: sensor
+description: Product Overview The SparkFun AS7343 Qwiic Spectral Sensor enables users
+  to measure light in both the visible spectrum (VIS) and near-infrared (NIR) ranges,
+  all on a single IC in a compact package. The AS7343 exhibits exceptional sensitivity
+  across its sensing spectrum (~380nm to 1000nm) and operates reliably in low-light
+  environments, including when measuring through tinted glass. It works well for measuring
+  reflected, emitted, and transmitted light, making it an excellent solution for spectroscopy
+  applications, such as color matching, spectral signature analysis, and more. The
+  AS7343 communicates over I 2 C, so naturally, we placed it on this 1 in. by 1 in.
+  Qwiic breakout board with a pair of Qwiic connectors. The AS7343 features 14 channels
+  in a 5x5 photodiode array, enabling the detection of 11 specific color bands across
+  the visible spectrum. Additionally, dedicated photodiodes on the outer edges of
+  this array are designed for near-infrared (845-865 nm) and flicker detection. The
+  spectral sensor is very power efficient and only draws an average of 210µA while
+  actively taking measurements. It also includes two low-power modes, Idle and Sleep,
+  which further reduce power consumption to ~40µA (Idle) and 0.7µA (Sleep). Please
+  be aware that these values are specific to the AS7343 sensor only . The board as
+  a whole draws ~697µA while taking measurements without the white LED on and ~4.26mA
+  with the white LED on. The AS7343 operates at 1.8V, so this breakout includes a
+  dedicated
+guides:
+- https://docs.sparkfun.com/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic
+links:
+  https://docs.sparkfun.com/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic: Hookup
+    Guide
+  https://cdn.sparkfun.com/assets/d/d/d/3/a/SparkFun_AS7343_Qwiic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/e/f/3/6/c/AS7343_DS001046_6-00.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic: GitHub
+    Repository
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/d/0/8/f/f/SparkFun_AS7343_Qwiic.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_AS7343_Arduino_Library: SparkFun AS7343 Arduino
+    Library
+  https://github.com/sparkfun/qwiic_as7343_py: SparkFun AS7343 Python Package
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-spectral-sensor-as7343-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic
+  - https://github.com/sparkfun/qwiic_as7343_py
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_AS7343_Qwiic
+    board: SparkFun_AS7343_Qwiic
+    board_name: SparkFun Spectral Sensor - AS7343 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic/blob/main/Hardware/SparkFun_AS7343_Qwiic.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-spectral-sensor-as7343-qwiic.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=9&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 8
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_spectral_sensor_breakout_as7343_qwiic
+    git_ref: main
+    path: Hardware/SparkFun_AS7343_Qwiic.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - as7343
+    - Qwiic / QT connector

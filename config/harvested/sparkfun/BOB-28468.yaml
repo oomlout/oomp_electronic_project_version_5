@@ -1,0 +1,54 @@
+provider: sparkfun
+product_id: BOB-28468
+title: SparkFun HSTX to DVI Breakout
+product_url: https://www.sparkfun.com/sparkfun-hstx-to-dvi-breakout.html
+board_type: breakout
+description: 'Product Overview The SparkFun HSTX to DVI Breakout takes the 22-pin
+  interface found on the HSTX connector on the RP2350 IoT RedBoard and the display
+  connector on a Raspberry Pi 5 and translates it to an HDMI connector for DVI output.
+  The board includes a 22-pin flex cable connector and HDMI connector, along with
+  the required components to level shift and boost the voltage for compatibility with
+  DVI signal requirements. NOTE: 22-pin flex cable not included.'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/1/2/8/9/3/SparkFun_HSTX_to_DVI_Breakout-Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/9/9/d/8/1/SparkFun_HSTX_to_DVI_Breakout.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_HSTX_to_DVI_Breakout: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-hstx-to-dvi-breakout.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_HSTX_to_DVI_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_HSTX_to_DVI_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_HSTX_to_DVI_Breakout
+    board: SparkFun_HSTX_to_DVI_Breakout
+    board_name: SparkFun HSTX to DVI Breakout
+    board_url: https://github.com/sparkfun/SparkFun_HSTX_to_DVI_Breakout/blob/main/Hardware/SparkFun_HSTX_to_DVI_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-hstx-to-dvi-breakout.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=10&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 17
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_hstx_to_dvi_breakout
+    git_ref: main
+    path: Hardware/SparkFun_HSTX_to_DVI_Breakout.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - dvi
+    - fun
+    - hstx
+    - spark

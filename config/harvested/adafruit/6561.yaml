@@ -1,0 +1,61 @@
+provider: adafruit
+product_id: '6561'
+title: UnexpectedMaker TinyC6[D] ESP32-C6 dev board with Dual Antenna
+product_url: https://www.adafruit.com/product/6561
+board_type: development
+description: 'Description UnexpectedMaker''s TinyPICO[D] is one of the the world’s
+  smallest, fully-featured ESP32 development board, designed to unlock the power of
+  the ESP32’s dual-core 240MHz and internet connectivity, in a package smaller than
+  your thumb! TinyC6[D] is the TinyPICO you know, re-designed with the Series[D] upgrades:
+  an onboard antenna and a u.FL connector on the same board, switchable from your
+  code, an I2C fuel gauge for accurate battery monitoring & a new ultra low power
+  1010 NeoPixel RGB LED. Your very own TinyC6[D] with USB-C and with MicroPython pre-installed.
+  Comes with unassembled male headers and a JST PH battery connector. The developers
+  behind UnexpectedMaker have filled every nook on this board, packing a massive 700mA
+  3.3V regulator, on-board battery management, an RGB LED, 8MB of Flash, and 17 GPIO!
+  TinyC6[D] is tuned for ultra-low current use, dropping as low as 20uA when in deep
+  sleep. Optimized power path and power management: TinyPICO has been designed with
+  two isolated power paths: a 5V path and a 3.3V path. Any components that are not
+  needed for operation via battery or via the 3.3 V power pin are isolated within
+  the 5V power path and are totally shut down when no USB cable is plugged in. In
+  fact, even the power & charge LEDs are shut down when no 5 V power source is present.
+  Deep sleep has been optimized for all development platforms, and though they have
+  seen it go as low as 10 uA, their official current rating in deep sleep is 20 uA.
+  TinyPICO includes'
+guides: []
+links:
+  https://github.com/tinypico: GitHub repository
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/6561
+  candidates: []
+- page: https://www.adafruit.com/product/6561
+  candidates: []
+- page: https://github.com/orgs/adafruit/repositories?q=esp32-c6
+  candidates:
+  - https://github.com/adafruit/Adafruit-ESP32-C6-Feather-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=esp32-c6
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 11
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-ESP32-C6-Feather-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Feather ESP32-C6
+    board: Adafruit Feather ESP32-C6
+    board_name: UnexpectedMaker TinyC6[D] ESP32-C6 dev board with Dual Antenna
+    board_url: https://github.com/adafruit/Adafruit-ESP32-C6-Feather-PCB/blob/main/Adafruit%20Feather%20ESP32-C6.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Manufacturer or third-party board identity is unconfirmed
+  candidates:
+  - repository: adafruit/Adafruit-ESP32-C6-Feather-PCB
+    git_ref: main
+    path: Adafruit Feather ESP32-C6.brd
+    evidence: []
+    reason: Manufacturer or third-party board identity is unconfirmed

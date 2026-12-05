@@ -1,0 +1,61 @@
+provider: adafruit
+product_id: '5712'
+title: Adafruit Feather RP2040 RFM69 Packet Radio - 868 or 915MHz - RadioFruit and
+  STEMMA QT
+product_url: https://www.adafruit.com/product/5712
+board_type: breakout
+description: Description This is the Adafruit Feather RP2040 RFM69 Packet Radio (868
+  or 915 MHz). We call these RadioFruits , our take on an microcontroller with packet
+  radio transceiver with built-in USB and battery charging. It's an Adafruit Feather
+  RP2040 with a RFM69HCW 900MHz radio module cooked in! Great for making wireless
+  networks that are more flexible than Bluetooth® LE and without the high power requirements
+  of WiFi. Feather is the development board specification from Adafruit, and like
+  its namesake, it is thin, light, and lets you fly! We designed Feather to be a new
+  standard for portable microcontroller cores. We have other boards in the Feather
+  family, check'em out here . It's kinda like we took our RP2040 Feather and RFM69
+  900MHz breakout board and glued them together. You get all the pins for use on the
+  Feather, the Lipoly battery support, USB C power / data, onboard NeoPixel, 8MB of
+  FLASH for storing code and files, and then with the 8 unused pins, we wired up all
+  the DIO pins on the RFM module. There's even room left over for a STEMMA QT connector
+  an a uFL connector for connecting larger antennas. This is the 900 MHz RFM69 packet
+  radio version, which can be used for either 868MHz or 915MHz transmission/reception
+  - the exact radio frequency is determined when you load the software since it can
+  be tuned around dynamically. Despite calling it a 'packet' radio (and it does send
+  packets of data) the RFM69 can also be used for non-packetized radio transmission
+  and reception. A
+guides:
+- https://learn.adafruit.com/feather-rp2040-rfm69
+links:
+  https://learn.adafruit.com/feather-rp2040-rfm69: 'Primary Guide: Adafruit Feather
+    RP2040 RFM69'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/feather-rp2040-rfm69/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-RP2040-RFM-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-RP2040-RFM-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Feather RP2040 RFM
+    board: Adafruit Feather RP2040 RFM
+    board_name: Adafruit Feather RP2040 RFM69 Packet Radio - 868 or 915MHz - RadioFruit
+      and STEMMA QT
+    board_url: https://github.com/adafruit/Adafruit-Feather-RP2040-RFM-PCB/blob/main/Adafruit%20Feather%20RP2040%20RFM.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/feather-rp2040-rfm69/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 159
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-rp2040-rfm-pcb
+    git_ref: main
+    path: Adafruit Feather RP2040 RFM.brd
+    evidence:
+    - rp2040

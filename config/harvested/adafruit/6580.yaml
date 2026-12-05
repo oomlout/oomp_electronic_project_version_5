@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '6580'
+title: Adafruit Newxie Nine Controller Board - No Displays Included
+product_url: https://www.adafruit.com/product/6580
+board_type: development
+description: 'Description The Newxie Nine is a 9" x 1.25" controller board that drives
+  NINE Adafruit 1.14" 240x135 Color Newxie TFT Displays . We originally designed it
+  to either function as a TFT menorah (yes, technically a hannukiah because it has
+  9 not 7 lights), or a desk clock with animated digits. But there''s probably other
+  ridiculous possibilities! (Pack of virtual pets? Home assistant remote control?
+  Sensor instrument panel? Tracker for 9 stocks? Memory game?) The main board has
+  an ESP32-S3 driver module with 4MB flash and 2MB PSRAM, so that will give you WiFi
+  for wireless time-sync or other data transfer. The S3 also has BLE support, if desired.
+  Each display has separate chip-select and backlight control pins. All nine share
+  a D/C line, while clock and data are shared within two groups: five displays on
+  one SPI bus and four on the other. Both buses can transfer data simultaneously using
+  DMA for faster display updates. The 1.14" TFT Newxies themselves are sold separately
+  and plug into the 2x7 sockets up top. Fill as many as you like, up to 9. For user
+  interactivity, there''s a capacitive touch pad in front of each display, read by
+  an MPR121 , so you can use that to select different modes or turn on/off each display.
+  There''s also a separate Stemma QT I2C port on the end for adding more sensors,
+  or an external RTC if you don''t want to use WiFi for time sync. There''s also a
+  reset button, and an on/off switch. The ''boot'' button can get into the bootloader
+  or be used to switch modes sepa'
+guides: []
+links:
+  https://cdn-shop.adafruit.com/product-files/6580/P6580+esp32-s3-mini-1_mini-1u_datasheet_en.pdf: Datasheet
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/6580
+  candidates: []
+- page: https://github.com/orgs/adafruit/repositories?q=Newxie%20Nine%20Controller%20Board
+  candidates:
+  - https://github.com/adafruit/Adafruit-Newxie-Nine-Controller-Board-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Newxie-Nine-Controller-Board-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Newxie Nine Controller Board rev A
+    board: Adafruit Newxie Nine Controller Board rev A
+    board_name: Adafruit Newxie Nine Controller Board - No Displays Included
+    board_url: https://github.com/adafruit/Adafruit-Newxie-Nine-Controller-Board-PCB/blob/main/Adafruit%20Newxie%20Nine%20Controller%20Board%20rev%20A.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Newxie%20Nine%20Controller%20Board
+listing_url: https://www.adafruit.com/new
+listing_position: 5
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-newxie-nine-controller-board-pcb
+    git_ref: main
+    path: Adafruit Newxie Nine Controller Board rev A.brd
+    evidence:
+    - controller
+    - newxie
+    - nine

@@ -1,0 +1,62 @@
+provider: adafruit
+product_id: '6491'
+title: Adafruit VCNL4030 Proximity and Lux Sensor - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6491
+board_type: sensor
+description: Description The VCNL4030 is a handy two-in-one sensor, with a proximity
+  sensor that works from 0 to 300mm (about 12 inches) and light sensor with range
+  of 0.004 to 16,768 lux . We've all been there. That thing is close but how close?
+  When you need to measure a small distance with reasonable accuracy, such as the
+  rough height of particularly calm bumble bee, the VCNL4030 Proximity Sensor from
+  Vishay can do that for you. If perchance you also needed to measure the amount of
+  light at the same time, perhaps to let the bee to know if it's time for bed, you're
+  in luck! The VCNL4030 can do that too (bumble bee not included, we tried putting
+  it in the anti-static bag but it started buzzing in a threatening manner) Note there's
+  quite a few chips in the VCNL4xxx series, with varying ranges and prices. While
+  the sensors look and sound similar, the firmware for these chips is not identical,
+  so you cannot swap the VCNL4030 for VCNL4040 or others without recompiling with
+  the respective libraries! The VCNL4030 has a nice set of configuration knobs that
+  let you tweak both the proximity sensor (PS) and light sensor (ALS) - for example
+  integration time, dynamic range and sensitivity. Higher integration times mean slower
+  conversion but you can measure dimmer light more precisely. Conversely shorter times
+  mean fast conversion, and can measure brighter lights without oversaturating the
+  sensor. For proximity you can also set up the duty cycle and built-in IR LED current.
+  This lets you balance conv
+guides:
+- https://learn.adafruit.com/adafruit-vcnl4030-proximity-and-lux-sensor
+links:
+  https://github.com/adafruit/?q=vcnl4030&type=all&language=&sort=: Just wire up to
+    your favorite micro and you can use our CircuitPython/Python or Arduino drivers
+    to easily interface with the VCNL4030
+  https://learn.adafruit.com/adafruit-vcnl4030-proximity-and-lux-sensor: 'Primary
+    Guide: Adafruit VCNL4030 Proximity and Lux Sensor'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-vcnl4030-proximity-and-lux-sensor/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-VCNL4030-Proximity-and-Lux-Sensor-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-VCNL4030-Proximity-and-Lux-Sensor-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit VCNL4030 Proximity and Lux Breakout
+    board: Adafruit VCNL4030 Proximity and Lux Breakout
+    board_name: Adafruit VCNL4030 Proximity and Lux Sensor - STEMMA QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-VCNL4030-Proximity-and-Lux-Sensor-PCB/blob/main/Adafruit%20VCNL4030%20Proximity%20and%20Lux%20Breakout.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-vcnl4030-proximity-and-lux-sensor/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 50
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-vcnl4030-proximity-and-lux-sensor-pcb
+    git_ref: main
+    path: Adafruit VCNL4030 Proximity and Lux Breakout.brd
+    evidence:
+    - vcnl4030

@@ -1,0 +1,67 @@
+provider: sparkfun
+product_id: LCD-29530
+title: SparkFun Qwiic OLED Display (1.5 in., 128x128)
+product_url: https://www.sparkfun.com/sparkfun-qwiic-oled-display-1-5-in-128x128.html
+board_type: breakout
+description: 'Product Overview The SparkFun Qwiic OLED Display offers a sharp, professional
+  user interface in a compact 1.5-inch form factor. Featuring a 128x128-pixel resolution,
+  this monochrome white-on-black display uses Chip-on-Glass (COG) OLED technology,
+  providing a 1:1 aspect ratio and a high-pixel-density canvas ideal for custom graphics
+  and data plotting. Because OLED pixels emit their own light, no bulky backlight
+  is required, resulting in superior image quality and "deeper blacks" compared to
+  traditional LCDs. Versatile Connectivity Whether you need rapid prototyping or high-speed
+  data transfer, this board is designed to fit your workflow: Qwiic Connect System:
+  For the most straightforward integration, the board features two Qwiic connectors
+  capable of I 2 C communication. Simply plug it in using a Qwiic cable to start displaying
+  graphics and text immediately with no soldering or breadboarding required. SPI Capable:
+  If your application requires faster refresh rates, we have broken out standard 0.1"
+  pins for SPI communication * . By eliminating the need for a backlight, chip-on-glass
+  enables this display to remain thinner and more power-efficient than standard LCDs.
+  * Using SPI requires cutting traces on the back of the board and ensuring your microcontroller
+  uses 3.3V logic. This product features Qwiic Connectors. LEARN MORE PREVIOUS VERSIONS:
+  LCD-15890 - Discontinued'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_OLED_1.5in/introduction/
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_OLED_1.5in/introduction/: Hookup Guide
+  https://cdn.sparkfun.com/assets/1/4/2/3/8/SparkFun_Qwiic_OLED_1.5in.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/9/2/7/c/SparkFun_Qwiic_OLED_1.5in.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_Qwiic_OLED_1.5in: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-oled-display-1-5-in-128x128.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_OLED_1.5in
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_OLED_1.5in
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_OLED_1.5in
+    board: SparkFun_Qwiic_OLED_1.5in
+    board_name: SparkFun Qwiic OLED Display (1.5 in., 128x128)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_OLED_1.5in/blob/main/Hardware/SparkFun_Qwiic_OLED_1.5in.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-qwiic-oled-display-1-5-in-128x128.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=4&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_oled_1.5in
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_OLED_1.5in.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - Qwiic / QT connector
+    - '1'
+    - fun
+    - oled
+    - spark

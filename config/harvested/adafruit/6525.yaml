@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '6525'
+title: Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6525
+board_type: sensor
+description: 'Description The Adafruit TCS3448 (a.k.a TCS34488) Multi-Spectral Sensor
+  is a multi-channel spectrometer, which is a special type of light sensor that is
+  able to detect not only the amount of light present but also the amounts of light
+  within different wavelengths. This means that you can use it to detect much better
+  than the human eye is capable of, what color or colors of light is present. The
+  TCS3448 packs within its 3x2mm footprint 25 photodiodes that can detect 11 separate,
+  overlapping bands of visible light, plus one near infrared, one clear and a flicker
+  channel for 14 channels total. Compared to the AS7341, this sensor has 4 more light
+  channels - but you''ll need to use a new firmware driver since it''s not back-compatible.
+  The TCS3448 is ams Osram''s ''refresh'' of the AS7343 , so it''s an upgrade from
+  the AS7341 and has some slight improvements/changes over the AS7343: I2C address
+  changed from 0x39 to 0x59. Retuned optical filters: channel centers move by a few
+  nanometers and several visible channels have higher responsivity especially violet/blue
+  and the F8 far-red channel. Sensitivity is not higher everywhere; NIR response is
+  lower. Firmware is not 100% drop-in! You''ll need to recompile since the I2C address
+  has changed The multi-spectral color measuring capabilities of the TCS3448 can be
+  used to quantify the specific makeup of light, either emitted or reflective. It''s
+  kind of like a mini spectroscopy sensor. This is possible thanks to the impressive
+  collection of sensor'
+guides:
+- https://learn.adafruit.com/adafruit-tcs3448-14-channel-light-color-sensor-breakout
+links:
+  https://cdn-shop.adafruit.com/product-files/6525/P6525+TCS3448_DS001121_2-00.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-tcs3448-14-channel-light-color-sensor-breakout: 'Primary
+    Guide: Adafruit TCS3448 14-Channel Light / Color Sensor Breakout'
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-tcs3448-14-channel-light-color-sensor-breakout/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-TCS3448-14-Channel-Light-Color-Sensor-Breakout-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-TCS3448-14-Channel-Light-Color-Sensor-Breakout-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit TCS3448 14-Channel Light Color Sensor Breakout rev
+      E
+    board: Adafruit TCS3448 14-Channel Light Color Sensor Breakout rev E
+    board_name: Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-TCS3448-14-Channel-Light-Color-Sensor-Breakout-PCB/blob/main/Adafruit%20TCS3448%2014-Channel%20Light%20Color%20Sensor%20Breakout%20rev%20E.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-tcs3448-14-channel-light-color-sensor-breakout/downloads
+listing_url: https://www.adafruit.com/new
+listing_position: 22
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-tcs3448-14-channel-light-color-sensor-breakout-pcb
+    git_ref: main
+    path: Adafruit TCS3448 14-Channel Light Color Sensor Breakout rev E.brd
+    evidence:
+    - tcs3448

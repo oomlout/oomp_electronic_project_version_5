@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: SEN-31767
+title: SparkFun 6DoF IMU Breakout - BMI330 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-6dof-imu-breakout-bmi330-qwiic.html
+board_type: breakout
+description: 'Product Overview The SparkFun 6DoF IMU Qwiic Breakout delivers precise
+  acceleration and angular rate measurements, plus an intelligent, on-chip, motion-triggered
+  interrupt engine that provides power-efficient motion tracking in a 1-inch-by-1-inch
+  package. This 16-bit IMU sensor can be easily incorporated into your next project
+  via solderless Qwiic connectors and handles complex tasks like step counting and
+  tap detection internally, so your microcontroller is free to manage other operations.
+  Oh, yeah, and it can beat the heat by operating at up to 105°C Smart Motion Interrupts
+  & Measurements What sets Bosch Sensortec''s BMI330 apart from other 6DoF IMUs is
+  its on-chip interrupt engine and extensive measurement capabilities. Instead of
+  forcing your main microcontroller to constantly poll for data, this IMU runs in
+  a low-power state while actively monitoring for specific motion events. Built-in
+  Detection: Uses integrated smart algorithms for motion detection, step counting,
+  orientation sensing, and single, double, or triple tap detection. Configurable Ranges:
+  Includes a 3-axis accelerometer with four configurable measurement ranges of ±2g,
+  ±4g, ±8g, and ±16g, alongside a 3-axis gyroscope with five configurable measurement
+  ranges of ±125°/s, ±250°/s, ±500°/s, ±1000°/s, and ±2000°/s. Hardware Synchronization:
+  Provides sensor timestamps to synchronize data between the IMU and your host device,
+  alongside two programmable I/O pins routed directly to standard PTH pads. The BMI330
+  also '
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_IMU_BMI330
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_IMU_BMI330: Hookup Guide
+  https://cdn.sparkfun.com/assets/1/2/c/9/e/SparkFun_Qwiic_IMU_BMI330.pdf: Schematic
+  https://cdn.sparkfun.com/assets/4/1/f/7/a/BMI330.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/3/e/d/2/1/SparkFun_Qwiic_IMU_BMI330.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_BMI330_Arduino_Library: SparkFun BMI330 Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_Qwiic_IMU_BMI330: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-6dof-imu-breakout-bmi330-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_IMU_BMI330
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_IMU_BMI330
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_IMU_BMI330
+    board: SparkFun_Qwiic_IMU_BMI330
+    board_name: SparkFun 6DoF IMU Breakout - BMI330 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_IMU_BMI330/blob/main/Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-6dof-imu-breakout-bmi330-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 8
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_imu_bmi330
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - bmi330
+    - Qwiic / QT connector

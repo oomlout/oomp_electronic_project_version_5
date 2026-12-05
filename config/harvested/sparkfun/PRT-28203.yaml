@@ -1,0 +1,60 @@
+provider: sparkfun
+product_id: PRT-28203
+title: SparkFun Qwiic 5V Boost - AP3012K
+product_url: https://www.sparkfun.com/sparkfun-qwiic-5v-boost-ap3012k.html
+board_type: breakout
+description: Product Overview The SparkFun Qwiic 5V Boost simplifies interfacing 5V
+  I2C devices with the 3.3V Qwiic ecosystem. It takes the 3.3V I2C signals and power
+  from its Qwiic connectors and boosts them to 5V, available on the PTH pins. This
+  is perfect for powering peripherals like RGB LEDs or DC fans commonly used in SPS30
+  , SEN54 , and SEN55 air quality and particulate matter sensors. To make this board
+  more compatible with our Qwiic ecosystem, it features 3V3/5V jumpers that allow
+  you to independently set the logic levels of the I2C signals on the PTH pins. This
+  enables connection to I2C devices that require either 3.3V or 5V for their power
+  and communication needs. Furthermore, the TTL-based logic-level shifting mechanism
+  can also be applied to other communication interfaces, such as serial buses, mirroring
+  the capability of our SparkFun Single Supply Logic Level Converter . This product
+  features Qwiic Connectors. LEARN MORE
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_5V_Boost_AP3012K
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_5V_Boost_AP3012K: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_Qwiic_5V_Boost_AP3012K/assets/board_files/schematic.pdf: Schematic
+  https://www.diodes.com/datasheet/download/AP3012.pdf: Datasheet
+  https://docs.sparkfun.com/SparkFun_Qwiic_5V_Boost_AP3012K/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Qwiic_5V_Boost_AP3012K: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-5v-boost-ap3012k.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_5V_Boost_AP3012K
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_5V_Boost_AP3012K
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_5V_Boost_AP3012K
+    board: SparkFun_Qwiic_5V_Boost_AP3012K
+    board_name: SparkFun Qwiic 5V Boost - AP3012K
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_5V_Boost_AP3012K/blob/main/Hardware/SparkFun_Qwiic_5V_Boost_AP3012K.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-qwiic-5v-boost-ap3012k.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=10&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 14
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_5v_boost_ap3012k
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_5V_Boost_AP3012K.kicad_pcb
+    evidence:
+    - ap3012k
+    - Qwiic / QT connector

@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '6498'
+title: Adafruit MAX44009 Wide-range Lux Light Sensor - 188,000 Lux Max - STEMMA QT
+  / Qwiic
+product_url: https://www.adafruit.com/product/6498
+board_type: sensor
+description: 'Description This is an easy to use lux sensor, and features an ultra-wide
+  22-bit dynamic range from 0.045 lux to 188,000 lux. That means you can use the Adafruit
+  MAX44009 Wide-range Lux Sensor in darkness or in bright outdoors sun, without having
+  to tweak the integration time or gain: the sensor will auto-range for you so you
+  get smooth readings no matter the light level. Most light sensors just give you
+  a number for brighter/darker ambient lighting. The MAX44009 makes your life easier
+  by calculating the lux, which is an SI unit for light. You''ll get more consistent
+  readings between multiple sensors because you aren''t dealing with some unit-less
+  values. The sensor has 22-bit dynamic range for ambient light detection from 0.045 lux
+  to about 188 klux with resolution down to  0.045 per least-significant-bit. It does
+  come with software-adjustable integration times, or you can have it auto-range for
+  you. Interfacing is easy - this sensor uses plain, universal I2C. We put this sensor
+  on a breakout board with a 3.3V regulator and logic level shifter so you can use
+  it with 3.3V or 5V power/logic microcontrollers. We have written libraries for Arduino (C/C++) as
+  well as CircuitPython (Python 3) so you can use this sensor with just about any
+  kind of device, even a Raspberry Pi! As if that weren''t enough, we''ve also added
+  SparkFun qwiic compatible STEMMA QT connectors for the I2C bus so you don''t even
+  need to solder. Just wire up to your favorite micro with a plug-and-play cable to
+  get '
+guides:
+- https://learn.adafruit.com/adafruit-max44009-lux-light-sensor
+links:
+  https://github.com/adafruit/?q=max44009&type=all&language=&sort=: We have written
+    libraries for Arduino (C/C++) as well as CircuitPython (Python 3)
+  https://learn.adafruit.com/adafruit-max44009-lux-light-sensor: 'Primary Guide: Adafruit
+    MAX44009 Lux Light Sensor'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-max44009-lux-light-sensor/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-MAX44009-Lux-Light-Sensor-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-MAX44009-Lux-Light-Sensor-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit MAX44009 Lux Light Sensor
+    board: Adafruit MAX44009 Lux Light Sensor
+    board_name: Adafruit MAX44009 Wide-range Lux Light Sensor - 188,000 Lux Max -
+      STEMMA QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-MAX44009-Lux-Light-Sensor-PCB/blob/main/Adafruit%20MAX44009%20Lux%20Light%20Sensor.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-max44009-lux-light-sensor/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 47
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-max44009-lux-light-sensor-pcb
+    git_ref: main
+    path: Adafruit MAX44009 Lux Light Sensor.brd
+    evidence:
+    - max44009

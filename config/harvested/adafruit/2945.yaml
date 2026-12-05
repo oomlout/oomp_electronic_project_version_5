@@ -1,0 +1,83 @@
+provider: adafruit
+product_id: '2945'
+title: NeoPixel FeatherWing - 4x8 RGB LED Add-on For All Feather Boards
+product_url: https://www.adafruit.com/product/2945
+board_type: breakout
+description: 'Description A Feather board without ambition is a Feather board without
+  FeatherWings! This is the NeoPixel FeatherWing, a 4x8 RGB LED Add-on For All Feather
+  Boards ! Using our Feather Stacking Headers or Feather Female Headers you can connect
+  a FeatherWing on top or bottom of your Feather board and make your Feather board
+  strut like a peacock at a rave. Put on your sunglasses before staring into these
+  32 configurable eye-blistering RGB LEDs. Arranged in a 4x8 matrix, each pixel is
+  individually addressable. Only one pin is required to control all the LEDs. On the
+  bottom we have jumpers for the DIN line to any of the I/O pins on a Feather. Works
+  with any/all of our Feathers! You can cut the default jumper trace and use any pin
+  you like. (In particular, the default pin for Feather Huzzah ESP8266 must be moved,
+  try pin #15!) To make it easy to start, the LEDs are by default powered from either
+  the USB power line or Battery power line, whichever is higher. Two Schottky diodes
+  are used to switch between the two. This power arrangement is able to handle 1 Amp
+  of constant current draw and maybe 2A peak, so not a good way to make a flashlight.
+  It''s better for colorful effects. A level-up shifter converts the 3.3V logic of
+  the Feather to the power line voltage. If, say, you need MORE blinky, you can chain
+  these together. For the second Wing, connect the DIN connection to the first Wing''s DOUT.
+  Also connect a ground pin together and power with an independant 5V supply to keep
+  from loadi'
+guides:
+- https://learn.adafruit.com/adafruit-neopixel-featherwing
+links:
+  https://learn.adafruit.com/adafruit-neopixel-featherwing: 'Primary Guide: Adafruit
+    NeoPixel FeatherWing'
+  https://learn.adafruit.com/adafruit-neopixel-featherwing/download: Schematic, EagleCAD
+    PCB files, and Fritzing available in the product tutorial
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/2945
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=NeoPixel%20FeatherWing
+  candidates:
+  - https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=NeoPixel%20FeatherWing
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 36
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-NeoPixel-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit NeoPixel FeatherWing
+    board: Adafruit NeoPixel FeatherWing
+    board_name: NeoPixel FeatherWing - 4x8 RGB LED Add-on For All Feather Boards
+    board_url: https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB/blob/master/Adafruit%20NeoPixel%20FeatherWing.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-neopixel-featherwing-pcb
+    git_ref: master
+    path: Adafruit NeoPixel FeatherWing.brd
+    evidence:
+    - neo
+    - pixel
+    - wing
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source
+project:
+  github_user: adafruit
+  github_repository: Adafruit-NeoPixel-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit NeoPixel FeatherWing
+    board: Adafruit NeoPixel FeatherWing
+    board_name: NeoPixel FeatherWing - 4x8 RGB LED Add-on For All Feather Boards
+    board_url: https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB/blob/master/Adafruit%20NeoPixel%20FeatherWing.brd
+    source_format: eagle

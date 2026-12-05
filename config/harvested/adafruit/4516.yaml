@@ -1,0 +1,74 @@
+provider: adafruit
+product_id: '4516'
+title: Adafruit Feather nRF52840 Sense
+product_url: https://www.adafruit.com/product/4516
+board_type: development
+description: 'Description The Adafruit Feather Bluefruit Sense takes our popular Feather
+  nRF52840 Express and adds a smorgasbord of sensors to make a great wireless sensor
+  platform. This Feather microcontroller comes with Bluetooth® Low Energy and native
+  USB support featuring the nRF52840!  This Feather is an ''all-in-one'' Arduino-compatible
+  + Bluetooth® Low Energy with built in USB plus battery charging. With native USB
+  it works great with CircuitPython, too. Like the Feather nRF52840, this chip comes
+  with Arduino IDE support - you can program the nRF52840 chip directly to take full
+  advantage of the Cortex-M4 processor, and then calling into the Nordic SoftDevice
+  radio stack when you need to communicate over BLE. Since the underlying API and
+  peripherals are the same for the ''832 and ''840, you can supercharge your older
+  nRF52832 projects with the same exact code, with a single recompile! This Feather
+  is also a BLE-friendly CircuitPython board ! CircuitPython works best with disk
+  drive access, and this is the only BLE-plus-USB-native chip that has the memory
+  to handle running a little Python interpreter. The massive RAM and speedy Cortex
+  M4F chip make this a good match. Make centrals or peripherals with the ease of CircuitPython.
+  A chorus of supporting sensors surround the module so you can do all sorts of environmental
+  and motion sensing: ST Micro series 9-DoF motion - LSM6DS3TR-C Accel/Gyro + LIS3MDL
+  magnetometer APDS9960 Proximity, Light, Color, and Gesture Sensor PDM Microphone
+  sound sen'
+guides:
+- https://learn.adafruit.com/adafruit-feather-sense
+links:
+  https://learn.adafruit.com/adafruit-feather-sense: 'Primary Guide: Adafruit Feather
+    nRF52840 Sense'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-feather-sense/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-nRF52840-Sense-PCB
+- page: https://github.com/orgs/adafruit/repositories?q=nrf52840
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-nRF52840-Sense-PCB
+  - https://github.com/adafruit/Adafruit-ItsyBitsy-nRF52840-Express-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=nrf52840
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 285
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-ItsyBitsy-nRF52840-Express-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit ItsyBitsy nRF52840 Express
+    board: Adafruit ItsyBitsy nRF52840 Express
+    board_name: Adafruit Feather nRF52840 Sense
+    board_url: https://github.com/adafruit/Adafruit-ItsyBitsy-nRF52840-Express-PCB/blob/master/Adafruit%20ItsyBitsy%20nRF52840%20Express.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: adafruit/adafruit-feather-nrf52840-sense-pcb
+    git_ref: master
+    path: Adafruit Feather nRF52840 Sense Rev C.brd
+    evidence:
+    - nrf52840
+  - repository: adafruit/adafruit-feather-nrf52840-sense-pcb
+    git_ref: master
+    path: Adafruit Feather nRF52840 Sense.brd
+    evidence:
+    - nrf52840
+  - repository: adafruit/adafruit-itsybitsy-nrf52840-express-pcb
+    git_ref: master
+    path: Adafruit ItsyBitsy nRF52840 Express.brd
+    evidence: []
+    reason: Different board family
+  revision: c

@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: DEV-28021
+title: SparkFun Serial MP3 Player Shield - MY1690X-16S
+product_url: https://www.sparkfun.com/sparkfun-serial-mp3-player-shield-my1690x.html
+board_type: breakout
+description: Product Overview The SparkFun MY1690X Serial MP3 Player Shield is an
+  awesome decoder that can store music files onto a standard microSD card, allowing
+  you to add music or sound effects to any project. With this board, you can pull
+  MP3 and WAV files from a microSD card and play them using only one shield, effectively
+  turning any Arduino into a fully functional stand-alone audio player! The MY1690X
+  is controlled through a serial UART port. With a memory card (up to 32GB) formatted
+  to FAT16 or FAT32, the MY1690X decodes MP3 and WAV files and outputs audio to a
+  TRRS connector. You will just need a pair of headphones to jam out to your favorite
+  tunes. A USB-C connector is populated to mount the microSD card to a computer easily.
+  ESD protection diodes and 5V/1A resettable are included for protection. Once it
+  shows up as a drive, audio files can be added or removed from the memory card. Up
+  to 65536 tracks can be loaded and played back from the memory card. Schottky diodes
+  are also included for protection when powering the shield through the USB-C connector
+  or an Arduino's 5V pin. The MY1690 is a serial device and is *not* I2C compatible,
+  but a horizontal Qwiic connector is included to allow users access to the I2C bus
+  on an Arduino that may not already have a Qwiic connector. Easy access to the reset
+  pin is provided with the reset button populated. Status LEDs for power and playback
+  are also included. This shield does not have headers installed. We recommend the
+  Arduino R3 Stackable
+guides:
+- https://docs.sparkfun.com/SparkFun_Serial_MP3_Player_Shield-MY1690X/
+links:
+  https://docs.sparkfun.com/SparkFun_Serial_MP3_Player_Shield-MY1690X/: Hookup Guide
+  https://cdn.sparkfun.com/assets/5/4/5/3/0/SparkFun_Serial_MP3_Player_Shield_MY1690X.pdf: Schematic
+  https://cdn.sparkfun.com/assets/f/b/c/f/0/MY1690X___16S_MP3_Decoder_IC_User_Manual.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/c/2/f/1/1/SparkFun_Serial_MP3_Player_Shield_MY1690X.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_MY1690_MP3_Decoder_Arduino_Library/: Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_Serial_MP3_Player_Shield-MY1690X: GitHub Hardware
+    Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-serial-mp3-player-shield-my1690x.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Serial_MP3_Player_Shield-MY1690X
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Serial_MP3_Player_Shield-MY1690X
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Serial_MP3_Player_Shield_MY1690X
+    board: SparkFun_Serial_MP3_Player_Shield_MY1690X
+    board_name: SparkFun Serial MP3 Player Shield - MY1690X-16S
+    board_url: https://github.com/sparkfun/SparkFun_Serial_MP3_Player_Shield-MY1690X/blob/main/Hardware/SparkFun_Serial_MP3_Player_Shield_MY1690X.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-serial-mp3-player-shield-my1690x.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=11&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 15
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_serial_mp3_player_shield-my1690x
+    git_ref: main
+    path: Hardware/SparkFun_Serial_MP3_Player_Shield_MY1690X.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - mp3

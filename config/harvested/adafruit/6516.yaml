@@ -1,0 +1,64 @@
+provider: adafruit
+product_id: '6516'
+title: Adafruit GP8403 Breakout Board I2C DAC with 12V Booster + NVM - STEMMA QT /
+  qwiic
+product_url: https://www.adafruit.com/product/6516
+board_type: breakout
+description: Description We stock a bunch of DAC boards here at the 'fruit - these
+  are chips that will take I2C or SPI and pop out an analog voltage. We have single
+  channels like the MCP4725 and even quad channel like MCP4728 , but one thing most
+  DACs have in common is they max out at whatever the input power is for the chip,
+  which is usually 3V or 5V. The Adafruit GP8403 Breakout Board is a funky exception
+  - it has the ability to output 0-10V analog voltages, so it's useful for devices
+  that have wide voltage input ranges - like audio or op-amps. Note that the DAC outputs
+  have 10uF caps on them (as indicated by the datasheet), so they aren't going to
+  be terribly fast - best for bias setting maybe, instead of trying to generate fast
+  sine waves! The GP8402 chip has a built-in I2C-to-analog signal converter that linearly
+  converts 12-bit digital values from 0x000 to 0xFFF into two independent analog voltage
+  outputs of 0–5V or 0–10V, with an output voltage error of 0.2%. This chip is great
+  for when you need wide / high voltage range outputs thanks to its built-in booster,
+  we also provide the 12V output from the small on-board DC/DC converter, you can
+  grab up to 100mA if you need to power something externally. On the back are three
+  A0, A1, and A2 address selection jumpers, so you can connect up to 8 of these DACs
+  on one I2C bus, for up to 16 DAC outputs. Also included is a 6-pin header, for use
+  in a breadboard. Works with both 3.3V or 5V logic, that is handled separately than
+  the boosted DAC ou
+guides:
+- https://learn.adafruit.com/adafruit-gp8403-i2c-dac-with-12v-booster
+links:
+  https://github.com/adafruit/?q=gp8403&type=all&language=&sort=: We have easy-to-use
+    Arduino and Python/CircuitPython libraries and examples
+  https://cdn-shop.adafruit.com/product-files/6516/P6516+Datasheet.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-gp8403-i2c-dac-with-12v-booster: 'Primary Guide:
+    Adafruit GP8403 I2C DAC with 12V Booster'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-gp8403-i2c-dac-with-12v-booster/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-GP8403-Breakout-Board-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-GP8403-Breakout-Board-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit GP8403 Breakout Board rev B
+    board: Adafruit GP8403 Breakout Board rev B
+    board_name: Adafruit GP8403 Breakout Board I2C DAC with 12V Booster + NVM - STEMMA
+      QT / qwiic
+    board_url: https://github.com/adafruit/Adafruit-GP8403-Breakout-Board-PCB/blob/main/Adafruit%20GP8403%20Breakout%20Board%20rev%20B.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-gp8403-i2c-dac-with-12v-booster/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 28
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-gp8403-breakout-board-pcb
+    git_ref: main
+    path: Adafruit GP8403 Breakout Board rev B.brd
+    evidence:
+    - gp8403

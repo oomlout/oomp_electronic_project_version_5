@@ -1,0 +1,61 @@
+provider: adafruit
+product_id: '5020'
+title: Adafruit NeoKey Trinkey - USB NeoPixel Mechanical Key Switch
+product_url: https://www.adafruit.com/product/5020
+board_type: development
+description: Description It's half USB Key, half Adafruit Trinket, half mechanical
+  keeb ... it's NeoKey Trinkey , the circuit board with a Trinket M0 heart, a NeoPixel
+  glow, and a Cherry MX-compatible. We were inspired by single-key macro pads we've
+  seen. So we thought, hey what if we made something like that that plugs right into
+  your computer's USB port, with a fully programmable color NeoPixel? And this is
+  what we came up with! The PCB is designed to slip into any USB A port on a computer
+  or laptop. There's an ATSAMD21 microcontroller on board with just enough circuitry
+  to keep it happy. One pin of the microcontroller connects to a Cherry MX-compatible
+  switch. Another connects to a NeoPixel LED. The third pin can be used as a capacitive
+  touch input. A reset button lets you enter bootloader mode if necessary. That's
+  it! The SAMD21 can run CircuitPython or Arduino very nicely - with existing NeoPixel
+  and our FreeTouch libraries for the capacitive touch input. Over the USB connection
+  you can have serial, MIDI or HID connectivity. The NeoKey Trinkey is perfect for
+  simple projects that can use a few user inputs and colorful output. Maybe you'll
+  set it up as a macro-controller, or a password-enterer, or an Escape key for your
+  MacBook. Please note this board DOES NOT come with a key soldered in - we expect
+  folks to pick their favorite MX-compatible key switch and key cap! Two solder points
+  and you're done. We think it's just an adorable little board, small and durable
+  and inexpensive enough t
+guides:
+- https://learn.adafruit.com/adafruit-neokey-trinkey
+links:
+  https://learn.adafruit.com/adafruit-neokey-trinkey: 'Primary Guide: Adafruit NeoKey
+    Trinkey'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-neokey-trinkey/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-NeoKey-Trinkey-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-NeoKey-Trinkey-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit NeoKey Trinkey
+    board: Adafruit NeoKey Trinkey
+    board_name: Adafruit NeoKey Trinkey - USB NeoPixel Mechanical Key Switch
+    board_url: https://github.com/adafruit/Adafruit-NeoKey-Trinkey-PCB/blob/main/Adafruit%20NeoKey%20Trinkey.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-neokey-trinkey/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 164
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-neokey-trinkey-pcb
+    git_ref: main
+    path: Adafruit NeoKey Trinkey.brd
+    evidence:
+    - key
+    - neo
+    - trinkey

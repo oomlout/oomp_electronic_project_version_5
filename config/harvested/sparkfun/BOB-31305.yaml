@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: BOB-31305
+title: SparkFun I2C Digital-to-Analog Converter Breakout - MCP4725
+product_url: https://www.sparkfun.com/sparkfun-i2c-dac-breakout-mcp4725-1.html
+board_type: breakout
+description: 'Product Overview While most microcontrollers only simulate an analog
+  voltage using Pulse Width Modulation, this breakout board allows you to generate
+  a true analog signal. The SparkFun MCP4725 Digital-to-Analog Converter (DAC) Breakout
+  provides accurate, 12-bit analog voltage output via I 2 C and features onboard EEPROM
+  to store settings even after power loss. This makes it a great choice for a wide
+  variety of electronics projects where standard digital signals can''t quite give
+  you what you need. Designed for Easy Use This version of the MCP4725 Breakout updates
+  the board''s overall footprint to make the mounting holes much easier to use. As
+  a result, a few parts have shifted on the board, but the overall functionality remains
+  the same. Complete Access: All pins are broken out to 0.1-inch pitch headers, providing
+  convenient connectivity options for prototyping and experimentation. This gives
+  you easy access to VCC, SCL, SDA, multiple GND pins, and the Signal OUT pin. Easy
+  Probing: The dedicated Signal OUT and GND pins are grouped together. Connecting
+  an oscilloscope or other testing equipment directly to the board is very easy. Multiple
+  Devices: If you plan to run multiple DACs on the same I 2 C bus, the onboard pull-up
+  resistors can be easily disabled by cutting the traces on the jumper pad on the
+  back of the board. Whether you are building a custom synthesizer or replacing a
+  PWM signal with a smooth sine wave, this breakout board gives your microcontroller
+  a source of true a'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/d/c/2/2/f/MCP4725_Breakout_v14-Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/datasheets/BreakoutBoards/MCP4725_2009.pdf: Datasheet (MCP4725)
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/6/1/4/1/9/MCP4725-12-Bit-Digital-to-Analog-Converter-with-EEPROM-Memory-DS20002039.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_MCP4725_Arduino_Library: Arduino Library
+  https://github.com/sparkfun/qwiic_mcp4725_py: Python Package
+  https://github.com/sparkfun/MCP4725_Breakout/tree/v14: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-i2c-dac-breakout-mcp4725-1.html
+  candidates:
+  - https://github.com/sparkfun/qwiic_mcp4725_py
+  - https://github.com/sparkfun/MCP4725_Breakout
+project:
+  github_user: sparkfun
+  github_repository: MCP4725_Breakout
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Hardware/MCP4725_Breakout
+    board: MCP4725_Breakout
+    board_name: SparkFun I2C Digital-to-Analog Converter Breakout - MCP4725
+    board_url: https://github.com/sparkfun/MCP4725_Breakout/blob/master/Hardware/MCP4725_Breakout.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-i2c-dac-breakout-mcp4725-1.html
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/mcp4725_breakout
+    git_ref: master
+    path: Hardware/MCP4725_Breakout.brd
+    evidence:
+    - mcp4725
+  - repository: sparkfun/mcp4725_breakout
+    git_ref: master
+    path: Production Files/MCP4725_Breakout-Panel-v14.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

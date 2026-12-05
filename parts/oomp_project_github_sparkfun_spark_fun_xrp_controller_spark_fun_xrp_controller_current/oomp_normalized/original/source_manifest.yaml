@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/SparkFun_XRP_Controller.git
+upstream_ref: main
+upstream_design: Hardware/SparkFun_XRP_Controller
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: b529f5668d037039018465be12d5efc1b59afa353c4e76edd2f5f367d7677883
+- archive_path: data/kicad_file.kicad_sch
+  path: working.kicad_sch
+  sha256: b286a8cd581cd6694e0891f02ee1287f962b4c4061d7e01624f22b116f86f40c
+- archive_path: data/kicad_file.kicad_pro
+  path: working.kicad_pro
+  sha256: 9293ed9d29c9c4f7bc1b65d77ac92db33195918647e34e33e83a85c9c2caa847
+warnings:
+- Legacy source acquisition recorded an error; see archived data/error.txt.
+- 'working.kicad_sch: unavailable local dependency connectors.kicad_sch'
+- 'working.kicad_sch: unavailable local dependency core.kicad_sch'
+- 'working.kicad_sch: unavailable local dependency peripherals.kicad_sch'
+- 'working.kicad_sch: unavailable local dependency power.kicad_sch'

@@ -1,0 +1,78 @@
+provider: sparkfun
+product_id: SEN-30480
+title: SparkFun Qwiic Soil Moisture Sensor (Capacitive)
+product_url: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-capacitive.html
+board_type: sensor
+description: Product Overview Tired of your soil moisture sensors corroding after
+  just a few weeks in the dirt? This capacitive version of the Qwiic Soil Moisture
+  Sensor solves this exact problem. Instead of relying on exposed metal leads that
+  degrade over time, this breakout measures moisture levels using a capacitive plate
+  safely embedded within the board, and managed by the CY8CMBR3102 Capsense® Express™
+  controller. This design makes it much more corrosion-resistant , ensuring a significantly
+  longer lifespan for your connected garden and agricultural projects. Measure Twice,
+  Water Once Soil moisture levels change drastically depending on how deep you measure.
+  To help you get the most accurate data possible, we added a convenient ruler directly
+  on the PCB with both Imperial and Metric units (inches and millimeters, respectively).
+  This allows you to track the exact depth of the sensor, ensuring your readings remain
+  consistent across different pots or after replanting. Visual Alerts & Qwiic Integration
+  Sometimes you just need to know if a plant needs water at a glance. The Capacitive
+  Soil Moisture Sensor features a blue STAT LED tied directly to the controller that
+  can be programmed to act as a visual indicator when moisture drops below your custom
+  threshold. Finally, all communication is handled via I 2 C through our plug-and-play
+  Qwiic Connect System , meaning no soldering is required! We have also provided code
+  packages for both the Arduino IDE and MicroPython that walk you through cal
+guides:
+- https://docs.sparkfun.com/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102/introduction/
+links:
+  https://docs.sparkfun.com/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102/introduction/: Hookup
+    Guide
+  https://cdn.sparkfun.com/assets/b/0/5/4/0/SparkFun_Qwiic_Soil_Moisture_Sensor_Capacitive.pdf: Schematic
+  ? https://cdn.sparkfun.com/assets/2/8/5/7/b/infineon-cy8cmbr3002-cy8cmbr3102-cy8cmbr3106s-cy8cmbr3108-cy8cmbr3110-cy8cmbr3116-datasheet-en.pdf
+  : Datasheet
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/7/7/1/3/d/SparkFun_Qwiic_Soil_Moisture_Sensor_Capacitive.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_CY8CMBR3_Arduino_Library: SparkFun CY8CMBR3xxx
+    Arduino Library
+  https://github.com/sparkfun/qwiic_cy8cmbr3_py: SparkFun CY8CMBR3xxx Python Package
+  https://github.com/sparkfun/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102: GitHub
+    Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-capacitive.html
+  candidates:
+  - https://github.com/sparkfun/qwiic_cy8cmbr3_py
+  - https://github.com/sparkfun/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Capacitive_Soil_Moisture_Sensor
+    board: SparkFun_Capacitive_Soil_Moisture_Sensor
+    board_name: SparkFun Qwiic Soil Moisture Sensor (Capacitive)
+    board_url: https://github.com/sparkfun/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102/blob/main/Hardware/SparkFun_Capacitive_Soil_Moisture_Sensor.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-capacitive.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 3
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_capacitive_soil_moisture_sensor_cy8cmbr3102
+    git_ref: main
+    path: Hardware/SparkFun_Capacitive_Soil_Moisture_Sensor.kicad_pcb
+    evidence:
+    - capacitive
+    - fun
+    - moisture
+    - soil
+    - spark

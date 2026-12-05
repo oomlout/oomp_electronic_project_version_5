@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '6495'
+title: Adafruit Terminal Block BFF Add-On for QT Py and Xiao
+product_url: https://www.adafruit.com/product/6495
+board_type: development
+description: Description Our QT Py boards are a great way to make very small microcontroller
+  projects that pack a ton of power - and now we have a way for you to make wiring
+  up sensors and batteries to QT Py boards even easier! The Adafruit Terminal Block
+  BFF Add-On for QT Py and Xiao allows you to plug in your favvy QT Py or Xiao board
+  and get screw-terminal blocks on each pin, plus a socket pin you can plug a wire
+  into, as well as an extra Stemma QT port (in case your board doesn't have one) and
+  Lipoly battery usage plus charging. Whew, it's everything you need to prototype
+  your portable QT Py projects! We call our like of QT Py / Xiao accessories BFF -
+  a "Best Friend Forever". When you were a kid, you may have learned about the "buddy"
+  system; well, this product is kinda like that! A board that will watch your QT Py's
+  back and give it more capabilities. Unlike most BFF's, this one has sockets for
+  a QT Py to plug right into. If your board has headers already soldered on, you can
+  plug and play. If not, either solder pin headers on, or use press-fit / solderless
+  headers . Also, no pins are 'used' by this BFF, so you can stack this with other
+  BFFs if desired. 0.1" / 2.54mm pitch terminal blocks on every pin Double-wide socket
+  header so you have a socket pin free on every pin for plugging in wires Four mounting
+  tabs, they can be broken off if not needed Stemma QT / Qwiic (JST SH) connector
+  on 3V / GND / SDA / SCL for connecting any of hundreds of displays, sensors, etc.
+  No pullups are inclu
+guides:
+- https://learn.adafruit.com/adafruit-terminal-block-bff
+links:
+  https://learn.adafruit.com/adafruit-terminal-block-bff: 'Primary Guide: Adafruit
+    Terminal Block BFF'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-terminal-block-bff/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Terminal-Block-BFF-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-terminal-block-bff/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 48
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-Terminal-Block-BFF-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Terminal Block BFF
+    board: Adafruit Terminal Block BFF
+    board_name: Adafruit Terminal Block BFF Add-On for QT Py and Xiao
+    board_url: https://github.com/adafruit/Adafruit-Terminal-Block-BFF-PCB/blob/main/Adafruit%20Terminal%20Block%20BFF.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source
+  candidates:
+  - repository: adafruit/adafruit-terminal-block-bff-pcb
+    git_ref: main
+    path: Adafruit Terminal Block BFF.brd
+    evidence: []
+    reason: Board family is missing from the source

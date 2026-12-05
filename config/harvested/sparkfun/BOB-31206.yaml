@@ -1,0 +1,72 @@
+provider: sparkfun
+product_id: BOB-31206
+title: SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-qwiic-12-bit-dac-breakout-mcp4725.html
+board_type: breakout
+description: 'Product Overview While most microcontrollers simulate an analog voltage
+  using Pulse Width Modulation (PWM) to create a digital square wave, many projects
+  require a smoother signal. The SparkFun MCP4725 Qwiic 12-Bit Digital-to-Analog Converter
+  (DAC) Breakout allows you to get precise voltage outputs from a microcontroller
+  over a Qwiic connection. This Digital-to-Analog Converter is an excellent choice
+  for applications where PWM simply falls short, offering the precision needed for
+  demanding electronics projects. Smooth Signal Generation: Deliver clean voltage
+  signals for sound generation, custom musical instruments, or sensitive analog actuators.
+  Standard Resolution: The 12-bit resolution provides 4,096 precise voltage steps
+  between GND and VCC (2.7V to 5.5V), giving you precise control over your hardware.
+  Onboard Memory: Features internal non-volatile memory (EEPROM) that allows you to
+  store a specific voltage setting. Upon power-up, the DAC immediately outputs the
+  stored level, making it highly effective for set-and-forget calibration or reliable
+  voltage-reference applications. Simplified Solderless Integration This DAC breakout
+  board uses the Qwiic Connect System, featuring a pair of Qwiic connectors for instant,
+  solderless I 2 C communication and power delivery. For those of you integrating
+  the board into custom layouts or breadboards, standard 0.1-inch-spaced plated-through-hole
+  (PTH) pins are also broken out for VCC, GND, SDA, SCL, and the MCP4725''s Signal
+  OUT pin. By co'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_DAC_MCP4725/
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_DAC_MCP4725/: Hookup Guide
+  https://cdn.sparkfun.com/assets/b/b/3/0/8/MCP4725_Breakout_Qwiic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/3/3/3/f/2/MCP4725_2009.pdf: Datasheet
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/4/7/6/5/7/MCP4725_Breakout_Qwiic.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_MCP4725_Arduino_Library: Arduino Library
+  https://github.com/sparkfun/qwiic_mcp4725_py: Github Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-12-bit-dac-breakout-mcp4725.html
+  candidates:
+  - https://github.com/sparkfun/qwiic_mcp4725_py
+- page: https://github.com/orgs/sparkfun/repositories?q=SparkFun_Qwiic_DAC_MCP4725
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_DAC_MCP4725
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_DAC_MCP4725
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/MCP4725_Breakout_Qwiic/MCP4725_Breakout_Qwiic
+    board: MCP4725_Breakout_Qwiic
+    board_name: SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_DAC_MCP4725/blob/main/Hardware/MCP4725_Breakout_Qwiic/MCP4725_Breakout_Qwiic.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=SparkFun_Qwiic_DAC_MCP4725
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 15
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_dac_mcp4725
+    git_ref: main
+    path: Hardware/MCP4725_Breakout_Qwiic/MCP4725_Breakout_Qwiic.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - mcp4725
+    - Qwiic / QT connector

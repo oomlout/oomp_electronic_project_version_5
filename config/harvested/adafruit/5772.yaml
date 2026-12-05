@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '5772'
+title: Adafruit EYESPI BFF for QT Py or Xiao - 18 Pin FPC Connector
+product_url: https://www.adafruit.com/product/5772
+board_type: development
+description: 'Description Our QT Py boards are a great way to make very small microcontroller
+  projects that pack a ton of power - and now we have a way for you to add a small,
+  colorful, and bright display to any project. Our most recent display breakouts have
+  come with a new feature: an 18-pin "EYE SPI" standard FPC connector with flip-top
+  connector . This is intended to be a sort-of " STEMMA QT for displays" - a way to
+  quickly connect and extend display wiring that uses a lot of SPI pins. In this case
+  we need a lot of SPI pins, and we want to be able to use long distances, so we go
+  with an 18-pin 0.5mm pitch FPC. With such a slim and flexible cable, its a perfect
+  matching for our QT Py boards to make extra smol microcontroller boards with big
+  bold colorful displays or power-sipping E-Ink . Don''t forget you''ll also want
+  an 18-pin EYESPI FPC cable . And of course one of our EYESPI displays too - look
+  for the EYESPI logo on the back to know you''ve got one that can clip in. MOSI/MISO/SCK
+  SPI pins are connected to the default SPI port on the QT Py SDA/SCL I2C pins are
+  connected to the I2C port on the QT Py headers - some boards have a separate QT
+  Py I2C port so keep in mind they may be separate busses. TFT CS on TX pin - but
+  can be re-configured/disabled by cutting a solder jumper. TFT DC on RX pin - but
+  can be re-configured/disabled by cutting a solder jumper. We also have ''sometimes
+  used'' pins that can be re-configured/disabled by cutting a solder jumper IRQ on
+  A0 pin - Many of our displays '
+guides:
+- https://learn.adafruit.com/adafruit-eyespi-bff
+links:
+  https://learn.adafruit.com/adafruit-eyespi-bff: 'Primary Guide: Adafruit EYESPI
+    BFF'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-eyespi-bff/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-EYESPI-BFF-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-eyespi-bff/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 192
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-EYESPI-BFF-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit EYESPI BFF PCB
+    board: Adafruit EYESPI BFF PCB
+    board_name: Adafruit EYESPI BFF for QT Py or Xiao - 18 Pin FPC Connector
+    board_url: https://github.com/adafruit/Adafruit-EYESPI-BFF-PCB/blob/main/Adafruit%20EYESPI%20BFF%20PCB.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source
+  candidates:
+  - repository: adafruit/adafruit-eyespi-bff-pcb
+    git_ref: main
+    path: Adafruit EYESPI BFF PCB.brd
+    evidence: []
+    reason: Board family is missing from the source

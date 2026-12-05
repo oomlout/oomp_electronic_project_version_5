@@ -1,0 +1,63 @@
+provider: sparkfun
+product_id: DD-27675
+title: SparkFun Thing Plus - RP2350 (Ding and Dent)
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-rp2350-ding-and-dent.html
+board_type: development
+description: 'Product Overview The SparkFun Thing Plus - RP2350 is a dynamic and powerful
+  wireless development platform in the Thing Plus form factor. Built around the RP2350
+  microcontroller from the Raspberry Pi Foundation, this board includes their radio
+  module for single-band 2.4 GHz WiFi 4 (802.11n) and Bluetooth ® 5.2 along with standard
+  hardware components found on all Thing Plus Boards. This includes on-board Lithium
+  Ion (LiPo) battery charging and fuel gauge circuits, µSD card socket, Qwiic connector,
+  and the Thing Plus pinout, allowing use of the RP2350 Thing Plus in a wide variety
+  of both local and remote applications. The RP3250 is a unique dual-core microcontroller
+  with two ARM ® Cortex ® M33 processors and two Hazard3 RISC-V processors, all running
+  at up to 150 MHz! Now, this doesn''t mean the RP2350 is a quad-core microcontroller.
+  Instead, users can select which two processors to run on boot. You can run two processors
+  of the same type or one of each. The RP2350 also features 520kB SRAM in ten banks,
+  a host of peripherals including two UARTs, two SPI and two I 2 C controllers, and
+  a USB 1.1 controller for host and device support. The Raspberry Pi Radio Module
+  (RM2) operates over an SPI interface, and we''ve designed this board to use the
+  same pins for the radio module as official Raspberry Pi boards, making it easy to
+  use the radio module without having to adjust anything from those development boards.
+  Along with supporting both WiFi 4 and Bluetooth® 5.2, the RM2 supports both '
+guides:
+- https://docs.sparkfun.com/SparkFun_Thing_Plus_RP2350/introduction/
+links:
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RP2350/introduction/: Hookup Guide
+  https://cdn.sparkfun.com/assets/9/9/0/2/6/SparkFun_Thing_Plus_RP2350.pdf: Schematic
+  https://github.com/sparkfun/sparkfun-pico: SparkFun Pico SDK Library
+  https://github.com/earlephilhower/arduino-pico: Arduino Pico Arduino Core
+  https://github.com/sparkfun/micropython/releases/tag/v1.25.0-preview-beta04: MicroPython
+    Firmware UF2 (Beta 04)
+  https://github.com/sparkfun/SparkFun_Thing_Plus_RP2350: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-rp2350-ding-and-dent.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_RP2350
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_RP2350
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_RP2350
+    board: SparkFun_Thing_Plus_RP2350
+    board_name: SparkFun Thing Plus - RP2350 (Ding and Dent)
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_RP2350/blob/main/Hardware/SparkFun_Thing_Plus_RP2350.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-rp2350-ding-and-dent.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=2&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 39
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_rp2350
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_RP2350.brd
+    evidence:
+    - Vendor CAD filename matches
+    - rp2350

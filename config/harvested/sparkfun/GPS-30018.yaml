@@ -1,0 +1,71 @@
+provider: sparkfun
+product_id: GPS-30018
+title: SparkFun GNSS Receiver - SAM-M8Q (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-gnss-receiver-sam-m8q-qwiic.html
+board_type: breakout
+description: 'Product Overview Just getting started with GPS? The SparkFun Qwiic SAM-M8Q
+  GNSS Receiver is the perfect tool for beginners. Simply plug in a USB-C cable and
+  start hacking and tracking immediately! But don''t let the ease of use fool you,
+  this board is built on u-blox''s trusted quality and is designed to grow with your
+  skills, capable of outputting multiple constellation solutions at update rates up
+  to 10Hz. The SAM-M8Q Engine At the heart of this board is the impressive u-blox
+  SAM-M8Q module. This board doesn''t just have an affordable price, this is a complete
+  GNSS subsystem packed with features often seen on high-end models, like: 72-Channel
+  M8 Engine: Capable of concurrently tracking up to three GNSS constellations (GPS,
+  GLONASS, and Galileo). Superior Positioning: By tracking multiple systems simultaneously,
+  the module provides better accuracy and signal availability, even in "urban canyons"
+  where single-constellation receivers often fail. Integrated RF Architecture: The
+  "Smart Antenna" design combines the patch antenna element, a SAW filter, and a Low
+  Noise Amplifier (LNA) into a single package, ensuring optimal signal handling and
+  interference immunity right out of the box. Versatile Connectivity Despite its compact
+  size, we packed multiple connection options into this receiver. This provides the
+  flexibility you need, regardless of the application! USB-C: Includes a modern USB-C
+  connector for power and easy connection to a PC, phone, or tablet. This allows you
+  to configur'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/5/6/9/5/2/schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/2/3/8/c/e/SAM-M8Q_DataSheet_UBX-16012619.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_u-blox_GNSS_Arduino_Library: SparkFun u-blox
+    GNSS Arduino Library
+  https://cdn.sparkfun.com/assets/2/d/9/e/c/kicad_files.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_Qwiic_GNSS_SAM-M8Q: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-receiver-sam-m8q-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_GNSS_SAM-M8Q
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_GNSS_SAM-M8Q
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_GNSS_SAM-M8Q
+    board: SparkFun_Qwiic_GNSS_SAM-M8Q
+    board_name: SparkFun GNSS Receiver - SAM-M8Q (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_GNSS_SAM-M8Q/blob/main/Hardware/SparkFun_Qwiic_GNSS_SAM-M8Q.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-receiver-sam-m8q-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 8
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_gnss_sam-m8q
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_GNSS_SAM-M8Q.kicad_pcb
+    evidence:
+    - Qwiic / QT connector
+    - fun
+    - gnss
+    - m8q
+    - sam
+    - spark

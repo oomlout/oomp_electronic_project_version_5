@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '6130'
+title: Adafruit Feather RP2350 with HSTX Port and 8MB PSRAM
+product_url: https://www.adafruit.com/product/6130
+board_type: development
+description: 'Description RP2350 flies high with the Feather format - now you can
+  use any FeatherWings with this battery-powered dev board. It comes with 8MB of flash,
+  22pin HSTX output port, Stemma QT, debug SWD, and optional PSRAM spot. It''s our
+  first RP2350 board and we crammed a ton of goodies into our classic Feather format.
+  It''s an excellent starter board to go along with your Pico 2. This version has
+  an AP6404L 8 Megabyte PSRAM chip soldered, perfect for managing huge buffer sizes
+  in memory! The RP2350 is Raspberry Pi''s second microcontroller chip following their
+  breakout-hit the RP2040 . Building on their success, the RP2350 upgrades the dual
+  M0 core to dual M33 cores with 150 MHz clock rate. The M33 is a much newer Arm chipset,
+  we''ve found that firmware runs about twice as fast. Especially given that we now
+  have hardware floating point support. Also, the RP2350 has twice as much SRAM: 520KB
+  instead of 264KB which means that micropython/circuitpython runs great and also
+  IoT projects that need a lot of memory buffer space will run better. Other improvements
+  include, 3 PIO blocks instead of 2, TrustZone secure boot, and a special High Speed
+  Transmit (HSTX) peripheral that drives 4 lanes of differential data transmission
+  such as DVI output without needing to overclock or use PIO. For peripherals, there
+  are two I2C controllers, two SPI controllers, and two UARTs that are multiplexed
+  across the GPIO - check the pinout for what pins can be set to which. There are
+  24 PWM channels, each pi'
+guides:
+- https://learn.adafruit.com/adafruit-feather-rp2350
+links:
+  https://github.com/raspberrypi/pico-sdk: C/C++ support
+  https://github.com/micropython/micropython: MicroPython port
+  https://cdn-shop.adafruit.com/product-files/6130/APM_PSRAM_E3_QSPI+%28APS6404L-3SQR+KGD_PKG%29+v2.7.pdf: PSRAM
+    Datasheet
+  https://learn.adafruit.com/adafruit-feather-rp2350: 'Primary Guide: Adafruit Feather
+    RP2350 with HSTX'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-feather-rp2350/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-RP2350-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-RP2350-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Feather RP2350
+    board: Adafruit Feather RP2350
+    board_name: Adafruit Feather RP2350 with HSTX Port and 8MB PSRAM
+    board_url: https://github.com/adafruit/Adafruit-Feather-RP2350-PCB/blob/main/Adafruit%20Feather%20RP2350.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-feather-rp2350/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 111
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-rp2350-pcb
+    git_ref: main
+    path: Adafruit Feather RP2350.brd
+    evidence:
+    - rp2350

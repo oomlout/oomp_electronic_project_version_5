@@ -1,0 +1,95 @@
+provider: adafruit
+product_id: '2590'
+title: Adafruit Metro Mini 328 V2 - Arduino-Compatible - 5V 16MHz - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/2590
+board_type: breakout
+description: 'Description One of our star development boards is the Adafruit METRO
+  Mini 328 , an excellent lil fellow that lets you make your Arduino-based project
+  tiny.  Recently we had to redesign this board to move from the obsolete CP2104 to
+  the available CP2102N, and one thing led to another, and before you know it we made
+  a completely refreshed design: the Adafruit METRO Mini 328 V2 . The V2 is a significant
+  redesign, enough, so we consider it a completely new product. It still features
+  the ATmega328 chip and is drop-in compatible with the original METRO Mini, but has
+  many upgrades and improvements: Same ATmega328 chip, running at 16 MHz, which makes
+  it compatible with all Arduino UNO based libraries, codes and examples Same pinout
+  and size, same mounting hole locations - drop-in compatible! Additional STEMMA QT
+  port for plug and play I2C connections USB Type C port instead of Micro B Upgraded
+  USB to serial converter from CP2104 to CP2102 - same great reliable drivers! Can
+  still be set to use 3.3V power and logic by soldering a jumper on the bottom. The
+  METRO Mini V2 works great with the Arduino IDE, and runs the ATmega328P at 16MHz
+  so it is pin-compatible with Arduino UNO R3 - note you won''t be able to plug in
+  shields, but great for use with breadboards. You can use this with the Arduino IDE
+  (both desktop and cloud version) by selecting ''Arduino UNO'' in the Boards menu.
+  We sure love the ATmega328 here at Adafruit, and we use them a lot for our own projects.
+  The processor has plenty '
+guides: []
+links:
+  https://github.com/Optiboot/optiboot: Optiboot bootloader
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://github.com/adafruit/Adafruit-METRO-328-PCB: Open source hardware files on
+    github!
+  https://github.com/adafruit/Fritzing-Library: Fritzing object in the Adafruit Fritzing
+    Library
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/2590
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+  - https://github.com/adafruit/Adafruit-METRO-328-PCB
+- page: https://github.com/orgs/adafruit/repositories?q=Metro%20Mini%20328%20V2
+  candidates: []
+project:
+  github_user: adafruit
+  github_repository: Adafruit-METRO-328-PCB
+  version:
+    board: metro_mini_328_stemma_qt
+    board_name: Adafruit Metro Mini 328 V2 - Arduino-Compatible - 5V 16MHz - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-METRO-328-PCB/blob/master/Metro%20Mini%20328%20V2%20-%20STEMMA%20QT.brd
+    version: current
+    git_ref: master
+    sparse_checkout: false
+    project_file_path: Metro Mini 328 V2 - STEMMA QT
+    source_format: eagle
+existing_board: project definition
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-metro-328-pcb
+    git_ref: master
+    path: Metro Mini 328 V2 - STEMMA QT.brd
+    evidence:
+    - mini
+    - Qwiic / QT connector
+    - '328'
+    - metro
+    - v2
+  - repository: adafruit/adafruit-metro-328-pcb
+    git_ref: master
+    path: Metro Mini Rev A.brd
+    evidence: []
+    reason: Revision differs from the product title
+  - repository: adafruit/adafruit-metro-328-pcb
+    git_ref: master
+    path: Metro Mini Rev B.brd
+    evidence: []
+    reason: Revision differs from the product title
+  - repository: adafruit/adafruit-metro-328-pcb
+    git_ref: master
+    path: Metro THM+LDO Rev B.brd
+    evidence: []
+    reason: Revision differs from the product title
+  - repository: adafruit/adafruit-metro-328-pcb
+    git_ref: master
+    path: Metro THM+LDO Rev C - CP2104.brd
+    evidence: []
+    reason: Revision differs from the product title
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source
+listing_url: https://www.adafruit.com/category/851
+listing_position: 13

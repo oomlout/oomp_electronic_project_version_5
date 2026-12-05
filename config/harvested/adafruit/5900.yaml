@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '5900'
+title: Adafruit ESP32 Feather V2 with Headers - 8MB Flash + 2 MB PSRAM - STEMMA QT
+product_url: https://www.adafruit.com/product/5900
+board_type: breakout
+description: 'Description One of our star Feathers is the Adafruit HUZZAH32 ESP32
+  Feather . With the fabulous ESP32 WROOM module on there, it makes quick work of
+  WiFi and Bluetooth® projects that take advantage of Espressifs'' most popular chipset.
+  Recently, we had to redesign this feather to move from the obsolete CP2104 to the
+  available CH9102F. One thing led to another, and before we knew it, we made a completely
+  refreshed design: the Adafruit ESP32 Feather V2 . This version of the product has
+  pin headers pre-soldered so you can use it instantly, but you cannot solder in stacking
+  headers , for example. The V2 is a significant redesign, enough so we consider it
+  a completely new product. It still features the ESP32 chip but has many upgrades
+  and improvements: Compared to the original Feather with 4 MB Flash and no PSRAM,
+  the V2 has 8 MB Flash and 2 MB PSRAM Additional user button tactile switch on input
+  pin 38 Additional NeoPixel mini RGB LED with controllable power pin Additional STEMMA
+  QT port for plug-and-play I2C connections USB Type C port instead of Micro B Separate
+  controllable 3.3V power supply for STEMMA QT to allow for ultra-low power consumption
+  even with sensors attached Designed for low power usage: verified with a PPK to
+  draw 70uA from the Lipoly battery in deep sleep and 1.2mA in light sleep. ESP32
+  Pico module is much smaller, allowing for clear marking of all breakout pads and
+  additional mounting holes! Upgrade the USB to serial converter from CP2102 to CH9102F
+  which is ava'
+guides:
+- https://learn.adafruit.com/adafruit-esp32-feather-v2
+links:
+  https://learn.adafruit.com/adafruit-esp32-feather-v2: 'Primary Guide: Adafruit ESP32
+    Feather V2'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-esp32-feather-v2/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-ESP32-Feather-V2-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-ESP32-Feather-V2-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit ESP32 Feather V2
+    board: Adafruit ESP32 Feather V2
+    board_name: Adafruit ESP32 Feather V2 with Headers - 8MB Flash + 2 MB PSRAM -
+      STEMMA QT
+    board_url: https://github.com/adafruit/Adafruit-ESP32-Feather-V2-PCB/blob/main/Adafruit%20ESP32%20Feather%20V2.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-esp32-feather-v2/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 86
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-esp32-feather-v2-pcb
+    git_ref: main
+    path: Adafruit ESP32 Feather V2.brd
+    evidence:
+    - esp32

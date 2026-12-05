@@ -1,0 +1,65 @@
+provider: sparkfun
+product_id: DEV-22924
+title: SparkFun Thing Plus - ESP32-C6
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c6.html
+board_type: development
+description: 'Product Overview Offering a suite of wireless protocols in a compact,
+  user-friendly footprint, the SparkFun ESP32-C6 Thing Plus provides the flexibility
+  you need for your connected projects. At its heart lies the versatile ESP32-C6 WROOM-1-N16
+  module from Espressif™, showcasing a fast 32-bit RISC-V single-core processor and
+  a massive 16MB of flash memory. This board unlocks a world of possibilities for
+  your Internet of Things (IoT) projects by giving you access to a diverse selection
+  of wireless connectivity options: WiFi 6 (2.4 GHz): Build fast, highly efficient,
+  and modern network connections. Bluetooth® 5 LE: Perfect for low-power, device-to-device
+  communication. Zigbee & Thread (802.15.4): Design resilient, low-bandwidth mesh
+  networks. Matter-Compatible: Future-proof your smart home devices for universal
+  integration across the leading brands. The Thing Plus Advantage This board is built
+  using the SparkFun Thing Plus form factor , which is 100% compatible with the popular
+  Adafruit Feather footprint. It breaks out all 23 multifunctional GPIO pins to standard
+  0.1-inch spaced headers. Because of the ESP32-C6''s flexible architecture, most
+  peripheral options (including SPI, UART, I 2 C, I 2 S, LED PWM, and up to 7 ADC
+  channels) can be mapped to almost any GPIO pin, giving your designs the freedom
+  they need to be as unique or standard as the situation requires! Beyond the powerful
+  microcontroller, we have equipped this board with a collection of built-in features
+  to elevate your'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/e/0/9/3/3/Thing_Plus_ESP32_C6.pdf: Schematic
+  https://cdn.sparkfun.com/assets/e/e/4/2/1/ESP32-C6-WROOM-1-Datasheet.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c6.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32_C6
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Thing_Plus_ESP32_C6
+    board: Thing_Plus_ESP32_C6
+    board_name: SparkFun Thing Plus - ESP32-C6
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32_C6/blob/main/Hardware/Thing_Plus_ESP32_C6.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c6.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 17
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32_c6
+    git_ref: main
+    path: Hardware/Thing_Plus_ESP32_C6.brd
+    evidence:
+    - Vendor CAD filename matches
+    - esp32-c6
+  - repository: sparkfun/sparkfun_thing_plus_esp32_c6
+    git_ref: main
+    path: Production/Thing_Plus_ESP32_C6-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

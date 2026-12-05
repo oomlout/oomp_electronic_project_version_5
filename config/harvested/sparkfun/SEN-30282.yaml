@@ -1,0 +1,69 @@
+provider: sparkfun
+product_id: SEN-30282
+title: SparkFun OpenScale - IoT
+product_url: https://www.sparkfun.com/sparkfun-openscale-iot.html
+board_type: sensor
+description: 'Product Overview Building a custom, high-accuracy scale shouldn''t require
+  writing complex code from scratch. The SparkFun OpenScale IoT takes the hassle out
+  of measuring weight and temperature with an easy-to-use, wireless solution built
+  around the powerful ESP32-PICO-MINI. This updated version of the original SparkFun
+  OpenScale supports multiple load cell types and lets users access the device via
+  multiple interfaces of their choosing. That means, regardless of whether you are
+  monitoring the static load of a beehive over several months or need to precisely
+  weigh the right amount of beans for the perfect cup of coffee, this board turns
+  any standard load cell into a fully functional, wirelessly connected weighing system.
+  Flexible Connectivity & Setup Getting your OpenScale up and running is incredibly
+  simple. Just attach any four or five-wire load cell, and you''ll be able to configure
+  your calibration, sample rates, and precision through a straightforward terminal
+  menu. This enables you to turn a load cell or four load sensors, arranged in a Wheatstone
+  bridge configuration, into a DIY weigh scale for whatever the application. Bluetooth
+  & Wired Config: Connect via Bluetooth/BLE or a wired USB-C/serial connection to
+  access the terminal menu at 115,200bps. (Note: Terminal configuration via Bluetooth
+  is not supported on Apple devices.) WiFi Integration: Connect the board to your
+  local 2.4GHz WiFi network to view your live data and perform Over-The-Air (OTA)
+  firmware updates. Qwiic'
+guides:
+- https://docs.sparkfun.com/SparkFun_OpenScale_IoT/
+links:
+  https://docs.sparkfun.com/SparkFun_OpenScale_IoT/: Hookup Guide
+  https://cdn.sparkfun.com/assets/7/d/5/b/5/SparkFun_OpenScale-IoT.pdf: Schematic
+  https://cdn.sparkfun.com/assets/3/a/7/4/b/SparkFun_OpenScale-IoT.zip: KiCad Files
+  https://github.com/sparkfun/SparkFun_OpenScale_IoT_Binaries: OpenScale - IoT Firmware
+    Binaries
+  https://github.com/sparkfun/SparkFun_OpenScale_IoT: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-openscale-iot.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_OpenScale_IoT
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_OpenScale_IoT
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_OpenScale-BT
+    board: SparkFun_OpenScale-BT
+    board_name: SparkFun OpenScale - IoT
+    board_url: https://github.com/sparkfun/SparkFun_OpenScale_IoT/blob/main/Hardware/SparkFun_OpenScale-BT.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-openscale-iot.html
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 17
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_openscale_iot
+    git_ref: main
+    path: Hardware/SparkFun_OpenScale-BT.kicad_pcb
+    evidence:
+    - fun
+    - open
+    - scale
+    - spark

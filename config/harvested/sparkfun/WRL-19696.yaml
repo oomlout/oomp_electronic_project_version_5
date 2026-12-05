@@ -1,0 +1,66 @@
+provider: sparkfun
+product_id: WRL-19696
+title: SparkFun Thing Plus - DA16200
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-da16200.html
+board_type: development
+description: 'Product Overview The SparkFun DA16200 Thing Plus utilizes a highly integrated
+  ultra-low power WiFi system on chip (SoC) from Dialog that allows users to develop
+  WiFi and IoT solutions. The DA16200 module contains an 802.11b/g/n radio (PHY),
+  a baseband processor, a media access controller (MAC), on-chip memory and a host
+  networking application processor all on a single silicon die. To make the Thing
+  Plus as easy to use as possible, we''ve made the board Feather-compatible and it
+  utilizes our handy Qwiic Connect System which means no soldering or shields are
+  required to connect it to the rest of your system! The SparkFun DA16200 Thing Plus
+  includes Qwiic and LiPo battery connectors, multiple GPIO pins, and JTAG PTH pins
+  for debugging. This unique Thing Plus model is ideal for your next IoT project,
+  thanks partly to the numerous sleep modes that allow you to take advantage of current
+  draws as low as 0.2 - 3.5 µA on the WiFi module. The DA16200''s system on a chip
+  (SoC) has full offload capabilities to run the entire networking OS and TCP/IP stack
+  on the chip; therefore, an external network processor, CPU, or microcontroller is
+  not required. The module is WiFi Alliance certified for IEEE802.11b/g/n, and WPS
+  functionalities. The WiFi Alliance transfer policy can transfer the WiFi Certifications
+  without being tested again. Note: Please be aware that the Thing Plus - DA16200
+  has a 3.3V logic level voltage. See our full lineup of Thing+ boards. LEARN MORE
+  This product features Qwiic Co'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/c/3/5/9/7/DA16200_thing_plus-schematic.pdf: Schematic
+  https://www.renesas.com/document/dst/da16200mod-datasheet?language=en&r=1599971: DA16200MOD
+    Datasheet
+  https://github.com/sparkfun/SparkFun_Thing_Plus_DA16200: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-da16200.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_DA16200
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_DA16200
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/DA16200_Thing_Plus
+    board: DA16200_Thing_Plus
+    board_name: SparkFun Thing Plus - DA16200
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_DA16200/blob/main/Hardware/DA16200_Thing_Plus.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-da16200.html
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/development-boards.html?p=4&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 47
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_da16200
+    git_ref: main
+    path: Hardware/DA16200_Thing_Plus.brd
+    evidence:
+    - Vendor CAD filename matches
+    - da16200
+  - repository: sparkfun/sparkfun_thing_plus_da16200
+    git_ref: main
+    path: Hardware/Production/DA16200_Thing_Plus-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

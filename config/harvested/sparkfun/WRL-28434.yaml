@@ -1,0 +1,71 @@
+provider: sparkfun
+product_id: WRL-28434
+title: SparkFun IoT RedBoard - ESP32 MicroPython Development Board
+product_url: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-micropython-development-board.html
+board_type: development
+description: 'Product Overview Meet the SparkFun ESP32 IoT RedBoard, our development
+  board specifically designed to get you running with MicroPython right out of the
+  box. It combines the power and connectivity of the popular ESP32-D0WDQ6 with a full
+  suite of hardware features, making it the perfect all-in-one platform for your next
+  connected project. This board makes it easier than ever to get started using SparkFun''s
+  MicroPython-capable modules . The Power and Connectivity of the ESP32 At its core
+  is the ESP32-D0WDQ6, a chip designed for scalability and adaptability. This dual-core
+  processor provides built-in WiFi and Bluetooth connectivity and is powerful enough
+  for demanding tasks like voice encoding, music streaming, and MP3 decoding, yet
+  efficient enough for low-power sensor networks. Internally, the ESP32 runs freeRTOS
+  with LwIP and features built-in TLS 1.2 with hardware acceleration. It also supports
+  secure (encrypted) over-the-air (OTA) upgrades, allowing you to update your products
+  even after they''ve been deployed, with minimum cost and effort. Fully-Loaded for
+  IoT Prototyping We''ve designed this RedBoard to be your complete platform for any
+  connected project. It comes fully loaded with features that streamline development:
+  Qwiic Connect System: A built-in Qwiic connector gives you plug-and-play access
+  to the entire SparkFun Qwiic ecosystem of sensors, displays, and actuators—no soldering
+  required. Onboard LiPo Management: Includes a 2-pin JST connector for a single-cell
+  LiPo bat'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/4/5/f/c/2/SparkFun_IoT_RedBoard-ESP32_Schematic_v10.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32: GitHub Hardware Repo
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://github.com/sparkfun/Fritzing_Parts/blob/main/products/19177_sfe_iot_redboard_esp32_development_board.fzpz: Fritzing
+    Part
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-micropython-development-board.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_IoT_RedBoard-ESP32
+  version:
+    version: current
+    git_ref: main
+    project_file_path: hardware/SparkFun_IoT_RedBoard-ESP32
+    board: SparkFun_IoT_RedBoard-ESP32
+    board_name: SparkFun IoT RedBoard - ESP32 MicroPython Development Board
+    board_url: https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32/blob/main/hardware/SparkFun_IoT_RedBoard-ESP32.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-micropython-development-board.html
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 20
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_iot_redboard-esp32
+    git_ref: main
+    path: hardware/Production/SparkFun_IoT_RedBoard-ESP32-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_iot_redboard-esp32
+    git_ref: main
+    path: hardware/SparkFun_IoT_RedBoard-ESP32.brd
+    evidence:
+    - esp32
+  - repository: sparkfun/sparkfun_iot_redboard-esp32
+    git_ref: main
+    path: production/SparkFun_IoT_RedBoard-ESP32-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

@@ -1,0 +1,52 @@
+provider: sparkfun
+product_id: SEN-16429
+title: IR Array Sensor - 55 Degree FOV (MLX90640)
+product_url: https://www.sparkfun.com/ir-array-sensor-55-degree-fov-mlx90640.html
+board_type: sensor
+description: Product Overview The MLX90640 is a fully calibrated 32x24 pixels thermal
+  IR array in an industry standard 4-lead TO39 package with digital interface. The
+  MLX90640 contains 768 FIR pixels. An ambient sensor is integrated to measure the
+  ambient temperature of the chip and supply sensor to measure the VDD. The outputs
+  of all sensors IR, Ta and VDD are stored in internal RAM and are accessible through
+  I 2 C This MLX90640 32x24 IR Array features a 55°x35° field of view with a temperature
+  measurement range of -40°C ~ 300°C. Please be aware that the MLX90640 requires complex
+  calculations by the host platform so a regular Arduino Uno (or equivalent) doesn't
+  have enough RAM or flash to complete the complex computations required to turn the
+  raw pixel data into temperature data. You will need a microcontroller with 20,000
+  bytes or more of RAM. To achieve this, we recommend a Teensy 3.1 or above.
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/3/1/c/6/f/MLX90640-Datasheet.pdf: Datasheet
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/ir-array-sensor-55-degree-fov-mlx90640.html
+  candidates: []
+- page: https://github.com/orgs/sparkfun/repositories?q=mlx90640
+  candidates:
+  - https://github.com/sparkfun/SparkFun_MLX90640_Arduino_Example
+  - https://github.com/sparkfun/Qwiic_IR_Array_MLX90640
+project:
+  github_user: sparkfun
+  github_repository: Qwiic_IR_Array_MLX90640
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Hardware/sparkfun-mlx90640-qwiic-breakout
+    board: sparkfun-mlx90640-qwiic-breakout
+    board_name: IR Array Sensor - 55 Degree FOV (MLX90640)
+    board_url: https://github.com/sparkfun/Qwiic_IR_Array_MLX90640/blob/master/Hardware/sparkfun-mlx90640-qwiic-breakout.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=mlx90640
+existing_board: project definition
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 20
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/qwiic_ir_array_mlx90640
+    git_ref: master
+    path: Hardware/sparkfun-mlx90640-qwiic-breakout.brd
+    evidence:
+    - mlx90640

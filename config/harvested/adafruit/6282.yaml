@@ -1,0 +1,92 @@
+provider: adafruit
+product_id: '6282'
+title: Adafruit ESP32-S2 Feather with w.FL Antenna - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6282
+board_type: breakout
+description: Description What's Feather-shaped and has an ESP32-S2 WiFi module? What
+  has a STEMMA QT connector for I2C devices? What has your favorite Espressif WiFi
+  microcontroller and lots of Flash and RAM memory for your next IoT project? What
+  will make your next IoT project flyyyyy? That's right - it's the new Adafruit ESP32-S2
+  Feather with with w.FL antenna connector ! With native USB and 4 MB flash + 2 MB
+  of PSRAM, this board is perfect for use with CircuitPython or Arduino with low-cost
+  WiFi. Native USB means it can act like a keyboard or a disk drive. WiFi means its
+  awesome for IoT projects. And Feather means it works with the large community of
+  Feather Wings for expandability. The ESP32-S2 is a highly-integrated, low-power,
+  2.4 GHz Wi-Fi System-on-Chip (SoC) solution that now has built-in native USB as
+  well as some other interesting new technologies like Time of Flight distance measurements.
+  With its state-of-the-art power and RF performance, this SoC is an ideal choice
+  for a wide variety of application scenarios relating to the Internet of Things (IoT)
+  , wearable electronics , and smart homes. Please note the Feather ESP32-S2 has a
+  single-core 240 MHz chip, so it won't be as fast as ESP32's with dual-core. Also,
+  there is no Bluetooth® support. However, we are super excited about the ESP32-S2's
+  native USB which unlocks a lot of capabilities for advanced interfacing! This ESP32-S2
+  mini-module we are using on the Feather comes with 4 MB flash and 2 MB PSRAM so
+  you can buffer massiv
+guides:
+- https://learn.adafruit.com/adafruit-esp32-s2-feather
+links:
+  https://learn.adafruit.com/adafruit-esp32-s2-feather: 'Primary Guide: Adafruit ESP32-S2
+    Feather'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-esp32-s2-feather/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-ESP32-S2-PCB
+  - https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-esp32-s2-feather/downloads
+listing_url: https://www.adafruit.com/category/851
+listing_position: 245
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-ESP32-S3-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit ESP32-S3 8MB No PSRAM
+    board: Adafruit ESP32-S3 8MB No PSRAM
+    board_name: Adafruit ESP32-S2 Feather with w.FL Antenna - STEMMA QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/blob/main/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-esp32-s2-pcb
+    git_ref: main
+    path: Adafruit Feather ESP32-S2 Rev C.brd
+    evidence:
+    - Vendor guide maps this SKU to revision c
+    - esp32-s2
+  - repository: adafruit/adafruit-feather-esp32-s2-pcb
+    git_ref: main
+    path: Adafruit Feather ESP32-S2.brd
+    evidence: []
+    reason: Revision is outside the vendor's product-ID mapping
+  - repository: adafruit/adafruit-feather-esp32-s3-pcb
+    git_ref: main
+    path: Adafruit ESP32-S3 8MB No PSRAM.brd
+    evidence: []
+    reason: Vendor guide assigns this product ID to another hardware repository
+guide_pcb_evidence:
+  https://learn.adafruit.com/adafruit-esp32-s2-feather/downloads:
+    product_id: '6282'
+    repositories:
+    - adafruit/adafruit-feather-esp32-s2-pcb
+    revisions:
+    - c
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-ESP32-S2-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Feather ESP32-S2 Rev C
+    board: Adafruit Feather ESP32-S2 Rev C
+    board_name: Adafruit ESP32-S2 Feather with w.FL Antenna - STEMMA QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-Feather-ESP32-S2-PCB/blob/main/Adafruit%20Feather%20ESP32-S2%20Rev%20C.brd
+    source_format: eagle
+verified_cad_urls:
+- https://github.com/adafruit/Adafruit-Feather-ESP32-S2-PCB/blob/main/Adafruit%20Feather%20ESP32-S2%20Rev%20C.brd
+- https://github.com/adafruit/Adafruit-Feather-ESP32-S2-PCB/blob/main/Adafruit%20Feather%20ESP32-S2%20Rev%20C.sch
+existing_board: PCB inventory ADDED

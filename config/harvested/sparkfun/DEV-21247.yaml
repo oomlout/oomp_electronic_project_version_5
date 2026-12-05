@@ -1,0 +1,58 @@
+provider: sparkfun
+product_id: DEV-21247
+title: SparkFun USB-C Host Shield
+product_url: https://www.sparkfun.com/sparkfun-usb-c-host-shield.html
+board_type: breakout
+description: Product Overview The SparkFun USB-C Host Shield contains all of the digital
+  logic and analog circuitry necessary to implement a USB peripheral/host controller
+  with your Arduino. This means you could use your Arduino to interface with and control
+  any USB 2.0 compatible device - thumb drives, digital cameras, BT dongles, and much
+  more! This version updates the USB Type-A connector to a USB-C connector and provides
+  users with the option to power the shield from the 5V or VIN pins. The USB-C female
+  connector also supplies 5V as any normal USB (downward facing) port would. A four-wire
+  serial interface is used to communicate with the host controller chip, so the shield
+  connects the Arduino's hardware SPI pins (D10-13) to the MAX3421E. All SPI signals
+  are sent through a hex converter to step them down to 3.3V.
+guides: []
+links:
+  https://docs.sparkfun.com/SparkFun_USB-C_Host_Shield/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_USB-C_Host_Shield/assets/component_documentation/MAX3421E.pdf: MAX3421E
+    Datasheet
+  https://github.com/felis/USB_Host_Shield_2.0: USB Host Rev. 2.0
+  https://github.com/sparkfun/SparkFun_USB-C_Host_Shield: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-usb-c-host-shield.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_USB-C_Host_Shield
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_USB-C_Host_Shield
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/USB-C_Host_Shield
+    board: USB-C_Host_Shield
+    board_name: SparkFun USB-C Host Shield
+    board_url: https://github.com/sparkfun/SparkFun_USB-C_Host_Shield/blob/main/Hardware/USB-C_Host_Shield.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-usb-c-host-shield.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=4&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 23
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_usb-c_host_shield
+    git_ref: main
+    path: Hardware/Production/USB-C_Host_Shield-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_usb-c_host_shield
+    git_ref: main
+    path: Hardware/USB-C_Host_Shield.brd
+    evidence:
+    - c
+    - host

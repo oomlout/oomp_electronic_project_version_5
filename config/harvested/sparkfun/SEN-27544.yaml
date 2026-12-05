@@ -1,0 +1,65 @@
+provider: sparkfun
+product_id: SEN-27544
+title: SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219)
+product_url: https://www.sparkfun.com/sparkfun-qwiic-24-bit-adc-4-channel-ads1219.html
+board_type: breakout
+description: Product Overview Sometimes, the standard 10-bit or 12-bit ADC built into
+  your microcontroller just isn't enough. When you need to measure minute changes
+  in voltage with extreme accuracy, the SparkFun Qwiic 24-Bit ADC is the tool for
+  the job. Built around the Texas Instruments ADS1219, this board provides four channels
+  of high-resolution analog input, configurable as four single-ended inputs or two
+  differential pairs. To help you measure even the smallest signals (like those from
+  strain gauges or scientific sensors), the chip features a programmable gain amplifier
+  (PGA) with x1 and x4 gain settings. This allows you to "zoom in" on tiny voltage
+  fluctuations with incredible precision, down to 61.04 nV per count! Scalable and
+  Easy to Connect We designed this board to grow with your project. Utilizing our
+  handy Qwiic Connect System, you can connect it to your microcontroller in seconds
+  with no soldering required. Need more inputs? While the default I 2 C address of
+  the ADS1219 is 0x40, the board features jumpers in the range 0x40 to 0x4F, allowing
+  you to daisy-chain up to 16 boards on a single bus for a staggering 64 channels
+  of ADC input. If you need to use more than sixteen ADS1219 ADCs, consider using
+  the Qwiic Mux Breakout . For users who prefer traditional breadboarding or need
+  to connect external reference voltages, we have also broken out the analog inputs,
+  interrupts, and reference pins to standard 0.1"-spaced pads. This product features
+  Qwiic Connectors. LEARN MORE
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_ADC_ADS1219/
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_ADC_ADS1219/: Hookup Guide
+  https://cdn.sparkfun.com/assets/7/d/8/d/c/Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/6/6/f/f/b/ads1219.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_ADS1219_Arduino_Library: Arduino Library
+  https://github.com/sparkfunX/SparkX_ADC_ADS1219: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-qwiic-24-bit-adc-4-channel-ads1219.html
+  candidates:
+  - https://github.com/sparkfunX/SparkX_ADC_ADS1219
+project:
+  github_user: sparkfunX
+  github_repository: SparkX_ADC_ADS1219
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkX_ADC_ADS1219
+    board: SparkX_ADC_ADS1219
+    board_name: SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219)
+    board_url: https://github.com/sparkfunX/SparkX_ADC_ADS1219/blob/main/Hardware/SparkX_ADC_ADS1219.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-qwiic-24-bit-adc-4-channel-ads1219.html
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 23
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfunx/sparkx_adc_ads1219
+    git_ref: main
+    path: Hardware/SparkX_ADC_ADS1219.kicad_pcb
+    evidence:
+    - ads1219

@@ -1,0 +1,2037 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T19:46:56",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -3.81
+                    },
+                    "uuid": "b2fb2686-eab1-4124-9af6-18bc4c2e283c"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -5.119
+                    },
+                    "uuid": "452185b0-06f6-4de4-b2ab-77a345fc28a2"
+                }
+            ],
+            "pos": {
+                "x": 1.27,
+                "y": -3.81
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -5.119
+                    },
+                    "uuid": "452185b0-06f6-4de4-b2ab-77a345fc28a2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.731,
+                        "y": -10.16
+                    },
+                    "uuid": "5099afc0-e559-4a12-9532-d2abcd2f4c3e"
+                }
+            ],
+            "pos": {
+                "x": 5.207,
+                "y": -5.119
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.35,
+                        "y": -12.7
+                    },
+                    "uuid": "dada60aa-74d3-4e63-b9be-af8bd79c222a"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -10.502
+                    },
+                    "uuid": "b0da39fe-ac79-4182-88f6-7947de6dc208"
+                }
+            ],
+            "pos": {
+                "x": 6.35,
+                "y": -12.7
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.731,
+                        "y": -10.16
+                    },
+                    "uuid": "5099afc0-e559-4a12-9532-d2abcd2f4c3e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -10.502
+                    },
+                    "uuid": "b0da39fe-ac79-4182-88f6-7947de6dc208"
+                }
+            ],
+            "pos": {
+                "x": 6.731,
+                "y": -10.16
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 9.327,
+                        "y": -9.4716
+                    },
+                    "uuid": "d8fe913d-2dce-4d52-be69-33b574b6163d"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.731,
+                        "y": -10.16
+                    },
+                    "uuid": "5099afc0-e559-4a12-9532-d2abcd2f4c3e"
+                }
+            ],
+            "pos": {
+                "x": 9.327,
+                "y": -9.4716
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 9.977,
+                        "y": -9.4716
+                    },
+                    "uuid": "0e0aabbb-a825-417a-9aea-f1eea583f4b0"
+                },
+                {
+                    "description": "Pad 7 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 9.327,
+                        "y": -9.4716
+                    },
+                    "uuid": "d8fe913d-2dce-4d52-be69-33b574b6163d"
+                }
+            ],
+            "pos": {
+                "x": 9.977,
+                "y": -9.4716
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 9.977,
+                        "y": -9.4716
+                    },
+                    "uuid": "0e0aabbb-a825-417a-9aea-f1eea583f4b0"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.033,
+                        "y": -11.049
+                    },
+                    "uuid": "f8f823d0-34d8-4f77-a068-2ca33344e07c"
+                }
+            ],
+            "pos": {
+                "x": 9.977,
+                "y": -9.4716
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 10.502,
+                        "y": -12.446
+                    },
+                    "uuid": "1484a2e5-bffd-4d71-a4d1-e89f95585367"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.033,
+                        "y": -11.049
+                    },
+                    "uuid": "f8f823d0-34d8-4f77-a068-2ca33344e07c"
+                }
+            ],
+            "pos": {
+                "x": 10.502,
+                "y": -12.446
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 10.627,
+                        "y": -9.4716
+                    },
+                    "uuid": "33dc6b50-e8c8-4949-b382-b0b5ab05e881"
+                },
+                {
+                    "description": "Pad 6 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 9.977,
+                        "y": -9.4716
+                    },
+                    "uuid": "0e0aabbb-a825-417a-9aea-f1eea583f4b0"
+                }
+            ],
+            "pos": {
+                "x": 10.627,
+                "y": -9.4716
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 10.627,
+                        "y": -9.4716
+                    },
+                    "uuid": "33dc6b50-e8c8-4949-b382-b0b5ab05e881"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -9.398
+                    },
+                    "uuid": "c72878dc-1cc7-44bf-b0d5-4049ee3897a2"
+                }
+            ],
+            "pos": {
+                "x": 10.627,
+                "y": -9.4716
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.6426,
+                        "y": -0.9652
+                    },
+                    "uuid": "1d5e57df-8f7a-4bc2-b2af-56a371b655c3"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0552 mm",
+                    "pos": {
+                        "x": 11.391,
+                        "y": -2.667
+                    },
+                    "uuid": "8324c220-cc1c-489d-a15e-d400cec4c457"
+                }
+            ],
+            "pos": {
+                "x": 10.6426,
+                "y": -0.9652
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0552 mm",
+                    "pos": {
+                        "x": 11.391,
+                        "y": -2.667
+                    },
+                    "uuid": "8324c220-cc1c-489d-a15e-d400cec4c457"
+                },
+                {
+                    "description": "Pad 3 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 11.4782,
+                        "y": -7.945
+                    },
+                    "uuid": "4b0b24e5-5ea0-4861-998a-46935f70da73"
+                }
+            ],
+            "pos": {
+                "x": 11.43,
+                "y": -2.706
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] of U$4 on F.Cu",
+                    "pos": {
+                        "x": 11.4782,
+                        "y": -7.945
+                    },
+                    "uuid": "4b0b24e5-5ea0-4861-998a-46935f70da73"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -9.398
+                    },
+                    "uuid": "c72878dc-1cc7-44bf-b0d5-4049ee3897a2"
+                }
+            ],
+            "pos": {
+                "x": 11.4782,
+                "y": -7.945
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 1 [ST] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -13.97
+                    },
+                    "uuid": "104f3d5c-aa62-4d97-824a-7586da7f1f5a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -13.97
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 2 [ZOUT] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -11.43
+                    },
+                    "uuid": "2b6438b4-9d91-4a31-8500-4ca32354c6fd"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -11.43
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 3 [YOUT] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -8.89
+                    },
+                    "uuid": "dc52da9e-62f5-45b2-8ae2-5c827998a87c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -8.89
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 4 [XOUT] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -6.35
+                    },
+                    "uuid": "7faea5a4-17bf-4eac-b6c6-a50aed8e0434"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -6.35
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -3.81
+                    },
+                    "uuid": "b2fb2686-eab1-4124-9af6-18bc4c2e283c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -3.81
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3302 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "PTH pad 6 [VCC] of SL1",
+                    "pos": {
+                        "x": 1.27,
+                        "y": -1.27
+                    },
+                    "uuid": "ae18eba8-1c80-4a50-8ff9-f6f1f6a15482"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 0.0,
+                "y": -1.27
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4572 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "7534c67e-8447-4758-a6ef-976488936e58"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.6426,
+                        "y": -0.9652
+                    },
+                    "uuid": "1d5e57df-8f7a-4bc2-b2af-56a371b655c3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 10.6426,
+                "y": 0.0
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4116 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 17.76,
+                        "y": 0.0
+                    },
+                    "uuid": "79c92231-1a5f-4b32-88b1-4a0be8f67934"
+                },
+                {
+                    "description": "PCB text 'V14' on B.Cu",
+                    "pos": {
+                        "x": 16.4846,
+                        "y": -7.366
+                    },
+                    "uuid": "dd2f7f9e-f578-4dd3-bb01-0fb8142d1b92"
+                }
+            ],
+            "pos": {
+                "x": 17.299269,
+                "y": -8.992465
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -9.398
+                    },
+                    "uuid": "c72878dc-1cc7-44bf-b0d5-4049ee3897a2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 12.192,
+                "y": -9.398
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.6426,
+                        "y": -0.9652
+                    },
+                    "uuid": "1d5e57df-8f7a-4bc2-b2af-56a371b655c3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 10.6426,
+                "y": -0.9652
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.731,
+                        "y": -10.16
+                    },
+                    "uuid": "5099afc0-e559-4a12-9532-d2abcd2f4c3e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 6.731,
+                "y": -10.16
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.35,
+                        "y": -12.7
+                    },
+                    "uuid": "dada60aa-74d3-4e63-b9be-af8bd79c222a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 6.35,
+                "y": -12.7
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.033,
+                        "y": -11.049
+                    },
+                    "uuid": "f8f823d0-34d8-4f77-a068-2ca33344e07c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 10.033,
+                "y": -11.049
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -15.24
+                    },
+                    "uuid": "525d7cd1-1700-4408-bb69-b5694c83089c"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -14.605
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -13.335
+                    },
+                    "uuid": "65ffe059-a433-47b8-b713-ec19343395fa"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -13.97
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -12.7
+                    },
+                    "uuid": "74486b22-19fd-4806-9529-0519217d39b4"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -13.335
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -12.065
+                    },
+                    "uuid": "3d55e658-66f1-453f-8f6c-5e793ba56903"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -12.065
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -10.795
+                    },
+                    "uuid": "bd9d5c63-5ea8-4690-9041-6196be8216cf"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -11.43
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -10.16
+                    },
+                    "uuid": "7a4470fc-2efc-4f74-a423-54b84e033e89"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -10.795
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -9.525
+                    },
+                    "uuid": "5f769460-4c0a-41ae-9d50-a811b5da5870"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -9.525
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -8.255
+                    },
+                    "uuid": "0c7d905c-b363-4e3a-af74-4f684fe369ba"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -8.89
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -7.62
+                    },
+                    "uuid": "2591aac4-f595-4681-a0c5-6b817f338a93"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -8.255
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -7.62
+                    },
+                    "uuid": "494b6361-0224-4360-a8d6-d199eb0dfef2"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -6.985
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -5.715
+                    },
+                    "uuid": "35921b12-e366-4839-b145-1ddd09a7d890"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -6.35
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -5.08
+                    },
+                    "uuid": "f46596d2-9605-4694-88f2-30c66586e2b7"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -5.715
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -4.445
+                    },
+                    "uuid": "fd7af09f-80dc-4557-b271-e9584159db8f"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -4.445
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -3.175
+                    },
+                    "uuid": "a2e38c46-e714-4f56-95a2-1379e2043818"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -3.81
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": -2.54
+                    },
+                    "uuid": "41fc8eee-ff2c-486a-ae29-9a48e59011f4"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -3.175
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -1.905
+                    },
+                    "uuid": "05bee98d-b1b7-4915-b4e4-48a9f4d961b4"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -1.905
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -0.635
+                    },
+                    "uuid": "66447380-0998-4d1a-b5e5-74680b64fadd"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -1.27
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": -15.24
+                    },
+                    "uuid": "a416869f-2663-4952-b48d-e438f3fc3185"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 0.635,
+                        "y": 0.0
+                    },
+                    "uuid": "94df6cf5-36c8-42db-8927-61d14d7bc651"
+                }
+            ],
+            "pos": {
+                "x": 0.0,
+                "y": -0.635
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 17.78,
+                        "y": -15.24
+                    },
+                    "uuid": "af85ceb8-065f-40e2-aadb-4bc2573634df"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 1.905,
+                        "y": -15.24
+                    },
+                    "uuid": "674a9424-d413-4daa-a8d3-f9a427181610"
+                }
+            ],
+            "pos": {
+                "x": 1.27,
+                "y": -15.24
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "7534c67e-8447-4758-a6ef-976488936e58"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 1.905,
+                        "y": 0.0
+                    },
+                    "uuid": "ff705379-74ba-40cd-9bc5-1c52533206b1"
+                }
+            ],
+            "pos": {
+                "x": 1.27,
+                "y": 0.0
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 17.78,
+                        "y": -15.24
+                    },
+                    "uuid": "af85ceb8-065f-40e2-aadb-4bc2573634df"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.54,
+                        "y": -14.605
+                    },
+                    "uuid": "3c944d3d-7a7a-407b-a586-25ac0a99bbf8"
+                }
+            ],
+            "pos": {
+                "x": 1.905,
+                "y": -15.24
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "7534c67e-8447-4758-a6ef-976488936e58"
+                },
+                {
+                    "description": "Segment of SL1 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.54,
+                        "y": -0.635
+                    },
+                    "uuid": "5b5266a9-b110-43eb-b8ac-4238b51151a2"
+                }
+            ],
+            "pos": {
+                "x": 1.905,
+                "y": 0.0
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'STAND-OFF-TIGHT' does not match copy in library 'ADXL335_Breakout-import-fps'",
+            "items": [
+                {
+                    "description": "Footprint U$6",
+                    "pos": {
+                        "x": 15.24,
+                        "y": -2.54
+                    },
+                    "uuid": "aa72d4ed-94e0-4182-b8b1-3986e11dc169"
+                }
+            ],
+            "pos": {
+                "x": 15.24,
+                "y": -2.54
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'STAND-OFF-TIGHT' does not match copy in library 'ADXL335_Breakout-import-fps'",
+            "items": [
+                {
+                    "description": "Footprint U$7",
+                    "pos": {
+                        "x": 15.24,
+                        "y": -12.7
+                    },
+                    "uuid": "eb8e726b-fed5-4f86-bc7b-8d2df2adeafd"
+                }
+            ],
+            "pos": {
+                "x": 15.24,
+                "y": -12.7
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'ST' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -13.462
+                    },
+                    "uuid": "8a6abecd-ced5-48cc-b5c1-4b986f88146c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -13.462
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Z' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -10.922
+                    },
+                    "uuid": "1504348a-037d-4039-8900-1b2950438337"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -10.922
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Y' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -8.382
+                    },
+                    "uuid": "c0aa2555-8d03-42c0-88d9-5c3fe6630f77"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -8.382
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'X' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -5.715
+                    },
+                    "uuid": "ed3f2010-0b42-4e0b-9863-42f1304273e2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -5.715
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -3.302
+                    },
+                    "uuid": "10345cbe-67bc-4e86-8ed8-077a42de4a35"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -3.302
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'VCC' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -0.762
+                    },
+                    "uuid": "263788e8-9404-4af9-aa68-d0f39323fbbd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 2.794,
+                "y": -0.762
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Y' on F.Silkscreen",
+                    "pos": {
+                        "x": 13.4874,
+                        "y": -4.9784
+                    },
+                    "uuid": "c94cdd44-edbd-450a-9677-426ceba020ef"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 13.4874,
+                "y": -4.9784
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'X' on F.Silkscreen",
+                    "pos": {
+                        "x": 16.6116,
+                        "y": -8.255
+                    },
+                    "uuid": "838887f6-4afa-49b7-bb4f-437644b6ca1f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 16.6116,
+                "y": -8.255
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Z' on F.Silkscreen",
+                    "pos": {
+                        "x": 16.7386,
+                        "y": -4.4196
+                    },
+                    "uuid": "26d0a291-fa17-43b5-8874-cea98f47df1f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 16.7386,
+                "y": -4.4196
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'ADXL335' on F.Silkscreen",
+                    "pos": {
+                        "x": 12.1666,
+                        "y": -14.7574
+                    },
+                    "uuid": "f3685dc4-f77f-4076-8105-cba553ef0b85"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 12.1666,
+                "y": -14.7574
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Tri-Axis' on B.Silkscreen",
+                    "pos": {
+                        "x": 12.3444,
+                        "y": -4.953
+                    },
+                    "uuid": "fde96dc9-153e-42d6-9c4e-8ecc0ab40320"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 12.3444,
+                "y": -4.953
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6909 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Accelerometer' on B.Silkscreen",
+                    "pos": {
+                        "x": 11.7602,
+                        "y": -11.938
+                    },
+                    "uuid": "4e075634-4533-4c77-9603-681d8b371b93"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 11.7602,
+                "y": -11.938
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0325 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 10.541,
+                        "y": -11.684
+                    },
+                    "uuid": "369e7f3b-ee75-4d25-b697-be5d6613b9a1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 10.541,
+                "y": -11.684
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3739 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 10.541,
+                        "y": -11.684
+                    },
+                    "uuid": "369e7f3b-ee75-4d25-b697-be5d6613b9a1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 10.541,
+                "y": -11.684
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0325 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 5.969,
+                        "y": -6.858
+                    },
+                    "uuid": "113a7d59-b50d-409d-98a6-298716cb64ce"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 5.969,
+                "y": -6.858
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3739 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 5.969,
+                        "y": -6.858
+                    },
+                    "uuid": "113a7d59-b50d-409d-98a6-298716cb64ce"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 5.969,
+                "y": -6.858
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0325 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 9.652,
+                        "y": -3.429
+                    },
+                    "uuid": "382d7ff5-10e2-4496-81a4-77eeeab298c2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 9.652,
+                "y": -3.429
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3739 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 9.652,
+                        "y": -3.429
+                    },
+                    "uuid": "382d7ff5-10e2-4496-81a4-77eeeab298c2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 9.652,
+                "y": -3.429
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0325 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 4.445,
+                        "y": -8.763
+                    },
+                    "uuid": "268e2890-a132-426c-87f1-54564b747b74"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 4.445,
+                "y": -8.763
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3739 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 4.445,
+                        "y": -8.763
+                    },
+                    "uuid": "268e2890-a132-426c-87f1-54564b747b74"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 4.445,
+                "y": -8.763
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0325 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U$4",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -5.08
+                    },
+                    "uuid": "741f8f80-d4d2-4cb4-8f1c-5349c2d91199"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 12.192,
+                "y": -5.08
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.3739 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U$4",
+                    "pos": {
+                        "x": 12.192,
+                        "y": -5.08
+                    },
+                    "uuid": "741f8f80-d4d2-4cb4-8f1c-5349c2d91199"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 12.192,
+                "y": -5.08
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SL1",
+                    "pos": {
+                        "x": 3.0988,
+                        "y": -15.3162
+                    },
+                    "uuid": "8021b6db-14e2-43f5-bdcf-d14fd0334a8c"
+                },
+                {
+                    "description": "PCB text 'ST' on F.Silkscreen",
+                    "pos": {
+                        "x": 2.794,
+                        "y": -13.462
+                    },
+                    "uuid": "8a6abecd-ced5-48cc-b5c1-4b986f88146c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 3.795383,
+                "y": -13.490933
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C3 on F.Silkscreen",
+                    "pos": {
+                        "x": 5.1765,
+                        "y": -9.652
+                    },
+                    "uuid": "f9cda73d-fdaa-4178-8745-52c7a409b9aa"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -10.502
+                    },
+                    "uuid": "b0da39fe-ac79-4182-88f6-7947de6dc208"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 5.1765,
+                "y": -9.8504
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C3 on F.Silkscreen",
+                    "pos": {
+                        "x": 5.1765,
+                        "y": -9.652
+                    },
+                    "uuid": "f9cda73d-fdaa-4178-8745-52c7a409b9aa"
+                },
+                {
+                    "description": "Pad 1 [YOUT] of C3 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -8.802
+                    },
+                    "uuid": "8b3b2bfb-c406-4b8f-b32c-f97fa5e85583"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 5.2375,
+                "y": -9.4536
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.Silkscreen",
+                    "pos": {
+                        "x": 5.2375,
+                        "y": -5.969
+                    },
+                    "uuid": "b6cd93cc-3ef0-41d8-95e2-5181b76a2fb2"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -5.119
+                    },
+                    "uuid": "452185b0-06f6-4de4-b2ab-77a345fc28a2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 5.2375,
+                "y": -5.7706
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.Silkscreen",
+                    "pos": {
+                        "x": 5.2375,
+                        "y": -5.969
+                    },
+                    "uuid": "b6cd93cc-3ef0-41d8-95e2-5181b76a2fb2"
+                },
+                {
+                    "description": "Pad 1 [XOUT] of C4 on F.Cu",
+                    "pos": {
+                        "x": 5.207,
+                        "y": -6.819
+                    },
+                    "uuid": "dd713173-b736-4ce3-a184-505808fb5115"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 5.1765,
+                "y": -6.1674
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.541,
+                        "y": -2.6975
+                    },
+                    "uuid": "0676365f-36c8-4e80-a962-9ae90a5a4c97"
+                },
+                {
+                    "description": "Pad 1 [VCC] of C2 on F.Cu",
+                    "pos": {
+                        "x": 9.691,
+                        "y": -2.667
+                    },
+                    "uuid": "f640a818-523a-49cc-b935-e09cace2c7d4"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 10.3426,
+                "y": -2.6365
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.541,
+                        "y": -2.6975
+                    },
+                    "uuid": "0676365f-36c8-4e80-a962-9ae90a5a4c97"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 11.391,
+                        "y": -2.667
+                    },
+                    "uuid": "513e22cf-9383-479c-88d4-6213d2b9f358"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 10.7394,
+                "y": -2.6975
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.652,
+                        "y": -12.4155
+                    },
+                    "uuid": "d05ac0f1-2c5d-4bdf-b342-5166dd9f7c04"
+                },
+                {
+                    "description": "Pad 1 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 10.502,
+                        "y": -12.446
+                    },
+                    "uuid": "1484a2e5-bffd-4d71-a4d1-e89f95585367"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 9.8504,
+                "y": -12.4765
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.652,
+                        "y": -12.4155
+                    },
+                    "uuid": "d05ac0f1-2c5d-4bdf-b342-5166dd9f7c04"
+                },
+                {
+                    "description": "Pad 2 [ZOUT] of C1 on F.Cu",
+                    "pos": {
+                        "x": 8.802,
+                        "y": -12.446
+                    },
+                    "uuid": "798d559e-a189-408a-8fdc-189c3e07fbea"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 9.4536,
+                "y": -12.4155
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

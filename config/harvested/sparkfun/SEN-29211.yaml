@@ -1,0 +1,66 @@
+provider: sparkfun
+product_id: SEN-29211
+title: SparkFun Ambient Light Sensor - VEML7700 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml7700-qwiic.html
+board_type: sensor
+description: Product Overview The SparkFun Qwiic VEML7700 Ambient Light Sensor provides
+  accurate, 16-bit ambient light readings from 0 to 167,000 lux via the I 2 C interface.
+  This miniature sensor (6.8mm x 3.0mm x 2.5mm) features a high-sensitivity photodiode,
+  a low-noise amplifier, and a 16-bit analog-to-digital (A/D) converter. Its unshifted
+  7-bit I 2 C address is 0x10. This Qwiic breakout board routes power (VDD/GND) and
+  I 2 C signals (SDA/SCL) to two Qwiic connectors, plus a 0.1in.-spaced PTH header
+  for both solderless and soldered applications. We offer an Arduino Library and Python
+  package to quickly convert raw sensor data into lux, with automatic compensation
+  for gain and integration time. This product can be automatically detected, configured,
+  and logged by DataLogger all without coding or soldering. LEARN MORE This product
+  features Qwiic Connectors. LEARN MORE Documentation includes available MicroPython
+  libraries. SEE LIBRARIES
+guides:
+- https://docs.sparkfun.com/SparkFun_Ambient_Light_Sensor-VEML7700/introduction/
+- https://docs.sparkfun.com/SparkFun_Ambient_Light_Sensor-VEML7700/
+links:
+  https://docs.sparkfun.com/SparkFun_Ambient_Light_Sensor-VEML7700/introduction/: Hookup
+    Guide
+  https://cdn.sparkfun.com/assets/a/a/e/d/5/SparkFun_VEML7700.pdf: Schematic
+  https://cdn.sparkfun.com/assets/a/2/b/a/4/VEML7700_Datasheet.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_VEML7700_Arduino_Library: Arduino
+  https://github.com/sparkfun/qwiic_veml_py: Python / MicroPython / CircuitPython
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/1/a/3/5/b/SparkFun_VEML7700.zip: KiCad Files
+  https://docs.sparkfun.com/SparkFun_Ambient_Light_Sensor-VEML7700/: Hookup Guide
+  https://github.com/sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700: GitHub Hardware
+    Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml7700-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Ambient_Light_Sensor-VEML7700
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_VEML7700
+    board: SparkFun_VEML7700
+    board_name: SparkFun Ambient Light Sensor - VEML7700 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700/blob/main/Hardware/SparkFun_VEML7700.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-ambient-light-sensor-veml7700-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 19
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_ambient_light_sensor-veml7700
+    git_ref: main
+    path: Hardware/SparkFun_VEML7700.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - veml7700

@@ -1,0 +1,14 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/PicoDVI.git
+upstream_ref: master
+upstream_design: hardware/pmod_qspi_psram/pmod_qspi_psram
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: 78832531851dfa88d2e8ec47edb5d22247ed41fdf8f5b95fba7dab5687d56a23
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: 46330ae3509f7bd13d1270ebf367d2bcb546ccd4d23cd2768354d2ccd590e541
+warnings:
+- No saved schematic.
+- 'fp-lib-table: unavailable local dependency ../board/picodvi.pretty'

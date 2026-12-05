@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: SEN-31536
+title: SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-co2-sensor-stcc4-sht40-qwiic.html
+board_type: sensor
+description: 'Product Overview The SparkFun STCC4/SHT40 Qwiic CO 2 Sensor is a simple
+  indoor air quality breakout that primarily measures CO 2 concentration, as well
+  as temperature and relative humidity, over I 2 C. Specifically, the board features
+  a pair of Sensirion sensors, isolated in their own section: the STCC4 CO 2 sensor
+  and the SHT40 digital temperature and humidity sensor. These two sensors work together
+  to output precise and environmentally compensated CO 2 readings without any complicated
+  wiring. Dual-Sensor Package To provide the most accurate readings possible, this
+  board integrates two specialized Sensirion components that work together seamlessly
+  over I 2 C: STCC4 CO 2 Sensor: While most CO 2 sensors measure estimated CO 2 concentration,
+  the STCC4 uses thermal conductivity (TC) to directly measure actual CO 2 concentrations
+  from 400 to 5000 ppm (parts per million) with an accuracy of ±100ppm + 10% of the
+  total reading. It outputs a calibrated digital signal that works with temperature
+  and humidity data sent to it by the SHT40. SHT40 Temperature and Humidity Sensor:
+  The SHT40 is a highly accurate, low-power temperature and humidity sensor that measures
+  temperature with ±0.2°C accuracy across -40 to +125°C. It measures humidity with
+  ±1.8% relative humidity (RH) accuracy from 0 to 100% RH. The sensor consumes very
+  little power, with a max current draw of 500µA during measurements and a typical
+  draw of 0.08µA while the sensor''s internal heater is off. With the heater on, curren'
+guides:
+- https://docs.sparkfun.com/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/
+links:
+  https://docs.sparkfun.com/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/: Hookup Guide
+  https://cdn.sparkfun.com/assets/3/a/7/a/2/SparkFun_Qwiic_CO2_Sensor_STCC4.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/b/b/e/b/SparkFun_Qwiic_CO2_Sensor_STCC4.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_STCC4_Arduino_Library: SparkFun STCC4 Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-co2-sensor-stcc4-sht40-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4
+    board: SparkFun_Qwiic_CO2_Sensor_STCC4
+    board_name: SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/blob/main/Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-co2-sensor-stcc4-sht40-qwiic.html
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 11
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_co2_sensor_stcc4_sht40_qwiic
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - co2
+    - sht40
+    - stcc4
+    - Qwiic / QT connector

@@ -1,0 +1,70 @@
+provider: adafruit
+product_id: '5885'
+title: Adafruit ESP32-S3 Feather 8MB with w.FL Antenna
+product_url: https://www.adafruit.com/product/5885
+board_type: development
+description: Description The ESP32-S3 has arrived in Feather format - and what a great
+  way to get started with this powerful new chip from Espressif! With dual 240 MHz
+  cores, WiFi and BLE support, native USB, and with this version easy external antenna
+  support thanks to an on-board w.FL connector . This Feather is great for powering
+  your IoT projects. That's right - it's the new Adafruit ESP32- S3 Feather ! With
+  native USB and 8 MB flash, this board will let you upgrade your existing ESP32 projects.
+  If you want some PSRAM for big memory buffers, check out the 4MB Flash / 2MB PSRAM
+  version here ! This feather is exactly like our Feather ESP32-S3 with 8 MB Flash
+  but instead of a PCB trace antenna, there's a w.FL connector for attaching an external
+  RF adapter or antenna. Perfect for use in enclosures or when you want a boost in
+  gain from a bigger dipole. Warning! The antenna connection is an MHF3 / IPEX3 /
+  w.FL is not a common u.FL connector . Check out the WiFi Antenna with w.FL / MHF3
+  / IPEX3 Connector we carry or the RP-SMA to w.FL / MHF3 / IPEX3 Adapter if you already
+  have an RP-SMA antenna. Native USB means it can act like a keyboard or a disk drive,
+  and no external USB-to-Serial converter required. WiFi and BLE mean it's awesome
+  for IoT projects. And Feather means it works with the large community of Feather
+  Wings for expandability. The ESP32-S3 is a highly integrated, low-power, 2.4 GHz
+  Wi-Fi/BLE System-on-Chip (SoC) solution that has built-in native USB as well as
+  some other interest
+guides:
+- https://learn.adafruit.com/adafruit-esp32-s3-feather
+links:
+  https://learn.adafruit.com/adafruit-esp32-s3-feather: 'Primary Guide: Adafruit ESP32-S3
+    Feather'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-esp32-s3-feather/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-ESP32-S2-PCB
+  - https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-esp32-s3-feather/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 103
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-ESP32-S3-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit ESP32-S3 8MB No PSRAM
+    board: Adafruit ESP32-S3 8MB No PSRAM
+    board_name: Adafruit ESP32-S3 Feather 8MB with w.FL Antenna
+    board_url: https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB/blob/main/Adafruit%20ESP32-S3%208MB%20No%20PSRAM.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Antenna connector variant is unconfirmed; Conflicting chip variant
+  candidates:
+  - repository: adafruit/adafruit-feather-esp32-s2-pcb
+    git_ref: main
+    path: Adafruit Feather ESP32-S2 Rev C.brd
+    evidence: []
+    reason: Conflicting chip variant
+  - repository: adafruit/adafruit-feather-esp32-s2-pcb
+    git_ref: main
+    path: Adafruit Feather ESP32-S2.brd
+    evidence: []
+    reason: Conflicting chip variant
+  - repository: adafruit/adafruit-feather-esp32-s3-pcb
+    git_ref: main
+    path: Adafruit ESP32-S3 8MB No PSRAM.brd
+    evidence: []
+    reason: Antenna connector variant is unconfirmed

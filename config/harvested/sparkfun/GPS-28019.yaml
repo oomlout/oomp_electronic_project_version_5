@@ -1,0 +1,72 @@
+provider: sparkfun
+product_id: GPS-28019
+title: SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-quadband-gnss-rtk-with-heading-breakout-lg580p-qwiic.html
+board_type: breakout
+description: 'Product Overview The SparkFun Quadband GNSS RTK with Heading Breakout
+  is a powerful positioning and orientation solution built around the Quectel LG580P
+  module. This board delivers centimeter-level RTK accuracy and introduces the game-changing
+  ability to determine instantaneous heading. Designed with a similar footprint to
+  our popular ZED-F9P breakouts, this board serves as a powerful upgrade, featuring
+  dual antenna inputs and robust quad-band reception. The Power of Instantaneous Heading
+  Traditional navigation systems need to move to figure out which way they''re pointing,
+  which is why your phone''s navigation arrow often spins when you''re standing still.
+  The LG580P eliminates this problem. By using two GNSS antennas, it calculates your
+  heading the moment it''s powered on, without relying on previous movements. This
+  immediate orientation is critical for autonomous driving, precision agriculture,
+  and robotics, where knowing your exact direction from a standstill is essential
+  for accurate operation. A GNSS Technical Powerhouse The LG580P is a quad-band, multi-constellation,
+  high-precision receiver capable of simultaneously tracking signals from the L1 ,
+  L2 , L5 , and L6 / E6 Bands across the GPS, GLONASS, Galileo, BDS, QZSS, and NavIC
+  constellations. It supports a full suite of correction services for maximum accuracy,
+  including: RTK and RTCM corrections SBAS augmentation (WAAS, EGNOS, BDSBAS, MSAS,
+  GAGAN, KASS, ASECNA, SouthPAN, and SDCM) PPP services * (BDS PPP-B2b, QZSS CLAS, '
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_LG580P
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/board_files/schematic.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_GNSS_LG580P: GitHub Hardware Repo
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/DS9080.pdf: RT9080
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/CH342%20Datasheet.pdf: CH342
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/JST-GH_datasheet.pdf: JST-GH
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_LG580P/assets/component_documentation/JST-SH_datasheet.pdf: JST-SH
+    Datasheet
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-quadband-gnss-rtk-with-heading-breakout-lg580p-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_LG580P
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_LG580P
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_LG580P
+    board: SparkFun_GNSS_LG580P
+    board_name: SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_LG580P/blob/main/Hardware/SparkFun_GNSS_LG580P.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-quadband-gnss-rtk-with-heading-breakout-lg580p-qwiic.html
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 15
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_lg580p
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_LG580P.kicad_pcb
+    evidence:
+    - lg580p

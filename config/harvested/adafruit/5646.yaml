@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '5646'
+title: Adafruit 5x5 NeoPixel Grid BFF Add-On for QT Py and Xiao
+product_url: https://www.adafruit.com/product/5646
+board_type: development
+description: 'Description Our QT Py boards are a great way to make very small microcontroller
+  projects that pack a ton of power - and now we have a way for you to quickly add
+  a glittering grid of 25 RGB addressable micro NeoPixels. It''s an excellent way
+  to make tiny wearable, cosplay, or IoT projects with dazzling LEDs. We call this
+  the Adafruit 5x5 NeoPixel Grid BFF - a "Best Friend Forever". When you were a kid
+  you may have learned about the "buddy" system, well this product is kinda like that!
+  A board that will watch your QT Py''s back and act like a technicolor raincoat.
+  This PCB is designed to fit onto the back of any QT Py or Xiao board, it can be
+  soldered into place or use pin and socket headers to make it removable. Onboard
+  is a grid of 25 1.5x1.5mm NeoPixel LEDs (SK6805 to be exact), connected to pin A3
+  by default. You can cut/solder some jumpers to select A1, or A2 instead if you like.
+  There''s also solder pads for 5V, GND and IN data, in case you want to power externally. Advanced
+  solderer''s can use a thin wire to connect from the IN pad to other GPIO pins if
+  desired. We include some header that you can solder to your QT Py. You can also
+  pick up an Itsy Bitsy short female header kit to make it removable but compact ,
+  you''ll just need to trim down the headers to 7 pins long. Comes as an assembled
+  and tested PCB For any QT Py or Xiao boards Uses the 5V input via USB Type-C connector
+  on QT Py to Power 25 NeoPixels Default connected to pin A3 for NeoPixel data line.
+  Not level shifted '
+guides:
+- https://learn.adafruit.com/adafruit-5x5-neopixel-grid-bff
+links:
+  https://learn.adafruit.com/adafruit-5x5-neopixel-grid-bff: 'Primary Guide: Adafruit
+    5x5 NeoPixel Grid BFF'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-5x5-neopixel-grid-bff/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-5x5-NeoPixel-Grid-BFF-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-5x5-neopixel-grid-bff/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 210
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-5x5-NeoPixel-Grid-BFF-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit_5x5_NeoPixel_Grid_BFF
+    board: Adafruit_5x5_NeoPixel_Grid_BFF
+    board_name: Adafruit 5x5 NeoPixel Grid BFF Add-On for QT Py and Xiao
+    board_url: https://github.com/adafruit/Adafruit-5x5-NeoPixel-Grid-BFF-PCB/blob/main/Adafruit_5x5_NeoPixel_Grid_BFF.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source
+  candidates:
+  - repository: adafruit/adafruit-5x5-neopixel-grid-bff-pcb
+    git_ref: main
+    path: Adafruit_5x5_NeoPixel_Grid_BFF.brd
+    evidence: []
+    reason: Board family is missing from the source

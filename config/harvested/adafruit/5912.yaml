@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '5912'
+title: Adafruit SHT41 Trinkey - USB Temperature and Humidity Sensor
+product_url: https://www.adafruit.com/product/5912
+board_type: sensor
+description: 'Description It''s half USB Key, half temperature-humidity sensor ...
+  it''s the Adafruit SHT41 Trinkey. We wanted to make it super-easy to add one of
+  our most popular combination environmental sensors to any computer with a USB A
+  port. The PCB is designed to slip into any USB A port on a computer or laptop. There''s
+  an ATSAMD21 microcontroller on board with just enough circuitry to keep it happy.
+  One pin of the microcontroller connects to a NeoPixel LED. Another pin is used as
+  a capacitive touch input on the end. A reset button lets you enter bootloader mode
+  if necessary. That''s it! The SAMD21 can run CircuitPython or Arduino nicely - both
+  have existing SHT4x, NeoPixel, and our FreeTouch (capacitive touch) libraries. Over
+  the USB connection, you can have serial, MIDI, or HID connectivity. The star of
+  this Trinkey is the SHT41 from Sensirion . Sensirion Temperature/Humidity sensors
+  are some of the finest & highest-accuracy devices you can get. The SHT41 sensor
+  is the fourth generation of I2C temperature and humidity sensor from Sensirion. (They
+  started at the SHT10 and reached the top!). The SHT41 has an excellent ±1.8% typical
+  relative humidity accuracy from 25 to 75% and ±0.2 °C typical accuracy from 0 to
+  75 °C. The reported temperature may be a few degrees higher than ambient due to
+  self-heating. The SHT41 Trinkey is perfect for simple projects that want to read
+  the ambient temperature and humidity without extra wiring, soldering, drivers, or
+  complex software. We even ship the '
+guides:
+- https://learn.adafruit.com/adafruit-sht4x-trinkey
+links:
+  https://learn.adafruit.com/adafruit-sht4x-trinkey: 'Primary Guide: Adafruit SHT4x
+    Trinkey'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-sht4x-trinkey/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-sht4x-trinkey/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 100
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-SHT4x-Trinkey-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit SHT4x Trinkey
+    board: Adafruit SHT4x Trinkey
+    board_name: Adafruit SHT41 Trinkey - USB Temperature and Humidity Sensor
+    board_url: https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB/blob/main/Adafruit%20SHT4x%20Trinkey.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Insufficient board model or name evidence
+  candidates:
+  - repository: adafruit/adafruit-sht4x-trinkey-pcb
+    git_ref: main
+    path: Adafruit SHT4x Trinkey.brd
+    evidence: []
+    reason: Insufficient board model or name evidence

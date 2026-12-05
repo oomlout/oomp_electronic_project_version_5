@@ -1,0 +1,73 @@
+provider: sparkfun
+product_id: DEV-30910
+title: SparkFun IoT RedBoard - ESP32-P4 (PoE)
+product_url: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-poe.html
+board_type: development
+description: Product Overview The SparkFun ESP32-P4 IoT RedBoard is a high-performance
+  development board engineered to tackle demanding edge computing and human-machine
+  interfacing (HMI) applications over a wired connection. By pairing the processing
+  power of Espressif's ESP32-P4 with on-board Power over Ethernet (PoE), this RedBoard
+  provides a foundation for custom touch displays, camera integration, and advanced
+  IoT projects that require reliable security features. Next-Generation Processing
+  and Memory At the heart of the board lies the ESP32-P4NRW32X (or P4X), an upgraded
+  dual-core RISC-V processor running at up to 400MHz for intensive tasks like image
+  and voice processing. The P4X also includes an integrated low-power RISC-V core
+  that runs at up to 40MHz for standby operations, and brings advanced memory subsystems
+  directly to your workbench. Best of all, it boasts 32MB of PSRAM, Direct Memory
+  Access (DMA) controllers, and AI instruction extensions to handle massive datasets
+  without bogging down the system! Integrated PoE Instead of relying on wireless modules,
+  this version of the ESP32-P4 IoT RedBoard integrates a tried-and-true PoE circuit
+  to provide both network connectivity and power through a single cable. The board's
+  MagJack RJ45 connector provides a dedicated 10/100Mbps Ethernet transceiver that
+  handles wired data transmission. Because PoE power delivery is a major safety concern,
+  we've included a built-in 5V/1.8A buck regulator that safely steps down the PoE
+  voltage to power t
+guides:
+- https://docs.sparkfun.com/SparkFun_IoT_RedBoard-ESP32-P4/
+links:
+  https://docs.sparkfun.com/SparkFun_IoT_RedBoard-ESP32-P4/: Hookup Guide
+  https://cdn.sparkfun.com/assets/6/d/8/0/3/SparkFun_IoT_RedBoard-ESP32-P4_PoE.pdf: Schematic
+  https://cdn.sparkfun.com/assets/d/c/7/9/f/esp32-p4_datasheet_en.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/7/5/4/8/5/MagJack.pdf: Datasheet (RJ45)
+  https://cdn.sparkfun.com/assets/3/8/4/e/e/SparkFun_IoT_RedBoard-ESP32-P4_PoE.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-poe.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_IoT_RedBoard-ESP32-P4
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/PoE/SparkFun_IoT_RedBoard-ESP32-P4_PoE
+    board: SparkFun_IoT_RedBoard-ESP32-P4_PoE
+    board_name: SparkFun IoT RedBoard - ESP32-P4 (PoE)
+    board_url: https://github.com/sparkfun/SparkFun_IoT_RedBoard-ESP32-P4/blob/main/Hardware/PoE/SparkFun_IoT_RedBoard-ESP32-P4_PoE.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-poe.html
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 9
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_iot_redboard-esp32-p4
+    git_ref: main
+    path: Hardware/PoE/SparkFun_IoT_RedBoard-ESP32-P4_PoE.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - esp32-p4
+  - repository: sparkfun/sparkfun_iot_redboard-esp32-p4
+    git_ref: main
+    path: Hardware/WiFi BLE/SparkFun_IoT_RedBoard-ESP32-P4_WiFi_BLE.kicad_pcb
+    evidence:
+    - esp32-p4

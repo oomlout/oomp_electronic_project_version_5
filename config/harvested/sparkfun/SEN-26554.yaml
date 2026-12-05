@@ -1,0 +1,72 @@
+provider: sparkfun
+product_id: SEN-26554
+title: SparkFun Air Quality PM1/PM2.5/PM10 Sensor - BMV080 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html
+board_type: sensor
+description: 'Product Overview Track environmental conditions with impressive precision
+  using the SparkFun Air Quality PM1/PM2.5/PM10 Sensor. At its core is the Bosch BMV080,
+  an incredibly small particulate matter sensor measuring a mere 4.4 × 3.0 × 3.0 mm³,
+  making it over 450 times smaller than comparable devices on the market. By using
+  a fanless design with ultra-compact lasers and integrated photodiodes, this sensor
+  employs sophisticated algorithms to measure particulate concentrations directly
+  in free space. This method allows you to capture real-time, actionable data for
+  PM1, PM2.5, and PM10 without the bulk, noise, or mechanical wear of a traditional
+  fan-driven sensor. Component-Ready Breakout We''ve integrated this micro-sensor
+  onto a flexible breakout board housed neatly inside a protective enclosure. A specialized
+  lens allows the laser to pass cleanly for measurements while shielding the internal
+  components. Designed to fit easily into space-constrained setups, the board streamlines
+  your prototyping process while offering multiple configuration options. Solderless
+  Qwiic Connection: Plug directly into the SparkFun Qwiic ecosystem via the onboard
+  connector for immediate I 2 C communication, no soldering required. Breadboard Friendly:
+  Features standard 0.1-inch spaced breakout pins for users who prefer a traditional
+  soldered connection or breadboard prototyping. Configurable Communication: Operates
+  over I 2 C by default, but can be quickly reconfigured via an onboard jumper to
+  communi'
+guides:
+- https://docs.sparkfun.com/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/
+links:
+  https://docs.sparkfun.com/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/: Hookup
+    Guide
+  ? https://docs.sparkfun.com/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/assets/board_files/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080_v10_Schematic.pdf
+  : Schematic
+  ? https://docs.sparkfun.com/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/assets/board_files/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080_v10.zip
+  : KiCad Files
+  https://github.com/sparkfun/SparkFun_BMV080_Arduino_Library: SparkFun BMV080
+  https://github.com/sparkfun/SparkFun_Toolkit: SparkFun Toolkit
+  https://github.com/sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080: GitHub
+    Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Toolkit
+  - https://github.com/sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080
+repository_evidence: https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=11&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 5
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_Particulate_Matter_Sensor_Breakout_BMV080
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_BMV080
+    board: SparkFun_BMV080
+    board_name: SparkFun Air Quality PM1/PM2.5/PM10 Sensor - BMV080 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/blob/main/Hardware/SparkFun_BMV080.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Candidate needs a live hardware file or repository check
+  candidates:
+  - repository: sparkfun/sparkfun_particulate_matter_sensor_breakout_bmv080
+    git_ref: main
+    path: Hardware/SparkFun_BMV080.kicad_pcb
+    evidence:
+    - bmv080

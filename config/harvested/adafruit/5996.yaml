@@ -1,0 +1,62 @@
+provider: adafruit
+product_id: '5996'
+title: Adafruit QT Py CH32V203 Dev Board with STEMMA QT
+product_url: https://www.adafruit.com/product/5996
+board_type: breakout
+description: 'Description What a cutie pie! Or is it... a QT Py? This diminutive dev
+  board features the powerful CH32V203 low-cost processor that''s all the trend: based
+  on RISC-V and cheaper than an 8-bit core! This little one is a great way to get
+  started in the CH32x processor family, with everything you need to build many USB-based
+  projects at an excellent price. The CH32V203G6 has a single 32-bit RISC-V core,
+  running up to 144MHz, with 1-cycle multiply/divide. Inside is 10KB SRAM, 32KB single-cycle Flash
+  as well as an additional ''external XIP'' 224KB of Flash that can be used for program
+  or data storage but  is not as fast as the 32KB. There''s also extras you expect:
+  ADC, timers, USB device, UART, I2C and SPI. However, please note that the CH32 series
+  is not supported nearly-as-well as ATmega, ESP32, ATSAMD, STM32, or RP2040 chips
+  that have a strong company-led development community. WCH is very "its a low cost
+  chip, you figure it out" kind of company, and while there is some community-led
+  development it is still best used by folks comfortable with having to use Makefiles,
+  clone git repositories, edit configuration files, etc. I t definitely does not run
+  CircuitPython or Micropython, and Arduino support is very early. It''s definitely
+  not good for beginners! If you''re interested in playing with the CH32V203, we''ve
+  wrapped it up in a QT Py format. The pinout and shape is Seeed Xiao compatible,
+  with castellated pads so you can solder it flat to a PCB. It comes with our favorite
+  connector -'
+guides:
+- https://learn.adafruit.com/adafruit-qt-py-ch32v203
+links:
+  https://github.com/openwch/arduino_core_ch32/pull/129: We do have USB CDC support
+    via TinyUSB but its pretty chunky
+  https://learn.adafruit.com/adafruit-qt-py-ch32v203: 'Primary Guide: Adafruit QT
+    Py CH32V203'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-qt-py-ch32v203/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-QT-Py-CH32V203-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-QT-Py-CH32V203-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit QT Py CH32V203
+    board: Adafruit QT Py CH32V203
+    board_name: Adafruit QT Py CH32V203 Dev Board with STEMMA QT
+    board_url: https://github.com/adafruit/Adafruit-QT-Py-CH32V203-PCB/blob/main/Adafruit%20QT%20Py%20CH32V203.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-qt-py-ch32v203/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 147
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-qt-py-ch32v203-pcb
+    git_ref: main
+    path: Adafruit QT Py CH32V203.brd
+    evidence:
+    - ch32v203
+    - Qwiic / QT connector

@@ -1,0 +1,69 @@
+provider: adafruit
+product_id: '4569'
+title: Adafruit ISM330DHCX + LIS3MDL FeatherWing - High Precision 9-DoF IMU
+product_url: https://www.adafruit.com/product/4569
+board_type: breakout
+description: 'Description Upgrade any Feather board with precision motion sensing
+  with the ST 9-DoF IMU, an all-in-one sensing ''Wing. It sports two fantastic sensors
+  from ST to provide 9 degrees of full-motion data. The ST ISM330DHCX is an industrial
+  quality Accelerometer+Gyroscope 6-DOF IMUs (inertial measurement unit). This IMU
+  sensor has 6 degrees of freedom - 3 degrees each of linear acceleration and angular
+  velocity at varying rates within a respectable range. For the accelerometer: ±2/±4/±8/±16
+  g at 1.6 Hz to 6.7KHz update rate. For the gyroscope: ±125/±250/±500/±1000/±2000/±4000
+  dps at 12.5 Hz to 6.7 KHz. In particular, this is one of the few gyro''s we stock
+  with 4000 dps range, usually they top out at 2000. This sensor has extra calibration
+  and compensation circuits to give it excellent performance in a wide environmental
+  range from -40 to +105°C. Most other IMU sensors don''t have industrial temperature
+  ranges or have wide accuracy variation as the temperature changes. The accelerometer
+  and gyroscope also are on the same silicon die, which will keep the 6 measurements
+  synchronized better than when the two sensors are on separate dies. There are also
+  some nice extras, such as built-in tap detection, activity detection, pedometer/step
+  counter and a programmable finite state machine / machine learning core that can
+  perform some basic gesture recognition. It also includes a LIS3MDL 3-axis magnetometer
+  that can sense where the strongest magnetic force is coming from, generally used
+  to d'
+guides: []
+links:
+  https://github.com/adafruit/Adafruit_LIS3MDL: this library is for the magnetometer
+  https://learn.adafruit.com/st-9-dof-combo: Check out the learning guide here for
+    more information like schematics, wiring diagrams and code libraries.
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/4569
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=ism330dhcx
+  candidates:
+  - https://github.com/adafruit/Adafruit-ISM330DHCX-LIS3MDL-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-ISM330DHCX-LIS3MDL-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit ISM330DHCX + LIS3MDL FeatherWing
+    board: Adafruit ISM330DHCX + LIS3MDL FeatherWing
+    board_name: Adafruit ISM330DHCX + LIS3MDL FeatherWing - High Precision 9-DoF IMU
+    board_url: https://github.com/adafruit/Adafruit-ISM330DHCX-LIS3MDL-FeatherWing-PCB/blob/master/Adafruit%20ISM330DHCX%20%2B%20LIS3MDL%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=ism330dhcx
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 199
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-ism330dhcx-lis3mdl-featherwing-pcb
+    git_ref: master
+    path: Adafruit ISM330DHCX + LIS3MDL FeatherWing.brd
+    evidence:
+    - ism330dhcx
+    - lis3mdl
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

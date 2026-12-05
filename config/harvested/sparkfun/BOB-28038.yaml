@@ -1,0 +1,72 @@
+provider: sparkfun
+product_id: BOB-28038
+title: SparkFun Audio Player Breakout - MY1690X-16S
+product_url: https://www.sparkfun.com/sparkfun-audio-player-breakout-my1690x-16s.html
+board_type: breakout
+description: Product Overview The SparkFun M71690X-16S Audio Player Breakout is a
+  compact serial-controlled audio player designed around the MY1690X-16S decoder that
+  supports both .WAV and .MP3 audio files played from a connected microSD card formatted
+  to FAT16 or FAT32. The board includes a USB-C connector to mount it as a removable
+  USB drive on a connected computer, a µSD card slot for connecting a compatible SD
+  card, and a 3.5mm TRRS connector for headphone audio output. Controlling the MY1690X-16S
+  over serial does require a USB-to-UART conversion, so a development board like the
+  RedBoard Plus is required. The MY1690X-16S operates over a serial-UART interface
+  at 3.3V TTL using a command set to control audio playback (Play, Pause, Next, etc.),
+  volume and equalizer settings, and query statuses (SD card contents, track name/length,
+  etc.). We've written an Arduino library that simplifies this to a simple interactive
+  text menu for all available commands to control the Audio Player Breakout with an
+  Arduino development board. When plugged in over USB, the MY1690X-16S automatically
+  mounts as a removable USB drive to transfer and view audio files to a connected
+  microSD card. However, our testing found the transfer speed to be fairly limited.
+  We recommend loading large audio files directly to the microSD card using a USB
+  reader or plugging the card directly into an SD card port on a computer. The board's
+  audio output is powerful enough to work well with headphones but requires an amplifier
+  for o
+guides:
+- https://docs.sparkfun.com/SparkFun_Audio_Player_Breakout_MY1690X-16S/introduction/
+links:
+  https://docs.sparkfun.com/SparkFun_Audio_Player_Breakout_MY1690X-16S/introduction/: Hookup
+    Guide
+  https://cdn.sparkfun.com/assets/e/4/f/4/1/SparkFun_Audio_Player_Breakout_MY1690X-16S.pdf: Schematic
+  https://cdn.sparkfun.com/assets/9/3/1/8/d/MY1690X___16S_MP3_Decoder_IC_User_Manual.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/e/4/f/5/f/SparkFun_Audio_Player_Breakout_MY1690X-16S.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_MY1690_MP3_Decoder_Arduino_Library: SparkFun
+    MY1690X MP3 Decoder Arduino Library
+  https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S: GitHub Hardware
+    Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-audio-player-breakout-my1690x-16s.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Audio_Player_Breakout_MY1690X-16S
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Audio_Player_Breakout_MY1690X-16S
+    board: SparkFun_Audio_Player_Breakout_MY1690X-16S
+    board_name: SparkFun Audio Player Breakout - MY1690X-16S
+    board_url: https://github.com/sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S/blob/main/Hardware/SparkFun_Audio_Player_Breakout_MY1690X-16S.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-audio-player-breakout-my1690x-16s.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=11&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 14
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_audio_player_breakout_my1690x-16s
+    git_ref: main
+    path: Hardware/SparkFun_Audio_Player_Breakout_MY1690X-16S.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - my1690x-16s

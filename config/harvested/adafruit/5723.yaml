@@ -1,0 +1,71 @@
+provider: adafruit
+product_id: '5723'
+title: Adafruit Feather RP2040 with USB Type A Host
+product_url: https://www.adafruit.com/product/5723
+board_type: development
+description: 'Description You''re probably really used to microcontroller boards with
+  USB, but what about a dev board with two? Two is more than one, so that makes it
+  twice as good! And the Adafruit Feather RP2040 with USB Host is definitely double-the-fun
+  of our other Feather RP2040 boards, with a USB Type A port on the end for connecting
+  USB devices to. Now you might be thinking "hey waitaminute, the RP2040 doesn''t
+  have two USB port peripherals???" and you''d be correct! But what it does have is
+  a nifty PIO peripheral that can be (ab)used to emulate a USB host peripheral. You
+  get to keep the main USB port for uploading, debugging, and data communication,
+  while at the same time sending and receiving data to just-about-any USB device.
+  This work is originally by sekigon on GitHub , and if you''re using Pico SDK that''s
+  still the recommended library to use. Support for the USB Host peripheral is available
+  in Arduino or CircuitPython. For Arduino usage, check out the TinyUSB ''dual role''
+  examples for some things you can do! For example, datalogging to a USB Key . Or
+  reading from another device/microcontroller that has USB CDC serial interface .
+  Or creating an HID re-mapper . Or connecting to weird devices that require firmware-updates
+  like the Cypress EZ-USB based Intellikeys communications board. For CircuitPython
+  check out projects like this keyboard input . Note that this is definitely a firmware
+  hack: you will need to dedicate the second ARM core and a single (full) PIO peripherals
+  to just han'
+guides:
+- https://learn.adafruit.com/adafruit-feather-rp2040-with-usb-type-a-host
+links:
+  https://github.com/sekigon-gonnoc/Pico-PIO-USB: This work is originally by sekigon
+    on GitHub
+  https://github.com/adafruit/Adafruit_TinyUSB_Arduino/tree/master/examples/DualRole: TinyUSB
+    'dual role' examples
+  https://github.com/adafruit/Adafruit_TinyUSB_Arduino/tree/master/examples/DualRole/MassStorage/msc_data_logger: datalogging
+    to a USB Key
+  https://github.com/adafruit/Adafruit_TinyUSB_Arduino/tree/master/examples/DualRole/CDC/serial_host_bridge: reading
+    from another device/microcontroller that has USB CDC serial interface
+  https://github.com/adafruit/Adafruit_TinyUSB_Arduino/tree/master/examples/DualRole/HID/hid_remapper: creating
+    an HID re-mapper
+  https://github.com/adafruit/Adafruit_IntelliKeys: connecting to weird devices that
+    require firmware-updates like the Cypress EZ-USB based Intellikeys
+  https://learn.adafruit.com/adafruit-feather-rp2040-with-usb-type-a-host: 'Primary
+    Guide: Adafruit Feather RP2040 with USB Type A Host'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-feather-rp2040-with-usb-type-a-host/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-RP2040-USB-Host-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-RP2040-USB-Host-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Feather RP2040 USB Host
+    board: Adafruit Feather RP2040 USB Host
+    board_name: Adafruit Feather RP2040 with USB Type A Host
+    board_url: https://github.com/adafruit/Adafruit-Feather-RP2040-USB-Host-PCB/blob/main/Adafruit%20Feather%20RP2040%20USB%20Host.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-feather-rp2040-with-usb-type-a-host/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 81
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-rp2040-usb-host-pcb
+    git_ref: main
+    path: Adafruit Feather RP2040 USB Host.brd
+    evidence:
+    - rp2040

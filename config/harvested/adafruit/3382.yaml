@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '3382'
+title: Adafruit Metro M4 feat. Microchip ATSAMD51
+product_url: https://www.adafruit.com/product/3382
+board_type: development
+description: 'Description Are you ready? Really ready? Cause here comes the fastest,
+  most powerful Metro ever. The Adafruit Metro M4 featuring the Microchip ATSAMD51
+  . This Metro is like a bullet train, with its 120MHz Cortex M4 with floating point
+  support. Your code will zig and zag and zoom, and with a bunch of extra peripherals
+  for support, this will for sure be your favorite new chipset. To start off our ATSAMD51
+  journey, we decided to kick it off with the classic ''Arduino-compatible'' shape
+  and pinout you know and love. This Metro is the same size as the others and is compatible
+  with all our shields. It''s got analog pins where you expect, and SPI/UART/I2C hardware
+  support in the same spot as the Metro 328 and M0. But! It''s powered with an ATSAMD51J19:
+  Cortex M4 core running at 120 MHz Floating point support with Cortex M4 DSP instructions
+  512 KB flash, 192 KB RAM 32-bit, 3.3V logic and power Dual 1 MSPS DAC (A0 and A1)
+  Dual 1 MSPS ADC (8 analog pins) 6 x hardware SERCOM (I2C, SPI or UART) 22 x PWM
+  outputs Stereo I2S input/output with MCK pin 10-bit Parallel capture controller
+  (for camera/video in) Built-in crypto engines with AES (256 bit), true RNG, Pubkey
+  controller 64 QFN Pretty good start right? So we put this chip on a PCB with all
+  these nice extras: Power the METRO M4 with 7-9V polarity-protected DC or the micro
+  USB connector to any 5V USB source. The 2.1mm DC jack has an on/off switch next
+  to it so you can turn off your setup easily. The METRO will automagically switch
+  between U'
+guides:
+- https://learn.adafruit.com/adafruit-metro-m4-express-featuring-atsamd51
+links:
+  https://learn.adafruit.com/adafruit-metro-m4-express-featuring-atsamd51: 'Primary
+    Guide: Adafruit Metro M4 Express featuring ATSAMD51'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-metro-m4-express-featuring-atsamd51/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Metro-M4-Express-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Metro-M4-Express-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Metro M4 Express
+    board: Adafruit Metro M4 Express
+    board_name: Adafruit Metro M4 feat. Microchip ATSAMD51
+    board_url: https://github.com/adafruit/Adafruit-Metro-M4-Express-PCB/blob/master/Adafruit%20Metro%20M4%20Express.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-metro-m4-express-featuring-atsamd51/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 154
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-metro-m4-express-pcb
+    git_ref: master
+    path: Adafruit Metro M4 Express.brd
+    evidence:
+    - m4
+    - metro

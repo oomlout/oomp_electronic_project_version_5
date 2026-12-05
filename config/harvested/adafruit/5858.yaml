@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '5858'
+title: Adafruit USB Host FeatherWing with MAX3421E
+product_url: https://www.adafruit.com/product/5858
+board_type: breakout
+description: Description Lots of microcontrollers these days have USB ports on them,
+  to program or debug, act like a keyboard or disk drive, or simply send data between
+  a computer and your firmware. But did you know that you can also add a USB Host
+  port? That means that your microcontroller project can have a keyboard or mouse
+  or disk drive plugged into it - which opens up a huge ecosystem of common off-the-shelf devices
+  that you can now integrate. The Adafruit USB Host FeatherWing makes it easy to add
+  USB Host support, especially now that TinyUSB supports it in the Arduino library
+  as a 'native' interface for host support. This Wing uses the MAX3421E - a tried
+  and true USB Host chip. It uses SPI plus an IRQ pin to send data to just about any
+  USB device. Note that because the chip is older, and you're limited to the SPI port
+  speed, you're not going to get blazing 480Mbps high speed data transfer. But for
+  basic HID interfacing, or even reading/writing to a Mass Storage device, it does
+  work quite well. There's a famous USB Host Library that can be used , and it's specialty
+  is AVR support, but also seems to support nRF52 and ESP32. We personally recommend
+  using the TinyUSB Arduino library - however the trade-off is that the chip must
+  have TinyUSB support already which means it's great for RP2040, ESP32-S2 or S3,
+  nRF52840, SAMD21/51 chips. Between the two libraries, just make sure your desired
+  Feather mainboard is supported before purchasing! Next to the MAX3421E we have a
+  5V 1A booster with 5
+guides:
+- https://learn.adafruit.com/adafruit-usb-host-featherwing-with-max3421e
+links:
+  https://github.com/adafruit/Adafruit_TinyUSB_Arduino: TinyUSB Arduino library
+  https://github.com/felis/USB_Host_Shield_2.0: USB Host Library that can be used
+  https://cdn-shop.adafruit.com/product-files/5858/P5858+max3421e.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-usb-host-featherwing-with-max3421e: 'Primary
+    Guide: Adafruit USB Host FeatherWing with MAX3421E'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-usb-host-featherwing-with-max3421e/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-USB-Host-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-USB-Host-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit USB Host FeatherWing
+    board: Adafruit USB Host FeatherWing
+    board_name: Adafruit USB Host FeatherWing with MAX3421E
+    board_url: https://github.com/adafruit/Adafruit-USB-Host-FeatherWing-PCB/blob/main/Adafruit%20USB%20Host%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-usb-host-featherwing-with-max3421e/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 119
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-usb-host-featherwing-pcb
+    git_ref: main
+    path: Adafruit USB Host FeatherWing.brd
+    evidence:
+    - host
+    - wing

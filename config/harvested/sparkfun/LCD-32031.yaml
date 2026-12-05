@@ -1,0 +1,58 @@
+provider: sparkfun
+product_id: LCD-32031
+title: Espressif ESP32-S3 Korvo 2 LCD Board
+product_url: https://www.sparkfun.com/esp32-korvo-2-lcd-board.html
+board_type: development
+description: 'Product Overview The ESP32-S3-Korvo-2-LCD is Espressif’s display extension
+  board for the ESP32-S3-Korvo-2 multimedia development board (sold separately). It
+  adds a 2.4" color TFT LCD with 320x240 resolution and a capacitive touch panel,
+  so you can build a graphical interface for voice, audio and camera projects: on-screen
+  controls, status displays, camera previews and more. The display uses an Ilitek
+  ILI9341 controller and talks to the ESP32-S3 over SPI. Touch input comes through
+  a TT21100 capacitive touch controller over I2C. One FPC cable carries power, ground
+  and all signals between the two boards. Copper standoffs and screws hold the LCD
+  board securely over the main board. A Home key is also on the board but is reserved
+  for future use. Espressif’s ESP32-S3-Korvo-2 board support package includes drivers
+  for the display and touch controller, plus LVGL integration, so you can get a touch
+  UI running quickly in ESP-IDF or ESP-ADF. Product includes: TFT LCD - 2.4" (320x240)
+  Camera FPC Cable - 20-pin Mounting Hardware Copper Standoffs (x8) Screws (x4) Does
+  not include: ESP32-S3 Korvo 2 See our full lineup of products that utilize Espressif
+  wireless SoCs. LEARN MORE'
+guides: []
+links:
+  https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-KORVO-2-LCD_V1.0_20210918.pdf: Schematic
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/esp32-korvo-2-lcd-board.html
+  candidates: []
+- page: https://github.com/orgs/sparkfun/repositories?q=esp32-s3
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=esp32-s3
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 1
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32-S3
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_ESP32-S3
+    board: SparkFun_Thing_Plus_ESP32-S3
+    board_name: Espressif ESP32-S3 Korvo 2 LCD Board
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/blob/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32-s3
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    evidence: []
+    reason: Different board family

@@ -1,0 +1,63 @@
+provider: sparkfun
+product_id: DEV-31338
+title: Espressif ESP32-S3 Korvo 2
+product_url: https://www.sparkfun.com/espressif-esp32-korvo-2.html
+board_type: development
+description: Product Overview The ESP32-S3-Korvo-2 is a multimedia development board
+  from Espressif, built for voice recognition and audio/video projects. It’s based
+  on the ESP32-S3-WROOM-1 module, which has a dual-core Xtensa LX7 processor running
+  at up to 240MHz, 2.4GHz Wi-Fi, Bluetooth LE, 16MB of flash and 8MB of PSRAM. The
+  ESP32-S3’s vector instructions speed up neural network and signal processing, so
+  wake-word detection, speech commands and face detection can run right on the board.
+  For audio, two onboard microphones feed an ES7210 four-channel ADC. The ADC also
+  captures an echo reference for acoustic echo cancellation. Playback runs through
+  an ES8311 mono codec and an NS4150 3W Class D amplifier that can drive a 4Ω speaker.
+  Six function keys (REC, MUTE, PLAY, SET, VOL-, VOL+) and red and green status LEDs
+  make it easy to build a working voice interface without extra hardware. The Korvo-2
+  also has connectors for the ESP32 Korvo 2 LCD Board (sold separately), an external
+  camera module and a microSD card , and it supports JPEG video stream processing.
+  That makes it a strong platform for smart speakers, voice assistants, intercoms
+  and smart home control panels. A CP2102N USB-to-UART bridge handles programming
+  and the serial console. A separate USB power port and a battery socket with an onboard
+  charger let you run the board from USB or a single-cell Li-ion battery, and the
+  audio and digital circuits have separate power supplies to keep noise down. The
+  board is supported by Espressif’s
+guides: []
+links:
+  https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-KORVO-2_V3_0_20210918.pdf: Schematic
+  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf: Datasheet
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/espressif-esp32-korvo-2.html
+  candidates: []
+- page: https://github.com/orgs/sparkfun/repositories?q=esp32-s3
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3
+repository_evidence: https://github.com/orgs/sparkfun/repositories?q=esp32-s3
+listing_url: https://www.sparkfun.com/development-boards.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 6
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32-S3
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_ESP32-S3
+    board: SparkFun_Thing_Plus_ESP32-S3
+    board_name: Espressif ESP32-S3 Korvo 2
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-S3/blob/main/Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32-s3
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_ESP32-S3.kicad_pcb
+    evidence: []
+    reason: Different board family

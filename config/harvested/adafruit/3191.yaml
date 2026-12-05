@@ -1,0 +1,70 @@
+provider: adafruit
+product_id: '3191'
+title: Adafruit Power Relay FeatherWing
+product_url: https://www.adafruit.com/product/3191
+board_type: breakout
+description: 'Description A Feather board without ambition is a Feather board without
+  FeatherWings! This is the Power Relay FeatherWing . It gives you power to control,
+  and control over power. Put simply, you can now turn on and off lamps, fans, solenoids,
+  and other small appliances that run on up to 250VAC or DC power using any Feather
+  board. Compared to our smaller Relay FeatherWings, this one can handle a beefy 1200
+  Watts! Works with all/any of our Feather boards, just wire up the relay control
+  pin to whatever GPIO you like! Using our Feather Stacking Headers or Feather Female
+  Headers you can connect a FeatherWing on top of your Feather board and let the board
+  take flight. Check out our range of Feather boards here. This Wing has a non-latching
+  type relay. You can switch up to 10A of resistive-load current at 120VAC, 5A at
+  240VAC. With inductive loads, about half that. Check the datasheet for the relay
+  for the exact switching capacity, as it depends on type of load and voltage type
+  and magnitude. This relay is good for handling fairly large devices, computers,
+  TVs, small appliances, and more. Each FeatherWing comes with a fully assembled and
+  tested PCB, header you can use to attach to your Feather. By soldering closed the
+  jumper on the underside of the Wing you can select which pin you want to use for
+  the relay control. Some light soldering is required. Please note: If using with
+  high voltages (> 24V) use care and common sense! High voltages require experience,
+  and are only for use by e'
+guides: []
+links:
+  https://learn.adafruit.com/adafruit-power-relay-featherwing/downloads: EagleCAD
+    PCB files, Fritzing object, and datasheets available in the product tutorial
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://cdn-shop.adafruit.com/product-files/3191/G5LE-14-DC3-Omron-datasheet-10841140.pdf: Datasheet
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/3191
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Power%20Relay%20FeatherWing
+  candidates:
+  - https://github.com/adafruit/Adafruit-Power-Relay-FeatherWing-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Power-Relay-FeatherWing-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit PowerRelay Wing
+    board: Adafruit PowerRelay Wing
+    board_name: Adafruit Power Relay FeatherWing
+    board_url: https://github.com/adafruit/Adafruit-Power-Relay-FeatherWing-PCB/blob/master/Adafruit%20PowerRelay%20Wing.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Power%20Relay%20FeatherWing
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 11
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-power-relay-featherwing-pcb
+    git_ref: master
+    path: Adafruit PowerRelay Wing.brd
+    evidence:
+    - power
+    - relay
+    - wing
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

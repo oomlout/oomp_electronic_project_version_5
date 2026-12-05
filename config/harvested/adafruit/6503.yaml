@@ -1,0 +1,75 @@
+provider: adafruit
+product_id: '6503'
+title: Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6503
+board_type: sensor
+description: 'Description The Adafruit VL53L5CX Time of Flight Sensor takes the great
+  Time of Flight distance sensor technology we''ve seen from ST in the VL5 series
+  of chips, and gives you a full grid of 8x8 sensor squares. This means we don''t
+  just measure up to 4 meters away, you also get to divide the measurement cone into
+  64 spots and get the individual distance for each. This makes it more like a depth
+  camera than a sensor, albeit not a very high resolution one. The VL53L5 is like
+  the VL53L7 with small differences: VL53L7CX is 3.5 meter max range, and 60° × 60°
+  field of view VL53L5CX is 4 meter max range, and 45° × 45° field of view The sensor
+  contains a very tiny invisible laser source, a fixed 8x8 diffractive optic lens, and
+  64 matching sensors. The VL53L5CX can detect the "time of flight", or how long the
+  light has taken to bounce back to the sensors. The optics and laser are tuned and
+  narrow so you get nice and crisp measurements from each grid point. Unlike sonars
+  that bounce ultrasonic waves, the ''cone'' of sensing is very narrow. Unlike IR
+  distance sensors that try to measure the amount of light bounced, the VL53 is much
+  more precise and doesn''t have linearity problems or ''double imaging'' where you
+  can''t tell if an object is very far or very close. The earlier series of VL53 sensors
+  (VL53L0, VL53L1, VL53L3, and VL53L4) have a variety of ranges and field-of-view
+  but only do one zone. This one does way more, and you have to load in the firmware so
+  you definitely cannot use ''small m'
+guides:
+- https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera
+links:
+  https://github.com/adafruit/?q=vl53l5&type=all&language=&sort=: we have two Arduino
+    libraries, one that uses the ST package and one that is "NoST", and perhaps easier
+    to port to a new platform
+  https://cdn-shop.adafruit.com/product-files/6503/P6503+-+DS_vl53l5cx.pdf: Datasheet
+  https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera: 'Primary
+    Guide: Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-VL53L5CX-Time-of-Flight-PCB
+repository_evidence: https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera/downloads
+listing_url: https://www.adafruit.com/new
+listing_position: 10
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-VL53L5CX-Time-of-Flight-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit VL53L5CX Time of Flight rev B
+    board: Adafruit VL53L5CX Time of Flight rev B
+    board_name: Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-VL53L5CX-Time-of-Flight-PCB/blob/main/Adafruit%20VL53L5CX%20Time%20of%20Flight%20rev%20B.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-vl53l5cx-time-of-flight-pcb
+    git_ref: main
+    path: Adafruit VL53L5CX Time of Flight rev B.brd
+    evidence:
+    - vl53l5cx
+project:
+  github_user: adafruit
+  github_repository: Adafruit-VL53L5CX-Time-of-Flight-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit VL53L5CX Time of Flight rev B
+    board: Adafruit VL53L5CX Time of Flight rev B
+    board_name: Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA
+      QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-VL53L5CX-Time-of-Flight-PCB/blob/main/Adafruit%20VL53L5CX%20Time%20of%20Flight%20rev%20B.brd
+    source_format: eagle

@@ -1,0 +1,77 @@
+provider: sparkfun
+product_id: GPS-28962
+title: SparkFun GNSS Flex Breakout
+product_url: https://www.sparkfun.com/sparkfun-gnss-flex-breakout.html
+board_type: breakout
+description: 'Product Overview Unlock the full potential of your GNSS Flex Modules
+  with the SparkFun GNSS Flex Breakout. This versatile carrier board is the ultimate
+  development tool for the GNSS Flex ecosystem, providing complete access to every
+  interface of your chosen module in a simple, easy-to-use form factor. Whether you''re
+  prototyping on a breadboard, integrating with a flight controller, or creating a
+  custom navigation system, this breakout gives you the flexibility you need. The
+  breakout board features the standardized 2x10 male headers to securely connect any
+  of our GNSS Flex modules, instantly making all of their capabilities accessible.
+  GNSS Flex Breakout with recommended GNSS Multi-Band L1/L2/L5 Surveying Antenna and
+  LG290P Flex Module . A Hub for Global Connectivity The GNSS Flex Breakout is designed
+  to be your all-in-one interface solution for the GNSS Flex line, offering a wide
+  array of connection options for any project. Full Pin Access: Standard 0.1"-pitch
+  headers break out all module interfaces, including up to four UARTs, I²C, USB, SDIO,
+  and dual PPS/Event signals. Dual-Mode USB: Connect directly to your module''s native
+  USB port or use the onboard CH342 USB-to-UART bridge for easy serial communication
+  and configuration. The bridge can be quickly disabled if you need exclusive access
+  to the UART pins. Pixhawk-Ready JST Ports: Two 6-pin JST connectors with the standard
+  Pixhawk pinout allow for a plug-and-play connection to flight controllers or telemetry
+  radios for receiv'
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/board_files/schematic.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_Breakout: GitHub Hardware Repository
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/board_files/kicad_files.zip: KiCad
+    Files
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/component_documentation/CH342%20Datasheet.pdf
+  : CH342 Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/component_documentation/RT9080.pdf: RT9080
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/component_documentation/AP7361C.pdf: AP7361C
+    Datasheet
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_Breakout/assets/component_documentation/JST-GH_datasheet.pdf
+  : JST-GH Datasheet
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-flex-breakout.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_Flex_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_Flex_Breakout
+    board: SparkFun_GNSS_Flex_Breakout
+    board_name: SparkFun GNSS Flex Breakout
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_Flex_Breakout/blob/main/Hardware/SparkFun_GNSS_Flex_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-flex-breakout.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 18
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_flex_breakout
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_Flex_Breakout.kicad_pcb
+    evidence:
+    - flex
+    - fun
+    - gnss
+    - spark

@@ -1,0 +1,74 @@
+provider: sparkfun
+product_id: DEV-20270
+title: SparkFun Thing Plus Matter - MGM240P
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-matter-mgm240p.html
+board_type: development
+description: Product Overview The SparkFun Thing Plus Matter is the first easily accessible
+  board of its kind that combines Matter and SparkFun’s Qwiic ecosystem for agile
+  development and prototyping of Matter-based IoT devices. The MGM240P wireless module
+  from Silicon Labs ® provides secure connectivity for both 802.15.4 with Mesh communication
+  (Thread) and Bluetooth ® Low Energy 5.3 protocols. The module comes ready for integration
+  into Silicon Labs' Matter IoT protocol for home automation. SparkFun's Thing Plus
+  development boards are Feather-compatible and include a Qwiic connector for easy
+  integration into our Qwiic Connect System for solderless I 2 C circuits. Arduino
+  Core Now Available! In a groundbreaking development for IoT enthusiasts and professionals
+  alike, Arduino and Silicon Labs (SiLabs) have announced a collaboration that promises
+  to revolutionize access to the Matter protocol. On January 9, 2024 a user-friendly
+  Arduino library tailored for Matter was released as the first phase of this collaboration.
+  What is Matter? Simply put, Matter allows for consistent operation between smart
+  home devices and IoT platforms without an Internet connection, even from different
+  providers. In doing so, Matter is able to communicate between major IoT ecosystems
+  in order to create a single wireless protocol that is easy, reliable, and secure
+  to use. The Thing Plus Matter - MGM240P includes Qwiic and LiPo battery connectors,
+  and multiple GPIO pins capable of complete multiplexing through softw
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/0/f/8/4/9/Thing_Plus_MGM240P.pdf: Schematic
+  https://cdn.sparkfun.com/assets/1/4/5/e/5/MGM240P-Datasheet.pdf: Datasheet
+  https://github.com/SiliconLabs/arduino: Silicon Labs Arduino Core
+  https://github.com/SiliconLabs/circuitpython_applications: Silicon Labs' CircuitPython
+    Examples
+  https://github.com/sparkfun/Fritzing_Parts/blob/main/products/20270_sfe_thing_plus_matter_mgm240p.fzpz: Fritzing
+    Part
+  https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-matter-mgm240p.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_MGM240P
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/Thing_Plus_MGM240P
+    board: Thing_Plus_MGM240P
+    board_name: SparkFun Thing Plus Matter - MGM240P
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_MGM240P/blob/main/Hardware/Thing_Plus_MGM240P.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-matter-mgm240p.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/development-boards.html?p=4&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 22
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_mgm240p
+    git_ref: main
+    path: Hardware/Production/Thing_Plus_MGM240P-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_thing_plus_mgm240p
+    git_ref: main
+    path: Hardware/Thing_Plus_MGM240P.brd
+    evidence:
+    - Vendor CAD filename matches
+    - mgm240p
+  - repository: sparkfun/sparkfun_thing_plus_mgm240p
+    git_ref: main
+    path: Production/Thing_Plus_MGM240P-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy

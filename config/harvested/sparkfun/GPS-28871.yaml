@@ -1,0 +1,73 @@
+provider: sparkfun
+product_id: GPS-28871
+title: SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-zed-x20p-qwiic.html
+board_type: breakout
+description: Product Overview The SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic)
+  features the latest GNSS engine from u-blox, the X20, which is a successor to their
+  popular F9 engine. This board's dimensions, pin layout, and connectors are very
+  similar to the SparkFun GPS-RTK-SMA Breakout - ZED-F9P (Qwiic) ; in most circumstances,
+  it can be used as a drop-in replacement. The board also accommodates users with
+  diverse interfaces, including USB, UART, SPI, and I 2 C. The ZED-X20P-01B module
+  is an all-band, high-precision GNSS receiver that concurrently processes signals
+  from the GPS, Galileo, BeiDou, QZSS, and NavIC constellations across all GNSS frequency
+  bands, including L-band. With positioning algorithms for Real-time Kinematics (RTK),
+  PPP-RTK, and Precise Point Positioning (PPP) technologies, the module supports standard
+  RTCM corrections for Virtual Reference Stations (VRS) in a Network RTK setup or
+  a local base station setup. L-band correction services are natively supported without
+  the need to integrate an external receiver, such as the NEO-D9S. With its exceptionally
+  high update rate, the ZED-X20P module is ideal for control applications, ensuring
+  smooth and reliable operation. The module also protects system integrity with multi-layered
+  defenses, including a Root of Trust, jamming and spoofing detection, cryptographic
+  authentication of navigation messages through Galileo OSNMA, and more. This represents
+  the highest level of integration in a single-chip receiver for the navig
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/assets/board_files/schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/8/6/d/e/c/ZED-X20P-01B_DataSheet_UBXDOC-304424225-21281.pdf: Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/assets/board_files/kicad_files.zip: KiCad
+    Files
+  https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/assets/component_documentation/RT9080.pdf: RT9080
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_GNSS_ZED-X20P/assets/component_documentation/JST-GH_datasheet.pdf: JST
+    Connector Datasheet
+  https://github.com/sparkfun/SparkFun_GNSS_ZED-X20P: GitHub Hardware Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-zed-x20p-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_ZED-X20P
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_ZED-X20P
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_ZED-X20P
+    board: SparkFun_GNSS_ZED-X20P
+    board_name: SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_ZED-X20P/blob/main/Hardware/SparkFun_GNSS_ZED-X20P.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-zed-x20p-qwiic.html
+listing_url: https://www.sparkfun.com/special-categories/new-products.html?p=9&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_zed-x20p
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_ZED-X20P.kicad_pcb
+    evidence:
+    - fun
+    - gnss
+    - spark
+    - x20p
+    - zed

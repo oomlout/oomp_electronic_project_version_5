@@ -1,0 +1,69 @@
+provider: adafruit
+product_id: '3458'
+title: Adafruit Feather 328P - Atmega328P 3.3V @ 8 MHz
+product_url: https://www.adafruit.com/product/3458
+board_type: development
+description: Description With this Feather we're getting a little nostalgic for the
+  ATmega328P - the classic 'Arduino' chip - with this Adafruit Feather 328P running
+  a 3.3V and 8 MHz. Feather is the new development board from Adafruit, and like it's
+  namesake it is thin, light, and lets you fly! We designed Feather to be a new standard
+  for portable microcontroller cores. We have other boards in the Feather family,
+  check'em out here. At the Feather 328P's heart is an ATmega328P clocked at 8 MHz
+  and at 3.3V logic, a chip setup we've had tons of experience with as it's the same
+  as the Pro Mini and similar to the Adafruit Metro 328 . This chip has 32K of flash
+  and 2K of RAM, and we paired it with a SiLabs CP2104 to give it USB-to-Serial program
+  & debug capability built in. Works great when you want to keep your classic Arduino
+  code compatibility, but want to use one of our dozens of FeatherWings To make it
+  easy to use for portable projects, we added a connector for any of our 3.7V Lithium
+  polymer batteries and built in battery charging. You don't need a battery, it will
+  run just fine straight from the micro USB connector. But, if you do have a battery,
+  you can take it on the go, then plug in the USB to recharge. The Feather will automatically
+  switch over to USB power when its available. We also tied the battery thru a divider
+  to an analog pin, so you can measure and monitor the battery voltage to detect when
+  you need a recharge. Here's some handy specs! Measures 2.0" x 0.9" x 0.28" (51mm
+  x 23m
+guides:
+- https://learn.adafruit.com/adafruit-feather-328p-atmega328-atmega328p
+links:
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://learn.adafruit.com/adafruit-feather-328p-atmega328-atmega328p: 'Primary
+    Guide: Adafruit Feather 328P'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/3458
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Feather%20328P
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-328P-PCB
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Feather%20328P
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 233
+previous_project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-328P-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Feather 328P
+    board: Adafruit Feather 328P
+    board_name: Adafruit Feather 328P - Atmega328P 3.3V @ 8 MHz
+    board_url: https://github.com/adafruit/Adafruit-Feather-328P-PCB/blob/master/Adafruit%20Feather%20328P.brd
+    source_format: eagle
+pcb_match:
+  version: 1
+  status: review
+  reason: Board family is missing from the source; Insufficient board model or name
+    evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-328p-pcb
+    git_ref: master
+    path: Adafruit Feather 328P.brd
+    evidence: []
+    reason: Insufficient board model or name evidence
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

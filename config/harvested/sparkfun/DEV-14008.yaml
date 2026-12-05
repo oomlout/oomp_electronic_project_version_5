@@ -1,0 +1,60 @@
+provider: sparkfun
+product_id: DEV-14008
+title: Wireless Joystick Breakout Board
+product_url: https://www.sparkfun.com/wireless-joystick-breakout-board.html
+board_type: breakout
+description: 'Product Overview The SparkFun Wireless Joystick Breakout Board provides
+  an easy way to control your next XBee project. Before the wireless joystick, radio-controlled
+  projects used hobby RC transmitters, the same ones used for RC cars, boats and planes.
+  The problem with these transmitters is that many aren’t customizable, and the ones
+  that are tend to be too expensive for many of us. The Wireless Joystick Breakout
+  Board offers a custom wireless solution for those who want to control their project
+  their own way. Equipped with the increasingly popular SAMD21 onboard, all you need
+  is to assemble the SparkFun Wireless Joystick Breakout into the configuration you
+  want and add your own XBee and lithium ion battery into the provided sockets. The
+  Wireless Joystick Breakout can be assembled into a configuration that utilizes dual
+  joysticks for better RC steering robots (like tanks) or a single joystick configuration
+  with four 12mm momentary pushbuttons (a setup similar to what older game consoles
+  used). There''s also a built-in LiPo charge IC (MCP73831) and fuel gauge (MAX17043).
+  We have provided a full Hookup Guide that gives assembly instructions, as well as
+  a tank-steering motor controller tutorial to help get you started! Please be aware
+  that the SparkFun Wireless Joystick Kit is NOT supported on Windows 7/8 due to a
+  lack of support drivers for those specific OS''s. Note: This kit will need to be
+  assembled before use, so a beginner''s knowledge of soldering will be required.
+  Not Inclu'
+guides: []
+links:
+  https://cdn.sparkfun.com/datasheets/Kits/SparkFun_Wireless_JoyStick_A.pdf: Schematic
+  https://github.com/sparkfun/Wireless_Joystick: GitHub Hardware Repo
+  https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Atmel-42181-SAM-D21_Datasheet.pdf: Datasheet
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/wireless-joystick-breakout-board.html
+  candidates:
+  - https://github.com/sparkfun/Wireless_Joystick
+project:
+  github_user: sparkfun
+  github_repository: Wireless_Joystick
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Hardware/SparkFun_Wireless_JoyStick
+    board: SparkFun_Wireless_JoyStick
+    board_name: Wireless Joystick Breakout Board
+    board_url: https://github.com/sparkfun/Wireless_Joystick/blob/master/Hardware/SparkFun_Wireless_JoyStick.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/wireless-joystick-breakout-board.html
+existing_board: PCB inventory TODO
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 10
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/wireless_joystick
+    git_ref: master
+    path: Hardware/SparkFun_Wireless_JoyStick.brd
+    evidence:
+    - joystick
+    - wireless

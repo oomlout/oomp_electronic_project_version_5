@@ -1,0 +1,59 @@
+provider: adafruit
+product_id: '5889'
+title: Adafruit ItsyBitsy ESP32 - PCB Antenna - 8 MB Flash / 2 MB PSRAM
+product_url: https://www.adafruit.com/product/5889
+board_type: development
+description: 'Description What''s smaller than a Feather but larger than a Trinket?
+  It''s an Adafruit ItsyBitsy ESP32 , a powerful processor PCB with a plethora of
+  pins! It features the ESP32 Pico module, an FCC-certified module that contains an
+  ESP32 chip with dual-core 240MHz Tensilica processor , WiFi, and Bluetooth® classic
+  + BLE , configured with 8 MB of Flash memory, and 2 MB of PSRAM . We''ve added some
+  handy accessories like a USB to serial converter chip, power regulator, USB Micro
+  B, buttons, NeoPixel, and Stemma QT I2C connector to outfit this super-hero chip
+  for any task you want to throw it at. This is also an ultra low power ESP32 board
+  with a deep sleep current consumption of 10uA ! At the core of the Itsy is the ESP32
+  (PICO ECO V3) chip, which is a single 2.4 GHz Wi-Fi and Bluetooth® combo chip designed
+  with TSMC’s 40 nm low-power technology. The ESP32 PICO in particular integrates
+  all peripheral components seamlessly, including a crystal oscillator, flash, PSRAM,
+  filter capacitors, and RF matching links in one single package. This makes it perfect
+  for stuffing into a small space as the ItsyBitsy. Please note , like other ESP32
+  modules, the ItsyBitsy ESP32 does not have native USB support - instead, there''s
+  a USB to serial converter chip. This means it cannot act like a USB keyboard or
+  mouse, but it does have BLE and BT classic, so you could use it wirelessly. Here
+  are some of the updates you can look forward to when using ItsyBitsy ESP32: Same
+  size, form-factor as the remaini'
+guides:
+- https://learn.adafruit.com/adafruit-itsybitsy-esp32
+links:
+  https://learn.adafruit.com/adafruit-itsybitsy-esp32: 'Primary Guide: Adafruit ItsyBitsy
+    ESP32'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-itsybitsy-esp32/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-ItsyBitsy-ESP32-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-ItsyBitsy-ESP32-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit ItsyBitsy ESP32
+    board: Adafruit ItsyBitsy ESP32
+    board_name: Adafruit ItsyBitsy ESP32 - PCB Antenna - 8 MB Flash / 2 MB PSRAM
+    board_url: https://github.com/adafruit/Adafruit-ItsyBitsy-ESP32-PCB/blob/main/Adafruit%20ItsyBitsy%20ESP32.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-itsybitsy-esp32/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 225
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-itsybitsy-esp32-pcb
+    git_ref: main
+    path: Adafruit ItsyBitsy ESP32.brd
+    evidence:
+    - esp32

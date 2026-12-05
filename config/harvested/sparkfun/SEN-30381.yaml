@@ -1,0 +1,63 @@
+provider: sparkfun
+product_id: SEN-30381
+title: SparkFun 9DoF IMU Breakout - IM19
+product_url: https://www.sparkfun.com/sparkfun-9dof-imu-breakout.html
+board_type: breakout
+description: 'Product Overview When accuracy is the most important requirement in
+  your PNT projects, standard positioning data often falls short of capturing the
+  full picture. The SparkFun 9DoF IMU Breakout featuring the Feyman (FMI) IM19 is
+  designed to bridge that gap by providing high-precision attitude measurements. It
+  achieves this by combining advanced MEMS sensor data with external GNSS RTK positioning
+  information. Beyond just reporting orientation, this sensor fusion provides more
+  precise tilt compensation, allowing your system to automatically translate the GNSS
+  receiver-reported location from the GNSS antenna position to your actual survey
+  point. The IM19 is the exact same IMU we trust in SparkPNT''s professional-grade
+  GNSS Flex and FP Surveyor products, enabling advanced features such as tilt-compensated
+  surveying and continuous Dead Reckoning navigation. Because of this reliance on
+  sensor fusion, this IMU is designed to work exclusively with RTK GNSS receivers
+  . To function correctly, it must be fed with GNSS positioning data that actively
+  has an "RTK Fix" status in its NMEA message. This board will not operate with standard,
+  non-RTK GNSS receivers or with positions in "RTK float," "DGPS"/"DGNSS," "3D fix,"
+  etc. Survey-Grade Capabilities When paired with a compatible RTK setup, the IM19
+  unlocks professional-grade capabilities for your field equipment: Survey-Grade Accuracy:
+  Delivers top-of-the-line roll and pitch measurements, accurate to within 0.05 degrees.
+  Tilt Compensation: E'
+guides:
+- https://docs.sparkfun.com/SparkFun_IM19_IMU_Breakout/
+links:
+  https://docs.sparkfun.com/SparkFun_IM19_IMU_Breakout/: Hookup Guide
+  https://cdn.sparkfun.com/assets/0/9/0/9/d/Schematic.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_IM19_IMU_Breakout: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-9dof-imu-breakout.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_IM19_IMU_Breakout
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_IM19_IMU_Breakout
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_IM19_IMU_Breakout
+    board: SparkFun_IM19_IMU_Breakout
+    board_name: SparkFun 9DoF IMU Breakout - IM19
+    board_url: https://github.com/sparkfun/SparkFun_IM19_IMU_Breakout/blob/main/Hardware/SparkFun_IM19_IMU_Breakout.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-9dof-imu-breakout.html
+listing_url: https://www.sparkfun.com/sensors.html?p=2&product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 1
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_im19_imu_breakout
+    git_ref: main
+    path: Hardware/SparkFun_IM19_IMU_Breakout.kicad_pcb
+    evidence:
+    - im19

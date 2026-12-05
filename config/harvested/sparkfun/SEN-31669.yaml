@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: SEN-31669
+title: SparkFun Formaldehyde Sensor - SFA40 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-formaldehyde-sensor-sfa40.html
+board_type: sensor
+description: 'Product Overview The SparkFun SFA40 Qwiic Formaldehyde Sensor is a unique
+  indoor gas sensor that measures low concentrations of formaldehyde (CH 2 O/HCHO)
+  with excellent accuracy, even in the presence of other similar gases. The SFA40
+  communicates over I 2 C, so we put it on this Qwiic breakout to easily integrate
+  it into a Qwiic circuit with no soldering necessary. High-Accuracy Environmental
+  Sensing The SFA40 from Sensirion is an electrochemical sensor that maintains accurate
+  formaldehyde measurements in environments that have other common indoor gases such
+  as ethanol or nitrogen dioxide. This sensor also comes pre-calibrated with a unique
+  manufacturer serial number for easy identification. To ensure your readings are
+  as precise as possible, the SFA40 provides several key performance benefits: Wide
+  Measurement Range: Detects formaldehyde gas concentrations from 0 to 2000 parts
+  per billion (ppb). High Accuracy: Delivers measurements within ±20 ppb or ±20% of
+  the total measured value, whichever is larger. Low Cross-Sensitivity: Highly resistant
+  to interference, with a cross-sensitivity to ethanol of just 0.3%. Environmental
+  Compensation: An integrated temperature and humidity sensor automatically adjusts
+  for changing ambient conditions. Operation and Qwiic Integration While the SFA40
+  requires a 10-minute initialization period before it measures gas concentrations
+  within its stated specifications, it responds to changes in under two minutes once
+  properly warmed up. It also ope'
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40: Hookup Guide
+  https://cdn.sparkfun.com/assets/8/4/c/6/2/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.pdf: Schematic
+  https://cdn.sparkfun.com/assets/a/a/8/d/4/SFA40.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/e/a/8/b/1/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_SFA40_Arduino_Library: SparkFun SFA40 Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-formaldehyde-sensor-sfa40.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
+    board: SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
+    board_name: SparkFun Formaldehyde Sensor - SFA40 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40/blob/main/Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-formaldehyde-sensor-sfa40.html
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 13
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_formaldehyde_sensor_sfa40
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - sfa40
+    - Qwiic / QT connector

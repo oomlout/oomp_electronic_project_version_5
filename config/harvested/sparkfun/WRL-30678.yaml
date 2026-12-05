@@ -1,0 +1,67 @@
+provider: sparkfun
+product_id: WRL-30678
+title: SparkFun Thing Plus - ESP32-C5
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c5.html
+board_type: development
+description: 'Product Overview Delivering some of the best wireless capabilities on
+  the market in a familiar footprint , the SparkFun ESP32-C5 Thing Plus is built to
+  easily handle complex IoT projects, regardless of the wireless communication option
+  you choose. Powered by the ESP32-C5-WROOM-1 module from Espressif™, this board features
+  a 32-bit RISC-V single-core microprocessor paired with a generous 8MB of Flash memory
+  and 8MB of PSRAM. The ESP32-C5 module brings a feature not commonly seen in Espressif''s
+  family of SoCs by including dual-band WiFi 6 capabilities, giving your devices access
+  to a less congested frequency spectrum alongside other essential connectivity options:
+  Dual-Band WiFi 6 (2.4GHz & 5GHz): Build fast, highly efficient network connections
+  by utilizing the less-crowded 5GHz band. Bluetooth® 5 LE: Perfect for low-power,
+  device-to-device communication. Zigbee & Thread (802.15.4): Design low-bandwidth
+  mesh networks for smart home integration. Matter-Compatible: Future-proof your smart
+  home devices for universal integration across the leading brands. By combining these
+  protocols, you can easily bridge the gap between local mesh networks and high-speed
+  cloud communication all from a single microcontroller. The Thing Plus Advantage
+  This Thing+ is built using the SparkFun Thing Plus form factor , which is 100% compatible
+  with the popular Adafruit Feather footprint. It breaks out all 19 GPIO pins of the
+  ESP32-C5 (along with the Reset and Enable signals) to standard 0.1-inch space'
+guides:
+- https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32-C5/
+links:
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_ESP32-C5/: Hookup Guide
+  https://cdn.sparkfun.com/assets/1/9/7/4/2/SparkFun_Thing_Plus_ESP32_C5.pdf: Schematic
+  https://cdn.sparkfun.com/assets/8/7/3/0/7/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf: Datasheet
+  https://github.com/topics/sparkfun-python: SEE LIBRARIES
+  https://cdn.sparkfun.com/assets/9/1/1/1/7/SparkFun_Thing_Plus_ESP32_C5.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-C5: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c5.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-C5
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_ESP32-C5
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_ESP32_C5
+    board: SparkFun_Thing_Plus_ESP32_C5
+    board_name: SparkFun Thing Plus - ESP32-C5
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_ESP32-C5/blob/main/Hardware/SparkFun_Thing_Plus_ESP32_C5.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-esp32-c5.html
+listing_url: https://www.sparkfun.com/iot-wireless.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 5
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_esp32-c5
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_ESP32_C5.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - esp32-c5

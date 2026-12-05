@@ -1,0 +1,73 @@
+provider: sparkfun
+product_id: SEN-31438
+title: SparkFun Current Sensor - INA228 (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-current-sensor-ina228-qwiic.html
+board_type: sensor
+description: Product Overview The SparkFun Current Sensor - INA228 (Qwiic) makes it
+  easy to monitor DC current and power with high precision over I 2 C. This Qwiic
+  breakout features the INA228 digital power monitor from Texas Instruments, which
+  measures current, voltage, power, temperature, energy, and charge accumulation using
+  an in-line 20-bit delta-sigma analog-to-digital converter (ADC). Solderless or Soldered
+  Integration The INA228 Current Sensor includes both a 3-pin screw terminal and a
+  pair of Qwiic connectors to allow for a solderless power monitor setup using the
+  Qwiic ecosystem . A 15 mΩ shunt resistor comes pre-populated, but we've also provided
+  through-hole pins for a custom shunt resistor value if needed! Keep in mind that
+  this board shares the same physical design as our INA237 breakout and with the specific
+  version noted by the box in the top left corner of the board. For those who prefer
+  a soldered connection, the breakout features a 0.1"-spaced plated through-hole header
+  that breaks out the INA228's power, communication pins (SDA/SCL), and alert pin.
+  The alert pin is a multi-purpose open-drain digital output that can report when
+  conversions complete or when the INA228 measures values beyond a defined threshold,
+  such as over/under voltage (both shunt and bus), along with exceeding current/power
+  and temperature values. So, regardless of your preferred wiring method, integrating
+  higher -precision power monitoring into your project is as straightforward as possible!
+  High-Acc
+guides:
+- https://docs.sparkfun.com/SparkFun_Qwiic_Current_Sensor_INA2XX/
+links:
+  https://docs.sparkfun.com/SparkFun_Qwiic_Current_Sensor_INA2XX/: Hookup Guide
+  https://cdn.sparkfun.com/assets/f/7/a/8/a/SparkFun_Qwiic_Current_Sensor_INA2XX.pdf: Schematic
+  https://cdn.sparkfun.com/assets/6/4/1/d/c/INA228.pdf: Datasheet
+  https://cdn.sparkfun.com/assets/9/f/d/3/1/SparkFun_Qwiic_Current_Sensor_INA2XX.zip: KiCad
+    Files
+  https://github.com/sparkfun/SparkFun_INA2XX_Arduino_Library: SparkFun INA2XX Arduino
+    Library
+  https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX: GitHub Repository
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-current-sensor-ina228-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Qwiic_Current_Sensor_INA2XX
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX
+    board: SparkFun_Qwiic_Current_Sensor_INA2XX
+    board_name: SparkFun Current Sensor - INA228 (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX/blob/main/Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+repository_evidence: https://www.sparkfun.com/sparkfun-current-sensor-ina228-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/sensors.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 18
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_qwiic_current_sensor_ina2xx
+    git_ref: main
+    path: Hardware/SparkFun_Qwiic_Current_Sensor_INA2XX.kicad_pcb
+    evidence:
+    - Vendor CAD filename matches
+    - Qwiic / QT connector
+    - current
+    - fun
+    - spark

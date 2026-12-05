@@ -1,0 +1,73 @@
+provider: adafruit
+product_id: '2796'
+title: Adafruit Feather M0 Adalogger
+product_url: https://www.adafruit.com/product/2796
+board_type: development
+description: 'Description Feather is the new development board from Adafruit, and
+  like its namesake it is thin, light, and lets you fly! We designed Feather to be
+  a new standard for portable microcontroller cores. This is the Adafruit Feather
+  M0 Adalogger - our take on an ''all-in-one'' Cortex M0 datalogger (or data-reader)
+  with built in USB and battery charging. Its an Adafruit Feather M0 with a microSD
+  holder ready to rock! We have other boards in the Feather family, check''em out
+  here At the Feather M0''s heart is an ATSAMD21G18 ARM Cortex M0 processor, clocked
+  at 48 MHz and at 3.3V logic, the same one used in the new Arduino Zero . This chip
+  has a whopping 256K of FLASH (8x more than the Atmega328 or 32u4) and 32K of RAM
+  (16x as much)! This chip comes with built in USB so it has USB-to-Serial program
+  & debug capability built in with no need for an FTDI-like chip. To make it easy
+  to use for portable projects, we added a connector for any of our 3.7V Lithium polymer
+  batteries and built in battery charging. You don''t need a battery, it will run
+  just fine straight from the micro USB connector. But, if you do have a battery,
+  you can take it on the go, then plug in the USB to recharge. The Feather will automatically
+  switch over to USB power when its available. We also tied the battery thru a divider
+  to an analog pin, so you can measure and monitor the battery voltage to detect when
+  you need a recharge. Here''s some handy specs! Like all Feather M0''s you get: Measures
+  2.0" x 0.9" x 0.28" (51mm x 2'
+guides:
+- https://learn.adafruit.com/adafruit-feather-m0-adalogger
+links:
+  https://learn.adafruit.com/adafruit-feather-m0-adalogger/: Check out our tutorial
+    for all sorts of details, including schematics, files, IDE instructions, and more!
+  https://learn.adafruit.com/adafruit-feather-m0-adalogger/downloads: Datasheets,
+    schematic, EagleCAD PCB files, and Fritzing available in the product tutorial
+  https://github.com/adafruit/Adafruit_Pinguin: Adafruit Pinguin
+  https://learn.adafruit.com/adafruit-feather-m0-adalogger: 'Primary Guide: Adafruit
+    Feather M0 Adalogger'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://www.adafruit.com/product/2796
+  candidates:
+  - https://github.com/adafruit/Adafruit_Pinguin
+- page: https://github.com/orgs/adafruit/repositories?q=Feather%20M0%20Adalogger
+  candidates:
+  - https://github.com/adafruit/Adafruit-Feather-M0-Adalogger-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Feather-M0-Adalogger-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Adafruit Feather M0 Adalogger
+    board: Adafruit Feather M0 Adalogger
+    board_name: Adafruit Feather M0 Adalogger
+    board_url: https://github.com/adafruit/Adafruit-Feather-M0-Adalogger-PCB/blob/master/Adafruit%20Feather%20M0%20Adalogger.brd
+    source_format: eagle
+repository_evidence: https://github.com/orgs/adafruit/repositories?q=Feather%20M0%20Adalogger
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 22
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-feather-m0-adalogger-pcb
+    git_ref: master
+    path: Adafruit Feather M0 Adalogger.brd
+    evidence:
+    - adalogger
+    - m0
+  - repository: adafruit/adafruit_pinguin
+    git_ref: main
+    path: AHT20.brd
+    evidence: []
+    reason: Board family is missing from the source

@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: GPS-30975
+title: SparkFun GNSS Timing Breakout - ZED-F9T-20B (Qwiic)
+product_url: https://www.sparkfun.com/sparkfun-gnss-timing-breakout-zed-f9t-20b-qwiic.html
+board_type: breakout
+description: 'Product Overview The SparkFun GNSS Timing Breakout is a specialized
+  tool designed for applications where time is just as critical as position. Featuring
+  the u-blox ZED-F9T-20B GNSS receiver, this board offers an impressive five nanoseconds
+  of timing accuracy under clear skies without requiring any external GNSS correction
+  data. Whether you are maximizing the efficiency of a 5G IoT network, synchronizing
+  a distributed sensor grid, or building a high-precision NTP server, this breakout
+  provides the ultra-accurate time reference you need. Multi-Band Reliability The
+  ZED-F9T-20B is a top-of-the-line multi-band module that supports L1, L2/L5, and
+  E5a/E5b bands across major constellations (GPS / QZSS, Galileo, BeiDou, and NavIC).
+  By tracking multiple bands concurrently, the ZED-F9T-20B ensures extreme versatility
+  and timing stability, even if it loses lock with one or more specific constellations.
+  The ZED-F9T-20B also features native support for Galileo OSNMA (Open Service Navigation
+  Message Authentication), which protects against spoofing by verifying the authenticity
+  of GNSS data. Comprehensive Connectivity We designed this breakout to be a complete
+  GNSS development tool, even borrowing the form factor of our popular GPS-RTK-SMA
+  line to give you every connection you need: SMA Connectors: Includes three SMA connectors
+  (one for the antenna and two dedicated for timing pulse signals), allowing for secure,
+  low-loss connections to external equipment. USB-C & Qwiic: Features a modern US'
+guides: []
+links:
+  https://cdn.sparkfun.com/assets/6/c/2/5/b/SparkFun_GNSS_Timing-ZED-F9T_Schematic.pdf: Schematic
+  https://cdn.sparkfun.com/assets/9/4/d/8/0/ZED-F9T-20B_DataSheet_UBXDOC-963802114-12681.pdf: Datasheet
+  https://github.com/sparkfun/SparkFun_u-blox_GNSS_v3: Arduino Library - v3
+  https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-timing-breakout-zed-f9t-20b-qwiic.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_Timing-ZED-F9T
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_Timing-ZED-F9T
+    board: SparkFun_GNSS_Timing-ZED-F9T
+    board_name: SparkFun GNSS Timing Breakout - ZED-F9T-20B (Qwiic)
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_Timing-ZED-F9T/blob/main/Hardware/SparkFun_GNSS_Timing-ZED-F9T.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-timing-breakout-zed-f9t-20b-qwiic.html
+existing_board: project definition
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 4
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_timing-zed-f9t
+    git_ref: main
+    path: Hardware/Production/SparkFun_GNSS_Timing-ZED-F9T-Panel.brd
+    evidence: []
+    reason: Archived, backup or manufacturing copy
+  - repository: sparkfun/sparkfun_gnss_timing-zed-f9t
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_Timing-ZED-F9T.brd
+    evidence:
+    - Vendor CAD filename matches
+    - f9t
+    - fun
+    - gnss
+    - spark
+    - timing
+    - zed

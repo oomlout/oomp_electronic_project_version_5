@@ -1,0 +1,60 @@
+provider: adafruit
+product_id: '5954'
+title: Adafruit TRRS Trinkey - USB Key for Assistive Technology
+product_url: https://www.adafruit.com/product/5954
+board_type: development
+description: 'Description It''s half USB Key, half TRRS breakout ... it''s the Adafruit
+  TRRS Trinkey specifically designed for Assistive Technology hackers and creators
+  as a simple and low cost, but also flexible and extendable AT device. Many AT interface
+  devices use 3.5mm audio jacks to create switches or variable inputs - often mono
+  TS or stereo TRS plugs. On the TRRS Trinkey, we connect all 6 pins of a ''switched''
+  TRRS jack - tip, ring 1, ring 2, sleeve and the tip switch plus ring 1 switch -
+  to 6 GPIO pins on the microcontroller. That means we can not only detect when plugs
+  are inserted but can change which pins are input, ground or even 3V power. With
+  the use of a stereo/mic splitter, we can have up to 3 simple switches, or two analog
+  potentiometers, or one of each! We particularly like this jack because it has two
+  through-hole contacts near the opening for a good mechanical connection. The PCB
+  is designed to plug into any USB A port on a computer or laptop. There''s an ATSAMD21
+  microcontroller on board with just enough circuitry to keep it happy. One pin of
+  the microcontroller connects to a NeoPixel LED. A reset button lets you enter bootloader
+  mode if necessary. The microcontroller can be programmed easily thanks to the UF2
+  bootloader and CircuitPython: simply drag-n-drop new code on. The SAMD21 can run
+  CircuitPython or Arduino nicely. Over the USB connection, you can have serial, MIDI,
+  or HID keyboard/mouse connectivity. Because its a fully programmable chip, it''s
+  possible to customiz'
+guides:
+- https://learn.adafruit.com/adafruit-trrs-trinkey
+links:
+  https://learn.adafruit.com/adafruit-trrs-trinkey: 'Primary Guide: Adafruit TRRS
+    Trinkey'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-trrs-trinkey/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-TRRS-Trinkey-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit TRRS Trinkey
+    board: Adafruit TRRS Trinkey
+    board_name: Adafruit TRRS Trinkey - USB Key for Assistive Technology
+    board_url: https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB/blob/main/Adafruit%20TRRS%20Trinkey.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-trrs-trinkey/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 143
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-trrs-trinkey-pcb
+    git_ref: main
+    path: Adafruit TRRS Trinkey.brd
+    evidence:
+    - trinkey
+    - trrs

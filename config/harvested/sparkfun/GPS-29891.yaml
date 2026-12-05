@@ -1,0 +1,70 @@
+provider: sparkfun
+product_id: GPS-29891
+title: SparkFun GNSS Flex pHAT - LG290P & IM19 IMU
+product_url: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg290p-im19-imu.html
+board_type: sensor
+description: 'Product Overview Harness the power of Quectel''s advanced GNSS technology
+  with the SparkFun LG290P & IM19 GNSS Flex pHAT. This all-in-one module pairs the
+  robust, quad-band LG290P RTK receiver with our proven IM19 IMU, delivering centimeter-level
+  accuracy with full tilt compensation and superior anti-jamming performance. The
+  GNSS Flex pHAT acts as the bridge between your single-board computer (SBC) and the
+  modular SparkPNT ecosystem. It mounts securely via an extended 40-pin header and
+  connects to the included GNSS module using standardized 2x10-pin headers, making
+  it simple to swap modules for repairs or future upgrades. Multiple SBC Compatibility:
+  The 40-pin header is designed for a direct connection to a Raspberry Pi, NVIDIA
+  Jetson Orin Nano, Google Coral, or other compatible single-board computers. Mounting
+  Hardware Included: Comes with the necessary standoffs, screws, and an extended header
+  for a clean, stable setup. Multi-Constellation and Quad-Band RTK Precision At the
+  core of the Module on the pHAT is the Quectel LG290P, a high-precision, multi-constellation
+  GNSS receiver. It is engineered for fast convergence times and reliable performance,
+  even in challenging conditions. It simultaneously receives signals from the L1,
+  L2, L5, and L6/E6 bands across all major constellations. RTK & PPP Ready: Supports
+  standard RTK and RTCM corrections, SBAS augmentation, and multiple PPP services
+  (including BDS PPP-B2b, QZSS CLAS, and Galileo HAS). Advanced Anti-Jamming: A built-in
+  NIC'
+guides:
+- https://docs.sparkfun.com/SparkFun_GNSS_Flex_System
+links:
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/schematic.pdf: Schematic
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_LG290P-Tilt/assets/board_files/schematic.pdf: Schematic
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT: GNSS Flex pHAT
+  https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkFun_GNSS_Flex_pHAT/assets/board_files/kicad_files.zip: KiCad
+    Files
+  ? https://docs.sparkfun.com/SparkFun_GNSS_Flex_System/SparkPNT_GNSS_Flex_Module_LG290P-Tilt/assets/board_files/kicad_files.zip
+  : KiCad Files
+  https://github.com/sparkfun/SparkFun_GNSS_Flex_System: GNSS Flex Modules
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg290p-im19-imu.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT
+  - https://github.com/sparkfun/SparkFun_GNSS_Flex_System
+repository_evidence: https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg290p-im19-imu.html
+listing_url: https://www.sparkfun.com/gnss.html?product_list_dir=desc&product_list_order=sf_golive_date
+listing_position: 22
+previous_project:
+  github_user: sparkfun
+  github_repository: SparkFun_GNSS_Flex_pHAT
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_GNSS_Flex_pHAT
+    board: SparkFun_GNSS_Flex_pHAT
+    board_name: SparkFun GNSS Flex pHAT - LG290P & IM19 IMU
+    board_url: https://github.com/sparkfun/SparkFun_GNSS_Flex_pHAT/blob/main/Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    source_format: kicad
+    project_file_extensions:
+    - .kicad_pcb
+    - .kicad_sch
+    - .kicad_pro
+pcb_match:
+  version: 1
+  status: review
+  reason: Different board family
+  candidates:
+  - repository: sparkfun/sparkfun_gnss_flex_phat
+    git_ref: main
+    path: Hardware/SparkFun_GNSS_Flex_pHAT.kicad_pcb
+    evidence: []
+    reason: Different board family

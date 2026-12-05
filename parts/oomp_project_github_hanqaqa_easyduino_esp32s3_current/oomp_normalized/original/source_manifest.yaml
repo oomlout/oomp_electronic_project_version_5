@@ -1,0 +1,27 @@
+format: kicad
+upstream_repository: https://github.com/Hanqaqa/Easyduino.git
+upstream_ref: master
+upstream_design: ESP32S3/Easyduino_ESP32S3
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: 933e02f88c326e69afa4d13fa50beed2170495428de00b191609f7a8b6d92ad0
+- archive_path: data/kicad_file.kicad_sch
+  path: working.kicad_sch
+  sha256: eca45e2d26f4c0265dbb5cc840f3e996e65fc543bace5e1c9fd8aac7b321b8b2
+- archive_path: data/kicad_file.kicad_pro
+  path: working.kicad_pro
+  sha256: 013dc3400769f6fcefdc0f6d1ea8515dca9b9a15eee4c9386e0a22190aa4d9b7
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: ca28d750ca294eab98c7df3fe641ef8becc91ceb80b013d77ed4ebb2f1dac77e
+- archive_path: data/sym-lib-table
+  path: sym-lib-table
+  sha256: 8f4d2e69e64bbd60d8a700e1bede4e54248f2e12142588ca67471c0d577e0e74
+- archive_path: data/kicad_file_sheets/References.kicad_sch
+  path: References.kicad_sch
+  sha256: d03509e254c6eb90952d92c72990a8f260069545b1c0055362809eb63e9983e5
+warnings:
+- Legacy source acquisition recorded an error; see archived data/error.txt.
+- 'fp-lib-table: unavailable local dependency Esp32_Kicad_libraries/footprints/Espressif.pretty'
+- 'sym-lib-table: unavailable local dependency Esp32_Kicad_libraries/libraries/Espressif.kicad_sym'

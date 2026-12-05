@@ -1,0 +1,64 @@
+provider: adafruit
+product_id: '5679'
+title: Adafruit Floppy FeatherWing with 34-Pin IDC Connector
+product_url: https://www.adafruit.com/product/5679
+board_type: breakout
+description: 'Description Relive the days when storage was counted out in kilo-bytes
+  not giga-bytes, using the Adafruit Floppy FeatherWing on a Feather board - perfect
+  for interfacing with 34-Pin IDC Connector floppy drives that were ubiquitous on
+  PC''s. This ''Wing has level shifting and a ready-to-plug connector that works with
+  3.5" or 5.25" floppy disks for reading or writing! Floppy disks have an interesting
+  data transfer method where raw bit transitions are measured and converted to data.
+  This data streams pretty fast from the disk drive so you''ll want to use a fast
+  microcontroller that has large SRAM storage and ideally, a peripheral to DMA the
+  data signal. For that reason we only have this FeatherWing working with the Feather
+  M4 or Feather RP2040 . ESP32, ATmega, nRF52, etc have not been ported to our support
+  library ! Floppy disk drives require 5V power and logic. For the logic level shifting,
+  we have a small boost converter on the ''Wing that will give 5V logic levels out
+  the 34-pin connector. It will also shift the incoming signals down to a Feather-safe
+  3.3V. For floppy driver powering you will likely need a separate external 5V power
+  supply that can provide 5V at 2 A. You can''t power most drives off of USB power,
+  they have big motors that require more current than USB can provide! We''ve got
+  code and examples for three use cases: Reading floppy disks and storing the raw
+  bit patterns and/or converted data format for data archiving . For this use case
+  we recommend using the ''Wing wit'
+guides:
+- https://learn.adafruit.com/adafruit-floppy-featherwing-with-34-pin-idc-connector
+links:
+  https://github.com/adafruit?q=floppy&type=all&language=&sort=: have not been ported
+    to our support library
+  https://github.com/keirf/greaseweazle: greaseweazle
+  https://github.com/davidgiven/fluxengine: fluxengine
+  https://learn.adafruit.com/adafruit-floppy-featherwing-with-34-pin-idc-connector: 'Primary
+    Guide: Adafruit Floppy FeatherWing with 34-Pin IDC Connector'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-floppy-featherwing-with-34-pin-idc-connector/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit_Floppy_FeatherWing_PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit_Floppy_FeatherWing_PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit Floppy FeatherWing
+    board: Adafruit Floppy FeatherWing
+    board_name: Adafruit Floppy FeatherWing with 34-Pin IDC Connector
+    board_url: https://github.com/adafruit/Adafruit_Floppy_FeatherWing_PCB/blob/main/Adafruit%20Floppy%20FeatherWing.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-floppy-featherwing-with-34-pin-idc-connector/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/category/851
+listing_position: 235
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit_floppy_featherwing_pcb
+    git_ref: main
+    path: Adafruit Floppy FeatherWing.brd
+    evidence:
+    - floppy
+    - wing

@@ -1,0 +1,62 @@
+provider: adafruit
+product_id: '6494'
+title: Adafruit ADS7128 8-Channel ADC and GPIO Expander - STEMMA QT / Qwiic
+product_url: https://www.adafruit.com/product/6494
+board_type: breakout
+description: 'Description The Adafruit ADS7128 8-Channel ADC and GPIO Expander is
+  a bit of a Platypus of the I2C expander world: hard to categorize as just an ADC
+  or a GPIO expander since it combines the capabilities of both with great capabilites!
+  Usually, you only get ADC or I/O so it''s nice to see this combo product. Featuring
+  the aforementioned ADS7128, it can run on 3.3 or 5V logic and power, and all 8 I/O
+  pins can individually configured to perform either 12-bit SAR analog input, push-pull
+  or open drain digital output, or digital input. This makes it great as a general-purpose
+  glue chip when you want to add more pins or analog/open-drain outputs to a microcontroller
+  or microcomputer. The ADS7128 also has a lot of fancy extras that make it a good
+  ADC companion even if your main core already has analog inputs. It can run in standalone
+  mode with zero-crossing detection or RMS computation. Not only can it count and
+  track threshold crossings, but it also has an alert trigger output. Unlike many
+  ADC/expanders, it has two power supplies: the DVDD digital supply and AVDD analog
+  supply are separate so you can use 3V logic for the digital I/O and I2C communications
+  while the analog inputs and digital outputs can be as high as 5V. Or vice versa!
+  Interfacing is easy - this sensor uses plain, universal I2C. We put this sensor
+  on a breakout board with all the extras needed so you can use it with 3.3V or 5V
+  power/logic microcontrollers. We have written libraries for Arduino (C/C++) as well
+  as Circu'
+guides:
+- https://learn.adafruit.com/adafruit-ads7128-8-channel-adc-and-gpio-expander
+links:
+  https://github.com/adafruit/?q=ads7128&type=all&language=&sort=: We have written
+    libraries for Arduino (C/C++) as well as CircuitPython (Python 3)
+  https://www.ti.com/product/ADS7128: Datasheet & Product Info
+  https://learn.adafruit.com/adafruit-ads7128-8-channel-adc-and-gpio-expander: 'Primary
+    Guide: Adafruit ADS7128 8-Channel ADC and GPIO Expander'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-ads7128-8-channel-adc-and-gpio-expander/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Adafruit ADS7128 8-Channel ADC and GPIO Expander
+    board: Adafruit ADS7128 8-Channel ADC and GPIO Expander
+    board_name: Adafruit ADS7128 8-Channel ADC and GPIO Expander - STEMMA QT / Qwiic
+    board_url: https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB/blob/main/Adafruit%20ADS7128%208-Channel%20ADC%20and%20GPIO%20Expander.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-ads7128-8-channel-adc-and-gpio-expander/downloads
+existing_board: project definition
+listing_url: https://www.adafruit.com/new
+listing_position: 32
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-ads7128-8-channel-adc-and-gpio-expander-pcb
+    git_ref: main
+    path: Adafruit ADS7128 8-Channel ADC and GPIO Expander.brd
+    evidence:
+    - ads7128

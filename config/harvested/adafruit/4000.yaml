@@ -1,0 +1,63 @@
+provider: adafruit
+product_id: '4000'
+title: Adafruit Metro M4 Express AirLift (WiFi) - Lite
+product_url: https://www.adafruit.com/product/4000
+board_type: development
+description: 'Description Give your next project a lift with AirLift - our witty name
+  for the ESP32 co-processor that graces this Metro M4. You already know about the
+  Adafruit Metro M4 featuring the Microchip ATSAMD51 , with it''s 120MHz Cortex M4
+  with floating point support. With a train-load of FLASH and RAM, your code will
+  be fast and roomy. And what better way to improve it than to add wireless? Now cooked
+  in directly on board, you get a certified WiFi module that can handle all your TLS
+  and socket needs, it even has root certificates pre-loaded. This Metro is the same
+  size as the others, and is compatible with all our shields. It''s got analog pins
+  where you expect, and SPI/UART/I2C hardware support in the same spot as the Metro
+  328 and M0. But! It''s powered with an ATSAMD51J19: Cortex M4 core running at 120
+  MHz Floating point support with Cortex M4 DSP instructions 512 KB flash, 192 KB
+  RAM 32-bit, 3.3V logic and power Dual 1 MSPS DAC (A0 and A1) Dual 1 MSPS ADC (8
+  analog pins) 6 x hardware SERCOM (I2C, SPI, or UART) 22 x PWM outputs Stereo I2S
+  input/output with MCK pin 10-bit Parallel capture controller (for camera/video in)
+  Built-in crypto engines with AES (256 bit), true RNG, Pubkey controller 64 QFN Pretty
+  good start right? So we put this chip on a PCB with all these nice extras: Power
+  the METRO M4 with 7-9V polarity protected DC or the micro USB connector to any 5V
+  USB source. The 2.1mm DC jack has an on/off switch next to it so you can turn off
+  your setup easily. The METRO will au'
+guides:
+- https://learn.adafruit.com/adafruit-metro-m4-express-airlift-wifi
+links:
+  https://learn.adafruit.com/adafruit-metro-m4-express-airlift-wifi: 'Primary Guide:
+    Adafruit Metro M4 Express AirLift (WiFi)'
+  https://github.com/adafruit: ''
+repository_checks:
+- page: https://learn.adafruit.com/adafruit-metro-m4-express-airlift-wifi/downloads
+  candidates:
+  - https://github.com/adafruit/Adafruit-Metro-M4-Express-AirLift-PCB
+project:
+  github_user: adafruit
+  github_repository: Adafruit-Metro-M4-Express-AirLift-PCB
+  version:
+    version: current
+    git_ref: master
+    project_file_path: Metro M4 Express AirLift
+    board: Metro M4 Express AirLift
+    board_name: Adafruit Metro M4 Express AirLift (WiFi) - Lite
+    board_url: https://github.com/adafruit/Adafruit-Metro-M4-Express-AirLift-PCB/blob/master/Metro%20M4%20Express%20AirLift.brd
+    source_format: eagle
+repository_evidence: https://learn.adafruit.com/adafruit-metro-m4-express-airlift-wifi/downloads
+existing_board: PCB inventory TODO
+listing_url: https://www.adafruit.com/category/851
+listing_position: 141
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: adafruit/adafruit-metro-m4-express-airlift-pcb
+    git_ref: master
+    path: Metro M4 Express AirLift.brd
+    evidence:
+    - air
+    - express
+    - lift
+    - m4
+    - metro

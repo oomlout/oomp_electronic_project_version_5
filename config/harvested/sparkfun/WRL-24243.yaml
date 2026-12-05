@@ -1,0 +1,80 @@
+provider: sparkfun
+product_id: WRL-24243
+title: SparkFun Thing Plus - RA6M5
+product_url: https://www.sparkfun.com/sparkfun-thing-plus-ra6m5.html
+board_type: development
+description: Product Overview It's time to supercharge your next project with the
+  SparkFun RA6M5 Thing Plus! Clocking in at 200MHz, the RA6M5 is a high-performance
+  microcontroller from Renesas that is perfect for real-time applications. This translates
+  to smooth responsiveness, lightning-fast data processing, and the ability to handle
+  complex calculations – perfect for bringing your creations to life! The familiar
+  Feather-footprint and Qwiic connector makes it easy to connect the RA6M5 Thing Plus
+  to a wide range of sensors and accessories with a simple plug-and-play approach.
+  Thanks to the 2MB of built-in Flash memory and a convenient microSD card slot, you'll
+  also have ample space for your code and data. The RA6M5 Thing Plus isn't just powerful;
+  it's versatile, too, because it's built for both ease of use and advanced applications.
+  With 512kB of SRAM, 21 general-purpose pins, and an additional 16MB of Flash memory,
+  it offers the flexibility to tackle even more demanding projects. While the default
+  Arduino core might not utilize every feature, experienced users can explore the
+  microcontroller's full potential to create impressive applications. Please be aware
+  that while the SparkFun RA6M5 Thing Plus offers some pins that are 5V tolerant,
+  it primarily operates at a 3.3V logic level. The board also features Bluetooth®
+  Low Energy connectivity, thanks to the DA14531MOD module (also from Renesas). When
+  actively transmitting, the DA14531MOD sips a mere 4mA and can operate from a small
+  coin-cell
+guides:
+- https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5
+links:
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5: Hookup Guide
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/board_files/schematic.pdf: Schematic
+  https://www.renesas.com/us/en/document/dst/ra6m5-group-datasheet?r=1493931: RA6M5
+    Group Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/board_files/graphical_datasheet.pdf: Graphical
+    Datasheet
+  https://github.com/FastLED/FastLED/: FastLED Arduino library
+  https://github.com/sparkfun/SparkFun_MAX1704x_Fuel_Gauge_Arduino_Library: SparkFun
+    MAX1704x Fuel Gauge Arduino library
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/RT9080.pdf: RT9080
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/LM66200.pdf: LM66200
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/MCP73831.pdf: MCP73831
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/MAX17048.pdf: MAX17048
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/WS2812C-2020.pdf: WS2812
+    Datasheet
+  https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/component_documentation/MX25L12833F.pdf: MX25L12833F
+    Datasheet
+  https://www.renesas.com/us/en/document/dst/da14531-module-datasheet: DA14531MOD
+    Datasheet
+  https://github.com/sparkfun/SparkFun_Thing_Plus_RA6M5: GitHub Hardware Repo
+  https://github.com/sparkfun: GitHub
+repository_checks:
+- page: https://www.sparkfun.com/sparkfun-thing-plus-ra6m5.html
+  candidates:
+  - https://github.com/sparkfun/SparkFun_Thing_Plus_RA6M5
+project:
+  github_user: sparkfun
+  github_repository: SparkFun_Thing_Plus_RA6M5
+  version:
+    version: current
+    git_ref: main
+    project_file_path: Hardware/SparkFun_Thing_Plus_RA6M5
+    board: SparkFun_Thing_Plus_RA6M5
+    board_name: SparkFun Thing Plus - RA6M5
+    board_url: https://github.com/sparkfun/SparkFun_Thing_Plus_RA6M5/blob/main/Hardware/SparkFun_Thing_Plus_RA6M5.brd
+    source_format: eagle
+repository_evidence: https://www.sparkfun.com/sparkfun-thing-plus-ra6m5.html
+listing_url: https://www.sparkfun.com/development-boards.html?p=3&product_list_dir=desc&product_list_limit=48&product_list_order=sf_golive_date
+listing_position: 11
+pcb_match:
+  version: 1
+  status: accepted
+  reason: Unique supported PCB with matching product evidence
+  candidates:
+  - repository: sparkfun/sparkfun_thing_plus_ra6m5
+    git_ref: main
+    path: Hardware/SparkFun_Thing_Plus_RA6M5.brd
+    evidence:
+    - ra6m5
