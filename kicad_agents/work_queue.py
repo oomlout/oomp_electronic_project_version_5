@@ -1,11 +1,12 @@
 """A resumable, weighted queue of dependency-ordered board jobs."""
 import contextlib
 import hashlib
-import heapq
+from graphlib import TopologicalSorter
 import json
 import os
 from pathlib import Path
 import random
+import sys
 import threading
 import time
 
@@ -21,21 +22,43 @@ def load_json(path, default=None):
     return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else default
 
 
-def progress(message):
-    print(f"[{time.strftime('%H:%M:%S')}] {message}", flush=True)
+def progress(message, *, indent=0, stream=None):
+    lines = str(message).splitlines() or ['']
+    for line in lines:
+        print(f"{' ' * indent}[{time.strftime('%H:%M:%S')}] {line}", file=stream, flush=True)
+
+
+class _IndentedStream:
+    """Indent each line, including messages written in several print calls."""
+    def __init__(self, stream, indent):
+        self.stream = stream
+        self.prefix = ' ' * indent
+        self.line_start = True
+
+    def write(self, text):
+        for part in text.splitlines(keepends=True):
+            if self.line_start:
+                self.stream.write(self.prefix)
+            self.stream.write(part)
+            self.line_start = part.endswith('\n')
+        return len(text)
+
+    def __getattr__(self, name):
+        return getattr(self.stream, name)
 
 
 @contextlib.contextmanager
-def activity(message):
+def activity(message, *, indent=0):
     """Keep slow preparation steps and external renderers visible in the console."""
     started = time.monotonic()
     finished = threading.Event()
+    stream = sys.stdout
 
     def heartbeat():
         while not finished.wait(30):
-            progress(f'{message} | still running ({time.monotonic() - started:.0f}s)')
+            progress(f'Still running ({time.monotonic() - started:.0f}s): {message}', indent=indent, stream=stream)
 
-    progress(message)
+    progress(message, indent=indent, stream=stream)
     worker = threading.Thread(target=heartbeat, daemon=True)
     worker.start()
     try:
@@ -107,6 +130,39 @@ class FileHashes:
         return self.known[key]
 
 
+STAGE_DESCRIPTIONS = {
+    'extract': 'Reading PCB and schematic files and checking connectivity',
+    'match': 'Matching extracted components against the OOMP catalogue',
+    'docs': 'Building the board explorer, documentation and drawings',
+    'images': 'Rendering board image views',
+    'ibom': 'Generating the interactive bill of materials',
+    'production': 'Converting the KiCad design and generating production files',
+    'assembly': 'Placing approved component models on the board',
+    'blender': 'Rendering the studio image',
+    'manifest': 'Updating the board output manifest',
+}
+
+
+def _stage_result_details(name, board, cache):
+    """Summarise saved results without making reporting part of stage success."""
+    try:
+        if name == 'extract':
+            result = load_json(cache / board.name / 'extracted.json', {})
+            if 'pcb_footprint_count' in result and 'schematic_symbol_count' in result:
+                return (f"Found {result['pcb_footprint_count']} PCB footprints and "
+                        f"{result['schematic_symbol_count']} schematic symbols")
+        elif name == 'match':
+            result = load_json(board / 'data/generated_data/project.json', {}).get('summary', {})
+            if all(key in result for key in ('matched_component_count', 'unmatched_physical_component_count',
+                                             'non_physical_symbol_count')):
+                return (f"Results: {result['matched_component_count']} matched, "
+                        f"{result['unmatched_physical_component_count']} unmatched or ambiguous, "
+                        f"{result['non_physical_symbol_count']} non-physical")
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    return None
+
+
 def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=None, clock=time.monotonic,
               on_result=None):
     """Stage objects supply dependencies, input fingerprints, output files and execution."""
@@ -132,47 +188,44 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
         if not (cache / board.name / "jobs.json").exists():
             save_json(cache / board.name / "jobs.json", state[board.name])
     files = FileHashes()
-    order = iter(replay) if replay is not None else None
-    ready = set()
-    lottery = []
-    draw_time = 0.0
+    last_board = None
 
-    def enqueue(job):
-        if job in ready or job not in pending:
-            return
-        board, name = job
-        if not all((board, dep) in complete for dep in stages[name].dependencies):
-            return
-        record = state[board][name]
-        age_days = max(0, now - record.get('waiting_since', now)) / 86400
-        weight = 3 if 'inputs' not in record else 1
-        if last_edit[board] > record.get('completed_at', now):
-            weight = 4
-        ready.add(job)
-        # Exponential arrival times draw proportionally to weight without rescanning the queue.
-        heapq.heappush(lottery, (draw_time + rng.expovariate(weight + age_days), job))
+    if replay is None:
+        def board_priority(board):
+            weights = []
+            for name in stages:
+                record = state[board][name]
+                age_days = max(0, now - record.get('waiting_since', now)) / 86400
+                weight = 3 if 'inputs' not in record else 1
+                if last_edit[board] > record.get('completed_at', now):
+                    weight = 4
+                weights.append(weight + age_days)
+            return rng.expovariate(max(weights, default=1))
 
-    for job in sorted(pending):
-        enqueue(job)
-    while ready and (minutes is None or clock() - started < minutes * 60):
-        if order is None:
-            draw_time, (board, name) = heapq.heappop(lottery)
-        else:
-            job = next(order, None)
-            if job is None:
-                break
-            board, name = job['project'], job['stage']
-            if (board, name) not in ready:
+        board_order = sorted(sorted(paths), key=board_priority)
+        stage_order = tuple(TopologicalSorter({name: stage.dependencies for name, stage in stages.items()}).static_order())
+        jobs = ((board, name) for board in board_order for name in stage_order)
+    else:
+        jobs = ((job['project'], job['stage']) for job in replay)
+
+    for board, name in jobs:
+        if minutes is not None and clock() - started >= minutes * 60:
+            break
+        if (board, name) not in pending or not all((board, dep) in complete for dep in stages[name].dependencies):
+            if replay is not None:
                 raise ValueError(f'Replay dependency or selection differs for {board} {name}')
-        ready.remove((board, name))
+            continue
         pending.remove((board, name))
         stage = stages[name]
         directory = paths[board]
         record = state[board][name]
         event = {'project': board, 'stage': name}
-        label = f'[{len(report["jobs"]) + 1}/{total}] {board} | {name}'
+        if board != last_board:
+            progress(f'Board: {board}')
+            last_board = board
+        label = f'[{len(report["jobs"]) + 1}/{total}] {name}'
         job_started = time.monotonic()
-        progress(f'{label} | checking checkpoint')
+        progress(f'{label} | checking checkpoint', indent=4)
         try:
             inputs = stage.inputs(directory, files)
             old = record.get('inputs', {})
@@ -190,8 +243,12 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
                 detail = ', '.join(reasons[:3])
                 if len(reasons) > 3:
                     detail += f' (+{len(reasons) - 3} more)'
-                with activity(f'{label} | running ({detail})'):
-                    stage.execute(directory)
+                if name in STAGE_DESCRIPTIONS:
+                    progress(STAGE_DESCRIPTIONS[name], indent=8)
+                with activity(f'Running: {detail}', indent=8):
+                    with contextlib.redirect_stdout(_IndentedStream(sys.stdout, 8)), \
+                         contextlib.redirect_stderr(_IndentedStream(sys.stderr, 8)):
+                        stage.execute(directory)
                 outputs = stage.outputs(directory)
                 missing = [str(p) for p in outputs if not p.is_file()]
                 if missing:
@@ -201,17 +258,17 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
                 record.pop('failed_at', None)
                 save_json(cache / board / "jobs.json", state[board])
                 event['status'] = 'ran'
-                progress(f'{label} | completed in {time.monotonic() - job_started:.1f}s')
+                summary = None if name == 'match' and on_result else _stage_result_details(name, directory, cache)
+                if summary:
+                    progress(summary, indent=8)
+                progress(f'Completed in {time.monotonic() - job_started:.1f}s', indent=8)
                 if name in ('images', 'blender'):
                     for output in outputs:
-                        progress(f'Saved {output}')
+                        progress(f'Saved {output}', indent=8)
             else:
                 event['status'] = 'current'
-                progress(f'{label} | already current, reused')
+                progress('Already current, reused', indent=8)
             complete.add((board, name))
-            for successor in stages:
-                if name in stages[successor].dependencies:
-                    enqueue((board, successor))
         except Exception as error:
             record.pop('inputs', None)
             record.update(error=str(error), failed_at=time.time())
@@ -219,7 +276,7 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
             event.update(status='failed', error=str(error))
             report['failures'].append(event.copy())
             failed.add((board, name))
-            progress(f'{label} | failed after {time.monotonic() - job_started:.1f}s | {error}')
+            progress(f'Failed after {time.monotonic() - job_started:.1f}s: {error}', indent=8)
         report['jobs'].append(event)
         if on_result is not None:
             on_result(directory, event, record)

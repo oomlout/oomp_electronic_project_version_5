@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_adafruit_1_14_inch_240x135_tft_pcb_adafruit_1_14_inch_240x135_color_tft_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_1_14_inch_240x135_tft_pcb_adafruit_1_14_inch_240x135_color_tft_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -13,8 +13,8 @@ summary:
   schematic_symbol_count: 35
   pcb_footprint_count: 30
   matched_component_count: 10
-  unmatched_physical_component_count: 16
-  non_physical_symbol_count: 21
+  unmatched_physical_component_count: 6
+  non_physical_symbol_count: 31
   mounting_hole_count: 14
   dedicated_mounting_hole_count: 12
   mounting_hole_oomp_item_count: 4
@@ -8961,7 +8961,7 @@ components:
       value: 10µF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -9565,7 +9565,7 @@ components:
       value: 10µF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -10269,7 +10269,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -14494,7 +14494,7 @@ components:
       value: FIDUCIAL_1MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -14799,7 +14799,7 @@ components:
       value: FIDUCIAL_1MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -17227,7 +17227,7 @@ components:
       value: HEADER-1X11
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -18523,7 +18523,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -18978,7 +18978,7 @@ components:
       value: '22'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -19442,7 +19442,7 @@ components:
       value: 1K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -20035,7 +20035,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -23245,7 +23245,7 @@ components:
       value: MICROSD
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -23416,7 +23416,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -23812,7 +23812,7 @@ components:
       value: MOUNTINGHOLE2.5
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -24209,7 +24209,7 @@ components:
       value: MOUNTINGHOLE2.5
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -24495,7 +24495,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -24506,32 +24506,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_0
 - reference: UNK_HOLE_1
   schematic:
     available: false
@@ -24812,7 +24791,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -24823,32 +24802,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_1
 - reference: UNK_HOLE_2
   schematic:
     available: false
@@ -25129,7 +25087,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -25140,32 +25098,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_2
 - reference: UNK_HOLE_3
   schematic:
     available: false
@@ -25446,7 +25383,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -25457,32 +25394,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_3
 - reference: UNK_HOLE_4
   schematic:
     available: false
@@ -25763,7 +25679,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -25774,32 +25690,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_4
 - reference: UNK_HOLE_5
   schematic:
     available: false
@@ -26080,7 +25975,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -26091,32 +25986,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_5
 - reference: UNK_HOLE_6
   schematic:
     available: false
@@ -26397,7 +26271,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -26408,32 +26282,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_6
 - reference: UNK_HOLE_7
   schematic:
     available: false
@@ -26714,7 +26567,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -26725,32 +26578,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_7
 - reference: UNK_HOLE_8
   schematic:
     available: false
@@ -27031,7 +26863,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27042,32 +26874,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_8
 - reference: UNK_HOLE_9
   schematic:
     available: false
@@ -27348,7 +27159,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -27359,32 +27170,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: mechanical_mounting_hole_6_mm_round_unplated
-      score: 0.5047
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
-      score: 0.4973
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_1_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_2_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
-    - oomp_id: mechanical_mounting_hole_3_mm_round_unplated
-      score: 0.4969
-      reasons:
-      - same component family
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+    candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/UNK_HOLE_9
 review_notes: []
 blocked_matches: {}
 mounting_holes:

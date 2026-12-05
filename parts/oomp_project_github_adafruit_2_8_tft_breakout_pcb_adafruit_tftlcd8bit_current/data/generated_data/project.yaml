@@ -12,9 +12,9 @@ summary:
   component_count: 45
   schematic_symbol_count: 40
   pcb_footprint_count: 24
-  matched_component_count: 15
+  matched_component_count: 11
   unmatched_physical_component_count: 6
-  non_physical_symbol_count: 24
+  non_physical_symbol_count: 28
   mounting_hole_count: 6
   dedicated_mounting_hole_count: 4
   mounting_hole_oomp_item_count: 6
@@ -16117,7 +16117,7 @@ components:
       value: 2.2uF+
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -16907,7 +16907,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -17697,7 +17697,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -18487,7 +18487,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -19213,7 +19213,7 @@ components:
       value: 2.2uF+
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -32668,7 +32668,7 @@ components:
       value: '47'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -33136,7 +33136,7 @@ components:
       value: '47'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -33604,7 +33604,7 @@ components:
       value: '47'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -34072,7 +34072,7 @@ components:
       value: '47'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -34524,7 +34524,7 @@ components:
       value: 1K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -34696,7 +34696,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -34987,7 +34987,7 @@ components:
       value: FIDUCIAL
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -35278,7 +35278,7 @@ components:
       value: FIDUCIAL
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -37924,7 +37924,7 @@ components:
       value: PINHD-1X20
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -40877,10 +40877,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -40888,12 +40888,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_0
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_1
   schematic:
     available: false
@@ -41194,10 +41193,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -41205,12 +41204,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_1
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_2
   schematic:
     available: false
@@ -41511,10 +41509,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -41522,12 +41520,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_2
+  category: other
+  category_source: not_applicable
+  category_name: Other
 - reference: UNK_HOLE_3
   schematic:
     available: false
@@ -41828,10 +41825,10 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
-    confidence: 1.0
+    status: not_applicable
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
     proposed_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
     inferred:
       kind: mounting_hole
@@ -41839,12 +41836,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
-  category: mounting_hole
-  category_source: oomp_populate
-  category_name: Mounting hole
-  generated_directory: components/UNK_HOLE_3
+  category: other
+  category_source: not_applicable
+  category_name: Other
 review_notes: []
 blocked_matches: {}
 mounting_holes:
@@ -42041,7 +42037,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
   component_reference: UNK_HOLE_0
-  component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp0
   component_side: front
   dedicated_footprint: true
@@ -42122,7 +42118,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
   component_reference: UNK_HOLE_1
-  component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp1
   component_side: front
   dedicated_footprint: true
@@ -42203,7 +42199,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
   component_reference: UNK_HOLE_2
-  component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp2
   component_side: front
   dedicated_footprint: true
@@ -42284,7 +42280,7 @@ mounting_holes:
   classification_reason: KiCad non-plated through-hole pad
   oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
   component_reference: UNK_HOLE_3
-  component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  component_oomp_id: null
   component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp3
   component_side: front
   dedicated_footprint: true
@@ -42755,7 +42751,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
       component_reference: UNK_HOLE_0
-      component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp0
       component_side: front
       dedicated_footprint: true
@@ -42924,7 +42920,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
       component_reference: UNK_HOLE_1
-      component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp1
       component_side: front
       dedicated_footprint: true
@@ -43093,7 +43089,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
       component_reference: UNK_HOLE_2
-      component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp2
       component_side: front
       dedicated_footprint: true
@@ -43262,7 +43258,7 @@ mounting_hole_items:
       classification_reason: KiCad non-plated through-hole pad
       oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
       component_reference: UNK_HOLE_3
-      component_oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+      component_oomp_id: null
       component_footprint: Adafruit_tftlcd8bit-import-fps:dummyfp3
       component_side: front
       dedicated_footprint: true

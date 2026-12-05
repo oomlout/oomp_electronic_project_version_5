@@ -1,7 +1,9 @@
 """Explainable OOMP component matcher intended for use by an AI agent or pipeline."""
 
 from component_taxonomy import package_token
-from kicad_agents.pad_registration import JST_SH4, SH4_LAYOUT, array_layout, fit_pads, sh4_centres
+from kicad_agents.pad_registration import (
+    JST_SH4, JST_SH4_VERTICAL, SH4_LAYOUT, SH4_VERTICAL_LAYOUT, array_layout, fit_pads, sh4_centres,
+)
 import argparse
 import json
 import math
@@ -228,11 +230,10 @@ def normalize_text(value):
 
 def _engineering_number(value, suffixes):
     normalized = str(value or "").strip().lower().replace("µ", "u").replace("μ", "u")
-    normalized = normalized.replace("ohms", "").replace("ohm", "").replace("Ω", "")
+    normalized = normalized.replace("ohms", "").replace("ohm", "").replace("ω", "")
     normalized = normalized.replace("farads", "").replace("farad", "").replace("f", "")
-    normalized = normalized.replace(" ", "")
 
-    middle_match = re.fullmatch(r"(\d+)([a-z])(\d+)", normalized)
+    middle_match = re.match(r"(\d+)([a-z])(\d+)(?=$|[\s/,()])", normalized)
     if middle_match and middle_match.group(2) in suffixes:
         whole = float(middle_match.group(1))
         decimal = float("0." + middle_match.group(3))
@@ -241,9 +242,15 @@ def _engineering_number(value, suffixes):
     # KiCad values often carry a tolerance, voltage, or dielectric after the
     # engineering value ("10uF 16V X5R", "12k 1%"). Parse the leading
     # electrical value while intentionally ignoring those descriptive tails.
-    normal_match = re.match(r"(\d+(?:\.\d+)?)([a-z]?)", normalized)
-    if normal_match and normal_match.group(2) in suffixes:
-        return float(normal_match.group(1)) * suffixes[normal_match.group(2)]
+    normal_match = re.match(r"(\d+(?:\.\d+)?|\.\d+)([a-z]?)", normalized)
+    if normal_match:
+        number, suffix = normal_match.groups()
+        if not suffix:
+            separated_suffix = re.match(r"\s+([a-z])(?=$|[\s/,()])", normalized[normal_match.end():])
+            if separated_suffix:
+                suffix = separated_suffix.group(1)
+        if suffix in suffixes:
+            return float(number) * suffixes[suffix]
     return None
 
 
@@ -498,7 +505,7 @@ def _array_package(footprint):
     return match.group(1) if match else ""
 
 
-def _verified_layout(component, size=None):
+def _verified_layout(component, size=None, connector_layout=SH4_LAYOUT):
     pcb = component.get("pcb") or {}
     groups = {}
     for pad in pcb.get("pads", []):
@@ -513,7 +520,7 @@ def _verified_layout(component, size=None):
             source = array_layout(size)
             target = {key: values[0] for key, values in groups.items()}
         else:
-            source, target = SH4_LAYOUT, sh4_centres(groups)
+            source, target = connector_layout, sh4_centres(groups)
         fit_pads(source, target, pcb.get("layer") == "B.Cu")
     except ValueError:
         return False
@@ -552,6 +559,63 @@ def _array_match(component, fields):
     return ""
 
 
+def _imported_semiconductor_match(component, fields, value, footprint, mpn):
+    pcb = component.get("pcb") or {}
+    pcb_name = normalize_text(pcb.get("library_id", "").rsplit(":", 1)[-1])
+    if pcb_name != footprint:
+        return ""
+    unit = _first_schematic_unit(component)
+    symbol = normalize_text(unit.get("library_id", "").rsplit(":", 1)[-1])
+    supplier = normalize_text((unit.get("properties") or {}).get("LCSC"))
+    maker = normalize_text(fields["manufacturer"])
+    pads = pcb.get("pads", [])
+    if not pads or any(pad["type"] != "smd" for pad in pads):
+        return ""
+    numbers = {pad["number"] for pad in pads}
+    if len(numbers) != len(pads):
+        return ""
+    if (footprint in {"sot23_5", "sot23_5l", "sot23_dbv"} and numbers == set("12345")
+            and maker in {"", "diodes", "diodes_incorporated"} and mpn in {"", "ap2112k_3_3", "ap2112k_3_3trg1"}):
+        aliases = {"ap2112k_3_3", "ap2112k_3_3v", "ap2112_3_3", "ap2112_3_3v", "ap2112k_3_3trg1"}
+        if value in aliases or (value == "3_3v" and symbol == "v_reg_ap2112k_3_3v"):
+            pins = {pin["number"]: normalize_text(pin["name"]) for pin in unit.get("pins", [])}
+            if (pins.get("1") in {"in", "vin"} and pins.get("2") == "gnd"
+                    and pins.get("3") in {"en", "enable"} and pins.get("4", "nc") in {"", "nc", "p4"}
+                    and pins.get("5") in {"out", "vout"}):
+                return KNOWN_PART_ALIASES["ap2112k_3_3"]
+    if (footprint == "sod_323" and symbol == "diode_schottky_bat60a" and numbers == {"A", "C"}
+            and value in {"bat60a", "3a_10v_280mv"} and mpn in {"", "bat60a"}
+            and maker in {"", "infineon", "infineon_technologies"} and supplier in {"", "c520634"}):
+        return "electronic_diode_schottky_sod_323_infineon_bat60a"
+    if (footprint == "qfn56_7mm_reducedepad" and value == symbol == "rp2040_qfn56"
+            and mpn in {"", "rp2040"} and maker in {"", "raspberry_pi"} and supplier in {"", "c2040"}
+            and numbers == {*(str(pin) for pin in range(1, 57)), "P$1"}
+            and any(pad["number"] == "P$1" and normalize_text(pad.get("net")) == "gnd" for pad in pads)):
+        return KNOWN_PART_ALIASES["rp2040"]
+    return ""
+
+
+def _imported_header_match(component, fields, value, footprint):
+    signatures = {"1x04_cleanbig": ("1x4_cleanbig", 4), "1x08_cleanbig": ("pinhd_1x8cleanbig", 8),
+                  "1x08_big": ("pinhd_1x8big", 8)}
+    label, count = signatures[footprint]
+    pcb = component.get("pcb") or {}
+    symbol = normalize_text(fields["library_id"].rsplit(":", 1)[-1])
+    if (value != label or symbol != label or fields["mpn"] or fields["manufacturer"]
+            or normalize_text(pcb.get("library_id", "").rsplit(":", 1)[-1]) != footprint):
+        return ""
+    pads = pcb.get("pads", [])
+    if len(pads) != count or any(pad["type"] != "thru_hole" for pad in pads):
+        return ""
+    source = {str(pin + 1): 2.54 * pin for pin in range(count)}
+    try:
+        target = {pad["number"]: complex(pad["local_position"]["x"], pad["local_position"]["y"]) for pad in pads}
+        fit_pads(source, target)
+    except (KeyError, TypeError, ValueError):
+        return ""
+    return f"electronic_connector_header_2_54_mm_pitch_through_hole_{count}_pin"
+
+
 def proposed_oomp_id(component):
     fields = component_fields(component)
     kind = infer_kind(fields)
@@ -583,13 +647,28 @@ def proposed_oomp_id(component):
     # Footprint-qualified identities: the bare schematic value is ambiguous
     # across packages, so the footprint picks the catalogue part.
     footprint_name = normalize_text(fields["footprint"])
-    if footprint_name == "jst04_1mm_ra":
+    if footprint_name in {"jst04_1mm_ra", "1x04_1mm_ra", "jst04_1mm_vert"}:
         pcb_name = normalize_text(str(pcb.get("library_id", "")).split(":")[-1])
-        if (pcb_name == footprint_name and value_normalized in {"qwiic_ra", "qwiic_right_angle"}
-                and mpn_normalized in {"", "sm04b_srss_tb"} and normalize_text(fields["manufacturer"]) in {"", "jst"}
-                and _verified_layout(component)):
-            return JST_SH4
+        vertical = footprint_name == "jst04_1mm_vert"
+        values = {"vertical_qwiic_connector", "qwiic_vertical"} if vertical else {
+            "qwiic_ra", "qwiic_right_angle", "qwiic_connectorjs_1mm"}
+        part = "bm04b_srss_tb" if vertical else "sm04b_srss_tb"
+        supplier = "c160390" if vertical else "c160404"
+        layout = SH4_VERTICAL_LAYOUT if vertical else SH4_LAYOUT
+        if (pcb_name == footprint_name and value_normalized in values and mpn_normalized in {"", part}
+                and normalize_text(fields["manufacturer"]) in {"", "jst"}
+                and normalize_text((_first_schematic_unit(component).get("properties") or {}).get("LCSC")) in {"", supplier}
+                and _verified_layout(component, connector_layout=layout)):
+            return JST_SH4_VERTICAL if vertical else JST_SH4
         return ""
+    if footprint_name in {"sot23_5", "sot23_5l", "sot23_dbv", "sod_323", "qfn56_7mm_reducedepad"}:
+        imported_part = _imported_semiconductor_match(component, fields, value_normalized, footprint_name, mpn_normalized)
+        if imported_part:
+            return imported_part
+    if footprint_name in {"1x04_cleanbig", "1x08_cleanbig", "1x08_big"}:
+        imported_header = _imported_header_match(component, fields, value_normalized, footprint_name)
+        if imported_header:
+            return imported_header
     if value_normalized == "26mhz" and "xtal_4p_2016" in footprint_name:
         return "electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd"
     if "mlt_8530" in footprint_name:
@@ -947,6 +1026,13 @@ class OompPartIndex:
         return []
 
 
+def _is_imported_drill_feature(pcb):
+    footprint = normalize_text(pcb.get("library_id", "").rsplit(":", 1)[-1])
+    pads = pcb.get("pads", [])
+    return (bool(re.fullmatch(r"(?:dummyfp\d+|\d+_strip|stand_off_tight|mouse_bite_.*)", footprint))
+            and bool(pads) and all(pad.get("type") == "np_thru_hole" and not pad.get("net") for pad in pads))
+
+
 def is_board_feature(fields, pcb):
     """Silkscreen art, fiducials, test points, standoffs and solder-jumper
     traces live on the board but are never purchased, like DNF parts."""
@@ -955,6 +1041,25 @@ def is_board_feature(fields, pcb):
     value = normalize_text(fields["value"])
     reference_upper = str(fields.get("reference", "")).upper()
     board_feature_evidence = " ".join([footprint, library_id, value])
+    pcb_footprint = normalize_text(pcb.get("library_id", "").rsplit(":", 1)[-1])
+    pads = pcb.get("pads")
+    if (pads == [] and (
+            footprint in {"creative_commons", "ordering_instructions", "revision", "four_layer_warning"}
+            or re.fullmatch(r"(?:frame_(?:letter|ledger)(?:no_package|no_footprint)?|edge_(?:millimeters|inches_tenth))", value)
+            or re.fullmatch(r"edge_(?:millimeters|inches_tenth)", pcb_footprint))):
+        return True
+    if _is_imported_drill_feature(pcb):
+        return True
+    if pads and len(pads) == 1 and pcb_footprint == normalize_text(fields["footprint"].rsplit(":", 1)[-1]):
+        symbol = normalize_text(fields["library_id"].rsplit(":", 1)[-1])
+        if pads[0].get("type") == "smd" and value == symbol and (
+                (value == "pad_4x_6" and pcb_footprint == "module_pad")
+                or (re.fullmatch(r"(?:tpb\d+(?:_\d+)?|tptp\d+(?:sq|r))", value) and value[2:] == pcb_footprint)):
+            return True
+        if (pads[0].get("type") == "thru_hole" and re.fullmatch(r"sewtap\d+", value)
+                and re.fullmatch(r"sewtap\d+", symbol)
+                and re.fullmatch(r"petal_(?:small|medium|long_1)(?:_2side)?", pcb_footprint)):
+            return True
     if "buzzard" in board_feature_evidence or "kibuzzard" in board_feature_evidence:
         return True
     if "fiducial" in board_feature_evidence or reference_upper.startswith("FID") or reference_upper.startswith("FD"):
@@ -1011,7 +1116,7 @@ def _is_physical_component(component):
 
     pcb = component.get("pcb") or {}
     if pcb.get("is_mounting_hole", False):
-        return True
+        return not _is_imported_drill_feature(pcb)
 
     if reference_upper.startswith("SJ"):
         return False
@@ -1030,6 +1135,11 @@ def _is_physical_component(component):
         return True
     for unit in (component.get("schematic") or {}).get("units", []):
         if unit.get("on_board") and (unit.get("properties") or {}).get("Footprint"):
+            if footprint == "0" and "eagle-import:" in unit.get("library_id", "").lower():
+                pins = unit.get("pins", [])
+                if ((len(pins) == 1 and pins[0].get("electrical_type") in {"power_in", "power_out"})
+                        or normalize_text(fields["value"]).startswith(("frame_", "letter_", "a4l", "docfield"))):
+                    continue
             return True
     return False
 
@@ -1188,14 +1298,16 @@ def match_component(index, component, overrides=None, blocked=None):
                 "oomp_id": proposed_id,
                 "confidence": 1.0,
                 "reasons": [
-                    "Exact OOMP ID constructed from component type, package size, and normalized value."
+                    "Exact OOMP ID resolved from the recorded component identity and package evidence."
                 ],
             }
         )
         if kind == "resistor_array":
             result["reasons"] = ["Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."]
-        if normalize_text(fields["footprint"]) == "jst04_1mm_ra":
-            result["reasons"] = ["Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs."]
+        if proposed_id in {JST_SH4, JST_SH4_VERTICAL} and normalize_text(fields["footprint"]) in {
+                "jst04_1mm_ra", "1x04_1mm_ra", "jst04_1mm_vert"}:
+            direction = "Vertical" if proposed_id == JST_SH4_VERTICAL else "Right-angle"
+            result["reasons"] = [f"{direction} Qwiic footprint matches four JST SH contacts and both mounting tabs."]
             if not fields["mpn"]:
                 result["identity_scope"] = "generic_family"
         return result
@@ -1206,8 +1318,8 @@ def match_component(index, component, overrides=None, blocked=None):
     if kind == "capacitor_array":
         result["reasons"].append("Capacitor network requires a verified array identity and topology.")
         return result
-    if normalize_text(fields["footprint"]) == "jst04_1mm_ra" and not proposed_id:
-        result["reasons"].append("JST SH match requires a right-angle identity and compatible signal pads and mounting tabs.")
+    if normalize_text(fields["footprint"]) in {"jst04_1mm_ra", "1x04_1mm_ra", "jst04_1mm_vert"} and not proposed_id:
+        result["reasons"].append("JST SH match requires a compatible mating direction, signal pads and mounting tabs.")
         return result
 
     generic_matches = index.generic_matches(fields)

@@ -43,7 +43,7 @@ def navigation_fields(record):
     return [record.get('name_readable'), *[record.get(f'taxonomy_{i}') for i in range(1, 16)]]
 
 
-def populate(filter_text='', navigation_changes=None):
+def populate(filter_text='', navigation_changes=None, *, identifiers=None):
     import working_oomp_populate_project
     import working_oomp_metadata
     options=[]
@@ -54,6 +54,7 @@ def populate(filter_text='', navigation_changes=None):
         identifier=project_identifier(option)
         if identifier in seen: raise ValueError('Duplicate project ID: '+identifier)
         seen.add(identifier)
+        if identifiers is not None and identifier not in identifiers: continue
         if filter_text and filter_text not in identifier: continue
         directory=PROJECT_PARTS/identifier
         directory.mkdir(parents=True,exist_ok=True)
@@ -75,6 +76,7 @@ def populate(filter_text='', navigation_changes=None):
     # definitions have collapsed to a single current version.
     for directory in sorted(PROJECT_PARTS.glob('oomp_project_*')):
         identifier=directory.name
+        if identifiers is not None and identifier not in identifiers: continue
         if identifier in seen or (filter_text and filter_text not in identifier): continue
         working=directory/'working.yaml'
         if not working.is_file(): continue
@@ -146,7 +148,7 @@ def main():
     p.add_argument('--blender', action='store_true', help='Add the matched OOMP studio render')
     p.add_argument('--model-parts', type=Path, help='Electronics parts directory for Blender')
     p.add_argument('--replay', type=Path, help='Repeat the board and stage order in a previous build report')
-    p.add_argument('--seed', type=int, help='Seed the weighted selection of ready jobs')
+    p.add_argument('--seed', type=int, help='Seed the weighted order of boards')
     p.add_argument('--work-minutes', type=float, help='Time available to start jobs; the current job finishes')
     p.add_argument('--force', action='store_true', help='Rebuild the selected stages and prerequisites')
     args = p.parse_args()

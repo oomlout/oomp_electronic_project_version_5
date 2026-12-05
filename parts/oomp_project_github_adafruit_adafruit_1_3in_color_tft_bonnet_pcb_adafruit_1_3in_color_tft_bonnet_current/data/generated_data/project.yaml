@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_1_3in_color_tft_bonnet_pcb_adafruit_1_3in_color_tft_bonnet_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -15524,7 +15524,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -16507,7 +16507,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -17816,7 +17816,7 @@ components:
       value: STEMMA_I2C_QT
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -23670,7 +23670,7 @@ components:
       value: FIDUCIAL_1MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -23975,7 +23975,7 @@ components:
       value: FIDUCIAL_1MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -25903,7 +25903,7 @@ components:
       value: BSS138
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: transistor
   category_source: oomp_populate
@@ -26585,7 +26585,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -27356,7 +27356,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -28039,7 +28039,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -28494,7 +28494,7 @@ components:
       value: '10'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29185,7 +29185,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29876,7 +29876,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -30559,7 +30559,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -31242,7 +31242,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -31925,7 +31925,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -32608,7 +32608,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -39171,28 +39171,8 @@ components:
       value: RASPBERRYPI_BPLUS_BONNETSMT
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: electronic_resistor_quarter_watt_through_hole_0_ohm
-      score: 0.1259
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_quarter_watt_through_hole_10_ohm
-      score: 0.1247
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_quarter_watt_through_hole_12_ohm
-      score: 0.1247
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_quarter_watt_through_hole_15_ohm
-      score: 0.1247
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_quarter_watt_through_hole_18_ohm
-      score: 0.1247
-      reasons:
-      - same component family
+    - PCB pad count or mounting type conflicts with the inferred part.
+    candidates: []
   category: other
   category_source: unmatched_kicad_hint
   category_name: Other
@@ -42853,7 +42833,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -43024,7 +43004,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -43195,7 +43175,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable

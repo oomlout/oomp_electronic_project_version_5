@@ -59,20 +59,40 @@ def match_issues(project):
                **evidence}
 
 
-def read_issues(board, stage):
+def read_evidence(board, stage):
     data = load_json(board/EVIDENCE[stage])
     if data is None:
         raise FileNotFoundError(board/EVIDENCE[stage])
     if stage == 'match':
-        return list(match_issues(data))
-    return [{'kind': row['status'], 'reference': row['reference'], 'oomp_id': row.get('oomp_id'),
+        counts = Counter(part['oomp']['status'] for part in data['components'])
+        eligible = sum(counts.values()) - counts['not_applicable']
+        matched = counts['matched']
+        return {'issues': list(match_issues(data)), 'match_summary': {
+            'matched': matched, 'eligible': eligible, 'excluded': counts['not_applicable'],
+            'percent': round(100 * matched / eligible, 1) if eligible else None,
+            'status_counts': dict(counts)}}
+    return {'issues': [{'kind': row['status'], 'reference': row['reference'], 'oomp_id': row.get('oomp_id'),
              'footprint_uuid': row.get('footprint_uuid'), 'reasons': [row.get('reason', '')]}
-            for row in data['placements'] if row['status'] in ('missing_model', 'placement_review')]
+            for row in data['placements'] if row['status'] in ('missing_model', 'placement_review')]}
+
+
+def print_match_report(entry):
+    summary = entry['match_summary']
+    rate = f"{summary['percent']:.1f}%" if summary['eligible'] else 'no eligible references'
+    progress(f"OOMP match: {summary['matched']}/{summary['eligible']} matched ({rate}), "
+             f"{summary['excluded']} excluded", indent=8)
+    for issue in entry['issues']:
+        if issue['kind'] == 'check_artwork_exclusion':
+            continue
+        fields = issue['fields']
+        label = ' | '.join(filter(None, (issue['reference'], fields.get('value'), fields.get('footprint'))))
+        reasons = ' '.join(issue['reasons']) or 'No reason recorded'
+        progress(f"{label} | {issue['kind']} | {reasons}", indent=12)
 
 
 def log_job(report_dir, board, event, record):
     stage, status = event['stage'], event['status']
-    if status == 'current':
+    if status == 'current' and stage != 'match':
         return
     entry = {'project': board.name, 'stage': stage, 'status': status,
              'time': record['failed_at'] if status == 'failed' else record['completed_at']}
@@ -81,13 +101,17 @@ def log_job(report_dir, board, event, record):
     elif stage in EVIDENCE:
         entry['source'] = f'parts/{board.name}/{EVIDENCE[stage]}'
         try:
-            entry['issues'] = read_issues(board, stage)
+            entry.update(read_evidence(board, stage))
             counts = Counter(row['kind'] for row in entry['issues'])
             summary = ', '.join(f'{n} {kind}' for kind, n in counts.items()) or 'no review items'
         except (OSError, ValueError, KeyError) as error:
             entry['review_error'] = str(error)
             summary = f'could not read review evidence: {error}'
-        progress(f'{board.name} | {stage} | {summary} | {JOURNAL}')
+        if 'match_summary' in entry:
+            print_match_report(entry)
+        else:
+            progress(summary, indent=8)
+    entry['logged_at_utc'] = datetime.now(timezone.utc).isoformat()
     report_dir.mkdir(parents=True, exist_ok=True)
     with queue_lock(report_dir.parent/'build/workbooks/.review-journal', wait=True):
         append_entry(report_dir/JOURNAL, entry)
@@ -146,7 +170,8 @@ def export_review(report_dir, cache, parts):
                 if entry.get('time') == record['completed_at']:
                     issues = entry['issues']
                 else:
-                    issues = read_issues(board, stage)
+                    evidence = read_evidence(board, stage)
+                    issues = evidence['issues']
             except (OSError, ValueError, KeyError) as error:
                 skipped.append({'project': board.name, 'stage': stage, 'reason': str(error)})
                 continue
@@ -158,7 +183,7 @@ def export_review(report_dir, cache, parts):
             source = f'parts/{board.name}/{EVIDENCE[stage]}'
             if entry.get('time') != record['completed_at']:
                 backfill.append({'project': board.name, 'stage': stage, 'status': 'ran', 'origin': 'checkpoint',
-                                 'time': record['completed_at'], 'source': source, 'issues': issues})
+                                 'time': record['completed_at'], 'source': source, **evidence})
             for row in issues:
                 reference = {'project': board.name, 'source': source, **row}
                 groups[group_key(reference)].append(reference)

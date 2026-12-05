@@ -4,10 +4,13 @@ import math
 
 
 JST_SH4 = 'electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb'
+JST_SH4_VERTICAL = 'electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_4_pin_jst_bm04b_srss_tb'
 # Local millimetres from the OOMP machine-solder footprints. Both mounting
 # tabs constrain which side of the contact row the connector opens towards.
 SH4_LAYOUT = {'1': -1.5-2j, '2': -0.5-2j, '3': 0.5-2j, '4': 1.5-2j,
               'tab1': -2.8+1.875j, 'tab4': 2.8+1.875j}
+SH4_VERTICAL_LAYOUT = {'1': -1.5+1.325j, '2': -0.5+1.325j, '3': 0.5+1.325j, '4': 1.5+1.325j,
+                       'tab1': -2.8-1.2j, 'tab4': 2.8-1.2j}
 
 
 def sh4_centres(groups):
