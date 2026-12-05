@@ -2551,24 +2551,65 @@
     "incomplete_count": 0
   },
   "oomp": {
-    "status": "matched",
-    "accepted": true,
-    "oomp_id": "electronic_resistor_0603_20000_ohm",
-    "confidence": 1.0,
-    "proposed_oomp_id": "electronic_resistor_0603_20000_ohm",
+    "status": "unmatched",
+    "accepted": false,
+    "oomp_id": null,
+    "confidence": 0.0,
+    "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin",
     "inferred": {
-      "kind": "resistor",
+      "kind": "resistor_array",
       "package_size": "0603",
       "value": "20K Pack",
       "mpn": null
     },
     "reasons": [
-      "Exact OOMP ID constructed from component type, package size, and normalized value."
+      "The exact normalized component is not present in the OOMP parts directory."
     ],
-    "candidates": []
+    "candidates": [
+      {
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
+        "score": 0.4414,
+        "reasons": [
+          "same component family",
+          "same package size"
+        ]
+      },
+      {
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin",
+        "score": 0.4414,
+        "reasons": [
+          "same component family",
+          "same package size"
+        ]
+      },
+      {
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin",
+        "score": 0.4384,
+        "reasons": [
+          "same component family",
+          "same package size"
+        ]
+      },
+      {
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin",
+        "score": 0.4382,
+        "reasons": [
+          "same component family",
+          "same package size"
+        ]
+      },
+      {
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin",
+        "score": 0.4354,
+        "reasons": [
+          "same component family",
+          "same package size"
+        ]
+      }
+    ]
   },
   "category": "resistor",
-  "category_source": "oomp_populate",
+  "category_source": "unmatched_kicad_hint",
   "category_name": "Resistor",
   "generated_directory": "components/R9"
 }

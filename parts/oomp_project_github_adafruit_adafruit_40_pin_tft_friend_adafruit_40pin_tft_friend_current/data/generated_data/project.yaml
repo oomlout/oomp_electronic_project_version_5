@@ -11246,7 +11246,7 @@ components:
       value: PINHD-1X8BIG
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -11940,7 +11940,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -12620,7 +12620,7 @@ components:
       value: 1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -13322,7 +13322,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -14024,7 +14024,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -14704,7 +14704,7 @@ components:
       value: 1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -15733,7 +15733,7 @@ components:
       value: PINHD-1X6B
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -17133,7 +17133,7 @@ components:
       value: FIDUCIAL{dblquote}{dblquote}
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -17438,7 +17438,7 @@ components:
       value: FIDUCIAL{dblquote}{dblquote}
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -17743,7 +17743,7 @@ components:
       value: FIDUCIAL{dblquote}{dblquote}
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -18778,7 +18778,7 @@ components:
       value: PINHD-1X8BIG
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -26852,7 +26852,7 @@ components:
       value: PINHD-1X6B
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -27897,7 +27897,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -28939,7 +28939,7 @@ components:
       value: 12Ω
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29445,7 +29445,7 @@ components:
       value: 12Ω
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -29888,7 +29888,7 @@ components:
       value: '22'
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -30582,7 +30582,7 @@ components:
       value: 12Ω
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -31618,28 +31618,8 @@ components:
       value: PINHD-1X8BIG
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: electronic_resistor_0201_18_ohm
-      score: 0.1151
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0402_18_ohm
-      score: 0.1151
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_18_ohm
-      score: 0.1151
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0805_18_ohm
-      score: 0.1151
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_1206_18_ohm
-      score: 0.1151
-      reasons:
-      - same component family
+    - PCB pad count or mounting type conflicts with the inferred part.
+    candidates: []
   category: other
   category_source: unmatched_kicad_hint
   category_name: Other
@@ -32256,7 +32236,7 @@ components:
       value: +50mA
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -32873,7 +32853,7 @@ components:
       value: +25mA
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -33490,7 +33470,7 @@ components:
       value: +100mA
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -34133,7 +34113,7 @@ components:
       value: 1X4-BIG
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -36633,7 +36613,7 @@ components:
       value: MOUNTINGHOLE2.5
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -36805,7 +36785,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable

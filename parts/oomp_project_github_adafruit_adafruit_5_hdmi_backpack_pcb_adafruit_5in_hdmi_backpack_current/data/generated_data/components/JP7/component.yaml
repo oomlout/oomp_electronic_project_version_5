@@ -453,20 +453,20 @@ connectivity_cross_check:
   disagree_count: 0
   incomplete_count: 0
 oomp:
-  status: matched
-  accepted: true
-  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
-  confidence: 1.0
-  proposed_oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  status: unmatched
+  accepted: false
+  oomp_id: null
+  confidence: 0.0
+  proposed_oomp_id: null
   inferred:
     kind: connector_header
     package_size: null
     value: HEADER-1X1-SMD_MASKHELD_2X2MM
     mpn: null
   reasons:
-  - Exact OOMP ID constructed from component type, package size, and normalized value.
+  - PCB pad count or mounting type conflicts with the inferred part.
   candidates: []
-category: connector
-category_source: oomp_populate
-category_name: Connector
+category: other
+category_source: unmatched_kicad_hint
+category_name: Other
 generated_directory: components/JP7

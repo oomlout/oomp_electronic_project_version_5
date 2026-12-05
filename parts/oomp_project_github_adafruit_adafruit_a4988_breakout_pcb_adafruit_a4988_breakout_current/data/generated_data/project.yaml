@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_adafruit_a4988_breakout_pcb_adafruit_a4988_breakout_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_a4988_breakout_pcb_adafruit_a4988_breakout_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -12,8 +12,8 @@ summary:
   component_count: 64
   schematic_symbol_count: 67
   pcb_footprint_count: 34
-  matched_component_count: 23
-  unmatched_physical_component_count: 5
+  matched_component_count: 21
+  unmatched_physical_component_count: 7
   non_physical_symbol_count: 36
   mounting_hole_count: 4
   dedicated_mounting_hole_count: 4
@@ -13705,7 +13705,7 @@ components:
       value: 0.22uF/50V
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -14543,7 +14543,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -15393,7 +15393,7 @@ components:
       value: 0.22uF/50V
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -16934,7 +16934,7 @@ components:
       value: 0.22uF/50V
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -17639,7 +17639,7 @@ components:
       value: 0.22uF/50V
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -18152,7 +18152,7 @@ components:
       value: 0.22uF/50V
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -18623,7 +18623,7 @@ components:
       value: RED
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -19085,7 +19085,7 @@ components:
       value: YELLOW
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -19556,7 +19556,7 @@ components:
       value: GREEN
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -20460,7 +20460,7 @@ components:
       value: 6-pin 2.54 Terminal
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -22165,7 +22165,7 @@ components:
       value: HEADER-1X1070MIL
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -24340,7 +24340,7 @@ components:
       value: 20K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -24943,7 +24943,7 @@ components:
       value: 33K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -26923,21 +26923,46 @@ components:
     disagree_count: 0
     incomplete_count: 3
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: electronic_resistor_0603_20000_ohm
-    confidence: 1.0
-    proposed_oomp_id: electronic_resistor_0603_20000_ohm
+    status: unmatched
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
+    proposed_oomp_id: electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin
     inferred:
-      kind: resistor
+      kind: resistor_array
       package_size: '0603'
       value: 20K Pack
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
-    candidates: []
+    - The exact normalized component is not present in the OOMP parts directory.
+    candidates:
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+      score: 0.4414
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin
+      score: 0.4414
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin
+      score: 0.4384
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin
+      score: 0.4382
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin
+      score: 0.4354
+      reasons:
+      - same component family
+      - same package size
   category: resistor
-  category_source: oomp_populate
+  category_source: unmatched_kicad_hint
   category_name: Resistor
   generated_directory: components/R5
 - reference: R6
@@ -27564,7 +27589,7 @@ components:
       value: 20K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -28185,7 +28210,7 @@ components:
       value: 20K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -28797,7 +28822,7 @@ components:
       value: 20K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -30569,21 +30594,46 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: matched
-    accepted: true
-    oomp_id: electronic_resistor_0603_20000_ohm
-    confidence: 1.0
-    proposed_oomp_id: electronic_resistor_0603_20000_ohm
+    status: unmatched
+    accepted: false
+    oomp_id: null
+    confidence: 0.0
+    proposed_oomp_id: electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin
     inferred:
-      kind: resistor
+      kind: resistor_array
       package_size: '0603'
       value: 20K Pack
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
-    candidates: []
+    - The exact normalized component is not present in the OOMP parts directory.
+    candidates:
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+      score: 0.4414
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin
+      score: 0.4414
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin
+      score: 0.4384
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin
+      score: 0.4382
+      reasons:
+      - same component family
+      - same package size
+    - oomp_id: electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin
+      score: 0.4354
+      reasons:
+      - same component family
+      - same package size
   category: resistor
-  category_source: oomp_populate
+  category_source: unmatched_kicad_hint
   category_name: Resistor
   generated_directory: components/R9
 - reference: R10
@@ -31192,7 +31242,7 @@ components:
       value: 20K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -32128,7 +32178,7 @@ components:
       value: SOLDERJUMPER_2WAY
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -35902,7 +35952,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -36073,7 +36123,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -36377,7 +36427,7 @@ components:
       value: FIDUCIAL_0.5MM
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -36681,7 +36731,7 @@ components:
       value: FIDUCIAL_0.5MM
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -37077,7 +37127,7 @@ components:
       value: MOUNTINGHOLE2.0
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -37474,7 +37524,7 @@ components:
       value: MOUNTINGHOLE2.0
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -37646,7 +37696,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -38042,7 +38092,7 @@ components:
       value: MOUNTINGHOLE2.0
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -38439,7 +38489,7 @@ components:
       value: MOUNTINGHOLE2.0
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
