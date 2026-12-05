@@ -1,0 +1,2241 @@
+reference: U$2
+value: ARDUINO-NOHOLE
+source_file: data/kicad_file.kicad_pcb
+uuid: 7ff69c69-a64f-49bd-9510-65c244ff5978
+library_id: tfttouchshield-import-fps:ARDUINO-NOHOLE
+layer: B.Cu
+side: back
+position:
+  x: 1.524
+  y: -53.34
+  rotation: 0.0
+  rotation_kicad: -0.0
+  units: mm
+properties:
+  Reference: U$2
+  Value: ARDUINO-NOHOLE
+  Datasheet: ''
+  Description: ''
+attributes: []
+exclude_from_bom: false
+exclude_from_position_files: false
+pads:
+- number: 3V
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 35.56
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 37.084
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: 3V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 34.7218
+        y: 1.7018
+      max:
+        x: 36.3982
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 35.56
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 36.2458
+        y: -51.6382
+      max:
+        x: 37.9222
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 37.084
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to: []
+- number: 5V
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 38.1
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 39.624
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: +5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 37.2618
+        y: 1.7018
+      max:
+        x: 38.9382
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 38.1
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 38.7858
+        y: -51.6382
+      max:
+        x: 40.4622
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 39.624
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: C5
+    pad_number: '1'
+  - reference: IC4
+    pad_number: '1'
+  - reference: IC4
+    pad_number: '3'
+  - reference: PIN3
+    pad_number: '1'
+  - reference: R5
+    pad_number: '1'
+  - reference: RD0
+    pad_number: '1'
+  - reference: VCC0
+    pad_number: '1'
+  - reference: VCC0
+    pad_number: '2'
+- number: A0
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 50.8
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 52.324
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_RD_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 49.9618
+        y: 1.7018
+      max:
+        x: 51.6382
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 50.8
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 51.4858
+        y: -51.6382
+      max:
+        x: 53.1622
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 52.324
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '1'
+  - reference: IC3
+    pad_number: '8'
+  - reference: RD0
+    pad_number: '2'
+- number: A1
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 53.34
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 54.864
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_WR_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 52.5018
+        y: 1.7018
+      max:
+        x: 54.1782
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 53.34
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 54.0258
+        y: -51.6382
+      max:
+        x: 55.7022
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 54.864
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: CN2
+    pad_number: '13'
+  - reference: IC3
+    pad_number: '7'
+- number: A2
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 55.88
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 57.404
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_RS_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 55.0418
+        y: 1.7018
+      max:
+        x: 56.7182
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 55.88
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 56.5658
+        y: -51.6382
+      max:
+        x: 58.2422
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 57.404
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: CN2
+    pad_number: '14'
+  - reference: IC3
+    pad_number: '6'
+- number: A3
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 58.42
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 59.944
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_CS_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 57.5818
+        y: 1.7018
+      max:
+        x: 59.2582
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 58.42
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 59.1058
+        y: -51.6382
+      max:
+        x: 60.7822
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 59.944
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC3
+    pad_number: '5'
+- number: A4
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 60.96
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 62.484
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 60.1218
+        y: 1.7018
+      max:
+        x: 61.7982
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 60.96
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 61.6458
+        y: -51.6382
+      max:
+        x: 63.3222
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 62.484
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+- number: A5
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 63.5
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 65.024
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 62.6618
+        y: 1.7018
+      max:
+        x: 64.3382
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 63.5
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 64.1858
+        y: -51.6382
+      max:
+        x: 65.8622
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 65.024
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+- number: AREF
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 23.876
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 25.4
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 23.0378
+        y: 49.9618
+      max:
+        x: 24.7142
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 23.876
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 24.5618
+        y: -3.3782
+      max:
+        x: 26.2382
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 25.4
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+- number: D0
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 63.5
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 65.024
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 62.6618
+        y: 49.9618
+      max:
+        x: 64.3382
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 63.5
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 64.1858
+        y: -3.3782
+      max:
+        x: 65.8622
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 65.024
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+- number: D1
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 60.96
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 62.484
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 60.1218
+        y: 49.9618
+      max:
+        x: 61.7982
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 60.96
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 61.6458
+        y: -3.3782
+      max:
+        x: 63.3222
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 62.484
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+- number: D2
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 58.42
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 59.944
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: null
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 57.5818
+        y: 49.9618
+      max:
+        x: 59.2582
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 58.42
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 59.1058
+        y: -3.3782
+      max:
+        x: 60.7822
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 59.944
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+- number: D3
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 55.88
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 57.404
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: N$7
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 55.0418
+        y: 49.9618
+      max:
+        x: 56.7182
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 55.88
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 56.5658
+        y: -3.3782
+      max:
+        x: 58.2422
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 57.404
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: PIN3
+    pad_number: '2'
+- number: D4
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 53.34
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 54.864
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA5_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 52.5018
+        y: 49.9618
+      max:
+        x: 54.1782
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 53.34
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 54.0258
+        y: -3.3782
+      max:
+        x: 55.7022
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 54.864
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '6'
+- number: D5
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 50.8
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 52.324
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: CARDCS_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 49.9618
+        y: 49.9618
+      max:
+        x: 51.6382
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 50.8
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 51.4858
+        y: -3.3782
+      max:
+        x: 53.1622
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 52.324
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC3
+    pad_number: '2'
+- number: D6
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 48.26
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 49.784
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA7_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 47.4218
+        y: 49.9618
+      max:
+        x: 49.0982
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 48.26
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 48.9458
+        y: -3.3782
+      max:
+        x: 50.6222
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 49.784
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: CN2
+    pad_number: '12'
+  - reference: IC1
+    pad_number: '8'
+- number: D7
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 45.72
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 47.244
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA8_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 44.8818
+        y: 49.9618
+      max:
+        x: 46.5582
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 45.72
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 46.4058
+        y: -3.3782
+      max:
+        x: 48.0822
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 47.244
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: CN2
+    pad_number: '15'
+  - reference: IC1
+    pad_number: '9'
+- number: D8
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 41.656
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 43.18
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA1_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 40.8178
+        y: 49.9618
+      max:
+        x: 42.4942
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 41.656
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 42.3418
+        y: -3.3782
+      max:
+        x: 44.0182
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 43.18
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '2'
+- number: D9
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 39.116
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 40.64
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA2_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 38.2778
+        y: 49.9618
+      max:
+        x: 39.9542
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 39.116
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 39.8018
+        y: -3.3782
+      max:
+        x: 41.4782
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 40.64
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '3'
+- number: D10
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 36.576
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 38.1
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA3_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 35.7378
+        y: 49.9618
+      max:
+        x: 37.4142
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 36.576
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 37.2618
+        y: -3.3782
+      max:
+        x: 38.9382
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 38.1
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '4'
+- number: D11
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 34.036
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 35.56
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA4_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 33.1978
+        y: 49.9618
+      max:
+        x: 34.8742
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 34.036
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 34.7218
+        y: -3.3782
+      max:
+        x: 36.3982
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 35.56
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '5'
+- number: D12
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 31.496
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 33.02
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: MISO
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 30.6578
+        y: 49.9618
+      max:
+        x: 32.3342
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 31.496
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 32.1818
+        y: -3.3782
+      max:
+        x: 33.8582
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 33.02
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: U$3
+    pad_number: '7'
+- number: D13
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 28.956
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 30.48
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: LCD_DATA6_5V
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 28.1178
+        y: 49.9618
+      max:
+        x: 29.7942
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 28.956
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 29.6418
+        y: -3.3782
+      max:
+        x: 31.3182
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 30.48
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC1
+    pad_number: '7'
+- number: GND
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 26.416
+    y: 50.8
+    rotation: 0.0
+  position:
+    x: 27.94
+    y: -2.54
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: GND
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 25.5778
+        y: 49.9618
+      max:
+        x: 27.2542
+        y: 51.6382
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 26.416
+        y: 50.8
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 27.1018
+        y: -3.3782
+      max:
+        x: 28.7782
+        y: -1.7018
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 27.94
+        y: -2.54
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: C1
+    pad_number: '2'
+  - reference: C2
+    pad_number: '2'
+  - reference: C3
+    pad_number: '2'
+  - reference: C4
+    pad_number: '2'
+  - reference: C5
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '1'
+  - reference: CN2
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '3'
+  - reference: CN2
+    pad_number: '4'
+  - reference: CN2
+    pad_number: '5'
+  - reference: CN2
+    pad_number: '21'
+  - reference: CN2
+    pad_number: '22'
+  - reference: CN2
+    pad_number: '34'
+  - reference: CN2
+    pad_number: '35'
+  - reference: CN2
+    pad_number: '36'
+  - reference: CN2
+    pad_number: '37'
+  - reference: IC1
+    pad_number: '10'
+  - reference: IC1
+    pad_number: '19'
+  - reference: IC3
+    pad_number: '10'
+  - reference: IC3
+    pad_number: '19'
+  - reference: IC4
+    pad_number: '2'
+  - reference: IC5
+    pad_number: '1'
+  - reference: Q1
+    pad_number: E
+  - reference: U$2
+    pad_number: GND1
+  - reference: U$2
+    pad_number: GND2
+  - reference: U$3
+    pad_number: '6'
+  - reference: U$3
+    pad_number: MT1
+  - reference: U$3
+    pad_number: MT2
+- number: GND1
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 43.18
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 44.704
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: GND
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 42.3418
+        y: 1.7018
+      max:
+        x: 44.0182
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 43.18
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 43.8658
+        y: -51.6382
+      max:
+        x: 45.5422
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 44.704
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: C1
+    pad_number: '2'
+  - reference: C2
+    pad_number: '2'
+  - reference: C3
+    pad_number: '2'
+  - reference: C4
+    pad_number: '2'
+  - reference: C5
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '1'
+  - reference: CN2
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '3'
+  - reference: CN2
+    pad_number: '4'
+  - reference: CN2
+    pad_number: '5'
+  - reference: CN2
+    pad_number: '21'
+  - reference: CN2
+    pad_number: '22'
+  - reference: CN2
+    pad_number: '34'
+  - reference: CN2
+    pad_number: '35'
+  - reference: CN2
+    pad_number: '36'
+  - reference: CN2
+    pad_number: '37'
+  - reference: IC1
+    pad_number: '10'
+  - reference: IC1
+    pad_number: '19'
+  - reference: IC3
+    pad_number: '10'
+  - reference: IC3
+    pad_number: '19'
+  - reference: IC4
+    pad_number: '2'
+  - reference: IC5
+    pad_number: '1'
+  - reference: Q1
+    pad_number: E
+  - reference: U$2
+    pad_number: GND
+  - reference: U$2
+    pad_number: GND2
+  - reference: U$3
+    pad_number: '6'
+  - reference: U$3
+    pad_number: MT1
+  - reference: U$3
+    pad_number: MT2
+- number: GND2
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 40.64
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 42.164
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: GND
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 39.8018
+        y: 1.7018
+      max:
+        x: 41.4782
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 40.64
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 41.3258
+        y: -51.6382
+      max:
+        x: 43.0022
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 42.164
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: C1
+    pad_number: '2'
+  - reference: C2
+    pad_number: '2'
+  - reference: C3
+    pad_number: '2'
+  - reference: C4
+    pad_number: '2'
+  - reference: C5
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '1'
+  - reference: CN2
+    pad_number: '2'
+  - reference: CN2
+    pad_number: '3'
+  - reference: CN2
+    pad_number: '4'
+  - reference: CN2
+    pad_number: '5'
+  - reference: CN2
+    pad_number: '21'
+  - reference: CN2
+    pad_number: '22'
+  - reference: CN2
+    pad_number: '34'
+  - reference: CN2
+    pad_number: '35'
+  - reference: CN2
+    pad_number: '36'
+  - reference: CN2
+    pad_number: '37'
+  - reference: IC1
+    pad_number: '10'
+  - reference: IC1
+    pad_number: '19'
+  - reference: IC3
+    pad_number: '10'
+  - reference: IC3
+    pad_number: '19'
+  - reference: IC4
+    pad_number: '2'
+  - reference: IC5
+    pad_number: '1'
+  - reference: Q1
+    pad_number: E
+  - reference: U$2
+    pad_number: GND
+  - reference: U$2
+    pad_number: GND1
+  - reference: U$3
+    pad_number: '6'
+  - reference: U$3
+    pad_number: MT1
+  - reference: U$3
+    pad_number: MT2
+- number: RESET
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 33.02
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 34.544
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: /RESET
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 32.1818
+        y: 1.7018
+      max:
+        x: 33.8582
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 33.02
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 33.7058
+        y: -51.6382
+      max:
+        x: 35.3822
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 34.544
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to:
+  - reference: IC3
+    pad_number: '9'
+  - reference: IC5
+    pad_number: '2'
+- number: VIN
+  type: thru_hole
+  shape: roundrect
+  local_position:
+    x: 45.72
+    y: 2.54
+    rotation: 0.0
+  position:
+    x: 47.244
+    y: -50.8
+  placed_rotation: 0.0
+  size:
+    x: 1.6764
+    y: 1.6764
+    units: mm
+  drill:
+    available: true
+    shape: round
+    x: 1.0
+    y: 1.0
+    diameter: 1.0
+    offset:
+      x: 0.0
+      y: 0.0
+    units: mm
+  layers:
+  - '*.Cu'
+  - '*.Mask'
+  net: VIN
+  net_number: null
+  pin_function: null
+  pin_type: null
+  bounds:
+    local:
+      measurement: pad bounds in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: 44.8818
+        y: 1.7018
+      max:
+        x: 46.5582
+        y: 3.3782
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 45.72
+        y: 2.54
+    placed:
+      measurement: pad bounds after footprint placement and rotation
+      units: mm
+      available: true
+      min:
+        x: 46.4058
+        y: -51.6382
+      max:
+        x: 48.0822
+        y: -49.9618
+      width: 1.6764
+      height: 1.6764
+      center:
+        x: 47.244
+        y: -50.8
+  plating: plated
+  is_mounting_hole: false
+  connected_to: []
+mounting_holes: []
+is_mounting_hole: false
+size:
+  pads_local:
+    measurement: all footprint pads in footprint-local coordinates
+    units: mm
+    available: true
+    min:
+      x: 23.0378
+      y: 1.7018
+    max:
+      x: 64.3382
+      y: 51.6382
+    width: 41.3004
+    height: 49.9364
+    center:
+      x: 43.688
+      y: 26.67
+  pads_placed:
+    measurement: all pads after PCB placement and rotation
+    units: mm
+    available: true
+    min:
+      x: 24.5618
+      y: -51.6382
+    max:
+      x: 65.8622
+      y: -1.7018
+    width: 41.3004
+    height: 49.9364
+    center:
+      x: 45.212
+      y: -26.67
+  courtyard_local:
+    measurement: F.CrtYd and B.CrtYd graphics; text excluded
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  courtyard_placed:
+    measurement: courtyard after PCB placement and rotation
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  fabrication_local:
+    measurement: F.Fab and B.Fab graphics; text excluded
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  fabrication_placed:
+    measurement: fabrication graphics after placement
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  silkscreen_local:
+    measurement: F.SilkS and B.SilkS graphics; text excluded
+    units: mm
+    available: true
+    min:
+      x: -6.654
+      y: -0.05
+    max:
+      x: 68.63
+      y: 53.39
+    width: 75.284
+    height: 53.44
+    center:
+      x: 30.988
+      y: 26.67
+  silkscreen_placed:
+    measurement: silkscreen graphics after placement
+    units: mm
+    available: true
+    min:
+      x: -5.13
+      y: -53.39
+    max:
+      x: 70.154
+      y: 0.05
+    width: 75.284
+    height: 53.44
+    center:
+      x: 32.512
+      y: -26.67
+  overall_local:
+    measurement: all non-text footprint graphics and pads
+    units: mm
+    available: true
+    min:
+      x: -6.654
+      y: -0.05
+    max:
+      x: 68.63
+      y: 53.39
+    width: 75.284
+    height: 53.44
+    center:
+      x: 30.988
+      y: 26.67
+  overall_placed:
+    measurement: all non-text footprint graphics and pads after placement
+    units: mm
+    available: true
+    min:
+      x: -5.13
+      y: -53.39
+    max:
+      x: 70.154
+      y: 0.05
+    width: 75.284
+    height: 53.44
+    center:
+      x: 32.512
+      y: -26.67
+connected_components:
+- C1
+- C2
+- C3
+- C4
+- C5
+- CN2
+- IC1
+- IC3
+- IC4
+- IC5
+- PIN3
+- Q1
+- R5
+- RD0
+- U$2
+- U$3
+- VCC0

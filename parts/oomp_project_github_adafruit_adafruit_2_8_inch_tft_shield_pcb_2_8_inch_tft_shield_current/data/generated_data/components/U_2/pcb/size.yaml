@@ -1,0 +1,130 @@
+reference: U$2
+available: true
+measurement_policy: Footprint text is excluded. Separate pad, courtyard, fabrication, silkscreen, and overall bounds are retained.
+measurements:
+  pads_local:
+    measurement: all footprint pads in footprint-local coordinates
+    units: mm
+    available: true
+    min:
+      x: 23.0378
+      y: 1.7018
+    max:
+      x: 64.3382
+      y: 51.6382
+    width: 41.3004
+    height: 49.9364
+    center:
+      x: 43.688
+      y: 26.67
+  pads_placed:
+    measurement: all pads after PCB placement and rotation
+    units: mm
+    available: true
+    min:
+      x: 24.5618
+      y: -51.6382
+    max:
+      x: 65.8622
+      y: -1.7018
+    width: 41.3004
+    height: 49.9364
+    center:
+      x: 45.212
+      y: -26.67
+  courtyard_local:
+    measurement: F.CrtYd and B.CrtYd graphics; text excluded
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  courtyard_placed:
+    measurement: courtyard after PCB placement and rotation
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  fabrication_local:
+    measurement: F.Fab and B.Fab graphics; text excluded
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  fabrication_placed:
+    measurement: fabrication graphics after placement
+    units: mm
+    available: false
+    min: null
+    max: null
+    width: null
+    height: null
+    center: null
+  silkscreen_local:
+    measurement: F.SilkS and B.SilkS graphics; text excluded
+    units: mm
+    available: true
+    min:
+      x: -6.654
+      y: -0.05
+    max:
+      x: 68.63
+      y: 53.39
+    width: 75.284
+    height: 53.44
+    center:
+      x: 30.988
+      y: 26.67
+  silkscreen_placed:
+    measurement: silkscreen graphics after placement
+    units: mm
+    available: true
+    min:
+      x: -5.13
+      y: -53.39
+    max:
+      x: 70.154
+      y: 0.05
+    width: 75.284
+    height: 53.44
+    center:
+      x: 32.512
+      y: -26.67
+  overall_local:
+    measurement: all non-text footprint graphics and pads
+    units: mm
+    available: true
+    min:
+      x: -6.654
+      y: -0.05
+    max:
+      x: 68.63
+      y: 53.39
+    width: 75.284
+    height: 53.44
+    center:
+      x: 30.988
+      y: 26.67
+  overall_placed:
+    measurement: all non-text footprint graphics and pads after placement
+    units: mm
+    available: true
+    min:
+      x: -5.13
+      y: -53.39
+    max:
+      x: 70.154
+      y: 0.05
+    width: 75.284
+    height: 53.44
+    center:
+      x: 32.512
+      y: -26.67

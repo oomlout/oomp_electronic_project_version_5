@@ -16,9 +16,9 @@
     "component_count": 108,
     "schematic_symbol_count": 118,
     "pcb_footprint_count": 50,
-    "matched_component_count": 23,
-    "unmatched_physical_component_count": 8,
-    "non_physical_symbol_count": 77,
+    "matched_component_count": 14,
+    "unmatched_physical_component_count": 14,
+    "non_physical_symbol_count": 80,
     "mounting_hole_count": 4,
     "dedicated_mounting_hole_count": 4,
     "mounting_hole_oomp_item_count": 4,
@@ -57532,7 +57532,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -59807,7 +59807,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -60164,7 +60164,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -60521,7 +60521,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -61955,7 +61955,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -75623,7 +75623,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -76944,7 +76944,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -90422,7 +90422,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -91611,7 +91611,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -92391,7 +92391,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -93384,7 +93384,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -99487,17 +99487,17 @@
       "oomp": {
         "status": "matched",
         "accepted": true,
-        "oomp_id": "electronic_resistor_0603_10000_ohm",
+        "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
         "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_10000_ohm",
+        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "10K",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
         ],
         "candidates": []
       },
@@ -102189,24 +102189,24 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "electronic_resistor_0603_10000_ohm",
-        "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_10000_ohm",
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "10K",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance."
         ],
         "candidates": []
       },
       "category": "resistor",
-      "category_source": "oomp_populate",
+      "category_source": "unmatched_kicad_hint",
       "category_name": "Resistor",
       "generated_directory": "components/R2"
     },
@@ -103061,7 +103061,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -103921,7 +103921,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -105387,7 +105387,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -106856,7 +106856,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -108322,7 +108322,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -109867,24 +109867,65 @@
         "incomplete_count": 4
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "electronic_resistor_0603_220_ohm",
-        "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_220_ohm",
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "220",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "The exact normalized component is not present in the OOMP parts directory."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
+            "score": 0.4463,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
+            "score": 0.4462,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
+            "score": 0.443,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
       },
       "category": "resistor",
-      "category_source": "oomp_populate",
+      "category_source": "unmatched_kicad_hint",
       "category_name": "Resistor",
       "generated_directory": "components/R11"
     },
@@ -111424,24 +111465,65 @@
         "incomplete_count": 4
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "electronic_resistor_0603_220_ohm",
-        "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_220_ohm",
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "220",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "The exact normalized component is not present in the OOMP parts directory."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
+            "score": 0.4463,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
+            "score": 0.4462,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
+            "score": 0.443,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
       },
       "category": "resistor",
-      "category_source": "oomp_populate",
+      "category_source": "unmatched_kicad_hint",
       "category_name": "Resistor",
       "generated_directory": "components/R12"
     },
@@ -112981,24 +113063,65 @@
         "incomplete_count": 4
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "electronic_resistor_0603_220_ohm",
-        "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_220_ohm",
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "220",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "The exact normalized component is not present in the OOMP parts directory."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
+            "score": 0.4463,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
+            "score": 0.4462,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
+            "score": 0.443,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
       },
       "category": "resistor",
-      "category_source": "oomp_populate",
+      "category_source": "unmatched_kicad_hint",
       "category_name": "Resistor",
       "generated_directory": "components/R13"
     },
@@ -114538,24 +114661,65 @@
         "incomplete_count": 4
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "electronic_resistor_0603_220_ohm",
-        "confidence": 1.0,
-        "proposed_oomp_id": "electronic_resistor_0603_220_ohm",
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
         "inferred": {
-          "kind": "resistor",
+          "kind": "resistor_array",
           "package_size": "0603",
           "value": "220",
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "The exact normalized component is not present in the OOMP parts directory."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
+            "score": 0.4463,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
+            "score": 0.4462,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
+            "score": 0.443,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
+            "score": 0.4399,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
       },
       "category": "resistor",
-      "category_source": "oomp_populate",
+      "category_source": "unmatched_kicad_hint",
       "category_name": "Resistor",
       "generated_directory": "components/R14"
     },
@@ -115482,7 +115646,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -116292,7 +116456,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -117102,7 +117266,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -117912,7 +118076,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -118722,7 +118886,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -119532,7 +119696,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -120342,7 +120506,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -123033,7 +123197,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -123487,7 +123651,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -123941,7 +124105,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -124395,7 +124559,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -124849,7 +125013,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -125303,7 +125467,7 @@
           "mpn": null
         },
         "reasons": [
-          "Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -138837,7 +139001,7 @@
         "incomplete_count": 25
       },
       "oomp": {
-        "status": "not_applicable",
+        "status": "unmatched",
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
@@ -138849,13 +139013,14 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "No supported OOMP component family could be inferred."
         ],
         "candidates": []
       },
-      "category": "other",
-      "category_source": "not_applicable",
-      "category_name": "Other"
+      "category": "ic",
+      "category_source": "unmatched_kicad_hint",
+      "category_name": "IC",
+      "generated_directory": "components/U_44"
     },
     {
       "reference": "U$51",
@@ -139052,7 +139217,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -139255,7 +139420,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -139637,10 +139802,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -139649,14 +139814,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_0"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_1",
@@ -140032,10 +140196,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -140044,14 +140208,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_1"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_2",
@@ -140427,10 +140590,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -140439,14 +140602,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_2"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_3",
@@ -140822,10 +140984,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -140834,14 +140996,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_3"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     }
   ],
   "review_notes": [],
@@ -140884,7 +141045,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_0",
-      "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp0",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -140989,7 +141150,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_1",
-      "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp1",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -141094,7 +141255,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_2",
-      "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp2",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -141199,7 +141360,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_3",
-      "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp3",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -141374,7 +141535,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_0",
-            "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp0",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -141595,7 +141756,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_1",
-            "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp1",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -141816,7 +141977,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_2",
-            "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp2",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -142037,7 +142198,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_3",
-            "component_oomp_id": "mechanical_mounting_hole_3_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "Adafruit PWM Servo Shield-import-fps:dummyfp3",
             "component_side": "front",
             "dedicated_footprint": true,
