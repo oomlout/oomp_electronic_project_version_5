@@ -11178,7 +11178,7 @@ components:
       value: 10µF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -14086,7 +14086,7 @@ components:
       value: HEADER-1X25
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -14392,7 +14392,7 @@ components:
       value: FIDUCIAL{dblquote}{dblquote}
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -14697,7 +14697,7 @@ components:
       value: FIDUCIAL{dblquote}{dblquote}
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -16397,7 +16397,7 @@ components:
       value: HEADER-1X11
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -18098,7 +18098,7 @@ components:
       value: HEADER-1X11
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -19799,7 +19799,7 @@ components:
       value: HEADER-1X11
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -21500,7 +21500,7 @@ components:
       value: HEADER-1X11
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -22186,7 +22186,7 @@ components:
       value: HEADER-1X376MIL
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -22890,7 +22890,7 @@ components:
       value: HEADER-1X376MIL
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -23873,7 +23873,7 @@ components:
       value: HEADER-1X376MIL
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -24719,7 +24719,7 @@ components:
       value: HEADER-1X4ROUND
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -25351,7 +25351,7 @@ components:
       value: HEADER-1X4ROUND
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -26550,7 +26550,7 @@ components:
       value: HEADER-1X4ROUND
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -27053,7 +27053,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -33163,28 +33163,8 @@ components:
       value: RASPBERRYPI_BPLUS_PHAT
       mpn: null
     reasons:
-    - Component family was inferred, but package size was not.
-    candidates:
-    - oomp_id: electronic_resistor_0201_0_ohm
-      score: 0.1272
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0402_0_ohm
-      score: 0.1272
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_0_ohm
-      score: 0.1272
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_1_ohm
-      score: 0.1272
-      reasons:
-      - same component family
-    - oomp_id: electronic_resistor_0603_2_ohm
-      score: 0.1272
-      reasons:
-      - same component family
+    - PCB pad count or mounting type conflicts with the inferred part.
+    candidates: []
   category: other
   category_source: unmatched_kicad_hint
   category_name: Other
@@ -34973,7 +34953,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
