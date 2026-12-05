@@ -16,9 +16,9 @@
     "component_count": 43,
     "schematic_symbol_count": 44,
     "pcb_footprint_count": 20,
-    "matched_component_count": 10,
-    "unmatched_physical_component_count": 4,
-    "non_physical_symbol_count": 29,
+    "matched_component_count": 7,
+    "unmatched_physical_component_count": 5,
+    "non_physical_symbol_count": 31,
     "mounting_hole_count": 6,
     "dedicated_mounting_hole_count": 4,
     "mounting_hole_oomp_item_count": 4,
@@ -14294,7 +14294,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -15323,7 +15323,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -16352,7 +16352,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -17381,7 +17381,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -26290,7 +26290,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -26874,7 +26874,7 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
@@ -30216,7 +30216,7 @@
         "incomplete_count": 1
       },
       "oomp": {
-        "status": "not_applicable",
+        "status": "unmatched",
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
@@ -30228,13 +30228,14 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "No supported OOMP component family could be inferred."
         ],
         "candidates": []
       },
-      "category": "other",
-      "category_source": "not_applicable",
-      "category_name": "Other"
+      "category": "ic",
+      "category_source": "unmatched_kicad_hint",
+      "category_name": "IC",
+      "generated_directory": "components/U_1"
     },
     {
       "reference": "U$2",
@@ -32201,10 +32202,10 @@
         "incomplete_count": 1
       },
       "oomp": {
-        "status": "not_applicable",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
+        "status": "matched",
+        "accepted": true,
+        "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+        "confidence": 1.0,
         "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
         "inferred": {
           "kind": "connector_header",
@@ -32213,13 +32214,14 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "Exact OOMP ID resolved from the recorded component identity and package evidence."
         ],
         "candidates": []
       },
-      "category": "other",
-      "category_source": "not_applicable",
-      "category_name": "Other"
+      "category": "connector",
+      "category_source": "oomp_populate",
+      "category_name": "Connector",
+      "generated_directory": "components/U_2"
     },
     {
       "reference": "U$3",
@@ -32570,7 +32572,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -32927,7 +32929,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -33284,7 +33286,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -33487,7 +33489,7 @@
           "mpn": null
         },
         "reasons": [
-          "Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
@@ -33869,10 +33871,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -33881,14 +33883,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_0"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_1",
@@ -34264,10 +34265,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -34276,14 +34277,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_1"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_2",
@@ -34659,10 +34659,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -34671,14 +34671,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_2"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     },
     {
       "reference": "UNK_HOLE_3",
@@ -35054,10 +35053,10 @@
         "incomplete_count": 0
       },
       "oomp": {
-        "status": "matched",
-        "accepted": true,
-        "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
-        "confidence": 1.0,
+        "status": "not_applicable",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
         "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
         "inferred": {
           "kind": "mounting_hole",
@@ -35066,14 +35065,13 @@
           "mpn": null
         },
         "reasons": [
-          "Exact OOMP ID constructed from component type, package size, and normalized value."
+          "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
         ],
         "candidates": []
       },
-      "category": "mounting_hole",
-      "category_source": "oomp_populate",
-      "category_name": "Mounting hole",
-      "generated_directory": "components/UNK_HOLE_3"
+      "category": "other",
+      "category_source": "not_applicable",
+      "category_name": "Other"
     }
   ],
   "review_notes": [],
@@ -35262,7 +35260,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_0",
-      "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "jdt1800-bob-import-fps:dummyfp0",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -35367,7 +35365,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_1",
-      "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "jdt1800-bob-import-fps:dummyfp1",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -35472,7 +35470,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_2",
-      "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "jdt1800-bob-import-fps:dummyfp2",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -35577,7 +35575,7 @@
       "classification_reason": "KiCad non-plated through-hole pad",
       "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
       "component_reference": "UNK_HOLE_3",
-      "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "component_oomp_id": null,
       "component_footprint": "jdt1800-bob-import-fps:dummyfp3",
       "component_side": "front",
       "dedicated_footprint": true,
@@ -36066,7 +36064,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_0",
-            "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "jdt1800-bob-import-fps:dummyfp0",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -36287,7 +36285,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_1",
-            "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "jdt1800-bob-import-fps:dummyfp1",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -36508,7 +36506,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_2",
-            "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "jdt1800-bob-import-fps:dummyfp2",
             "component_side": "front",
             "dedicated_footprint": true,
@@ -36729,7 +36727,7 @@
             "classification_reason": "KiCad non-plated through-hole pad",
             "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
             "component_reference": "UNK_HOLE_3",
-            "component_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "component_oomp_id": null,
             "component_footprint": "jdt1800-bob-import-fps:dummyfp3",
             "component_side": "front",
             "dedicated_footprint": true,

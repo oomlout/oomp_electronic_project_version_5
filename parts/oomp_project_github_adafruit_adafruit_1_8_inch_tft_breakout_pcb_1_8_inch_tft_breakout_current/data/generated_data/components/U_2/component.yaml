@@ -1,0 +1,1441 @@
+reference: U$2
+schematic:
+  available: true
+  units:
+  - reference: U$2
+    source_file: data/kicad_file.kicad_sch
+    uuid: 95cb6dc6-238d-44d0-a95f-39dcb7d4c72d
+    library_id: kicad_file-eagle-import:PINHD-1X10
+    unit: 1
+    body_style: 1
+    position:
+      x: 254.0
+      y: 93.98
+      rotation: 0.0
+      mirror: null
+      units: mm
+    properties:
+      Reference: U$2
+      Value: PINHD-1X10
+      Footprint: kicad_file:1X10-BIG
+      Datasheet: ''
+      Description: ''
+    in_bom: true
+    on_board: true
+    in_position_files: true
+    dnp: false
+    pins:
+    - number: '1'
+      name: '1'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: 10.16
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 83.82
+      net: null
+      net_aliases: []
+      net_scope: sheet
+      no_connect: false
+      connected_to:
+      - reference: R2
+        pin_number: '2'
+        pin_name: '2'
+    - number: '2'
+      name: '2'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: 7.62
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 86.36
+      net: MISO
+      net_aliases:
+      - MISO
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: Q2
+        pin_number: '7'
+        pin_name: DATA_OUT
+    - number: '3'
+      name: '3'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: 5.08
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 88.9
+      net: SCK_5V
+      net_aliases:
+      - SCK_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '3'
+        pin_name: I
+    - number: '4'
+      name: '4'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: 2.54
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 91.44
+      net: MOSI_5V
+      net_aliases:
+      - MOSI_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '5'
+        pin_name: I
+    - number: '5'
+      name: '5'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: 0.0
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 93.98
+      net: TFTCS_5V
+      net_aliases:
+      - TFTCS_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '7'
+        pin_name: I
+    - number: '6'
+      name: '6'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: -2.54
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 96.52
+      net: CARDCS_5V
+      net_aliases:
+      - CARDCS_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '9'
+        pin_name: I
+    - number: '7'
+      name: '7'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: -5.08
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 99.06
+      net: TFTDC_5V
+      net_aliases:
+      - TFTDC_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '11'
+        pin_name: I
+    - number: '8'
+      name: '8'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: -7.62
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 101.6
+      net: RESET_5V
+      net_aliases:
+      - RESET_5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: IC1
+        pin_number: '14'
+        pin_name: I
+    - number: '9'
+      name: '9'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: -10.16
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 104.14
+      net: +5V
+      net_aliases:
+      - +5V
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: '#SUPPLY1'
+        pin_number: '1'
+        pin_name: +5V
+      - reference: '#SUPPLY2'
+        pin_number: '1'
+        pin_name: +5V
+      - reference: '#SUPPLY3'
+        pin_number: '1'
+        pin_name: +5V
+      - reference: C1
+        pin_number: '1'
+        pin_name: '1'
+      - reference: IC2
+        pin_number: '1'
+        pin_name: VIN
+      - reference: IC2
+        pin_number: '3'
+        pin_name: EN
+    - number: '10'
+      name: '10'
+      electrical_type: passive
+      graphic_style: inverted
+      local_position:
+        x: -2.54
+        y: -12.7
+        rotation: 0.0
+      length: 2.54
+      position:
+        x: 251.46
+        y: 106.68
+      net: GND
+      net_aliases:
+      - GND
+      net_scope: global
+      no_connect: false
+      connected_to:
+      - reference: '#GND1'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND2'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND3'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND4'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND5'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND6'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND8'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND9'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND10'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND11'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND12'
+        pin_number: '1'
+        pin_name: GND
+      - reference: '#GND13'
+        pin_number: '1'
+        pin_name: GND
+      - reference: C1
+        pin_number: '2'
+        pin_name: '2'
+      - reference: C2
+        pin_number: '2'
+        pin_name: '2'
+      - reference: C3
+        pin_number: '2'
+        pin_name: '2'
+      - reference: C4
+        pin_number: '2'
+        pin_name: '2'
+      - reference: IC1
+        pin_number: '8'
+        pin_name: VSS
+      - reference: IC2
+        pin_number: '2'
+        pin_name: GND
+      - reference: Q1
+        pin_number: E
+        pin_name: E
+      - reference: Q2
+        pin_number: '6'
+        pin_name: VSS
+      - reference: Q2
+        pin_number: MT1
+        pin_name: GND
+      - reference: Q2
+        pin_number: MT2
+        pin_name: GND1
+      - reference: U$1
+        pin_number: '2'
+        pin_name: GND
+      - reference: U$1
+        pin_number: '5'
+        pin_name: GND1
+      - reference: U$1
+        pin_number: '13'
+        pin_name: GND2
+    size:
+      local_graphics:
+        measurement: symbol graphics only; excludes pins, properties, and text
+        units: mm
+        available: true
+        min:
+          x: -6.5532
+          y: -15.4432
+        max:
+          x: 1.4732
+          y: 12.9032
+        width: 8.0264
+        height: 28.3464
+        center:
+          x: -2.54
+          y: -1.27
+      placed_graphics:
+        measurement: axis-aligned bounds after schematic placement, rotation, and mirroring
+        units: mm
+        available: true
+        min:
+          x: 247.4468
+          y: 81.0768
+        max:
+          x: 255.4732
+          y: 109.4232
+        width: 8.0264
+        height: 28.3464
+        center:
+          x: 251.46
+          y: 95.25
+    warnings: []
+  connected_components:
+  - reference: '#GND1'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND2'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND3'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND4'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND5'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND6'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND8'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND9'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND10'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND11'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND12'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#GND13'
+    pin_number: '1'
+    pin_name: GND
+  - reference: '#SUPPLY1'
+    pin_number: '1'
+    pin_name: +5V
+  - reference: '#SUPPLY2'
+    pin_number: '1'
+    pin_name: +5V
+  - reference: '#SUPPLY3'
+    pin_number: '1'
+    pin_name: +5V
+  - reference: C1
+    pin_number: '1'
+    pin_name: '1'
+  - reference: C1
+    pin_number: '2'
+    pin_name: '2'
+  - reference: C2
+    pin_number: '2'
+    pin_name: '2'
+  - reference: C3
+    pin_number: '2'
+    pin_name: '2'
+  - reference: C4
+    pin_number: '2'
+    pin_name: '2'
+  - reference: IC1
+    pin_number: '11'
+    pin_name: I
+  - reference: IC1
+    pin_number: '14'
+    pin_name: I
+  - reference: IC1
+    pin_number: '3'
+    pin_name: I
+  - reference: IC1
+    pin_number: '5'
+    pin_name: I
+  - reference: IC1
+    pin_number: '7'
+    pin_name: I
+  - reference: IC1
+    pin_number: '8'
+    pin_name: VSS
+  - reference: IC1
+    pin_number: '9'
+    pin_name: I
+  - reference: IC2
+    pin_number: '1'
+    pin_name: VIN
+  - reference: IC2
+    pin_number: '2'
+    pin_name: GND
+  - reference: IC2
+    pin_number: '3'
+    pin_name: EN
+  - reference: Q1
+    pin_number: E
+    pin_name: E
+  - reference: Q2
+    pin_number: '6'
+    pin_name: VSS
+  - reference: Q2
+    pin_number: '7'
+    pin_name: DATA_OUT
+  - reference: Q2
+    pin_number: MT1
+    pin_name: GND
+  - reference: Q2
+    pin_number: MT2
+    pin_name: GND1
+  - reference: R2
+    pin_number: '2'
+    pin_name: '2'
+  - reference: U$1
+    pin_number: '13'
+    pin_name: GND2
+  - reference: U$1
+    pin_number: '2'
+    pin_name: GND
+  - reference: U$1
+    pin_number: '5'
+    pin_name: GND1
+pcb:
+  reference: U$2
+  value: PINHD-1X10
+  source_file: data/kicad_file.kicad_pcb
+  uuid: 5d2fb1cd-e501-424c-ad6f-930f41feed26
+  library_id: jdt1800-bob-import-fps:1X10-BIG
+  layer: F.Cu
+  side: front
+  position:
+    x: -25.4
+    y: 0.0
+    rotation: 90.0
+    rotation_kicad: -90.0
+    units: mm
+  properties:
+    Reference: U$2
+    Value: PINHD-1X10
+    Datasheet: ''
+    Description: ''
+  attributes: []
+  exclude_from_bom: false
+  exclude_from_position_files: false
+  pads:
+  - number: '1'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: -11.43
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: -11.43
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: N$6
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: -12.319
+          y: -0.889
+        max:
+          x: -10.541
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: -11.43
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: -12.319
+        max:
+          x: -24.511
+          y: -10.541
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: -11.43
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: R2
+      pad_number: '2'
+  - number: '2'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: -8.89
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: -8.89
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: MISO
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: -9.779
+          y: -0.889
+        max:
+          x: -8.001
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: -8.89
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: -9.779
+        max:
+          x: -24.511
+          y: -8.001
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: -8.89
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: Q2
+      pad_number: '7'
+  - number: '3'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: -6.35
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: -6.35
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: SCK_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: -7.239
+          y: -0.889
+        max:
+          x: -5.461
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: -6.35
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: -7.239
+        max:
+          x: -24.511
+          y: -5.461
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: -6.35
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '3'
+  - number: '4'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: -3.81
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: -3.81
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: MOSI_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: -4.699
+          y: -0.889
+        max:
+          x: -2.921
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: -3.81
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: -4.699
+        max:
+          x: -24.511
+          y: -2.921
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: -3.81
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '5'
+  - number: '5'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: -1.27
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: -1.27
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: TFTCS_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: -2.159
+          y: -0.889
+        max:
+          x: -0.381
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: -1.27
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: -2.159
+        max:
+          x: -24.511
+          y: -0.381
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: -1.27
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '7'
+  - number: '6'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: 1.27
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: 1.27
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: CARDCS_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: 0.381
+          y: -0.889
+        max:
+          x: 2.159
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: 1.27
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: 0.381
+        max:
+          x: -24.511
+          y: 2.159
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: 1.27
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '9'
+  - number: '7'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: 3.81
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: 3.81
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: TFTDC_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: 2.921
+          y: -0.889
+        max:
+          x: 4.699
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: 3.81
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: 2.921
+        max:
+          x: -24.511
+          y: 4.699
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: 3.81
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '11'
+  - number: '8'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: 6.35
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: 6.35
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: RESET_5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: 5.461
+          y: -0.889
+        max:
+          x: 7.239
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: 6.35
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: 5.461
+        max:
+          x: -24.511
+          y: 7.239
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: 6.35
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: IC1
+      pad_number: '14'
+  - number: '9'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: 8.89
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: 8.89
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: +5V
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: 8.001
+          y: -0.889
+        max:
+          x: 9.779
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: 8.89
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: 8.001
+        max:
+          x: -24.511
+          y: 9.779
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: 8.89
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: C1
+      pad_number: '1'
+    - reference: IC2
+      pad_number: '1'
+    - reference: IC2
+      pad_number: '3'
+  - number: '10'
+    type: thru_hole
+    shape: roundrect
+    local_position:
+      x: 11.43
+      y: 0.0
+      rotation: 0.0
+    position:
+      x: -25.4
+      y: 11.43
+    placed_rotation: 90.0
+    size:
+      x: 1.778
+      y: 1.778
+      units: mm
+    drill:
+      available: true
+      shape: round
+      x: 1.016
+      y: 1.016
+      diameter: 1.016
+      offset:
+        x: 0.0
+        y: 0.0
+      units: mm
+    layers:
+    - '*.Cu'
+    - '*.Mask'
+    net: GND
+    net_number: null
+    pin_function: null
+    pin_type: null
+    bounds:
+      local:
+        measurement: pad bounds in footprint-local coordinates
+        units: mm
+        available: true
+        min:
+          x: 10.541
+          y: -0.889
+        max:
+          x: 12.319
+          y: 0.889
+        width: 1.778
+        height: 1.778
+        center:
+          x: 11.43
+          y: 0.0
+      placed:
+        measurement: pad bounds after footprint placement and rotation
+        units: mm
+        available: true
+        min:
+          x: -26.289
+          y: 10.541
+        max:
+          x: -24.511
+          y: 12.319
+        width: 1.778
+        height: 1.778
+        center:
+          x: -25.4
+          y: 11.43
+    plating: plated
+    is_mounting_hole: false
+    connected_to:
+    - reference: C1
+      pad_number: '2'
+    - reference: C2
+      pad_number: '2'
+    - reference: C3
+      pad_number: '2'
+    - reference: C4
+      pad_number: '2'
+    - reference: IC1
+      pad_number: '8'
+    - reference: IC2
+      pad_number: '2'
+    - reference: Q1
+      pad_number: E
+    - reference: Q2
+      pad_number: '6'
+    - reference: Q2
+      pad_number: MT1
+    - reference: Q2
+      pad_number: MT2
+    - reference: U$1
+      pad_number: '2'
+    - reference: U$1
+      pad_number: '5'
+    - reference: U$1
+      pad_number: '13'
+  mounting_holes: []
+  is_mounting_hole: false
+  size:
+    pads_local:
+      measurement: all footprint pads in footprint-local coordinates
+      units: mm
+      available: true
+      min:
+        x: -12.319
+        y: -0.889
+      max:
+        x: 12.319
+        y: 0.889
+      width: 24.638
+      height: 1.778
+      center:
+        x: 0.0
+        y: 0.0
+    pads_placed:
+      measurement: all pads after PCB placement and rotation
+      units: mm
+      available: true
+      min:
+        x: -26.289
+        y: -12.319
+      max:
+        x: -24.511
+        y: 12.319
+      width: 1.778
+      height: 24.638
+      center:
+        x: -25.4
+        y: 0.0
+    courtyard_local:
+      measurement: F.CrtYd and B.CrtYd graphics; text excluded
+      units: mm
+      available: false
+      min: null
+      max: null
+      width: null
+      height: null
+      center: null
+    courtyard_placed:
+      measurement: courtyard after PCB placement and rotation
+      units: mm
+      available: false
+      min: null
+      max: null
+      width: null
+      height: null
+      center: null
+    fabrication_local:
+      measurement: F.Fab and B.Fab graphics; text excluded
+      units: mm
+      available: true
+      min:
+        x: -11.684
+        y: -0.254
+      max:
+        x: 11.684
+        y: 0.254
+      width: 23.368
+      height: 0.508
+      center:
+        x: 0.0
+        y: 0.0
+    fabrication_placed:
+      measurement: fabrication graphics after placement
+      units: mm
+      available: true
+      min:
+        x: -25.654
+        y: -11.684
+      max:
+        x: -25.146
+        y: 11.684
+      width: 0.508
+      height: 23.368
+      center:
+        x: -25.4
+        y: 0.0
+    silkscreen_local:
+      measurement: F.SilkS and B.SilkS graphics; text excluded
+      units: mm
+      available: true
+      min:
+        x: -12.7635
+        y: -1.3335
+      max:
+        x: 12.7635
+        y: 1.3335
+      width: 25.527
+      height: 2.667
+      center:
+        x: 0.0
+        y: 0.0
+    silkscreen_placed:
+      measurement: silkscreen graphics after placement
+      units: mm
+      available: true
+      min:
+        x: -26.7335
+        y: -12.7635
+      max:
+        x: -24.0665
+        y: 12.7635
+      width: 2.667
+      height: 25.527
+      center:
+        x: -25.4
+        y: 0.0
+    overall_local:
+      measurement: all non-text footprint graphics and pads
+      units: mm
+      available: true
+      min:
+        x: -12.7635
+        y: -1.3335
+      max:
+        x: 12.7635
+        y: 1.3335
+      width: 25.527
+      height: 2.667
+      center:
+        x: 0.0
+        y: 0.0
+    overall_placed:
+      measurement: all non-text footprint graphics and pads after placement
+      units: mm
+      available: true
+      min:
+        x: -26.7335
+        y: -12.7635
+      max:
+        x: -24.0665
+        y: 12.7635
+      width: 2.667
+      height: 25.527
+      center:
+        x: -25.4
+        y: 0.0
+  connected_components:
+  - C1
+  - C2
+  - C3
+  - C4
+  - IC1
+  - IC2
+  - Q1
+  - Q2
+  - R2
+  - U$1
+connectivity_cross_check:
+  available: true
+  policy: Named schematic nets are compared with PCB pad nets using matching pin/pad numbers; root-sheet local labels also
+    allow KiCad's leading '/' prefix.
+  comparisons:
+  - pin_or_pad_number: '1'
+    schematic_nets: []
+    pcb_nets:
+    - N$6
+    status: incomplete
+  - pin_or_pad_number: '10'
+    schematic_nets:
+    - GND
+    pcb_nets:
+    - GND
+    status: agree
+  - pin_or_pad_number: '2'
+    schematic_nets:
+    - MISO
+    pcb_nets:
+    - MISO
+    status: agree
+  - pin_or_pad_number: '3'
+    schematic_nets:
+    - SCK_5V
+    pcb_nets:
+    - SCK_5V
+    status: agree
+  - pin_or_pad_number: '4'
+    schematic_nets:
+    - MOSI_5V
+    pcb_nets:
+    - MOSI_5V
+    status: agree
+  - pin_or_pad_number: '5'
+    schematic_nets:
+    - TFTCS_5V
+    pcb_nets:
+    - TFTCS_5V
+    status: agree
+  - pin_or_pad_number: '6'
+    schematic_nets:
+    - CARDCS_5V
+    pcb_nets:
+    - CARDCS_5V
+    status: agree
+  - pin_or_pad_number: '7'
+    schematic_nets:
+    - TFTDC_5V
+    pcb_nets:
+    - TFTDC_5V
+    status: agree
+  - pin_or_pad_number: '8'
+    schematic_nets:
+    - RESET_5V
+    pcb_nets:
+    - RESET_5V
+    status: agree
+  - pin_or_pad_number: '9'
+    schematic_nets:
+    - +5V
+    pcb_nets:
+    - +5V
+    status: agree
+  agree_count: 9
+  disagree_count: 0
+  incomplete_count: 1
+oomp:
+  status: matched
+  accepted: true
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  confidence: 1.0
+  proposed_oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  inferred:
+    kind: connector_header
+    package_size: null
+    value: PINHD-1X10
+    mpn: null
+  reasons:
+  - Exact OOMP ID resolved from the recorded component identity and package evidence.
+  candidates: []
+category: connector
+category_source: oomp_populate
+category_name: Connector
+generated_directory: components/U_2
