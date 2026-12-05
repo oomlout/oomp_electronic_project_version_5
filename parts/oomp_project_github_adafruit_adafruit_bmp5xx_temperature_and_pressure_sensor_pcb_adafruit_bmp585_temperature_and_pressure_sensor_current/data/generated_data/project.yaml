@@ -2,7 +2,7 @@ format_version: 1
 generated_by: kicad_agents.kicad_processing_agent
 project:
   name: kicad_file
-  directory: C:\gh\oomp_electronic_version_5\parts\oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp585_temperature_and_pressure_sensor_current
+  directory: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp585_temperature_and_pressure_sensor_current
   schematic_files:
   - data/kicad_file.kicad_sch
   pcb_files:
@@ -13,8 +13,8 @@ summary:
   schematic_symbol_count: 52
   pcb_footprint_count: 40
   matched_component_count: 15
-  unmatched_physical_component_count: 16
-  non_physical_symbol_count: 33
+  unmatched_physical_component_count: 2
+  non_physical_symbol_count: 47
   mounting_hole_count: 2
   dedicated_mounting_hole_count: 2
   mounting_hole_oomp_item_count: 2
@@ -9799,7 +9799,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -10542,7 +10542,7 @@ components:
       value: 10uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -11297,7 +11297,7 @@ components:
       value: 0.1uF
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: capacitor
   category_source: oomp_populate
@@ -12630,7 +12630,7 @@ components:
       value: STEMMA_I2C_QT
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -13963,7 +13963,7 @@ components:
       value: STEMMA_I2C_QT
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -14553,7 +14553,7 @@ components:
       value: GREEN
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: led
   category_source: oomp_populate
@@ -15007,7 +15007,7 @@ components:
       value: 1N4148
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: diode
   category_source: oomp_populate
@@ -15312,7 +15312,7 @@ components:
       value: FIDUCIAL_0.5MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -15616,7 +15616,7 @@ components:
       value: FIDUCIAL_0.5MM
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -17063,7 +17063,7 @@ components:
       value: HEADER-1X870MIL
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: connector
   category_source: oomp_populate
@@ -17212,7 +17212,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17223,12 +17223,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL14
 - reference: PLABEL15
   schematic:
     available: false
@@ -17372,7 +17371,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17383,12 +17382,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL15
 - reference: PLABEL16
   schematic:
     available: false
@@ -17532,7 +17530,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17543,12 +17541,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL16
 - reference: PLABEL17
   schematic:
     available: false
@@ -17692,7 +17689,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17703,12 +17700,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL17
 - reference: PLABEL18
   schematic:
     available: false
@@ -17852,7 +17848,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -17863,12 +17859,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL18
 - reference: PLABEL19
   schematic:
     available: false
@@ -18012,7 +18007,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18023,12 +18018,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL19
 - reference: PLABEL20
   schematic:
     available: false
@@ -18172,7 +18166,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18183,12 +18177,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL20
 - reference: PLABEL21
   schematic:
     available: false
@@ -18332,7 +18325,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18343,12 +18336,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL21
 - reference: PLABEL22
   schematic:
     available: false
@@ -18492,7 +18484,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18503,12 +18495,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL22
 - reference: PLABEL23
   schematic:
     available: false
@@ -18652,7 +18643,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18663,12 +18654,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL23
 - reference: PLABEL24
   schematic:
     available: false
@@ -18812,7 +18802,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18823,12 +18813,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL24
 - reference: PLABEL25
   schematic:
     available: false
@@ -18972,7 +18961,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -18983,12 +18972,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL25
 - reference: PLABEL26
   schematic:
     available: false
@@ -19132,7 +19120,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -19143,12 +19131,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL26
 - reference: PLABEL27
   schematic:
     available: false
@@ -19292,7 +19279,7 @@ components:
     disagree_count: 0
     incomplete_count: 0
   oomp:
-    status: unmatched
+    status: not_applicable
     accepted: false
     oomp_id: null
     confidence: 0.0
@@ -19303,12 +19290,11 @@ components:
       value: null
       mpn: null
     reasons:
-    - No supported OOMP component family could be inferred.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
-  category_source: unmatched_kicad_hint
+  category_source: not_applicable
   category_name: Other
-  generated_directory: components/PLABEL27
 - reference: Q2
   schematic:
     available: true
@@ -20211,7 +20197,7 @@ components:
       value: BSS138
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: transistor
   category_source: oomp_populate
@@ -20832,7 +20818,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -22419,16 +22405,16 @@ components:
   oomp:
     status: matched
     accepted: true
-    oomp_id: electronic_resistor_0603_10000_ohm
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
     confidence: 1.0
-    proposed_oomp_id: electronic_resistor_0603_10000_ohm
+    proposed_oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
     inferred:
-      kind: resistor
+      kind: resistor_array
       package_size: '0603'
       value: 10K Pack
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Four isolated resistor pairs, eight SMD pad positions, package and resistance agree.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -23057,7 +23043,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -23668,7 +23654,7 @@ components:
       value: 10K
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: resistor
   category_source: oomp_populate
@@ -24260,7 +24246,7 @@ components:
       value: SOLDERJUMPER
       mpn: null
     reasons:
-    - Fiducials, logos, test points, standoffs and solder-jumper traces are board features, not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -27088,7 +27074,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -27259,7 +27245,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -27655,7 +27641,7 @@ components:
       value: MOUNTINGHOLE2.5
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -28052,7 +28038,7 @@ components:
       value: MOUNTINGHOLE2.5
       mpn: null
     reasons:
-    - Exact OOMP ID constructed from component type, package size, and normalized value.
+    - Exact OOMP ID resolved from the recorded component identity and package evidence.
     candidates: []
   category: mounting_hole
   category_source: oomp_populate
@@ -28224,7 +28210,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -28395,7 +28381,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -28566,7 +28552,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
@@ -28737,7 +28723,7 @@ components:
       value: null
       mpn: null
     reasons:
-    - Eagle-import U$ footprints are board artwork (logos and board graphics), not purchased OOMP parts.
+    - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
     candidates: []
   category: other
   category_source: not_applicable
