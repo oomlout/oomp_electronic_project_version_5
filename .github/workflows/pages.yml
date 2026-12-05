@@ -35,6 +35,8 @@ jobs:
             /.nojekyll
             /parts/*/board_explorer.html
             /parts/*/data/interactivehtmlbom/ibom.html
+            /parts/*/oomp_normalized/presentation/board_explorer.html
+            /parts/*/oomp_normalized/presentation/ibom.html
       - uses: actions/configure-pages@v5
       - run: python tools/package_pages.py
       - uses: actions/upload-pages-artifact@v4

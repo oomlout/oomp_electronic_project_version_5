@@ -2,11 +2,11 @@
 
 ![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
 
-[Board explorer](oomp_normalized/presentation/board_explorer.html) · [Interactive BOM](oomp_normalized/presentation/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_2_8_tft_breakout_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_2_8_tft_breakout_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
 
 ## Component matching
 
-OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 38 footprints. The assembly placed 19 component models.
+OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 38 footprints. The last render placed 19 component models.
 
 ### Matched parts
 
@@ -36,10 +36,10 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 7 dis
 
 ## Conversion and fabrication
 
-Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly.
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
 
-The fabrication report lists **165 DRC violations** (47 errors and 118 warnings) and **32 unconnected items**. 7 components lack a verified LCSC order code.
+The last fabrication report lists **165 DRC violations** (47 errors and 118 warnings) and **32 unconnected items**. 7 components lack a verified LCSC order code.
 
-[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/) · [Conversion validation](oomp_normalized/oomp/validation.json)
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
 
-[Original EAGLE files](oomp_normalized/original/) · [Imported KiCad project](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/2.8-TFT-Breakout-PCB)
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/2.8-TFT-Breakout-PCB)

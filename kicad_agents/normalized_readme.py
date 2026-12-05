@@ -1,9 +1,11 @@
 """Write the board overview using the evidence from one normalized build."""
 from collections import Counter, defaultdict
+from urllib.parse import quote
 
 import yaml
 
 from kicad_agents.work_queue import load_json
+from project_config import BOARD_VIEWER_ROUTES, PAGES_URL
 
 
 def cell(value):
@@ -35,7 +37,12 @@ def board_readme(original, outputs, coverage):
     views = [("Board explorer", "board_explorer.html"), ("Interactive BOM", "ibom.html"),
              ("Schematic", "data/generated_data/src/schematic.svg"),
              ("Front", "images/pcb_front.png"), ("Back", "images/pcb_back.png")]
-    links = [f"[{label}]({media}/{path})" for label, path in views if (presentation/path).is_file()]
+    board_url = f"{PAGES_URL.rstrip('/')}/parts/{quote(original.parents[1].name, safe='')}"
+    links = []
+    for label, path in views:
+        if (presentation/path).is_file():
+            url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
+            links.append(f"[{label}]({url})")
     if links:
         lines += [" · ".join(links), ""]
     assembly = (f"The last render placed {coverage['counts']['placed']} component models."

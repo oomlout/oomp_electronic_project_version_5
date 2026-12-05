@@ -22,3 +22,15 @@ def test_publication_copies_saved_explorers_and_boms_without_changing_inputs(tmp
         assert (source/name).read_bytes()==data
         assert (output/name).read_bytes()==data
     assert cad.read_bytes()==b'preserved CAD'
+
+    # A migrated board serves fresh presentation files at the same public URLs.
+    board = source/'parts/oomp_project_demo'
+    presentation = board/'oomp_normalized/presentation'
+    presentation.mkdir(parents=True)
+    (presentation/'board_explorer.html').write_bytes(b'new explorer')
+    (presentation/'ibom.html').write_bytes(b'new BOM')
+    (board/'data/interactivehtmlbom/ibom.html').unlink()
+    migrated = tmp_path/'migrated'
+    package_pages.package(migrated)
+    assert (migrated/'parts/oomp_project_demo/board_explorer.html').read_bytes()==b'new explorer'
+    assert (migrated/'parts/oomp_project_demo/data/interactivehtmlbom/ibom.html').read_bytes()==b'new BOM'

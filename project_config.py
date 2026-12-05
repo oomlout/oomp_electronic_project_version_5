@@ -12,6 +12,11 @@ COMPONENT_PARTS = ROOT / 'component_catalog' / 'parts'
 PROJECT_URL = CONFIG['project_repository_url']
 COMPONENT_URL = CONFIG['component_repository_url']
 PAGES_URL = CONFIG['project_pages_url']
+# Presentation filenames and their established GitHub Pages routes under each board.
+BOARD_VIEWER_ROUTES = {
+    'board_explorer.html': 'board_explorer.html',
+    'ibom.html': 'data/interactivehtmlbom/ibom.html',
+}
 
 def component_parts(value=None):
     # Older saved action records use "parts". They now refer to the local
