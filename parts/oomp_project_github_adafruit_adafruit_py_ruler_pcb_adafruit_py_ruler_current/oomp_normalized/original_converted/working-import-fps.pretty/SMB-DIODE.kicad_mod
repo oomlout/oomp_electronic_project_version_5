@@ -1,0 +1,135 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SMB-DIODE"
+		(layer "F.Cu")
+		(descr "Diode\n\nBasic small signal diode good up to 200mA. SMB footprint. Common part #: BAS16")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "cf48a56f-f46b-4cd2-ab91-05999f0a1705")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f6586b46-79a1-4161-919f-2322752807ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f817740b-ecac-4f7e-a3c7-3a402206226c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "411052e4-2a10-4521-87d9-03052d9bd542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.261 1.905)
+			(end -2.261 -1.905)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "28edb205-68aa-4671-9e1d-9806544bc434")
+		)
+		(fp_line
+			(start -2.2606 -1.905)
+			(end 2.2606 -1.905)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cbd7370f-d79e-487f-a24a-fb648a2037c7")
+		)
+		(fp_line
+			(start -2.2606 1.905)
+			(end 2.2606 1.905)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "94044f97-3f5c-4793-b931-c79c8cbc0af3")
+		)
+		(fp_line
+			(start 2.261 1.905)
+			(end 2.261 -1.905)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5b7915f0-8e96-4846-8531-e613ec1a92c6")
+		)
+		(fp_poly
+			(pts
+				(xy -2.794 1.0922) (xy -2.2606 1.0922) (xy -2.2606 -1.0922) (xy -2.794 -1.0922)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "46b1e694-1d58-4842-816a-891a4ae52901")
+		)
+		(fp_poly
+			(pts
+				(xy 2.2606 1.0922) (xy 2.794 1.0922) (xy 2.794 -1.0922) (xy 2.2606 -1.0922)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "92559466-3017-42ee-b7db-7006ddf41f65")
+		)
+		(pad "A" smd rect
+			(at 2.2 0)
+			(size 2.4 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "91e2edcb-2647-4e3e-bb2e-b7c20b06818d")
+		)
+		(pad "C" smd rect
+			(at -2.2 0)
+			(size 2.4 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "2806aa29-54f3-42b8-beb8-9a7ff168bb2c")
+		)
+		(embedded_fonts no)
+	)
+)

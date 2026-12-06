@@ -1,0 +1,135 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "0207_5V"
+		(layer "F.Cu")
+		(descr "RESISTOR\n\ntype 0207, grid 5 mm")
+		(property "Reference" "REF**"
+			(at -1.143 -0.889 0)
+			(layer "F.SilkS")
+			(uuid "95d5d4c4-c716-437b-9e05-4287619c501e")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0207_5V"
+			(at -1.143 2.159 0)
+			(layer "F.Fab")
+			(uuid "36229d95-9dfe-4825-8b7a-b0cd0ee4c155")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c30f0669-0a2e-4ef2-8a91-0157ca0a745d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13e19df2-8a43-43f6-9b2e-fb996d5d5817")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.762 0)
+			(end 0.762 0)
+			(stroke
+				(width 0.6096)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "370417fe-b32b-4a5f-acc6-d8d09bc01dff")
+		)
+		(fp_circle
+			(center -2.54 0)
+			(end -1.27 0)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3d54615b-cb5b-4592-b8f9-1b9e579b0461")
+		)
+		(fp_line
+			(start -2.54 0)
+			(end -0.889 0)
+			(stroke
+				(width 0.6096)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "26da7963-06b6-4202-9c9a-b08314672933")
+		)
+		(fp_line
+			(start 0.889 0)
+			(end 2.54 0)
+			(stroke
+				(width 0.6096)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5cc524d4-faa4-4349-bf5a-50ff938250be")
+		)
+		(fp_circle
+			(center -2.54 0)
+			(end -1.524 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "61fecaf9-6514-4431-ae21-465c7e83a714")
+		)
+		(pad "1" thru_hole roundrect
+			(at -2.54 0)
+			(size 1.6764 1.6764)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(chamfer_ratio 0.2928932188)
+			(chamfer top_left top_right bottom_left bottom_right)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "2548800e-06a7-4b14-98b2-39c942dacd40")
+		)
+		(pad "2" thru_hole roundrect
+			(at 2.54 0)
+			(size 1.6764 1.6764)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(chamfer_ratio 0.2928932188)
+			(chamfer top_left top_right bottom_left bottom_right)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "20c325a5-1946-43dc-b5b4-104331f63c89")
+		)
+		(embedded_fonts no)
+	)
+)

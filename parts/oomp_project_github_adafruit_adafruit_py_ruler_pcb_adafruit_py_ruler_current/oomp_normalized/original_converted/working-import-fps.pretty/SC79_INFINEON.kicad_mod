@@ -1,0 +1,135 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SC79_INFINEON"
+		(layer "F.Cu")
+		(descr "Diode Package Reflow soldering\n\nINFINEON, www.infineon.com/cmc_upload/0/000/010/257/eh_db_5b.pdf")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "4675f832-a08d-4196-91fd-6e5e2534c85d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "39a4825e-66c4-4f62-a8f7-ef4ff2dff398")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12ff21a9-55bf-48c8-92fb-1c55a73a5a53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "253eccfb-5d12-4b4c-8210-a0427cbe3839")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.55 -0.35)
+			(end 0.55 -0.35)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35b56a5e-df11-41a9-b606-c56cd1681d6b")
+		)
+		(fp_line
+			(start 0.55 0.35)
+			(end -0.55 0.35)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3d5e2b24-4bbe-4c91-acdd-78d0cc1becf3")
+		)
+		(fp_line
+			(start -0.55 0.35)
+			(end -0.55 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "26e875a9-4e58-46b4-99e1-b00aafd8578e")
+		)
+		(fp_line
+			(start 0.55 -0.35)
+			(end 0.55 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "262ef70d-225e-4a15-8b07-c082d6071ee1")
+		)
+		(fp_poly
+			(pts
+				(xy -0.8 0.15) (xy -0.55 0.15) (xy -0.55 -0.15) (xy -0.8 -0.15)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "0e677a4f-9d12-4728-bbfa-94032110b8a8")
+		)
+		(fp_poly
+			(pts
+				(xy 0.55 0.15) (xy 0.8 0.15) (xy 0.8 -0.15) (xy 0.55 -0.15)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "88aa74c6-c591-4c3e-acfd-f3e3ec5c45e6")
+		)
+		(pad "A" smd rect
+			(at 0.675 0)
+			(size 0.35 0.35)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c94a3718-292e-4e09-9c91-54cc5328973f")
+		)
+		(pad "C" smd rect
+			(at -0.675 0)
+			(size 0.35 0.35)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ca2c4043-dbc3-48c6-9dbe-d745ada51f53")
+		)
+		(embedded_fonts no)
+	)
+)
