@@ -1,0 +1,372 @@
+{
+  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
+  "analysis_sha256": "d606f7d9071bd0f54a0e0cfe33cbaad163dcd3125d6bfd815e1efad95dc5f42d",
+  "pcb_sha256": "102fab2be07cf02f578c80aa49273ea4165b9965d86e9064342c8f3d24f49303",
+  "references": {
+    "#PWR063": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR064": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR065": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C34": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0402",
+        "value": "1uF/16V(10%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C35": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0402",
+        "value": "1uF/16V(10%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "Q1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "MBT3906DW1",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.2067,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_general_purpose_40_volt_200_milliamp_cbi_mmdt3906dw",
+          "score": 0.1755,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f",
+          "score": 0.1152,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_247ac_mosfet_n_channel_enhancement_mode_900_volt_6_7_amp_infineon_technologies_irfpf50pbf",
+          "score": 0.1095,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_263_mosfet_p_channel_enhancement_mode_55_volt_70_amp_infineon_technologies_irf4905strlpbf",
+          "score": 0.1074,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "AO3401A",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.2546,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.2546,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_alpha_omega_semicon_ao3401a",
+          "score": 0.1911,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1906,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403",
+          "score": 0.1719,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "MBT3906DW1",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.1958,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_general_purpose_40_volt_200_milliamp_cbi_mmdt3906dw",
+          "score": 0.1703,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_matched_pair_45_volt_100_milliamp_diodes_incorporated_bcm857bs_7_f",
+          "score": 0.1112,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_247ac_mosfet_n_channel_enhancement_mode_900_volt_6_7_amp_infineon_technologies_irfpf50pbf",
+          "score": 0.1062,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_263_mosfet_p_channel_enhancement_mode_55_volt_70_amp_infineon_technologies_irf4905strlpbf",
+          "score": 0.1038,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "AO3401A",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.2368,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.2368,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_alpha_omega_semicon_ao3401a",
+          "score": 0.1835,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1799,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403",
+          "score": 0.1647,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "R7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "10K(1%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R8": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_51000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_51000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "51K(1%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R9": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "10K(1%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R10": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_51000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_51000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "51K(1%)",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    }
+  }
+}
