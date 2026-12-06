@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "0bafd7223f751e78dc79dda80c81899a30f5c467540c54c2bd64c5d7b840143a",
+  "analysis_sha256": "bb8b6cadb3f69133710442169857771ecd77f118fd8a65c8b44f1e830c00ca6e",
   "pcb_sha256": "3bfc394746b496ce405da8c04a40309dfc822946dbdb04385db0178acd04ffbd",
   "references": {
     "#+3V2": {
@@ -1072,7 +1072,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed test pad."
       ],
       "candidates": []
     },
@@ -1094,11 +1094,11 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1",
       "inferred": {
         "kind": null,
         "package_size": null,
@@ -1106,7 +1106,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
       "candidates": []
     },

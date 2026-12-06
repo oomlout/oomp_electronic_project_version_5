@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "9714661a1c4b608cc9f787628e87121437fa569804b287d0f7517e029132763d",
+  "analysis_sha256": "9bde1caabc4f79722e8c0b4c07ea08a81e909bbb92caa42455ff1409ee49cd3a",
   "pcb_sha256": "d2764def19bb542165a18d38bf2dd04ee74e292135a5c6f374dbf0b9a2177606",
   "references": {
     "#FRAME1": {
@@ -669,7 +669,7 @@
       "candidates": []
     },
     "PIN3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -681,7 +681,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Two exposed solder-jumper lands."
       ],
       "candidates": []
     },
@@ -824,7 +824,7 @@
       "candidates": []
     },
     "RD0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -836,45 +836,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Two exposed solder-jumper lands."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0201_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "U$2": {
       "status": "unmatched",
@@ -979,7 +943,7 @@
       "candidates": []
     },
     "VCC0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -991,7 +955,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Two exposed solder-jumper lands."
       ],
       "candidates": []
     }
