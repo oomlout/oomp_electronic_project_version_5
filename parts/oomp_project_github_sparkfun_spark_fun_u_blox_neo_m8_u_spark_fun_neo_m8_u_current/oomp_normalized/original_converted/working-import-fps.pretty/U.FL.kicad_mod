@@ -1,0 +1,146 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "U.FL"
+		(layer "F.Cu")
+		(descr "U.FL SMD Antenna Connector\n\nSpecifications:\n• Area: 3.0mm x 2.5mm\n\nDatasheet referenced for footprint\n\nExample device(s):\n\n• U.FL")
+		(property "Reference" "REF**"
+			(at -1.27 -2.54 0)
+			(layer "F.SilkS")
+			(uuid "0f5877f9-24ad-45f8-a00e-96c20a787b0d")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "U.FL"
+			(at -1.27 2.54 0)
+			(layer "F.Fab")
+			(uuid "91cdc53c-09ff-42b1-bf9a-dfb329208470")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6fb80d9-1c8f-4b18-b8a9-75c270e272b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9a6d72c-c359-447a-be5a-160570946265")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.524 -1.778)
+			(end -1.016 -2.286)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4bf7063a-3bc1-4dc0-8f56-f46b5f8423ac")
+		)
+		(fp_line
+			(start -1.524 -1.016)
+			(end -1.524 -1.778)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7c470409-be09-4376-b2b0-83d84a58a564")
+		)
+		(fp_line
+			(start -1.016 -2.286)
+			(end -0.254 -2.286)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b7af4a7e-a7c4-4cb2-9eac-ecbfcfa452ba")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.127 0)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "486fbc84-89b4-412e-8b33-b562948dcd39")
+		)
+		(fp_poly
+			(pts
+				(xy 0.889 0.508) (xy 0.889 -0.508) (xy 0.254 -0.508) (xy 0.254 0.508)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "0fc8f95b-5ce4-4fb2-a4e2-e84c49727c91")
+		)
+		(pad "1" smd rect
+			(at 0 -1.375)
+			(size 2.2 0.85)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0d86ae9d-93e0-43f1-adc1-11ad01d54d54")
+		)
+		(pad "2" smd rect
+			(at 0 1.375)
+			(size 2.2 0.85)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "475b917c-5f3c-471f-b195-94b0c5544148")
+		)
+		(pad "FEED" smd rect
+			(at 1.525 0)
+			(size 1.05 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "94c036fa-f041-4d99-be7f-7b46f654fd99")
+		)
+		(pad "NC" smd rect
+			(at -1.525 0)
+			(size 1.05 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "053c416d-67ba-420c-9933-4208f2e8f0c7")
+		)
+		(embedded_fonts no)
+	)
+)

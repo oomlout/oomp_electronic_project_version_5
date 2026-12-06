@@ -1,0 +1,145 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SMA-DIODE"
+		(layer "F.Cu")
+		(descr "Diode\n\nBasic SMA packaged diode. Good for reverse polarization protection. Common part #: MBRA140")
+		(property "Reference" "REF**"
+			(at -2.286 -1.651 0)
+			(layer "F.SilkS")
+			(uuid "83a42cea-6fa7-4ef2-8462-b78e81c00105")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SMA-DIODE"
+			(at 0.254 -1.651 0)
+			(layer "F.Fab")
+			(uuid "916159b4-90c8-4e69-b953-897e676471e3")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac862847-1bec-4952-ba18-2fd7817cdb81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23b7ebdf-e488-496f-8cbb-48f23455d527")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.3 -1.45)
+			(end 2.3 -1.45)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "33d3a952-c025-43d0-ac8b-6ca6b05c256a")
+		)
+		(fp_line
+			(start -2.3 -1)
+			(end -2.3 -1.45)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8fb4fead-8d0e-4edc-b65a-7a88085d94c9")
+		)
+		(fp_line
+			(start -2.3 1.45)
+			(end -2.3 1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c1f04b35-39d6-4e9c-ad2c-4fd19a091445")
+		)
+		(fp_line
+			(start 1 -1)
+			(end 1 1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c1a2bacb-375d-42ff-ac45-c43deec0054b")
+		)
+		(fp_line
+			(start 2.3 -1.45)
+			(end 2.3 -1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "70b1cc68-68f3-4615-a476-5bc88337cd10")
+		)
+		(fp_line
+			(start 2.3 1)
+			(end 2.3 1.45)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e3e66f1e-637a-4491-8ea7-6c2bdf0bdc56")
+		)
+		(fp_line
+			(start 2.3 1.45)
+			(end -2.3 1.45)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0bfc1cef-6b00-4c43-ae72-61a338488109")
+		)
+		(pad "A" smd rect
+			(at -2.15 0 180)
+			(size 1.27 1.47)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4fa9f1b1-d0f1-41f4-ab80-aba5e5f7d47d")
+		)
+		(pad "C" smd rect
+			(at 2.15 0)
+			(size 1.27 1.47)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "2794366f-7ce5-47c8-a51d-1b21e8041160")
+		)
+		(embedded_fonts no)
+	)
+)

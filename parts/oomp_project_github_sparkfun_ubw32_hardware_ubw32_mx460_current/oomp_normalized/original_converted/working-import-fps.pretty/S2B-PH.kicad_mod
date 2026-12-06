@@ -1,0 +1,197 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "S2B-PH"
+		(layer "F.Cu")
+		(descr "2mm SMD side-entry connector. tDocu layer indicates the actual physical plastic housing. +/- indicate SparkFun standard batteries and wiring.")
+		(property "Reference" "REF**"
+			(at -1.27 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "b9ff9819-0e99-483b-9af4-5a9e6f551676")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "S2B-PH"
+			(at -1.27 0 0)
+			(layer "F.Fab")
+			(uuid "aeaa40d1-074b-44ea-b617-d20467bc9277")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c8891a1-7195-487a-86cf-d478939c5ce6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a74520d4-cd6a-43eb-91de-fe4c0f2459c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4 -3)
+			(end 4 -3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2cb3b58f-11ab-45ee-ace4-a1faff7f2f9d")
+		)
+		(fp_line
+			(start -4 4.5)
+			(end -4 -3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "af7d8fb4-6c1e-4ac5-97ce-06ab22d0df0a")
+		)
+		(fp_line
+			(start -3.2 2)
+			(end -3.2 4.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "058db386-f81a-4ac1-bdad-a7f907a72371")
+		)
+		(fp_line
+			(start -3.2 4.5)
+			(end -4 4.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2e675a54-87ed-47e5-9026-908cd369b0aa")
+		)
+		(fp_line
+			(start 3.2 2)
+			(end -3.2 2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1e1ff0d1-902a-48bb-bc59-f7d7a93cdd16")
+		)
+		(fp_line
+			(start 3.2 4.5)
+			(end 3.2 2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bb711e9f-a2a4-4a7c-b904-85c4f7126d1a")
+		)
+		(fp_line
+			(start 4 -3)
+			(end 4 4.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "49c0666d-c6ef-4de5-846c-967be7a7d030")
+		)
+		(fp_line
+			(start 4 4.5)
+			(end 3.2 4.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f5761129-2271-4e6c-baa6-02f43bc5ecd4")
+		)
+		(fp_text user "-"
+			(at -2.921 4.445 0)
+			(layer "F.Fab")
+			(uuid "3889b714-ff41-4821-ab2f-1938b279dcb8")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "+"
+			(at 2.159 4.445 0)
+			(layer "F.Fab")
+			(uuid "0f3fc1eb-089a-4639-a40a-ba73911e42e6")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" smd rect
+			(at -1 3.7)
+			(size 1 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0a9c9709-132a-431e-a3a6-45132e6fb83c")
+		)
+		(pad "2" smd rect
+			(at 1 3.7)
+			(size 1 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7c3440e6-ad53-480a-9bb5-756fe53f5902")
+		)
+		(pad "NC1" smd rect
+			(at -3.4 -1.5 90)
+			(size 3.4 1.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "77c3876e-b8f2-4a76-a5d5-aa978912f38d")
+		)
+		(pad "NC2" smd rect
+			(at 3.4 -1.5 90)
+			(size 3.4 1.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0a11e2a4-e0c3-45d5-b35a-e4e63df7ea18")
+		)
+		(embedded_fonts no)
+	)
+)

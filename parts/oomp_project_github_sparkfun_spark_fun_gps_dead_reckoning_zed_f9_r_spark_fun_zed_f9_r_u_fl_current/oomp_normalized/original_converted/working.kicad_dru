@@ -1,0 +1,16 @@
+(version 2)
+(rule "class 1:1"
+  (condition "A.NetClass == 'Antenna' && B.NetClass == 'Antenna'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == '3.3V' && B.NetClass == '3.3V'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 9:9"
+  (condition "A.NetClass == 'PPS_DIFF' && B.NetClass == 'PPS_DIFF'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 10:10"
+  (condition "A.NetClass == 'DIGITAL' && B.NetClass == 'DIGITAL'")
+  (constraint clearance (min 0.1mm)))

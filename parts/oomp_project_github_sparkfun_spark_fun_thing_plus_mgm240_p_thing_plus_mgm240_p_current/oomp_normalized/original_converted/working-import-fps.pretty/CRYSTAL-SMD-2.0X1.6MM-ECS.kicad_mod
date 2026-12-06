@@ -1,0 +1,200 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CRYSTAL-SMD-2.0X1.6MM-ECS"
+		(layer "F.Cu")
+		(descr "2.0 x 1.6 mm Crystal\n\nhttps://ecsxtal.com/store/pdf/ECX-1637B2.pdf Example Datasheet")
+		(property "Reference" "REF**"
+			(at 0 -1.25 0)
+			(layer "F.SilkS")
+			(uuid "70654b9e-9821-4445-a70d-e8ab4f2f3102")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "CRYSTAL-SMD-2.0X1.6MM-ECS"
+			(at 0 1.25 0)
+			(layer "F.Fab")
+			(uuid "657b300a-0904-4d54-a1ae-69f0f31ed50c")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bac7a384-eab3-48a8-8652-3abe20b696a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ca0ca07-877b-4d37-84e9-344db42884d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4 -1.1)
+			(end -1.4 1.1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "40bc678b-32df-4714-80d0-bc3f84c8b463")
+		)
+		(fp_line
+			(start -1.4 1.1)
+			(end 1.4 1.1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d732b27c-55ba-4e3d-80fa-a1a0c5390b24")
+		)
+		(fp_line
+			(start 1.4 -1.1)
+			(end -1.4 -1.1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7ae54194-4c34-47a1-9a8c-d7964bdcba61")
+		)
+		(fp_line
+			(start 1.4 1.1)
+			(end 1.4 -1.1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3bf7947a-8fad-4ba0-a07e-20a116ba0fc5")
+		)
+		(fp_circle
+			(center -1.75 1.25)
+			(end -1.7 1.25)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "96436195-9962-4263-ac96-001834c9fb83")
+		)
+		(fp_poly
+			(pts
+				(xy -1.3 1) (xy 1.3 1) (xy 1.3 -1) (xy -1.3 -1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.CrtYd")
+			(uuid "65d31de7-ce91-4312-843d-61d2484dd953")
+		)
+		(fp_line
+			(start -1.3 -1)
+			(end -1.3 1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a74cdbd6-553d-4dfd-a450-3234acf4508a")
+		)
+		(fp_line
+			(start -1.3 1)
+			(end 1.3 1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9f418d29-475d-4880-b3c9-eabb3d0c86ef")
+		)
+		(fp_line
+			(start 1.3 -1)
+			(end -1.3 -1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a751dcce-156a-4c1e-82f7-0979df333038")
+		)
+		(fp_line
+			(start 1.3 1)
+			(end 1.3 -1)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "427e1620-ef66-4205-a98e-f0c4fa466282")
+		)
+		(pad "1" smd roundrect
+			(at -0.675 0.525)
+			(size 0.85 0.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.06773333333)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "22e95e06-39a6-4d71-97a2-995a95eb22b2")
+		)
+		(pad "2" smd roundrect
+			(at 0.675 0.525 180)
+			(size 0.85 0.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.06773333333)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c8244dd6-a15a-40b0-937c-a1a6194f80aa")
+		)
+		(pad "3" smd roundrect
+			(at 0.675 -0.525 180)
+			(size 0.85 0.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.06773333333)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "1f4129d9-54e5-4df0-9d68-a978813f5303")
+		)
+		(pad "4" smd roundrect
+			(at -0.675 -0.525)
+			(size 0.85 0.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.06773333333)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "aa89ded5-7436-4997-a842-8fbccd389076")
+		)
+		(embedded_fonts no)
+	)
+)

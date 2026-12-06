@@ -1,0 +1,79 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "STAND-OFF"
+		(layer "F.Cu")
+		(descr "Standoff (#4 Screw)\n\nThis is the mechanical footprint for a #4 phillips button head screw. Use the keepout ring to avoid running the screw head into surrounding components.\n\nDevices Using\n\n• STAND-OFF")
+		(property "Reference" "REF**"
+			(at 0 -2.032 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "397dfbc2-46ef-413a-b38c-c2c694f02b8b")
+			(effects
+				(font
+					(size 0.512064 0.512064)
+					(thickness 0.097536)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "STAND-OFF"
+			(at 0 2.032 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "1f77bb71-0433-478d-91bb-6a5937cc8905")
+			(effects
+				(font
+					(size 0.512064 0.512064)
+					(thickness 0.097536)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "961117b2-a1e5-44ae-b509-118dac1fa1d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1893364e-91b0-4229-9fcc-eee7c31541b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.794 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a3851916-db6a-45a4-94dc-26ac9b0bb904")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.6576 3.6576)
+			(drill 3.302)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b8fe0576-8ce8-4e02-8ff0-3bd0e6c19306")
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,139 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TRACE_ANTENNA_2.4GHZ_15.2MM_MIRROR_1"
+		(layer "F.Cu")
+		(descr "2.4GHz Meander PCB Trace Antenna\n\nPCB trace antenna with a 15.2 x 5.7mm footprint.\n\nBased on layout from http://www.ti.com/lit/an/swra117d/swra117d.pdf TI app note AN043.")
+		(property "Reference" "REF**"
+			(at 0 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "051cba77-52a4-4d02-ad73-159219b57092")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "TRACE_ANTENNA_2.4GHZ_15.2MM_MIRROR"
+			(at 0 -1.016 0)
+			(layer "F.Fab")
+			(uuid "7929d575-13f7-42af-9a29-4cf3d2135582")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f75ed050-015a-4c9e-9eae-98fa3822d100")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00bf8a83-b55a-4bb4-ab65-5abc3f590a0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy 2.55 0.5) (xy 2.55 -4.9) (xy -2.45 -4.9) (xy -2.45 -2.26) (xy -4.45 -2.26) (xy -4.45 -4.9) (xy -7.15 -4.9)
+				(xy -7.15 -2.26) (xy -9.15 -2.26) (xy -9.15 -4.9) (xy -11.85 -4.9) (xy -11.85 -0.46) (xy -11.35 -0.46)
+				(xy -11.35 -4.4) (xy -9.65 -4.4) (xy -9.65 -1.76) (xy -6.65 -1.76) (xy -6.65 -4.4) (xy -4.95 -4.4)
+				(xy -4.95 -1.76) (xy -1.95 -1.76) (xy -1.95 -4.4) (xy -0.25 -4.4) (xy -0.25 0.5) (xy 0.25 0.5) (xy 0.25 -4.4)
+				(xy 1.65 -4.4) (xy 1.65 0.5)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Cu")
+			(uuid "00fc54e1-2bd7-4347-871a-f9758fcf4deb")
+		)
+		(fp_line
+			(start -12 -5.2)
+			(end 3 -5.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9da4987a-f2ac-4c37-8df2-f4ac26c993e0")
+		)
+		(fp_line
+			(start -12 0)
+			(end 3 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "725cb691-49a9-4316-a609-8dfd0eabd3db")
+		)
+		(fp_text user "Ground Plane"
+			(at -8 0.8 0)
+			(layer "F.Fab")
+			(uuid "d7355379-d468-4c42-988c-591e7493676b")
+			(effects
+				(font
+					(size 0.5888 0.5888)
+					(thickness 0.0512)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "Board Edge"
+			(at -7.5 -5.5 0)
+			(layer "F.Fab")
+			(uuid "b9a837e3-0996-4461-99a5-f6e8b1915dd2")
+			(effects
+				(font
+					(size 0.5888 0.5888)
+					(thickness 0.0512)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "ANT" smd roundrect
+			(at 0 0.25)
+			(size 0.5 0.5)
+			(layers "F.Cu")
+			(roundrect_rratio 0.1016)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "482b0ad0-d41d-44da-968b-65a14a92463f")
+		)
+		(pad "GND" smd roundrect
+			(at 2.1 0.25)
+			(size 0.9 0.5)
+			(layers "F.Cu")
+			(roundrect_rratio 0.1016)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "e22e0bce-eb32-49e4-a3bb-93a3174b3fa6")
+		)
+		(embedded_fonts no)
+	)
+)

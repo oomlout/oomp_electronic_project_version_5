@@ -1,0 +1,8 @@
+(version 2)
+(rule "class 3:3"
+  (condition "A.NetClass == 'RF' && B.NetClass == 'RF'")
+  (constraint clearance (min 0.1778mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == 'DiffPair' && B.NetClass == 'DiffPair'")
+  (constraint clearance (min 0.1778mm)))

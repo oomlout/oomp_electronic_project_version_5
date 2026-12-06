@@ -1,0 +1,192 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "WS2812-2020"
+		(layer "F.Cu")
+		(descr "WS2812-2020 - 2020 package for the WS2812\n\nSpecifications:\n\n• Pin count: 4\n• Pin pitch: 1 mm\n• Area: 2.2 mm x 2.0 mm\n\nDatasheet referenced for footprint")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c8ffe7ff-bb46-4e99-aea7-b3976a6ff3d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "24398b30-fa0a-4027-bd4c-28b9e36a3229")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6270b07-372f-43e5-9ab2-7ad8c6d59adf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02c6f264-556f-4670-a4ac-11144bae7df7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.1 -1.1)
+			(end 1.1 -1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5022b386-9e4b-4328-b7b4-78ce325bfdfc")
+		)
+		(fp_line
+			(start -1.1 0.1)
+			(end -1.1 -0.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5f8163be-4db1-4ce6-9d5d-2281058db735")
+		)
+		(fp_line
+			(start 1.1 0.1)
+			(end 1.1 -0.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5635451b-f666-428b-bdf2-d4ee9550ae18")
+		)
+		(fp_line
+			(start 1.1 1.1)
+			(end -1.1 1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5985b0c2-287e-4682-afc1-c251c239d9c7")
+		)
+		(fp_circle
+			(center 1.3 1.3)
+			(end 1.37 1.3)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "04888652-7898-4dc4-bc18-cb3c76238662")
+		)
+		(fp_line
+			(start -1.1 -1)
+			(end -1.1 1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c55c4fc0-f945-4fe7-b07f-b03c0c680af0")
+		)
+		(fp_line
+			(start -1.1 1)
+			(end 1.1 1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a2d0398c-57f5-46df-a667-946ebe320e1f")
+		)
+		(fp_line
+			(start 1.1 -1)
+			(end -1.1 -1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5badaa3f-bd6a-4e4d-8fd6-0922e22332f6")
+		)
+		(fp_line
+			(start 1.1 1)
+			(end 1.1 -1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "da2e3b94-3bfa-408f-981f-2d274bc3e99d")
+		)
+		(fp_poly
+			(pts
+				(xy 0 1) (xy 0.5 1) (xy 0.5 -1) (xy 0 -1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "d02bec9d-cdc4-4326-8d07-feb73bf53bb2")
+		)
+		(pad "1" smd rect
+			(at 0.915 0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "342f12c0-e6bc-4ec7-86c8-c9d4b207ab9c")
+		)
+		(pad "2" smd rect
+			(at 0.915 -0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "a72433af-729b-47d7-83e6-c834a5366740")
+		)
+		(pad "3" smd rect
+			(at -0.915 -0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "72837847-1310-4bb0-96b5-625b0ac9ef35")
+		)
+		(pad "4" smd rect
+			(at -0.915 0.55)
+			(size 0.7 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "de826030-7c86-45c0-aa90-c0d61fe12a41")
+		)
+		(embedded_fonts no)
+	)
+)

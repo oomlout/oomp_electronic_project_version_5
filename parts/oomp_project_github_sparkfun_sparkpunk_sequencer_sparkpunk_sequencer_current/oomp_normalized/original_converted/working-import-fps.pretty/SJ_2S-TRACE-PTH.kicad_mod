@@ -1,0 +1,97 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SJ_2S-TRACE-PTH"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at -2.54 1.27 0)
+			(layer "F.SilkS")
+			(uuid "72a6851b-fef4-4176-9533-6eac73f8faa5")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SJ_2S-TRACE-PTH"
+			(at 0 1.27 0)
+			(layer "F.Fab")
+			(uuid "02d98a75-39ab-433e-8549-fc6d74a0c8a8")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f5f13ae-ce93-41e0-84c6-ae36cd3565d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2125e3d1-144b-44b0-8bc0-2fb951be8f67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.3048 1.27) (xy 0.3048 1.27) (xy 0.3048 -1.27) (xy -0.3048 -1.27)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "B.Mask")
+			(uuid "b42a2592-3f32-4e4b-8e9d-9d8e9202a143")
+		)
+		(pad "1" thru_hole circle
+			(at -1.27 0)
+			(size 1.778 1.778)
+			(drill 1.016)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "1cc4e79f-2f50-41f7-9476-33b6dc147120")
+		)
+		(pad "2" thru_hole circle
+			(at 1.27 0)
+			(size 1.778 1.778)
+			(drill 1.016)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "caa5e4df-d79c-4305-8438-a3de75031484")
+		)
+		(pad "P$1" smd rect
+			(at 0 0 180)
+			(size 1.27 0.381)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d4483cf5-f244-40ee-b277-426e4b6910e6")
+		)
+		(embedded_fonts no)
+	)
+)

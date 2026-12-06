@@ -1,0 +1,203 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "BATTCON_12MM"
+		(layer "F.Cu")
+		(descr "12mm Coin Cell (CR1225) Battery Holder - SMD\n\nHolds battery in place with friction. The metal housing connects to the positive side of the battery and the PCB pad underneath is connected to the negative side.\n\nhttps://cdn.sparkfun.com/datasheets/Prototyping/KEY-3000.pdf Datasheet\n\nDevices Using\n\n• BATTERY")
+		(property "Reference" "REF**"
+			(at 0 6.477 180)
+			(layer "F.SilkS")
+			(uuid "57f5a457-9d39-4775-a50f-a231f98834a7")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "BATTCON_12MM"
+			(at 0 4.953 180)
+			(layer "F.Fab")
+			(uuid "8a1267e7-1039-4a0c-9af1-fce3e2bafac9")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0798bdd7-29f4-4661-9cf4-a7d2bee2b4f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b048bd4a-03ed-488d-9f49-f5def04c500f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -6.096 3.302)
+			(end -6.096 -4.318)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e6c3633b-dbdf-4181-bca4-732172d2cef3")
+		)
+		(fp_line
+			(start -3.048 6.35)
+			(end -6.096 3.302)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a13e4743-6952-4a7a-991c-f4e84060b8f6")
+		)
+		(fp_line
+			(start 3.048 6.35)
+			(end -3.048 6.35)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8a37e8ec-7651-4e45-a97a-aaa609f7f2d9")
+		)
+		(fp_line
+			(start 6.096 -4.318)
+			(end 6.096 3.302)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb3b21f4-ca70-4390-9f40-8650d3204b3c")
+		)
+		(fp_line
+			(start 6.096 3.302)
+			(end 3.048 6.35)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "289a89b3-15bc-4060-9ffd-d341326286c0")
+		)
+		(fp_arc
+			(start -6.096 -4.318)
+			(mid -5.16342 -5.299446)
+			(end -3.81 -5.334)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a23dbdcb-fb85-43b4-a04f-866d398abbc7")
+		)
+		(fp_arc
+			(start 3.81 -5.334)
+			(mid 0 -3.755846)
+			(end -3.81 -5.334)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "26e9139a-87d2-48a6-b5ad-7494822470d1")
+		)
+		(fp_arc
+			(start 3.81 -5.334)
+			(mid 5.16342 -5.299446)
+			(end 6.096 -4.318)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0170066e-f205-40fe-a64a-86c994bf2661")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Paste")
+			(uuid "a8fba0d0-75c7-42ad-8373-fe326e6f8ac8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 6 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a85929ae-39ce-473e-a571-e5014c6a19a4")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 6 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "3f9ca8b9-68f0-410a-81bc-9f73982e9394")
+		)
+		(pad "GND" smd roundrect
+			(at 0 0)
+			(size 8 8)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.5)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "9178aad3-f4eb-49c8-b6e8-89ee45041208")
+		)
+		(pad "PWR@1" smd roundrect
+			(at -7.874 0)
+			(size 3.175 3.175)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.016)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3c94b5d7-1c12-40a4-bf19-053a229436aa")
+		)
+		(pad "PWR@2" smd roundrect
+			(at 7.874 0)
+			(size 3.175 3.175)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.016)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "116ec2ef-6a4c-42f3-bf43-a514569a9f4b")
+		)
+		(embedded_fonts no)
+	)
+)

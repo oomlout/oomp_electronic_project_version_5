@@ -1,0 +1,16 @@
+(version 2)
+(rule "class 3:3"
+  (condition "A.NetClass == 'RF_IN' && B.NetClass == 'RF_IN'")
+  (constraint clearance (min 0.46mm)))
+
+(rule "class 4:4"
+  (condition "A.NetClass == 'USB' && B.NetClass == 'USB'")
+  (constraint clearance (min 0.127mm)))
+
+(rule "class 7:7"
+  (condition "A.NetClass == 'V_ZED' && B.NetClass == 'V_ZED'")
+  (constraint clearance (min 0.2mm)))
+
+(rule "class 11:11"
+  (condition "A.NetClass == 'ZED_DIG' && B.NetClass == 'ZED_DIG'")
+  (constraint clearance (min 0.1mm)))
