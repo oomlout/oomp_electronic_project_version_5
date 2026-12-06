@@ -1,0 +1,127 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "LED-0603"
+		(layer "F.Cu")
+		(descr "LED 0603 SMT\n\n0603, surface mount.\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch:0.075inch\n• Area: 0.06\" x 0.03\"\n\nExample device(s):\n\n• LED - BLUE")
+		(property "Reference" "REF**"
+			(at 0 -0.635 0)
+			(layer "F.SilkS")
+			(uuid "1e9785ca-c7f3-491c-8211-c6723931412b")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "LED-0603"
+			(at 0 0.635 0)
+			(layer "F.Fab")
+			(uuid "293958dc-00ed-403f-85f9-cdb9547b1736")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e581b2f-48fc-4515-8a8e-2054eeae6e56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e32e3a7d-3449-425f-9f42-c0c3c7672f98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 1.5875 -0.47625)
+			(end 1.5875 0.47625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b6ebd96e-80ca-4475-9da2-6f0de0d5e7fb")
+		)
+		(fp_line
+			(start 0.15875 -0.47625)
+			(end 0.15875 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0e3165b5-f48d-46fd-bcc9-4562a56c7d66")
+		)
+		(fp_line
+			(start 0.15875 0)
+			(end -0.15875 -0.3175)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2b986727-de38-49eb-91d9-c41ccb234fc4")
+		)
+		(fp_line
+			(start 0.15875 0)
+			(end -0.15875 0.3175)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "97784fc6-7522-4934-bc32-ed50e13bdc94")
+		)
+		(fp_line
+			(start 0.15875 0)
+			(end 0.15875 0.47625)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "df40ab08-c14a-4115-8145-51ef54ed98a6")
+		)
+		(pad "A" smd roundrect
+			(at -0.877 0 270)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.15)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ee6612a9-872a-4449-aacd-8c06bcb50bd1")
+		)
+		(pad "C" smd roundrect
+			(at 0.877 0 270)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.15)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "09e1d3c3-ca62-47dc-8577-fb07be446e3b")
+		)
+		(embedded_fonts no)
+	)
+)

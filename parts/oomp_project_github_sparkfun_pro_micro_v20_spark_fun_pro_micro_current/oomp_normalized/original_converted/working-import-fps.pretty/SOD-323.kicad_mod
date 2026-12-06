@@ -1,0 +1,105 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOD-323"
+		(layer "F.Cu")
+		(descr "SOD-323 (Small Outline Diode)")
+		(property "Reference" "REF**"
+			(at 0 -0.762 0)
+			(layer "F.SilkS")
+			(uuid "2e18693a-adc3-4b1c-a510-0d23524495f6")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "SOD-323"
+			(at 0 0.762 0)
+			(layer "F.Fab")
+			(uuid "d0f8354e-967f-4253-aa11-bb581a0af264")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64e0950b-0c2a-46f9-82dd-39d072f9fa4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94635155-b779-4dcd-8d6b-f9a7d7b3a40f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.77 -0.625)
+			(end -1.77 0.625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cff35b5c-ef1f-48e8-a29d-50c430612582")
+		)
+		(fp_line
+			(start -0.9 -0.625)
+			(end 0.9 -0.625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b7c7fd0e-2dd4-4183-b3de-7ebde3d2b44e")
+		)
+		(fp_line
+			(start -0.9 0.625)
+			(end 0.9 0.625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "10f39491-0a8d-4361-ba69-8016c3e03dfb")
+		)
+		(pad "A" smd rect
+			(at 1.15 0)
+			(size 0.63 0.83)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "1a3f17ba-cd41-4733-9462-b9e3af0a905a")
+		)
+		(pad "C" smd rect
+			(at -1.15 0)
+			(size 0.63 0.83)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "dd9ae60e-df59-48ca-967a-a92ac02af6b5")
+		)
+		(embedded_fonts no)
+	)
+)

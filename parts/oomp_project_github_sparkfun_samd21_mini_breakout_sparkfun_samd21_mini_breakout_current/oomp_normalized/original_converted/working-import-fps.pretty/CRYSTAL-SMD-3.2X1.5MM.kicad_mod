@@ -1,0 +1,135 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CRYSTAL-SMD-3.2X1.5MM"
+		(layer "F.Cu")
+		(descr "3.2 x 1.5mm Crystal Package\n\ne.g: http://www.sii.co.jp/en/quartz/files/2013/03/file_PRODUCT_MASTER_50812_GRAPHIC03.pdf SX-32S")
+		(property "Reference" "REF**"
+			(at 0 -1.143 0)
+			(layer "F.SilkS")
+			(uuid "80aa3398-7f63-48f5-84e3-506bf2803aea")
+			(effects
+				(font
+					(size 0.747776 0.747776)
+					(thickness 0.065024)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "CRYSTAL-SMD-3.2X1.5MM"
+			(at 0 1.143 0)
+			(layer "F.Fab")
+			(uuid "3c8c3d21-4c95-43a7-8273-0e7f93e5b985")
+			(effects
+				(font
+					(size 0.747776 0.747776)
+					(thickness 0.065024)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a1bafb0-f515-4ca6-a9c0-7f7ed614c69b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d37e947f-f36d-47d2-9a92-6b582c85eec0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.5 -0.75)
+			(end 0.5 -0.75)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "18c5b86f-3a42-48d3-b5e0-fc32a20ec30a")
+		)
+		(fp_line
+			(start 0.5 0.75)
+			(end -0.5 0.75)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a9b3026-cba3-4742-88ad-6382365d7ea6")
+		)
+		(fp_line
+			(start -1.6 -0.75)
+			(end 1.6 -0.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b5916abd-77cd-4bf5-916c-342cb8ccaef8")
+		)
+		(fp_line
+			(start -1.6 0.75)
+			(end -1.6 -0.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d0c35a0a-192f-42b3-bf48-bff4b67794d5")
+		)
+		(fp_line
+			(start 1.6 -0.75)
+			(end 1.6 0.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ac1fe69d-83c0-4bf1-bf3b-ed46650a6d95")
+		)
+		(fp_line
+			(start 1.6 0.75)
+			(end -1.6 0.75)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6c680f1a-ee3b-4266-a1e8-7dfcf281f910")
+		)
+		(pad "P$1" smd rect
+			(at -1.25 0)
+			(size 1 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "350718f0-2d14-49fc-99c4-f3c539191710")
+		)
+		(pad "P$2" smd rect
+			(at 1.25 0)
+			(size 1 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b3e2d4f9-2368-45bb-8652-58d1e99423cd")
+		)
+		(embedded_fonts no)
+	)
+)

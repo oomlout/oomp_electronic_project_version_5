@@ -1,0 +1,121 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CRYSTAL-SMD-2X2.5MM"
+		(layer "F.Cu")
+		(descr "2mm X 2.5mm SMD Crystal Package\n\nPhysical Characteristics\n\n• Pads size 1.2mm x 1.1mm\n• Pad Pitch (X-direction) 1.7mm\n• Pad Pitch (Y-direction) 1.4mm\n• Cut corner is on PAD 2\n• Polarity Marker is on PAD 2\n• Pad 2 and Pad 4 are grounded")
+		(property "Reference" "REF**"
+			(at 0 -1.905 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "7a89982c-eca3-4d50-837b-6a27c9eb637f")
+			(effects
+				(font
+					(size 0.50231 0.50231)
+					(thickness 0.10729)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "16MHz"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6be61c2d-d682-4286-845d-4d3161c143f5")
+			(effects
+				(font
+					(size 1.735084 1.735084)
+					(thickness 0.042916)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6436979-b6e1-467f-ab87-46f58e549598")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d31c4391-053d-4d63-aca9-0b7c7b097296")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center -1.71 -1.635)
+			(end -1.629224 -1.635)
+			(stroke
+				(width 0.161553)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "2f844dda-9af3-49f3-9183-3977367e868a")
+		)
+		(fp_poly
+			(pts
+				(xy -1.27 1.016) (xy 1.27 1.016) (xy 1.27 -1.016) (xy -0.762 -1.016) (xy -1.27 -0.508)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "37177837-e8e1-4c64-a2c4-5084daf2139e")
+		)
+		(pad "P1" smd rect
+			(at 0.846 -0.69)
+			(size 1.2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "fbb77a29-64e1-4ef7-9d4f-1a0fe00fa652")
+		)
+		(pad "P2" smd rect
+			(at -0.854 -0.69)
+			(size 1.2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d36729f1-f422-409d-9de4-d5ab2e7f72c2")
+		)
+		(pad "P3" smd rect
+			(at -0.854 0.71)
+			(size 1.2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "2fad5760-d1ea-4407-ad7b-aceded63ef59")
+		)
+		(pad "P4" smd rect
+			(at 0.846 0.71)
+			(size 1.2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "9501914f-3562-4459-a06a-4d0e1717a08a")
+		)
+		(embedded_fonts no)
+	)
+)
