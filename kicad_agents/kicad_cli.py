@@ -53,5 +53,6 @@ def find_kicad_cli(configured=None):
 def supports_project_import(configured=None):
     """Probe advertised subcommands; unknown-command --help can still exit zero."""
     result = subprocess.run([str(find_kicad_cli(configured)), '--help'],
+                            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                             capture_output=True, text=True, timeout=30)
     return result.returncode == 0 and re.search(r'^\s+import\s+', result.stdout, re.MULTILINE) is not None

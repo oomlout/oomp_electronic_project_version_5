@@ -252,7 +252,9 @@ def prepare_board(board, parts, target):
 
 
 def run_checked(command, timeout):
-    run = subprocess.run(command, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=timeout)
+    run = subprocess.run(command,
+                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                         capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=timeout)
     if run.returncode:
         raise RuntimeError((run.stderr+'\n'+run.stdout)[-4000:])
     return run.stdout + run.stderr

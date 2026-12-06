@@ -25,7 +25,9 @@ class BoardCheckpoints:
         env = os.environ.copy()
         if index is not None:
             env['GIT_INDEX_FILE'] = str(index)
-        proc = subprocess.run(['git', *args], cwd=self.root, env=env, input=data,
+        proc = subprocess.run(['git', *args],
+                              creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                              cwd=self.root, env=env, input=data,
                               stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         if proc.returncode:
             detail = (proc.stderr or proc.stdout).decode(errors='replace').strip()
@@ -44,7 +46,7 @@ class BoardCheckpoints:
             self.require_main()
             self.publish_if_ready(self.pending())
 
-    def record(self, board):
+    def record(self, board, *, on_saved=None):
         board = Path(board).resolve()
         if board.parent != self.root/'parts' or not board.name.startswith('oomp_project_'):
             raise ValueError(f'Expected a project under parts: {board}')
@@ -64,6 +66,8 @@ class BoardCheckpoints:
                 tree = self.git('write-tree', '--prefix=' + path + '/', index=index).decode().strip()
             ref = PENDING + board.name
             self.git('update-ref', ref, tree)
+            if on_saved is not None:
+                on_saved()
             pending[ref] = tree
             progress(f'GitHub checkpoint: {len(pending)}/{BATCH_SIZE} distinct boards | {board.name}', indent=4)
             self.publish_if_ready(pending)

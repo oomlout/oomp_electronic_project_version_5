@@ -118,7 +118,9 @@ class Masters:
             output = Path(temporary) / 'upgraded.kicad_sym'
             source.write_text(sx.document(library), encoding='utf-8')
             result = subprocess.run([str(self.root / 'bin/kicad-cli.exe'), 'sym', 'upgrade', '--force',
-                                     '--output', str(output), str(source)], capture_output=True, text=True, timeout=120)
+                                     '--output', str(output), str(source)],
+                                    creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                                    capture_output=True, text=True, timeout=120)
             if result.returncode or not output.is_file():
                 raise RuntimeError('KiCad symbol comparison format upgrade failed: ' + result.stderr)
             upgraded = sx.parse(output.read_text(encoding='utf-8'))

@@ -86,10 +86,14 @@ the saved component records, avoiding thousands of metadata reads per board.
 ## Build a selected project
 
 For a migrated board with an `oomp_normalized/original/source_manifest.yaml`,
-run `action_main.bat [action] [board-folder]` from Windows. The defaults are
-`full` and the Adafruit 2.8 TFT Breakout. Use the folder name from `parts/`.
+run `action_main.bat [action] [all|board-folder]` from Windows. With no
+arguments it runs the full workflow on every migrated board with saved
+sources, in folder-name order. Each board finishes before the next starts.
+Pass a folder name from `parts/` to select a single board.
 `action_main.bat --help` prints the parameters. Each run streams timestamped
 progress to the terminal and saves a log under `parts/<board-folder>/log/`.
+Convert-only runs each board in the same queue process and streams KiCad's
+output to that terminal as it arrives.
 
 The board batch launchers share a Git checkpoint counter across runs. Each
 successful board action saves a local snapshot of that board’s `parts/`
@@ -110,6 +114,15 @@ processing another board.
 | `match` | `action_match_only.bat` | Extracts the converted board and publishes OOMP matches, part counts and unmatched references. |
 | `render` | `action_render.bat` | Uses the converted board and saved match analysis to generate five board views and placement coverage. |
 | `readme` | `action_make_readme.bat` | Rebuilds the board-root README from published matches and available presentation and fabrication outputs. |
+
+Each stage shortcut runs a pass over all boards by default. Convert-only checks
+the current source hashes against the last conversion and checks that the
+expected outputs exist. It logs “source unchanged” and moves on. A pending Git
+checkpoint retries publication separately. The
+queue reports missing prerequisites and continues after individual build failures. The
+final summary lists the totals and failed board names. A Git checkpoint error
+stops the queue so the pending publication can be retried. The board-named
+Adafruit and SparkFun batch files also default to the full queue.
 
 Each shortcut accepts the optional board folder as its first argument. On a
 fresh board, run `convert` before `match`. After `match`, you can run `render`

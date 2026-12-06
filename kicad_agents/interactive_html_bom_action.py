@@ -55,7 +55,9 @@ def _candidate_python_executables():
 def _binding_version(executable, modified):
     probe = "import pcbnew; print(pcbnew.Version(), getattr(pcbnew, 'SEXPR_BOARD_FILE_VERSION', 0))"
     try:
-        run = subprocess.run([str(executable), '-c', probe], capture_output=True, text=True, timeout=30)
+        run = subprocess.run([str(executable), '-c', probe],
+                             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                             capture_output=True, text=True, timeout=30)
         if run.returncode == 0:
             version, board_format = run.stdout.strip().splitlines()[-1].rsplit(' ', 1)
             return '.'.join(version.split('.')[:2]), int(board_format)
@@ -82,7 +84,9 @@ def _compatible_board(pcb_file, temporary, target, supported_format, cli):
     converted = temporary/pcb_file.name
     command = [find_kicad_cli(cli), 'pcb', 'downgrade', '--target', target,
                '--output', str(converted), str(pcb_file)]
-    run = subprocess.run(command, capture_output=True, text=True, timeout=300)
+    run = subprocess.run(command,
+                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                         capture_output=True, text=True, timeout=300)
     if run.returncode or not converted.is_file():
         raise RuntimeError(f'KiCad could not export an iBOM copy for {target}: {run.stderr or run.stdout}')
     return converted
@@ -168,7 +172,9 @@ def generate_interactive_html_bom(details):
             source = _compatible_board(pcb_file, temporary, target, board_format, details.get('project_kicad_cli'))
             command = [str(python_executable), str(INTERACTIVE_HTML_BOM_SCRIPT), "--no-browser",
                        "--dest-dir", str(temporary), "--name-format", "ibom", str(source)]
-            completed = subprocess.run(command, cwd=data_directory,
+            completed = subprocess.run(command,
+                                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                                       cwd=data_directory,
                 env={**os.environ, "INTERACTIVE_HTML_BOM_NO_DISPLAY": "1"},
                 capture_output=True, text=True, timeout=1100)
             result = temporary/"ibom.html"

@@ -1366,6 +1366,7 @@ def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=
                 f"--export-width={output_width}",
                 f"--export-height={output_height}",
             ],
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             input=png_svg_text,
             capture_output=True,
             text=True,

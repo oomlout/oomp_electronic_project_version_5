@@ -157,6 +157,7 @@ def _run_command(command, working_directory, accepted_return_codes=None):
         accepted_return_codes = {0}
     completed = subprocess.run(
         [str(item) for item in command],
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         cwd=str(working_directory),
         capture_output=True,
         text=True,

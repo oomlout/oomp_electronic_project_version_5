@@ -47,6 +47,7 @@ def _run_git(arguments, working_directory=None):
         command.append(str(argument))
     completed = subprocess.run(
         command,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         cwd=str(working_directory) if working_directory else None,
         capture_output=True,
         text=True,
@@ -105,6 +106,7 @@ def _git_repository_is_usable(repository_directory):
         return False
     completed = subprocess.run(
         ["git", "-C", str(repository_directory), "rev-parse", "--git-dir"],
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         capture_output=True,
         text=True,
     )
@@ -118,7 +120,9 @@ def _convert_eagle_board(source_file, destination_file, kicad_cli="kicad-cli"):
         "--output", str(destination_file), str(source_file),
     ]
     try:
-        completed = subprocess.run(command, capture_output=True, text=True)
+        completed = subprocess.run(command,
+                                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                                   capture_output=True, text=True)
     except FileNotFoundError as error:
         raise RuntimeError(
             "KiCad CLI is required to import Eagle boards. Install a KiCad version "
@@ -148,7 +152,9 @@ def _convert_eagle_project(
         str(source_board), str(source_schematic),
     ]
     try:
-        completed = subprocess.run(command, capture_output=True, text=True)
+        completed = subprocess.run(command,
+                                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                                   capture_output=True, text=True)
     except FileNotFoundError as error:
         raise RuntimeError(
             "KiCad CLI is required to import Eagle projects. Install a KiCad version "

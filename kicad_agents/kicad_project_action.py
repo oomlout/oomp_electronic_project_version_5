@@ -301,6 +301,7 @@ def convert_project(details):
     if comparison_python.is_file():
         completed = subprocess.run(
             [str(comparison_python), str(ROOT / 'kicad_agents/kicad_pcb_compare.py')],
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             input=json.dumps(request), text=True, encoding='utf-8', capture_output=True, timeout=180,
         )
         if completed.returncode:

@@ -1,9 +1,15 @@
 """Build a normalized board or refresh one set of published outputs."""
 import argparse
+from contextlib import redirect_stdout, redirect_stderr
+from datetime import datetime
 import hashlib
+import re
 import shutil
 import subprocess
+import sys
 import tempfile
+import time
+import traceback
 from pathlib import Path
 
 import yaml
@@ -28,27 +34,81 @@ def inventory(directory):
             for p in directory.rglob('*') if p.is_file()}
 
 
-def convert_sources(board, run):
+def conversion_inputs(board):
     original = board / 'oomp_normalized/original'
     manifest = yaml.safe_load((original/'source_manifest.yaml').read_bytes())
     records = {row['path']: row['sha256'] for row in manifest['files']}
-    converted = run/'publish/original_converted'
-    converted.mkdir(parents=True)
     for name in records:
         relative = Path(name)
         if relative.anchor or '..' in relative.parts or not (original/name).resolve().is_relative_to(original.resolve()):
             raise ValueError(f'Invalid source manifest path: {name}')
-        if checksum(original/name) != records[name]:
-            raise ValueError(f'Source differs from migration manifest: {original/name}')
-        progress(f'Verified {name} | SHA-256 {records[name]}', indent=8)
+        digest = checksum(original/name)
+        if digest != records[name]:
+            progress(f'{name} changed since migration | SHA-256 {digest}', indent=8)
+        records[name] = digest
     if manifest['format'] == 'kicad' and 'working.kicad_pcb' in records:
-        for name in records:
+        return {'format': 'kicad', 'files': records}
+    if manifest['format'] == 'eagle' and {'working.brd', 'working.sch'} <= records.keys():
+        return {'format': 'eagle', 'files': records}
+    raise ValueError('Conversion requires a KiCad PCB or a paired Eagle board and schematic')
+
+
+def legacy_import(board):
+    """Read input hashes from the last logged publication, even if a later push failed."""
+    for path in sorted((board/'log').glob('run-*.log'), reverse=True):
+        text = path.read_text(encoding='utf-8', errors='replace')
+        if not re.search(r'(?m)\] Published [^\r\n]*[/\\]original_converted\s*$', text):
+            continue
+        files = dict(re.findall(r'(?m)\] Verified (.*?) \| SHA-256 ([0-9a-f]{64})\s*$', text))
+        retry = ('] Action: convert' in text and '] GitHub checkpoint:' not in text
+                 and re.search(r'with exit code [1-9]\d*', text) is not None)
+        return files, retry
+    return {}, False
+
+
+def conversion_is_current(board, inputs):
+    destination = board/'oomp_normalized/original_converted'
+    if not destination.is_dir():
+        return False
+    ledger = board/'data_not_in_git/published_sha256.json'
+    saved = load_json(ledger, {})
+    previous = saved.get('original_converted')
+    native = inputs['format'] == 'kicad'
+    required = inputs['files'] if native else ('working.kicad_pcb', 'working.kicad_sch', 'working.kicad_pro')
+    if any(not (destination/name).is_file() for name in set(previous or ()) | set(required)):
+        return False
+    if not all((destination/name).stat().st_size for name in required if name.startswith('working.kicad_')):
+        return False
+    retry = False
+    if 'conversion_inputs' in saved:
+        current = saved['conversion_inputs'] == inputs
+    elif native:
+        if previous is None:
+            previous = inventory(destination)  # First-time adoption of an unrecorded native copy.
+        current = previous == inputs['files']
+    else:
+        files, retry = legacy_import(board)
+        current = files == inputs['files']
+    if current and saved.get('conversion_inputs') != inputs:
+        saved.update(conversion_inputs=inputs, conversion_needs_checkpoint=retry)
+        if previous is not None:
+            saved['original_converted'] = previous
+        save_json(ledger, saved)
+    return current
+
+
+def convert_sources(board, run, inputs):
+    original = board/'oomp_normalized/original'
+    converted = run/'publish/original_converted'
+    converted.mkdir(parents=True)
+    for name, digest in inputs['files'].items():
+        progress(f'Verified {name} | SHA-256 {digest}', indent=8)
+    if inputs['format'] == 'kicad':
+        for name in inputs['files']:
             (converted/name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(original/name, converted/name)
         progress('Copied verified native KiCad sources', indent=8)
         return converted
-    if manifest['format'] != 'eagle' or not {'working.brd', 'working.sch'} <= records.keys():
-        raise ValueError('Conversion requires a KiCad PCB or a paired Eagle board and schematic')
     cli = find_kicad_cli()
     if not supports_project_import(cli):
         raise RuntimeError('Eagle conversion requires KiCad CLI project import')
@@ -56,7 +116,18 @@ def convert_sources(board, run):
                str(original/'working.brd'), str(original/'working.sch')]
     with activity('Importing the Eagle PCB and schematic together', indent=4):
         progress(subprocess.list2cmdline(command), indent=8)
-        subprocess.run(command, cwd=converted, check=True)
+        with subprocess.Popen(command, cwd=converted, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                              stderr=subprocess.STDOUT, text=True, encoding='utf-8', errors='replace',
+                              creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0)) as child:
+            try:
+                for line in child.stdout:
+                    progress(line.rstrip('\r\n'), indent=8)
+                if child.wait():
+                    raise subprocess.CalledProcessError(child.returncode, command)
+            except BaseException:
+                if child.poll() is None:
+                    child.kill()
+                raise
     for ext in ('kicad_pro', 'kicad_pcb', 'kicad_sch'):
         if not (converted/f'working.{ext}').stat().st_size:
             raise ValueError(f'Empty imported {ext}')
@@ -127,7 +198,8 @@ def collect_outputs(board, run, work):
                                       load_json(data/'blender/coverage.json')), encoding='utf-8')
 
 
-def publish_outputs(board, run, published=('original_converted', 'oomp', 'presentation', 'README.md')):
+def publish_outputs(board, run, published=('original_converted', 'oomp', 'presentation', 'README.md'),
+                    *, inputs=None, checkpoint_pending=False):
     normalized = board/'oomp_normalized'
     destinations = {name: (board if name == 'README.md' else normalized)/name for name in published}
     def digest(path):
@@ -137,9 +209,15 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
     previous = load_json(hashes, {})
     for name in published:
         path = destinations[name]
-        if path.exists() and digest(path) != previous.get(name):
-            raise RuntimeError(f'Existing output has local changes: {path}. New output is in {run / "publish"}')
+        if path.exists():
+            actual = digest(path)
+            old = previous.get(name)
+            if actual != old and not (name == 'original_converted' and isinstance(old, dict)
+                                      and isinstance(actual, dict) and actual.items() <= old.items()):
+                raise RuntimeError(f'Existing output has local changes: {path}. New output is in {run / "publish"}')
     current = {**previous, **{name: digest(run/'publish'/name) for name in published}}
+    if inputs is not None:
+        current.update(conversion_inputs=inputs, conversion_needs_checkpoint=checkpoint_pending)
     backup = run/'previous'
     backup.mkdir()
     moved, installed = [], []
@@ -228,17 +306,158 @@ def run_stages(work, run, models, mode):
         raise RuntimeError(f'Build incomplete. See {run/"build_result.json"}')
 
 
+def checkpoint_call(operation, *args, **kwargs):
+    try:
+        return operation(*args, **kwargs)
+    except Exception as error:
+        progress(f'Git checkpoint failed: {error}', indent=4)
+        raise SystemExit(3) from error
+
+
+def record_conversion_checkpoint(board, checkpoints):
+    ledger = board/'data_not_in_git/published_sha256.json'
+    def mark_recorded():
+        saved = load_json(ledger)
+        saved['conversion_needs_checkpoint'] = False
+        save_json(ledger, saved)
+    checkpoint_call(checkpoints.record, board, on_saved=mark_recorded)
+
+
+def conversion_status(board, checkpoints=None):
+    """Check sources immediately before the board's turn; retry pending publication under the lock."""
+    normalized = board/'oomp_normalized'
+    original = normalized/'original'
+    if not (original/'source_manifest.yaml').is_file() or not (
+            (original/'working.kicad_pcb').is_file() or
+            all((original/name).is_file() for name in ('working.brd', 'working.sch'))):
+        return 'missing inputs'
+    if (normalized/'original_converted').is_dir():
+        scratch = board/'data_not_in_git'
+        with queue_lock(scratch):
+            if conversion_is_current(board, conversion_inputs(board)):
+                if load_json(scratch/'published_sha256.json').get('conversion_needs_checkpoint'):
+                    if checkpoints is None:
+                        return 'checkpoint pending'
+                    progress(f'{board.name} | source unchanged; retrying Git checkpoint only')
+                    record_conversion_checkpoint(board, checkpoints)
+                return 'current'
+    return 'needs conversion'
+
+
+class BoardLog:
+    """Mirror Python and streamed KiCad output to the terminal and the board log."""
+
+    def __init__(self, terminal, log):
+        self.terminal = terminal
+        self.log = log
+        self.line_start = True
+
+    def write(self, text):
+        for part in text.splitlines(keepends=True):
+            if self.line_start:
+                self.log.write(f'[{datetime.now().astimezone().isoformat(timespec="milliseconds")}] ')
+            self.log.write(part)
+            self.line_start = part.endswith('\n')
+        return self.terminal.write(text)
+
+    def flush(self):
+        self.log.flush()
+        self.terminal.flush()
+
+
+def run_logged_conversion(board, checkpoints):
+    logs = board/'log'
+    logs.mkdir(exist_ok=True)
+    path = logs/f'run-{datetime.now():%Y%m%d-%H%M%S-%f}.log'
+    with path.open('x', encoding='utf-8', buffering=1) as file:
+        stream = BoardLog(sys.stdout, file)
+        with redirect_stdout(stream), redirect_stderr(stream):
+            progress(f'Board: {board.name}')
+            progress('Action: convert', indent=4)
+            progress(f'Log: {path}')
+            start = time.monotonic()
+            code = 1
+            try:
+                run_action(board, 'convert', checkpoints)
+                code = 0
+            except KeyboardInterrupt:
+                code = 130
+                raise
+            except SystemExit as error:
+                code = error.code
+                raise
+            except Exception:
+                traceback.print_exc()
+            finally:
+                progress(f'Finished in {time.monotonic() - start:.1f}s with exit code {code}')
+    return code
+
+
+def conversion_queue():
+    from kicad_agents.board_checkpoints import BoardCheckpoints
+
+    progress('Resuming Git publication checkpoints for the queue')
+    checkpoints = checkpoint_call(BoardCheckpoints, ROOT)
+    checkpoint_call(checkpoints.resume)
+    boards = sorted((ROOT/'parts').glob('oomp_project_*'))
+    completed = current = missing = 0
+    failed = []
+    for index, board in enumerate(boards, 1):
+        label = f'[{index}/{len(boards)}] {board.name}'
+        try:
+            start = time.perf_counter()
+            status = conversion_status(board, checkpoints)
+            if status == 'current':
+                message = f'{label} | skipped: source unchanged ({time.perf_counter()-start:.3f}s)'
+                progress(message)
+                now = datetime.now().astimezone()
+                logs = board/'log'
+                logs.mkdir(exist_ok=True)
+                (logs/f'convert-check-{now:%Y%m%d-%H%M%S-%f}.log').write_text(
+                    f'[{now.isoformat()}] {message}\n', encoding='utf-8')
+                current += 1
+                continue
+            if status == 'missing inputs':
+                progress(f'{label} | skipped: missing conversion inputs')
+                missing += 1
+                continue
+            progress(f'{label} | conversion required')
+            if run_logged_conversion(board, checkpoints):
+                failed.append(board.name)
+            else:
+                completed += 1
+        except (OSError, ValueError, RuntimeError, yaml.YAMLError) as error:
+            progress(f'{label} | failed: {error}')
+            failed.append(board.name)
+    progress(f'Finished convert | {completed} completed, {current} already current, '
+             f'{missing} missing inputs, {len(failed)} failed')
+    for name in failed:
+        progress(name, indent=4)
+    return 1 if failed or not (completed or current) else 0
+
+
 def run_action(board, mode, checkpoints=None):
     scratch = board/'data_not_in_git'
-    if checkpoints:
-        checkpoints.resume()
     with queue_lock(scratch):
-        build_action(board, mode, scratch)
+        inputs = conversion_inputs(board) if mode in ('convert', 'full') else None
+        ledger = scratch/'published_sha256.json'
+        if mode == 'convert' and conversion_is_current(board, inputs):
+            progress('Already converted | source hashes unchanged', indent=4)
+            if not load_json(ledger).get('conversion_needs_checkpoint'):
+                return 'current'
+            progress('Conversion is complete | retrying the pending Git checkpoint', indent=4)
+        else:
+            if checkpoints:
+                checkpoint_call(checkpoints.resume)
+            build_action(board, mode, scratch, inputs, checkpoint_pending=bool(checkpoints) and mode == 'convert')
         if checkpoints:
-            checkpoints.record(board)
+            if load_json(ledger).get('conversion_needs_checkpoint'):
+                record_conversion_checkpoint(board, checkpoints)
+            else:
+                checkpoint_call(checkpoints.record, board)
 
 
-def build_action(board, mode, scratch):
+def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
     normalized = board/'oomp_normalized'
     run = Path(tempfile.mkdtemp(prefix='run-', dir=scratch))
     publish = run/'publish'
@@ -246,9 +465,9 @@ def build_action(board, mode, scratch):
     progress(f'Working files: {run}', indent=4)
     converted = normalized/'original_converted'
     if mode in ('full', 'convert'):
-        converted = convert_sources(board, run)
+        converted = convert_sources(board, run, inputs)
         if mode == 'convert':
-            publish_outputs(board, run, ('original_converted',))
+            publish_outputs(board, run, ('original_converted',), inputs=inputs, checkpoint_pending=checkpoint_pending)
             return
 
     if mode in ('render', 'readme'):
@@ -288,7 +507,7 @@ def build_action(board, mode, scratch):
     with activity('Publishing ' + mode + ' outputs', indent=4):
         if mode == 'full':
             collect_outputs(board, run, work)
-            publish_outputs(board, run)
+            publish_outputs(board, run, inputs=inputs)
             return
         names = ('oomp', 'presentation') if mode == 'match' else ('presentation',)
         for name in names:
@@ -311,13 +530,16 @@ def main():
     parser.add_argument('--github-checkpoints', action='store_true',
                         help='Commit and push to origin/main after each 100 distinct completed boards')
     args = parser.parse_args()
+    if args.board == 'all' and args.action == 'convert' and args.github_checkpoints:
+        raise SystemExit(conversion_queue())
     if not args.board.startswith('oomp_project_') or Path(args.board).name != args.board:
         parser.error('Expected a single project folder name')
     board = ROOT/'parts'/args.board
     if not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
     from kicad_agents.board_checkpoints import BoardCheckpoints
-    run_action(board, args.action, BoardCheckpoints(ROOT) if args.github_checkpoints else None)
+    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints else None
+    run_action(board, args.action, checkpoints)
 
 
 if __name__ == '__main__':

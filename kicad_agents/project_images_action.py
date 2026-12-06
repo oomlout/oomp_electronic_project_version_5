@@ -36,7 +36,9 @@ def _render_board(kicad_cli, board_file, destination, extra_arguments):
         str(board_file),
     ]
     try:
-        completed = subprocess.run(command, capture_output=True, text=True, timeout=600)
+        completed = subprocess.run(command,
+                                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                                   capture_output=True, text=True, timeout=600)
     except FileNotFoundError as error:
         message = "KiCad CLI is required to render project images."
         log_run_error("project_images_action", RuntimeError(message), command=command)

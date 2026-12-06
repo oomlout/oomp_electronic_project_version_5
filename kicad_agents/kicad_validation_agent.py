@@ -80,6 +80,7 @@ def validate_design(project_directory, basename, masters=None):
             netlist = Path(temporary) / f'{label}.net.xml'
             result = subprocess.run([str(masters.root / 'bin/kicad-cli.exe'), 'sch', 'export', 'netlist',
                                      '--format', 'kicadxml', '--output', str(netlist), str(source)],
+                                    creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                                     capture_output=True, text=True, timeout=180)
             if result.returncode or not netlist.is_file():
                 raise RuntimeError(f'KiCad cannot export the {label} netlist: {result.stderr}')

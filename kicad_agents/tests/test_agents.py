@@ -1,4 +1,5 @@
 import json
+import subprocess
 import tempfile
 import unittest
 from unittest import mock
@@ -347,7 +348,8 @@ class ProjectPartTests(unittest.TestCase):
             completed = mock.Mock(returncode=0, stdout='', stderr='')
             with mock.patch('kicad_agents.project_git_action.subprocess.run', return_value=completed) as run:
                 _convert_eagle_board(source, destination, 'test-kicad-cli')
-        run.assert_called_once_with(['test-kicad-cli', 'pcb', 'import', '--format', 'eagle', '--output', str(destination), str(source)], capture_output=True, text=True)
+        run.assert_called_once_with(['test-kicad-cli', 'pcb', 'import', '--format', 'eagle', '--output', str(destination), str(source)],
+                                    creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0), capture_output=True, text=True)
 
     def test_blank_kicad_cli_configuration_is_treated_as_unset(self):
         with mock.patch.dict('os.environ', {'KICAD_CLI': 'configured-kicad-cli'}):
@@ -368,7 +370,8 @@ class ProjectPartTests(unittest.TestCase):
             completed = mock.Mock(returncode=0, stdout='', stderr='')
             with mock.patch('kicad_agents.project_git_action.subprocess.run', return_value=completed) as run:
                 _convert_eagle_project(board, schematic, destination_board, destination_schematic, destination_project, 'test-kicad-cli')
-        run.assert_called_once_with(['test-kicad-cli', 'import', '--output', str(temporary_path / 'kicad_file'), str(board), str(schematic)], capture_output=True, text=True)
+        run.assert_called_once_with(['test-kicad-cli', 'import', '--output', str(temporary_path / 'kicad_file'), str(board), str(schematic)],
+                                    creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0), capture_output=True, text=True)
 
     def test_project_images_action_creates_part_level_artwork_and_3d_renders(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
