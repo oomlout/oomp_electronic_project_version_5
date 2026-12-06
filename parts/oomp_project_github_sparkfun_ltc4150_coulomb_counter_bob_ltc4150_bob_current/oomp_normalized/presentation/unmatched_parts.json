@@ -1,0 +1,199 @@
+{
+  "count": 4,
+  "components": [
+    {
+      "reference": "JP1",
+      "fields": {
+        "reference": "JP1",
+        "value": "JST",
+        "footprint": "JST-2-SMD",
+        "library_id": "working-eagle-import:M02-JST-2MM-SMT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "JST",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/JP1"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "0.05",
+        "footprint": "1206",
+        "library_id": "working-eagle-import:RESISTOR1206",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_1206_0_05_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "1206",
+          "value": "0.05",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_1206_0_1_ohm",
+            "score": 0.787,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1210_0_1_ohm",
+            "score": 0.5354,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
+            "score": 0.3855,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_10000_ohm_5_percent",
+            "score": 0.3818,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_2512_0_015_ohm",
+            "score": 0.3803,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R1"
+    },
+    {
+      "reference": "R2",
+      "fields": {
+        "reference": "R2",
+        "value": "DNP",
+        "footprint": "AXIAL-0.3",
+        "library_id": "working-eagle-import:RESISTORAXIAL-0.3",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+        "inferred": {
+          "kind": "mounting_hole",
+          "package_size": null,
+          "value": "DNP",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
+            "score": 0.473,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
+            "score": 0.472,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+            "score": 0.472,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
+            "score": 0.4682,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
+            "score": 0.4654,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R2"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "LTC4150",
+        "footprint": "MSOP10",
+        "library_id": "working-eagle-import:LTC4150",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LTC4150",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}

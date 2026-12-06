@@ -1,0 +1,337 @@
+{
+  "count": 6,
+  "components": [
+    {
+      "reference": "CH1",
+      "fields": {
+        "reference": "CH1",
+        "value": "CONN_023.5MM_LOCK",
+        "footprint": "SCREWTERMINAL-3.5MM-2_LOCK",
+        "library_id": "working-eagle-import:CONN_023.5MM_LOCK",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "CONN_023.5MM_LOCK",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_0402_3_3_nano_farad",
+            "score": 0.2095,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_2_nano_farad",
+            "score": 0.2012,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_3_nano_farad",
+            "score": 0.2012,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0402_2_2_nano_farad",
+            "score": 0.1972,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0603_2_2_nano_farad",
+            "score": 0.1972,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/CH1"
+    },
+    {
+      "reference": "D1",
+      "fields": {
+        "reference": "D1",
+        "value": "MBRA140",
+        "footprint": "SMA-DIODE",
+        "library_id": "working-eagle-import:DIODE-SCHOTTKY-MBRA140",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "MBRA140",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
+            "score": 0.2025,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
+            "score": 0.2019,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
+            "score": 0.2019,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_0402",
+            "score": 0.2012,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
+            "score": 0.1925,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/D1"
+    },
+    {
+      "reference": "L1",
+      "fields": {
+        "reference": "L1",
+        "value": "33µH/±20%/1.4A",
+        "footprint": "SRN6045",
+        "library_id": "working-eagle-import:INDUCTOR-SRN6045-33UH",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "33µH/±20%/1.4A",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/L1"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "0.3R",
+        "footprint": "0805",
+        "library_id": "working-eagle-import:0.3OHM-1/8W-1%(0805)",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0805_0_3_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "0.3R",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_2512_0_2_ohm",
+            "score": 0.6205,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_1_8_ohm",
+            "score": 0.4522,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_0_1_ohm",
+            "score": 0.4098,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1210_0_1_ohm",
+            "score": 0.4098,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_2_2_ohm",
+            "score": 0.3912,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R1"
+    },
+    {
+      "reference": "R2",
+      "fields": {
+        "reference": "R2",
+        "value": "0.3R",
+        "footprint": "0805",
+        "library_id": "working-eagle-import:0.3OHM-1/8W-1%(0805)",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0805_0_3_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "0.3R",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_2512_0_2_ohm",
+            "score": 0.6205,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_1_8_ohm",
+            "score": 0.4522,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_0_1_ohm",
+            "score": 0.4098,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1210_0_1_ohm",
+            "score": 0.4098,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_2_2_ohm",
+            "score": 0.3912,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R2"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "AL8860",
+        "footprint": "SOT23-5",
+        "library_id": "working-eagle-import:AL8860",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "AL8860",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}
