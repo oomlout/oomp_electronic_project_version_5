@@ -1,0 +1,99 @@
+{
+  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
+  "analysis_sha256": "fd817927dbf17c517f9355335dae985636d39b3792469905ccfd35e44a2d6a77",
+  "pcb_sha256": "4277ac3869259d3c5ddb0f9247a576565bbab03ccb731eec085c35de8844ffce",
+  "references": {
+    "LED1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "LEDSMT1206",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "R-US_R0603",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_0603_0_ohm",
+          "score": 0.2232,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_1_ohm",
+          "score": 0.2232,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_2_ohm",
+          "score": 0.2232,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_10_ohm",
+          "score": 0.2206,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_12_ohm",
+          "score": 0.2206,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "U$1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    }
+  }
+}
