@@ -41,7 +41,6 @@ def _should_research(component):
         reference.startswith("FID")
         or reference.startswith("H")
         or reference.startswith("LOGO")
-        or reference.startswith("SJ")
         or pcb.get("is_mounting_hole", False)
     ):
         return False

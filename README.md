@@ -111,7 +111,8 @@ processing another board.
 | --- | --- | --- |
 | `full` | `action_main.bat` | Runs conversion, extraction, matching, documentation, interactive BOM, fabrication, renders and the board README. |
 | `convert` | `action_convert_only.bat` | Verifies the source manifest and publishes imported Eagle or native KiCad files under `original_converted/`. |
-| `match` | `action_match_only.bat` | Extracts the converted board and publishes OOMP matches, part counts and unmatched references. |
+| `match` | `action_match_only.bat` | Skips boards whose extraction and matching inputs and saved results are current. Rebuilds missing match reports or analysis. |
+| `clear-match` | `action_clear_match_only.bat` | Clears the three published match reports (matches, part counts and unmatched parts). Defaults to all boards, or accepts one board folder. Run `action_match_only.bat` afterwards to extract and match again. |
 | `render` | `action_render.bat` | Uses the converted board and saved match analysis to generate five board views and placement coverage. |
 | `readme` | `action_make_readme.bat` | Rebuilds the board-root README from published matches and available presentation and fabrication outputs. |
 

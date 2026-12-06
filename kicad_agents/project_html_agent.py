@@ -1757,7 +1757,7 @@ def generate_board_explorer(project_directory, project_data, summary_data, outpu
             continue
         reference = str(component.get("reference") or "")
         reference_upper = reference.upper()
-        if reference_upper.startswith("SJ") or reference_upper.startswith("FID") or reference.lower().startswith("logo"):
+        if reference_upper.startswith("FID") or reference.lower().startswith("logo"):
             continue
         oomp_id = str((component.get("oomp") or {}).get("oomp_id") or "")
         if oomp_id and oomp_id not in part_metadata_cache:

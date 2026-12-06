@@ -6,11 +6,12 @@ param(
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $usage = @'
-Usage: action_main.bat [full|convert|match|render|readme] [all|board-folder]
+Usage: action_main.bat [full|convert|match|clear-match|render|readme] [all|board-folder]
 Default: full workflow on all migrated boards with source files, in folder-name order.
   full     Convert sources, match, build documentation and fabrication outputs, render, write README.
   convert  Import Eagle or copy native KiCad sources to original_converted.
-  match    Extract and match the previously converted board. Publish counts and match evidence.
+  match    Extract and match converted boards with changed inputs or missing results.
+  clear-match  Remove published match results so the next match run rebuilds them.
   render   Render the previously matched board and save front, back, isometric, populated and studio views.
   readme   Write the board-root README from the available published results.
 Every 100 distinct successful boards are committed and pushed to origin/main.
@@ -21,7 +22,7 @@ if ($Action -in $helpFlags -or $Board -in $helpFlags -or ($Options.Count -eq 1 -
     Write-Output $usage
     exit 0
 }
-if ($Action -notin @('full','convert','match','render','readme') -or $Options -or ($Board -ne 'all' -and $Board -notmatch '^oomp_project_[a-zA-Z0-9_-]+$')) {
+if ($Action -notin @('full','convert','match','clear-match','render','readme') -or $Options -or ($Board -ne 'all' -and $Board -notmatch '^oomp_project_[a-zA-Z0-9_-]+$')) {
     [Console]::Error.WriteLine($usage)
     exit 2
 }
@@ -84,10 +85,10 @@ function Invoke-LoggedBoard([System.IO.DirectoryInfo]$Directory) {
     return $code
 }
 
-if ($Action -eq 'convert' -and $Board -eq 'all') {
+if ($Action -in 'convert','match','clear-match' -and $Board -eq 'all') {
     # Pipe console streams explicitly for the bundled KiCad Python on Windows.
     $ErrorActionPreference = 'Continue'
-    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') all --action convert --github-checkpoints 2>&1 |
+    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') all --action $Action --github-checkpoints 2>&1 |
         ForEach-Object { [Console]::WriteLine([string]$_) }
     exit $LASTEXITCODE
 }

@@ -21,7 +21,7 @@ from pathlib import Path
 import yaml
 
 from kicad_agents.kicad_processing_agent import _parse_pcb
-from kicad_agents.oomp_matching_agent import component_fields, is_board_feature
+from kicad_agents.oomp_matching_agent import board_feature_reason, component_fields
 from kicad_agents.run_error_report import log_run_error
 from kicad_agents.sexpr import board_footprints, child, children, load, tag, value
 
@@ -302,14 +302,15 @@ def _automatic_skip_reasons(reference, footprint):
     value_upper = str(footprint.get("value", "")).strip().upper()
     if value_upper in ("DNF", "DNP"):
         reasons.append(f"value is {value_upper}")
-    if footprint.get("is_mounting_hole", False):
+    feature = board_feature_reason(component_fields({"reference": reference, "pcb": footprint}), footprint)
+    if feature:
+        reasons.append(feature)
+    elif footprint.get("is_mounting_hole", False):
         reasons.append("dedicated mounting-hole footprint")
-    for prefix in ["SJ", "FID", "LOGO"]:
+    for prefix in ["FID", "LOGO"]:
         if reference_upper.startswith(prefix):
             reasons.append(f"reference starts with {prefix}")
             break
-    if not reasons and is_board_feature(component_fields({"reference": reference, "pcb": footprint}), footprint):
-        reasons.append("board artwork or non-purchased PCB feature")
     return reasons
 
 

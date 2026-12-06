@@ -1,5 +1,5 @@
 @echo off
-rem Usage: action_main.bat [full^|convert^|match^|render^|readme] [all^|board-folder]
+rem Usage: action_main.bat [full^|convert^|match^|clear-match^|render^|readme] [all^|board-folder]
 rem Omit both arguments for the full board queue. Use --help for details.
 setlocal
 cd /d "%~dp0" || exit /b 1

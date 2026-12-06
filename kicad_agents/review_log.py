@@ -67,10 +67,12 @@ def read_evidence(board, stage):
         counts = Counter(part['oomp']['status'] for part in data['components'])
         eligible = sum(counts.values()) - counts['not_applicable']
         matched = counts['matched']
+        exclusions = Counter(reason for part in data['components'] if part['oomp']['status'] == 'not_applicable'
+                             for reason in part['oomp'].get('reasons', []))
         return {'issues': list(match_issues(data)), 'match_summary': {
             'matched': matched, 'eligible': eligible, 'excluded': counts['not_applicable'],
             'percent': round(100 * matched / eligible, 1) if eligible else None,
-            'status_counts': dict(counts)}}
+            'status_counts': dict(counts), 'exclusion_reasons': dict(exclusions)}}
     return {'issues': [{'kind': row['status'], 'reference': row['reference'], 'oomp_id': row.get('oomp_id'),
              'footprint_uuid': row.get('footprint_uuid'), 'reasons': [row.get('reason', '')]}
             for row in data['placements'] if row['status'] in ('missing_model', 'placement_review')]}
@@ -81,6 +83,8 @@ def print_match_report(entry):
     rate = f"{summary['percent']:.1f}%" if summary['eligible'] else 'no eligible references'
     progress(f"OOMP match: {summary['matched']}/{summary['eligible']} matched ({rate}), "
              f"{summary['excluded']} excluded", indent=8)
+    for reason, count in sorted(summary.get('exclusion_reasons', {}).items()):
+        progress(f"Excluded {count} | {reason}", indent=12)
     for issue in entry['issues']:
         if issue['kind'] == 'check_artwork_exclusion':
             continue

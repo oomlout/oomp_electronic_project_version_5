@@ -44,7 +44,7 @@ def write_lcsc_review(project_data, output_directory):
             value.upper() == "DNF"
             or reference.upper().startswith("FID")
             or reference.upper().startswith("H")
-            or reference.upper().startswith("SJ")
+            or (component.get("oomp") or {}).get("status") == "not_applicable"
             or pcb.get("is_mounting_hole", False)
         ):
             continue

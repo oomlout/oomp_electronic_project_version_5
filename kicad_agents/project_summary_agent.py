@@ -368,7 +368,7 @@ def _component_rows(components):
     for component in components:
         reference = str(component.get("reference", ""))
         reference_upper = reference.upper()
-        if reference_upper.startswith("SJ") or reference_upper.startswith("FID") or reference.lower().startswith("logo"):
+        if reference_upper.startswith("FID") or reference.lower().startswith("logo"):
             continue
         match_status = component.get("oomp", {}).get("status", "")
         if match_status == "not_applicable":

@@ -20,8 +20,11 @@ from kicad_agents.normalized_readme import board_readme
 from kicad_agents.oomp_assembly import blender_executable
 from kicad_agents.project_git_action import referenced_sheets
 from kicad_agents.review_log import print_match_report, read_evidence
-from kicad_agents.work_queue import activity, load_json, progress, queue_lock, run_queue, save_json
+from kicad_agents.work_queue import FileHashes, activity, load_json, progress, queue_lock, run_queue, save_json
 from kicad_agents.workbook_stages import WorkbookStages
+
+
+MATCH_OUTPUTS = ('oomp/matches.json', 'presentation/part_counts.json', 'presentation/unmatched_parts.json')
 
 
 def checksum(file):
@@ -153,10 +156,14 @@ def prepare_workbook(board, run, converted):
         source = board/'oomp_normalized/original'/('working'+suffix)
         if source.is_file():
             shutil.copy2(source, data/('source_eagle'+suffix))
+    (work/'working.yaml').write_text(workbook_settings(board), encoding='utf-8')
+    return work
+
+
+def workbook_settings(board):
     settings = yaml.safe_load((board/'working.yaml').read_bytes())
     settings['project_file_basename'] = 'working'
-    (work/'working.yaml').write_text(yaml.safe_dump(settings), encoding='utf-8')
-    return work
+    return yaml.safe_dump(settings)
 
 
 def collect_matches(publish, work):
@@ -207,15 +214,25 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
 
     hashes = board/'data_not_in_git/published_sha256.json'
     previous = load_json(hashes, {})
+    current = dict(previous)
     for name in published:
         path = destinations[name]
+        group, _, filename = name.partition('/')
+        old = previous.get(group)
+        if filename:
+            old = (old or {}).get(filename)
         if path.exists():
             actual = digest(path)
-            old = previous.get(name)
             if actual != old and not (name == 'original_converted' and isinstance(old, dict)
                                       and isinstance(actual, dict) and actual.items() <= old.items()):
                 raise RuntimeError(f'Existing output has local changes: {path}. New output is in {run / "publish"}')
-    current = {**previous, **{name: digest(run/'publish'/name) for name in published}}
+        new = digest(run/'publish'/name)
+        if filename:
+            current[group] = {**current.get(group, {}), filename: new}
+        else:
+            current[name] = new
+    if published == MATCH_OUTPUTS:
+        current['match_needs_checkpoint'] = checkpoint_pending
     if inputs is not None:
         current.update(conversion_inputs=inputs, conversion_needs_checkpoint=checkpoint_pending)
     backup = run/'previous'
@@ -224,7 +241,9 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
     try:
         for name in published:
             path = destinations[name]
+            path.parent.mkdir(exist_ok=True)
             if path.exists():
+                (backup/name).parent.mkdir(exist_ok=True)
                 path.rename(backup/name)
                 moved.append(name)
             (run/'publish'/name).rename(path)
@@ -260,6 +279,75 @@ def matched_analysis(board, converted, matches, *, with_coverage=False):
                 if {c['reference']: c['oomp'] for c in rows} == matches['references']:
                     return project
     raise ValueError('Saved match analysis missing. Run action_match_only.bat for this board first.')
+
+
+def match_is_current(board, files):
+    normalized = board/'oomp_normalized'
+    published = load_json(board/'data_not_in_git/published_sha256.json', {})
+    for name in MATCH_OUTPUTS:
+        group, filename = name.split('/')
+        digest = files.get(normalized/name)
+        if digest is None or digest != published.get(group, {}).get(filename, digest):
+            return False
+    converted = normalized/'original_converted'
+    matches = load_json(normalized/MATCH_OUTPUTS[0])
+    try:
+        analysis = matched_analysis(board, converted, matches)
+    except ValueError:
+        return False
+    work = analysis.parents[2]
+    cache = work.parent/'cache'
+    jobs = load_json(cache/work.name/'jobs.json', {})
+    stages = WorkbookStages(cache)
+    # Existing successful runs already saved the exact matcher, catalogue and
+    # workbook hashes. Check those before comparing today's sources to the workbook.
+    for stage in ('extract', 'match'):
+        if jobs.get(stage, {}).get('inputs') != stages.inputs(stage, work, files):
+            return False
+    if (work/'working.yaml').read_text(encoding='utf-8') != workbook_settings(board):
+        return False
+    data = work/'data'
+    for ext in ('kicad_pcb', 'kicad_pro', 'kicad_sch', 'kicad_dru'):
+        if files.get(converted/f'working.{ext}') != files.get(data/f'kicad_file.{ext}'):
+            return False
+    if (converted/'working.kicad_sch').is_file():
+        # A change to the set of references also changes the referring sheet.
+        sheets = data/'kicad_file_sheets'
+        for sheet in sheets.rglob('*.kicad_sch'):
+            if files.get(sheet) != files.get(converted/sheet.relative_to(sheets)):
+                return False
+    else:
+        # With no root schematic the extractor discovers sheets by filename.
+        def loose_sheets(directory):
+            return {p.relative_to(directory): files.get(p) for p in directory.rglob('*.kicad_sch')
+                    if not {'generated_data', 'production_auto_generate', 'oomp_design'}.intersection(
+                        p.relative_to(directory).parts)}
+        if loose_sheets(converted) != loose_sheets(data):
+            return False
+    return files.get(converted/'error.txt') == files.get(data/'error.txt')
+
+
+def clear_matches(board):
+    normalized = board/'oomp_normalized'
+    ledger = board/'data_not_in_git/published_sha256.json'
+    saved = load_json(ledger, {})
+    removed = 0
+    for name in MATCH_OUTPUTS:
+        path = normalized/name
+        if not path.parent.resolve().is_relative_to(board.resolve()):
+            raise ValueError(f'Match output outside board: {path}')
+        if path.is_file():
+            path.unlink()
+            progress(f'Cleared {name}', indent=8)
+            removed += 1
+        group, filename = name.split('/')
+        saved.get(group, {}).pop(filename, None)
+    saved.pop('match_needs_checkpoint', None)
+    if ledger.exists():
+        save_json(ledger, saved)
+    if not removed:
+        progress('No published matches to clear', indent=4)
+        return 'current'
 
 
 def render_board_faces(work):
@@ -314,11 +402,11 @@ def checkpoint_call(operation, *args, **kwargs):
         raise SystemExit(3) from error
 
 
-def record_conversion_checkpoint(board, checkpoints):
+def record_stage_checkpoint(board, checkpoints, pending_key='conversion_needs_checkpoint'):
     ledger = board/'data_not_in_git/published_sha256.json'
     def mark_recorded():
         saved = load_json(ledger)
-        saved['conversion_needs_checkpoint'] = False
+        saved[pending_key] = False
         save_json(ledger, saved)
     checkpoint_call(checkpoints.record, board, on_saved=mark_recorded)
 
@@ -339,7 +427,7 @@ def conversion_status(board, checkpoints=None):
                     if checkpoints is None:
                         return 'checkpoint pending'
                     progress(f'{board.name} | source unchanged; retrying Git checkpoint only')
-                    record_conversion_checkpoint(board, checkpoints)
+                    record_stage_checkpoint(board, checkpoints)
                 return 'current'
     return 'needs conversion'
 
@@ -365,7 +453,7 @@ class BoardLog:
         self.terminal.flush()
 
 
-def run_logged_conversion(board, checkpoints):
+def run_logged_action(board, mode, checkpoints, files=None):
     logs = board/'log'
     logs.mkdir(exist_ok=True)
     path = logs/f'run-{datetime.now():%Y%m%d-%H%M%S-%f}.log'
@@ -373,12 +461,13 @@ def run_logged_conversion(board, checkpoints):
         stream = BoardLog(sys.stdout, file)
         with redirect_stdout(stream), redirect_stderr(stream):
             progress(f'Board: {board.name}')
-            progress('Action: convert', indent=4)
+            progress(f'Action: {mode}', indent=4)
             progress(f'Log: {path}')
             start = time.monotonic()
             code = 1
+            status = None
             try:
-                run_action(board, 'convert', checkpoints)
+                status = run_action(board, mode, checkpoints, files)
                 code = 0
             except KeyboardInterrupt:
                 code = 130
@@ -390,7 +479,7 @@ def run_logged_conversion(board, checkpoints):
                 traceback.print_exc()
             finally:
                 progress(f'Finished in {time.monotonic() - start:.1f}s with exit code {code}')
-    return code
+    return code, status
 
 
 def conversion_queue():
@@ -422,7 +511,8 @@ def conversion_queue():
                 missing += 1
                 continue
             progress(f'{label} | conversion required')
-            if run_logged_conversion(board, checkpoints):
+            code, _ = run_logged_action(board, 'convert', checkpoints)
+            if code:
                 failed.append(board.name)
             else:
                 completed += 1
@@ -436,11 +526,48 @@ def conversion_queue():
     return 1 if failed or not (completed or current) else 0
 
 
-def run_action(board, mode, checkpoints=None):
+def match_queue(mode, checkpoints):
+    boards = sorted(board for board in (ROOT/'parts').glob('oomp_project_*') if board.is_dir())
+    files = FileHashes()
+    completed = skipped = 0
+    failed = []
+    if checkpoints:
+        checkpoint_call(checkpoints.resume)
+    for index, board in enumerate(boards, 1):
+        label = f'[{index}/{len(boards)}] {board.name}'
+        normalized = board/'oomp_normalized'
+        if mode == 'match' and not ((normalized/'original/source_manifest.yaml').is_file() and
+                                    (normalized/'original_converted/working.kicad_pcb').is_file()):
+            progress(f'{label} | skipped: needs converted sources')
+            skipped += 1
+            continue
+        progress(f'{label} | {mode}')
+        code, status = run_logged_action(board, mode, checkpoints, files)
+        if code:
+            failed.append(board.name)
+        elif status == 'current':
+            skipped += 1
+        else:
+            completed += 1
+    progress(f'Finished {mode} | {completed} completed, {skipped} skipped, {len(failed)} failed')
+    for name in failed:
+        progress(name, indent=4)
+    return 1 if failed else 0
+
+
+def run_action(board, mode, checkpoints=None, files=None):
     scratch = board/'data_not_in_git'
     with queue_lock(scratch):
+        if mode == 'clear-match':
+            return clear_matches(board)
         inputs = conversion_inputs(board) if mode in ('convert', 'full') else None
         ledger = scratch/'published_sha256.json'
+        if mode == 'match' and match_is_current(board, files or FileHashes()):
+            progress('Skipped matching | inputs unchanged and saved analysis available', indent=4)
+            if checkpoints and load_json(ledger, {}).get('match_needs_checkpoint'):
+                checkpoint_call(checkpoints.resume)
+                record_stage_checkpoint(board, checkpoints, 'match_needs_checkpoint')
+            return 'current'
         if mode == 'convert' and conversion_is_current(board, inputs):
             progress('Already converted | source hashes unchanged', indent=4)
             if not load_json(ledger).get('conversion_needs_checkpoint'):
@@ -449,10 +576,12 @@ def run_action(board, mode, checkpoints=None):
         else:
             if checkpoints:
                 checkpoint_call(checkpoints.resume)
-            build_action(board, mode, scratch, inputs, checkpoint_pending=bool(checkpoints) and mode == 'convert')
+            build_action(board, mode, scratch, inputs, checkpoint_pending=bool(checkpoints))
         if checkpoints:
-            if load_json(ledger).get('conversion_needs_checkpoint'):
-                record_conversion_checkpoint(board, checkpoints)
+            if mode == 'match':
+                record_stage_checkpoint(board, checkpoints, 'match_needs_checkpoint')
+            elif load_json(ledger).get('conversion_needs_checkpoint'):
+                record_stage_checkpoint(board, checkpoints)
             else:
                 checkpoint_call(checkpoints.record, board)
 
@@ -509,36 +638,44 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             collect_outputs(board, run, work)
             publish_outputs(board, run, inputs=inputs)
             return
-        names = ('oomp', 'presentation') if mode == 'match' else ('presentation',)
+        if mode == 'match':
+            collect_matches(publish, work)
+            publish_outputs(board, run, MATCH_OUTPUTS, checkpoint_pending=checkpoint_pending)
+            return
+        names = ('presentation',)
         for name in names:
             if (normalized/name).is_dir():
                 shutil.copytree(normalized/name, publish/name)
             else:
                 (publish/name).mkdir()
-        if mode == 'match':
-            collect_matches(publish, work)
-        else:
-            shutil.copytree(work/'images', publish/'presentation/images', dirs_exist_ok=True)
-            shutil.copy2(work/'data/blender/coverage.json', publish/'presentation/coverage.json')
+        shutil.copytree(work/'images', publish/'presentation/images', dirs_exist_ok=True)
+        shutil.copy2(work/'data/blender/coverage.json', publish/'presentation/coverage.json')
         publish_outputs(board, run, names)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('board', help='Board folder name under parts')
-    parser.add_argument('--action', choices=('full', 'convert', 'match', 'render', 'readme'), default='full')
+    parser.add_argument('--action', choices=('full', 'convert', 'match', 'clear-match', 'render', 'readme'), default='full')
     parser.add_argument('--github-checkpoints', action='store_true',
                         help='Commit and push to origin/main after each 100 distinct completed boards')
     args = parser.parse_args()
     if args.board == 'all' and args.action == 'convert' and args.github_checkpoints:
         raise SystemExit(conversion_queue())
-    if not args.board.startswith('oomp_project_') or Path(args.board).name != args.board:
+    all_matches = args.board == 'all' and args.action in ('match', 'clear-match')
+    if not all_matches and (not args.board.startswith('oomp_project_') or Path(args.board).name != args.board):
         parser.error('Expected a single project folder name')
     board = ROOT/'parts'/args.board
-    if not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
+    if not all_matches and not board.is_dir():
+        parser.error(f'Missing board folder for {args.board}')
+    if not all_matches and args.action != 'clear-match' and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
     from kicad_agents.board_checkpoints import BoardCheckpoints
-    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints else None
+    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints and args.action != 'clear-match' else None
+    if all_matches:
+        raise SystemExit(match_queue(args.action, checkpoints))
+    if args.action == 'match' and checkpoints:
+        checkpoint_call(checkpoints.resume)
     run_action(board, args.action, checkpoints)
 
 

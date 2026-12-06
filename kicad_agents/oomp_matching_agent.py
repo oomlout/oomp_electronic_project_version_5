@@ -1033,7 +1033,47 @@ def _is_imported_drill_feature(pcb):
             and bool(pads) and all(pad.get("type") == "np_thru_hole" and not pad.get("net") for pad in pads))
 
 
-def is_board_feature(fields, pcb):
+def _pcb_feature_reason(fields, pcb):
+    """Recognize fabricated features by their placed footprint and pad geometry."""
+    name = normalize_text(pcb.get("library_id", "").rsplit(":", 1)[-1])
+    pads = pcb.get("pads")
+    if not name or not isinstance(pads, list):
+        return None
+    types = sorted(pad.get("type") or "" for pad in pads)
+    numbers = {pad.get("number") for pad in pads}
+    if name == "tp_15th" and types == ["thru_hole"]:
+        return "Bare plated test point."
+    if name == "1x01_no_silk" and types == ["thru_hole"] and normalize_text(fields["value"]) == "test_pointpogo_pth":
+        return "Bare plated test point."
+    if types == ["smd"] and (re.fullmatch(r"testpoint_round_\d+(?:_\d+)?mm(?:_no)?", name)
+            or (re.fullmatch(r"pad_\d+x_\d+", name) and normalize_text(fields["value"]).startswith("test_point"))):
+        return "Exposed test pad."
+    if name == "perfhole" and types == ["thru_hole"]:
+        return "Plated perfboard prototyping hole."
+    if name in {"sj", "sj_2s_no", "sj_2s_no_silk", "sj_2s_trace"} and types == ["smd", "smd"] and numbers == {"1", "2"}:
+        return "Two exposed solder-jumper lands."
+    if name == "elast_pad_square_10mm_4x4wide" and types == ["smd", "smd"]:
+        return "Copper electrodes for an elastomer keypad."
+    if name == "petal_nohole_2side" and not pads and normalize_text(fields["value"]) == "sewtap_nohole2":
+        return "Printed LilyPad sew contact."
+    if name == "moust_bite_1_2_holes" and types == ["np_thru_hole", "np_thru_hole", "smd"]:
+        return "Panel breakaway with two non-plated drills."
+    if name in {"product_ident_paste_silk", "product_ident_paste_no_silk", "product_ident_no_no_silk"}:
+        if types == ["smd"] and not pads[0].get("net"):
+            return "Unconnected product identification mark."
+    if re.fullmatch(r"trace_antenna_2_4ghz_(?:15_2|25_7)mm(?:_tuned|_mirror)?", name):
+        if types in (["smd", "smd"], ["smd"] * 3) and numbers in ({"ANT", "GND"}, {"ANT", "GND", "GND2"}):
+            return "Printed RF antenna and feed."
+    if name in {"1x01_pogopin_pad_nosilk_1side_round", "1x01_pogopin_pad_nosilk_1side_square"} and types == ["thru_hole"]:
+        return "Board contact for an external pogo fixture."
+    if name == "usb_solder_pads" and types == ["smd"] * 4 and numbers == {"D+", "D-", "GND", "VBUS"}:
+        return "Exposed USB wire solder lands."
+    if name == "captouch_simple_12_5mm" and types == ["smd", "smd"] and numbers == {"E", "G"}:
+        return "Capacitive touch sense and guard electrodes."
+    return None
+
+
+def _other_board_feature(fields, pcb):
     """Silkscreen art, fiducials, test points, standoffs and solder-jumper
     traces live on the board but are never purchased, like DNF parts."""
     footprint = normalize_text(fields["footprint"])
@@ -1066,29 +1106,29 @@ def is_board_feature(fields, pcb):
         return True
     if "standoff" in board_feature_evidence:
         return True
-    if "testpoint" in board_feature_evidence or "test_point" in board_feature_evidence or (
-        reference_upper.startswith("TP") and "test" in board_feature_evidence
-    ):
+    if (re.match(r"(?:testpoint|test_point)_(?:pad|thtpad|via)(?:_|$)", pcb_footprint)
+            and pads and len(pads) == 1):
         return True
     if "logo" in board_feature_evidence or "oshw" in board_feature_evidence:
         return True
     if "soldered_graphics" in board_feature_evidence or "sparkfun_aesthetic" in board_feature_evidence:
         return True
-    if "smd_jumper" in board_feature_evidence or "jumper_2_nc" in board_feature_evidence or (
-        value.startswith("smd_jumper")
-    ):
+    jumper_evidence = pcb_footprint or footprint or value
+    if re.fullmatch(r"smt_jumper_([23])_no_silk", jumper_evidence) and pads:
+        return len(pads) == int(jumper_evidence.split("_")[2]) and all(p.get("type") == "smd" for p in pads)
+    if "smd_jumper" in jumper_evidence:
         return True
     # KiCad's standard SolderJumper-* footprints are exposed copper option
     # pads, not purchased components.  Treat them as board features even when
     # the schematic reference is not prefixed SJ (common in imported boards).
-    if "solderjumper" in footprint or "solder_jumper" in footprint:
+    if "solderjumper" in jumper_evidence or "solder_jumper" in jumper_evidence:
         return True
     # Jumper_2_NC_Trace / Jumper_3_NC-2_Trace and friends: NC solder-blob
     # traces, not purchased parts.
-    if "jumper" in board_feature_evidence and ("_trace" in board_feature_evidence or "_nc" in board_feature_evidence or "nc_" in board_feature_evidence):
+    if "jumper" in jumper_evidence and "_trace" in jumper_evidence:
         return True
     # Jumper_2_NO / Jumper_3_NO: unpopulated solder-blob option pads.
-    if re.search(r"jumper_\d+_no", board_feature_evidence):
+    if re.fullmatch(r"jumper_\d+_(?:no|nc)", jumper_evidence) and pads and all(p.get("type") == "smd" for p in pads):
         return True
     # Soldered "PAD_2x1.5": exposed probe/sensing pads etched in the board copper.
     if value.startswith("pad_") and reference_upper.startswith("PAD"):
@@ -1096,7 +1136,7 @@ def is_board_feature(fields, pcb):
     # Footprint-only outline graphics (SparkFun "BMV080_Outline" on REF**).
     # "NOOUTLINE" is an Eagle-import pad naming artifact (0805-NO /
     # CHIPLED_0603_NOOUTLINE are ordinary two-pad parts), so it must not count.
-    if re.search(r"(?<!no)outline", board_feature_evidence):
+    if pads == [] and re.search(r"(?<!no)outline", board_feature_evidence):
         return True
     # Eagle uses U$ for both imported artwork and working electronic parts.
     # Only a saved empty pad list establishes that the footprint has no pads.
@@ -1108,18 +1148,31 @@ def is_board_feature(fields, pcb):
     return False
 
 
-def _is_physical_component(component):
+def board_feature_reason(fields, pcb):
+    reason = _pcb_feature_reason(fields, pcb)
+    if reason:
+        return reason
+    if pcb.get("is_mounting_hole") and not _is_imported_drill_feature(pcb):
+        return None
+    if _other_board_feature(fields, pcb):
+        return "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+    return None
+
+
+def is_board_feature(fields, pcb):
+    return bool(board_feature_reason(fields, pcb))
+
+
+def _is_physical_component(component, fields, feature_reason):
     reference = component.get("reference", "")
     reference_upper = reference.upper()
-    fields = component_fields(component)
     footprint = normalize_text(fields["footprint"])
 
     pcb = component.get("pcb") or {}
-    if pcb.get("is_mounting_hole", False):
-        return not _is_imported_drill_feature(pcb)
-
-    if reference_upper.startswith("SJ"):
+    if feature_reason:
         return False
+    if pcb.get("is_mounting_hole", False):
+        return True
     if reference_upper.startswith("UNK_HOLE"):
         return False
     if footprint.startswith("dummyfp"):
@@ -1128,8 +1181,6 @@ def _is_physical_component(component):
         return False
     value_upper = str(fields.get("value", "")).strip().upper()
     if value_upper in ("DNF", "DNP") or "dnp" in pcb.get("attributes", []):
-        return False
-    if is_board_feature(fields, pcb):
         return False
     if component.get("pcb"):
         return True
@@ -1228,17 +1279,16 @@ def match_component(index, component, overrides=None, blocked=None):
         "candidates": [],
     }
 
-    if not _is_physical_component(component):
+    feature_reason = board_feature_reason(fields, pcb)
+    if not _is_physical_component(component, fields, feature_reason):
         result["status"] = "not_applicable"
         reference_upper = reference.upper()
         footprint = normalize_text(fields["footprint"])
         value_upper = str(fields.get("value", "")).strip().upper()
         if value_upper in ("DNF", "DNP") or "dnp" in pcb.get("attributes", []):
             result["reasons"].append("Component is marked do-not-fit / do-not-populate and has no purchased OOMP part requirement.")
-        elif is_board_feature(fields, pcb):
-            result["reasons"].append("PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.")
-        elif reference_upper.startswith("SJ"):
-            result["reasons"].append("PCB solder jumpers are board features, not purchased OOMP parts.")
+        elif feature_reason:
+            result["reasons"].append(feature_reason)
         elif reference_upper.startswith("UNK_HOLE") or footprint.startswith("dummyfp"):
             result["reasons"].append("Mechanical or dummy mounting holes do not require OOMP parts.")
         else:
