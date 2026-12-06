@@ -1,0 +1,203 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "JST-3-PTH-VERT"
+		(layer "F.Cu")
+		(descr "This 3-pin connector mates with the JST cable sold on SparkFun.")
+		(property "Reference" "REF**"
+			(at -3 -3 0)
+			(layer "F.SilkS")
+			(uuid "95e65aed-3c08-4c6a-b725-fab9b8e94903")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "JST-3-PTH-VERT"
+			(at 1 -3 0)
+			(layer "F.Fab")
+			(uuid "5b037117-b2ec-4599-bceb-ede5c457ad99")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b7be761-8089-413e-852c-2bdbf64a3bcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "007a9276-82d7-4e18-8abf-8546848548a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.95 -2.25)
+			(end 3.95 -2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "db81037c-3974-4760-b583-91cbce21490b")
+		)
+		(fp_line
+			(start -3.95 2.25)
+			(end -3.95 -2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "75392957-21ac-404c-aaa9-25c834436182")
+		)
+		(fp_line
+			(start -1 1.75)
+			(end -1 2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15ad742d-10a2-4513-b312-afdeb7d33189")
+		)
+		(fp_line
+			(start -1 1.75)
+			(end 1 1.75)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cc592119-2a0c-4b5c-93e0-a7e98f5038ec")
+		)
+		(fp_line
+			(start -1 2.25)
+			(end -3.95 2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4e01bf21-1ef3-478c-ace5-79db94bf2150")
+		)
+		(fp_line
+			(start 1 1.75)
+			(end 1 2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4bbff4cd-fa04-4540-8c5e-4b38649b1b84")
+		)
+		(fp_line
+			(start 3.95 -2.25)
+			(end 3.95 2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "db01c395-e7ca-461e-9c12-14a9bd582510")
+		)
+		(fp_line
+			(start 3.95 2.25)
+			(end 1 2.25)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "be44d52c-0c5a-415e-a658-6b39bf75bcd6")
+		)
+		(fp_text user "+"
+			(at -2.4 -0.75 0)
+			(layer "F.Fab")
+			(uuid "741ad081-618a-4fbc-8731-57f449471ce4")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "-"
+			(at -0.4 -0.75 0)
+			(layer "F.Fab")
+			(uuid "aba83a2f-c9f1-498e-b3cf-a3cbd8550f75")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "S"
+			(at 1.7 -0.95 0)
+			(layer "F.Fab")
+			(uuid "ea84726f-1bf5-4f82-aa13-69ab1df44b26")
+			(effects
+				(font
+					(size 0.736 0.736)
+					(thickness 0.064)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at -2 0.55)
+			(size 1.6 1.6)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "ade15d09-0162-435a-adf3-0ece8f8c5d31")
+		)
+		(pad "2" thru_hole circle
+			(at 0 0.55)
+			(size 1.6 1.6)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "62f532fd-6ab6-4f52-955a-bdcf43d0cdc1")
+		)
+		(pad "3" thru_hole circle
+			(at 2 0.55)
+			(size 1.6 1.6)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "98382f6e-e150-4455-bf58-15540b0d93a8")
+		)
+		(embedded_fonts no)
+	)
+)

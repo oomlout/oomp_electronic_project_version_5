@@ -1,0 +1,117 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "AXIAL-0.4"
+		(layer "F.Cu")
+		(descr "1/4W Resistor, 0.4\" wide\n\nYageo CFR series http://www.yageo.com/pdf/yageo/Leaded-R_CFR_2008.pdf http://www.yageo.com/pdf/yageo/Leaded-R_CFR_2008.pdf")
+		(property "Reference" "REF**"
+			(at -3.175 -1.905 0)
+			(layer "F.SilkS")
+			(uuid "3a111ef7-ec2f-4a40-bf73-3fa97ec6eccf")
+			(effects
+				(font
+					(size 0.69088 0.69088)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "AXIAL-0.4"
+			(at -2.286 0.381 0)
+			(layer "F.SilkS")
+			(uuid "a23046c9-ea68-41a8-a0e4-e223e438246b")
+			(effects
+				(font
+					(size 0.69088 0.69088)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b09255b-5234-4071-a90d-c5818d9f9f57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e0fd76b-7446-48fe-8423-c52c8335571b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.15 -1.2)
+			(end 3.15 -1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e5ff25b3-c843-42d7-ab36-086467e0615c")
+		)
+		(fp_line
+			(start -3.15 1.2)
+			(end -3.15 -1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "80ac0df0-c6aa-4c0d-8179-50f2cad4c1d0")
+		)
+		(fp_line
+			(start 3.15 -1.2)
+			(end 3.15 1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1f17912d-18cb-4339-8b30-2e64828b0c0f")
+		)
+		(fp_line
+			(start 3.15 1.2)
+			(end -3.15 1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5a36dc84-2477-4360-8823-9afd5a0c21b6")
+		)
+		(pad "P$1" thru_hole circle
+			(at -5.08 0)
+			(size 1.8796 1.8796)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "34010634-48fd-4dbd-8701-2b2ed0be0415")
+		)
+		(pad "P$2" thru_hole circle
+			(at 5.08 0)
+			(size 1.8796 1.8796)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "cba2c5f1-a185-48d5-83cd-e8331b1da081")
+		)
+		(embedded_fonts no)
+	)
+)

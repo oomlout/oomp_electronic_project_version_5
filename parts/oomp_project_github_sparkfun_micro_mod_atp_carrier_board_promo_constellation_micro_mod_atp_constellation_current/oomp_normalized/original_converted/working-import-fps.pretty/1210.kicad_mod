@@ -1,0 +1,155 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "1210"
+		(layer "F.Cu")
+		(descr "Generic 3225 (1210) package\n\n0.2mm courtyard excess rounded to nearest 0.05mm.\n\nFootprint dimensions are combination from http://www.vishay.com/docs/45017/vjw1bcsoldfootdesign.pdf Vishay and https://belfuse.com/resources/CircuitProtection/datasheets/0ZCH%20Nov2016.pdf Bel")
+		(property "Reference" "REF**"
+			(at 0 -1.397 0)
+			(layer "F.SilkS")
+			(uuid "8b37b63a-1c7f-4115-836e-5d5600b745b1")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "1210"
+			(at 0 1.397 0)
+			(layer "F.Fab")
+			(uuid "35e3c0fd-e2a0-41de-b776-a5b5fb5563ac")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0aadda7d-01f3-418f-9c1d-49bab3dcdfbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf706038-9ac2-4ce4-b356-08602f2dd633")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.215 -1.575)
+			(end 2.215 -1.575)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "effd15fc-d236-49ec-8fd2-34dc0f456c3a")
+		)
+		(fp_line
+			(start -2.215 1.575)
+			(end -2.215 -1.575)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "27e4ddf8-dbf9-45cf-967e-ad03d8646419")
+		)
+		(fp_line
+			(start 2.215 -1.575)
+			(end 2.215 1.575)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "49a91b48-a9e7-44f2-b812-02eb3a2766e9")
+		)
+		(fp_line
+			(start 2.215 1.575)
+			(end -2.215 1.575)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "53f7a6a0-a677-402d-9dd9-37b0e155ef7b")
+		)
+		(fp_line
+			(start -1.625 -1.25)
+			(end 1.625 -1.25)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "28dcf42a-6a4d-4912-97e7-d4675fa08494")
+		)
+		(fp_line
+			(start -1.625 1.25)
+			(end -1.625 -1.25)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "11cc229a-cf37-40bc-b123-0e11cad1d1d8")
+		)
+		(fp_line
+			(start 1.6245 1.25)
+			(end -1.625 1.25)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bf340a9e-9a48-468e-b637-144e64a9dff3")
+		)
+		(fp_line
+			(start 1.625 -1.25)
+			(end 1.6245 1.25)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7601407e-b37e-44e1-85b0-41d07321695b")
+		)
+		(pad "1" smd rect
+			(at -1.5 0)
+			(size 1 2.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "99073548-5a73-4b57-b141-ecf046ab80a0")
+		)
+		(pad "2" smd rect
+			(at 1.5 0)
+			(size 1 2.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e725a344-4128-4142-87b3-8a9fb6b7629b")
+		)
+		(embedded_fonts no)
+	)
+)

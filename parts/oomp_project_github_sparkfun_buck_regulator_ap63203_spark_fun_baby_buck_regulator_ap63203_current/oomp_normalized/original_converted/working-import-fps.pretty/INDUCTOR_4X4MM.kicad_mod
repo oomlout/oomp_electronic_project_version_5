@@ -1,0 +1,177 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "INDUCTOR_4X4MM"
+		(layer "F.Cu")
+		(descr "4x4mm Inductor\n\nThis footprint may be acceptable for many 4x4mm inductors.  It was produced from the datasheet http://www.vishay.com/docs/34295/sc15ah01.pdf here, for the Vishay Dale IFSC1515AHER2R2M01.")
+		(property "Reference" "REF**"
+			(at 0 -2.442 0)
+			(layer "F.SilkS")
+			(uuid "69b8b929-95af-4ccb-93e9-1c17c4bf8df3")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "INDUCTOR_4X4MM"
+			(at 0 2.413 0)
+			(layer "F.Fab")
+			(uuid "7baad67f-bdb0-4782-8b83-931e37e2ced1")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b864661-7a92-47aa-93c8-1bf6169023ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ea6bf68-0779-4122-8c26-4f3ac0bf4e81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.024062 -0.674687)
+			(end -2.024062 0.674687)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6010de12-6937-446c-b343-7ff418c11a0f")
+		)
+		(fp_line
+			(start 2.024062 -0.674687)
+			(end 2.024062 0.674687)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5e1ad676-9c01-4a90-ad62-a6e7589ddf4d")
+		)
+		(fp_line
+			(start -2.2479 -2.2479)
+			(end 2.2479 -2.2479)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5fc13624-549c-459f-ab54-c846db04c09f")
+		)
+		(fp_line
+			(start -2.2479 2.2479)
+			(end -2.2479 -2.2479)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "52f6bc66-e30c-4d62-bafd-4ba293413795")
+		)
+		(fp_line
+			(start 2.2479 -2.2479)
+			(end 2.2479 2.2479)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6c9ba90d-48e3-468b-83b8-aa8485574a99")
+		)
+		(fp_line
+			(start 2.2479 2.2479)
+			(end -2.2479 2.2479)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6caafa18-8245-4793-b1a4-20c64ba622ae")
+		)
+		(fp_line
+			(start -1.9939 -1.9939)
+			(end -1.9939 1.9939)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4f509cc5-426f-481d-b0dd-abdad712bf8f")
+		)
+		(fp_line
+			(start -1.9939 1.9939)
+			(end 1.9939 1.9939)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "de67eed4-8213-4afa-9e71-bb72e8812c62")
+		)
+		(fp_line
+			(start 1.9939 -1.9939)
+			(end -1.9939 -1.9939)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "80c71d51-5251-4643-8a2f-829ea118ebbe")
+		)
+		(fp_line
+			(start 1.9939 1.9939)
+			(end 1.9939 -1.9939)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3a13edc5-7ebf-4233-9b9d-ca8f5a4c5bf3")
+		)
+		(pad "P$1" smd roundrect
+			(at 0 -1.4732)
+			(size 4.0894 1.143)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04444444444)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "5c6517d8-9911-4751-ade9-c8f9ff4c8944")
+		)
+		(pad "P$2" smd roundrect
+			(at 0 1.4732)
+			(size 4.0894 1.143)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04444444444)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6ee581d7-64ce-47d5-9878-aaeee4169de0")
+		)
+		(embedded_fonts no)
+	)
+)

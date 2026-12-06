@@ -1,0 +1,117 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "AXIAL-0.1"
+		(layer "F.Cu")
+		(descr "AXIAL-0.1\n\nCommonly used for 1/4W through-hole resistors. 0.1\" pitch between holes.")
+		(property "Reference" "REF**"
+			(at 0 -1.143 0)
+			(layer "F.SilkS")
+			(uuid "0db7b73f-7fb0-4b0c-bbb3-c3e1f6ae1820")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "AXIAL-0.1"
+			(at 0 1.143 0)
+			(layer "F.Fab")
+			(uuid "b40d8e37-5fd1-40ee-b78a-a250f1b0f853")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66389fb3-7a39-4307-91d6-3355602b2063")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4eeade20-3ea7-438d-a3b5-e575fab4274d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0 0)
+			(end -0.254 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb495eb0-60c0-4e21-b469-fc80af22601b")
+		)
+		(fp_line
+			(start 0 0)
+			(end 0 -0.762)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d47cb1ae-69b5-45a3-b138-c190b44a58cf")
+		)
+		(fp_line
+			(start 0 0.762)
+			(end 0 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b9167705-09cc-4fae-910f-637de1b95648")
+		)
+		(fp_line
+			(start 0.254 0)
+			(end 0 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "663f17d3-39f8-48f2-8298-a3164edffee3")
+		)
+		(pad "P$1" thru_hole circle
+			(at -1.27 0)
+			(size 1.8796 1.8796)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "8ada9cda-780f-42de-9696-56bcb6271d62")
+		)
+		(pad "P$2" thru_hole circle
+			(at 1.27 0)
+			(size 1.8796 1.8796)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "ecba9ad0-1b5c-450b-ad92-96946c9b7de9")
+		)
+		(embedded_fonts no)
+	)
+)
