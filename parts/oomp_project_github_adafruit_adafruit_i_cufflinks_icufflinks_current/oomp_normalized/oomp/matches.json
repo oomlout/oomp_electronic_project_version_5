@@ -1,0 +1,339 @@
+{
+  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
+  "analysis_sha256": "fe6a6fce0d4e0a7cd71eaa4048bf18d7deabf679d09224d5518ab86d3a0c62bb",
+  "pcb_sha256": "faccc19f2545e1e3fbd2b218d16bfe62d33cbc464201c11387c6a31edfc94e78",
+  "references": {
+    "#GND1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#P+1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "VCC",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#P+2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "VCC",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "GND0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "IC1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "ATTINY10-MAHR",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "LED1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "LEDSMLK34",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0402",
+          "score": 0.1812,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0603",
+          "score": 0.1812,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3_mm",
+          "score": 0.1722,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_5_mm",
+          "score": 0.1722,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3_mm_blue",
+          "score": 0.1711,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "PB2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0805",
+        "value": "R-US_R0805",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_0805_0_ohm",
+          "score": 0.2232,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_1_ohm",
+          "score": 0.2232,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_10_ohm",
+          "score": 0.2206,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_12_ohm",
+          "score": 0.2206,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_15_ohm",
+          "score": 0.2206,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "RST0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "TPICLK0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "TPIDATA0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U$1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U$2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "FIDUCIAL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U$3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "FIDUCIAL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "VCC0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TPTP10R",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    }
+  }
+}

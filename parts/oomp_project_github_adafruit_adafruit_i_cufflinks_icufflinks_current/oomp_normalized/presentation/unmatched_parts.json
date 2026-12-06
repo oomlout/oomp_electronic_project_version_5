@@ -1,0 +1,169 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "IC1",
+      "fields": {
+        "reference": "IC1",
+        "value": "ATTINY10-MAHR",
+        "footprint": "UDFN-8",
+        "library_id": "working-eagle-import:ATTINY10-MAHR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ATTINY10-MAHR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/IC1"
+    },
+    {
+      "reference": "LED1",
+      "fields": {
+        "reference": "LED1",
+        "value": "LEDSMLK34",
+        "footprint": "SMLK34",
+        "library_id": "working-eagle-import:LEDSMLK34",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "LEDSMLK34",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_0402",
+            "score": 0.1812,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0603",
+            "score": 0.1812,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_3_mm",
+            "score": 0.1722,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_5_mm",
+            "score": 0.1722,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_3_mm_blue",
+            "score": 0.1711,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/LED1"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "R-US_R0805",
+        "footprint": "R0805",
+        "library_id": "working-eagle-import:R-US_R0805",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "R-US_R0805",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0805_0_ohm",
+            "score": 0.2232,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_1_ohm",
+            "score": 0.2232,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_10_ohm",
+            "score": 0.2206,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_12_ohm",
+            "score": 0.2206,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_15_ohm",
+            "score": 0.2206,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R1"
+    }
+  ]
+}
