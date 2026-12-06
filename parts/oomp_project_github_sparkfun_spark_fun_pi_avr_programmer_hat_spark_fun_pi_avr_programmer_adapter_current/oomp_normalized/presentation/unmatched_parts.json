@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "AVR 3X2 TARGET",
+        "footprint": "2X3_SMT_POSTS",
+        "library_id": "working-eagle-import:CONN_03X2SMT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "AVR 3X2 TARGET",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1263,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1223,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1208,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
+            "score": 0.1208,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_2_pin",
+            "score": 0.1161,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/J1"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "CABLE",
+        "footprint": "1X06-SMD_RA_MALE",
+        "library_id": "working-eagle-import:6_PIN_SERIAL_TARGETSMD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "CABLE",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/J2"
+    }
+  ]
+}

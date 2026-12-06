@@ -1,0 +1,128 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "BT1",
+      "fields": {
+        "reference": "BT1",
+        "value": "6.8MM_COIN_CELL",
+        "footprint": "MS421R_IV03E",
+        "library_id": "working-eagle-import:RELOWABLE_BATTERY_MS421R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "6.8MM_COIN_CELL",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/BT1"
+    },
+    {
+      "reference": "D2",
+      "fields": {
+        "reference": "D2",
+        "value": "0.5A/40V/420mV",
+        "footprint": "SOD-323",
+        "library_id": "working-eagle-import:DIODE-SCHOTTKY-PMEG4005EJ",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "0.5A/40V/420mV",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+            "score": 0.5022,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
+            "score": 0.455,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
+            "score": 0.455,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.4455,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+            "score": 0.4368,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/D2"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "U-BLOX_SAM_M10Q-00B_100_PASTE",
+        "footprint": "SAM-M10Q_100PASTE",
+        "library_id": "working-eagle-import:U-BLOX_SAM_M10Q-00B_100_PASTE",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "U-BLOX_SAM_M10Q-00B_100_PASTE",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}

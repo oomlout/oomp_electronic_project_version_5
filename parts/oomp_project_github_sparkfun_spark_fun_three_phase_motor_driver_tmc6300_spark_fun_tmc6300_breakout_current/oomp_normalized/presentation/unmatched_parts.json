@@ -1,0 +1,105 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "R15",
+      "fields": {
+        "reference": "R15",
+        "value": "0.12",
+        "footprint": "1206",
+        "library_id": "working-eagle-import:0.12OHM-1206-1/2W-1%",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_1206_0_12_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "1206",
+          "value": "0.12",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_1206_0_1_ohm",
+            "score": 0.9438,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1210_0_1_ohm",
+            "score": 0.6923,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_2512_0_2_ohm",
+            "score": 0.5909,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
+            "score": 0.427,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
+            "score": 0.363,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R15"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "TMC6300",
+        "footprint": "QFN-20",
+        "library_id": "working-eagle-import:TMC6300",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TMC6300",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}
