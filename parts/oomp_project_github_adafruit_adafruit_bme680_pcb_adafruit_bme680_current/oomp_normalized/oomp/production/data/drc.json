@@ -1,0 +1,2523 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T14:10:06",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad C [GND] of D1 on F.Cu",
+                    "pos": {
+                        "x": 200.1005,
+                        "y": 144.8181
+                    },
+                    "uuid": "b3f37aa5-c284-4145-a75e-61cea03b738b"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.2155,
+                        "y": 146.0881
+                    },
+                    "uuid": "bb6cf6a5-9ba8-4c91-a0b5-09b5b6286cdf"
+                }
+            ],
+            "pos": {
+                "x": 200.1005,
+                "y": 144.8181
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.2155,
+                        "y": 146.0881
+                    },
+                    "uuid": "bb6cf6a5-9ba8-4c91-a0b5-09b5b6286cdf"
+                },
+                {
+                    "description": "Pad 1 [GND] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 147.0011
+                    },
+                    "uuid": "e9bb6347-83d0-4beb-88e3-6dcaf2f0992f"
+                }
+            ],
+            "pos": {
+                "x": 200.2155,
+                "y": 146.0881
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 147.0011
+                    },
+                    "uuid": "e9bb6347-83d0-4beb-88e3-6dcaf2f0992f"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.1789 mm",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 149.8012
+                    },
+                    "uuid": "2949ef22-608e-4061-9b22-5fbf67a98fc9"
+                }
+            ],
+            "pos": {
+                "x": 202.3485,
+                "y": 147.0011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9843 mm",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 150.9801
+                    },
+                    "uuid": "149f17da-02dd-4fd7-a20a-0ca3b78f8c63"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 150.6601
+                    },
+                    "uuid": "985b77d9-7b03-4543-b6c9-9fda62e53a0a"
+                }
+            ],
+            "pos": {
+                "x": 205.7375,
+                "y": 151.6761
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.3115,
+                        "y": 143.6751
+                    },
+                    "uuid": "681a6775-9d51-4485-8461-76a4d5354323"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 206.3725,
+                        "y": 145.1991
+                    },
+                    "uuid": "317fb356-b768-4d3b-862f-bf56c6369170"
+                }
+            ],
+            "pos": {
+                "x": 206.3115,
+                "y": 143.6751
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 149.3257
+                    },
+                    "uuid": "5bdf8213-a2cb-4571-a05f-394381a54db2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 150.6601
+                    },
+                    "uuid": "985b77d9-7b03-4543-b6c9-9fda62e53a0a"
+                }
+            ],
+            "pos": {
+                "x": 207.3275,
+                "y": 149.3257
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 150.6601
+                    },
+                    "uuid": "985b77d9-7b03-4543-b6c9-9fda62e53a0a"
+                },
+                {
+                    "description": "Pad 2 [GND] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 152.1841
+                    },
+                    "uuid": "4e9528a7-9fb5-4b38-8b1e-d20f5f3c65ed"
+                }
+            ],
+            "pos": {
+                "x": 207.4545,
+                "y": 150.6601
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of JP1",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 154.8511
+                    },
+                    "uuid": "831963f2-03a1-49ae-8a13-9a3924fb368f"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9843 mm",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 150.9801
+                    },
+                    "uuid": "149f17da-02dd-4fd7-a20a-0ca3b78f8c63"
+                }
+            ],
+            "pos": {
+                "x": 207.4545,
+                "y": 154.8511
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.7945,
+                        "y": 148.1011
+                    },
+                    "uuid": "459f6259-bf29-4cb2-8187-4467f1a92406"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 149.3257
+                    },
+                    "uuid": "5bdf8213-a2cb-4571-a05f-394381a54db2"
+                }
+            ],
+            "pos": {
+                "x": 208.7945,
+                "y": 148.1011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.7945,
+                        "y": 148.1011
+                    },
+                    "uuid": "459f6259-bf29-4cb2-8187-4467f1a92406"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 206.3725,
+                        "y": 145.1991
+                    },
+                    "uuid": "317fb356-b768-4d3b-862f-bf56c6369170"
+                }
+            ],
+            "pos": {
+                "x": 208.7945,
+                "y": 148.1011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.1945,
+                        "y": 147.3011
+                    },
+                    "uuid": "9fdaba29-cde3-493d-818f-264a8d314925"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 211.3915,
+                        "y": 146.2151
+                    },
+                    "uuid": "36305e41-70c4-46e0-811c-93df6734b652"
+                }
+            ],
+            "pos": {
+                "x": 211.1945,
+                "y": 147.3011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.1945,
+                        "y": 147.3011
+                    },
+                    "uuid": "9fdaba29-cde3-493d-818f-264a8d314925"
+                },
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.7945,
+                        "y": 148.1011
+                    },
+                    "uuid": "459f6259-bf29-4cb2-8187-4467f1a92406"
+                }
+            ],
+            "pos": {
+                "x": 211.1945,
+                "y": 147.3011
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.1065,
+                        "y": 151.2951
+                    },
+                    "uuid": "6b2f7031-842f-47fd-9bf3-82ae1705fd08"
+                },
+                {
+                    "description": "Pad 1 [GND] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 217.6405,
+                        "y": 150.0011
+                    },
+                    "uuid": "2c831cb9-f844-4129-8b4f-21a4d822a7ce"
+                }
+            ],
+            "pos": {
+                "x": 217.1065,
+                "y": 151.2951
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.1065,
+                        "y": 151.2951
+                    },
+                    "uuid": "6b2f7031-842f-47fd-9bf3-82ae1705fd08"
+                },
+                {
+                    "description": "Pad 2 [GND] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 152.1841
+                    },
+                    "uuid": "4e9528a7-9fb5-4b38-8b1e-d20f5f3c65ed"
+                }
+            ],
+            "pos": {
+                "x": 217.1065,
+                "y": 151.2951
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$1)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$1",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 142.1511
+                    },
+                    "uuid": "24b100e4-cf08-492a-8761-b504857203f3"
+                }
+            ],
+            "pos": {
+                "x": 199.823186,
+                "y": 142.139786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$17)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$17",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 142.1511
+                    },
+                    "uuid": "ab8fd84d-1c2b-4c82-9546-3d08d75252dc"
+                }
+            ],
+            "pos": {
+                "x": 220.143186,
+                "y": 142.139786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [SDO/ADR] on B.Cu, length 1.4859 mm",
+                    "pos": {
+                        "x": 209.2325,
+                        "y": 152.1841
+                    },
+                    "uuid": "509ebce0-211b-4555-8d7e-f1002bf4b21c"
+                },
+                {
+                    "description": "Polygon [<no net>] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 208.9555,
+                        "y": 152.8707
+                    },
+                    "uuid": "b77e0eb7-933b-415d-b14a-54015167f866"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 209.2325,
+                "y": 152.1841
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [SDO/ADR] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 209.2325,
+                        "y": 152.1841
+                    },
+                    "uuid": "006f4a0c-33f9-44a3-aad0-9e077ae0a259"
+                },
+                {
+                    "description": "Polygon [<no net>] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 208.9555,
+                        "y": 152.8707
+                    },
+                    "uuid": "b77e0eb7-933b-415d-b14a-54015167f866"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 209.2325,
+                "y": 152.1841
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 152.1841
+                    },
+                    "uuid": "4e9528a7-9fb5-4b38-8b1e-d20f5f3c65ed"
+                },
+                {
+                    "description": "Polygon [<no net>] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 210.1715,
+                        "y": 152.8707
+                    },
+                    "uuid": "e1e241cd-d341-48a2-b840-37237f0cfe94"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 211.2645,
+                "y": 152.1841
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 142.1511
+                    },
+                    "uuid": "019865f0-cbc9-4c4c-a07d-ffaaaac42c93"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 145.7011
+                    },
+                    "uuid": "5bb67762-a8cc-4334-994c-be50e36f649c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 197.5485,
+                "y": 145.1011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 142.1511
+                    },
+                    "uuid": "019865f0-cbc9-4c4c-a07d-ffaaaac42c93"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 151.3011
+                    },
+                    "uuid": "5b489a30-f57f-4305-8883-cfc3ff1d5d22"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 197.5485,
+                "y": 150.7011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 154.8511
+                    },
+                    "uuid": "a7f87b20-d159-4f62-8d6e-1536b61d184a"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 145.7011
+                    },
+                    "uuid": "ffdf5922-22fe-4ff3-b9a8-dc1185aba62f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.4405,
+                "y": 146.3011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 154.8511
+                    },
+                    "uuid": "a7f87b20-d159-4f62-8d6e-1536b61d184a"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 151.3011
+                    },
+                    "uuid": "63f202b3-de2f-42d3-84fd-7ef49bce2b1f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.4405,
+                "y": 151.9011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 208.788,
+                        "y": 151.3586
+                    },
+                    "uuid": "a29ed6f8-9f2e-4a48-8103-4c1fcb60f64e"
+                },
+                {
+                    "description": "Pad 1 [SDO/ADR] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 209.2325,
+                        "y": 152.1841
+                    },
+                    "uuid": "006f4a0c-33f9-44a3-aad0-9e077ae0a259"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 210.2485,
+                "y": 152.7556
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 208.788,
+                        "y": 151.3586
+                    },
+                    "uuid": "a29ed6f8-9f2e-4a48-8103-4c1fcb60f64e"
+                },
+                {
+                    "description": "Pad 2 [GND] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 152.1841
+                    },
+                    "uuid": "4e9528a7-9fb5-4b38-8b1e-d20f5f3c65ed"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 210.1215,
+                "y": 151.6126
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 211.3915,
+                        "y": 146.2151
+                    },
+                    "uuid": "36305e41-70c4-46e0-811c-93df6734b652"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 211.3915,
+                "y": 146.2151
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.3115,
+                        "y": 143.6751
+                    },
+                    "uuid": "681a6775-9d51-4485-8461-76a4d5354323"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.3115,
+                "y": 143.6751
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.1065,
+                        "y": 151.2951
+                    },
+                    "uuid": "6b2f7031-842f-47fd-9bf3-82ae1705fd08"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.1065,
+                "y": 151.2951
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 150.6601
+                    },
+                    "uuid": "985b77d9-7b03-4543-b6c9-9fda62e53a0a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.4545,
+                "y": 150.6601
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.2155,
+                        "y": 146.0881
+                    },
+                    "uuid": "bb6cf6a5-9ba8-4c91-a0b5-09b5b6286cdf"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.2155,
+                "y": 146.0881
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q2",
+                    "pos": {
+                        "x": 214.6935,
+                        "y": 150.5331
+                    },
+                    "uuid": "c4dcbada-ff49-4740-a309-270a9f065e8d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.6935,
+                "y": 150.5331
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 201.0283,
+                        "y": 153.0223
+                    },
+                    "uuid": "de773ca4-ba4b-421b-86ba-3dc973fd8292"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.0283,
+                "y": 153.0223
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 150.7871
+                    },
+                    "uuid": "111dde2f-6c91-4316-bbc0-9c6196f354c6"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 204.4065,
+                "y": 150.7871
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 215.1505,
+                        "y": 145.5291
+                    },
+                    "uuid": "c1ebd628-d5fb-4d17-9a33-1d3ac5263a3c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 215.1505,
+                "y": 145.5291
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 144.4371
+                    },
+                    "uuid": "8edaa7ad-2326-4100-b70f-466f15f4cbf7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 205.0415,
+                "y": 144.4371
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 145.5801
+                    },
+                    "uuid": "41a447eb-f17f-44f4-9d8e-d4af25af6d81"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.1205,
+                "y": 145.5801
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN3",
+                    "pos": {
+                        "x": 220.6045,
+                        "y": 152.5931
+                    },
+                    "uuid": "1037bda4-acb6-4d49-9674-98b0418e3327"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 220.6045,
+                "y": 152.5931
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 146.7231
+                    },
+                    "uuid": "e9ea7e6c-bcf5-49ce-8c6a-c0798cd665ad"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.7555,
+                "y": 146.7231
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 147.6851
+                    },
+                    "uuid": "2d68e7b2-005a-4d3d-bc3f-5f400d027621"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 204.4065,
+                "y": 147.6851
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 147.8407
+                    },
+                    "uuid": "8c889f31-22c2-40fd-a74c-0fc2fcf78d96"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.9465,
+                "y": 147.8407
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 207.8345,
+                        "y": 146.6331
+                    },
+                    "uuid": "90f0473e-8a28-4364-971a-322a04b76276"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.8345,
+                "y": 146.6331
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 199.5115,
+                "y": 144.5361
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 209.3595,
+                        "y": 151.8031
+                    },
+                    "uuid": "672f1f87-5994-4db0-9417-050e1e25c6ae"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 209.3595,
+                "y": 151.8031
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6832,
+                        "y": 142.28
+                    },
+                    "uuid": "339e334f-54f7-4807-bbdd-3220d4536548"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6832,
+                "y": 142.28
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6604,
+                        "y": 142.2724
+                    },
+                    "uuid": "9d3a682d-e62c-4d3a-8400-acc48c246cdb"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6604,
+                "y": 142.2724
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6718,
+                        "y": 142.2762
+                    },
+                    "uuid": "6c8f6ac5-80d2-4d7d-adf1-3c7f74299836"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6718,
+                "y": 142.2762
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6528,
+                        "y": 142.2686
+                    },
+                    "uuid": "5ba2b215-5943-4518-88e0-ff53050f751a"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6528,
+                "y": 142.2686
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6489,
+                        "y": 142.2648
+                    },
+                    "uuid": "cf32b763-c954-4715-87c6-7096bd1356cf"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6489,
+                "y": 142.2648
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6413,
+                        "y": 142.261
+                    },
+                    "uuid": "767f870d-eca3-4261-8a32-322239d441f9"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6413,
+                "y": 142.261
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6337,
+                        "y": 142.2571
+                    },
+                    "uuid": "83475278-1e29-4992-98cc-f6d6a8744135"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6337,
+                "y": 142.2571
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6299,
+                        "y": 142.2533
+                    },
+                    "uuid": "5a655ef6-3e91-4bf3-9166-727958174c03"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6299,
+                "y": 142.2533
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6261,
+                        "y": 142.2495
+                    },
+                    "uuid": "f7563157-40fa-4321-8cd9-76575215504d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6261,
+                "y": 142.2495
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.607,
+                        "y": 142.2381
+                    },
+                    "uuid": "3190f121-4d0f-428d-9c88-60fdd78c9b0b"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.607,
+                "y": 142.2381
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6147,
+                        "y": 142.2419
+                    },
+                    "uuid": "93c17dee-08d8-4b4d-9eca-98fcc064f4bf"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6147,
+                "y": 142.2419
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.6185,
+                        "y": 142.2457
+                    },
+                    "uuid": "0e30e333-d4af-42d6-9d9b-746856481ea6"
+                },
+                {
+                    "description": "PCB text 'Pres/Hum/Temp/Gas' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 142.7861
+                    },
+                    "uuid": "d99a101c-ed3a-4444-a2ee-973d6f201a04"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.6185,
+                "y": 142.2457
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 144.4371
+                    },
+                    "uuid": "8edaa7ad-2326-4100-b70f-466f15f4cbf7"
+                },
+                {
+                    "description": "Segment of C3 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.4225,
+                        "y": 144.6911
+                    },
+                    "uuid": "c2b2a22f-d03c-45b9-9ee6-1604078b2453"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 205.332188,
+                "y": 144.878937
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R5 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 146.4881
+                    },
+                    "uuid": "72fe8de4-c158-49da-9149-392a6a2aeb2e"
+                },
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 207.8345,
+                        "y": 146.6331
+                    },
+                    "uuid": "90f0473e-8a28-4364-971a-322a04b76276"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.7245,
+                "y": 145.86666
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.7275,
+                        "y": 148.4757
+                    },
+                    "uuid": "65a9d7c2-0802-4a18-b6c8-735ac5d8b040"
+                },
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 147.8407
+                    },
+                    "uuid": "8c889f31-22c2-40fd-a74c-0fc2fcf78d96"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.666083,
+                "y": 148.4757
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.3915,
+                        "y": 147.7011
+                    },
+                    "uuid": "04086a9b-86de-40fe-8f7f-e3d17a85d28c"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 146.7231
+                    },
+                    "uuid": "e9ea7e6c-bcf5-49ce-8c6a-c0798cd665ad"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.3915,
+                "y": 147.989736
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                },
+                {
+                    "description": "Polygon of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 200.7108,
+                        "y": 144.8181
+                    },
+                    "uuid": "d8a5695f-b569-4835-8a56-27e2e0c0a0fd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.724198,
+                "y": 144.828818
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 145.5801
+                    },
+                    "uuid": "41a447eb-f17f-44f4-9d8e-d4af25af6d81"
+                },
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.4485,
+                        "y": 145.5011
+                    },
+                    "uuid": "c836e9c9-0a71-4c44-964e-0b9c50f7708b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.853863,
+                "y": 145.606852
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                },
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.4485,
+                        "y": 145.5011
+                    },
+                    "uuid": "c836e9c9-0a71-4c44-964e-0b9c50f7708b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 199.578534,
+                "y": 145.5011
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 200.7108,
+                        "y": 145.1991
+                    },
+                    "uuid": "27cb0a1f-5728-4d41-8b09-b2952d2848f7"
+                },
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.7108,
+                "y": 145.1991
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 150.7871
+                    },
+                    "uuid": "111dde2f-6c91-4316-bbc0-9c6196f354c6"
+                },
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.7875,
+                        "y": 151.1681
+                    },
+                    "uuid": "cf0feef5-8125-4186-bc19-a69c08a82a46"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 204.598212,
+                "y": 152.053736
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.7275,
+                        "y": 148.4757
+                    },
+                    "uuid": "65a9d7c2-0802-4a18-b6c8-735ac5d8b040"
+                },
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.6915,
+                        "y": 147.7011
+                    },
+                    "uuid": "acd2fe41-1f77-49a4-9460-e8a807eab3dd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.9275,
+                "y": 148.4757
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of CONN3",
+                    "pos": {
+                        "x": 220.6045,
+                        "y": 152.5931
+                    },
+                    "uuid": "1037bda4-acb6-4d49-9674-98b0418e3327"
+                },
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.5405,
+                        "y": 151.5011
+                    },
+                    "uuid": "86fc736e-853c-4ec4-95b7-11402b8f96ff"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 220.392169,
+                "y": 151.489528
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 144.4371
+                    },
+                    "uuid": "8edaa7ad-2326-4100-b70f-466f15f4cbf7"
+                },
+                {
+                    "description": "Pad 1 [3.3V] of C3 on F.Cu",
+                    "pos": {
+                        "x": 204.4725,
+                        "y": 145.1991
+                    },
+                    "uuid": "cf996bbc-2805-4b01-a1c9-48dc0000b16c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.068252,
+                "y": 144.647993
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 205.0415,
+                        "y": 144.4371
+                    },
+                    "uuid": "8edaa7ad-2326-4100-b70f-466f15f4cbf7"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 206.3725,
+                        "y": 145.1991
+                    },
+                    "uuid": "317fb356-b768-4d3b-862f-bf56c6369170"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.728092,
+                "y": 145.340824
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 207.8345,
+                        "y": 146.6331
+                    },
+                    "uuid": "90f0473e-8a28-4364-971a-322a04b76276"
+                },
+                {
+                    "description": "Pad 1 [CS_3V] of R5 on F.Cu",
+                    "pos": {
+                        "x": 209.5745,
+                        "y": 146.0881
+                    },
+                    "uuid": "9b5e2a80-2e4a-42c7-ad28-d37417898019"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.266096,
+                "y": 145.84924
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 207.8345,
+                        "y": 146.6331
+                    },
+                    "uuid": "90f0473e-8a28-4364-971a-322a04b76276"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of R5 on F.Cu",
+                    "pos": {
+                        "x": 207.8745,
+                        "y": 146.0881
+                    },
+                    "uuid": "dfd095d7-9f2b-4e8a-bfe0-2821d052cea0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.4628,
+                "y": 145.882232
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 147.8407
+                    },
+                    "uuid": "8c889f31-22c2-40fd-a74c-0fc2fcf78d96"
+                },
+                {
+                    "description": "Pad 1 [3.3V] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 147.6257
+                    },
+                    "uuid": "e944003f-e626-4976-a090-7fa92ad81b94"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.666083,
+                "y": 148.051593
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 146.7231
+                    },
+                    "uuid": "e9ea7e6c-bcf5-49ce-8c6a-c0798cd665ad"
+                },
+                {
+                    "description": "Pad 2 [VCC] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 148.0011
+                    },
+                    "uuid": "8ef50c71-8d64-4442-8929-7371c8dfdbea"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.1743,
+                "y": 147.989736
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 146.7231
+                    },
+                    "uuid": "e9ea7e6c-bcf5-49ce-8c6a-c0798cd665ad"
+                },
+                {
+                    "description": "Pad 1 [GND] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 147.0011
+                    },
+                    "uuid": "e9bb6347-83d0-4beb-88e3-6dcaf2f0992f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.782252,
+                "y": 147.131945
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.0485,
+                        "y": 145.5011
+                    },
+                    "uuid": "1d23f89d-fcd9-4d53-8aea-f004cd12274d"
+                },
+                {
+                    "description": "Pad 1 [GND] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 147.0011
+                    },
+                    "uuid": "e9bb6347-83d0-4beb-88e3-6dcaf2f0992f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.0485,
+                "y": 146.6503
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.4485,
+                        "y": 145.5011
+                    },
+                    "uuid": "c836e9c9-0a71-4c44-964e-0b9c50f7708b"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 145.7011
+                    },
+                    "uuid": "5bb67762-a8cc-4334-994c-be50e36f649c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.3993,
+                "y": 145.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                },
+                {
+                    "description": "Pad A [N$1] of D1 on F.Cu",
+                    "pos": {
+                        "x": 201.6005,
+                        "y": 144.8181
+                    },
+                    "uuid": "2d281e92-0393-4613-8fe8-69565ca7d875"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 201.1497,
+                "y": 145.07193
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of CONN4",
+                    "pos": {
+                        "x": 199.5115,
+                        "y": 144.5361
+                    },
+                    "uuid": "b0a5f2b4-e24a-4202-a230-0b694fd19ba9"
+                },
+                {
+                    "description": "Pad C [GND] of D1 on F.Cu",
+                    "pos": {
+                        "x": 200.1005,
+                        "y": 144.8181
+                    },
+                    "uuid": "b3f37aa5-c284-4145-a75e-61cea03b738b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 200.156457,
+                "y": 145.07193
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.7485,
+                        "y": 146.4011
+                    },
+                    "uuid": "021b8d8d-24e1-4956-9a89-bc1d6d9564c4"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 145.7011
+                    },
+                    "uuid": "5bb67762-a8cc-4334-994c-be50e36f649c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.7485,
+                "y": 146.3519
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.7485,
+                        "y": 146.4011
+                    },
+                    "uuid": "021b8d8d-24e1-4956-9a89-bc1d6d9564c4"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 151.3011
+                    },
+                    "uuid": "5b489a30-f57f-4305-8883-cfc3ff1d5d22"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.7485,
+                "y": 150.6503
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.0485,
+                        "y": 150.4011
+                    },
+                    "uuid": "679eccd5-d036-432f-b2e7-1729d7e95d90"
+                },
+                {
+                    "description": "Pad 4 [SCK/SCL] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 202.3485,
+                        "y": 150.0011
+                    },
+                    "uuid": "2699e1d0-b426-43f3-8f6e-b707df08b1ec"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.0485,
+                "y": 150.3519
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN4 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.0485,
+                        "y": 151.6011
+                    },
+                    "uuid": "6b9f3381-6f9d-4e80-8dce-80d388dbf1dd"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN4 on F.Cu",
+                    "pos": {
+                        "x": 198.4485,
+                        "y": 151.3011
+                    },
+                    "uuid": "5b489a30-f57f-4305-8883-cfc3ff1d5d22"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.3993,
+                "y": 151.6011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 150.7871
+                    },
+                    "uuid": "111dde2f-6c91-4316-bbc0-9c6196f354c6"
+                },
+                {
+                    "description": "Pad 1 [VCC] of C2 on F.Cu",
+                    "pos": {
+                        "x": 203.8375,
+                        "y": 151.6761
+                    },
+                    "uuid": "472433f0-dfff-45e8-a1f9-f70a877a974c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.5083,
+                "y": 152.020744
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 150.7871
+                    },
+                    "uuid": "111dde2f-6c91-4316-bbc0-9c6196f354c6"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 205.7375,
+                        "y": 151.6761
+                    },
+                    "uuid": "66560074-4347-44b7-b6df-9dcb7d77f8c2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.0667,
+                "y": 152.020744
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.6915,
+                        "y": 147.7011
+                    },
+                    "uuid": "acd2fe41-1f77-49a4-9460-e8a807eab3dd"
+                },
+                {
+                    "description": "Pad 1 [3.3V] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 147.6257
+                    },
+                    "uuid": "e944003f-e626-4976-a090-7fa92ad81b94"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.7767,
+                "y": 148.168202
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U2 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.6915,
+                        "y": 147.7011
+                    },
+                    "uuid": "acd2fe41-1f77-49a4-9460-e8a807eab3dd"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 149.3257
+                    },
+                    "uuid": "5bdf8213-a2cb-4571-a05f-394381a54db2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.7767,
+                "y": 148.783198
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 147.8407
+                    },
+                    "uuid": "8c889f31-22c2-40fd-a74c-0fc2fcf78d96"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 149.3257
+                    },
+                    "uuid": "5bdf8213-a2cb-4571-a05f-394381a54db2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.006244,
+                "y": 148.744424
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.5405,
+                        "y": 151.5011
+                    },
+                    "uuid": "86fc736e-853c-4ec4-95b7-11402b8f96ff"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 151.3011
+                    },
+                    "uuid": "63f202b3-de2f-42d3-84fd-7ef49bce2b1f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.5897,
+                "y": 151.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.9405,
+                        "y": 151.5011
+                    },
+                    "uuid": "9763d7a9-0128-4290-bb2e-a0eaefc4017d"
+                },
+                {
+                    "description": "Pad 1 [GND] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 217.6405,
+                        "y": 150.0011
+                    },
+                    "uuid": "2c831cb9-f844-4129-8b4f-21a4d822a7ce"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.9405,
+                "y": 150.3519
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.2405,
+                        "y": 150.6011
+                    },
+                    "uuid": "33b66b91-4d7b-4eeb-a8e3-16cd62538f16"
+                },
+                {
+                    "description": "Pad MT1 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 151.3011
+                    },
+                    "uuid": "63f202b3-de2f-42d3-84fd-7ef49bce2b1f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.2405,
+                "y": 150.6503
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.2405,
+                        "y": 150.6011
+                    },
+                    "uuid": "33b66b91-4d7b-4eeb-a8e3-16cd62538f16"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 145.7011
+                    },
+                    "uuid": "ffdf5922-22fe-4ff3-b9a8-dc1185aba62f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.2405,
+                "y": 146.3519
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.9405,
+                        "y": 145.4011
+                    },
+                    "uuid": "6e19175e-ce05-4db1-9535-65ca1888104a"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 221.5405,
+                        "y": 145.7011
+                    },
+                    "uuid": "ffdf5922-22fe-4ff3-b9a8-dc1185aba62f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.5897,
+                "y": 145.4011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CONN3 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.9405,
+                        "y": 146.6011
+                    },
+                    "uuid": "6e64f05f-1c42-4e23-8f5d-0d9b80dd86be"
+                },
+                {
+                    "description": "Pad 4 [SCK/SCL] of CONN3 on F.Cu",
+                    "pos": {
+                        "x": 217.6405,
+                        "y": 147.0011
+                    },
+                    "uuid": "aea0db23-3b97-4972-bcee-a03a16d9419b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.9405,
+                "y": 146.6503
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 215.1505,
+                        "y": 145.5291
+                    },
+                    "uuid": "c1ebd628-d5fb-4d17-9a33-1d3ac5263a3c"
+                },
+                {
+                    "description": "Pad 3 [VCC] of R3 on F.Cu",
+                    "pos": {
+                        "x": 214.0395,
+                        "y": 145.1111
+                    },
+                    "uuid": "6cd74abd-c00e-4996-997e-45c25e420eb1"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.883863,
+                "y": 145.6119
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 215.1505,
+                        "y": 145.5291
+                    },
+                    "uuid": "c1ebd628-d5fb-4d17-9a33-1d3ac5263a3c"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of R3 on F.Cu",
+                    "pos": {
+                        "x": 214.8395,
+                        "y": 145.1111
+                    },
+                    "uuid": "3d8af2f5-9c3a-4b40-8296-ee2b715b9c49"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.939606,
+                "y": 145.555852
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 209.3595,
+                        "y": 151.8031
+                    },
+                    "uuid": "672f1f87-5994-4db0-9417-050e1e25c6ae"
+                },
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 208.788,
+                        "y": 151.3586
+                    },
+                    "uuid": "a29ed6f8-9f2e-4a48-8103-4c1fcb60f64e"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 209.570393,
+                "y": 152.522683
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

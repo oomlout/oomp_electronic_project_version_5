@@ -1,0 +1,1451 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T12:36:15",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.2238,
+                        "y": 143.8148
+                    },
+                    "uuid": "9e0bebbf-9c3b-493c-aac5-0c14301f4bb2"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5380 mm",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 145.8468
+                    },
+                    "uuid": "ce29f544-46a7-4fdb-9959-78588aea3231"
+                }
+            ],
+            "pos": {
+                "x": 201.2238,
+                "y": 143.8148
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5380 mm",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 145.8468
+                    },
+                    "uuid": "ce29f544-46a7-4fdb-9959-78588aea3231"
+                },
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 204.7638,
+                        "y": 148.6408
+                    },
+                    "uuid": "ee021ffc-4677-4e33-b4e2-72ceff76a09d"
+                }
+            ],
+            "pos": {
+                "x": 203.2558,
+                "y": 145.8468
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C5 on F.Cu",
+                    "pos": {
+                        "x": 204.7638,
+                        "y": 148.6408
+                    },
+                    "uuid": "ee021ffc-4677-4e33-b4e2-72ceff76a09d"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 206.8278,
+                        "y": 150.1648
+                    },
+                    "uuid": "f6b314ea-6f9b-444c-9210-947bbc891af6"
+                }
+            ],
+            "pos": {
+                "x": 204.7638,
+                "y": 148.6408
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 206.8278,
+                        "y": 150.1648
+                    },
+                    "uuid": "f6b314ea-6f9b-444c-9210-947bbc891af6"
+                },
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.6798
+                    },
+                    "uuid": "951a870f-5194-45be-8ae3-11dbb3c3e478"
+                }
+            ],
+            "pos": {
+                "x": 206.8278,
+                "y": 150.1648
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of JP2",
+                    "pos": {
+                        "x": 207.4468,
+                        "y": 155.4988
+                    },
+                    "uuid": "ce4d9bd4-f815-48b4-9733-f95396d7c630"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 206.8278,
+                        "y": 150.1648
+                    },
+                    "uuid": "f6b314ea-6f9b-444c-9210-947bbc891af6"
+                }
+            ],
+            "pos": {
+                "x": 207.4468,
+                "y": 155.4988
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.0048
+                    },
+                    "uuid": "df20cfaa-d1ba-4314-8a8b-8d6b816137c5"
+                },
+                {
+                    "description": "Pad 5 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 145.3798
+                    },
+                    "uuid": "ade09e96-e592-44a6-aadc-59431975beee"
+                }
+            ],
+            "pos": {
+                "x": 208.1368,
+                "y": 146.0048
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.6798
+                    },
+                    "uuid": "951a870f-5194-45be-8ae3-11dbb3c3e478"
+                },
+                {
+                    "description": "Pad 6 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.0048
+                    },
+                    "uuid": "df20cfaa-d1ba-4314-8a8b-8d6b816137c5"
+                }
+            ],
+            "pos": {
+                "x": 208.1368,
+                "y": 146.6798
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.6798
+                    },
+                    "uuid": "951a870f-5194-45be-8ae3-11dbb3c3e478"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 213.1458,
+                        "y": 150.1648
+                    },
+                    "uuid": "3b6de64e-bf43-4aa2-9f22-5d9344078fa0"
+                }
+            ],
+            "pos": {
+                "x": 208.1368,
+                "y": 146.6798
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 209.6618,
+                        "y": 144.5298
+                    },
+                    "uuid": "59699857-d30c-4037-b644-08e91162186c"
+                },
+                {
+                    "description": "Pad 5 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 145.3798
+                    },
+                    "uuid": "ade09e96-e592-44a6-aadc-59431975beee"
+                }
+            ],
+            "pos": {
+                "x": 209.6618,
+                "y": 144.5298
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.1778,
+                        "y": 152.4508
+                    },
+                    "uuid": "ac11effa-e8ef-40ae-af3a-66f6dc9fa56f"
+                },
+                {
+                    "description": "Pad 2 [GND] of C3 on F.Cu",
+                    "pos": {
+                        "x": 213.1458,
+                        "y": 150.1648
+                    },
+                    "uuid": "3b6de64e-bf43-4aa2-9f22-5d9344078fa0"
+                }
+            ],
+            "pos": {
+                "x": 214.1778,
+                "y": 152.4508
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.1778,
+                        "y": 152.4508
+                    },
+                    "uuid": "ac11effa-e8ef-40ae-af3a-66f6dc9fa56f"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 217.4638,
+                        "y": 150.1648
+                    },
+                    "uuid": "4159d2e5-1def-4999-a3e7-af14f66f0d07"
+                }
+            ],
+            "pos": {
+                "x": 214.1778,
+                "y": 152.4508
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 217.4638,
+                        "y": 150.1648
+                    },
+                    "uuid": "4159d2e5-1def-4999-a3e7-af14f66f0d07"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 217.4638,
+                        "y": 147.8788
+                    },
+                    "uuid": "b9cda567-03eb-4fec-a938-4dac5644aac4"
+                }
+            ],
+            "pos": {
+                "x": 217.4638,
+                "y": 150.1648
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$8)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$8",
+                    "pos": {
+                        "x": 203.0018,
+                        "y": 141.5288
+                    },
+                    "uuid": "bb0949c7-e9b1-4bf6-8629-6abc31b2fc1d"
+                }
+            ],
+            "pos": {
+                "x": 202.990486,
+                "y": 141.517486
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$2 on F.Cu",
+                    "pos": {
+                        "x": 205.8212,
+                        "y": 143.1798
+                    },
+                    "uuid": "494ce8ca-b46c-4d4c-a700-e44df8234179"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.918745,
+                "y": 143.670193
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$1)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$1 on F.Cu",
+                    "pos": {
+                        "x": 216.6416,
+                        "y": 152.5524
+                    },
+                    "uuid": "47e51dc7-2b9b-44c2-ae57-afe0bdc63744"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.739145,
+                "y": 153.042793
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$5)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$5",
+                    "pos": {
+                        "x": 216.9718,
+                        "y": 141.5288
+                    },
+                    "uuid": "d7327fa2-7450-4f79-a7e7-a1d7e65d5836"
+                }
+            ],
+            "pos": {
+                "x": 216.960486,
+                "y": 141.517486
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3038 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 200.4668,
+                        "y": 141.516
+                    },
+                    "uuid": "f0305c7a-a337-40e8-a03d-638ca193b6b5"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.2238,
+                        "y": 143.8148
+                    },
+                    "uuid": "9e0bebbf-9c3b-493c-aac5-0c14301f4bb2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.4668,
+                "y": 143.8148
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.7184 mm",
+                    "pos": {
+                        "x": 203.2558,
+                        "y": 145.8468
+                    },
+                    "uuid": "d2bad985-6dab-4e7a-9c6a-b5195658c2fa"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.7638,
+                "y": 145.3388
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.2238,
+                        "y": 143.8148
+                    },
+                    "uuid": "9e0bebbf-9c3b-493c-aac5-0c14301f4bb2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.2238,
+                "y": 143.8148
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.1778,
+                        "y": 152.4508
+                    },
+                    "uuid": "ac11effa-e8ef-40ae-af3a-66f6dc9fa56f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.1778,
+                "y": 152.4508
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 203.0068,
+                        "y": 155.4862
+                    },
+                    "uuid": "e56756c6-f354-4ebf-aec4-edfeacf064a5"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 203.1288,
+                        "y": 157.5308
+                    },
+                    "uuid": "4b858bff-2407-4b55-9397-12f048a72835"
+                }
+            ],
+            "pos": {
+                "x": 201.763254,
+                "y": 157.700967
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 203.0068,
+                        "y": 155.4862
+                    },
+                    "uuid": "e56756c6-f354-4ebf-aec4-edfeacf064a5"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 201.8588,
+                        "y": 157.5308
+                    },
+                    "uuid": "92719124-de7c-4f28-9fe7-ac122020b3b2"
+                }
+            ],
+            "pos": {
+                "x": 201.763254,
+                "y": 157.700967
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C5",
+                    "pos": {
+                        "x": 202.7638,
+                        "y": 147.7658
+                    },
+                    "uuid": "0be02fcb-4d9d-42c5-91df-78e21ef57e80"
+                },
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.8278,
+                        "y": 147.2688
+                    },
+                    "uuid": "1fb1bf6c-9c4b-46a1-b8c2-d746c8dbc62d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 204.46416,
+                "y": 147.2688
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 201.0206,
+                        "y": 153.67
+                    },
+                    "uuid": "1911cb1a-4fec-429c-8b89-2237cecc2ad8"
+                },
+                {
+                    "description": "PCB text 'Vin' on F.Silkscreen",
+                    "pos": {
+                        "x": 202.7732,
+                        "y": 154.1018
+                    },
+                    "uuid": "6205431c-9f0c-425d-afbb-5aa1ee86448f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.68258,
+                "y": 152.979228
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 144.5188
+                    },
+                    "uuid": "0da797b1-f62c-4968-959b-cf8b3d719010"
+                },
+                {
+                    "description": "Pad 1 [+5V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 144.8968
+                    },
+                    "uuid": "ff715cce-674a-49d9-a301-3b3343df4f7c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 144.5202
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.8278,
+                        "y": 144.4248
+                    },
+                    "uuid": "5ecac20c-6666-4eba-af05-e703fff1e8e8"
+                },
+                {
+                    "description": "Pad 5 [+3V3] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 144.8968
+                    },
+                    "uuid": "5e7e20de-34d4-4e3d-a04a-bb8f5a6da440"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.8278,
+                "y": 144.520201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 205.9228,
+                        "y": 143.9418
+                    },
+                    "uuid": "e7a631eb-5653-4c9c-a2a6-3753ec14fa19"
+                },
+                {
+                    "description": "Pad 5 [+3V3] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 144.8968
+                    },
+                    "uuid": "5e7e20de-34d4-4e3d-a04a-bb8f5a6da440"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.973154,
+                "y": 144.731937
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 205.9228,
+                        "y": 143.9418
+                    },
+                    "uuid": "e7a631eb-5653-4c9c-a2a6-3753ec14fa19"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 146.7968
+                    },
+                    "uuid": "b5dc3d75-3671-4024-a343-b8ddcada9dab"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.019399,
+                "y": 146.567994
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "6fd4d751-4bda-4b9b-9717-3ed4e9b9b658"
+                },
+                {
+                    "description": "Pad 5 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 145.3798
+                    },
+                    "uuid": "ade09e96-e592-44a6-aadc-59431975beee"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.9868,
+                "y": 145.103201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "6fd4d751-4bda-4b9b-9717-3ed4e9b9b658"
+                },
+                {
+                    "description": "Pad 6 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.0048
+                    },
+                    "uuid": "df20cfaa-d1ba-4314-8a8b-8d6b816137c5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.9868,
+                "y": 145.728201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "6fd4d751-4bda-4b9b-9717-3ed4e9b9b658"
+                },
+                {
+                    "description": "Pad 7 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 146.6798
+                    },
+                    "uuid": "951a870f-5194-45be-8ae3-11dbb3c3e478"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.9868,
+                "y": 146.403201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "6fd4d751-4bda-4b9b-9717-3ed4e9b9b658"
+                },
+                {
+                    "description": "Pad 8 [ZOUT] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.1368,
+                        "y": 147.3298
+                    },
+                    "uuid": "f0768ea0-ccd5-4685-810f-fc6f37499557"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.9868,
+                "y": 147.053201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.8278,
+                        "y": 147.1748
+                    },
+                    "uuid": "545a5215-50c8-46f8-b216-de54a9243f88"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 146.7968
+                    },
+                    "uuid": "b5dc3d75-3671-4024-a343-b8ddcada9dab"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.8278,
+                "y": 147.1734
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.8278,
+                        "y": 145.3248
+                    },
+                    "uuid": "c394425e-e1e6-4b1b-9dfd-40640deaa2ee"
+                },
+                {
+                    "description": "Pad 5 [+3V3] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 144.8968
+                    },
+                    "uuid": "5e7e20de-34d4-4e3d-a04a-bb8f5a6da440"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.8278,
+                "y": 145.2734
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.8278,
+                        "y": 145.3248
+                    },
+                    "uuid": "c394425e-e1e6-4b1b-9dfd-40640deaa2ee"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 205.3178,
+                        "y": 146.7968
+                    },
+                    "uuid": "b5dc3d75-3671-4024-a343-b8ddcada9dab"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.8278,
+                "y": 146.420201
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C5",
+                    "pos": {
+                        "x": 202.7638,
+                        "y": 147.7658
+                    },
+                    "uuid": "0be02fcb-4d9d-42c5-91df-78e21ef57e80"
+                },
+                {
+                    "description": "Pad 3 [+5V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 146.7968
+                    },
+                    "uuid": "2dd754a6-4ed9-4b41-89f0-e11516185219"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.395909,
+                "y": 146.712461
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 146.3688
+                    },
+                    "uuid": "3cd2bea7-5c5a-4fc6-ad5a-d7924be9b228"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 145.8468
+                    },
+                    "uuid": "5bc73c3d-7c91-4e82-ac01-ce672201d104"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 146.223399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 146.3688
+                    },
+                    "uuid": "3cd2bea7-5c5a-4fc6-ad5a-d7924be9b228"
+                },
+                {
+                    "description": "Pad 3 [+5V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 146.7968
+                    },
+                    "uuid": "2dd754a6-4ed9-4b41-89f0-e11516185219"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 146.4202
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 145.4188
+                    },
+                    "uuid": "b2e8318d-347a-488c-93ae-8cd713839f31"
+                },
+                {
+                    "description": "Pad 1 [+5V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 144.8968
+                    },
+                    "uuid": "ff715cce-674a-49d9-a301-3b3343df4f7c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 145.273399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 145.4188
+                    },
+                    "uuid": "b2e8318d-347a-488c-93ae-8cd713839f31"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 145.8468
+                    },
+                    "uuid": "5bc73c3d-7c91-4e82-ac01-ce672201d104"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 145.4702
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2078,
+                        "y": 147.2688
+                    },
+                    "uuid": "5968e5ca-03b9-4d44-99f5-f8e65e0828a1"
+                },
+                {
+                    "description": "Pad 3 [+5V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 202.7178,
+                        "y": 146.7968
+                    },
+                    "uuid": "2dd754a6-4ed9-4b41-89f0-e11516185219"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.2078,
+                "y": 147.173399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "4d1c8d7f-e127-4526-8779-95fda5ff21c9"
+                },
+                {
+                    "description": "Pad 10 [YOUT] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 209.6618,
+                        "y": 148.1798
+                    },
+                    "uuid": "4bfedba3-1ec3-48db-9e99-60e6d5b38ce8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.385201,
+                "y": 148.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "4d1c8d7f-e127-4526-8779-95fda5ff21c9"
+                },
+                {
+                    "description": "Pad 9 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 209.0118,
+                        "y": 148.1798
+                    },
+                    "uuid": "603bea10-a514-4973-92cf-e0c7adb536b0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.735201,
+                "y": 148.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "4d1c8d7f-e127-4526-8779-95fda5ff21c9"
+                },
+                {
+                    "description": "Pad 12 [XOUT] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 210.9618,
+                        "y": 148.1798
+                    },
+                    "uuid": "d154aef5-1fa2-4720-8ca9-a274368ca38f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.685201,
+                "y": 148.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "4d1c8d7f-e127-4526-8779-95fda5ff21c9"
+                },
+                {
+                    "description": "Pad 11 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 210.3118,
+                        "y": 148.1798
+                    },
+                    "uuid": "2eb5f336-b1a3-4506-a33a-061d0d97861d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.035201,
+                "y": 148.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "19999326-ae5c-413d-b542-0f3f44565a58"
+                },
+                {
+                    "description": "Pad 13 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.8118,
+                        "y": 147.3298
+                    },
+                    "uuid": "f4ebb92f-4451-4853-b441-00e64b075481"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.9868,
+                "y": 147.606399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "19999326-ae5c-413d-b542-0f3f44565a58"
+                },
+                {
+                    "description": "Pad 14 [+3V3] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.8118,
+                        "y": 146.6798
+                    },
+                    "uuid": "ea3ef74b-ecda-4cb3-9c5d-dac36856c7ad"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.9868,
+                "y": 146.956399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "19999326-ae5c-413d-b542-0f3f44565a58"
+                },
+                {
+                    "description": "Pad 15 [+3V3] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.8118,
+                        "y": 146.0298
+                    },
+                    "uuid": "a699d5ce-3308-4845-8374-fdfdd6b75cb7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.9868,
+                "y": 146.306399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 148.3548
+                    },
+                    "uuid": "19999326-ae5c-413d-b542-0f3f44565a58"
+                },
+                {
+                    "description": "Pad 16 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.8118,
+                        "y": 145.3798
+                    },
+                    "uuid": "ab0c3dfb-b89e-4aa9-b8bf-bb16137328f9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.9868,
+                "y": 145.656399
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "f614f53a-d76e-4e59-8b3d-a1f675e5a95f"
+                },
+                {
+                    "description": "Pad 3 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 209.6618,
+                        "y": 144.5298
+                    },
+                    "uuid": "59699857-d30c-4037-b644-08e91162186c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.938399,
+                "y": 144.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "f614f53a-d76e-4e59-8b3d-a1f675e5a95f"
+                },
+                {
+                    "description": "Pad 4 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 209.0118,
+                        "y": 144.5298
+                    },
+                    "uuid": "c3d82981-174a-4b9f-a1c5-e2c517a44e42"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.288399,
+                "y": 144.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "f614f53a-d76e-4e59-8b3d-a1f675e5a95f"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 210.9618,
+                        "y": 144.5298
+                    },
+                    "uuid": "ef235080-841d-4e86-a5b1-4bfd3157d0a5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.238399,
+                "y": 144.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.9868,
+                        "y": 144.3548
+                    },
+                    "uuid": "f614f53a-d76e-4e59-8b3d-a1f675e5a95f"
+                },
+                {
+                    "description": "Pad 2 [ST] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 210.3118,
+                        "y": 144.5298
+                    },
+                    "uuid": "07f28abc-47e5-4fd4-a7be-15f6f98a2869"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.588399,
+                "y": 144.3548
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

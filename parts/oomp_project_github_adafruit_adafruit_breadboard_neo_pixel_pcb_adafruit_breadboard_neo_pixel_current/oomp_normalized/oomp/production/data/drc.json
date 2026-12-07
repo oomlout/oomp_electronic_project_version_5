@@ -1,0 +1,1008 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T16:08:57",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 151.0411
+                    },
+                    "uuid": "493776ae-1a5e-4d21-87db-8c721946709c"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of JP1",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 148.5011
+                    },
+                    "uuid": "362fd87e-c967-43e0-b629-9b015d9a71ca"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.6445,
+                "y": 148.5011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 203.6445,
+                        "y": 151.0411
+                    },
+                    "uuid": "493776ae-1a5e-4d21-87db-8c721946709c"
+                },
+                {
+                    "description": "PTH pad 1 [IN] of JP1",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 151.0411
+                    },
+                    "uuid": "bb56728b-0055-4c1f-97b5-292dd8fc982f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.6445,
+                "y": 151.0411
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 145.9611
+                    },
+                    "uuid": "4725ae78-93cc-4e62-b750-e0fd35f7a648"
+                },
+                {
+                    "description": "PTH pad 3 [VDD] of JP1",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 145.9611
+                    },
+                    "uuid": "add63a53-86b5-4a90-8f06-35f2c777d1a5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.8604,
+                "y": 145.9611
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 151.0411
+                    },
+                    "uuid": "0e6aba2b-2d61-48e4-a50e-e09ceeebdd4a"
+                },
+                {
+                    "description": "PTH pad 3 [OUT] of JP2",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 151.0411
+                    },
+                    "uuid": "22da71d4-b7f7-44ba-b7a5-dbcfbd058916"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.1286,
+                "y": 151.0411
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 145.9611
+                    },
+                    "uuid": "b9ac19ff-a94c-4805-95b9-c6f228ba20f7"
+                },
+                {
+                    "description": "PTH pad 1 [VDD] of JP2",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 145.9611
+                    },
+                    "uuid": "9fa5c7fb-630d-4f56-8509-9f840e26dc8b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.3445,
+                "y": 145.9611
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 145.9611
+                    },
+                    "uuid": "b9ac19ff-a94c-4805-95b9-c6f228ba20f7"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of JP2",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 148.5011
+                    },
+                    "uuid": "1885f7b5-aeff-4912-a0bd-879268544c3b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.3445,
+                "y": 148.5011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 151.0411
+                    },
+                    "uuid": "a3ffad52-3698-4452-858d-69277b5548e0"
+                },
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 153.4541
+                    },
+                    "uuid": "f5a200cc-df74-4532-ac47-600e21ea66e5"
+                }
+            ],
+            "pos": {
+                "x": 205.750427,
+                "y": 153.543734
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 143.4211
+                    },
+                    "uuid": "c7c3f52f-5444-48a6-b8ae-a9c5eb55052e"
+                },
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 211.9155,
+                        "y": 143.6891
+                    },
+                    "uuid": "b7c97590-8392-475a-bb8d-3cef41d180c7"
+                }
+            ],
+            "pos": {
+                "x": 212.233616,
+                "y": 143.435563
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 211.9155,
+                        "y": 143.6891
+                    },
+                    "uuid": "b7c97590-8392-475a-bb8d-3cef41d180c7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.9155,
+                "y": 143.6891
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 145.5801
+                    },
+                    "uuid": "2cae9397-5cd9-450b-af9e-a50609c4f77d"
+                },
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "ca52939f-ee4b-4ddc-9530-9490b0e646c7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.4945,
+                "y": 146.807792
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "5c651098-ff65-4b28-b02a-375476afaa45"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.446996,
+                "y": 150.048604
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 150.0011
+                    },
+                    "uuid": "9d7d9b5d-ebcd-4df4-b3f1-5743d52c5f2a"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.4945,
+                "y": 150.096727
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 146.0011
+                    },
+                    "uuid": "5c92efe6-3057-4fe5-8369-84e1c01145a7"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.4945,
+                "y": 150.0011
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "d4aadcdc-b442-4b01-942c-0dc83f656fba"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.4945,
+                "y": 151.0011
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.9285,
+                        "y": 151.1891
+                    },
+                    "uuid": "38a4bdd8-f9be-48f9-8535-a273798d93d0"
+                },
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.049314,
+                "y": 151.10453
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 208.2945,
+                        "y": 145.6011
+                    },
+                    "uuid": "f42c10a9-ddb4-469b-907a-4fd0d4a45615"
+                },
+                {
+                    "description": "NPTH pad of UNK_HOLE_0",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 144.6911
+                    },
+                    "uuid": "9a206767-fc6e-4657-b60b-2ed6d5f17987"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 144.275727
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 145.5801
+                    },
+                    "uuid": "2cae9397-5cd9-450b-af9e-a50609c4f77d"
+                },
+                {
+                    "description": "PTH pad 3 [VDD] of JP1",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 145.9611
+                    },
+                    "uuid": "add63a53-86b5-4a90-8f06-35f2c777d1a5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.7571,
+                "y": 145.631264
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 145.5801
+                    },
+                    "uuid": "2cae9397-5cd9-450b-af9e-a50609c4f77d"
+                },
+                {
+                    "description": "Pad NC [<no net>] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 146.8011
+                    },
+                    "uuid": "c6ceb0af-4182-46ec-8f00-38a511c2ca14"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.549905,
+                "y": 146.807792
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "ca52939f-ee4b-4ddc-9530-9490b0e646c7"
+                },
+                {
+                    "description": "Pad NC [<no net>] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 146.8011
+                    },
+                    "uuid": "c6ceb0af-4182-46ec-8f00-38a511c2ca14"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4945,
+                "y": 146.149501
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "ca52939f-ee4b-4ddc-9530-9490b0e646c7"
+                },
+                {
+                    "description": "Pad LEDVDD [VDD] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "906c3709-91e5-41c1-833f-128243832586"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4945,
+                "y": 147.849501
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "ca52939f-ee4b-4ddc-9530-9490b0e646c7"
+                },
+                {
+                    "description": "Pad VSS [GND] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "aeea9d10-5dda-43e2-b2a3-50ac0e441c6d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4945,
+                "y": 149.549501
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                },
+                {
+                    "description": "Pad DO [N$1] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "07cfe778-12a3-43d0-8b8d-9d183174b678"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.94332,
+                "y": 150.096727
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "5c651098-ff65-4b28-b02a-375476afaa45"
+                },
+                {
+                    "description": "Pad DO [N$1] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "07cfe778-12a3-43d0-8b8d-9d183174b678"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.6429,
+                "y": 150.8527
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 150.0011
+                    },
+                    "uuid": "9d7d9b5d-ebcd-4df4-b3f1-5743d52c5f2a"
+                },
+                {
+                    "description": "Pad DO [N$1] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "07cfe778-12a3-43d0-8b8d-9d183174b678"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.4945,
+                "y": 150.0011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 151.4221
+                    },
+                    "uuid": "f8cbdcbd-57ef-4fae-8b2c-d75896f3d26f"
+                },
+                {
+                    "description": "PTH pad 3 [OUT] of JP2",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 151.0411
+                    },
+                    "uuid": "22da71d4-b7f7-44ba-b7a5-dbcfbd058916"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.238457,
+                "y": 150.60367
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 146.0011
+                    },
+                    "uuid": "5c92efe6-3057-4fe5-8369-84e1c01145a7"
+                },
+                {
+                    "description": "Pad DO [N$1] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "07cfe778-12a3-43d0-8b8d-9d183174b678"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.4945,
+                "y": 149.5495
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 146.0011
+                    },
+                    "uuid": "5c92efe6-3057-4fe5-8369-84e1c01145a7"
+                },
+                {
+                    "description": "Pad DI [N$2] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "8d289574-80bb-434e-8fc8-ec5d9a437ea0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.4945,
+                "y": 147.8495
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 146.0011
+                    },
+                    "uuid": "5c92efe6-3057-4fe5-8369-84e1c01145a7"
+                },
+                {
+                    "description": "Pad VDD [N$8] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 146.8011
+                    },
+                    "uuid": "cad3feb1-8816-45ed-9eb1-716f131810b9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.4945,
+                "y": 146.1495
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad NC [<no net>] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 146.8011
+                    },
+                    "uuid": "c6ceb0af-4182-46ec-8f00-38a511c2ca14"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.096098,
+                "y": 146.602975
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad LEDVDD [VDD] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "906c3709-91e5-41c1-833f-128243832586"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.998148,
+                "y": 147.8495
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad VSS [GND] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 207.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "aeea9d10-5dda-43e2-b2a3-50ac0e441c6d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.174924,
+                "y": 149.549501
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad DO [N$1] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 150.2011
+                    },
+                    "uuid": "07cfe778-12a3-43d0-8b8d-9d183174b678"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.814076,
+                "y": 149.5495
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad DI [N$2] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "8d289574-80bb-434e-8fc8-ec5d9a437ea0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.0945,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 148.5011
+                    },
+                    "uuid": "5ff6b5de-8501-46ea-aa30-57bfe65d8a7f"
+                },
+                {
+                    "description": "Pad VDD [N$8] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 211.9945,
+                        "y": 146.8011
+                    },
+                    "uuid": "cad3feb1-8816-45ed-9eb1-716f131810b9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.814075,
+                "y": 147.452698
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 208.2945,
+                        "y": 145.6011
+                    },
+                    "uuid": "f42c10a9-ddb4-469b-907a-4fd0d4a45615"
+                },
+                {
+                    "description": "Pad 1 [N$8] of C1 on F.Cu",
+                    "pos": {
+                        "x": 212.0405,
+                        "y": 144.5641
+                    },
+                    "uuid": "41bd0e46-eac8-46c7-a983-b78d5f241884"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.109678,
+                "y": 144.275727
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

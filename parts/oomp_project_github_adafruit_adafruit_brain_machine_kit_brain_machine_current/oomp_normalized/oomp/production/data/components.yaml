@@ -1,0 +1,482 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: '+0'
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 217.8685
+    y_mm: -142.0241
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: VCC
+    x_mm: 217.8685
+    y_mm: 142.0241
+- reference: C1
+  value: 1.0uF
+  footprint: working-import-fps:E2,5-5
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 193.4845
+    y_mm: -142.2781
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: thru_hole
+    net: N$1
+    x_mm: 193.4845
+    y_mm: 143.5481
+  - name: '-'
+    type: thru_hole
+    net: GND
+    x_mm: 193.4845
+    y_mm: 141.0081
+- reference: C2
+  value: 1.0uF
+  footprint: working-import-fps:E2,5-5
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 187.8965
+    y_mm: -142.2781
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: thru_hole
+    net: N$3
+    x_mm: 187.8965
+    y_mm: 143.5481
+  - name: '-'
+    type: thru_hole
+    net: GND
+    x_mm: 187.8965
+    y_mm: 141.0081
+- reference: HYPHEN0
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 227.0125
+    y_mm: -141.7701
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 227.0125
+    y_mm: 141.7701
+- reference: IC1
+  value: ATTINY25-20P
+  footprint: working-import-fps:DIL08
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 208.9785
+    y_mm: -146.5961
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: RST
+    x_mm: 212.7885
+    y_mm: 142.7861
+  - name: '2'
+    type: thru_hole
+    net: N$8
+    x_mm: 210.2485
+    y_mm: 142.7861
+  - name: '3'
+    type: thru_hole
+    net: null
+    x_mm: 207.7085
+    y_mm: 142.7861
+  - name: '4'
+    type: thru_hole
+    net: GND
+    x_mm: 205.1685
+    y_mm: 142.7861
+  - name: '5'
+    type: thru_hole
+    net: MOSI
+    x_mm: 205.1685
+    y_mm: 150.4061
+  - name: '6'
+    type: thru_hole
+    net: MISO
+    x_mm: 207.7085
+    y_mm: 150.4061
+  - name: '7'
+    type: thru_hole
+    net: SCK
+    x_mm: 210.2485
+    y_mm: 150.4061
+  - name: '8'
+    type: thru_hole
+    net: VCC
+    x_mm: 212.7885
+    y_mm: 150.4061
+- reference: ISP0
+  value: AVRISP-6
+  footprint: working-import-fps:AVRISP
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 208.9785
+    y_mm: -154.9781
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: MISO
+    x_mm: 211.5185
+    y_mm: 153.7081
+  - name: '2'
+    type: thru_hole
+    net: VCC
+    x_mm: 211.5185
+    y_mm: 156.2481
+  - name: '3'
+    type: thru_hole
+    net: SCK
+    x_mm: 208.9785
+    y_mm: 153.7081
+  - name: '4'
+    type: thru_hole
+    net: MOSI
+    x_mm: 208.9785
+    y_mm: 156.2481
+  - name: '5'
+    type: thru_hole
+    net: RST
+    x_mm: 206.4385
+    y_mm: 153.7081
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 206.4385
+    y_mm: 156.2481
+- reference: L+0
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 236.4105
+    y_mm: -150.4061
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: LEYE+
+    x_mm: 236.4105
+    y_mm: 150.4061
+- reference: L-0
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 236.4105
+    y_mm: -142.5321
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 236.4105
+    y_mm: 142.5321
+- reference: ON/OFF0
+  value: ''
+  footprint: working-import-fps:B3F-10XX
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 224.9805
+    y_mm: -149.8981
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: RST
+    x_mm: 222.7199
+    y_mm: 153.1493
+  - name: '2'
+    type: thru_hole
+    net: RST
+    x_mm: 222.7199
+    y_mm: 146.6469
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 227.2411
+    y_mm: 153.1493
+  - name: '4'
+    type: thru_hole
+    net: GND
+    x_mm: 227.2411
+    y_mm: 146.6469
+- reference: R1
+  value: 1.0k
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 201.8665
+    y_mm: -148.8821
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: MOSI
+    x_mm: 201.8665
+    y_mm: 153.9621
+  - name: '2'
+    type: thru_hole
+    net: N$1
+    x_mm: 201.8665
+    y_mm: 143.8021
+- reference: R2
+  value: 1.0k
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 198.8185
+    y_mm: -148.8821
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: MISO
+    x_mm: 198.8185
+    y_mm: 153.9621
+  - name: '2'
+    type: thru_hole
+    net: N$3
+    x_mm: 198.8185
+    y_mm: 143.8021
+- reference: R3
+  value: 47ohm
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 216.0905
+    y_mm: -151.1681
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: SCK
+    x_mm: 216.0905
+    y_mm: 146.0881
+  - name: '2'
+    type: thru_hole
+    net: N$9
+    x_mm: 216.0905
+    y_mm: 156.2481
+- reference: R4
+  value: 47ohm
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 219.1385
+    y_mm: -151.1681
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$8
+    x_mm: 219.1385
+    y_mm: 146.0881
+  - name: '2'
+    type: thru_hole
+    net: LEYE+
+    x_mm: 219.1385
+    y_mm: 156.2481
+- reference: R+0
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 236.4105
+    y_mm: -146.5961
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$9
+    x_mm: 236.4105
+    y_mm: 146.5961
+- reference: R-0
+  value: ''
+  footprint: working-import-fps:1X01
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 236.4105
+    y_mm: -154.2161
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 236.4105
+    y_mm: 154.2161
+- reference: X1
+  value: STEREOJACK
+  footprint: working-import-fps:STX3100
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 190.6905
+    y_mm: -157.2641
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 185.7905
+    y_mm: 154.5641
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 195.7905
+    y_mm: 154.5641
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 190.7905
+    y_mm: 149.5641
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 190.7905
+    y_mm: 154.5641
+  - name: '2'
+    type: thru_hole
+    net: N$3
+    x_mm: 185.6905
+    y_mm: 149.5641
+  - name: '3'
+    type: thru_hole
+    net: N$3
+    x_mm: 188.3905
+    y_mm: 149.5641
+  - name: '4'
+    type: thru_hole
+    net: N$1
+    x_mm: 193.1905
+    y_mm: 149.5641
+  - name: '5'
+    type: thru_hole
+    net: N$1
+    x_mm: 195.8905
+    y_mm: 149.5641
+skipped_components:
+- reference: U$1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_0
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_7
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_8
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_9
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

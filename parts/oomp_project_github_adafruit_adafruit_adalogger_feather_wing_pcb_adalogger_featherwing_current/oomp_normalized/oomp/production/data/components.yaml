@@ -1,0 +1,796 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: B1
+  value: cr1220
+  footprint: working-import-fps:CR1220-2
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 194.6275
+    y_mm: -147.1041
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 191.1275
+    y_mm: 147.1041
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 198.5775
+    y_mm: 147.1041
+  - name: +
+    type: smd
+    net: CR1220
+    x_mm: 202.9175
+    y_mm: 147.1041
+  - name: '-'
+    type: smd
+    net: GND
+    x_mm: 187.0275
+    y_mm: 147.1041
+- reference: C1
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 215.8365
+    y_mm: -153.2001
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$1
+    x_mm: 216.7865
+    y_mm: 153.2001
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 214.8865
+    y_mm: 153.2001
+- reference: C2
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 209.3595
+    y_mm: -153.8351
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +3V3
+    x_mm: 210.3095
+    y_mm: 153.8351
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 208.4095
+    y_mm: 153.8351
+- reference: IC1
+  value: PCF8523T
+  footprint: working-import-fps:SOIC8_150MIL
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 211.7725
+    y_mm: -149.6441
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$7
+    x_mm: 209.1725
+    y_mm: 147.7391
+  - name: '2'
+    type: smd
+    net: N$8
+    x_mm: 209.1725
+    y_mm: 149.0091
+  - name: '3'
+    type: smd
+    net: CR1220
+    x_mm: 209.1725
+    y_mm: 150.2791
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 209.1725
+    y_mm: 151.5491
+  - name: '5'
+    type: smd
+    net: SDA
+    x_mm: 214.3725
+    y_mm: 151.5491
+  - name: '6'
+    type: smd
+    net: SCL
+    x_mm: 214.3725
+    y_mm: 150.2791
+  - name: '7'
+    type: smd
+    net: INT1
+    x_mm: 214.3725
+    y_mm: 149.0091
+  - name: '8'
+    type: smd
+    net: N$1
+    x_mm: 214.3725
+    y_mm: 147.7391
+- reference: INT1
+  value: ''
+  footprint: working-import-fps:1X01_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 205.2955
+    y_mm: -149.5171
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: INT1
+    x_mm: 205.2955
+    y_mm: 149.5171
+- reference: JP1
+  value: ''
+  footprint: working-import-fps:1X11_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  lcsc_part_number: C2894934
+  manufacturer: HCTL(华灿天禄)
+  manufacturer_part_number: PZ254-1-11-Z-8.5
+  position:
+    x_mm: 216.3445
+    y_mm: -140.3731
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: EN
+    x_mm: 203.6445
+    y_mm: 140.3731
+  - name: '2'
+    type: thru_hole
+    net: USB
+    x_mm: 206.1845
+    y_mm: 140.3731
+  - name: '3'
+    type: thru_hole
+    net: N
+    x_mm: 208.7245
+    y_mm: 140.3731
+  - name: '4'
+    type: thru_hole
+    net: M
+    x_mm: 211.2645
+    y_mm: 140.3731
+  - name: '5'
+    type: thru_hole
+    net: L
+    x_mm: 213.8045
+    y_mm: 140.3731
+  - name: '6'
+    type: thru_hole
+    net: CS
+    x_mm: 216.3445
+    y_mm: 140.3731
+  - name: '7'
+    type: thru_hole
+    net: J
+    x_mm: 218.8845
+    y_mm: 140.3731
+  - name: '8'
+    type: thru_hole
+    net: I
+    x_mm: 221.4245
+    y_mm: 140.3731
+  - name: '9'
+    type: thru_hole
+    net: H
+    x_mm: 223.9645
+    y_mm: 140.3731
+  - name: '10'
+    type: thru_hole
+    net: SCL
+    x_mm: 226.5045
+    y_mm: 140.3731
+  - name: '11'
+    type: thru_hole
+    net: SDA
+    x_mm: 229.0445
+    y_mm: 140.3731
+- reference: JP2
+  value: ''
+  footprint: working-import-fps:1X16_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+  lcsc_part_number: C7501270
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-16PZZ
+  position:
+    x_mm: 209.9945
+    y_mm: -156.6291
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: G
+    x_mm: 229.0445
+    y_mm: 156.6291
+  - name: '2'
+    type: thru_hole
+    net: TX
+    x_mm: 226.5045
+    y_mm: 156.6291
+  - name: '3'
+    type: thru_hole
+    net: RX
+    x_mm: 223.9645
+    y_mm: 156.6291
+  - name: '4'
+    type: thru_hole
+    net: MISO
+    x_mm: 221.4245
+    y_mm: 156.6291
+  - name: '5'
+    type: thru_hole
+    net: MOSI
+    x_mm: 218.8845
+    y_mm: 156.6291
+  - name: '6'
+    type: thru_hole
+    net: SCK
+    x_mm: 216.3445
+    y_mm: 156.6291
+  - name: '7'
+    type: thru_hole
+    net: F
+    x_mm: 213.8045
+    y_mm: 156.6291
+  - name: '8'
+    type: thru_hole
+    net: E
+    x_mm: 211.2645
+    y_mm: 156.6291
+  - name: '9'
+    type: thru_hole
+    net: D
+    x_mm: 208.7245
+    y_mm: 156.6291
+  - name: '10'
+    type: thru_hole
+    net: C
+    x_mm: 206.1845
+    y_mm: 156.6291
+  - name: '11'
+    type: thru_hole
+    net: B
+    x_mm: 203.6445
+    y_mm: 156.6291
+  - name: '12'
+    type: thru_hole
+    net: A
+    x_mm: 201.1045
+    y_mm: 156.6291
+  - name: '13'
+    type: thru_hole
+    net: GND
+    x_mm: 198.5645
+    y_mm: 156.6291
+  - name: '14'
+    type: thru_hole
+    net: AREF
+    x_mm: 196.0245
+    y_mm: 156.6291
+  - name: '15'
+    type: thru_hole
+    net: +3V3
+    x_mm: 193.4845
+    y_mm: 156.6291
+  - name: '16'
+    type: thru_hole
+    net: RESET
+    x_mm: 190.9445
+    y_mm: 156.6291
+- reference: JP3
+  value: ''
+  footprint: working-import-fps:1X01_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 203.6445
+    y_mm: -142.5321
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: VBAT
+    x_mm: 203.6445
+    y_mm: 142.5321
+- reference: MS1
+  value: FEATHERWING_NODIM
+  footprint: working-import-fps:FEATHERWING_NODIM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 184.5945
+    y_mm: -159.9311
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 232.8545
+    y_mm: 139.6111
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 232.8545
+    y_mm: 157.3911
+  - name: '1'
+    type: thru_hole
+    net: RESET
+    x_mm: 190.9445
+    y_mm: 158.6611
+  - name: '2'
+    type: thru_hole
+    net: +3V3
+    x_mm: 193.4845
+    y_mm: 158.6611
+  - name: '3'
+    type: thru_hole
+    net: AREF
+    x_mm: 196.0245
+    y_mm: 158.6611
+  - name: '4'
+    type: thru_hole
+    net: GND
+    x_mm: 198.5645
+    y_mm: 158.6611
+  - name: '5'
+    type: thru_hole
+    net: A
+    x_mm: 201.1045
+    y_mm: 158.6611
+  - name: '6'
+    type: thru_hole
+    net: B
+    x_mm: 203.6445
+    y_mm: 158.6611
+  - name: '7'
+    type: thru_hole
+    net: C
+    x_mm: 206.1845
+    y_mm: 158.6611
+  - name: '8'
+    type: thru_hole
+    net: D
+    x_mm: 208.7245
+    y_mm: 158.6611
+  - name: '9'
+    type: thru_hole
+    net: E
+    x_mm: 211.2645
+    y_mm: 158.6611
+  - name: '10'
+    type: thru_hole
+    net: F
+    x_mm: 213.8045
+    y_mm: 158.6611
+  - name: '11'
+    type: thru_hole
+    net: SCK
+    x_mm: 216.3445
+    y_mm: 158.6611
+  - name: '12'
+    type: thru_hole
+    net: MOSI
+    x_mm: 218.8845
+    y_mm: 158.6611
+  - name: '13'
+    type: thru_hole
+    net: MISO
+    x_mm: 221.4245
+    y_mm: 158.6611
+  - name: '14'
+    type: thru_hole
+    net: RX
+    x_mm: 223.9645
+    y_mm: 158.6611
+  - name: '15'
+    type: thru_hole
+    net: TX
+    x_mm: 226.5045
+    y_mm: 158.6611
+  - name: '16'
+    type: thru_hole
+    net: G
+    x_mm: 229.0445
+    y_mm: 158.6611
+  - name: '17'
+    type: thru_hole
+    net: SDA
+    x_mm: 229.0445
+    y_mm: 138.3411
+  - name: '18'
+    type: thru_hole
+    net: SCL
+    x_mm: 226.5045
+    y_mm: 138.3411
+  - name: '19'
+    type: thru_hole
+    net: H
+    x_mm: 223.9645
+    y_mm: 138.3411
+  - name: '20'
+    type: thru_hole
+    net: I
+    x_mm: 221.4245
+    y_mm: 138.3411
+  - name: '21'
+    type: thru_hole
+    net: J
+    x_mm: 218.8845
+    y_mm: 138.3411
+  - name: '22'
+    type: thru_hole
+    net: CS
+    x_mm: 216.3445
+    y_mm: 138.3411
+  - name: '23'
+    type: thru_hole
+    net: L
+    x_mm: 213.8045
+    y_mm: 138.3411
+  - name: '24'
+    type: thru_hole
+    net: M
+    x_mm: 211.2645
+    y_mm: 138.3411
+  - name: '25'
+    type: thru_hole
+    net: N
+    x_mm: 208.7245
+    y_mm: 138.3411
+  - name: '26'
+    type: thru_hole
+    net: USB
+    x_mm: 206.1845
+    y_mm: 138.3411
+  - name: '27'
+    type: thru_hole
+    net: EN
+    x_mm: 203.6445
+    y_mm: 138.3411
+  - name: '28'
+    type: thru_hole
+    net: VBAT
+    x_mm: 201.1045
+    y_mm: 138.3411
+  - name: P$1
+    type: thru_hole
+    net: null
+    x_mm: 187.1345
+    y_mm: 139.6111
+  - name: P$2
+    type: thru_hole
+    net: null
+    x_mm: 187.1345
+    y_mm: 157.3911
+- reference: R1
+  value: 10K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 213.2965
+    y_mm: -153.8351
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: SDA
+    x_mm: 213.2965
+    y_mm: 152.9851
+  - name: '2'
+    type: smd
+    net: +3V3
+    x_mm: 213.2965
+    y_mm: 154.6851
+- reference: R2
+  value: 10K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 211.8995
+    y_mm: -153.8351
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: SCL
+    x_mm: 211.8995
+    y_mm: 152.9851
+  - name: '2'
+    type: smd
+    net: +3V3
+    x_mm: 211.8995
+    y_mm: 154.6851
+- reference: R3
+  value: 100K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_100000_ohm
+  lcsc_part_number: C25803
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1003T5E
+  position:
+    x_mm: 216.7255
+    y_mm: -147.2311
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: SD_CS
+    x_mm: 216.7255
+    y_mm: 146.3811
+  - name: '2'
+    type: smd
+    net: +3V3
+    x_mm: 216.7255
+    y_mm: 148.0811
+- reference: R4
+  value: 1K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_1000_ohm
+  lcsc_part_number: C21190
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1001T5E
+  position:
+    x_mm: 216.7255
+    y_mm: -150.2791
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +3V3
+    x_mm: 216.7255
+    y_mm: 149.4291
+  - name: '2'
+    type: smd
+    net: N$1
+    x_mm: 216.7255
+    y_mm: 151.1291
+- reference: SDCS0
+  value: ''
+  footprint: working-import-fps:1X01_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 216.9795
+    y_mm: -144.6911
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: SD_CS
+    x_mm: 216.9795
+    y_mm: 144.6911
+- reference: SW1
+  value: KMR2
+  footprint: working-import-fps:BTN_KMR2_4.6X2.8
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 205.0415
+    y_mm: -152.1841
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: A
+    type: smd
+    net: GND
+    x_mm: 202.9915
+    y_mm: 152.9841
+  - name: A'
+    type: smd
+    net: GND
+    x_mm: 207.0915
+    y_mm: 152.9841
+  - name: B
+    type: smd
+    net: RESET
+    x_mm: 202.9915
+    y_mm: 151.3841
+  - name: B'
+    type: smd
+    net: RESET
+    x_mm: 207.0915
+    y_mm: 151.3841
+- reference: X4
+  value: microsd
+  footprint: working-import-fps:MICROSD
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 218.3765
+    y_mm: -155.6131
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: null
+    x_mm: 229.0165
+    y_mm: 146.6131
+  - name: '2'
+    type: smd
+    net: SD_CS
+    x_mm: 228.6165
+    y_mm: 147.7131
+  - name: '3'
+    type: smd
+    net: MOSI
+    x_mm: 229.0165
+    y_mm: 148.8131
+  - name: '4'
+    type: smd
+    net: +3V3
+    x_mm: 229.4165
+    y_mm: 149.9131
+  - name: '5'
+    type: smd
+    net: SCK
+    x_mm: 229.0165
+    y_mm: 151.0131
+  - name: '6'
+    type: smd
+    net: GND
+    x_mm: 229.4165
+    y_mm: 152.1131
+  - name: '7'
+    type: smd
+    net: MISO
+    x_mm: 229.0165
+    y_mm: 153.2131
+  - name: '8'
+    type: smd
+    net: null
+    x_mm: 229.0165
+    y_mm: 154.3131
+  - name: CD1
+    type: smd
+    net: null
+    x_mm: 218.8165
+    y_mm: 153.6131
+  - name: CD2
+    type: smd
+    net: null
+    x_mm: 218.8165
+    y_mm: 147.6131
+  - name: MT1
+    type: smd
+    net: GND
+    x_mm: 231.9165
+    y_mm: 155.2131
+  - name: MT2
+    type: smd
+    net: GND
+    x_mm: 232.8165
+    y_mm: 142.0131
+- reference: Y1
+  value: 32khz
+  footprint: working-import-fps:CRYSTAL_8X3.8
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.7405
+    y_mm: -144.1831
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: P$1
+    type: smd
+    net: N$8
+    x_mm: 206.9905
+    y_mm: 145.7831
+  - name: P$2
+    type: smd
+    net: null
+    x_mm: 212.4905
+    y_mm: 145.7831
+  - name: P$3
+    type: smd
+    net: null
+    x_mm: 212.4905
+    y_mm: 142.5831
+  - name: P$4
+    type: smd
+    net: N$7
+    x_mm: 206.9905
+    y_mm: 142.5831
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: SJ1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
