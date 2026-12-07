@@ -575,13 +575,18 @@ def _imported_semiconductor_match(component, fields, value, footprint, mpn):
     if len(numbers) != len(pads):
         return ""
     if (footprint in {"sot23_5", "sot23_5l", "sot23_dbv"} and numbers == set("12345")
-            and maker in {"", "diodes", "diodes_incorporated"} and mpn in {"", "ap2112k_3_3", "ap2112k_3_3trg1"}):
-        aliases = {"ap2112k_3_3", "ap2112k_3_3v", "ap2112_3_3", "ap2112_3_3v", "ap2112k_3_3trg1"}
-        if value in aliases or (value == "3_3v" and symbol == "v_reg_ap2112k_3_3v"):
-            pins = {pin["number"]: normalize_text(pin["name"]) for pin in unit.get("pins", [])}
-            if (pins.get("1") in {"in", "vin"} and pins.get("2") == "gnd"
-                    and pins.get("3") in {"en", "enable"} and pins.get("4", "nc") in {"", "nc", "p4"}
-                    and pins.get("5") in {"out", "vout"}):
+            and maker in {"", "diodes", "diodes_incorporated"}):
+        pins = {pin["number"]: normalize_text(pin["name"]) for pin in unit.get("pins", [])}
+        if (pins.get("1") in {"in", "vin"} and pins.get("2") == "gnd"
+                and pins.get("3") in {"en", "enable"} and pins.get("4", "nc") in {"", "nc", "p4"}
+                and pins.get("5") in {"out", "vout"}):
+            if (value in {"ap2127k_3_3", "ap2127_3_3k", "ap2127k_3_3trg1"}
+                    and mpn in {"", "ap2127k_3_3trg1"} and supplier in {"", "c156285"}
+                    and not any(p.get("net") for p in pads if p["number"] == "4")):
+                return "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1"
+            aliases = {"ap2112k_3_3", "ap2112k_3_3v", "ap2112_3_3", "ap2112_3_3v", "ap2112k_3_3trg1"}
+            if (mpn in {"", "ap2112k_3_3", "ap2112k_3_3trg1"}
+                    and (value in aliases or (value == "3_3v" and symbol == "v_reg_ap2112k_3_3v"))):
                 return KNOWN_PART_ALIASES["ap2112k_3_3"]
     if (footprint == "sod_323" and symbol == "diode_schottky_bat60a" and numbers == {"A", "C"}
             and value in {"bat60a", "3a_10v_280mv"} and mpn in {"", "bat60a"}

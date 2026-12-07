@@ -125,6 +125,51 @@ def test_board_features_require_evidence_in_matching_and_production(index):
         assert match_component(index, c)['status'] == 'unmatched'
 
 
+def test_plated_probe_pad_precedes_mounting_classification(index):
+    part = imported('TP1', 'TP_15TH', 'TEST-POINTTP_15TH_THRU', [('P$1', 0, 0)])
+    part['pcb'].update(is_mounting_hole=True)
+    part['pcb']['pads'][0].update(type='thru_hole', net='VREF')
+    result = match_component(index, part)
+    assert result['status'] == 'not_applicable'
+    assert result['reasons'] == ['Bare plated test point.']
+    assert _automatic_skip_reasons('TP1', part['pcb']) == result['reasons']
+
+
+def test_ap2127_fixed_voltage_needs_the_correct_pinout(index):
+    part = imported('IC1', 'SOT23-5', 'AP2127K-3.3', [(str(i), i, 0) for i in range(1, 6)])
+    unit = part['schematic']['units'][0]
+    unit['pins'] = [dict(number=str(i), name=name) for i, name in enumerate(('IN', 'GND', 'EN', 'P4', 'OUT'), 1)]
+    assert match_component(index, part)['oomp_id'].endswith('diodes_ap2127k_3_3trg1')
+    part['pcb']['pads'][3]['net'] = 'FB'
+    assert not match_component(index, part)['accepted']
+    del part['pcb']['pads'][3]['net']
+    unit['properties']['Value'] = 'AP2127K-1.8'
+    assert not match_component(index, part)['accepted']
+
+
+@pytest.mark.parametrize('ref, name, value', [
+    ('TP1', 'Keystone_5010_TestPoint_Loop', 'TestPoint'),
+    ('SJ1', 'PinHeader_1x02_P2.54mm', 'Jumper_2_NO'),
+    ('E1', 'ANT_2450AT18B100', '2.4GHz'),
+    ('X1', 'USB-C-16P-2LAYER-PADS', 'USB type C'),
+    ('U$2', 'BEAGLEBONE_SHIELD', 'BEAGLEBONE_OUTLINE'),
+    ('JP1', 'PADS-8', 'Optional header'),
+])
+def test_fitted_parts_and_uncertain_footprints_stay_eligible(index, ref, name, value):
+    part = imported(ref, name, value, [('1', 0, 0), ('2', 1, 0)])
+    assert match_component(index, part)['status'] != 'not_applicable'
+    assert not _automatic_skip_reasons(ref, part['pcb'])
+
+
+def test_identification_mark_requires_an_unconnected_pad(index):
+    part = imported('DEV0', 'PRODUCT_IDENT_PASTE_SILK', 'PROD_ID_PASTE_SILK', [('1', 0, 0)])
+    assert match_component(index, part)['status'] == 'not_applicable'
+    part['pcb']['pads'][0]['net'] = 'VCC'
+    assert match_component(index, part)['status'] != 'not_applicable'
+    del part['pcb']['pads']
+    assert match_component(index, part)['status'] != 'not_applicable'
+
+
 @pytest.mark.parametrize(('side', 'angle'), [('F.Cu', 90), ('B.Cu', 90)])
 def test_led_registration_preserves_cathode(side, angle):
     master = sx.parse('(footprint led (pad "1" smd rect (at -0.75 0)) (pad "2" smd rect (at 0.75 0)))')
