@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "dacc91998da9868119c636f2b7f0e11ffd3c2c41ac54d57f754c5e5464a56489",
+  "analysis_sha256": "a4474dce93bd55278294fa09255bd50aa9f28414cf0f710aceaaefb486ab6c43",
   "pcb_sha256": "78ec8507a39b62caf9133fb96378c28bf4acc8cfd6773d3f21b6828ae8d73de0",
   "references": {
     "#GND1": {
@@ -1370,7 +1370,7 @@
       "candidates": []
     },
     "JP1": {
-      "status": "not_applicable",
+      "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1382,9 +1382,45 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Component family was inferred, but package size was not."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0201",
+          "score": 0.1455,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0402",
+          "score": 0.1455,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0603",
+          "score": 0.1455,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0805",
+          "score": 0.1455,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206",
+          "score": 0.1455,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
     },
     "JP3": {
       "status": "unmatched",
@@ -1637,7 +1673,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed test pad."
       ],
       "candidates": []
     },
@@ -1654,7 +1690,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed test pad."
       ],
       "candidates": []
     },

@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "4541be14653561ff04e0ab1c1b8d065a78221775493a68b5bf954421be7475f8",
+  "analysis_sha256": "d611de3f303b37d760f5206f73bb3666a48fb8e9bf8c40255893b441f81a1736",
   "pcb_sha256": "51a70f15265301b5081f391b8ec95a1fe06c95bf95baef68f021c967b2f0a140",
   "references": {
     "#GND1": {
@@ -1305,7 +1305,7 @@
       "candidates": []
     },
     "TP1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1317,45 +1317,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Bare plated test point."
       ],
-      "candidates": [
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.4235,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-          "score": 0.4208,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.4208,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_unplated",
-          "score": 0.416,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4157,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "U1": {
       "status": "unmatched",

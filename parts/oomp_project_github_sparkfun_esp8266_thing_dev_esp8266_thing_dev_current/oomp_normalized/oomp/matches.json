@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "f58014e79d9adae438e6e11befc1cf2813b23d75f2fff0e44746af945c9fa239",
+  "analysis_sha256": "cb559b6cc52161ddfa67767ce539bfff432051a13900c5e00af2b601d8872c39",
   "pcb_sha256": "687bc53a1027765a1e754da5ef98861b27b94621379f43f432fd6ee2e61b77b6",
   "references": {
     "#GND1": {
@@ -1087,7 +1087,7 @@
       "candidates": []
     },
     "E1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1099,7 +1099,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Printed RF antenna and feed."
       ],
       "candidates": []
     },
@@ -1841,7 +1841,7 @@
       "candidates": []
     },
     "SJ2": {
-      "status": "not_applicable",
+      "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1853,12 +1853,12 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "No supported OOMP component family could be inferred."
       ],
       "candidates": []
     },
     "SJ3": {
-      "status": "not_applicable",
+      "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1870,15 +1870,15 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "No supported OOMP component family could be inferred."
       ],
       "candidates": []
     },
     "SJ4": {
-      "status": "not_applicable",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
       "inferred": {
         "kind": null,
@@ -1887,7 +1887,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
       "candidates": []
     },
