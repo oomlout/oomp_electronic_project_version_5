@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "c8e2d79845741deb64ec7918a447910347aa47016af5244f5533e19b7808fa5c",
+  "analysis_sha256": "a739ee022e67dc61c6c99f27bc614ada47bb9b27a3952b1bb249e8add5788de8",
   "pcb_sha256": "9eb6db2669d4901ba37a04713708159820c4e4eb6aae11726d9155347e3573fd",
   "references": {
     "#FRAME1": {
@@ -1397,7 +1397,7 @@
       "candidates": []
     },
     "GROUND1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1409,7 +1409,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Two exposed solder-jumper lands."
       ],
       "candidates": []
     },
@@ -1856,7 +1856,7 @@
       "candidates": []
     },
     "RESET-EN0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1868,45 +1868,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Two exposed solder-jumper lands."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0201_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_ohm",
-          "score": 0.0941,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "RXLED0": {
       "status": "matched",
