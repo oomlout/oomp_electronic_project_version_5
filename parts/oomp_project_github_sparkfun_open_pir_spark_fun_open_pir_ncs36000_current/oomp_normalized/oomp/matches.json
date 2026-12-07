@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "f1ca3c6451ef67e3c2abb3fbbfb51c9540a4511c62b3ebf2359740f1af36d7fd",
+  "analysis_sha256": "ae4dc939be9fc19fefc7a9a19c4e3132d952f146133a4bd68b9463b4fd0222c0",
   "pcb_sha256": "12f8f02a86b1cacce7cf785566538e0c76d6a842d95081e61fcbb42f84d024f0",
   "references": {
     "#GND1": {
@@ -846,7 +846,7 @@
       "candidates": []
     },
     "SJ1": {
-      "status": "not_applicable",
+      "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -858,9 +858,45 @@
         "mpn": null
       },
       "reasons": [
-        "PCB solder jumpers are board features, not purchased OOMP parts."
+        "Component family was inferred, but package size was not."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0201_green",
+          "score": 0.1946,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0402_green",
+          "score": 0.1946,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0603_green",
+          "score": 0.1946,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0805_green",
+          "score": 0.1946,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206_green",
+          "score": 0.1946,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
     },
     "TP1": {
       "status": "not_applicable",
@@ -875,7 +911,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed test pad."
       ],
       "candidates": []
     },
@@ -892,7 +928,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed test pad."
       ],
       "candidates": []
     },
