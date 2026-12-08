@@ -1,0 +1,144 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "USBA_PCB"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at -5.08 -6.35 0)
+			(layer "F.SilkS")
+			(uuid "4d309290-708b-4859-b403-b40192f995e0")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "USBA_PCB"
+			(at -5.08 6.985 0)
+			(layer "F.Fab")
+			(uuid "7d85f4fe-918b-401a-b2ac-738e6924d782")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcf9e856-e5ed-45fe-a08b-55eea5004850")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e47267a3-d7f6-4b9d-bf9e-2ec7440c3345")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -5 -6)
+			(end 3.7 -6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f4060a4e-d536-439d-83b1-ac12d18a8060")
+		)
+		(fp_line
+			(start -5 6)
+			(end -5 -6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bf681224-be36-450f-8861-f3b5177d611f")
+		)
+		(fp_line
+			(start 3.7 -6)
+			(end 3.7 6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "51f89a7f-91d3-449d-96cd-72204e893586")
+		)
+		(fp_line
+			(start 3.7 6)
+			(end -5 6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7064c203-565d-490a-b24b-7dc4910bd4a8")
+		)
+		(fp_text user "PCB Edge"
+			(at -6.35 3.81 90)
+			(layer "F.Fab")
+			(uuid "5a3efb5f-cfb5-4501-85ae-91cd7e8bb548")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "GND" smd rect
+			(at -0.2 -3.5)
+			(size 7.5 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6965ebd2-9bcd-49a0-b378-4048a5c45c83")
+		)
+		(pad "USB_NEG" smd rect
+			(at 0.3 1)
+			(size 6.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e1b9d02f-b23d-4030-a79a-c1445251b091")
+		)
+		(pad "USB_PLUS" smd rect
+			(at 0.3 -1)
+			(size 6.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "5a465dc9-7255-4a21-b194-f99aad1d5c97")
+		)
+		(pad "VCC" smd rect
+			(at -0.2 3.5)
+			(size 7.5 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "77396dd4-76ec-4aeb-b4d0-60c2262b802a")
+		)
+		(embedded_fonts no)
+	)
+)

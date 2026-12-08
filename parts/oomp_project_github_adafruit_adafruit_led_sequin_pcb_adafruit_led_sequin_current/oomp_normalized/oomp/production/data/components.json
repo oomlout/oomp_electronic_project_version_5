@@ -1,0 +1,79 @@
+{
+  "format_version": 1,
+  "source_board": "data/kicad_file.kicad_pcb",
+  "oomp_metadata_board": "data/oomp_design/working.kicad_pcb",
+  "components": [
+    {
+      "reference": "LED1",
+      "value": "",
+      "footprint": "working-import-fps:1206",
+      "oomp_id": "electronic_led_1206",
+      "lcsc_part_number": null,
+      "manufacturer": null,
+      "manufacturer_part_number": null,
+      "position": {
+        "x_mm": 209.9945,
+        "y_mm": -149.260535,
+        "rotation_degrees_counter_clockwise": 0.0,
+        "layer": "Top"
+      },
+      "pad_name_source": "oomp_design",
+      "pads": [
+        {
+          "name": "A",
+          "type": "smd",
+          "net": "+",
+          "x_mm": 208.5725,
+          "y_mm": 149.260535
+        },
+        {
+          "name": "C",
+          "type": "smd",
+          "net": "N$1",
+          "x_mm": 211.4165,
+          "y_mm": 149.260535
+        }
+      ]
+    },
+    {
+      "reference": "R1",
+      "value": "",
+      "footprint": "working-import-fps:R0603",
+      "oomp_id": null,
+      "lcsc_part_number": null,
+      "manufacturer": null,
+      "manufacturer_part_number": null,
+      "position": {
+        "x_mm": 209.9945,
+        "y_mm": -147.482535,
+        "rotation_degrees_counter_clockwise": 180.0,
+        "layer": "Top"
+      },
+      "pad_name_source": "oomp_design",
+      "pads": [
+        {
+          "name": "1",
+          "type": "smd",
+          "net": "-",
+          "x_mm": 210.8445,
+          "y_mm": 147.482535
+        },
+        {
+          "name": "2",
+          "type": "smd",
+          "net": "N$1",
+          "x_mm": 209.1445,
+          "y_mm": 147.482535
+        }
+      ]
+    }
+  ],
+  "skipped_components": [
+    {
+      "reference": "U$1",
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ]
+    }
+  ]
+}

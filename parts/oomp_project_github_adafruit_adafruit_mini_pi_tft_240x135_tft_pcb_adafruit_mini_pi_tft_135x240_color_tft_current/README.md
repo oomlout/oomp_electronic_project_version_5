@@ -1,0 +1,41 @@
+# Adafruit Mini PiTFT - 135x240 Color TFT
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_mini_pi_tft_135x240_color_tft_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 25 footprints. The last render placed 10 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C10 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | `electronic_capacitor_0603_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| CONN1 | 1 | `electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R3, R8 | 4 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5 | 1 | `electronic_resistor_0603_22_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R7 | 1 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| DISP1 | DISP_LCD_GENERIC_SPI_1.14IN_13P | TFT_1.14IN_240X135_WRAPAROUND | Component family was inferred, but package size was not. |
+| IC5 | APX803 | SOT23 | No supported OOMP component family could be inferred. |
+| Q1 | MMBT2222 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| RASPI1 | RASPBERRYPI_2X12_THMSMT | RASPBERRYPI_2X12_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
+| SW1 | SWITCH_TACT_SMT_EVQQ2_SMALL | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
+| SW2 | SWITCH_TACT_SMT_EVQQ2_SMALL | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **363 DRC violations** (87 errors and 276 warnings) and **25 unconnected items**. 6 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Mini-PiTFT-240x135-TFT-PCB)

@@ -1,0 +1,435 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: C3
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 206.375
+    y_mm: -151.3586
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 207.325
+    y_mm: 151.3586
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 205.425
+    y_mm: 151.3586
+- reference: C4
+  value: 1uF
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  lcsc_part_number: C15849
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL10A105KB8NNNC
+  position:
+    x_mm: 208.788
+    y_mm: -150.9141
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 208.788
+    y_mm: 150.0641
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 208.788
+    y_mm: 151.7641
+- reference: IC2
+  value: 74AHCT1G125DBV
+  footprint: working-import-fps:SOT23-5
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 211.201
+    y_mm: -150.7236
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 210.251
+    y_mm: 152.0136
+  - name: '2'
+    type: smd
+    net: NEOPIXEL
+    x_mm: 211.201
+    y_mm: 152.0136
+  - name: '3'
+    type: smd
+    net: GND
+    x_mm: 212.151
+    y_mm: 152.0136
+  - name: '4'
+    type: smd
+    net: N$1
+    x_mm: 212.151
+    y_mm: 149.4236
+  - name: '5'
+    type: smd
+    net: +5V
+    x_mm: 210.251
+    y_mm: 149.4236
+- reference: JP1
+  value: ''
+  footprint: working-import-fps:1X07_CASTEL
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  lcsc_part_number: C7501585
+  manufacturer: XUNPU(讯普)
+  manufacturer_part_number: PH2.54-01-07PZD
+  position:
+    x_mm: 217.6145
+    y_mm: -148.5011
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: A0
+    x_mm: 217.6145
+    y_mm: 140.8811
+  - name: 1C
+    type: thru_hole
+    net: A0
+    x_mm: 218.938475
+    y_mm: 140.8811
+  - name: '2'
+    type: thru_hole
+    net: A1
+    x_mm: 217.6145
+    y_mm: 143.4211
+  - name: 2C
+    type: thru_hole
+    net: A1
+    x_mm: 218.938475
+    y_mm: 143.4211
+  - name: '3'
+    type: thru_hole
+    net: A2
+    x_mm: 217.6145
+    y_mm: 145.9611
+  - name: 3C
+    type: thru_hole
+    net: A2
+    x_mm: 218.938475
+    y_mm: 145.9611
+  - name: '4'
+    type: thru_hole
+    net: A3
+    x_mm: 217.6145
+    y_mm: 148.5011
+  - name: 4C
+    type: thru_hole
+    net: A3
+    x_mm: 218.938475
+    y_mm: 148.5011
+  - name: '5'
+    type: thru_hole
+    net: SDA
+    x_mm: 217.6145
+    y_mm: 151.0411
+  - name: 5C
+    type: thru_hole
+    net: SDA
+    x_mm: 218.938475
+    y_mm: 151.0411
+  - name: '6'
+    type: thru_hole
+    net: SCL
+    x_mm: 217.6145
+    y_mm: 153.5811
+  - name: 6C
+    type: thru_hole
+    net: SCL
+    x_mm: 218.938475
+    y_mm: 153.5811
+  - name: '7'
+    type: thru_hole
+    net: TX
+    x_mm: 217.6145
+    y_mm: 156.1211
+  - name: 7C
+    type: thru_hole
+    net: TX
+    x_mm: 218.938475
+    y_mm: 156.1211
+- reference: JP2
+  value: ''
+  footprint: working-import-fps:1X01_ROUND_76MIL
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  lcsc_part_number: C7501259
+  manufacturer: Megastar(兆星)
+  manufacturer_part_number: ZX-PZ2.54-1-1PZZ
+  position:
+    x_mm: 209.9945
+    y_mm: -153.7716
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: NEOPIXEL
+    x_mm: 209.9945
+    y_mm: 153.7716
+- reference: JP3
+  value: ''
+  footprint: working-import-fps:1X07_CASTEL
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  lcsc_part_number: C7501585
+  manufacturer: XUNPU(讯普)
+  manufacturer_part_number: PH2.54-01-07PZD
+  position:
+    x_mm: 202.3745
+    y_mm: -148.5011
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: RX
+    x_mm: 202.3745
+    y_mm: 156.1211
+  - name: 1C
+    type: thru_hole
+    net: RX
+    x_mm: 201.050525
+    y_mm: 156.1211
+  - name: '2'
+    type: thru_hole
+    net: SCK
+    x_mm: 202.3745
+    y_mm: 153.5811
+  - name: 2C
+    type: thru_hole
+    net: SCK
+    x_mm: 201.050525
+    y_mm: 153.5811
+  - name: '3'
+    type: thru_hole
+    net: MISO
+    x_mm: 202.3745
+    y_mm: 151.0411
+  - name: 3C
+    type: thru_hole
+    net: MISO
+    x_mm: 201.050525
+    y_mm: 151.0411
+  - name: '4'
+    type: thru_hole
+    net: MOSI
+    x_mm: 202.3745
+    y_mm: 148.5011
+  - name: 4C
+    type: thru_hole
+    net: MOSI
+    x_mm: 201.050525
+    y_mm: 148.5011
+  - name: '5'
+    type: thru_hole
+    net: 3V
+    x_mm: 202.3745
+    y_mm: 145.9611
+  - name: 5C
+    type: thru_hole
+    net: 3V
+    x_mm: 201.050525
+    y_mm: 145.9611
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 202.3745
+    y_mm: 143.4211
+  - name: 6C
+    type: thru_hole
+    net: GND
+    x_mm: 201.050525
+    y_mm: 143.4211
+  - name: '7'
+    type: thru_hole
+    net: +5V
+    x_mm: 202.3745
+    y_mm: 140.8811
+  - name: 7C
+    type: thru_hole
+    net: +5V
+    x_mm: 201.050525
+    y_mm: 140.8811
+- reference: NEO0
+  value: JST PH 3
+  footprint: working-import-fps:JSTPH3
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -142.9766
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 207.9945
+    y_mm: 145.6766
+  - name: '2'
+    type: smd
+    net: +5V
+    x_mm: 209.9945
+    y_mm: 145.6766
+  - name: '3'
+    type: smd
+    net: NEOPIX_OUT
+    x_mm: 211.9945
+    y_mm: 145.6766
+  - name: NC1
+    type: smd
+    net: GND
+    x_mm: 205.5945
+    y_mm: 140.4766
+  - name: NC2
+    type: smd
+    net: GND
+    x_mm: 214.3945
+    y_mm: 140.4766
+- reference: R1
+  value: '100'
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_100_ohm
+  lcsc_part_number: C22775
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1000T5E
+  position:
+    x_mm: 214.3125
+    y_mm: -147.1676
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$1
+    x_mm: 215.1625
+    y_mm: 147.1676
+  - name: '2'
+    type: smd
+    net: NEOPIX_OUT
+    x_mm: 213.4625
+    y_mm: 147.1676
+skipped_components:
+- reference: PLABEL0
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL7
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL8
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL9
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL10
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL11
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL12
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL13
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL14
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL15
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL16
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL17
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL18
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL19
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL20
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$8
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

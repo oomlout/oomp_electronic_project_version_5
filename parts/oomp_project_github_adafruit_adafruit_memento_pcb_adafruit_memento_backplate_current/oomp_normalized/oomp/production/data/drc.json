@@ -1,0 +1,114 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T07:05:11",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$3)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$3",
+                    "pos": {
+                        "x": 182.6895,
+                        "y": 121.1961
+                    },
+                    "uuid": "56848f46-eab1-417b-b743-b60dfa932cd5"
+                }
+            ],
+            "pos": {
+                "x": 182.678186,
+                "y": 121.184786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$2",
+                    "pos": {
+                        "x": 182.6895,
+                        "y": 175.8061
+                    },
+                    "uuid": "f3cc6461-9ab9-4264-a604-1560cae85f9f"
+                }
+            ],
+            "pos": {
+                "x": 182.678186,
+                "y": 175.794786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$4)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$4",
+                    "pos": {
+                        "x": 237.2995,
+                        "y": 121.1961
+                    },
+                    "uuid": "7e757dbb-1ca2-4240-b189-e6369ae7ed12"
+                }
+            ],
+            "pos": {
+                "x": 237.288186,
+                "y": 121.184786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$1)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$1",
+                    "pos": {
+                        "x": 237.2995,
+                        "y": 175.8061
+                    },
+                    "uuid": "a6b7ed4b-3f8c-4d8b-a181-7ffcda76dc93"
+                }
+            ],
+            "pos": {
+                "x": 237.288186,
+                "y": 175.794786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        }
+    ]
+}

@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "59eb6a19cb2a3bf34b6a782e4a6ea9647b798ded59bcf20def23c0144ca7c0a4",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "2cf9e36dc9629cea639ad46e991bb4d3f8d359ed1eeedac4db3570daa3abb725",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "0f71ee9f365a69308d9814f95c92e0f512f842d91dce388adf2d6e33962b8452",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.brd": {
+      "sha256": "4a2e38a0fe980f5407fb0b3abe77db24594821e2e3fdd31b8f15b237dfcd6eaa",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\source_eagle.brd"
+    },
+    "source_eagle.sch": {
+      "sha256": "447ed21e96e41a6c05aff656eced24079e1e878e94194b2a5106ebf5b0b35d8c",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\source_eagle.sch"
+    },
+    "sym-lib-table": {
+      "sha256": "64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\sym-lib-table"
+    },
+    "fp-lib-table": {
+      "sha256": "75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561",
+      "source": "C:\\gh\\oomp_electronic_project_version_5\\parts\\oomp_project_github_adafruit_adafruit_led_sequin_pcb_adafruit_led_sequin_current\\data_not_in_git\\run-3n88qlfs\\workbook\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "39c0eadea716b3ceb22808b7c3ffd3e732f6317d78797523b7063ce2a340b753",
+    "working.kicad_sch": "86123c0c81c2d282cfbfd7259528dd93e2d8739d0dce9290f313f155db9f7220",
+    "working.kicad_pro": "0f71ee9f365a69308d9814f95c92e0f512f842d91dce388adf2d6e33962b8452",
+    "sym-lib-table": "ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08",
+    "fp-lib-table": "f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "LED1",
+      "source": "working-import-fps:1206",
+      "status": "skipped",
+      "oomp_id": "electronic_led_1206",
+      "reason": "Source is not an available official master for this OOMP part."
+    },
+    {
+      "reference": "R1",
+      "source": "working-import-fps:R0603",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U$1",
+      "source": "working-import-fps:ADAFRUIT_2.5MM",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "LED1"
+      ],
+      "source": "working-eagle-import:LEDSMT1206",
+      "status": "skipped",
+      "oomp_id": "electronic_led_1206",
+      "reason": "Source is not a known official KiCad symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "working-eagle-import:R-US_R0603",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 3,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

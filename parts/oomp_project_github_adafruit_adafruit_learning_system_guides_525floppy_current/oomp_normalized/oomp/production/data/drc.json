@@ -1,0 +1,141 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T03:09:08",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of REF** on F.Cu",
+                    "pos": {
+                        "x": 150.768,
+                        "y": 92.86
+                    },
+                    "uuid": "6e0de492-07fe-46ff-8da6-3f0145f90472"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 149.849,
+                        "y": 96.521
+                    },
+                    "uuid": "8ef46f5f-ec31-482f-ac36-edd35f1392a6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 149.849,
+                "y": 96.521
+            },
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 150.768,
+                        "y": 92.86
+                    },
+                    "uuid": "33d3e19d-2e95-4100-988b-d519f2cd9d2f"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 149.849,
+                        "y": 96.521
+                    },
+                    "uuid": "8ef46f5f-ec31-482f-ac36-edd35f1392a6"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 149.849,
+                "y": 96.521
+            },
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Polygon [<no net>] of REF** on B.Cu",
+                    "pos": {
+                        "x": 154.671,
+                        "y": 97.992
+                    },
+                    "uuid": "ecb7bbae-476f-4817-8243-216d43cefdd7"
+                },
+                {
+                    "description": "NPTH pad of REF**",
+                    "pos": {
+                        "x": 154.346,
+                        "y": 98.515
+                    },
+                    "uuid": "9dadc7db-9bec-4fcd-91a2-be702e605225"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 154.346,
+                "y": 98.515
+            },
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Anne'",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 149.86,
+                        "y": 96.52
+                    },
+                    "uuid": "4fdffb0d-b2c9-4db0-9304-6a6670c852e8"
+                }
+            ],
+            "pos": {
+                "x": 149.849,
+                "y": 96.521
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

@@ -1,0 +1,2802 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T04:00:46",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of E$1)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$1",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "c7d6345b-1fab-47ca-bbff-f3ee68ff874f"
+                }
+            ],
+            "pos": {
+                "x": 163.20035,
+                "y": 117.547134
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of E$5)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$5",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "cbf06ce3-852e-4535-a948-b2e6b985bf3b"
+                }
+            ],
+            "pos": {
+                "x": 163.20035,
+                "y": 177.547134
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of E$2)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$2",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "e03a4805-e484-4d8b-8e06-180152aa072f"
+                }
+            ],
+            "pos": {
+                "x": 253.20035,
+                "y": 117.547134
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of E$3)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$3",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "a6f34a47-34e2-48b7-9bc2-5003f378bbd2"
+                }
+            ],
+            "pos": {
+                "x": 253.20035,
+                "y": 177.547134
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 1.0732 mm",
+                    "pos": {
+                        "x": 198.2991,
+                        "y": 151.037675
+                    },
+                    "uuid": "2be03b19-ac39-4386-8d03-21da06f606f2"
+                },
+                {
+                    "description": "PTH pad 1 [LIT] of TFT0",
+                    "pos": {
+                        "x": 199.5945,
+                        "y": 150.5011
+                    },
+                    "uuid": "cf7a32b4-2624-447c-be92-ba3160609f20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 198.2991,
+                "y": 150.5011
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 1.0731 mm",
+                    "pos": {
+                        "x": 199.057925,
+                        "y": 151.7965
+                    },
+                    "uuid": "259831c9-a72b-4591-8db8-b84a2d872704"
+                },
+                {
+                    "description": "PTH pad 1 [LIT] of TFT0",
+                    "pos": {
+                        "x": 199.5945,
+                        "y": 150.5011
+                    },
+                    "uuid": "cf7a32b4-2624-447c-be92-ba3160609f20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 198.678512,
+                "y": 151.417087
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 1.0731 mm",
+                    "pos": {
+                        "x": 198.2991,
+                        "y": 149.964525
+                    },
+                    "uuid": "432de416-aba7-4ff6-84a3-09c0444f2943"
+                },
+                {
+                    "description": "PTH pad 1 [LIT] of TFT0",
+                    "pos": {
+                        "x": 199.5945,
+                        "y": 150.5011
+                    },
+                    "uuid": "cf7a32b4-2624-447c-be92-ba3160609f20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 198.678513,
+                "y": 149.585112
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 5.2320 mm",
+                    "pos": {
+                        "x": 199.057925,
+                        "y": 149.2057
+                    },
+                    "uuid": "003b8c9f-127e-4703-8427-dfc1ee3db199"
+                },
+                {
+                    "description": "PTH pad 1 [LIT] of TFT0",
+                    "pos": {
+                        "x": 199.5945,
+                        "y": 150.5011
+                    },
+                    "uuid": "cf7a32b4-2624-447c-be92-ba3160609f20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.5945,
+                "y": 149.2057
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 3.4120 mm",
+                    "pos": {
+                        "x": 199.057925,
+                        "y": 151.7965
+                    },
+                    "uuid": "54cb1f6e-a2ac-4618-afff-411597cc5636"
+                },
+                {
+                    "description": "PTH pad 1 [LIT] of TFT0",
+                    "pos": {
+                        "x": 199.5945,
+                        "y": 150.5011
+                    },
+                    "uuid": "cf7a32b4-2624-447c-be92-ba3160609f20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.5945,
+                "y": 151.7965
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 2.4073 mm",
+                    "pos": {
+                        "x": 201.8673,
+                        "y": 160.703319
+                    },
+                    "uuid": "456df19a-93ce-4a8d-8557-b86947a67f3f"
+                },
+                {
+                    "description": "PTH pad 8 [<no net>] of MOTOR2",
+                    "pos": {
+                        "x": 200.5545,
+                        "y": 162.0011
+                    },
+                    "uuid": "69286914-63df-4636-b564-588cfb0c7896"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 201.48279,
+                "y": 160.318809
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1951 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 14.4315 mm",
+                    "pos": {
+                        "x": 202.4699,
+                        "y": 151.7965
+                    },
+                    "uuid": "2db90de6-fac2-4957-bac8-e099209dfa20"
+                },
+                {
+                    "description": "PTH pad 2 [<no net>] of TFT0",
+                    "pos": {
+                        "x": 202.1345,
+                        "y": 150.5011
+                    },
+                    "uuid": "68e8ae20-9f06-474b-a758-a297efeb6624"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.4699,
+                "y": 151.7965
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 3.7649 mm",
+                    "pos": {
+                        "x": 204.3217,
+                        "y": 160.703319
+                    },
+                    "uuid": "69739a63-10fd-41e0-b353-acdb50f83450"
+                },
+                {
+                    "description": "PTH pad 10 [+3V3] of MOTOR2",
+                    "pos": {
+                        "x": 205.6345,
+                        "y": 162.0011
+                    },
+                    "uuid": "d5c92d36-5105-4ce3-a228-cef6798bac63"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 204.706209,
+                "y": 160.31881
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [ENC_A] on B.Cu, length 1.5746 mm",
+                    "pos": {
+                        "x": 220.2899,
+                        "y": 138.387675
+                    },
+                    "uuid": "0c3f9289-0154-44c4-809a-1168775e16f2"
+                },
+                {
+                    "description": "PTH pad 2 [RX] of R1",
+                    "pos": {
+                        "x": 218.9945,
+                        "y": 137.8511
+                    },
+                    "uuid": "24a613c4-7a0e-4900-ba7d-96a45d387fb3"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 219.8327,
+                "y": 138.198294
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1525 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [RX] of R1",
+                    "pos": {
+                        "x": 218.9945,
+                        "y": 137.8511
+                    },
+                    "uuid": "24a613c4-7a0e-4900-ba7d-96a45d387fb3"
+                },
+                {
+                    "description": "Track [ENC_A] on B.Cu, length 3.8249 mm",
+                    "pos": {
+                        "x": 222.9945,
+                        "y": 135.5011
+                    },
+                    "uuid": "b14423ff-754a-4f1b-819b-8a641de5396d"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 219.8327,
+                "y": 138.198294
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1525 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [RX] of R1",
+                    "pos": {
+                        "x": 218.9945,
+                        "y": 137.8511
+                    },
+                    "uuid": "24a613c4-7a0e-4900-ba7d-96a45d387fb3"
+                },
+                {
+                    "description": "Track [ENC_A] on B.Cu, length 0.1820 mm",
+                    "pos": {
+                        "x": 220.2899,
+                        "y": 138.2057
+                    },
+                    "uuid": "c2a3e336-a863-4390-90a5-4e5eeeefd926"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 219.8327,
+                "y": 138.198294
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 3.5820 mm",
+                    "pos": {
+                        "x": 226.9491,
+                        "y": 142.5465
+                    },
+                    "uuid": "38dcaba7-5713-4042-a726-9ae7d929873f"
+                },
+                {
+                    "description": "PTH pad 1 [CS] of KB2040-2",
+                    "pos": {
+                        "x": 228.2445,
+                        "y": 139.5011
+                    },
+                    "uuid": "3cc51bde-af76-45ce-ae50-95f743513c47"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 226.9491,
+                "y": 139.5011
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on B.Cu, length 8.0800 mm",
+                    "pos": {
+                        "x": 227.707925,
+                        "y": 122.9657
+                    },
+                    "uuid": "35fd3760-17e8-4d7f-b9bf-f80a9d4ef39e"
+                },
+                {
+                    "description": "PTH pad 1 [RST] of KB2040-1",
+                    "pos": {
+                        "x": 228.2445,
+                        "y": 124.2611
+                    },
+                    "uuid": "7dafb1df-4f5c-4760-9bb2-dd424e064b42"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 227.328512,
+                "y": 123.345113
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [CS] of KB2040-2",
+                    "pos": {
+                        "x": 228.2445,
+                        "y": 139.5011
+                    },
+                    "uuid": "3cc51bde-af76-45ce-ae50-95f743513c47"
+                },
+                {
+                    "description": "Track [RST] on F.Cu, length 1.8320 mm",
+                    "pos": {
+                        "x": 226.9491,
+                        "y": 138.964525
+                    },
+                    "uuid": "ebc66f02-46bd-4cdf-9f9c-ed0296fccbc4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.328513,
+                "y": 138.585112
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [RST] of KB2040-1",
+                    "pos": {
+                        "x": 228.2445,
+                        "y": 124.2611
+                    },
+                    "uuid": "7dafb1df-4f5c-4760-9bb2-dd424e064b42"
+                },
+                {
+                    "description": "Track [RX] on B.Cu, length 3.8220 mm",
+                    "pos": {
+                        "x": 231.5299,
+                        "y": 122.9657
+                    },
+                    "uuid": "c1237c4c-bfcb-48f4-aad7-7a120721c53f"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 228.2445,
+                "y": 122.9657
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 18.7440 mm",
+                    "pos": {
+                        "x": 251.23845,
+                        "y": 122.0011
+                    },
+                    "uuid": "84215843-37b5-4bdb-90b0-3fe74e27c59e"
+                },
+                {
+                    "description": "Track [TX] on F.Cu, length 2.6429 mm",
+                    "pos": {
+                        "x": 251.316081,
+                        "y": 121.0011
+                    },
+                    "uuid": "ea9534f2-6ed9-4e0c-80cb-9234d3cbda66"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 251.23845,
+                "y": 122.0011
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 2.3063 mm",
+                    "pos": {
+                        "x": 252.86925,
+                        "y": 123.6319
+                    },
+                    "uuid": "cf26b4aa-5c98-4345-81be-001e40a13ea4"
+                },
+                {
+                    "description": "Track [TX] on F.Cu, length 2.6429 mm",
+                    "pos": {
+                        "x": 251.316081,
+                        "y": 121.0011
+                    },
+                    "uuid": "ea9534f2-6ed9-4e0c-80cb-9234d3cbda66"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 251.23845,
+                "y": 122.0011
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1710 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 0.8898 mm",
+                    "pos": {
+                        "x": 253.6445,
+                        "y": 124.2611
+                    },
+                    "uuid": "531a2d70-4f20-4f0d-9e53-866b3c4d0c8b"
+                },
+                {
+                    "description": "Track [TX] on F.Cu, length 2.6429 mm",
+                    "pos": {
+                        "x": 251.316081,
+                        "y": 121.0011
+                    },
+                    "uuid": "ea9534f2-6ed9-4e0c-80cb-9234d3cbda66"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 253.0153,
+                "y": 123.6319
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1710 mm)",
+            "items": [
+                {
+                    "description": "Track [RX] on F.Cu, length 0.1461 mm",
+                    "pos": {
+                        "x": 253.0153,
+                        "y": 123.6319
+                    },
+                    "uuid": "994bfebf-c927-486a-b180-aef380e9b8c0"
+                },
+                {
+                    "description": "Track [TX] on F.Cu, length 2.6429 mm",
+                    "pos": {
+                        "x": 251.316081,
+                        "y": 121.0011
+                    },
+                    "uuid": "ea9534f2-6ed9-4e0c-80cb-9234d3cbda66"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 253.0153,
+                "y": 123.6319
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1710 mm)",
+            "items": [
+                {
+                    "description": "Track [TX] on F.Cu, length 1.6084 mm",
+                    "pos": {
+                        "x": 253.184881,
+                        "y": 122.8699
+                    },
+                    "uuid": "1b7322f2-3590-4170-9105-b0eae487da08"
+                },
+                {
+                    "description": "Track [RX] on F.Cu, length 0.1461 mm",
+                    "pos": {
+                        "x": 253.0153,
+                        "y": 123.6319
+                    },
+                    "uuid": "994bfebf-c927-486a-b180-aef380e9b8c0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 253.184881,
+                "y": 122.8699
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 259.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "6bce61d0-b4e4-4cb0-be78-60d2409d7017"
+                },
+                {
+                    "description": "PTH pad 13 [<no net>] of KB2040-1",
+                    "pos": {
+                        "x": 258.7245,
+                        "y": 124.2611
+                    },
+                    "uuid": "cac5cf02-da09-47d4-9783-e34872e8758a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 259.9945,
+                "y": 124.2611
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 259.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "6bce61d0-b4e4-4cb0-be78-60d2409d7017"
+                },
+                {
+                    "description": "PTH pad 13 [D-] of KB2040-2",
+                    "pos": {
+                        "x": 258.7245,
+                        "y": 139.5011
+                    },
+                    "uuid": "d53e376e-bc07-4ebb-99e4-8ea2eb31e31c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 259.9945,
+                "y": 139.5011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 183.5011
+                    },
+                    "uuid": "991c3c70-f05a-4b95-98cc-ae84c019ce0d"
+                },
+                {
+                    "description": "Reference field of DCJACK0",
+                    "pos": {
+                        "x": 235.8745,
+                        "y": 186.8971
+                    },
+                    "uuid": "2ad3daca-040a-48e5-899b-d4594249f7e0"
+                }
+            ],
+            "pos": {
+                "x": 235.783471,
+                "y": 183.452995
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 183.5011
+                    },
+                    "uuid": "991c3c70-f05a-4b95-98cc-ae84c019ce0d"
+                },
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 236.4945,
+                        "y": 183.6011
+                    },
+                    "uuid": "bdd5644b-64da-4faa-8a30-a4d30f506285"
+                }
+            ],
+            "pos": {
+                "x": 236.4945,
+                "y": 183.5011
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 183.5011
+                    },
+                    "uuid": "991c3c70-f05a-4b95-98cc-ae84c019ce0d"
+                },
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 236.4945,
+                        "y": 183.6011
+                    },
+                    "uuid": "1985a76e-304b-4938-8260-0c0ef4ccbadd"
+                }
+            ],
+            "pos": {
+                "x": 236.4945,
+                "y": 183.6011
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 183.5011
+                    },
+                    "uuid": "991c3c70-f05a-4b95-98cc-ae84c019ce0d"
+                },
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 245.4945,
+                        "y": 183.6011
+                    },
+                    "uuid": "5c43d69d-563e-4b1e-94c3-2721159fd224"
+                }
+            ],
+            "pos": {
+                "x": 245.4945,
+                "y": 183.5011
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D10' on F.Silkscreen",
+                    "pos": {
+                        "x": 228.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "3910e710-a3cf-4f21-b37b-74da96dd723f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 228.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MOSI' on F.Silkscreen",
+                    "pos": {
+                        "x": 230.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "8e466d1f-6dd9-4375-a71e-be54aa584e3c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 230.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MISO' on F.Silkscreen",
+                    "pos": {
+                        "x": 233.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "2fa21b25-5ddd-419a-a978-00507ab3b251"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 233.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SCK' on F.Silkscreen",
+                    "pos": {
+                        "x": 235.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "35ba76dc-db4e-4182-93af-990d7564244e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 235.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'A0' on F.Silkscreen",
+                    "pos": {
+                        "x": 238.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "885e806e-5093-4482-a980-31e3b1cf176b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 238.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'EN' on F.Silkscreen",
+                    "pos": {
+                        "x": 240.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "deea5af1-1a40-4397-972c-dff71e047dec"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 240.4945,
+                "y": 153.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'A1' on F.Silkscreen",
+                    "pos": {
+                        "x": 240.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "60e6b096-14a1-45a0-806e-9c034221e277"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 240.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'A2' on F.Silkscreen",
+                    "pos": {
+                        "x": 243.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "ad173418-e1e9-4f0e-bc3e-a4a6681f8b43"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 243.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'VIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 243.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "56358a0f-1b8c-487e-9e3b-ee26c6bc2b6b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 243.4945,
+                "y": 153.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'A3' on F.Silkscreen",
+                    "pos": {
+                        "x": 245.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "56448396-f68f-4efb-981d-650359f38b8b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 245.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text '3V' on F.Silkscreen",
+                    "pos": {
+                        "x": 245.9945,
+                        "y": 153.5011
+                    },
+                    "uuid": "238c9ec5-b5dc-416a-87ac-fd097410616d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 245.9945,
+                "y": 153.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text '3V' on F.Silkscreen",
+                    "pos": {
+                        "x": 248.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "21371476-c323-41b7-a612-db1ab0710c49"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 248.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 248.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "5af67ed1-c538-4c52-bdac-d8280d9476a2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 248.4945,
+                "y": 153.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RST' on F.Silkscreen",
+                    "pos": {
+                        "x": 251.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "9ac10abd-5855-47d5-ab4b-11d742c22d68"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 251.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 253.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "f1bc12aa-ee1a-45c7-984f-4b5abb2d39fe"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 253.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RAW' on F.Silkscreen",
+                    "pos": {
+                        "x": 256.4945,
+                        "y": 138.0011
+                    },
+                    "uuid": "2fc8c75d-b4e7-4dc4-8608-2d2a5a1586ed"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 256.4945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D-' on F.Silkscreen",
+                    "pos": {
+                        "x": 258.9945,
+                        "y": 138.0011
+                    },
+                    "uuid": "51289215-7a36-4be9-8be1-5ac04be00647"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 258.9945,
+                "y": 138.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'EN' on F.Silkscreen",
+                    "pos": {
+                        "x": 182.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "075b647a-5d7c-4c32-8ecd-06e17a44d68a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 182.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'UART' on F.Silkscreen",
+                    "pos": {
+                        "x": 184.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "1fe584ea-c0bf-4705-bf64-ad4da2c6fbb7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 184.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'INDX' on F.Silkscreen",
+                    "pos": {
+                        "x": 187.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "d4125d63-51b8-4ed0-bca8-aa8355690b63"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 187.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'DIAG' on F.Silkscreen",
+                    "pos": {
+                        "x": 189.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "8d8f41ec-323c-45a5-a951-d697db699341"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 189.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MS2' on F.Silkscreen",
+                    "pos": {
+                        "x": 192.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "35b1887e-59cf-4c91-b117-81bf384cf4ed"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 192.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MS1' on F.Silkscreen",
+                    "pos": {
+                        "x": 195.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "cd8c5828-eb2e-4365-8f26-6df80b28281b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 195.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'STEP' on F.Silkscreen",
+                    "pos": {
+                        "x": 197.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "ff4cb1d6-9295-4eb4-bdb1-931f4e6967c7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 197.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'DIR' on F.Silkscreen",
+                    "pos": {
+                        "x": 200.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "e740c9fb-36f5-4ad1-9c8b-d153639d0e02"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 202.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "9eff9252-66d5-4d60-87f8-82a4d2d1fb21"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'VDD' on F.Silkscreen",
+                    "pos": {
+                        "x": 205.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "55a24c30-f00d-4ef0-8190-29d7420f843e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 205.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'EN' on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "7e761f19-8633-4a8f-bfe5-5d4b186abcb7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'UART' on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "ed4236f5-a859-48c7-bebe-eef80db58727"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'INDX' on F.Silkscreen",
+                    "pos": {
+                        "x": 214.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "6a43cd1b-eab3-443b-8286-13cd75b2115a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'DIAG' on F.Silkscreen",
+                    "pos": {
+                        "x": 217.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "559a55a9-ed9b-4248-a225-4af12d41a219"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 217.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MS2' on F.Silkscreen",
+                    "pos": {
+                        "x": 219.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "04e962ec-02fc-4469-91e4-2179469f577c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 219.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MS1' on F.Silkscreen",
+                    "pos": {
+                        "x": 222.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "c6bf2568-219e-489b-98cf-62fe724c4b44"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 222.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'STEP' on F.Silkscreen",
+                    "pos": {
+                        "x": 224.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "1947711e-fd77-4482-8677-e3e62d368c30"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 224.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'DIR' on F.Silkscreen",
+                    "pos": {
+                        "x": 227.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "483b2e9a-4df3-430c-8826-74f5740eb798"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 227.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D9' on F.Silkscreen",
+                    "pos": {
+                        "x": 227.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "aa152d76-8a2c-48ea-a6cd-028f89d453a4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 227.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 229.9945,
+                        "y": 164.0011
+                    },
+                    "uuid": "082d6c7f-58e9-4622-97e7-9a556be7e443"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 229.9945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D8' on F.Silkscreen",
+                    "pos": {
+                        "x": 230.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "6d175795-4b1a-46a5-b796-dc45fcd741a2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 230.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'VDD' on F.Silkscreen",
+                    "pos": {
+                        "x": 232.4945,
+                        "y": 164.0011
+                    },
+                    "uuid": "252185ac-6f0c-42cc-8646-efecd5986d05"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 232.4945,
+                "y": 164.0011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D7' on F.Silkscreen",
+                    "pos": {
+                        "x": 232.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "aab96d93-7f4c-4425-969f-117e58bcc61e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 232.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D6' on F.Silkscreen",
+                    "pos": {
+                        "x": 235.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "def81f2d-4683-426f-8a1e-da9d63abe93d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 235.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D5' on F.Silkscreen",
+                    "pos": {
+                        "x": 237.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "ac20e14e-a27a-471e-aec2-54ebc5a0ed4e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 237.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D4' on F.Silkscreen",
+                    "pos": {
+                        "x": 240.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "2731eb87-b2d6-4ec5-bee6-e17c484f0e2f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 240.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D3' on F.Silkscreen",
+                    "pos": {
+                        "x": 242.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "37565efd-99fc-4c0c-a8df-0fb97342155f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 242.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D2' on F.Silkscreen",
+                    "pos": {
+                        "x": 245.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "37721180-d308-42d9-a9ee-c1f5558ebb6e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 245.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 248.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "d305f5bb-b546-4a24-984b-640fcede574b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 248.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 250.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "1c0d0341-7638-4a73-aec7-8946ba6bd118"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 250.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RX' on F.Silkscreen",
+                    "pos": {
+                        "x": 253.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "21a9029c-c9ec-448f-b072-be8f4f8e0e22"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 253.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'TX' on F.Silkscreen",
+                    "pos": {
+                        "x": 255.9945,
+                        "y": 125.5011
+                    },
+                    "uuid": "af4de9aa-65e3-4c01-aa2a-ad3ac00281d9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 255.9945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7040 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'D+' on F.Silkscreen",
+                    "pos": {
+                        "x": 258.4945,
+                        "y": 125.5011
+                    },
+                    "uuid": "c18dcf60-86c3-431d-b2a5-160f973abb5a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 258.4945,
+                "y": 125.5011
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of KB2040-1",
+                    "pos": {
+                        "x": 226.8983,
+                        "y": 122.4323
+                    },
+                    "uuid": "e156c3d8-f087-4aad-bc2b-15f38e588cc9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 226.8983,
+                "y": 122.4323
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of KB2040-2",
+                    "pos": {
+                        "x": 226.8983,
+                        "y": 141.6723
+                    },
+                    "uuid": "18f214a7-5d2f-4748-8e0c-6452bc0c945c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 226.8983,
+                "y": 141.6723
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of MPM3601",
+                    "pos": {
+                        "x": 243.3407,
+                        "y": 153.3299
+                    },
+                    "uuid": "5ef95efa-98d9-460d-a7a4-baebfb3fea0a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 243.3407,
+                "y": 153.3299
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of MOTOR2",
+                    "pos": {
+                        "x": 181.4283,
+                        "y": 160.1723
+                    },
+                    "uuid": "b9dcb9f7-5da5-4ea3-bc44-c28edcbec243"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 181.4283,
+                "y": 160.1723
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of MOTOR1",
+                    "pos": {
+                        "x": 208.7883,
+                        "y": 160.1723
+                    },
+                    "uuid": "c201a847-e68c-4252-86c5-9b8fe546b27b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.7883,
+                "y": 160.1723
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TFT0",
+                    "pos": {
+                        "x": 195.7407,
+                        "y": 150.6723
+                    },
+                    "uuid": "34d01612-1d5c-4510-a1ae-1d867e09ebca"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 195.7407,
+                "y": 150.6723
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of DCJACK0",
+                    "pos": {
+                        "x": 235.8745,
+                        "y": 186.8971
+                    },
+                    "uuid": "2ad3daca-040a-48e5-899b-d4594249f7e0"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 235.8745,
+                "y": 186.8971
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of ROTARY0",
+                    "pos": {
+                        "x": 187.5945,
+                        "y": 131.1211
+                    },
+                    "uuid": "11b8c0ee-e3fe-4f2f-b719-76b1d68f5006"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 187.5945,
+                "y": 131.1211
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of MPM3601",
+                    "pos": {
+                        "x": 243.3407,
+                        "y": 153.3299
+                    },
+                    "uuid": "5ef95efa-98d9-460d-a7a4-baebfb3fea0a"
+                },
+                {
+                    "description": "PCB text 'EN' on F.Silkscreen",
+                    "pos": {
+                        "x": 240.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "deea5af1-1a40-4397-972c-dff71e047dec"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 240.457458,
+                "y": 153.356652
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'VIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 243.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "56358a0f-1b8c-487e-9e3b-ee26c6bc2b6b"
+                },
+                {
+                    "description": "Reference field of MPM3601",
+                    "pos": {
+                        "x": 243.3407,
+                        "y": 153.3299
+                    },
+                    "uuid": "5ef95efa-98d9-460d-a7a4-baebfb3fea0a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 242.912877,
+                "y": 153.29972
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of E$1 on F.Silkscreen",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "2a2bb764-cda6-4446-98b4-cb76e0c4a0d4"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$1",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "c7d6345b-1fab-47ca-bbff-f3ee68ff874f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 168.406988,
+                "y": 118.164995
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of E$5 on F.Silkscreen",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "e4edc7f2-1ee6-4d44-a260-566176f1cc00"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$5",
+                    "pos": {
+                        "x": 164.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "cbf06ce3-852e-4535-a948-b2e6b985bf3b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 168.406988,
+                "y": 178.164995
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 236.4945,
+                        "y": 172.7011
+                    },
+                    "uuid": "f04eb1c3-2915-4f43-bffb-14ce462ce96b"
+                },
+                {
+                    "description": "PTH pad PWR [VCC] of DCJACK0",
+                    "pos": {
+                        "x": 240.9545,
+                        "y": 173.3011
+                    },
+                    "uuid": "218b94d3-c068-421b-960c-46b1dde0ee2a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 238.283006,
+                "y": 172.697254
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 245.4545,
+                        "y": 172.6971
+                    },
+                    "uuid": "ced40513-74a8-4078-9c89-f7ed782c5e9e"
+                },
+                {
+                    "description": "PTH pad GNDBREAK [GND] of DCJACK0",
+                    "pos": {
+                        "x": 245.6545,
+                        "y": 176.3011
+                    },
+                    "uuid": "bb2a13f0-cd97-4631-82bd-a540533270a0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 245.4545,
+                "y": 173.513082
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 245.4545,
+                        "y": 172.6971
+                    },
+                    "uuid": "7f9f1d7a-53c9-43b9-84da-b5e3abe7cbe2"
+                },
+                {
+                    "description": "PTH pad PWR [VCC] of DCJACK0",
+                    "pos": {
+                        "x": 240.9545,
+                        "y": 173.3011
+                    },
+                    "uuid": "218b94d3-c068-421b-960c-46b1dde0ee2a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 243.625916,
+                "y": 172.6971
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of DCJACK0 on F.Silkscreen",
+                    "pos": {
+                        "x": 245.4945,
+                        "y": 183.6011
+                    },
+                    "uuid": "5c43d69d-563e-4b1e-94c3-2721159fd224"
+                },
+                {
+                    "description": "PTH pad GNDBREAK [GND] of DCJACK0",
+                    "pos": {
+                        "x": 245.6545,
+                        "y": 176.3011
+                    },
+                    "uuid": "bb2a13f0-cd97-4631-82bd-a540533270a0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 245.4945,
+                "y": 179.095453
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of E$3 on F.Silkscreen",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "cc6dfd4f-3594-4f30-8d06-0c570324868b"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$3",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 178.5011
+                    },
+                    "uuid": "a6f34a47-34e2-48b7-9bc2-5003f378bbd2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 258.406988,
+                "y": 178.164995
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '3V' on F.Silkscreen",
+                    "pos": {
+                        "x": 245.9945,
+                        "y": 153.5011
+                    },
+                    "uuid": "238c9ec5-b5dc-416a-87ac-fd097410616d"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of MPM3601",
+                    "pos": {
+                        "x": 244.4945,
+                        "y": 151.0011
+                    },
+                    "uuid": "e8cdd8e5-5216-4277-a3e0-15f75c7556b3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 245.204362,
+                "y": 152.232756
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'VIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 243.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "56358a0f-1b8c-487e-9e3b-ee26c6bc2b6b"
+                },
+                {
+                    "description": "PTH pad 2 [+5V] of MPM3601",
+                    "pos": {
+                        "x": 241.9545,
+                        "y": 151.0011
+                    },
+                    "uuid": "de4dba0b-187d-49be-b64f-8b0f58cda484"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 242.792198,
+                "y": 151.929371
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'EN' on F.Silkscreen",
+                    "pos": {
+                        "x": 240.4945,
+                        "y": 153.5011
+                    },
+                    "uuid": "deea5af1-1a40-4397-972c-dff71e047dec"
+                },
+                {
+                    "description": "PTH pad 3 [VCC] of MPM3601",
+                    "pos": {
+                        "x": 239.4145,
+                        "y": 151.0011
+                    },
+                    "uuid": "ea6c5cf9-e8b5-4354-a266-19d57f6bd010"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 240.125478,
+                "y": 152.231086
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of E$2 on F.Silkscreen",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "9fdcb80c-739f-4165-aa42-b9e1bbf91a7b"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of E$2",
+                    "pos": {
+                        "x": 254.9945,
+                        "y": 118.5011
+                    },
+                    "uuid": "e03a4805-e484-4d8b-8e06-180152aa072f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 258.406988,
+                "y": 118.164995
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 187.5445,
+                        "y": 128.9011
+                    },
+                    "uuid": "abb40d72-0d0a-4e40-9b91-c6ec6ff3a1c4"
+                },
+                {
+                    "description": "PTH pad P$2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 179.4545,
+                        "y": 127.8811
+                    },
+                    "uuid": "f2bed63b-5179-4f5b-af4a-c1552ea7f530"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 179.355851,
+                "y": 128.8827
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 187.5445,
+                        "y": 128.9011
+                    },
+                    "uuid": "abb40d72-0d0a-4e40-9b91-c6ec6ff3a1c4"
+                },
+                {
+                    "description": "PTH pad P$1 [ENC_BUTTON] of ROTARY0",
+                    "pos": {
+                        "x": 184.5345,
+                        "y": 127.8811
+                    },
+                    "uuid": "961df11b-1673-4f21-a956-d6cc8d9dffa6"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 184.435851,
+                "y": 128.8827
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 177.1945,
+                        "y": 134.2011
+                    },
+                    "uuid": "e91e88f4-7bd4-42b6-b9ba-d1bc7e6d4163"
+                },
+                {
+                    "description": "PTH pad P$GND2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 175.6445,
+                        "y": 135.5011
+                    },
+                    "uuid": "b1050528-5d93-4419-9722-3636532d035a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 177.1461,
+                "y": 134.2011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 175.3945,
+                        "y": 134.2011
+                    },
+                    "uuid": "28709d56-1969-4be5-81ed-b6d7d6469796"
+                },
+                {
+                    "description": "PTH pad P$GND2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 175.6445,
+                        "y": 135.5011
+                    },
+                    "uuid": "b1050528-5d93-4419-9722-3636532d035a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 175.3945,
+                "y": 134.2011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 175.7445,
+                        "y": 129.4011
+                    },
+                    "uuid": "8278faf9-5073-4a56-a0b3-ed48df81ae3c"
+                },
+                {
+                    "description": "PTH pad P$GND2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 175.6445,
+                        "y": 135.5011
+                    },
+                    "uuid": "b1050528-5d93-4419-9722-3636532d035a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 175.7445,
+                "y": 135.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 175.3945,
+                        "y": 136.8011
+                    },
+                    "uuid": "eff26190-6b2c-4cde-86ea-c7a8693a178f"
+                },
+                {
+                    "description": "PTH pad P$GND2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 175.6445,
+                        "y": 135.5011
+                    },
+                    "uuid": "b1050528-5d93-4419-9722-3636532d035a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 175.3945,
+                "y": 135.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 177.1945,
+                        "y": 136.8011
+                    },
+                    "uuid": "2c3247fa-9170-4614-9d50-6591b49e0cac"
+                },
+                {
+                    "description": "PTH pad P$GND2 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 175.6445,
+                        "y": 135.5011
+                    },
+                    "uuid": "b1050528-5d93-4419-9722-3636532d035a"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 177.1461,
+                "y": 136.8011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 176.4445,
+                        "y": 142.1011
+                    },
+                    "uuid": "e95c6679-b083-4275-945a-63e20c201506"
+                },
+                {
+                    "description": "PTH pad P$B [ENC_B] of ROTARY0",
+                    "pos": {
+                        "x": 179.4545,
+                        "y": 143.1211
+                    },
+                    "uuid": "38a0e05b-7ec7-49d6-9e34-c6506e6a5d0d"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 179.553149,
+                "y": 142.1195
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 176.4445,
+                        "y": 142.1011
+                    },
+                    "uuid": "e95c6679-b083-4275-945a-63e20c201506"
+                },
+                {
+                    "description": "PTH pad P$C [GND] of ROTARY0",
+                    "pos": {
+                        "x": 181.9945,
+                        "y": 143.1211
+                    },
+                    "uuid": "f2e1068b-7650-4abf-b899-807771e626f7"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 182.093149,
+                "y": 142.1195
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 176.4445,
+                        "y": 142.1011
+                    },
+                    "uuid": "e95c6679-b083-4275-945a-63e20c201506"
+                },
+                {
+                    "description": "PTH pad P$A [ENC_A] of ROTARY0",
+                    "pos": {
+                        "x": 184.5345,
+                        "y": 143.1211
+                    },
+                    "uuid": "419833f9-b341-45ab-bd64-6740e5a17b0c"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 184.633149,
+                "y": 142.1195
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.5945,
+                        "y": 136.8011
+                    },
+                    "uuid": "3d89b555-a870-4ce9-b237-7e05ace45424"
+                },
+                {
+                    "description": "PTH pad P$GND1 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 188.3445,
+                        "y": 135.5011
+                    },
+                    "uuid": "56bf16c9-d4a0-49dc-8c17-b7f6b2aed356"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 188.5945,
+                "y": 136.8011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.5945,
+                        "y": 134.2011
+                    },
+                    "uuid": "996982eb-cda4-4f6f-ab77-5d5499a32e10"
+                },
+                {
+                    "description": "PTH pad P$GND1 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 188.3445,
+                        "y": 135.5011
+                    },
+                    "uuid": "56bf16c9-d4a0-49dc-8c17-b7f6b2aed356"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 188.5945,
+                "y": 135.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 188.2445,
+                        "y": 141.6011
+                    },
+                    "uuid": "28c4dbda-3283-4f5a-a3e3-e3f7c9b8f684"
+                },
+                {
+                    "description": "PTH pad P$GND1 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 188.3445,
+                        "y": 135.5011
+                    },
+                    "uuid": "56bf16c9-d4a0-49dc-8c17-b7f6b2aed356"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 188.2445,
+                "y": 135.5011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 186.7945,
+                        "y": 134.2011
+                    },
+                    "uuid": "9f0f15f2-2dd3-4b91-ac6f-7a69e23b29c6"
+                },
+                {
+                    "description": "PTH pad P$GND1 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 188.3445,
+                        "y": 135.5011
+                    },
+                    "uuid": "56bf16c9-d4a0-49dc-8c17-b7f6b2aed356"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 186.8429,
+                "y": 134.2011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of ROTARY0 on B.Silkscreen",
+                    "pos": {
+                        "x": 186.7945,
+                        "y": 136.8011
+                    },
+                    "uuid": "577b1d7f-9732-4a37-82cb-fc4fe752df9c"
+                },
+                {
+                    "description": "PTH pad P$GND1 [GND] of ROTARY0",
+                    "pos": {
+                        "x": 188.3445,
+                        "y": 135.5011
+                    },
+                    "uuid": "56bf16c9-d4a0-49dc-8c17-b7f6b2aed356"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 186.8429,
+                "y": 136.8011
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Mirrored text on front layer",
+            "items": [
+                {
+                    "description": "Reference field of TFT0",
+                    "pos": {
+                        "x": 195.7407,
+                        "y": 150.6723
+                    },
+                    "uuid": "34d01612-1d5c-4510-a1ae-1d867e09ebca"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 195.7407,
+                "y": 150.6723
+            },
+            "severity": "warning",
+            "type": "mirrored_text_on_front_layer"
+        }
+    ]
+}

@@ -1,0 +1,4983 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T13:16:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of RPI1)",
+            "items": [
+                {
+                    "description": "NPTH pad of RPI1",
+                    "pos": {
+                        "x": 180.9945,
+                        "y": 124.2511
+                    },
+                    "uuid": "f9cee767-bdd9-43d6-852d-ac4678fb6101"
+                }
+            ],
+            "pos": {
+                "x": 180.553324,
+                "y": 124.2511
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of RPI1)",
+            "items": [
+                {
+                    "description": "NPTH pad of RPI1",
+                    "pos": {
+                        "x": 180.9945,
+                        "y": 173.2511
+                    },
+                    "uuid": "09bbde2f-f1f7-4b4d-a78e-a1d6769bc840"
+                }
+            ],
+            "pos": {
+                "x": 180.553324,
+                "y": 173.2511
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of RPI1)",
+            "items": [
+                {
+                    "description": "NPTH pad of RPI1",
+                    "pos": {
+                        "x": 238.9945,
+                        "y": 124.2511
+                    },
+                    "uuid": "46e04302-4a6d-42d8-8c5c-e99a952006a0"
+                }
+            ],
+            "pos": {
+                "x": 238.553324,
+                "y": 124.2511
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of RPI1)",
+            "items": [
+                {
+                    "description": "NPTH pad of RPI1",
+                    "pos": {
+                        "x": 238.9945,
+                        "y": 173.2511
+                    },
+                    "uuid": "2f5a0acb-0e1e-40ee-a653-b30cd6518ece"
+                }
+            ],
+            "pos": {
+                "x": 238.553324,
+                "y": 173.2511
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 224.6115,
+                        "y": 175.4811
+                    },
+                    "uuid": "140713d1-eea9-4682-80fa-f7fb251d142f"
+                },
+                {
+                    "description": "Pad 1 [GND] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 223.8495,
+                        "y": 175.4811
+                    },
+                    "uuid": "efb9f918-6325-442a-a2b5-47898262cac0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.294,
+                "y": 175.3795
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 224.6115,
+                        "y": 175.4811
+                    },
+                    "uuid": "140713d1-eea9-4682-80fa-f7fb251d142f"
+                },
+                {
+                    "description": "Pad 2 [N$16] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 225.3735,
+                        "y": 175.4811
+                    },
+                    "uuid": "ca1f7cb0-61b4-40ab-bd45-e4357be96c99"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.7893,
+                "y": 175.3795
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4699 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 180.4945,
+                        "y": 176.7511
+                    },
+                    "uuid": "f3a8a10d-7051-4170-9d65-2684027b8087"
+                },
+                {
+                    "description": "Pad 1 [GND] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 223.8495,
+                        "y": 175.4811
+                    },
+                    "uuid": "efb9f918-6325-442a-a2b5-47898262cac0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.2653,
+                "y": 176.2812
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 223.4685,
+                        "y": 172.9411
+                    },
+                    "uuid": "2dd107ea-9fac-4d96-817e-52f312bbc7f1"
+                },
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 160.2411
+                    },
+                    "uuid": "83fa7ecb-ff2c-4091-a0eb-a75a463c18de"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.4685,
+                "y": 160.2411
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 223.4685,
+                        "y": 172.9411
+                    },
+                    "uuid": "2dd107ea-9fac-4d96-817e-52f312bbc7f1"
+                },
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 162.7811
+                    },
+                    "uuid": "4a244d75-26fb-4f13-afde-8040db9d98d0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.4685,
+                "y": 162.7811
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 223.4685,
+                        "y": 172.9411
+                    },
+                    "uuid": "2dd107ea-9fac-4d96-817e-52f312bbc7f1"
+                },
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 165.3211
+                    },
+                    "uuid": "30f56e6e-6ac2-4cf4-8d61-6ad048b8b57b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.4685,
+                "y": 165.3211
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 223.4685,
+                        "y": 172.9411
+                    },
+                    "uuid": "2dd107ea-9fac-4d96-817e-52f312bbc7f1"
+                },
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 167.8611
+                    },
+                    "uuid": "0984a422-b5e6-4d30-bd65-9b81a7a0d76d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.4685,
+                "y": 167.8611
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4547 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 222.8335,
+                        "y": 157.4471
+                    },
+                    "uuid": "74260599-e7c8-4c20-be03-975acb0b0c0a"
+                },
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 157.7011
+                    },
+                    "uuid": "dc9a4dd8-6304-4c68-8a16-b53936494d23"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 223.692185,
+                "y": 157.48777
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4699 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 180.4945,
+                        "y": 176.7511
+                    },
+                    "uuid": "f3a8a10d-7051-4170-9d65-2684027b8087"
+                },
+                {
+                    "description": "Pad 2 [N$16] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 225.3735,
+                        "y": 175.4811
+                    },
+                    "uuid": "ca1f7cb0-61b4-40ab-bd45-e4357be96c99"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.7893,
+                "y": 176.2812
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EECLK] on F.Cu, length 20.3200 mm",
+                    "pos": {
+                        "x": 242.0105,
+                        "y": 133.0631
+                    },
+                    "uuid": "8c6e5bff-8f9d-448c-a9dd-40a26008d0b9"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 133.0631
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EEDATA] on B.Cu, length 0.8980 mm",
+                    "pos": {
+                        "x": 241.3755,
+                        "y": 133.0631
+                    },
+                    "uuid": "6476025d-632a-440b-b0df-8464bf7fddb9"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 133.6981
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EEDATA] on B.Cu, length 35.4330 mm",
+                    "pos": {
+                        "x": 242.0105,
+                        "y": 133.6981
+                    },
+                    "uuid": "7bde0ac3-42d2-482b-b1cf-47162fb64789"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 133.6981
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EECLK] on F.Cu, length 1.2572 mm",
+                    "pos": {
+                        "x": 241.1215,
+                        "y": 170.0201
+                    },
+                    "uuid": "4c8b852d-f809-4e52-af8a-54842bcdad5b"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 169.1311
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EEDATA] on B.Cu, length 1.2572 mm",
+                    "pos": {
+                        "x": 242.0105,
+                        "y": 169.1311
+                    },
+                    "uuid": "516cce28-c81d-46d0-b9ad-5a923f0a21bb"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 169.1311
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3570 mm)",
+            "items": [
+                {
+                    "description": "Segment of RPI1 on Edge.Cuts",
+                    "pos": {
+                        "x": 242.4945,
+                        "y": 173.7511
+                    },
+                    "uuid": "b0331d11-da2f-4b93-9a46-1be0417a21ab"
+                },
+                {
+                    "description": "Track [EECLK] on F.Cu, length 36.0680 mm",
+                    "pos": {
+                        "x": 242.0105,
+                        "y": 169.1311
+                    },
+                    "uuid": "662c3997-785b-4866-b2aa-d511ad56c293"
+                }
+            ],
+            "pos": {
+                "x": 242.0105,
+                "y": 169.1311
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board has malformed outline (not a closed shape)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 177.4945,
+                        "y": 140.3021
+                    },
+                    "uuid": "07aac49e-4537-41b3-8b80-e498a90c3949"
+                },
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 181.1775,
+                        "y": 140.9371
+                    },
+                    "uuid": "4e2ddc6a-6ba8-4b15-8278-6c028d40af7c"
+                }
+            ],
+            "layer": "Edge.Cuts",
+            "pos": {
+                "x": 181.177499,
+                "y": 140.3021
+            },
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (not a closed shape)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 177.4945,
+                        "y": 157.1931
+                    },
+                    "uuid": "5b4c7616-68ae-4f51-8ffd-2070b18be08a"
+                },
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 181.1775,
+                        "y": 157.1931
+                    },
+                    "uuid": "e77139f9-8cf2-4508-851a-67dc1a3308a7"
+                }
+            ],
+            "layer": "Edge.Cuts",
+            "pos": {
+                "x": 177.4945,
+                "y": 157.1931
+            },
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 224.6115,
+                        "y": 175.4811
+                    },
+                    "uuid": "140713d1-eea9-4682-80fa-f7fb251d142f"
+                },
+                {
+                    "description": "Pad 2 [N$16] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 225.3735,
+                        "y": 175.4811
+                    },
+                    "uuid": "ca1f7cb0-61b4-40ab-bd45-e4357be96c99"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.7893,
+                "y": 175.3795
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 224.6115,
+                        "y": 175.4811
+                    },
+                    "uuid": "140713d1-eea9-4682-80fa-f7fb251d142f"
+                },
+                {
+                    "description": "Pad 1 [GND] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 223.8495,
+                        "y": 175.4811
+                    },
+                    "uuid": "efb9f918-6325-442a-a2b5-47898262cac0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.4337,
+                "y": 175.3795
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 223.3415,
+                        "y": 174.7191
+                    },
+                    "uuid": "5843eb6a-30b3-4604-be1f-78c0fb2ba6c2"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.9757 mm",
+                    "pos": {
+                        "x": 224.9925,
+                        "y": 173.8301
+                    },
+                    "uuid": "71bae934-4c9b-4483-b672-32aa10180aa5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.8655,
+                "y": 174.9731
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 223.3415,
+                        "y": 174.7191
+                    },
+                    "uuid": "5843eb6a-30b3-4604-be1f-78c0fb2ba6c2"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.9757 mm",
+                    "pos": {
+                        "x": 224.9925,
+                        "y": 173.8301
+                    },
+                    "uuid": "71bae934-4c9b-4483-b672-32aa10180aa5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.672277,
+                "y": 174.563977
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 223.3415,
+                        "y": 174.7191
+                    },
+                    "uuid": "5843eb6a-30b3-4604-be1f-78c0fb2ba6c2"
+                },
+                {
+                    "description": "Track [N$16] on F.Cu, length 1.8440 mm",
+                    "pos": {
+                        "x": 225.3735,
+                        "y": 175.4811
+                    },
+                    "uuid": "b8145bd3-0ca0-47da-9ad4-d736bfc8bcca"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.8401,
+                "y": 175.4811
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 223.3415,
+                        "y": 174.7191
+                    },
+                    "uuid": "5843eb6a-30b3-4604-be1f-78c0fb2ba6c2"
+                },
+                {
+                    "description": "Pad 2 [N$16] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 225.3735,
+                        "y": 175.4811
+                    },
+                    "uuid": "ca1f7cb0-61b4-40ab-bd45-e4357be96c99"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.6115,
+                "y": 174.681
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.2255,
+                        "y": 165.3211
+                    },
+                    "uuid": "3a41fafa-7447-45e3-ada6-7d5ad75465dd"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.2255,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.2255,
+                        "y": 160.2411
+                    },
+                    "uuid": "4c6f4c44-cccb-40e9-a35c-a000b9abd3b2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.2255,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.2255,
+                        "y": 167.8611
+                    },
+                    "uuid": "4d79f7f2-4757-40e9-ad2c-8d4a97d7fe12"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.2255,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.2255,
+                        "y": 162.7811
+                    },
+                    "uuid": "c5962c38-17df-41a2-afb4-9a1dd15d1492"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.2255,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.2255,
+                        "y": 157.7011
+                    },
+                    "uuid": "e02fca11-c051-4f18-be01-692a24e98069"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.2255,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.7655,
+                        "y": 160.2411
+                    },
+                    "uuid": "2f23091e-5125-4f1d-a6be-961cecf251ac"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.7655,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.7655,
+                        "y": 162.7811
+                    },
+                    "uuid": "67b28252-faa7-4def-9420-5816be9967ba"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.7655,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.7655,
+                        "y": 167.8611
+                    },
+                    "uuid": "9d56e06a-bddc-4cb9-8cf7-387824e1d723"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.7655,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.7655,
+                        "y": 165.3211
+                    },
+                    "uuid": "d8b19e48-4b93-4f8f-9183-b02001c4685e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.7655,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.7655,
+                        "y": 157.7011
+                    },
+                    "uuid": "df4e7345-1592-4b55-b60a-e34991718c4a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.7655,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.3055,
+                        "y": 160.2411
+                    },
+                    "uuid": "23a2eb70-65c8-4b82-b180-abeea7bf1c70"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.3055,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.3055,
+                        "y": 167.8611
+                    },
+                    "uuid": "38a3b9ff-e4a3-4c42-911a-3ad544575809"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.3055,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.3055,
+                        "y": 165.3211
+                    },
+                    "uuid": "698e652f-e7f6-42fc-a1ce-96c8ad769eb5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.3055,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.3055,
+                        "y": 162.7811
+                    },
+                    "uuid": "962f8615-6a74-4553-8a11-984cf88a04de"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.3055,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.3055,
+                        "y": 157.7011
+                    },
+                    "uuid": "cbf554b1-4c05-4c64-8e6c-4a76e5f47037"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.3055,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.8455,
+                        "y": 167.8611
+                    },
+                    "uuid": "21dd4048-5829-4b3d-82ee-4feb464cc37a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.8455,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.8455,
+                        "y": 157.7011
+                    },
+                    "uuid": "2982a420-95b2-40de-a8f0-2cc8c24553f7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.8455,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.8455,
+                        "y": 160.2411
+                    },
+                    "uuid": "3b337acd-f302-43f6-a268-a1c816d1789e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.8455,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.8455,
+                        "y": 165.3211
+                    },
+                    "uuid": "5706fc80-8280-4fad-827d-deea1315bc9c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.8455,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.8455,
+                        "y": 162.7811
+                    },
+                    "uuid": "76e858be-2e2f-4ba8-ae05-00279c7396f4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.8455,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.3855,
+                        "y": 165.3211
+                    },
+                    "uuid": "07576c90-4bbd-4b05-b0c5-6a59bed086aa"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.3855,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.3855,
+                        "y": 157.7011
+                    },
+                    "uuid": "4339edcc-2116-4182-a552-b5127e2a8bec"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.3855,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.3855,
+                        "y": 160.2411
+                    },
+                    "uuid": "475ada26-95b3-4022-995d-b7c3265bb1e7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.3855,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.3855,
+                        "y": 162.7811
+                    },
+                    "uuid": "86a67a16-ed17-4854-b4e2-62f48c721312"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.3855,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.3855,
+                        "y": 167.8611
+                    },
+                    "uuid": "a012ed17-0ba8-4485-97d3-14eac89709db"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.3855,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 157.7011
+                    },
+                    "uuid": "1f531de6-852e-44fb-a26b-f14e041e53c9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 160.2411
+                    },
+                    "uuid": "29e72294-1db9-455b-ba62-253116f8402d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 167.8611
+                    },
+                    "uuid": "4d4ffb92-cbee-41e2-9269-c0819c30c158"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 162.7811
+                    },
+                    "uuid": "c39684c3-d312-4431-99e6-d32a5e3de94f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$6] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 165.3211
+                    },
+                    "uuid": "f9045f6f-a885-47e3-8074-9bd5a2e3b28f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 165.3211
+                    },
+                    "uuid": "1e503145-65ef-4aad-94fd-b27b2a994440"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 167.8611
+                    },
+                    "uuid": "63f13445-7ee4-409d-ad07-1f2e32456fca"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 160.2411
+                    },
+                    "uuid": "a33a91cd-b384-4deb-b350-c9690b8f487f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 162.7811
+                    },
+                    "uuid": "b3ea1581-2ef7-4bdd-9405-8a7bbd09101d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 157.7011
+                    },
+                    "uuid": "fb81fc57-653e-466b-b0e4-70650d10650a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 160.2411
+                    },
+                    "uuid": "14fe1a9a-baaf-401b-97f2-8f690ca75445"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 157.7011
+                    },
+                    "uuid": "9f785d57-658e-4ef9-be4d-b2ea23eeb82e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 167.8611
+                    },
+                    "uuid": "add9aa5d-c13a-4534-bd7e-876f4503ed06"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 165.3211
+                    },
+                    "uuid": "aecdb187-de19-4167-b89a-571d85a5535b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 162.7811
+                    },
+                    "uuid": "d8ef85d4-e9a9-4617-8ba7-64d005767c97"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 162.7811
+                    },
+                    "uuid": "1fb2f9bd-6e9c-44ac-8578-dd1f3103532e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 165.3211
+                    },
+                    "uuid": "3b3659c1-f0ee-41e6-b7ae-7dee84b180a3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 157.7011
+                    },
+                    "uuid": "56caca65-da59-4a1c-a40b-f7bc24a8ef89"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 167.8611
+                    },
+                    "uuid": "b940507e-7e21-4d94-80e4-bbb16252da82"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$9] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 160.2411
+                    },
+                    "uuid": "d1207955-3da6-44fc-9a6c-7335c1530682"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 167.8611
+                    },
+                    "uuid": "0b91ac34-53f8-48ad-a3d8-65490a7d5028"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 162.7811
+                    },
+                    "uuid": "20ad9c9b-3b0a-4642-94a0-555c11b35bc1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 157.7011
+                    },
+                    "uuid": "b8ec6b1a-3873-4711-ba41-0c8fc61fc85a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 160.2411
+                    },
+                    "uuid": "bef116ea-973f-4e13-aa30-8c06371b30db"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$10] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 165.3211
+                    },
+                    "uuid": "f2bb32a3-7eb1-4d15-bc55-802269e527a5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 160.2411
+                    },
+                    "uuid": "3568a816-1718-488c-9a76-5e35f97a6c77"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 157.7011
+                    },
+                    "uuid": "436a8440-022f-4745-865b-20cd74c49351"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 162.7811
+                    },
+                    "uuid": "4474fb49-f00b-40e4-a331-5ed4f358cfc0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 165.3211
+                    },
+                    "uuid": "627fa7ba-4345-4829-99a5-f119412e1990"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$11] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 167.8611
+                    },
+                    "uuid": "7007af33-51ad-42e2-92d4-71f9532180f7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 167.8611
+                    },
+                    "uuid": "04863a45-6359-4324-9f64-83c387e52cac"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 165.3211
+                    },
+                    "uuid": "4a210fdd-bcb1-4396-9d4c-be5dc6c56854"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 157.7011
+                    },
+                    "uuid": "62643607-bf8b-4df3-aa9a-76eec5543156"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 162.7811
+                    },
+                    "uuid": "8df94128-47d0-4fc5-8780-7b6a870bb2c1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 160.2411
+                    },
+                    "uuid": "9e3366e7-79fd-46dc-9ddb-9928e7c91f62"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 160.2411
+                    },
+                    "uuid": "47df64df-0b35-4cd6-a344-c38122409473"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 157.7011
+                    },
+                    "uuid": "71de154a-a4ab-4fe2-b37e-58989b1a204e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 165.3211
+                    },
+                    "uuid": "754a7540-f678-4ca5-9108-515e33c745a6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 162.7811
+                    },
+                    "uuid": "a81948be-be2f-4273-b011-78b87da8610c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$13] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 167.8611
+                    },
+                    "uuid": "f1acbfe3-5ad5-461f-8f6e-aa717871b168"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 167.8611
+                    },
+                    "uuid": "0ec23e35-10ec-46cd-8882-56174d7f8b9f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 162.7811
+                    },
+                    "uuid": "34ebf921-b72a-4085-ade5-2267ec2cbf38"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 157.7011
+                    },
+                    "uuid": "52eac487-3a24-4501-9817-cf7c08045fdc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 160.2411
+                    },
+                    "uuid": "9ebb01e7-52ed-4686-97f2-45e599cb219c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$14] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 165.3211
+                    },
+                    "uuid": "c17e083f-25d7-451c-955d-341f14934fad"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 157.7011
+                    },
+                    "uuid": "25553586-04c5-46b9-9544-3c3ec2ed5cdb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 167.8611
+                    },
+                    "uuid": "34af0a37-fe21-4a11-80a2-4dbc27f4e948"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 160.2411
+                    },
+                    "uuid": "3ce03f6a-37ab-41dc-af74-38254705d49d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 165.3211
+                    },
+                    "uuid": "5747b670-9d9b-4c91-bdfe-373cd581eba6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$15] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 162.7811
+                    },
+                    "uuid": "6ddec237-c3f0-4800-8f69-dfea0a390b05"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 167.8611
+                    },
+                    "uuid": "17d3d074-8725-44b3-a2c7-036f30c92a76"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 162.7811
+                    },
+                    "uuid": "461d2581-27d1-425f-8b8d-87c659dc5e60"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 157.7011
+                    },
+                    "uuid": "4c3cc8e6-9af8-4095-a525-ec16635cb0d2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 160.2411
+                    },
+                    "uuid": "7b8b4753-ea86-4b20-91ec-eeea141ce78e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 165.3211
+                    },
+                    "uuid": "ebfd6aaf-94f1-47cd-98a4-b6a647edebe9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 167.8611
+                    },
+                    "uuid": "0984a422-b5e6-4d30-bd65-9b81a7a0d76d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 165.3211
+                    },
+                    "uuid": "30f56e6e-6ac2-4cf4-8d61-6ad048b8b57b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 162.7811
+                    },
+                    "uuid": "4a244d75-26fb-4f13-afde-8040db9d98d0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 160.2411
+                    },
+                    "uuid": "83fa7ecb-ff2c-4091-a0eb-a75a463c18de"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 157.7011
+                    },
+                    "uuid": "dc9a4dd8-6304-4c68-8a16-b53936494d23"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$19] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 160.2411
+                    },
+                    "uuid": "1213b1ae-d3da-4eaf-85b1-2393eee7f2d2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$19] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 157.7011
+                    },
+                    "uuid": "1ed63368-53be-433a-ac34-25b44595149a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$19] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 167.8611
+                    },
+                    "uuid": "3af072c3-fb63-475e-9cf1-78f59970a956"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$19] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 162.7811
+                    },
+                    "uuid": "aab2e134-5029-47db-957d-06b30a49b42c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$19] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 165.3211
+                    },
+                    "uuid": "ed7ee16a-7958-4507-bd70-84863bed1ee5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$20] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 167.8611
+                    },
+                    "uuid": "2c246afc-e886-4f86-9b68-70fb5e2ca887"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$20] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 162.7811
+                    },
+                    "uuid": "3cd76795-98df-4792-a93a-e25d10e170fa"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$20] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 165.3211
+                    },
+                    "uuid": "408f1513-ac37-448c-a743-7f0693065837"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$20] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 157.7011
+                    },
+                    "uuid": "4aadea96-d789-4b22-b202-f488931c1510"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$20] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 160.2411
+                    },
+                    "uuid": "71153bbe-cebf-4ce4-ac9b-971091290477"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 165.3211
+                    },
+                    "uuid": "0fa7362e-5278-413a-a43b-9774dc4e70bd"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 157.7011
+                    },
+                    "uuid": "8e70d892-de10-454f-ae80-6f246165e271"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 160.2411
+                    },
+                    "uuid": "e33524cf-9913-4a2e-9ce9-990ca9c58582"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 167.8611
+                    },
+                    "uuid": "f843978a-65f8-45ef-9c2a-ccb83fb7f9de"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$21] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 162.7811
+                    },
+                    "uuid": "f8fdb235-2b10-471d-9746-801f993a11db"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 157.7011
+                    },
+                    "uuid": "01961de9-c2be-405e-98c4-a9b33199fccb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 160.2411
+                    },
+                    "uuid": "06827f04-5641-4610-a669-fe93fe2adf4c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 165.3211
+                    },
+                    "uuid": "2471a5a5-9b47-4b57-8ee6-a58ff5b96d24"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 162.7811
+                    },
+                    "uuid": "311e96e0-f9c0-4cac-87d3-dca97d0c8acf"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 167.8611
+                    },
+                    "uuid": "c557d5db-e81a-40af-a9b2-ecc7a934fd0a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 167.8611
+                    },
+                    "uuid": "04a37e47-b230-4102-9e05-d009c73ef8a1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 167.8611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 162.7811
+                    },
+                    "uuid": "1494c02b-f2fa-42d9-8214-72227379d212"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 162.7811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 157.7011
+                    },
+                    "uuid": "4eae3edb-8289-460c-aa32-66673d1f24e1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 157.7011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 165.3211
+                    },
+                    "uuid": "79731a0b-157c-4c8e-92b8-31e56a3132f6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 165.3211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 160.2411
+                    },
+                    "uuid": "c2c98093-0bb2-4e49-9a1e-5f2addf06dce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 160.2411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 150.0811
+                    },
+                    "uuid": "0a47ad9b-c912-41c8-bb1a-0b02bd4d94bc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 142.4611
+                    },
+                    "uuid": "0d82ae47-d940-4a09-b391-aa64c6f47ff7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 139.9211
+                    },
+                    "uuid": "1d3c0176-8942-47ba-926d-18559cfe47da"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 145.0011
+                    },
+                    "uuid": "b8700fb9-28cb-4bac-96b9-dbb2d2a6aa9c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$39] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 240.1055,
+                        "y": 147.5411
+                    },
+                    "uuid": "bb1f5738-67e4-4e1f-8e08-74b0009c3b29"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.1055,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 145.0011
+                    },
+                    "uuid": "0e08df3d-2f11-4927-981d-e88041c6ef44"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 142.4611
+                    },
+                    "uuid": "5b35b7ae-124b-4ad8-a798-4ad391cfec69"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 147.5411
+                    },
+                    "uuid": "9abd23d0-e334-4431-affe-aa9c7b80747b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 139.9211
+                    },
+                    "uuid": "aa60fa86-3941-4ce8-8fdb-3de1854941e5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$41] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 237.5655,
+                        "y": 150.0811
+                    },
+                    "uuid": "cc2e1942-1d1d-496c-b014-bf7d3c436456"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.5655,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 142.4611
+                    },
+                    "uuid": "04163b29-d9e1-46e6-8304-d380513d97dd"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 145.0011
+                    },
+                    "uuid": "4b5addd2-1718-479d-9fa7-6d9b480e69f6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 147.5411
+                    },
+                    "uuid": "55970917-98a1-4148-9e98-2f78d2f9bf7b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 139.9211
+                    },
+                    "uuid": "b642445c-8c8a-4288-aa96-90d7a33a5842"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$42] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 235.0255,
+                        "y": 150.0811
+                    },
+                    "uuid": "de6f3cd1-5a3b-4a34-b03a-61f9a9ef0fe0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.0255,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 142.4611
+                    },
+                    "uuid": "36febbeb-78e7-45d1-96af-0338ec04c3f1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 145.0011
+                    },
+                    "uuid": "48b444d9-e266-481e-b89c-7560ce556df4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 139.9211
+                    },
+                    "uuid": "a1fc3330-6f54-42a5-ab10-07717d293dc0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 150.0811
+                    },
+                    "uuid": "bcb0d639-7e9e-47ae-9baf-7ff0b258aa35"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$43] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 232.4855,
+                        "y": 147.5411
+                    },
+                    "uuid": "d8e33f5c-a963-493c-a797-ace4833e73d0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.4855,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 150.0811
+                    },
+                    "uuid": "498b047c-a32d-46bb-aaf0-ca181b7cb7ff"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 142.4611
+                    },
+                    "uuid": "555d7454-5beb-4c0e-87e7-ae728d552f30"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 139.9211
+                    },
+                    "uuid": "8c6e88ba-c3d4-4fb0-8963-8dd29c42db8a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 145.0011
+                    },
+                    "uuid": "c046ac0e-09d0-481b-8985-27f7abd80596"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$44] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 147.5411
+                    },
+                    "uuid": "d71cd070-8d2c-4de6-9c9e-ee1793a96775"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 229.9455,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$45] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 150.0811
+                    },
+                    "uuid": "4076c9f2-6da6-4c75-90ea-9899881d7b6e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$45] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 147.5411
+                    },
+                    "uuid": "551771fc-d587-4112-9ca5-45c7f0e53f56"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$45] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 139.9211
+                    },
+                    "uuid": "769e1b3c-9f69-43a8-9a50-6a403aecbfa6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$45] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 142.4611
+                    },
+                    "uuid": "bdd58b19-4a96-4ce3-857b-8d8508aaef8e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$45] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 227.4055,
+                        "y": 145.0011
+                    },
+                    "uuid": "d8cec72f-9155-487a-aca6-61d8988f77e2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.4055,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 142.4611
+                    },
+                    "uuid": "1f18dced-f321-4b46-b4e0-3cc3dd68a2bf"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 147.5411
+                    },
+                    "uuid": "5b4290a1-ba62-4de3-b643-3a47f51462ea"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 139.9211
+                    },
+                    "uuid": "5eb7233a-6cd9-468c-be13-327b525c0095"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 150.0811
+                    },
+                    "uuid": "7e48c479-67c8-481a-b589-f5b6870c5621"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$46] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 224.8655,
+                        "y": 145.0011
+                    },
+                    "uuid": "e9532a89-45f4-435c-af1f-09062f5cc545"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 224.8655,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 222.3255,
+                        "y": 150.0811
+                    },
+                    "uuid": "1d93eb62-7b8e-4a1a-a427-8363831d5482"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.3255,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 222.3255,
+                        "y": 147.5411
+                    },
+                    "uuid": "3c65589b-7b19-40b4-a927-971a62cda2b9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.3255,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 222.3255,
+                        "y": 142.4611
+                    },
+                    "uuid": "6736573b-6755-413b-8d1c-d4461e72374f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.3255,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 222.3255,
+                        "y": 139.9211
+                    },
+                    "uuid": "916d011f-dd66-4619-9a8f-1d53f03ad17b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.3255,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$47] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 222.3255,
+                        "y": 145.0011
+                    },
+                    "uuid": "92685f7a-a29f-4e81-92f7-86ce2a44929a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.3255,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 150.0811
+                    },
+                    "uuid": "6699d1ba-2a11-4565-af3f-7e2bdd79ceed"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 145.0011
+                    },
+                    "uuid": "6c9246b3-8728-44fb-83ef-ec7d0e8d9c04"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 147.5411
+                    },
+                    "uuid": "9f061e97-573f-4b65-b05e-26db6615d9d4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 142.4611
+                    },
+                    "uuid": "cb67734b-c012-4f25-8204-909b20af4906"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$48] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 219.7855,
+                        "y": 139.9211
+                    },
+                    "uuid": "e3f246c3-5503-45bb-b21e-f47f0b1ba38a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 219.7855,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 150.0811
+                    },
+                    "uuid": "0a79a90d-1f61-4134-9210-a5501e38da18"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 142.4611
+                    },
+                    "uuid": "12e077c0-9078-410d-bafa-9f61407ec224"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 139.9211
+                    },
+                    "uuid": "44970790-a376-480a-b3ee-8cc547ea12bf"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 147.5411
+                    },
+                    "uuid": "a1f97ca3-58f5-4403-a1d6-4aa5b3799454"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$49] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.7055,
+                        "y": 145.0011
+                    },
+                    "uuid": "ee719761-af6b-4a9a-ba45-1e29ec43240c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.7055,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 145.0011
+                    },
+                    "uuid": "2019fe4a-2252-472e-93f5-dd03a5c0c4c7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 139.9211
+                    },
+                    "uuid": "2413be52-4441-4d6d-83f4-d44573220079"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 150.0811
+                    },
+                    "uuid": "4921d511-247e-4a69-bdc7-c884f49137f0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 142.4611
+                    },
+                    "uuid": "5e0fedfa-c8bf-4c54-ae55-e30c8f3c3458"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$50] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.2455,
+                        "y": 147.5411
+                    },
+                    "uuid": "caf07fdf-4d8f-44ae-ad1f-c316dbc30b6d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.2455,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 139.9211
+                    },
+                    "uuid": "4c24bc9e-978a-4f63-9e47-c68a6ef61df4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 150.0811
+                    },
+                    "uuid": "7b60c439-8908-473b-b2e8-f45637e8b785"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 145.0011
+                    },
+                    "uuid": "ae51d454-2a60-4b33-af22-238e800ea4ba"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 142.4611
+                    },
+                    "uuid": "ca491d79-26d4-41b8-abd8-39f5d0d5e2bc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$51] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.1655,
+                        "y": 147.5411
+                    },
+                    "uuid": "d8ebe33b-fedb-4bed-8dc6-a9031767440d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.1655,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 147.5411
+                    },
+                    "uuid": "1be12947-b822-4f85-92df-37799383b823"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 142.4611
+                    },
+                    "uuid": "2addea7a-d496-4eb2-882a-b6a2b14bf282"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 150.0811
+                    },
+                    "uuid": "43dea569-9477-4629-befa-edbfa744687b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 145.0011
+                    },
+                    "uuid": "518bc188-afcf-41b7-ae55-97e715d847ea"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$52] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.6255,
+                        "y": 139.9211
+                    },
+                    "uuid": "f387ddb8-da64-4fb9-a604-e5d61edc9b8a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.6255,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 139.9211
+                    },
+                    "uuid": "36b0deb0-30b0-4ad0-ac01-cec6f86440d8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 145.0011
+                    },
+                    "uuid": "5e5434f4-2f8e-4468-b548-48e2f0541835"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 150.0811
+                    },
+                    "uuid": "603f65b8-50c8-4124-b3ec-00730bba1c26"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 147.5411
+                    },
+                    "uuid": "8d77d4c5-b491-4190-b954-4b76440e6127"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$53] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.5455,
+                        "y": 142.4611
+                    },
+                    "uuid": "94fe4f08-bbad-4a37-b914-480d2578db9b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.5455,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 142.4611
+                    },
+                    "uuid": "1dcc941b-c08f-40d4-8409-6496371cd354"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 147.5411
+                    },
+                    "uuid": "24f11022-cc23-4448-8763-e7695ef4792f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 145.0011
+                    },
+                    "uuid": "833f19ca-6a30-4b7b-94a7-579eb55bdba7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 139.9211
+                    },
+                    "uuid": "92b711d8-6aaa-4344-9206-9e4898d80d40"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$54] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0855,
+                        "y": 150.0811
+                    },
+                    "uuid": "fee07f9c-4514-429e-8daf-d29df6e5af9f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0855,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 142.4611
+                    },
+                    "uuid": "243d3291-294c-4414-91e9-ec64db919722"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 139.9211
+                    },
+                    "uuid": "2ded7ef2-200c-4a58-a11e-afad154315b7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 147.5411
+                    },
+                    "uuid": "b6db21ca-ab43-406e-9537-cae734972904"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 145.0011
+                    },
+                    "uuid": "cb834b94-1977-42e7-a3ab-a68bfdf6d1c7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$55] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.0055,
+                        "y": 150.0811
+                    },
+                    "uuid": "df7bb84a-e384-4ae8-ae4b-7851314b0840"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.0055,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$56] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 142.4611
+                    },
+                    "uuid": "1070f69b-e073-402c-82b7-7e4b3ef74706"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$56] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 150.0811
+                    },
+                    "uuid": "18e38653-c966-4469-85d8-2057d7ec81b4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 150.0811
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$56] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 147.5411
+                    },
+                    "uuid": "50be68ab-7841-4e24-8e12-645a5d6b5908"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$56] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 139.9211
+                    },
+                    "uuid": "bb9f6885-e4ad-4fc2-965f-83fbed630a3b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$56] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.4655,
+                        "y": 145.0011
+                    },
+                    "uuid": "be484b20-3918-4d02-9c62-ed589d77dd98"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.4655,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$57] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 139.9211
+                    },
+                    "uuid": "161a9837-60e4-4ecc-87d3-9ad5aff3850e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 139.9211
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$57] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 142.4611
+                    },
+                    "uuid": "17fc1d43-3dd8-4925-9987-9c432cf9b73b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 142.4611
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$57] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 147.5411
+                    },
+                    "uuid": "56be4ef9-a42e-4cd2-bf00-fe52e4e53645"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 147.5411
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [N$57] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.9255,
+                        "y": 145.0011
+                    },
+                    "uuid": "99bb8b4c-2029-4001-b31d-60771ed6adf2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.9255,
+                "y": 145.0011
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [5.0V] on B.Cu, length 0.0669 mm",
+                    "pos": {
+                        "x": 187.193784,
+                        "y": 122.9811
+                    },
+                    "uuid": "110a636c-fe6f-4d55-a914-0fd6942bf044"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 187.1465,
+                "y": 123.028385
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 222.8335,
+                        "y": 172.9411
+                    },
+                    "uuid": "4fec356b-358c-413a-9755-8cb01be8c60c"
+                },
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 222.9605,
+                        "y": 174.2111
+                    },
+                    "uuid": "9f4970d4-7a98-4329-bbc7-fe6085b08cbc"
+                }
+            ],
+            "pos": {
+                "x": 223.183661,
+                "y": 173.470828
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 222.9605,
+                        "y": 174.2111
+                    },
+                    "uuid": "9f4970d4-7a98-4329-bbc7-fe6085b08cbc"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 222.9605,
+                "y": 174.2111
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 230.1995,
+                        "y": 175.6081
+                    },
+                    "uuid": "4e97a313-73ac-4554-b611-271550b4be3b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 230.1995,
+                "y": 175.6081
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN1",
+                    "pos": {
+                        "x": 178.4343,
+                        "y": 127.6783
+                    },
+                    "uuid": "0d9cdb44-7f15-4db4-9c6d-755799f76168"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 178.4343,
+                "y": 127.6783
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 175.3541
+                    },
+                    "uuid": "0bcf5d9b-b252-4915-96c6-f11d6295bc39"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 229.9455,
+                "y": 175.3541
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 228.8025,
+                        "y": 170.0201
+                    },
+                    "uuid": "ded5b192-218f-4a51-824f-efea3648a253"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 228.8025,
+                "y": 170.0201
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 233.6285,
+                        "y": 169.3851
+                    },
+                    "uuid": "e28b0346-0e87-431d-9a8e-0ca7ff21f6c9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 233.6285,
+                "y": 169.3851
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 222.9605,
+                        "y": 174.2111
+                    },
+                    "uuid": "9f4970d4-7a98-4329-bbc7-fe6085b08cbc"
+                },
+                {
+                    "description": "Pad 4 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 225.8215,
+                        "y": 173.8301
+                    },
+                    "uuid": "d204d157-8d61-4cc5-999d-9d5c74618a55"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.707122,
+                "y": 174.121925
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 229.9455,
+                        "y": 175.3541
+                    },
+                    "uuid": "0bcf5d9b-b252-4915-96c6-f11d6295bc39"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of R3 on F.Cu",
+                    "pos": {
+                        "x": 229.1175,
+                        "y": 175.4811
+                    },
+                    "uuid": "fe7bdaef-4736-49f5-b790-b908650c6ad2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 228.960586,
+                "y": 175.727346
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 230.1995,
+                        "y": 175.6081
+                    },
+                    "uuid": "4e97a313-73ac-4554-b611-271550b4be3b"
+                },
+                {
+                    "description": "Pad 2 [3.3V] of R1 on F.Cu",
+                    "pos": {
+                        "x": 231.0275,
+                        "y": 175.4811
+                    },
+                    "uuid": "81ccbb09-6d08-4119-a491-ccf5224a641f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 231.057461,
+                "y": 174.852429
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

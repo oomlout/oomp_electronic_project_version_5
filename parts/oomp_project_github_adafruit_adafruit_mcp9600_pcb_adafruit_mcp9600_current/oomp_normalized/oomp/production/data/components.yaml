@@ -1,0 +1,485 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: C1
+  value: 0.1uF
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  lcsc_part_number: C14663
+  manufacturer: YAGEO
+  manufacturer_part_number: CC0603KRX7R9BB104
+  position:
+    x_mm: 209.9945
+    y_mm: -146.4691
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$1
+    x_mm: 210.8445
+    y_mm: 146.4691
+  - name: '2'
+    type: smd
+    net: N$3
+    x_mm: 209.1445
+    y_mm: 146.4691
+- reference: FB1
+  value: Ferrite
+  footprint: working-import-fps:0805-NO
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 204.5335
+    y_mm: -142.1511
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: '-'
+    x_mm: 204.5335
+    y_mm: 141.2011
+  - name: '2'
+    type: smd
+    net: N$4
+    x_mm: 204.5335
+    y_mm: 143.1011
+- reference: FB2
+  value: Ferrite
+  footprint: working-import-fps:0805-NO
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 215.2015
+    y_mm: -142.1511
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +
+    x_mm: 215.2015
+    y_mm: 141.2011
+  - name: '2'
+    type: smd
+    net: N$6
+    x_mm: 215.2015
+    y_mm: 143.1011
+- reference: JP3
+  value: ''
+  footprint: working-import-fps:1X09_ROUND_70
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+  lcsc_part_number: C2932701
+  manufacturer: kinghelm(金航标)
+  manufacturer_part_number: KH-2.54PH180-1X9P-L11.5
+  position:
+    x_mm: 209.9945
+    y_mm: -156.1211
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: ADDR
+    x_mm: 220.1545
+    y_mm: 156.1211
+  - name: '2'
+    type: thru_hole
+    net: ALERT4
+    x_mm: 217.6145
+    y_mm: 156.1211
+  - name: '3'
+    type: thru_hole
+    net: ALERT3
+    x_mm: 215.0745
+    y_mm: 156.1211
+  - name: '4'
+    type: thru_hole
+    net: ALERT2
+    x_mm: 212.5345
+    y_mm: 156.1211
+  - name: '5'
+    type: thru_hole
+    net: ALERT1
+    x_mm: 209.9945
+    y_mm: 156.1211
+  - name: '6'
+    type: thru_hole
+    net: SDA
+    x_mm: 207.4545
+    y_mm: 156.1211
+  - name: '7'
+    type: thru_hole
+    net: SCL
+    x_mm: 204.9145
+    y_mm: 156.1211
+  - name: '8'
+    type: thru_hole
+    net: GND
+    x_mm: 202.3745
+    y_mm: 156.1211
+  - name: '9'
+    type: thru_hole
+    net: VIN
+    x_mm: 199.8345
+    y_mm: 156.1211
+- reference: R1
+  value: 10K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 206.1845
+    y_mm: -151.4221
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: SDA
+    x_mm: 206.1845
+    y_mm: 152.2721
+  - name: '2'
+    type: smd
+    net: VIN
+    x_mm: 206.1845
+    y_mm: 150.5721
+- reference: R2
+  value: 10K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 204.5335
+    y_mm: -151.4221
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: SCL
+    x_mm: 204.5335
+    y_mm: 152.2721
+  - name: '2'
+    type: smd
+    net: VIN
+    x_mm: 204.5335
+    y_mm: 150.5721
+- reference: R3
+  value: 10K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 217.8685
+    y_mm: -149.0091
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: ADDR
+    x_mm: 217.0185
+    y_mm: 149.0091
+  - name: '2'
+    type: smd
+    net: VIN
+    x_mm: 218.7185
+    y_mm: 149.0091
+- reference: R4
+  value: 22K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_22000_ohm
+  lcsc_part_number: C31850
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF2202T5E
+  position:
+    x_mm: 217.8685
+    y_mm: -152.5651
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$8
+    x_mm: 217.0185
+    y_mm: 152.5651
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 218.7185
+    y_mm: 152.5651
+- reference: R5
+  value: '100'
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_100_ohm
+  lcsc_part_number: C22775
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1000T5E
+  position:
+    x_mm: 215.2015
+    y_mm: -145.4531
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$6
+    x_mm: 215.2015
+    y_mm: 144.6031
+  - name: '2'
+    type: smd
+    net: N$1
+    x_mm: 215.2015
+    y_mm: 146.3031
+- reference: R6
+  value: '100'
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_100_ohm
+  lcsc_part_number: C22775
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1000T5E
+  position:
+    x_mm: 204.5335
+    y_mm: -145.4531
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$4
+    x_mm: 204.5335
+    y_mm: 144.6031
+  - name: '2'
+    type: smd
+    net: N$3
+    x_mm: 204.5335
+    y_mm: 146.3031
+- reference: R7
+  value: 47K
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_47000_ohm
+  lcsc_part_number: C25819
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF4702T5E
+  position:
+    x_mm: 217.8685
+    y_mm: -150.5331
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$7
+    x_mm: 217.0185
+    y_mm: 150.5331
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 218.7185
+    y_mm: 150.5331
+- reference: U1
+  value: MCP9600
+  footprint: working-import-fps:VQFN20_5MM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -150.2791
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: P$1
+    type: smd
+    net: GND
+    x_mm: 211.2945
+    y_mm: 147.9291
+  - name: P$2
+    type: smd
+    net: N$1
+    x_mm: 210.6445
+    y_mm: 147.9291
+  - name: P$3
+    type: smd
+    net: GND
+    x_mm: 209.9945
+    y_mm: 147.9291
+  - name: P$4
+    type: smd
+    net: N$3
+    x_mm: 209.3445
+    y_mm: 147.9291
+  - name: P$5
+    type: smd
+    net: GND
+    x_mm: 208.6945
+    y_mm: 147.9291
+  - name: P$6
+    type: smd
+    net: GND
+    x_mm: 207.6445
+    y_mm: 148.9791
+  - name: P$7
+    type: smd
+    net: GND
+    x_mm: 207.6445
+    y_mm: 149.6291
+  - name: P$8
+    type: smd
+    net: VIN
+    x_mm: 207.6445
+    y_mm: 150.2791
+  - name: P$9
+    type: smd
+    net: GND
+    x_mm: 207.6445
+    y_mm: 150.9291
+  - name: P$10
+    type: smd
+    net: GND
+    x_mm: 207.6445
+    y_mm: 151.5791
+  - name: P$11
+    type: smd
+    net: ALERT1
+    x_mm: 208.6945
+    y_mm: 152.6291
+  - name: P$12
+    type: smd
+    net: ALERT2
+    x_mm: 209.3445
+    y_mm: 152.6291
+  - name: P$13
+    type: smd
+    net: GND
+    x_mm: 209.9945
+    y_mm: 152.6291
+  - name: P$14
+    type: smd
+    net: ALERT3
+    x_mm: 210.6445
+    y_mm: 152.6291
+  - name: P$15
+    type: smd
+    net: ALERT4
+    x_mm: 211.2945
+    y_mm: 152.6291
+  - name: P$16
+    type: smd
+    net: ADDR
+    x_mm: 212.3445
+    y_mm: 151.5791
+  - name: P$17
+    type: smd
+    net: GND
+    x_mm: 212.3445
+    y_mm: 150.9291
+  - name: P$18
+    type: smd
+    net: GND
+    x_mm: 212.3445
+    y_mm: 150.2791
+  - name: P$19
+    type: smd
+    net: SCL
+    x_mm: 212.3445
+    y_mm: 149.6291
+  - name: P$20
+    type: smd
+    net: SDA
+    x_mm: 212.3445
+    y_mm: 148.9791
+  - name: THRM
+    type: smd
+    net: GND
+    x_mm: 209.9945
+    y_mm: 150.2791
+- reference: X1
+  value: TERMBLK
+  footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -142.1511
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: '-'
+    x_mm: 208.1945
+    y_mm: 142.1511
+  - name: '2'
+    type: thru_hole
+    net: +
+    x_mm: 211.6945
+    y_mm: 142.1511
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: SJ1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: SJ2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$1
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$3
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$16
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$17
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$18
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$19
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$20
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$21
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

@@ -1,0 +1,2956 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T10:11:47",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 153.1891
+                    },
+                    "uuid": "6666442f-272a-4c1c-abfa-4b103b20bbc8"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C1",
+                    "pos": {
+                        "x": 200.524403,
+                        "y": 156.0085
+                    },
+                    "uuid": "2de7ea6f-d287-46b3-a731-0d9cecf7d47d"
+                }
+            ],
+            "pos": {
+                "x": 198.009803,
+                "y": 153.1891
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad - [GND] of C3",
+                    "pos": {
+                        "x": 198.111403,
+                        "y": 144.4515
+                    },
+                    "uuid": "57182fe1-bf4c-4317-989c-a6b874fa11b4"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 153.1891
+                    },
+                    "uuid": "6666442f-272a-4c1c-abfa-4b103b20bbc8"
+                }
+            ],
+            "pos": {
+                "x": 198.111403,
+                "y": 144.4515
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of C1",
+                    "pos": {
+                        "x": 200.524403,
+                        "y": 156.0085
+                    },
+                    "uuid": "2de7ea6f-d287-46b3-a731-0d9cecf7d47d"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C2",
+                    "pos": {
+                        "x": 202.708803,
+                        "y": 155.9831
+                    },
+                    "uuid": "a683873e-4f2d-4631-b920-c45c7574d030"
+                }
+            ],
+            "pos": {
+                "x": 200.524403,
+                "y": 156.0085
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of C2",
+                    "pos": {
+                        "x": 202.708803,
+                        "y": 155.9831
+                    },
+                    "uuid": "a683873e-4f2d-4631-b920-c45c7574d030"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 155.5767
+                    },
+                    "uuid": "937d2f74-3d14-4129-a99f-4d854912897b"
+                }
+            ],
+            "pos": {
+                "x": 202.708803,
+                "y": 155.9831
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [GND] of X1",
+                    "pos": {
+                        "x": 206.524003,
+                        "y": 144.6469
+                    },
+                    "uuid": "467fb857-3535-4bcd-8ad4-9591b6878b84"
+                },
+                {
+                    "description": "PTH pad - [GND] of C3",
+                    "pos": {
+                        "x": 198.111403,
+                        "y": 144.4515
+                    },
+                    "uuid": "57182fe1-bf4c-4317-989c-a6b874fa11b4"
+                }
+            ],
+            "pos": {
+                "x": 206.524003,
+                "y": 144.6469
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 8 [GND] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 155.5767
+                    },
+                    "uuid": "937d2f74-3d14-4129-a99f-4d854912897b"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 154.3321
+                    },
+                    "uuid": "b075dd7c-a204-4de5-bdad-ad5f8f810384"
+                }
+            ],
+            "pos": {
+                "x": 208.195203,
+                "y": 155.5767
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 154.3321
+                    },
+                    "uuid": "b075dd7c-a204-4de5-bdad-ad5f8f810384"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 155.5767
+                    },
+                    "uuid": "4b60693f-9d19-4c06-abb5-0bd26f0ac28e"
+                }
+            ],
+            "pos": {
+                "x": 212.106803,
+                "y": 154.3321
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 155.5767
+                    },
+                    "uuid": "4b60693f-9d19-4c06-abb5-0bd26f0ac28e"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b9be3e46-6f43-40bb-a627-3f5f397aced4"
+                }
+            ],
+            "pos": {
+                "x": 215.815203,
+                "y": 155.5767
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 155.5767
+                    },
+                    "uuid": "4b60693f-9d19-4c06-abb5-0bd26f0ac28e"
+                },
+                {
+                    "description": "PTH pad - [GND] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 153.0875
+                    },
+                    "uuid": "6623b426-305c-402d-8ea4-601a010dc813"
+                }
+            ],
+            "pos": {
+                "x": 215.815203,
+                "y": 155.5767
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad - [GND] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 153.0875
+                    },
+                    "uuid": "6623b426-305c-402d-8ea4-601a010dc813"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R3",
+                    "pos": {
+                        "x": 224.716049,
+                        "y": 148.308384
+                    },
+                    "uuid": "439c3473-95c2-46fc-8198-825aafe64996"
+                }
+            ],
+            "pos": {
+                "x": 223.054203,
+                "y": 153.0875
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of -0",
+                    "pos": {
+                        "x": 224.705203,
+                        "y": 155.5259
+                    },
+                    "uuid": "b99b629a-9cc4-4623-ae11-ebf42f30aaa6"
+                },
+                {
+                    "description": "PTH pad - [GND] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 153.0875
+                    },
+                    "uuid": "6623b426-305c-402d-8ea4-601a010dc813"
+                }
+            ],
+            "pos": {
+                "x": 224.705203,
+                "y": 155.5259
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [+5V] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 147.9567
+                    },
+                    "uuid": "a672234f-c320-429e-9b84-c8be315d69ff"
+                },
+                {
+                    "description": "PTH pad C [+5V] of D1",
+                    "pos": {
+                        "x": 218.888603,
+                        "y": 147.4873
+                    },
+                    "uuid": "35302184-e787-4a89-bdbc-d6aa90eb68fc"
+                }
+            ],
+            "pos": {
+                "x": 215.815203,
+                "y": 147.9567
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [+5V] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 147.9567
+                    },
+                    "uuid": "a672234f-c320-429e-9b84-c8be315d69ff"
+                },
+                {
+                    "description": "Track [+5V] on F.Cu, length 0.0470 mm",
+                    "pos": {
+                        "x": 213.630803,
+                        "y": 144.6801
+                    },
+                    "uuid": "49d1c3c4-4d50-4422-b105-5870113b208c"
+                }
+            ],
+            "pos": {
+                "x": 215.815203,
+                "y": 147.9567
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad + [+5V] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 150.5475
+                    },
+                    "uuid": "982db5be-d7f0-4b6a-b397-96a54f8d7053"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R4",
+                    "pos": {
+                        "x": 223.982056,
+                        "y": 145.735381
+                    },
+                    "uuid": "c6ff59c3-2bd7-4643-8703-4cd6ea81498e"
+                }
+            ],
+            "pos": {
+                "x": 223.054203,
+                "y": 150.5475
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad + [+5V] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 150.5475
+                    },
+                    "uuid": "982db5be-d7f0-4b6a-b397-96a54f8d7053"
+                },
+                {
+                    "description": "PTH pad C [+5V] of D1",
+                    "pos": {
+                        "x": 218.888603,
+                        "y": 147.4873
+                    },
+                    "uuid": "35302184-e787-4a89-bdbc-d6aa90eb68fc"
+                }
+            ],
+            "pos": {
+                "x": 223.054203,
+                "y": 150.5475
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [BATT+] of +0",
+                    "pos": {
+                        "x": 195.342803,
+                        "y": 155.6021
+                    },
+                    "uuid": "fe6b0c83-3f96-4ee0-a8b2-5916afdd030e"
+                },
+                {
+                    "description": "PTH pad 1 [BATT+] of C1",
+                    "pos": {
+                        "x": 197.984403,
+                        "y": 156.0085
+                    },
+                    "uuid": "7f36cd8d-4219-4bb1-9316-e237b8eb05e2"
+                }
+            ],
+            "pos": {
+                "x": 195.342803,
+                "y": 155.6021
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [BATT+] of C1",
+                    "pos": {
+                        "x": 197.984403,
+                        "y": 156.0085
+                    },
+                    "uuid": "7f36cd8d-4219-4bb1-9316-e237b8eb05e2"
+                },
+                {
+                    "description": "PTH pad 1 [BATT+] of L1",
+                    "pos": {
+                        "x": 203.048403,
+                        "y": 147.9149
+                    },
+                    "uuid": "8acd9924-e626-4dc6-af9c-611709bafcac"
+                }
+            ],
+            "pos": {
+                "x": 197.984403,
+                "y": 156.0085
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [BATT+] of L1",
+                    "pos": {
+                        "x": 203.048403,
+                        "y": 147.9149
+                    },
+                    "uuid": "8acd9924-e626-4dc6-af9c-611709bafcac"
+                },
+                {
+                    "description": "PTH pad + [BATT+] of C3",
+                    "pos": {
+                        "x": 200.651403,
+                        "y": 144.4515
+                    },
+                    "uuid": "7ff49c04-82f1-4573-92fc-96145b57cf23"
+                }
+            ],
+            "pos": {
+                "x": 203.048403,
+                "y": 147.9149
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [BATT+] of L1",
+                    "pos": {
+                        "x": 203.048403,
+                        "y": 147.9149
+                    },
+                    "uuid": "8acd9924-e626-4dc6-af9c-611709bafcac"
+                },
+                {
+                    "description": "PTH pad 6 [BATT+] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b8586015-87b3-4a08-8f73-a37c4be190e0"
+                }
+            ],
+            "pos": {
+                "x": 203.048403,
+                "y": 147.9149
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 7 [N$5] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 153.0367
+                    },
+                    "uuid": "fa17c7bc-ff47-4551-a605-e7bc39668732"
+                },
+                {
+                    "description": "PTH pad 2 [N$5] of L1",
+                    "pos": {
+                        "x": 203.048403,
+                        "y": 152.9149
+                    },
+                    "uuid": "ad3b70f4-17f2-4ab8-9de0-e3b84a2b5ce8"
+                }
+            ],
+            "pos": {
+                "x": 208.195203,
+                "y": 153.0367
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad A [N$5] of D1",
+                    "pos": {
+                        "x": 218.888603,
+                        "y": 155.4873
+                    },
+                    "uuid": "430200b0-48ad-4ef1-a9bf-97a8db668332"
+                },
+                {
+                    "description": "PTH pad 7 [N$5] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 153.0367
+                    },
+                    "uuid": "fa17c7bc-ff47-4551-a605-e7bc39668732"
+                }
+            ],
+            "pos": {
+                "x": 218.888603,
+                "y": 155.4873
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Board has malformed outline (not a closed shape) (gap 0.0740 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 226.609003,
+                        "y": 157.2561
+                    },
+                    "uuid": "504b36a3-65c1-4282-aeae-6a16bb0a618b"
+                },
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 193.361603,
+                        "y": 157.3801
+                    },
+                    "uuid": "4a285e8a-30d0-48c1-881a-7e7a62925f30"
+                }
+            ],
+            "layer": "Edge.Cuts",
+            "pos": {
+                "x": 226.609003,
+                "y": 157.3181
+            },
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Board has malformed outline (not a closed shape) (gap 0.0741 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 193.357003,
+                        "y": 150.8413
+                    },
+                    "uuid": "fb1a6b39-1970-478d-814a-225f9f67e6b9"
+                },
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 193.361603,
+                        "y": 157.3801
+                    },
+                    "uuid": "4a285e8a-30d0-48c1-881a-7e7a62925f30"
+                }
+            ],
+            "layer": "Edge.Cuts",
+            "pos": {
+                "x": 193.359303,
+                "y": 157.3181
+            },
+            "severity": "error",
+            "type": "invalid_outline"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 204.157105,
+                        "y": 150.422201
+                    },
+                    "uuid": "f40bec66-7755-46e3-961d-acc31ad53d21"
+                },
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 131.7469
+                    },
+                    "uuid": "a288f99f-9ba2-4f37-9607-163699e90e5b"
+                }
+            ],
+            "pos": {
+                "x": 202.638077,
+                "y": 139.721248
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 216.342203,
+                        "y": 149.939686
+                    },
+                    "uuid": "ceb30d0f-d680-442d-995e-ff03b0aa680f"
+                },
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.424003,
+                        "y": 146.0469
+                    },
+                    "uuid": "27c246cb-dfbe-45b7-b542-c285b1165607"
+                }
+            ],
+            "pos": {
+                "x": 217.421309,
+                "y": 139.698459
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 131.7469
+                    },
+                    "uuid": "a288f99f-9ba2-4f37-9607-163699e90e5b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.624003,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Circle of C3 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.381403,
+                        "y": 144.4515
+                    },
+                    "uuid": "4cd952a1-aeac-44b3-bf8d-760e0976271a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.754676,
+                "y": 146.66363
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Arc of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.644803,
+                        "y": 149.1251
+                    },
+                    "uuid": "cd1884b8-3134-4775-bef3-213f58885bf8"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.835622,
+                "y": 149.10532
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.898803,
+                        "y": 149.1251
+                    },
+                    "uuid": "59714d82-dce7-42cb-9c04-823e6221f9d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.898803,
+                "y": 149.3791
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.771803,
+                        "y": 149.5061
+                    },
+                    "uuid": "d7395787-5cfa-4644-bc91-75396c541d72"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.898803,
+                "y": 149.3791
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.771803,
+                        "y": 149.5061
+                    },
+                    "uuid": "d62ab816-b2c6-4d5e-8e43-a2768f2e2a08"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.771803,
+                "y": 150.4403
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 198.390803,
+                        "y": 151.1571
+                    },
+                    "uuid": "7b21221b-6d7b-4dc1-9b58-d5e4367b8a94"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.247803,
+                        "y": 149.5061
+                    },
+                    "uuid": "ddb485bf-7301-4532-ba82-aaf5660e70b4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 197.343772,
+                "y": 150.8786
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.413403,
+                        "y": 157.0245
+                    },
+                    "uuid": "47bfc6a7-c918-4048-9ab3-2ce10266db85"
+                },
+                {
+                    "description": "Arc of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 156.9991
+                    },
+                    "uuid": "9613c011-0f18-4a3b-92a3-22fa2bb49263"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.626076,
+                "y": 157.163375
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.413403,
+                        "y": 157.0245
+                    },
+                    "uuid": "47bfc6a7-c918-4048-9ab3-2ce10266db85"
+                },
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.565803,
+                        "y": 156.9991
+                    },
+                    "uuid": "5b7b3bf0-05a3-4c35-8933-09e6a7eca469"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.667403,
+                "y": 157.0245
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 156.9991
+                    },
+                    "uuid": "9613c011-0f18-4a3b-92a3-22fa2bb49263"
+                },
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.667403,
+                        "y": 154.9925
+                    },
+                    "uuid": "a5525970-ecee-4b4a-bc5a-06767c569aaa"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.569258,
+                "y": 157.040857
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.565803,
+                        "y": 156.9991
+                    },
+                    "uuid": "5b7b3bf0-05a3-4c35-8933-09e6a7eca469"
+                },
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.667403,
+                        "y": 154.9925
+                    },
+                    "uuid": "a5525970-ecee-4b4a-bc5a-06767c569aaa"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.565803,
+                "y": 156.9991
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.413403,
+                        "y": 154.9925
+                    },
+                    "uuid": "3ac9a3e1-caa5-4678-bff0-148b4a428df8"
+                },
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.565803,
+                        "y": 156.9991
+                    },
+                    "uuid": "5b7b3bf0-05a3-4c35-8933-09e6a7eca469"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.663947,
+                "y": 154.950742
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 154.9671
+                    },
+                    "uuid": "1da6b6c7-c3c8-412b-8e67-49bb30e1eaeb"
+                },
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.667403,
+                        "y": 154.9925
+                    },
+                    "uuid": "a5525970-ecee-4b4a-bc5a-06767c569aaa"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.565803,
+                "y": 154.9671
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 154.9671
+                    },
+                    "uuid": "1da6b6c7-c3c8-412b-8e67-49bb30e1eaeb"
+                },
+                {
+                    "description": "Arc of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.413403,
+                        "y": 154.9925
+                    },
+                    "uuid": "3ac9a3e1-caa5-4678-bff0-148b4a428df8"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.60713,
+                "y": 154.828225
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 154.9671
+                    },
+                    "uuid": "1da6b6c7-c3c8-412b-8e67-49bb30e1eaeb"
+                },
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.849309,
+                "y": 154.614556
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 198.873403,
+                        "y": 154.6115
+                    },
+                    "uuid": "9602d72b-7688-40f3-86a4-c040c5df00cf"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.27968,
+                "y": 153.593505
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.898803,
+                        "y": 152.1731
+                    },
+                    "uuid": "5ec790c7-d4e7-4b8c-b50c-9ca8284c09f0"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.898803,
+                "y": 151.9191
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.771803,
+                        "y": 151.7921
+                    },
+                    "uuid": "964f61dc-5d2c-4b72-9d31-01dc5d90475d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 198.898803,
+                "y": 151.9191
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 201.819803,
+                        "y": 154.7131
+                    },
+                    "uuid": "928e36cc-4138-49ac-a7d1-e4b8c262332f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.099203,
+                "y": 154.7131
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 146.0469
+                    },
+                    "uuid": "c7008d20-8f6f-4832-8957-78e7b18b3ae9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.099203,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of -0",
+                    "pos": {
+                        "x": 223.359003,
+                        "y": 153.6971
+                    },
+                    "uuid": "0333ac70-920d-4da0-aac7-8345039eaf1e"
+                },
+                {
+                    "description": "Circle of C4 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 151.8175
+                    },
+                    "uuid": "bb66f452-92a0-42e9-ab27-872279121fa4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 224.937032,
+                "y": 153.580805
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.795585,
+                        "y": 145.568746
+                    },
+                    "uuid": "6c8f1b74-bb37-4e4a-a4ba-c5679a87806b"
+                },
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.136177,
+                        "y": 145.571708
+                    },
+                    "uuid": "818cf92e-8a29-4019-abad-8506aba341e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 222.638062,
+                "y": 145.768001
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.632317,
+                        "y": 145.763322
+                    },
+                    "uuid": "39a7a83f-a679-4e25-bfa6-109f509fd82f"
+                },
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.136177,
+                        "y": 145.571708
+                    },
+                    "uuid": "818cf92e-8a29-4019-abad-8506aba341e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 222.632317,
+                "y": 145.763322
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.422088,
+                        "y": 145.421132
+                    },
+                    "uuid": "1c0c0e91-969e-4134-92e7-36169840c72d"
+                },
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.136177,
+                        "y": 145.571708
+                    },
+                    "uuid": "818cf92e-8a29-4019-abad-8506aba341e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 222.437741,
+                "y": 145.600054
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 131.7469
+                    },
+                    "uuid": "a288f99f-9ba2-4f37-9607-163699e90e5b"
+                },
+                {
+                    "description": "PTH pad P$2 [<no net>] of X1",
+                    "pos": {
+                        "x": 203.420003,
+                        "y": 141.9369
+                    },
+                    "uuid": "2c9b2859-ef49-4f13-b3a8-4449a1bb1a05"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.624003,
+                "y": 140.372742
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.644803,
+                        "y": 149.1251
+                    },
+                    "uuid": "cd1884b8-3134-4775-bef3-213f58885bf8"
+                },
+                {
+                    "description": "PTH pad 2 [D+] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 148.1091
+                    },
+                    "uuid": "34ceae17-98da-4267-937d-7600490d8d62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 198.644803,
+                "y": 148.8711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.37480300000001,
+                        "y": 149.1251
+                    },
+                    "uuid": "b98e433e-2731-40a4-a53b-eff86ef9bc53"
+                },
+                {
+                    "description": "PTH pad 2 [D+] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 148.1091
+                    },
+                    "uuid": "34ceae17-98da-4267-937d-7600490d8d62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.37480300000001,
+                "y": 148.8711
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.123703,
+                        "y": 148.2595
+                    },
+                    "uuid": "8c3ad49d-26ae-42a3-8c13-42fc4d8f0f12"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R2",
+                    "pos": {
+                        "x": 195.488703,
+                        "y": 147.2435
+                    },
+                    "uuid": "9fda606c-38d6-4a55-9bcc-86c03535ff61"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.123703,
+                "y": 148.0055
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.853703,
+                        "y": 148.2595
+                    },
+                    "uuid": "ebc042ef-0535-4184-a773-3b72fd88be78"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R2",
+                    "pos": {
+                        "x": 195.488703,
+                        "y": 147.2435
+                    },
+                    "uuid": "9fda606c-38d6-4a55-9bcc-86c03535ff61"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.853703,
+                "y": 148.0055
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 194.853703,
+                        "y": 151.3075
+                    },
+                    "uuid": "dec34174-2218-4bb0-927e-4b3907187897"
+                },
+                {
+                    "description": "PTH pad 2 [D+] of R2",
+                    "pos": {
+                        "x": 195.488703,
+                        "y": 152.3235
+                    },
+                    "uuid": "2752a03e-e605-4ac0-8c64-1bacd60c4146"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.853703,
+                "y": 151.5615
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 196.123703,
+                        "y": 151.3075
+                    },
+                    "uuid": "89d32dd3-718f-4b9e-8089-a03f8ebd9a31"
+                },
+                {
+                    "description": "PTH pad 2 [D+] of R2",
+                    "pos": {
+                        "x": 195.488703,
+                        "y": 152.3235
+                    },
+                    "uuid": "2752a03e-e605-4ac0-8c64-1bacd60c4146"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.123703,
+                "y": 151.5615
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 197.37480300000001,
+                        "y": 152.1731
+                    },
+                    "uuid": "2d6e4f5a-53e4-42bf-b7a0-56168b0fad86"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 153.1891
+                    },
+                    "uuid": "6666442f-272a-4c1c-abfa-4b103b20bbc8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 197.37480300000001,
+                "y": 152.4271
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '+' on F.Silkscreen",
+                    "pos": {
+                        "x": 194.072803,
+                        "y": 154.2051
+                    },
+                    "uuid": "c19fd32c-aa08-498e-9557-e2eb80819efd"
+                },
+                {
+                    "description": "PTH pad 2 [D+] of R2",
+                    "pos": {
+                        "x": 195.488703,
+                        "y": 152.3235
+                    },
+                    "uuid": "2752a03e-e605-4ac0-8c64-1bacd60c4146"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 194.958861,
+                "y": 153.122735
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.508403,
+                        "y": 156.0085
+                    },
+                    "uuid": "f31164c2-eeec-4358-ac60-a462832d6da7"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C1",
+                    "pos": {
+                        "x": 200.524403,
+                        "y": 156.0085
+                    },
+                    "uuid": "2de7ea6f-d287-46b3-a731-0d9cecf7d47d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.584603,
+                "y": 155.651301
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.000403,
+                        "y": 155.2465
+                    },
+                    "uuid": "af0ed5f0-7c0f-49a8-bf2f-bba3b874b2fb"
+                },
+                {
+                    "description": "PTH pad 1 [BATT+] of C1",
+                    "pos": {
+                        "x": 197.984403,
+                        "y": 156.0085
+                    },
+                    "uuid": "7f36cd8d-4219-4bb1-9316-e237b8eb05e2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 198.924202,
+                "y": 155.651303
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.000403,
+                        "y": 156.0085
+                    },
+                    "uuid": "61b06d0b-8f0b-4913-8852-3b8983b8aff0"
+                },
+                {
+                    "description": "PTH pad 1 [BATT+] of C1",
+                    "pos": {
+                        "x": 197.984403,
+                        "y": 156.0085
+                    },
+                    "uuid": "7f36cd8d-4219-4bb1-9316-e237b8eb05e2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 198.924202,
+                "y": 156.0085
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.000403,
+                        "y": 156.0085
+                    },
+                    "uuid": "e2fbd2f7-654f-457d-8728-06a7a3d6ced4"
+                },
+                {
+                    "description": "PTH pad 1 [BATT+] of C1",
+                    "pos": {
+                        "x": 197.984403,
+                        "y": 156.0085
+                    },
+                    "uuid": "7f36cd8d-4219-4bb1-9316-e237b8eb05e2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 198.924203,
+                "y": 156.365699
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.508403,
+                        "y": 156.0085
+                    },
+                    "uuid": "ac3e2c50-052e-4a41-90e8-cde6062d7e5e"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C1",
+                    "pos": {
+                        "x": 200.524403,
+                        "y": 156.0085
+                    },
+                    "uuid": "2de7ea6f-d287-46b3-a731-0d9cecf7d47d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.584604,
+                "y": 156.365697
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.635403,
+                        "y": 156.0085
+                    },
+                    "uuid": "d7a77463-331e-46fb-a41d-191f21aae73e"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C1",
+                    "pos": {
+                        "x": 200.524403,
+                        "y": 156.0085
+                    },
+                    "uuid": "2de7ea6f-d287-46b3-a731-0d9cecf7d47d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.635403,
+                "y": 156.0085
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 198.644803,
+                        "y": 152.1731
+                    },
+                    "uuid": "7a40374b-64b7-421b-88d1-306d22454e58"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 198.009803,
+                        "y": 153.1891
+                    },
+                    "uuid": "6666442f-272a-4c1c-abfa-4b103b20bbc8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 198.644803,
+                "y": 152.4271
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.724803,
+                        "y": 155.9831
+                    },
+                    "uuid": "5bc7f086-5e10-4acb-8a78-7740ed2bf5ab"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C2",
+                    "pos": {
+                        "x": 202.708803,
+                        "y": 155.9831
+                    },
+                    "uuid": "a683873e-4f2d-4631-b920-c45c7574d030"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.648602,
+                "y": 155.625903
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.724803,
+                        "y": 155.9831
+                    },
+                    "uuid": "0d0b8767-baac-4a5d-bf88-4f6523a6dc67"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C2",
+                    "pos": {
+                        "x": 202.708803,
+                        "y": 155.9831
+                    },
+                    "uuid": "a683873e-4f2d-4631-b920-c45c7574d030"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.648603,
+                "y": 156.340299
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.597803,
+                        "y": 155.9831
+                    },
+                    "uuid": "f0787c4e-f4a7-410a-9bb4-e471eb404e4f"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of C2",
+                    "pos": {
+                        "x": 202.708803,
+                        "y": 155.9831
+                    },
+                    "uuid": "a683873e-4f2d-4631-b920-c45c7574d030"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 203.597803,
+                "y": 155.9831
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.232803,
+                        "y": 155.9831
+                    },
+                    "uuid": "6f509018-6d16-4a3a-bdeb-04b86b6bdc45"
+                },
+                {
+                    "description": "PTH pad 1 [N$1] of C2",
+                    "pos": {
+                        "x": 205.248803,
+                        "y": 155.9831
+                    },
+                    "uuid": "3b5ca953-1162-4cf1-80ac-ddb8444ded62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.309004,
+                "y": 155.9831
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.232803,
+                        "y": 156.7451
+                    },
+                    "uuid": "b2fe7738-31a6-4623-9e9b-baa55513f7a2"
+                },
+                {
+                    "description": "PTH pad 1 [N$1] of C2",
+                    "pos": {
+                        "x": 205.248803,
+                        "y": 155.9831
+                    },
+                    "uuid": "3b5ca953-1162-4cf1-80ac-ddb8444ded62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.309004,
+                "y": 156.340297
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 204.232803,
+                        "y": 155.9831
+                    },
+                    "uuid": "e78750f5-a89b-435c-9b80-2614565bebed"
+                },
+                {
+                    "description": "PTH pad 1 [N$1] of C2",
+                    "pos": {
+                        "x": 205.248803,
+                        "y": 155.9831
+                    },
+                    "uuid": "3b5ca953-1162-4cf1-80ac-ddb8444ded62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.309003,
+                "y": 155.625901
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.084203,
+                        "y": 146.6867
+                    },
+                    "uuid": "5aacf8fd-b497-4b2a-bcaf-4fe739e0e186"
+                },
+                {
+                    "description": "PTH pad 5 [N$2] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 147.9567
+                    },
+                    "uuid": "ffbbdadb-57ea-4b33-b3e1-eb3a84face53"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.084203,
+                "y": 147.226606
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.084203,
+                        "y": 146.6867
+                    },
+                    "uuid": "5aacf8fd-b497-4b2a-bcaf-4fe739e0e186"
+                },
+                {
+                    "description": "PTH pad 8 [GND] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 155.5767
+                    },
+                    "uuid": "937d2f74-3d14-4129-a99f-4d854912897b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.084203,
+                "y": 154.846606
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.084203,
+                        "y": 146.6867
+                    },
+                    "uuid": "5aacf8fd-b497-4b2a-bcaf-4fe739e0e186"
+                },
+                {
+                    "description": "PTH pad 7 [N$5] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 153.0367
+                    },
+                    "uuid": "fa17c7bc-ff47-4551-a605-e7bc39668732"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.084203,
+                "y": 152.306606
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.084203,
+                        "y": 146.6867
+                    },
+                    "uuid": "5aacf8fd-b497-4b2a-bcaf-4fe739e0e186"
+                },
+                {
+                    "description": "PTH pad 6 [BATT+] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b8586015-87b3-4a08-8f73-a37c4be190e0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.084203,
+                "y": 149.766606
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "PTH pad 5 [N$2] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 147.9567
+                    },
+                    "uuid": "ffbbdadb-57ea-4b33-b3e1-eb3a84face53"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.072929,
+                "y": 148.564536
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "PTH pad 7 [N$5] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 153.0367
+                    },
+                    "uuid": "fa17c7bc-ff47-4551-a605-e7bc39668732"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.722163,
+                "y": 152.926894
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.099203,
+                        "y": 150.4403
+                    },
+                    "uuid": "365ce7d4-e8e0-4d2d-8994-b3b069ee896e"
+                },
+                {
+                    "description": "PTH pad 6 [BATT+] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b8586015-87b3-4a08-8f73-a37c4be190e0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.417996,
+                "y": 151.250863
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of L1 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.073803,
+                        "y": 150.4657
+                    },
+                    "uuid": "adc213b4-5e93-4af5-b926-d16b52448233"
+                },
+                {
+                    "description": "PTH pad 6 [BATT+] of IC1",
+                    "pos": {
+                        "x": 208.195203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b8586015-87b3-4a08-8f73-a37c4be190e0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.08589,
+                "y": 151.113196
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 146.0469
+                    },
+                    "uuid": "c7008d20-8f6f-4832-8957-78e7b18b3ae9"
+                },
+                {
+                    "description": "PTH pad 3 [D+] of X1",
+                    "pos": {
+                        "x": 209.024003,
+                        "y": 144.6469
+                    },
+                    "uuid": "a5861335-e458-4978-a679-7c7c4230ec37"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.514821,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 146.0469
+                    },
+                    "uuid": "c7008d20-8f6f-4832-8957-78e7b18b3ae9"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of X1",
+                    "pos": {
+                        "x": 206.524003,
+                        "y": 144.6469
+                    },
+                    "uuid": "467fb857-3535-4bcd-8ad4-9591b6878b84"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.014821,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 146.0469
+                    },
+                    "uuid": "c7008d20-8f6f-4832-8957-78e7b18b3ae9"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of X1",
+                    "pos": {
+                        "x": 213.524003,
+                        "y": 144.6469
+                    },
+                    "uuid": "5dee489a-deef-4107-8f8a-bf33b5b23ed7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.014821,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.624003,
+                        "y": 146.0469
+                    },
+                    "uuid": "c7008d20-8f6f-4832-8957-78e7b18b3ae9"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of X1",
+                    "pos": {
+                        "x": 211.024003,
+                        "y": 144.6469
+                    },
+                    "uuid": "a5f01a33-f316-440b-b972-986140ff35f7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.514821,
+                "y": 146.0469
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R5 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.741803,
+                        "y": 150.2681
+                    },
+                    "uuid": "c116125f-3038-40d7-af20-4905faff5e3f"
+                },
+                {
+                    "description": "PTH pad 2 [N$2] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 149.2521
+                    },
+                    "uuid": "4c3ece60-57ed-48eb-b77f-a57b8a9a7f76"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.741803,
+                "y": 150.0141
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R5 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.471803,
+                        "y": 150.2681
+                    },
+                    "uuid": "f3340dcc-fe83-420d-9dd0-f58ccb58a389"
+                },
+                {
+                    "description": "PTH pad 2 [N$2] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 149.2521
+                    },
+                    "uuid": "4c3ece60-57ed-48eb-b77f-a57b8a9a7f76"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.471803,
+                "y": 150.0141
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R5 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.741803,
+                        "y": 153.3161
+                    },
+                    "uuid": "a4fd23c8-2d50-4342-bb06-70d9478aa330"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 154.3321
+                    },
+                    "uuid": "b075dd7c-a204-4de5-bdad-ad5f8f810384"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.741803,
+                "y": 153.5701
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R5 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.471803,
+                        "y": 153.3161
+                    },
+                    "uuid": "7aa8f347-6b71-4605-b4bf-41ad8d796264"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R5",
+                    "pos": {
+                        "x": 212.106803,
+                        "y": 154.3321
+                    },
+                    "uuid": "b075dd7c-a204-4de5-bdad-ad5f8f810384"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.471803,
+                "y": 153.5701
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.926203,
+                        "y": 156.8467
+                    },
+                    "uuid": "2807c5dc-467d-4a53-b942-425f877c2c9d"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 150.4967
+                    },
+                    "uuid": "b9be3e46-6f43-40bb-a627-3f5f397aced4"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.926203,
+                "y": 151.226794
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.926203,
+                        "y": 156.8467
+                    },
+                    "uuid": "2807c5dc-467d-4a53-b942-425f877c2c9d"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 155.5767
+                    },
+                    "uuid": "4b60693f-9d19-4c06-abb5-0bd26f0ac28e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.926203,
+                "y": 156.306794
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.926203,
+                        "y": 156.8467
+                    },
+                    "uuid": "2807c5dc-467d-4a53-b942-425f877c2c9d"
+                },
+                {
+                    "description": "PTH pad 2 [N$1] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 153.0367
+                    },
+                    "uuid": "fc4570b1-d434-41f8-a4de-e6c0dc01bfd9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.926203,
+                "y": 153.766794
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.926203,
+                        "y": 156.8467
+                    },
+                    "uuid": "2807c5dc-467d-4a53-b942-425f877c2c9d"
+                },
+                {
+                    "description": "PTH pad 4 [+5V] of IC1",
+                    "pos": {
+                        "x": 215.815203,
+                        "y": 147.9567
+                    },
+                    "uuid": "a672234f-c320-429e-9b84-c8be315d69ff"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.926203,
+                "y": 148.686794
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.507603,
+                        "y": 153.5193
+                    },
+                    "uuid": "82f1a757-d613-41fc-b0e5-185ae31e2c0d"
+                },
+                {
+                    "description": "PTH pad A [N$5] of D1",
+                    "pos": {
+                        "x": 218.888603,
+                        "y": 155.4873
+                    },
+                    "uuid": "430200b0-48ad-4ef1-a9bf-97a8db668332"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.507603,
+                "y": 154.490419
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of -0",
+                    "pos": {
+                        "x": 223.359003,
+                        "y": 153.6971
+                    },
+                    "uuid": "0333ac70-920d-4da0-aac7-8345039eaf1e"
+                },
+                {
+                    "description": "PTH pad - [GND] of C4",
+                    "pos": {
+                        "x": 223.054203,
+                        "y": 153.0875
+                    },
+                    "uuid": "6623b426-305c-402d-8ea4-601a010dc813"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.64889,
+                "y": 153.2373
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.519569,
+                        "y": 148.245791
+                    },
+                    "uuid": "4036bfbd-bf27-4f1d-aaa5-102c5c0290ed"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R3",
+                    "pos": {
+                        "x": 224.716049,
+                        "y": 148.308384
+                    },
+                    "uuid": "439c3473-95c2-46fc-8198-825aafe64996"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.727634,
+                "y": 148.39148
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 218.507603,
+                        "y": 147.5503
+                    },
+                    "uuid": "a25fe4f0-b6da-4003-96af-2bbf8ca96005"
+                },
+                {
+                    "description": "PTH pad C [+5V] of D1",
+                    "pos": {
+                        "x": 218.888603,
+                        "y": 147.4873
+                    },
+                    "uuid": "35302184-e787-4a89-bdbc-d6aa90eb68fc"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.507603,
+                "y": 147.5503
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.022793,
+                        "y": 146.497532
+                    },
+                    "uuid": "cc0bce55-a543-42db-b2ed-4e2492561ffd"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of R3",
+                    "pos": {
+                        "x": 220.554757,
+                        "y": 145.394616
+                    },
+                    "uuid": "e987920d-a890-4319-b9cc-322395ae3f38"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.81473,
+                "y": 146.351843
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 219.306703,
+                        "y": 143.859
+                    },
+                    "uuid": "16a1c3a4-33cf-44fa-94fe-c47db7c9d266"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of R3",
+                    "pos": {
+                        "x": 220.554757,
+                        "y": 145.394616
+                    },
+                    "uuid": "e987920d-a890-4319-b9cc-322395ae3f38"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 219.712007,
+                "y": 144.968734
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.751237,
+                        "y": 145.457209
+                    },
+                    "uuid": "ee248fb1-3e70-48bf-a772-c50e3c05baca"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of R3",
+                    "pos": {
+                        "x": 220.554757,
+                        "y": 145.394616
+                    },
+                    "uuid": "e987920d-a890-4319-b9cc-322395ae3f38"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 221.543172,
+                "y": 145.31152
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.611924,
+                        "y": 144.59587
+                    },
+                    "uuid": "2ae16aea-47bb-465c-bde9-2284159ed01a"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R4",
+                    "pos": {
+                        "x": 223.982056,
+                        "y": 145.735381
+                    },
+                    "uuid": "c6ff59c3-2bd7-4643-8703-4cd6ea81498e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.8065,
+                "y": 144.759138
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.795585,
+                        "y": 145.568746
+                    },
+                    "uuid": "6c8f1b74-bb37-4e4a-a4ba-c5679a87806b"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R4",
+                    "pos": {
+                        "x": 223.982056,
+                        "y": 145.735381
+                    },
+                    "uuid": "c6ff59c3-2bd7-4643-8703-4cd6ea81498e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.99016,
+                "y": 145.732015
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 222.136177,
+                        "y": 145.571708
+                    },
+                    "uuid": "818cf92e-8a29-4019-abad-8506aba341e3"
+                },
+                {
+                    "description": "PTH pad 1 [+5V] of R4",
+                    "pos": {
+                        "x": 223.982056,
+                        "y": 145.735381
+                    },
+                    "uuid": "c6ff59c3-2bd7-4643-8703-4cd6ea81498e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.746642,
+                "y": 146.699367
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 224.248013,
+                        "y": 147.205468
+                    },
+                    "uuid": "d41edef1-6063-4a2b-b861-2a86deb0cc17"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of R3",
+                    "pos": {
+                        "x": 224.716049,
+                        "y": 148.308384
+                    },
+                    "uuid": "439c3473-95c2-46fc-8198-825aafe64996"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 224.456076,
+                "y": 147.351157
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.277021,
+                        "y": 142.636654
+                    },
+                    "uuid": "f7085797-c923-494d-9fa1-bc17abe16482"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of R4",
+                    "pos": {
+                        "x": 220.09055,
+                        "y": 142.470019
+                    },
+                    "uuid": "3c50e020-409d-4010-bc00-872e40df09be"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 221.082446,
+                "y": 142.473385
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of R4 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.46068,
+                        "y": 143.60953
+                    },
+                    "uuid": "09289901-fb1c-42bf-a00a-62033ac1ed94"
+                },
+                {
+                    "description": "PTH pad 2 [D-] of R4",
+                    "pos": {
+                        "x": 220.09055,
+                        "y": 142.470019
+                    },
+                    "uuid": "3c50e020-409d-4010-bc00-872e40df09be"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.266106,
+                "y": 143.446262
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of X1 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.424003,
+                        "y": 146.0469
+                    },
+                    "uuid": "27c246cb-dfbe-45b7-b542-c285b1165607"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of X1",
+                    "pos": {
+                        "x": 216.628003,
+                        "y": 141.9369
+                    },
+                    "uuid": "6d46779e-ed4a-47a7-9d5b-2535035c1bd7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.424003,
+                "y": 140.372742
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
