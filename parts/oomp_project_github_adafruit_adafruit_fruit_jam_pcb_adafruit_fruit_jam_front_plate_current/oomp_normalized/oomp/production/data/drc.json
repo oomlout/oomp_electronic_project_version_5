@@ -1,0 +1,332 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T23:16:35",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$3)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$3",
+                    "pos": {
+                        "x": 170.942,
+                        "y": 125.3871
+                    },
+                    "uuid": "66a9a4d4-c37a-4baf-be59-a3bf2d7f82ef"
+                }
+            ],
+            "pos": {
+                "x": 170.930686,
+                "y": 125.375786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$1)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$1",
+                    "pos": {
+                        "x": 170.942,
+                        "y": 171.7421
+                    },
+                    "uuid": "b4225dca-35a7-4a63-a68e-0df9f291828a"
+                }
+            ],
+            "pos": {
+                "x": 170.930686,
+                "y": 171.730786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$4)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$4",
+                    "pos": {
+                        "x": 249.047,
+                        "y": 125.3871
+                    },
+                    "uuid": "12824d51-81a9-408a-b70a-760c879c7878"
+                }
+            ],
+            "pos": {
+                "x": 249.035686,
+                "y": 125.375786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$2",
+                    "pos": {
+                        "x": 249.047,
+                        "y": 171.7421
+                    },
+                    "uuid": "2d43c14f-3552-4b13-bd48-5f4d3c394a96"
+                }
+            ],
+            "pos": {
+                "x": 249.035686,
+                "y": 171.730786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 172.212,
+                        "y": 121.5771
+                    },
+                    "uuid": "dd963dcb-bee0-4033-9337-321cab71e7f8"
+                },
+                {
+                    "description": "PCB text 'SCL' on F.Silkscreen",
+                    "pos": {
+                        "x": 186.6602,
+                        "y": 121.8443
+                    },
+                    "uuid": "d2fc0856-bdc3-4a5a-9277-90cedf1fc290"
+                }
+            ],
+            "pos": {
+                "x": 186.508197,
+                "y": 121.5771
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 172.212,
+                        "y": 121.5771
+                    },
+                    "uuid": "dd963dcb-bee0-4033-9337-321cab71e7f8"
+                },
+                {
+                    "description": "PCB text 'SDA' on F.Silkscreen",
+                    "pos": {
+                        "x": 189.4542,
+                        "y": 121.9713
+                    },
+                    "uuid": "3a7a7365-7750-463b-a543-015d654007e3"
+                }
+            ],
+            "pos": {
+                "x": 189.33701,
+                "y": 121.599658
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 231.394,
+                        "y": 168.8211
+                    },
+                    "uuid": "44ba3b25-dfec-4543-a5cf-f695a38b6e51"
+                },
+                {
+                    "description": "PCB text 'IOREF' on F.Silkscreen",
+                    "pos": {
+                        "x": 198.247,
+                        "y": 171.1071
+                    },
+                    "uuid": "7210c4d5-5a23-486c-b446-0f2677e17bf1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 197.741032,
+                "y": 168.8211
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 231.394,
+                        "y": 168.8211
+                    },
+                    "uuid": "44ba3b25-dfec-4543-a5cf-f695a38b6e51"
+                },
+                {
+                    "description": "PCB text 'RESET' on F.Silkscreen",
+                    "pos": {
+                        "x": 200.406,
+                        "y": 171.1071
+                    },
+                    "uuid": "d3498511-5666-4482-8d24-aba191dfc887"
+                }
+            ],
+            "pos": {
+                "x": 200.28881,
+                "y": 168.8211
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 231.394,
+                        "y": 168.8211
+                    },
+                    "uuid": "44ba3b25-dfec-4543-a5cf-f695a38b6e51"
+                },
+                {
+                    "description": "PCB text '3V3' on F.Silkscreen",
+                    "pos": {
+                        "x": 203.2,
+                        "y": 171.2341
+                    },
+                    "uuid": "f5945c9c-27f6-4038-bcdc-327307361e7d"
+                }
+            ],
+            "pos": {
+                "x": 202.16841,
+                "y": 168.8211
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 207.518,
+                        "y": 172.5041
+                    },
+                    "uuid": "8375358a-b618-4530-b531-e304f04846db"
+                },
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 207.1454,
+                        "y": 171.2473
+                    },
+                    "uuid": "43beed27-155e-45ab-977a-b071a390cf35"
+                }
+            ],
+            "pos": {
+                "x": 207.566211,
+                "y": 170.280037
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 212.344,
+                        "y": 169.9641
+                    },
+                    "uuid": "6fe81db4-f31a-4af9-9146-cb96b41a9c2f"
+                },
+                {
+                    "description": "PCB text 'VIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 211.455,
+                        "y": 171.2341
+                    },
+                    "uuid": "16055d2d-4728-4c4b-ad8c-52ee9c458e71"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.344,
+                "y": 170.711266
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 231.394,
+                        "y": 168.8211
+                    },
+                    "uuid": "44ba3b25-dfec-4543-a5cf-f695a38b6e51"
+                },
+                {
+                    "description": "PCB text 'ANALOG IN' on F.Silkscreen",
+                    "pos": {
+                        "x": 217.678,
+                        "y": 169.4561
+                    },
+                    "uuid": "0dd4fd95-34ab-41a9-a907-e7ca465bb0c6"
+                }
+            ],
+            "pos": {
+                "x": 218.034306,
+                "y": 168.8211
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

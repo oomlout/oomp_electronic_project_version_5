@@ -1,0 +1,1457 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: C1
+  value: 0.1uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  lcsc_part_number: C28233
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21B104KCFNNNE
+  position:
+    x_mm: 197.0525
+    y_mm: -156.6851
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: 3.3V
+    x_mm: 198.0025
+    y_mm: 156.6851
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 196.1025
+    y_mm: 156.6851
+- reference: C3
+  value: 0.1uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  lcsc_part_number: C28233
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21B104KCFNNNE
+  position:
+    x_mm: 196.9255
+    y_mm: -152.8751
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: 3.3V
+    x_mm: 195.9755
+    y_mm: 152.8751
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 197.8755
+    y_mm: 152.8751
+- reference: C4
+  value: 47uF/16v
+  footprint: working-import-fps:PANASONIC_C
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 216.9915
+    y_mm: -162.7811
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: smd
+    net: +12V
+    x_mm: 216.9915
+    y_mm: 160.7311
+  - name: '-'
+    type: smd
+    net: GND
+    x_mm: 216.9915
+    y_mm: 164.8311
+- reference: C5
+  value: 47uF+/16v
+  footprint: working-import-fps:PANASONIC_C
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 200.3545
+    y_mm: -162.6541
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: smd
+    net: +12V
+    x_mm: 200.3545
+    y_mm: 160.6041
+  - name: '-'
+    type: smd
+    net: GND
+    x_mm: 200.3545
+    y_mm: 164.7041
+- reference: C6
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 208.8635
+    y_mm: -156.1771
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: 3.3V
+    x_mm: 208.8635
+    y_mm: 157.1271
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 208.8635
+    y_mm: 155.2271
+- reference: C10
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 192.2265
+    y_mm: -156.3041
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: 3.3V
+    x_mm: 192.2265
+    y_mm: 157.2541
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 192.2265
+    y_mm: 155.3541
+- reference: CONN1
+  value: HEADER-1X25
+  footprint: working-import-fps:1X25_ROUND_70MIL
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_25_pin
+  lcsc_part_number: C2883713
+  manufacturer: XKB Connection(中国星坤)
+  manufacturer_part_number: X6511WR-25H-C60D30R2
+  position:
+    x_mm: 210.5145
+    y_mm: -129.7611
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: SDA
+    x_mm: 180.0345
+    y_mm: 129.7611
+  - name: '2'
+    type: thru_hole
+    net: SCL
+    x_mm: 182.5745
+    y_mm: 129.7611
+  - name: '3'
+    type: thru_hole
+    net: TXD
+    x_mm: 185.1145
+    y_mm: 129.7611
+  - name: '4'
+    type: thru_hole
+    net: RXD
+    x_mm: 187.6545
+    y_mm: 129.7611
+  - name: '5'
+    type: thru_hole
+    net: GPIO4
+    x_mm: 190.1945
+    y_mm: 129.7611
+  - name: '6'
+    type: thru_hole
+    net: GPIO17
+    x_mm: 192.7345
+    y_mm: 129.7611
+  - name: '7'
+    type: thru_hole
+    net: GPIO18
+    x_mm: 195.2745
+    y_mm: 129.7611
+  - name: '8'
+    type: thru_hole
+    net: GPIO27
+    x_mm: 197.8145
+    y_mm: 129.7611
+  - name: '9'
+    type: thru_hole
+    net: GPIO22
+    x_mm: 200.3545
+    y_mm: 129.7611
+  - name: '10'
+    type: thru_hole
+    net: GPIO23
+    x_mm: 202.8945
+    y_mm: 129.7611
+  - name: '11'
+    type: thru_hole
+    net: GPIO24
+    x_mm: 205.4345
+    y_mm: 129.7611
+  - name: '12'
+    type: thru_hole
+    net: GPIO25
+    x_mm: 207.9745
+    y_mm: 129.7611
+  - name: '13'
+    type: thru_hole
+    net: SPI_MOSI
+    x_mm: 210.5145
+    y_mm: 129.7611
+  - name: '14'
+    type: thru_hole
+    net: SPI_MISO
+    x_mm: 213.0545
+    y_mm: 129.7611
+  - name: '15'
+    type: thru_hole
+    net: SPI_SCLK
+    x_mm: 215.5945
+    y_mm: 129.7611
+  - name: '16'
+    type: thru_hole
+    net: SPI_CE0
+    x_mm: 218.1345
+    y_mm: 129.7611
+  - name: '17'
+    type: thru_hole
+    net: SPI_CE1
+    x_mm: 220.6745
+    y_mm: 129.7611
+  - name: '18'
+    type: thru_hole
+    net: GPIO5
+    x_mm: 223.2145
+    y_mm: 129.7611
+  - name: '19'
+    type: thru_hole
+    net: GPIO6
+    x_mm: 225.7545
+    y_mm: 129.7611
+  - name: '20'
+    type: thru_hole
+    net: GPIO12
+    x_mm: 228.2945
+    y_mm: 129.7611
+  - name: '21'
+    type: thru_hole
+    net: GPIO13
+    x_mm: 230.8345
+    y_mm: 129.7611
+  - name: '22'
+    type: thru_hole
+    net: GPIO16
+    x_mm: 233.3745
+    y_mm: 129.7611
+  - name: '23'
+    type: thru_hole
+    net: GPIO19
+    x_mm: 235.9145
+    y_mm: 129.7611
+  - name: '24'
+    type: thru_hole
+    net: GPIO20
+    x_mm: 238.4545
+    y_mm: 129.7611
+  - name: '25'
+    type: thru_hole
+    net: GPIO21
+    x_mm: 240.9945
+    y_mm: 129.7611
+- reference: IC1
+  value: TB6612FNG
+  footprint: working-import-fps:SSOP24
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 192.4805
+    y_mm: -162.7811
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$4
+    x_mm: 188.9055
+    y_mm: 166.4061
+  - name: '2'
+    type: smd
+    net: N$4
+    x_mm: 189.5555
+    y_mm: 166.4061
+  - name: '3'
+    type: smd
+    net: GND
+    x_mm: 190.2055
+    y_mm: 166.4061
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 190.8555
+    y_mm: 166.4061
+  - name: '5'
+    type: smd
+    net: N$6
+    x_mm: 191.5055
+    y_mm: 166.4061
+  - name: '6'
+    type: smd
+    net: N$6
+    x_mm: 192.1555
+    y_mm: 166.4061
+  - name: '7'
+    type: smd
+    net: N$7
+    x_mm: 192.8055
+    y_mm: 166.4061
+  - name: '8'
+    type: smd
+    net: N$7
+    x_mm: 193.4555
+    y_mm: 166.4061
+  - name: '9'
+    type: smd
+    net: GND
+    x_mm: 194.1055
+    y_mm: 166.4061
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 194.7555
+    y_mm: 166.4061
+  - name: '11'
+    type: smd
+    net: N$9
+    x_mm: 195.4055
+    y_mm: 166.4061
+  - name: '12'
+    type: smd
+    net: N$9
+    x_mm: 196.0555
+    y_mm: 166.4061
+  - name: '13'
+    type: smd
+    net: +12V
+    x_mm: 196.0555
+    y_mm: 159.1561
+  - name: '14'
+    type: smd
+    net: +12V
+    x_mm: 195.4055
+    y_mm: 159.1561
+  - name: '15'
+    type: smd
+    net: PWM13
+    x_mm: 194.7555
+    y_mm: 159.1561
+  - name: '16'
+    type: smd
+    net: PWM12
+    x_mm: 194.1055
+    y_mm: 159.1561
+  - name: '17'
+    type: smd
+    net: PWM11
+    x_mm: 193.4555
+    y_mm: 159.1561
+  - name: '18'
+    type: smd
+    net: GND
+    x_mm: 192.8055
+    y_mm: 159.1561
+  - name: '19'
+    type: smd
+    net: 3.3V
+    x_mm: 192.1555
+    y_mm: 159.1561
+  - name: '20'
+    type: smd
+    net: 3.3V
+    x_mm: 191.5055
+    y_mm: 159.1561
+  - name: '21'
+    type: smd
+    net: PWM10
+    x_mm: 190.8555
+    y_mm: 159.1561
+  - name: '22'
+    type: smd
+    net: PWM9
+    x_mm: 190.2055
+    y_mm: 159.1561
+  - name: '23'
+    type: smd
+    net: PWM8
+    x_mm: 189.5555
+    y_mm: 159.1561
+  - name: '24'
+    type: smd
+    net: +12V
+    x_mm: 188.9055
+    y_mm: 159.1561
+- reference: IC3
+  value: TB6612FNG
+  footprint: working-import-fps:SSOP24
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.2445
+    y_mm: -162.6541
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$12
+    x_mm: 205.6695
+    y_mm: 166.2791
+  - name: '2'
+    type: smd
+    net: N$12
+    x_mm: 206.3195
+    y_mm: 166.2791
+  - name: '3'
+    type: smd
+    net: GND
+    x_mm: 206.9695
+    y_mm: 166.2791
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 207.6195
+    y_mm: 166.2791
+  - name: '5'
+    type: smd
+    net: N$14
+    x_mm: 208.2695
+    y_mm: 166.2791
+  - name: '6'
+    type: smd
+    net: N$14
+    x_mm: 208.9195
+    y_mm: 166.2791
+  - name: '7'
+    type: smd
+    net: N$15
+    x_mm: 209.5695
+    y_mm: 166.2791
+  - name: '8'
+    type: smd
+    net: N$15
+    x_mm: 210.2195
+    y_mm: 166.2791
+  - name: '9'
+    type: smd
+    net: GND
+    x_mm: 210.8695
+    y_mm: 166.2791
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 211.5195
+    y_mm: 166.2791
+  - name: '11'
+    type: smd
+    net: N$17
+    x_mm: 212.1695
+    y_mm: 166.2791
+  - name: '12'
+    type: smd
+    net: N$17
+    x_mm: 212.8195
+    y_mm: 166.2791
+  - name: '13'
+    type: smd
+    net: +12V
+    x_mm: 212.8195
+    y_mm: 159.0291
+  - name: '14'
+    type: smd
+    net: +12V
+    x_mm: 212.1695
+    y_mm: 159.0291
+  - name: '15'
+    type: smd
+    net: PWM7
+    x_mm: 211.5195
+    y_mm: 159.0291
+  - name: '16'
+    type: smd
+    net: PWM6
+    x_mm: 210.8695
+    y_mm: 159.0291
+  - name: '17'
+    type: smd
+    net: PWM5
+    x_mm: 210.2195
+    y_mm: 159.0291
+  - name: '18'
+    type: smd
+    net: GND
+    x_mm: 209.5695
+    y_mm: 159.0291
+  - name: '19'
+    type: smd
+    net: 3.3V
+    x_mm: 208.9195
+    y_mm: 159.0291
+  - name: '20'
+    type: smd
+    net: 3.3V
+    x_mm: 208.2695
+    y_mm: 159.0291
+  - name: '21'
+    type: smd
+    net: PWM4
+    x_mm: 207.6195
+    y_mm: 159.0291
+  - name: '22'
+    type: smd
+    net: PWM3
+    x_mm: 206.9695
+    y_mm: 159.0291
+  - name: '23'
+    type: smd
+    net: PWM2
+    x_mm: 206.3195
+    y_mm: 159.0291
+  - name: '24'
+    type: smd
+    net: +12V
+    x_mm: 205.6695
+    y_mm: 159.0291
+- reference: J1
+  value: 1X5
+  footprint: working-import-fps:1X05-3.5MM
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  lcsc_part_number: C42431835
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PH2.54-1X5P-H25
+  position:
+    x_mm: 193.4965
+    y_mm: -173.0681
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$9
+    x_mm: 200.4965
+    y_mm: 173.0681
+  - name: '2'
+    type: thru_hole
+    net: N$7
+    x_mm: 196.9965
+    y_mm: 173.0681
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 193.4965
+    y_mm: 173.0681
+  - name: '4'
+    type: thru_hole
+    net: N$6
+    x_mm: 189.9965
+    y_mm: 173.0681
+  - name: '5'
+    type: thru_hole
+    net: N$4
+    x_mm: 186.4965
+    y_mm: 173.0681
+- reference: J3
+  value: 1X5
+  footprint: working-import-fps:1X05-3.5MM
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  lcsc_part_number: C42431835
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PH2.54-1X5P-H25
+  position:
+    x_mm: 212.1655
+    y_mm: -173.0681
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$17
+    x_mm: 219.1655
+    y_mm: 173.0681
+  - name: '2'
+    type: thru_hole
+    net: N$15
+    x_mm: 215.6655
+    y_mm: 173.0681
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 212.1655
+    y_mm: 173.0681
+  - name: '4'
+    type: thru_hole
+    net: N$14
+    x_mm: 208.6655
+    y_mm: 173.0681
+  - name: '5'
+    type: thru_hole
+    net: N$12
+    x_mm: 205.1655
+    y_mm: 173.0681
+- reference: JP1
+  value: ''
+  footprint: working-import-fps:1X04_ROUND_76
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  lcsc_part_number: C42431795
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PZ2.54-S04P-A60
+  position:
+    x_mm: 204.1645
+    y_mm: -145.0011
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: PWM0
+    x_mm: 207.9745
+    y_mm: 145.0011
+  - name: '2'
+    type: thru_hole
+    net: PWM1
+    x_mm: 205.4345
+    y_mm: 145.0011
+  - name: '3'
+    type: thru_hole
+    net: PWM14
+    x_mm: 202.8945
+    y_mm: 145.0011
+  - name: '4'
+    type: thru_hole
+    net: PWM15
+    x_mm: 200.3545
+    y_mm: 145.0011
+- reference: LED1
+  value: Green
+  footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+  oomp_id: electronic_led_0805_green
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 230.5805
+    y_mm: -155.4151
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: A
+    type: smd
+    net: +12V
+    x_mm: 229.5305
+    y_mm: 155.4151
+  - name: C
+    type: smd
+    net: N$133
+    x_mm: 231.6305
+    y_mm: 155.4151
+- reference: MPOWER0
+  value: 1X2-3.5MM
+  footprint: working-import-fps:1X2-3.5MM
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  lcsc_part_number: C492401
+  manufacturer: XFCN(兴飞)
+  manufacturer_part_number: PZ254V-11-02P
+  position:
+    x_mm: 230.1995
+    y_mm: -173.0681
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 231.9995
+    y_mm: 173.0681
+  - name: '2'
+    type: thru_hole
+    net: N$3
+    x_mm: 228.4995
+    y_mm: 173.0681
+- reference: Q1
+  value: AOD417
+  footprint: working-import-fps:D-PAK_TO252AA
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 230.5805
+    y_mm: -163.2891
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 228.3005
+    y_mm: 168.0891
+  - name: '3'
+    type: smd
+    net: +12V
+    x_mm: 232.8605
+    y_mm: 168.0891
+  - name: '4'
+    type: smd
+    net: N$3
+    x_mm: 230.5805
+    y_mm: 160.7891
+- reference: R1
+  value: 3.9K
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_3900_ohm
+  lcsc_part_number: C17614
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F3901T5E
+  position:
+    x_mm: 232.4855
+    y_mm: -148.0491
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: EEDATA
+    x_mm: 232.4855
+    y_mm: 148.9991
+  - name: '2'
+    type: smd
+    net: 3.3V
+    x_mm: 232.4855
+    y_mm: 147.0991
+- reference: R2
+  value: 3.9K
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_3900_ohm
+  lcsc_part_number: C17614
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F3901T5E
+  position:
+    x_mm: 230.4535
+    y_mm: -147.0331
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: EECLK
+    x_mm: 230.4535
+    y_mm: 147.9831
+  - name: '2'
+    type: smd
+    net: 3.3V
+    x_mm: 230.4535
+    y_mm: 146.0831
+- reference: R3
+  value: 3.9K
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_3900_ohm
+  lcsc_part_number: C17614
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F3901T5E
+  position:
+    x_mm: 227.2785
+    y_mm: -151.6051
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$16
+    x_mm: 226.3285
+    y_mm: 151.6051
+  - name: '2'
+    type: smd
+    net: 3.3V
+    x_mm: 228.2285
+    y_mm: 151.6051
+- reference: R4
+  value: 10k
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_10000_ohm
+  lcsc_part_number: C17414
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1002T5E
+  position:
+    x_mm: 218.1345
+    y_mm: -156.6851
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 219.0845
+    y_mm: 156.6851
+  - name: '2'
+    type: smd
+    net: A0
+    x_mm: 217.1845
+    y_mm: 156.6851
+- reference: R5
+  value: 10k
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_10000_ohm
+  lcsc_part_number: C17414
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1002T5E
+  position:
+    x_mm: 218.1345
+    y_mm: -154.1451
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 219.0845
+    y_mm: 154.1451
+  - name: '2'
+    type: smd
+    net: A1
+    x_mm: 217.1845
+    y_mm: 154.1451
+- reference: R6
+  value: 10k
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_10000_ohm
+  lcsc_part_number: C17414
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1002T5E
+  position:
+    x_mm: 218.1345
+    y_mm: -151.6051
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 219.0845
+    y_mm: 151.6051
+  - name: '2'
+    type: smd
+    net: A2
+    x_mm: 217.1845
+    y_mm: 151.6051
+- reference: R7
+  value: 1K
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_1000_ohm
+  lcsc_part_number: C17513
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1001T5E
+  position:
+    x_mm: 230.5805
+    y_mm: -153.5101
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 229.6305
+    y_mm: 153.5101
+  - name: '2'
+    type: smd
+    net: N$133
+    x_mm: 231.5305
+    y_mm: 153.5101
+- reference: R8
+  value: 10k
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_10000_ohm
+  lcsc_part_number: C17414
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1002T5E
+  position:
+    x_mm: 218.1345
+    y_mm: -149.0651
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 219.0845
+    y_mm: 149.0651
+  - name: '2'
+    type: smd
+    net: A3
+    x_mm: 217.1845
+    y_mm: 149.0651
+- reference: R9
+  value: 10k
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_10000_ohm
+  lcsc_part_number: C17414
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1002T5E
+  position:
+    x_mm: 218.1345
+    y_mm: -146.2711
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 219.0845
+    y_mm: 146.2711
+  - name: '2'
+    type: smd
+    net: A4
+    x_mm: 217.1845
+    y_mm: 146.2711
+- reference: RPI1
+  value: RASPBERRYPI_BPLUS_HATSLOTS
+  footprint: working-import-fps:PI_HAT_SLOTS
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 177.4945
+    y_mm: -176.7511
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 180.9945
+    y_mm: 124.2511
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 180.9945
+    y_mm: 173.2511
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 238.9945
+    y_mm: 124.2511
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 238.9945
+    y_mm: 173.2511
+  - name: '1'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 185.8645
+    y_mm: 125.5211
+  - name: '2'
+    type: thru_hole
+    net: 5.0V
+    x_mm: 185.8645
+    y_mm: 122.9811
+  - name: '3'
+    type: thru_hole
+    net: SDA
+    x_mm: 188.4045
+    y_mm: 125.5211
+  - name: '4'
+    type: thru_hole
+    net: 5.0V
+    x_mm: 188.4045
+    y_mm: 122.9811
+  - name: '5'
+    type: thru_hole
+    net: SCL
+    x_mm: 190.9445
+    y_mm: 125.5211
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 190.9445
+    y_mm: 122.9811
+  - name: '7'
+    type: thru_hole
+    net: GPIO4
+    x_mm: 193.4845
+    y_mm: 125.5211
+  - name: '8'
+    type: thru_hole
+    net: TXD
+    x_mm: 193.4845
+    y_mm: 122.9811
+  - name: '9'
+    type: thru_hole
+    net: GND
+    x_mm: 196.0245
+    y_mm: 125.5211
+  - name: '10'
+    type: thru_hole
+    net: RXD
+    x_mm: 196.0245
+    y_mm: 122.9811
+  - name: '11'
+    type: thru_hole
+    net: GPIO17
+    x_mm: 198.5645
+    y_mm: 125.5211
+  - name: '12'
+    type: thru_hole
+    net: GPIO18
+    x_mm: 198.5645
+    y_mm: 122.9811
+  - name: '13'
+    type: thru_hole
+    net: GPIO27
+    x_mm: 201.1045
+    y_mm: 125.5211
+  - name: '14'
+    type: thru_hole
+    net: GND
+    x_mm: 201.1045
+    y_mm: 122.9811
+  - name: '15'
+    type: thru_hole
+    net: GPIO22
+    x_mm: 203.6445
+    y_mm: 125.5211
+  - name: '16'
+    type: thru_hole
+    net: GPIO23
+    x_mm: 203.6445
+    y_mm: 122.9811
+  - name: '17'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 206.1845
+    y_mm: 125.5211
+  - name: '18'
+    type: thru_hole
+    net: GPIO24
+    x_mm: 206.1845
+    y_mm: 122.9811
+  - name: '19'
+    type: thru_hole
+    net: SPI_MOSI
+    x_mm: 208.7245
+    y_mm: 125.5211
+  - name: '20'
+    type: thru_hole
+    net: GND
+    x_mm: 208.7245
+    y_mm: 122.9811
+  - name: '21'
+    type: thru_hole
+    net: SPI_MISO
+    x_mm: 211.2645
+    y_mm: 125.5211
+  - name: '22'
+    type: thru_hole
+    net: GPIO25
+    x_mm: 211.2645
+    y_mm: 122.9811
+  - name: '23'
+    type: thru_hole
+    net: SPI_SCLK
+    x_mm: 213.8045
+    y_mm: 125.5211
+  - name: '24'
+    type: thru_hole
+    net: SPI_CE0
+    x_mm: 213.8045
+    y_mm: 122.9811
+  - name: '25'
+    type: thru_hole
+    net: GND
+    x_mm: 216.3445
+    y_mm: 125.5211
+  - name: '26'
+    type: thru_hole
+    net: SPI_CE1
+    x_mm: 216.3445
+    y_mm: 122.9811
+  - name: '27'
+    type: thru_hole
+    net: EEDATA
+    x_mm: 218.8845
+    y_mm: 125.5211
+  - name: '28'
+    type: thru_hole
+    net: EECLK
+    x_mm: 218.8845
+    y_mm: 122.9811
+  - name: '29'
+    type: thru_hole
+    net: GPIO5
+    x_mm: 221.4245
+    y_mm: 125.5211
+  - name: '30'
+    type: thru_hole
+    net: GND
+    x_mm: 221.4245
+    y_mm: 122.9811
+  - name: '31'
+    type: thru_hole
+    net: GPIO6
+    x_mm: 223.9645
+    y_mm: 125.5211
+  - name: '32'
+    type: thru_hole
+    net: GPIO12
+    x_mm: 223.9645
+    y_mm: 122.9811
+  - name: '33'
+    type: thru_hole
+    net: GPIO13
+    x_mm: 226.5045
+    y_mm: 125.5211
+  - name: '34'
+    type: thru_hole
+    net: GND
+    x_mm: 226.5045
+    y_mm: 122.9811
+  - name: '35'
+    type: thru_hole
+    net: GPIO19
+    x_mm: 229.0445
+    y_mm: 125.5211
+  - name: '36'
+    type: thru_hole
+    net: GPIO16
+    x_mm: 229.0445
+    y_mm: 122.9811
+  - name: '37'
+    type: thru_hole
+    net: GPIO26
+    x_mm: 231.5845
+    y_mm: 125.5211
+  - name: '38'
+    type: thru_hole
+    net: GPIO20
+    x_mm: 231.5845
+    y_mm: 122.9811
+  - name: '39'
+    type: thru_hole
+    net: GND
+    x_mm: 234.1245
+    y_mm: 125.5211
+  - name: '40'
+    type: thru_hole
+    net: GPIO21
+    x_mm: 234.1245
+    y_mm: 122.9811
+- reference: U1
+  value: CAT24C32
+  footprint: working-import-fps:SOIC8_150MIL
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 224.8655
+    y_mm: -147.7951
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 222.2655
+    y_mm: 145.8901
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 222.2655
+    y_mm: 147.1601
+  - name: '3'
+    type: smd
+    net: GND
+    x_mm: 222.2655
+    y_mm: 148.4301
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 222.2655
+    y_mm: 149.7001
+  - name: '5'
+    type: smd
+    net: EEDATA
+    x_mm: 227.4655
+    y_mm: 149.7001
+  - name: '6'
+    type: smd
+    net: EECLK
+    x_mm: 227.4655
+    y_mm: 148.4301
+  - name: '7'
+    type: smd
+    net: N$16
+    x_mm: 227.4655
+    y_mm: 147.1601
+  - name: '8'
+    type: smd
+    net: 3.3V
+    x_mm: 227.4655
+    y_mm: 145.8901
+- reference: U2
+  value: PCA9685
+  footprint: working-import-fps:TSSOP28
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 202.8945
+    y_mm: -152.4941
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: A0
+    x_mm: 205.8123
+    y_mm: 156.7191
+  - name: '2'
+    type: smd
+    net: A1
+    x_mm: 205.8123
+    y_mm: 156.0691
+  - name: '3'
+    type: smd
+    net: A2
+    x_mm: 205.8123
+    y_mm: 155.4191
+  - name: '4'
+    type: smd
+    net: A3
+    x_mm: 205.8123
+    y_mm: 154.7691
+  - name: '5'
+    type: smd
+    net: A4
+    x_mm: 205.8123
+    y_mm: 154.1191
+  - name: '6'
+    type: smd
+    net: PWM0
+    x_mm: 205.8123
+    y_mm: 153.4691
+  - name: '7'
+    type: smd
+    net: PWM1
+    x_mm: 205.8123
+    y_mm: 152.8191
+  - name: '8'
+    type: smd
+    net: PWM2
+    x_mm: 205.8123
+    y_mm: 152.1691
+  - name: '9'
+    type: smd
+    net: PWM3
+    x_mm: 205.8123
+    y_mm: 151.5191
+  - name: '10'
+    type: smd
+    net: PWM4
+    x_mm: 205.8123
+    y_mm: 150.8691
+  - name: '11'
+    type: smd
+    net: PWM5
+    x_mm: 205.8123
+    y_mm: 150.2191
+  - name: '12'
+    type: smd
+    net: PWM6
+    x_mm: 205.8123
+    y_mm: 149.5691
+  - name: '13'
+    type: smd
+    net: PWM7
+    x_mm: 205.8123
+    y_mm: 148.9191
+  - name: '14'
+    type: smd
+    net: GND
+    x_mm: 205.8123
+    y_mm: 148.2691
+  - name: '15'
+    type: smd
+    net: PWM8
+    x_mm: 199.9767
+    y_mm: 148.2691
+  - name: '16'
+    type: smd
+    net: PWM9
+    x_mm: 199.9767
+    y_mm: 148.9191
+  - name: '17'
+    type: smd
+    net: PWM10
+    x_mm: 199.9767
+    y_mm: 149.5691
+  - name: '18'
+    type: smd
+    net: PWM11
+    x_mm: 199.9767
+    y_mm: 150.2191
+  - name: '19'
+    type: smd
+    net: PWM12
+    x_mm: 199.9767
+    y_mm: 150.8691
+  - name: '20'
+    type: smd
+    net: PWM13
+    x_mm: 199.9767
+    y_mm: 151.5191
+  - name: '21'
+    type: smd
+    net: PWM14
+    x_mm: 199.9767
+    y_mm: 152.1691
+  - name: '22'
+    type: smd
+    net: PWM15
+    x_mm: 199.9767
+    y_mm: 152.8191
+  - name: '23'
+    type: smd
+    net: GND
+    x_mm: 199.9767
+    y_mm: 153.4691
+  - name: '24'
+    type: smd
+    net: 3.3V
+    x_mm: 199.9767
+    y_mm: 154.1191
+  - name: '25'
+    type: smd
+    net: GND
+    x_mm: 199.9767
+    y_mm: 154.7691
+  - name: '26'
+    type: smd
+    net: SCL
+    x_mm: 199.9767
+    y_mm: 155.4191
+  - name: '27'
+    type: smd
+    net: SDA
+    x_mm: 199.9767
+    y_mm: 156.0691
+  - name: '28'
+    type: smd
+    net: 3.3V
+    x_mm: 199.9767
+    y_mm: 156.7191
+skipped_components:
+- reference: A0
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: A1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: A2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: A3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: A4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: SJ1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: TP1
+  reasons:
+  - Exposed test pad.
+- reference: TP2
+  reasons:
+  - Exposed test pad.
+- reference: TP3
+  reasons:
+  - Exposed test pad.
+- reference: TP4
+  reasons:
+  - Exposed test pad.
+- reference: TP5
+  reasons:
+  - Exposed test pad.
+- reference: U$5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$51
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

@@ -1,0 +1,193 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOD-123"
+		(layer "F.Cu")
+		(descr "SOD-123\n\nSource: http://www.diodes.com/datasheets/ds30139.pdf")
+		(property "Reference" "REF**"
+			(at -1.27 -1.016 0)
+			(layer "F.SilkS")
+			(uuid "5685a36e-3c01-4b7d-9a99-6e1358a1b311")
+			(effects
+				(font
+					(size 0.666496 0.666496)
+					(thickness 0.146304)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SOD-123"
+			(at -1.27 1.778 0)
+			(layer "F.Fab")
+			(uuid "9ca14837-4029-4a02-980b-8fae01656ca9")
+			(effects
+				(font
+					(size 0.36576 0.36576)
+					(thickness 0.04064)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66b81558-2d84-4c82-9910-21b9cc59a80b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b424164-0b66-4d30-9139-0820d9315df6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.873 -0.7)
+			(end 0.873 -0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e5c212d7-2c78-4da6-9dc6-ef9b91512dc8")
+		)
+		(fp_line
+			(start -0.3 0)
+			(end 0.3 -0.4)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ea4533a8-b12a-4202-b914-1bbc4bbe887e")
+		)
+		(fp_line
+			(start 0.3 -0.4)
+			(end 0.3 0.4)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1c571fc2-46b8-46ce-a067-5724aed0ec43")
+		)
+		(fp_line
+			(start 0.3 0.4)
+			(end -0.3 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c1d5fc9-8ecd-425a-87b4-eb893d43c2c5")
+		)
+		(fp_line
+			(start 0.873 0.7)
+			(end -0.873 0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "07ca0c20-c417-4548-afb9-add38fd4652a")
+		)
+		(fp_poly
+			(pts
+				(xy -0.1 0) (xy 0.2 -0.2) (xy 0.2 0.2)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "fea1c1fa-cd82-4792-a1e2-038556c34137")
+		)
+		(fp_poly
+			(pts
+				(xy -0.5 0.5) (xy -0.3 0.5) (xy -0.3 -0.5) (xy -0.5 -0.5)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "2222fe00-20e3-481b-ba4f-15a3e920e9ba")
+		)
+		(fp_line
+			(start -0.873 0.7)
+			(end -0.873 -0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "14298330-ec90-43ce-9faa-e1366de5e1f7")
+		)
+		(fp_line
+			(start 0.873 -0.7)
+			(end 0.873 0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "24c2f387-5871-4f2e-b63f-fb7b61d1a2f8")
+		)
+		(fp_poly
+			(pts
+				(xy -1.723 0.45) (xy -0.973 0.45) (xy -0.973 -0.4) (xy -1.723 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "4fc29d05-f119-4a2f-b5ca-183b3582025e")
+		)
+		(fp_poly
+			(pts
+				(xy 0.973 0.45) (xy 1.723 0.45) (xy 1.723 -0.4) (xy 0.973 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "c5766130-bea1-44f8-b4f0-030cb5043171")
+		)
+		(pad "A" smd rect
+			(at 1.85 0 90)
+			(size 1.4 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "20d7cb29-5673-4475-a116-0814471bde39")
+		)
+		(pad "C" smd rect
+			(at -1.85 0 90)
+			(size 1.4 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d78cec85-ea1d-4748-b531-ac4da11a51c4")
+		)
+		(embedded_fonts no)
+	)
+)

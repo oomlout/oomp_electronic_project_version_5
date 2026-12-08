@@ -1,0 +1,47 @@
+# Adafruit 1.54in eInk Breakout with EYESPI
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_1_54in_e_ink_breakout_with_eyespi_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **26 of 37 eligible references (70.3%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 71 other references. The PCB contains 70 footprints. The last render placed 22 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C2, C3, C4, C6, C7, C8, C16, C22, C23, C24 | 11 | `electronic_capacitor_0805_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5 | 1 | `electronic_capacitor_0805_4_7_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C15, C20, C21 | 3 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP2 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_13_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R3, R5, R6 | 5 | `electronic_resistor_0805_100000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$3, U$4, U$5, U$6 | 4 | `mechanical_mounting_hole_2_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| D1 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
+| D2 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
+| D3 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
+| EINK1 | EINK_24PIN_154IN | EINK_154IN | No supported OOMP component family could be inferred. |
+| L1 | 10uH | INDUCTOR_4X4MM_NR401 | Component family was inferred, but package size was not. |
+| Q5 | IRLML0100 | SOT23-3 | Component family was inferred, but package size was not. |
+| R4 | 0.47ohm | 0805_10MGAP | The exact normalized component is not present in the OOMP parts directory. |
+| U1 | 74LVC245 | TSSOP20 | No supported OOMP component family could be inferred. |
+| U4 | 23K640-I/SN | SOIC8_150MIL | No supported OOMP component family could be inferred. |
+| X1 | EYE_SPI_DISPLAY_FLIP | EYE_SPI_DISPLAY_BOTCONTACT | No supported OOMP component family could be inferred. |
+| X2 | MICROSD | MICROSD | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **116 DRC violations** (11 errors and 105 warnings) and **49 unconnected items**. 11 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-E-Paper-Display-Breakout-PCBs)

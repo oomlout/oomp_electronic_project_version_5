@@ -1,0 +1,79 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d7063c8354dca6b3b7f0dcadc1a34d4ee397ea71e96b626eb1b3552d88f4e2c2
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 78ff569611bfbbb6646e1d015e0a65f7b33b80629c0b2469cb29bc22d49bca12
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: e12e3222d4ab126285277f40b9d01fee9e0506f405f411a2b03a9bf638d6d3fb
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: f108f60c2ce293e479001bbe1518c8a6973f9f201df8bc31846c9df00d53ded7
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: ec841299a8078b2320bf095fd011169b6286f6e57a176092e048370ae2671cc2
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current\data_not_in_git\run-jl6r7ggo\workbook\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 2fbdab7e65a579918b89a2ada899d64a8274e1c806778f16c4096296a557651c
+  working.kicad_sch: ea399c200e0cef7ef04a6b71c147b1086e3ffbe94b56897b6a7bd2a6417de9a8
+  working.kicad_pro: e12e3222d4ab126285277f40b9d01fee9e0506f405f411a2b03a9bf638d6d3fb
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: U$1
+  source: working-import-fps:ADAFRUIT_5MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: CONN3
+  source: working-import-fps:1X25_ROUND_70MIL
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_25_pin
+  reason: Source is not an available official master for this OOMP part.
+- reference: CONN1
+  source: working-import-fps:2X25
+  status: skipped
+  reason: No approved OOMP match.
+- reference: CONN2
+  source: working-import-fps:FPC_GENERIC_0.5MM_50PIN
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - CONN2
+  source: working-eagle-import:HEADER-1X50_0.5MM
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - CONN1
+  source: working-eagle-import:HEADER-2X25_70MIL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - CONN3
+  source: working-eagle-import:HEADER-1X25
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_25_pin
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 50
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

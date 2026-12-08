@@ -1,0 +1,167 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "CHIP-LED0805"
+		(layer "F.Cu")
+		(descr "Hyper CHIPLED Hyper-Bright LED\n\nLB R99A\nSource: http://www.osram.convergy.de/ ... lb_r99a.pdf")
+		(property "Reference" "REF**"
+			(at -1.27 1.27 90)
+			(layer "F.SilkS")
+			(uuid "fbe13aab-a16b-4144-ae25-b099f1efbbe9")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "CHIP-LED0805"
+			(at 2.54 1.27 90)
+			(layer "F.Fab")
+			(uuid "cae3404e-748d-4fa4-ab3a-79af567085f4")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb4d0bff-5d58-41fe-84c9-56be7122ec6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39f9ae3c-a218-4001-8127-de4c1042531b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.675 0) (xy -0.525 0) (xy -0.525 -0.3) (xy -0.675 -0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "9cbeb5ea-d30e-46b5-bbba-c491fd5a2989")
+		)
+		(fp_poly
+			(pts
+				(xy -0.15 0) (xy 0.15 0) (xy 0.15 -0.3) (xy -0.15 -0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "9a60eb38-9e9b-4dde-a0fb-0b5b9ce78e45")
+		)
+		(fp_poly
+			(pts
+				(xy 0.525 0) (xy 0.675 0) (xy 0.675 -0.3) (xy 0.525 -0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "186c1bad-3cb2-448b-a286-81b39f0de559")
+		)
+		(fp_line
+			(start -0.625 -0.45)
+			(end -0.625 0.45)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a89bacdd-46ac-46fe-beee-3fbfbd29d4fc")
+		)
+		(fp_line
+			(start 0.625 -0.45)
+			(end 0.625 0.475)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ebbf1839-9916-49aa-915b-11ce52927800")
+		)
+		(fp_poly
+			(pts
+				(xy -0.675 -0.45) (xy 0.675 -0.45) (xy 0.675 -1.05) (xy -0.675 -1.05)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "e8b218d6-6369-45a3-bc65-90a966d2d498")
+		)
+		(fp_poly
+			(pts
+				(xy -0.675 1.05) (xy 0.675 1.05) (xy 0.675 0.45) (xy -0.675 0.45)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "484d581f-1f3c-4ed1-91c9-4b0ed016ba06")
+		)
+		(fp_text user "+"
+			(at -1.27 2.54 0)
+			(layer "F.SilkS")
+			(uuid "fecb13be-9901-4388-8025-55969c6be651")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "A" smd rect
+			(at 0 1.05)
+			(size 1.2 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7e92815c-e6d1-4c75-b370-07728aa47c6f")
+		)
+		(pad "C" smd rect
+			(at 0 -1.05)
+			(size 1.2 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0d2bf384-8278-47d7-b55d-f3a773439938")
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,114 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "MICROBUILDER_FIDUCIAL_1MM_1"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "a4cb28fc-6dd4-45b9-85e3-e6095bf30236")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ef69a6ee-8fd3-423d-8011-49b563a26fe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af936def-783e-4de3-b836-6ba76dc31b5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2552adfe-3feb-4984-8a8e-e996533d5367")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -1 0) (xy -0.980785 0.19509) (xy -0.92388 0.382683) (xy -0.83147 0.55557) (xy -0.707107 0.707107)
+				(xy -0.55557 0.83147) (xy -0.382683 0.92388) (xy 0 1) (xy 0.19509 0.980785) (xy 0.382683 0.92388)
+				(xy 0.55557 0.83147) (xy 0.707107 0.707107) (xy 0.83147 0.55557) (xy 0.92388 0.382683) (xy 1 0)
+				(xy 0.980785 -0.19509) (xy 0.92388 -0.382683) (xy 0.83147 -0.55557) (xy 0.707107 -0.707107) (xy 0.55557 -0.83147)
+				(xy 0.382683 -0.92388) (xy 0 -1) (xy -0.19509 -0.980785) (xy -0.382683 -0.92388) (xy -0.55557 -0.83147)
+				(xy -0.707107 -0.707107) (xy -0.83147 -0.55557) (xy -0.92388 -0.382683)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "98b5b23f-a62b-4b1a-a417-7a4c5e9c7087")
+		)
+		(pad "1" smd roundrect
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu")
+			(roundrect_rratio 0.5)
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "f4f8d385-9712-443a-b83a-0eb6a65bbc9a")
+		)
+		(zone
+			(layer "F.Cu")
+			(uuid "47cbe891-bbaf-4cfb-af43-3da888b0744e")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy -1 0) (xy -1 0) (xy -0.980785 0.19509) (xy -0.92388 0.382683) (xy -0.83147 0.55557) (xy -0.707107 0.707107)
+					(xy -0.55557 0.83147) (xy -0.382683 0.92388) (xy 0 1) (xy 0 1) (xy 0.19509 0.980785) (xy 0.382683 0.92388)
+					(xy 0.55557 0.83147) (xy 0.707107 0.707107) (xy 0.83147 0.55557) (xy 0.92388 0.382683) (xy 1 0)
+					(xy 1 0) (xy 0.980785 -0.19509) (xy 0.92388 -0.382683) (xy 0.83147 -0.55557) (xy 0.707107 -0.707107)
+					(xy 0.55557 -0.83147) (xy 0.382683 -0.92388) (xy 0 -1) (xy 0 -1) (xy -0.19509 -0.980785) (xy -0.382683 -0.92388)
+					(xy -0.55557 -0.83147) (xy -0.707107 -0.707107) (xy -0.83147 -0.55557) (xy -0.92388 -0.382683)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

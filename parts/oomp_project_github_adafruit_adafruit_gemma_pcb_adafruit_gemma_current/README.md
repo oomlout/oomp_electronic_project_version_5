@@ -1,0 +1,43 @@
+# Adafruit Gemma
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 27 footprints. The last render placed 7 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| B0, B1, B2, GND0, UNK3V3, VBAT0 | 6 | `mechanical_mounting_hole_1_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| BOOT0 | 1 | `electronic_led_0805_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| C1, C8 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| PWR0 | 1 | `electronic_led_0805_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R1, R2 | 2 | `electronic_resistor_0603_68_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3 | 1 | `electronic_resistor_0603_1500_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4, R5 | 2 | `electronic_resistor_0603_470_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| CN1 | JST-PH | JST-PH-2-SMT-RA | Component family was inferred, but package size was not. |
+| D2 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
+| D3 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
+| IC2 | MIC5225-3.3v | SOT23-5L | No supported OOMP component family could be inferred. |
+| IC3 | ATTINY85 | SOIC8 | No supported OOMP component family could be inferred. |
+| Q1 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
+| X2 | MiniB | USB-MINI_MEDIUM | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **189 DRC violations** (75 errors and 114 warnings) and **20 unconnected items**. 10 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Gemma-PCB)

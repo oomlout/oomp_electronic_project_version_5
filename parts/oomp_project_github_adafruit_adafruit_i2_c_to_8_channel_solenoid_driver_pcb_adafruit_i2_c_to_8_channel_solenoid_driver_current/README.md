@@ -1,0 +1,51 @@
+# Adafruit I2C to 8 Channel Solenoid Driver
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **50 of 61 eligible references (82.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 134 other references. The PCB contains 135 footprints. The last render placed 38 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C3 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| CONN3, CONN4 | 2 | `electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | `electronic_led_0603_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D2, D3, D4, D5, D6, D7, D8, D9 | 8 | `electronic_diode_switching_sod_323_onsemi_1n4148ws` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| D10, D11, D12, D13, D14, D15, D16, D17 | 8 | `electronic_led_0603_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP2, JP6, JP7, JP8 | 4 | `electronic_connector_header_2_54_mm_pitch_through_hole_8_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP3, JP4 | 2 | `electronic_connector_header_2_54_mm_pitch_through_hole_4_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R3 | 2 | `electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin` | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
+| R2, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18 | 16 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$1, U$17, U$19, U$21 | 4 | `mechanical_mounting_hole_2_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| C4 | 22uF/35V | PANASONIC_C | Component family was inferred, but package size was not. |
+| IC1 | MCP23017ML | QFN28-ML_6X6MM | No supported OOMP component family could be inferred. |
+| Q1 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q2 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q3 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q4 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q5 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q6 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q7 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| Q8 | AO3406 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| X1 | 2p 3.5mm Terminal | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **384 DRC violations** (61 errors and 323 warnings) and **61 unconnected items**. 20 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-I2C-to-8-Channel-Solenoid-Driver-PCB)

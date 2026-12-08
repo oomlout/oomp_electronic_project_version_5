@@ -1,0 +1,1206 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T17:07:15",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$2",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 148.5011
+                    },
+                    "uuid": "8f790267-686d-4c6e-9b58-903041cc1c76"
+                }
+            ],
+            "pos": {
+                "x": 199.823186,
+                "y": 148.489786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$3)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$3",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 148.5011
+                    },
+                    "uuid": "4abd3a5f-d62d-410e-8c89-dd87fb3acce2"
+                }
+            ],
+            "pos": {
+                "x": 220.143186,
+                "y": 148.489786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 157.3911
+                    },
+                    "uuid": "1db725bd-219f-474e-9a26-041655b2c34e"
+                },
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 200.5185,
+                        "y": 157.9141
+                    },
+                    "uuid": "e8d0c379-9945-429d-890e-81e9b3450b34"
+                }
+            ],
+            "pos": {
+                "x": 200.963868,
+                "y": 157.3911
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 139.6111
+                    },
+                    "uuid": "d17c9459-58fc-4757-8e80-3a8bc547af69"
+                },
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 219.4705,
+                        "y": 139.0881
+                    },
+                    "uuid": "84cd7b2c-a688-4872-9f83-cc437b628494"
+                }
+            ],
+            "pos": {
+                "x": 217.914304,
+                "y": 139.588298
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 219.4705,
+                        "y": 139.0881
+                    },
+                    "uuid": "84cd7b2c-a688-4872-9f83-cc437b628494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 219.4705,
+                "y": 139.0881
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 200.5185,
+                        "y": 157.9141
+                    },
+                    "uuid": "e8d0c379-9945-429d-890e-81e9b3450b34"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 200.5185,
+                "y": 157.9141
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9062,
+                        "y": 148.8967
+                    },
+                    "uuid": "8acf76f9-f4d5-460d-b6a4-96837deb7a20"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.9024,
+                "y": 147.7194
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9024,
+                        "y": 148.8967
+                    },
+                    "uuid": "89d6f4a4-7b43-4a2f-ac4e-e3949457afc7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8986,
+                "y": 147.7194
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8986,
+                        "y": 148.8929
+                    },
+                    "uuid": "ac2aba90-3b06-4a0a-a9cc-2598a020baef"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8948,
+                "y": 147.7194
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8948,
+                        "y": 148.8929
+                    },
+                    "uuid": "e8c7dd75-c5fb-423e-a6b4-a4449a29e50a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.891,
+                "y": 147.7194
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8758,
+                        "y": 148.8891
+                    },
+                    "uuid": "e8f048a3-1340-48db-8df3-4bb32eb6a46d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8719,
+                "y": 147.727
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8796,
+                        "y": 148.8891
+                    },
+                    "uuid": "c3c5f0a1-2614-4ab9-b731-c0991538bbf4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8758,
+                "y": 147.727
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8834,
+                        "y": 148.8891
+                    },
+                    "uuid": "eea1c4db-71ab-4fac-b3ce-033b664f51b1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8796,
+                "y": 147.7232
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8872,
+                        "y": 148.8891
+                    },
+                    "uuid": "ad371236-7aef-4237-82e6-d368034f1083"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8834,
+                "y": 147.7232
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.891,
+                        "y": 148.8929
+                    },
+                    "uuid": "b030601a-b599-4899-9ec3-9c5f57a9b4d3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8872,
+                "y": 147.7232
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8567,
+                        "y": 148.8815
+                    },
+                    "uuid": "443921ec-3e67-4adf-b29b-b1436278b8a5"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8529,
+                "y": 147.7423
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8605,
+                        "y": 148.8853
+                    },
+                    "uuid": "9dd7947e-d88a-4705-b8ac-decc2d29c6a5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8567,
+                "y": 147.7385
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8719,
+                        "y": 148.8853
+                    },
+                    "uuid": "3641eee0-f565-4ee4-90a7-f77ba33842bb"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8681,
+                "y": 147.7308
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8681,
+                        "y": 148.8853
+                    },
+                    "uuid": "36911995-2515-4acb-b2ef-8eeb640db288"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8643,
+                "y": 147.7347
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8643,
+                        "y": 148.8853
+                    },
+                    "uuid": "8350d231-325b-45e0-a961-4315719297a2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8605,
+                "y": 147.7347
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8529,
+                        "y": 148.8815
+                    },
+                    "uuid": "f0c9a129-2609-4142-99d8-d7b2a94387a8"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8491,
+                "y": 147.7461
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8453,
+                        "y": 148.8815
+                    },
+                    "uuid": "bcdec8ef-71fe-466a-9c0b-0266fb92c9b3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.841858,
+                "y": 148.019379
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8491,
+                        "y": 148.8815
+                    },
+                    "uuid": "cc50319b-a791-4350-b97f-fe74189e90e8"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8453,
+                "y": 147.7537
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8415,
+                        "y": 148.8815
+                    },
+                    "uuid": "6dcce7a0-ae37-43fd-b2ad-70017a614709"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8415,
+                "y": 147.7651
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8377,
+                        "y": 148.8777
+                    },
+                    "uuid": "d6a6359f-b8ad-4091-987d-c4775b595076"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8377,
+                "y": 147.7728
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8338,
+                        "y": 148.8777
+                    },
+                    "uuid": "0ab9d872-e53a-499f-99cf-40ecc81c0d20"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8338,
+                "y": 147.7842
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.7843,
+                        "y": 148.8738
+                    },
+                    "uuid": "4bbfaa5c-52c7-40d3-a087-286ecf04b0be"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.7843,
+                "y": 147.9366
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.7881,
+                        "y": 148.8738
+                    },
+                    "uuid": "82657a3c-b633-4588-ad75-8acc8674a943"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.7881,
+                "y": 147.9252
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.7919,
+                        "y": 148.8738
+                    },
+                    "uuid": "47198bb5-0a87-4e37-8691-3811114bfb44"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.7919,
+                "y": 147.9099
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.7957,
+                        "y": 148.8738
+                    },
+                    "uuid": "915afe20-176a-41f2-9136-4f6a7ad92430"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.7957,
+                "y": 147.8985
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.7996,
+                        "y": 148.8738
+                    },
+                    "uuid": "11b034fa-25d9-466d-ad48-94fed9cb6477"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.7996,
+                "y": 147.8871
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8072,
+                        "y": 148.8738
+                    },
+                    "uuid": "f52dc3ae-9202-4978-a95f-c0f2c1ea8262"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8072,
+                "y": 147.8642
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8034,
+                        "y": 148.8738
+                    },
+                    "uuid": "e5a50a4e-9a7b-4a96-91ef-4f8db2fb8e37"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8034,
+                "y": 147.8756
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.811,
+                        "y": 148.8738
+                    },
+                    "uuid": "cdb1e44c-0a0d-4e46-8407-a1038cad2820"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.811,
+                "y": 147.8528
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8148,
+                        "y": 148.8777
+                    },
+                    "uuid": "314d4f4b-e32f-408c-8cb5-14faad232471"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8148,
+                "y": 147.8413
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8186,
+                        "y": 148.8777
+                    },
+                    "uuid": "ac1199e9-5ada-4659-86d7-4167ee38be46"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8186,
+                "y": 147.8299
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8224,
+                        "y": 148.8777
+                    },
+                    "uuid": "2b14d235-2d7e-4731-bfbf-c8688acb47c2"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8224,
+                "y": 147.8147
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                },
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.8262,
+                        "y": 148.8777
+                    },
+                    "uuid": "d21f0589-60fe-4698-874a-db9bfc6941fe"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.8262,
+                "y": 147.8032
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$4 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.83,
+                        "y": 148.8777
+                    },
+                    "uuid": "26106675-1ddc-4d81-8827-af4e85dd4288"
+                },
+                {
+                    "description": "PCB text 'CSI/DSI Extender' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.6295,
+                        "y": 147.6121
+                    },
+                    "uuid": "55280c8c-e7ac-4232-a04c-038c41c7a018"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.83,
+                "y": 147.7918
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of JP1 on F.Silkscreen",
+                    "pos": {
+                        "x": 202.5945,
+                        "y": 151.8111
+                    },
+                    "uuid": "70c37245-cf47-4923-b3b6-9523ff7fda1a"
+                },
+                {
+                    "description": "Pad 1 [N$1] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 202.9945,
+                        "y": 151.3111
+                    },
+                    "uuid": "cf57f285-0719-40f6-8f05-08feae825eec"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 202.617901,
+                "y": 151.8111
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of JP1 on F.Silkscreen",
+                    "pos": {
+                        "x": 199.4945,
+                        "y": 156.4111
+                    },
+                    "uuid": "41ceea93-8f1f-469e-8dc7-3f619eeea5f1"
+                },
+                {
+                    "description": "Pad M1 [<no net>] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 200.6945,
+                        "y": 154.3111
+                    },
+                    "uuid": "9bef7b70-72fb-48dc-b07f-d58d2ed31d76"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 199.4945,
+                "y": 156.4111
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of JP2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.3945,
+                        "y": 145.1911
+                    },
+                    "uuid": "95aa938d-400b-4130-8c16-b01e16649dd2"
+                },
+                {
+                    "description": "Pad 1 [N$1] of JP2 on F.Cu",
+                    "pos": {
+                        "x": 216.9945,
+                        "y": 145.6911
+                    },
+                    "uuid": "af061c20-e950-4e58-8613-7829f53e8390"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.371099,
+                "y": 145.1911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of JP2 on F.Silkscreen",
+                    "pos": {
+                        "x": 220.4945,
+                        "y": 140.5911
+                    },
+                    "uuid": "c7a4270e-0fc4-4c2d-93ce-8cc5eaa8be8e"
+                },
+                {
+                    "description": "Pad M1 [<no net>] of JP2 on F.Cu",
+                    "pos": {
+                        "x": 219.2945,
+                        "y": 142.6911
+                    },
+                    "uuid": "b825261f-f946-4f1b-a3e3-1cbb4c1a4b7d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.4945,
+                "y": 140.5911
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

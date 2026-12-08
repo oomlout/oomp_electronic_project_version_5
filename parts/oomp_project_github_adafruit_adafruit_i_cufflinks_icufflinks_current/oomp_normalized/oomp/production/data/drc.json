@@ -1,0 +1,1711 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T00:24:47",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [VCC] on F.Cu, length 0.9760 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.5051
+                    },
+                    "uuid": "fcc5e5d4-56fc-4754-8157-af94d35c4f38"
+                },
+                {
+                    "description": "Pad 2 [VCC] of R1 on F.Cu",
+                    "pos": {
+                        "x": 204.899524,
+                        "y": 146.1281
+                    },
+                    "uuid": "75f9a71a-7ac1-4472-810a-c7261ff04570"
+                }
+            ],
+            "pos": {
+                "x": 202.799524,
+                "y": 151.5051
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VCC] of R1 on F.Cu",
+                    "pos": {
+                        "x": 204.899524,
+                        "y": 146.1281
+                    },
+                    "uuid": "75f9a71a-7ac1-4472-810a-c7261ff04570"
+                },
+                {
+                    "description": "Pad TP [VCC] of VCC0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 144.5011
+                    },
+                    "uuid": "522ec51f-1a7e-49ec-8a2c-b3e9a6c915c1"
+                }
+            ],
+            "pos": {
+                "x": 204.899524,
+                "y": 146.1281
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Annular width (board setup constraints min annular width 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.8311
+                    },
+                    "uuid": "2851bd33-61d6-420e-92ef-10fb3816e516"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.8311
+            },
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Annular width (board setup constraints min annular width 0.5000 mm; actual 0.2540 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.099524,
+                        "y": 145.8781
+                    },
+                    "uuid": "73a63bf8-a2c0-4446-8410-61e5e120a156"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.099524,
+                "y": 145.8781
+            },
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$3)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$3 on F.Cu",
+                    "pos": {
+                        "x": 206.185524,
+                        "y": 143.6751
+                    },
+                    "uuid": "1afbaf2c-a658-4c7b-a580-d81b9614f25f"
+                }
+            ],
+            "pos": {
+                "x": 206.283069,
+                "y": 144.165493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$2 on F.Cu",
+                    "pos": {
+                        "x": 206.185524,
+                        "y": 153.3271
+                    },
+                    "uuid": "55ca722c-aeff-4993-8106-676cda9ba4b8"
+                }
+            ],
+            "pos": {
+                "x": 206.283069,
+                "y": 153.817493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [VCC] on F.Cu, length 0.9760 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.5051
+                    },
+                    "uuid": "fcc5e5d4-56fc-4754-8157-af94d35c4f38"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.823524,
+                "y": 151.5051
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [N$1] on B.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 205.169524,
+                        "y": 148.5011
+                    },
+                    "uuid": "04da0f3b-dc86-41c5-9938-4f5e02edd40f"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 205.169524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [VCC] of VCC0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 144.5011
+                    },
+                    "uuid": "522ec51f-1a7e-49ec-8a2c-b3e9a6c915c1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 144.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [GND] of GND0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 146.5011
+                    },
+                    "uuid": "0930c1cd-e6f6-4d95-9e8c-1b33756064e0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 146.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [B0] of TPIDATA0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 148.5011
+                    },
+                    "uuid": "864d306f-f4e8-4b8c-9127-cf022d7a1cb4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 0.1910 mm",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 148.6921
+                    },
+                    "uuid": "7401a512-8b85-4983-a798-02cd8cb44d6d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 148.6921
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [RST] of RST0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 150.5011
+                    },
+                    "uuid": "67714998-16ea-428f-843b-eaad7b97a28c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 150.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [B1] of TPICLK0 on F.Cu",
+                    "pos": {
+                        "x": 199.899524,
+                        "y": 152.5011
+                    },
+                    "uuid": "cb4ef191-17ed-4c88-b477-7192c8a271d7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.899524,
+                "y": 152.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0453 mm",
+                    "pos": {
+                        "x": 199.931524,
+                        "y": 146.4691
+                    },
+                    "uuid": "e5db0fa1-4211-4718-bcdc-96e611002f37"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.931524,
+                "y": 146.4691
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 0.0453 mm",
+                    "pos": {
+                        "x": 199.931524,
+                        "y": 150.5331
+                    },
+                    "uuid": "d52537e8-f871-437c-841b-b42490200cc6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.931524,
+                "y": 150.5331
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 0.0891 mm",
+                    "pos": {
+                        "x": 199.962524,
+                        "y": 152.4381
+                    },
+                    "uuid": "b0099d12-10bd-4ee9-804b-45f7b4993746"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.962524,
+                "y": 152.4381
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0380 mm",
+                    "pos": {
+                        "x": 200.508524,
+                        "y": 146.4691
+                    },
+                    "uuid": "1ae4f1de-5597-477f-beec-76304bea3dca"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.508524,
+                "y": 146.4691
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.5770 mm",
+                    "pos": {
+                        "x": 200.508524,
+                        "y": 146.4691
+                    },
+                    "uuid": "90ab6b82-8e8f-4c8b-883a-6640f587342a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.508524,
+                "y": 146.4691
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 200.597524,
+                        "y": 152.4381
+                    },
+                    "uuid": "c5db82e4-d576-4f0c-99e0-f2343f74ff88"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.597524,
+                "y": 152.4381
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.5450 mm",
+                    "pos": {
+                        "x": 200.724524,
+                        "y": 148.5011
+                    },
+                    "uuid": "75bb7630-c4ae-4665-a61e-eea099e1f3c5"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 200.724524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.1270 mm",
+                    "pos": {
+                        "x": 200.978524,
+                        "y": 146.9771
+                    },
+                    "uuid": "ee1d2bb7-e6fd-4f87-bc2b-e7d39da43503"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 200.978524,
+                "y": 146.9771
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8358 mm",
+                    "pos": {
+                        "x": 201.099524,
+                        "y": 145.8781
+                    },
+                    "uuid": "454ee689-e9b3-44e7-a4ad-517b204e2f7c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.099524,
+                "y": 145.8781
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.099524,
+                        "y": 145.8781
+                    },
+                    "uuid": "73a63bf8-a2c0-4446-8410-61e5e120a156"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.099524,
+                "y": 145.8781
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0085 mm",
+                    "pos": {
+                        "x": 201.099524,
+                        "y": 145.8781
+                    },
+                    "uuid": "8539bcf5-0fc0-41e7-b3f5-a50065f26a00"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.099524,
+                "y": 145.8781
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0085 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 145.8341
+                    },
+                    "uuid": "2e59156d-f957-440a-98d1-58ee136dadc5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 145.8341
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0380 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 145.8721
+                    },
+                    "uuid": "07d85b19-ea12-4c2e-94aa-73b6c11770ce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 145.8721
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0060 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 145.8781
+                    },
+                    "uuid": "b1af734e-9cff-4617-a4b5-7b0fda8151bd"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 145.8781
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0440 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 145.8781
+                    },
+                    "uuid": "d6734643-53e5-463a-8047-2553dfd2c7fa"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 145.8781
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.0990 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 146.9771
+                    },
+                    "uuid": "58d12d24-87ef-4f87-8c91-938dd0de247d"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 146.9771
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 1.7055 mm",
+                    "pos": {
+                        "x": 201.105524,
+                        "y": 149.8981
+                    },
+                    "uuid": "36a7e1ef-0319-493f-890b-5e2589460405"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.105524,
+                "y": 149.8981
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 1.6820 mm",
+                    "pos": {
+                        "x": 201.613524,
+                        "y": 150.5331
+                    },
+                    "uuid": "2df77a2a-efa9-4876-b4c0-4088abc2a389"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.613524,
+                "y": 150.5331
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 0.3083 mm",
+                    "pos": {
+                        "x": 201.831524,
+                        "y": 150.7511
+                    },
+                    "uuid": "3f5a7a95-b735-4763-a6a6-bfc69ebe485b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.831524,
+                "y": 150.7511
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 202.085524,
+                        "y": 151.0051
+                    },
+                    "uuid": "f96f7ea2-9b75-4c5c-a9b0-1f1c5c37fa7e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.085524,
+                "y": 151.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 2.5145 mm",
+                    "pos": {
+                        "x": 202.375524,
+                        "y": 154.2161
+                    },
+                    "uuid": "1a98e53c-64ce-4041-9f30-f4923ae01de2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.375524,
+                "y": 154.2161
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 1.6510 mm",
+                    "pos": {
+                        "x": 202.756524,
+                        "y": 149.8981
+                    },
+                    "uuid": "63509dcc-aa80-46d1-b575-e2f19baf14a4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.756524,
+                "y": 149.8981
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 3.0480 mm",
+                    "pos": {
+                        "x": 202.756524,
+                        "y": 149.8981
+                    },
+                    "uuid": "b8bfbd15-bc7e-4817-a36e-4d7c55b527b6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.756524,
+                "y": 149.8981
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 0.5640 mm",
+                    "pos": {
+                        "x": 202.756524,
+                        "y": 150.4621
+                    },
+                    "uuid": "6ad314a2-cc0c-45d0-95f0-14c240d5f5ac"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.756524,
+                "y": 150.4621
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 5 [B0] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 150.5051
+                    },
+                    "uuid": "0bc83d60-bb3c-4016-b945-55dee47a9b18"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 150.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 0.0608 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 150.5051
+                    },
+                    "uuid": "25841208-7b1d-4b50-a031-c87b09fe9e78"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 150.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [RST] on F.Cu, length 0.7140 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.0051
+                    },
+                    "uuid": "75af7745-abe3-45ff-939d-67d71d7f9571"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 151.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 6 [RST] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.0051
+                    },
+                    "uuid": "f5837786-f75f-40c4-b61b-08cdd6ca9b77"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 151.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 7 [VCC] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.5051
+                    },
+                    "uuid": "cbcc24e7-6998-454a-9ae2-4c72627057cc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 151.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [VCC] on F.Cu, length 0.9760 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 151.5051
+                    },
+                    "uuid": "fcc5e5d4-56fc-4754-8157-af94d35c4f38"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 151.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 8 [B2] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 152.0051
+                    },
+                    "uuid": "29dfda91-ecd1-4801-8a5b-7af26f079d55"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 152.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B2] on F.Cu, length 0.2220 mm",
+                    "pos": {
+                        "x": 202.799524,
+                        "y": 152.2271
+                    },
+                    "uuid": "e4da9f34-b328-4327-9ce2-c2cec82549be"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.799524,
+                "y": 152.2271
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B2] on F.Cu, length 0.8970 mm",
+                    "pos": {
+                        "x": 202.807524,
+                        "y": 153.1241
+                    },
+                    "uuid": "02fcb4f7-1f68-48b0-b607-38f7c9f77c90"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.807524,
+                "y": 153.1241
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad TP [B2] of PB2 on F.Cu",
+                    "pos": {
+                        "x": 202.883524,
+                        "y": 153.2511
+                    },
+                    "uuid": "26002441-692d-419d-bb37-c321f975e582"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.883524,
+                "y": 153.2511
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B2] on F.Cu, length 0.1480 mm",
+                    "pos": {
+                        "x": 202.883524,
+                        "y": 153.2511
+                    },
+                    "uuid": "d4427595-816d-460c-92c5-195870da9ecc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.883524,
+                "y": 153.2511
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 1 [N$3] of R1 on F.Cu",
+                    "pos": {
+                        "x": 202.899524,
+                        "y": 146.1281
+                    },
+                    "uuid": "d75aa08c-74ae-4fd8-a60f-7deecb19579b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.899524,
+                "y": 146.1281
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [N$3] on F.Cu, length 2.2620 mm",
+                    "pos": {
+                        "x": 202.899524,
+                        "y": 146.1281
+                    },
+                    "uuid": "db1b088c-cc62-41be-9db8-f4ef9a6c380b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.899524,
+                "y": 146.1281
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [N$3] on F.Cu, length 0.1570 mm",
+                    "pos": {
+                        "x": 202.899524,
+                        "y": 148.3901
+                    },
+                    "uuid": "5b2e9474-2f73-4388-b2a3-6ae93c2d12c1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.899524,
+                "y": 148.3901
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad A [N$3] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 202.999524,
+                        "y": 148.5011
+                    },
+                    "uuid": "114740bc-e219-4530-bab4-730525a92dbe"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.999524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [N$3] on F.Cu, length 0.0110 mm",
+                    "pos": {
+                        "x": 203.010524,
+                        "y": 148.5011
+                    },
+                    "uuid": "67070a89-2c37-4ef4-8714-4067bd647e69"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.010524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 1.1430 mm",
+                    "pos": {
+                        "x": 203.518524,
+                        "y": 154.2161
+                    },
+                    "uuid": "893d84c6-98c2-4aba-9494-8b32c0039452"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.518524,
+                "y": 154.2161
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track (arc) [GND] on B.Cu, length 4.9755 mm",
+                    "pos": {
+                        "x": 203.871574,
+                        "y": 148.52905
+                    },
+                    "uuid": "3eb0c06b-8f85-434e-9196-c977c43e00ee"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 203.871574,
+                "y": 148.52905
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track (arc) [GND] on B.Cu, length 4.9873 mm",
+                    "pos": {
+                        "x": 203.899524,
+                        "y": 148.5011
+                    },
+                    "uuid": "8a207733-2dbc-4178-a348-5707eb310664"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 203.899524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track (arc) [GND] on B.Cu, length 4.9873 mm",
+                    "pos": {
+                        "x": 203.899524,
+                        "y": 148.5011
+                    },
+                    "uuid": "9f2a06d8-c97e-4329-a74f-7ebc2b6ea8d1"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 203.899524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad THERM [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 203.899524,
+                        "y": 151.2551
+                    },
+                    "uuid": "7920b602-4a76-491a-9cf2-5e38cbc3fc69"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.899524,
+                "y": 151.2551
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track (arc) [GND] on B.Cu, length 4.9755 mm",
+                    "pos": {
+                        "x": 203.927474,
+                        "y": 148.47315
+                    },
+                    "uuid": "f7da5b44-e503-40b1-97fa-2d775cda1821"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 203.927474,
+                "y": 148.47315
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 2 [VCC] of R1 on F.Cu",
+                    "pos": {
+                        "x": 204.899524,
+                        "y": 146.1281
+                    },
+                    "uuid": "75f9a71a-7ac1-4472-810a-c7261ff04570"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.899524,
+                "y": 146.1281
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9040 mm",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 150.5051
+                    },
+                    "uuid": "d55b6a17-32ba-47ea-8a11-6b9b22fa1cac"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 150.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 150.5051
+                    },
+                    "uuid": "df56c704-d19d-43ca-b867-e93e80955d4e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 150.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 3 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 151.0051
+                    },
+                    "uuid": "18781da4-2681-4cac-8146-7f1540afdca3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 151.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 2 [<no net>] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 151.5051
+                    },
+                    "uuid": "ecf593a3-a39d-4c17-b3f0-3b233c1b0bf2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 151.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 1 [B1] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 152.0051
+                    },
+                    "uuid": "593b163f-f43c-4977-b542-3c8ff90b10d9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 152.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 0.7300 mm",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 152.0051
+                    },
+                    "uuid": "8c09d3d0-e7ca-4711-adf1-c3ce7c4b66a1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 152.0051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B1] on F.Cu, length 2.0945 mm",
+                    "pos": {
+                        "x": 204.999524,
+                        "y": 152.7351
+                    },
+                    "uuid": "a6b12305-0c5c-4e84-abd3-8e54736a7622"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.999524,
+                "y": 152.7351
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [N$1] on B.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 205.169524,
+                        "y": 148.5011
+                    },
+                    "uuid": "04da0f3b-dc86-41c5-9938-4f5e02edd40f"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 205.169524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.3970 mm",
+                    "pos": {
+                        "x": 205.296524,
+                        "y": 151.6761
+                    },
+                    "uuid": "5d1f2b6d-0926-471c-96a6-cfb76eb6af9a"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 205.296524,
+                "y": 151.6761
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 0.3592 mm",
+                    "pos": {
+                        "x": 205.804524,
+                        "y": 149.8981
+                    },
+                    "uuid": "f9ac41b4-508b-4c63-adbb-176c40d3a74a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.804524,
+                "y": 149.8981
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3988 mm",
+                    "pos": {
+                        "x": 205.903524,
+                        "y": 150.5051
+                    },
+                    "uuid": "cdce8c44-e4fc-43a9-a660-695ceae2a346"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.903524,
+                "y": 150.5051
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad K [B0] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 205.999524,
+                        "y": 148.5011
+                    },
+                    "uuid": "ed2836e1-1c4f-4c86-9747-e89c1a17e7cc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.999524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 0.0590 mm",
+                    "pos": {
+                        "x": 206.058524,
+                        "y": 148.5011
+                    },
+                    "uuid": "bbe2cbed-8b21-4c53-aa72-9e539474e402"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.058524,
+                "y": 148.5011
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [B0] on F.Cu, length 1.1430 mm",
+                    "pos": {
+                        "x": 206.058524,
+                        "y": 149.6441
+                    },
+                    "uuid": "760c9123-16a3-40a3-9fe9-e2c92af0d82e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.058524,
+                "y": 149.6441
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0380 mm",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.7931
+                    },
+                    "uuid": "79f7ca53-2539-4d09-a5f0-97bbdb7288b6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.7931
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 1.2488 mm",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.7931
+                    },
+                    "uuid": "2df19b6e-2d98-4f21-b807-af91c541649d"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.7931
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0085 mm",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.7931
+                    },
+                    "uuid": "95392631-5cb5-4a48-aa14-40cfdf480093"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.7931
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.8311
+                    },
+                    "uuid": "2851bd33-61d6-420e-92ef-10fb3816e516"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.8311
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.0380 mm",
+                    "pos": {
+                        "x": 206.179524,
+                        "y": 150.8311
+                    },
+                    "uuid": "92ce72c8-02f7-482f-85dc-b928d82dfbbd"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 206.179524,
+                "y": 150.8311
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$3 on F.Cu",
+                    "pos": {
+                        "x": 206.185524,
+                        "y": 143.6751
+                    },
+                    "uuid": "1afbaf2c-a658-4c7b-a580-d81b9614f25f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.185524,
+                "y": 143.6751
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.0085 mm",
+                    "pos": {
+                        "x": 206.185524,
+                        "y": 150.7871
+                    },
+                    "uuid": "4baac912-f9e1-4872-8d13-6590be99c791"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.185524,
+                "y": 150.7871
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        },
+        {
+            "description": "Copper outside board outline",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$2 on F.Cu",
+                    "pos": {
+                        "x": 206.185524,
+                        "y": 153.3271
+                    },
+                    "uuid": "55ca722c-aeff-4993-8106-676cda9ba4b8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.185524,
+                "y": 153.3271
+            },
+            "severity": "warning",
+            "type": "copper_outside_board"
+        }
+    ]
+}

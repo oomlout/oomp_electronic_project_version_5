@@ -1,0 +1,209 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: C2
+  value: 220pF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_220_pico_farad
+  lcsc_part_number: C107145
+  manufacturer: YAGEO
+  manufacturer_part_number: CC0805KRX7R9BB221
+  position:
+    x_mm: 214.9475
+    y_mm: -149.2631
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: VDD
+    x_mm: 214.9475
+    y_mm: 150.2131
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 214.9475
+    y_mm: 148.3131
+- reference: C4
+  value: 1uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_1_micro_farad
+  lcsc_part_number: C28323
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21B105KBFNNNE
+  position:
+    x_mm: 216.8525
+    y_mm: -149.2631
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: VDD
+    x_mm: 216.8525
+    y_mm: 150.2131
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 216.8525
+    y_mm: 148.3131
+- reference: IC1
+  value: MIC_I2S_SPH0645
+  footprint: working-import-fps:SPH0645LM4H
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -147.7391
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: WS
+    x_mm: 209.0945
+    y_mm: 149.1391
+  - name: '2'
+    type: smd
+    net: SELECT
+    x_mm: 209.0945
+    y_mm: 148.2891
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 209.9945
+    y_mm: 147.0291
+  - name: '4'
+    type: smd
+    net: BCLK
+    x_mm: 210.8945
+    y_mm: 148.2891
+  - name: '5'
+    type: smd
+    net: VDD
+    x_mm: 210.8945
+    y_mm: 149.1391
+  - name: '6'
+    type: smd
+    net: N$1
+    x_mm: 209.9945
+    y_mm: 149.1391
+- reference: JP2
+  value: ''
+  footprint: working-import-fps:1X06_ROUND
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  lcsc_part_number: C37208
+  manufacturer: BOOMELE(博穆精密)
+  manufacturer_part_number: 2.54-1x6P直针
+  position:
+    x_mm: 209.9945
+    y_mm: -152.3111
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: VDD
+    x_mm: 216.3445
+    y_mm: 152.3111
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 213.8045
+    y_mm: 152.3111
+  - name: '3'
+    type: thru_hole
+    net: BCLK
+    x_mm: 211.2645
+    y_mm: 152.3111
+  - name: '4'
+    type: thru_hole
+    net: DATA
+    x_mm: 208.7245
+    y_mm: 152.3111
+  - name: '5'
+    type: thru_hole
+    net: WS
+    x_mm: 206.1845
+    y_mm: 152.3111
+  - name: '6'
+    type: thru_hole
+    net: SELECT
+    x_mm: 203.6445
+    y_mm: 152.3111
+- reference: R1
+  value: '68'
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_68_ohm
+  lcsc_part_number: C27592
+  manufacturer: UNI-ROYAL
+  manufacturer_part_number: 0603WAF680JT5E
+  position:
+    x_mm: 209.3595
+    y_mm: -150.2791
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$1
+    x_mm: 210.2095
+    y_mm: 150.2791
+  - name: '2'
+    type: smd
+    net: DATA
+    x_mm: 208.5095
+    y_mm: 150.2791
+- reference: R2
+  value: 10k
+  footprint: working-import-fps:0603-NO
+  oomp_id: electronic_resistor_0603_10000_ohm
+  lcsc_part_number: C25804
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0603WAF1002T5E
+  position:
+    x_mm: 203.6445
+    y_mm: -150.2791
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 202.7945
+    y_mm: 150.2791
+  - name: '2'
+    type: smd
+    net: SELECT
+    x_mm: 204.4945
+    y_mm: 150.2791
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: U$5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$6
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$12
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$13
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

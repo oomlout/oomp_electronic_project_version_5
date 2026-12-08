@@ -1,0 +1,1708 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T17:39:52",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VMOTOR] of U1 on F.Cu",
+                    "pos": {
+                        "x": 206.4385,
+                        "y": 146.7691
+                    },
+                    "uuid": "de6dae6b-ce1e-4a01-9ff1-71b95dbf13ce"
+                },
+                {
+                    "description": "Pad 1 [VMOTOR] of C1 on F.Cu",
+                    "pos": {
+                        "x": 208.5975,
+                        "y": 147.1701
+                    },
+                    "uuid": "d7e57d45-e72a-4649-afc2-10f089f0113b"
+                }
+            ],
+            "pos": {
+                "x": 206.4385,
+                "y": 146.7691
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VMOTOR] of C1 on F.Cu",
+                    "pos": {
+                        "x": 208.5975,
+                        "y": 147.1701
+                    },
+                    "uuid": "d7e57d45-e72a-4649-afc2-10f089f0113b"
+                },
+                {
+                    "description": "Track [VMOTOR] on B.Cu, length 1.9757 mm",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 149.0091
+                    },
+                    "uuid": "a91e4c99-8864-4f6d-b812-9d47eb4b2e2f"
+                }
+            ],
+            "pos": {
+                "x": 208.5975,
+                "y": 147.1701
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [VMOTOR] on B.Cu, length 1.9757 mm",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 149.0091
+                    },
+                    "uuid": "a91e4c99-8864-4f6d-b812-9d47eb4b2e2f"
+                },
+                {
+                    "description": "Pad + [VMOTOR] of C2 on F.Cu",
+                    "pos": {
+                        "x": 211.6585,
+                        "y": 149.3901
+                    },
+                    "uuid": "ac8d1a1e-50ab-4e9a-8792-6c99cf1b85a6"
+                }
+            ],
+            "pos": {
+                "x": 211.2645,
+                "y": 149.0091
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [VMOTOR] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 212.6615,
+                        "y": 147.7391
+                    },
+                    "uuid": "61f58c5b-a19a-4de5-95e4-3f8e3491f654"
+                },
+                {
+                    "description": "PTH pad 1 [VMOTOR] of X2",
+                    "pos": {
+                        "x": 212.5125,
+                        "y": 140.2461
+                    },
+                    "uuid": "ac7f297f-f0ae-48f2-a0c1-5c0a77427c18"
+                }
+            ],
+            "pos": {
+                "x": 212.5345,
+                "y": 147.6121
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.5965,
+                        "y": 151.1681
+                    },
+                    "uuid": "2679790e-48b2-416c-b030-a9bf4621328b"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 150.7871
+                    },
+                    "uuid": "16fbc5a3-f5e8-4e7f-a4a8-4cf95b60dc91"
+                }
+            ],
+            "pos": {
+                "x": 200.5965,
+                "y": 151.1681
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 150.7871
+                    },
+                    "uuid": "16fbc5a3-f5e8-4e7f-a4a8-4cf95b60dc91"
+                },
+                {
+                    "description": "Pad 1 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 202.6285,
+                        "y": 152.5191
+                    },
+                    "uuid": "3134d491-ce3d-4d9f-a7e6-3e4697108d50"
+                }
+            ],
+            "pos": {
+                "x": 202.1205,
+                "y": 150.7871
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 154.4701
+                    },
+                    "uuid": "4b4c2a46-4281-473a-8c96-6b72607c7831"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 203.7715,
+                        "y": 155.6131
+                    },
+                    "uuid": "e4ab3b63-8b83-44b0-aedd-159a978d0ff4"
+                }
+            ],
+            "pos": {
+                "x": 202.7555,
+                "y": 154.4701
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 154.4701
+                    },
+                    "uuid": "4b4c2a46-4281-473a-8c96-6b72607c7831"
+                },
+                {
+                    "description": "Pad 1 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 202.6285,
+                        "y": 152.5191
+                    },
+                    "uuid": "3134d491-ce3d-4d9f-a7e6-3e4697108d50"
+                }
+            ],
+            "pos": {
+                "x": 202.7555,
+                "y": 154.4701
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 203.8985,
+                        "y": 146.7691
+                    },
+                    "uuid": "c8934a4a-93a6-4ad3-9ce2-88beaab3d924"
+                },
+                {
+                    "description": "PTH pad P$1 [GND] of U1",
+                    "pos": {
+                        "x": 203.5335,
+                        "y": 148.8941
+                    },
+                    "uuid": "b29b88e1-f7a3-420c-818a-7361bea239a1"
+                }
+            ],
+            "pos": {
+                "x": 203.8985,
+                "y": 146.7691
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.2795,
+                        "y": 144.1831
+                    },
+                    "uuid": "94b9ad9a-0fb2-4a61-9003-14c5432c1fc8"
+                },
+                {
+                    "description": "Pad 7 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 203.8985,
+                        "y": 146.7691
+                    },
+                    "uuid": "c8934a4a-93a6-4ad3-9ce2-88beaab3d924"
+                }
+            ],
+            "pos": {
+                "x": 204.2795,
+                "y": 144.1831
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 205.1685,
+                        "y": 143.2941
+                    },
+                    "uuid": "f8ba3cd9-be71-4998-acae-28edab6bcbf2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.2795,
+                        "y": 144.1831
+                    },
+                    "uuid": "94b9ad9a-0fb2-4a61-9003-14c5432c1fc8"
+                }
+            ],
+            "pos": {
+                "x": 205.1685,
+                "y": 143.2941
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 208.5975,
+                        "y": 149.0701
+                    },
+                    "uuid": "7bb9c46a-1e68-41ce-bf47-6fca31231795"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0735,
+                        "y": 148.6281
+                    },
+                    "uuid": "b9161f3b-16ed-4d4b-98d6-5c2196e38c6d"
+                }
+            ],
+            "pos": {
+                "x": 208.5975,
+                "y": 149.0701
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.0425,
+                        "y": 151.6761
+                    },
+                    "uuid": "b75be055-1cf9-44fb-93a8-dc3a0a86edd0"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 208.5975,
+                        "y": 149.0701
+                    },
+                    "uuid": "7bb9c46a-1e68-41ce-bf47-6fca31231795"
+                }
+            ],
+            "pos": {
+                "x": 213.0425,
+                "y": 151.6761
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of JP2",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 158.0261
+                    },
+                    "uuid": "07f0da67-aece-4a79-936f-6dc633e5c297"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.2015,
+                        "y": 156.2481
+                    },
+                    "uuid": "fc529af2-4836-4f25-a99a-2c341da220c8"
+                }
+            ],
+            "pos": {
+                "x": 213.8045,
+                "y": 158.0261
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.9635,
+                        "y": 142.6591
+                    },
+                    "uuid": "0510308b-b5f0-4972-b1f8-84da77b2f7b9"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.2175,
+                        "y": 147.3581
+                    },
+                    "uuid": "4dde9ca4-577e-4ccb-b704-4ded4d260e70"
+                }
+            ],
+            "pos": {
+                "x": 215.9635,
+                "y": 142.6591
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of X2",
+                    "pos": {
+                        "x": 216.0125,
+                        "y": 140.2461
+                    },
+                    "uuid": "51f96439-3386-4bf6-a2c6-4010fd5cca94"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.9635,
+                        "y": 142.6591
+                    },
+                    "uuid": "0510308b-b5f0-4972-b1f8-84da77b2f7b9"
+                }
+            ],
+            "pos": {
+                "x": 216.0125,
+                "y": 140.2461
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.2175,
+                        "y": 147.3581
+                    },
+                    "uuid": "4dde9ca4-577e-4ccb-b704-4ded4d260e70"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 147.2311
+                    },
+                    "uuid": "cecbee30-4c26-4dc6-8486-b8bc9202685c"
+                }
+            ],
+            "pos": {
+                "x": 216.2175,
+                "y": 147.3581
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.7255,
+                        "y": 151.5491
+                    },
+                    "uuid": "c4fc9c00-fb3c-4f88-91ab-d6fa304415c0"
+                },
+                {
+                    "description": "Pad - [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 216.9665,
+                        "y": 149.3901
+                    },
+                    "uuid": "ab93ac15-93f0-4a6d-ba88-64ccc22a72c5"
+                }
+            ],
+            "pos": {
+                "x": 216.7255,
+                "y": 151.5491
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.7255,
+                        "y": 151.5491
+                    },
+                    "uuid": "c4fc9c00-fb3c-4f88-91ab-d6fa304415c0"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.0425,
+                        "y": 151.6761
+                    },
+                    "uuid": "b75be055-1cf9-44fb-93a8-dc3a0a86edd0"
+                }
+            ],
+            "pos": {
+                "x": 216.7255,
+                "y": 151.5491
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad - [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 216.9665,
+                        "y": 149.3901
+                    },
+                    "uuid": "ab93ac15-93f0-4a6d-ba88-64ccc22a72c5"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.2175,
+                        "y": 147.3581
+                    },
+                    "uuid": "4dde9ca4-577e-4ccb-b704-4ded4d260e70"
+                }
+            ],
+            "pos": {
+                "x": 216.9665,
+                "y": 149.3901
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 217.9955,
+                        "y": 154.2161
+                    },
+                    "uuid": "5c5ed523-5446-424b-8c61-e4c0a52c2b0b"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.7255,
+                        "y": 151.5491
+                    },
+                    "uuid": "c4fc9c00-fb3c-4f88-91ab-d6fa304415c0"
+                }
+            ],
+            "pos": {
+                "x": 217.9955,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 217.9955,
+                        "y": 154.2161
+                    },
+                    "uuid": "5c5ed523-5446-424b-8c61-e4c0a52c2b0b"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.2015,
+                        "y": 156.2481
+                    },
+                    "uuid": "fc529af2-4836-4f25-a99a-2c341da220c8"
+                }
+            ],
+            "pos": {
+                "x": 217.9955,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [OUT2] of U1 on F.Cu",
+                    "pos": {
+                        "x": 202.6285,
+                        "y": 146.7691
+                    },
+                    "uuid": "aa4c08e9-5735-452a-9c7e-bf58c36ace6e"
+                },
+                {
+                    "description": "PTH pad 1 [OUT2] of X1",
+                    "pos": {
+                        "x": 203.8765,
+                        "y": 140.2461
+                    },
+                    "uuid": "0bfd4191-e6db-423b-a30b-b5752807f1ff"
+                }
+            ],
+            "pos": {
+                "x": 202.6285,
+                "y": 146.7691
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [OUT1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 205.1685,
+                        "y": 146.7691
+                    },
+                    "uuid": "9a76eecc-66f3-4d29-b20c-d9d7d2aec898"
+                },
+                {
+                    "description": "PTH pad 2 [OUT1] of X1",
+                    "pos": {
+                        "x": 207.3765,
+                        "y": 140.2461
+                    },
+                    "uuid": "94f50fb8-a147-4ca7-aaa1-c15b7224ad6c"
+                }
+            ],
+            "pos": {
+                "x": 205.1685,
+                "y": 146.7691
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$9)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$9",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 158.0261
+                    },
+                    "uuid": "76b3179d-c350-4a52-af0e-08bc74d1f1a9"
+                }
+            ],
+            "pos": {
+                "x": 202.363186,
+                "y": 158.014786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$10)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$10",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 158.0261
+                    },
+                    "uuid": "04f62bba-71f3-4457-bdbc-380fe366ed66"
+                }
+            ],
+            "pos": {
+                "x": 217.603186,
+                "y": 158.014786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items shorting two nets (nets <no net> and N$1)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of R1 on F.Cu",
+                    "pos": {
+                        "x": 211.9155,
+                        "y": 154.2161
+                    },
+                    "uuid": "60a5ba1b-718f-42b6-804d-cde2319ead87"
+                },
+                {
+                    "description": "Track [N$1] on F.Cu, length 1.9757 mm",
+                    "pos": {
+                        "x": 206.4385,
+                        "y": 152.8191
+                    },
+                    "uuid": "d4b4fae6-52be-49cb-9f6d-4b81fd2bfdfb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.8355,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets <no net> and N$1)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of R1 on F.Cu",
+                    "pos": {
+                        "x": 211.9155,
+                        "y": 154.2161
+                    },
+                    "uuid": "60a5ba1b-718f-42b6-804d-cde2319ead87"
+                },
+                {
+                    "description": "PTH pad 2 [N$1] of R1",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 154.2161
+                    },
+                    "uuid": "663b1020-889b-4316-a1a7-7de9f5f0bdc6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 208.6737,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 217.9955,
+                        "y": 154.2161
+                    },
+                    "uuid": "5c5ed523-5446-424b-8c61-e4c0a52c2b0b"
+                },
+                {
+                    "description": "Segment [<no net>] of R1 on F.Cu",
+                    "pos": {
+                        "x": 217.4155,
+                        "y": 154.2161
+                    },
+                    "uuid": "f50a1a4a-45dd-446c-b81d-5f3362019cf8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.4155,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3088 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 158.0261
+                    },
+                    "uuid": "342c7bbe-6ec5-485d-be5c-009fcb139ced"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.5965,
+                        "y": 151.1681
+                    },
+                    "uuid": "2679790e-48b2-416c-b030-a9bf4621328b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.8345,
+                "y": 151.1681
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of R1",
+                    "pos": {
+                        "x": 217.9955,
+                        "y": 154.2161
+                    },
+                    "uuid": "5c5ed523-5446-424b-8c61-e4c0a52c2b0b"
+                },
+                {
+                    "description": "Segment [<no net>] of R1 on F.Cu",
+                    "pos": {
+                        "x": 217.4155,
+                        "y": 154.2161
+                    },
+                    "uuid": "f50a1a4a-45dd-446c-b81d-5f3362019cf8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.1573,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of R1 on F.Cu",
+                    "pos": {
+                        "x": 211.9155,
+                        "y": 154.2161
+                    },
+                    "uuid": "60a5ba1b-718f-42b6-804d-cde2319ead87"
+                },
+                {
+                    "description": "PTH pad 2 [N$1] of R1",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 154.2161
+                    },
+                    "uuid": "663b1020-889b-4316-a1a7-7de9f5f0bdc6"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.6737,
+                "y": 154.2161
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.9635,
+                        "y": 142.6591
+                    },
+                    "uuid": "0510308b-b5f0-4972-b1f8-84da77b2f7b9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.9635,
+                "y": 142.6591
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 150.7871
+                    },
+                    "uuid": "16fbc5a3-f5e8-4e7f-a4a8-4cf95b60dc91"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.1205,
+                "y": 150.7871
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 200.5965,
+                        "y": 151.1681
+                    },
+                    "uuid": "2679790e-48b2-416c-b030-a9bf4621328b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 200.5965,
+                "y": 151.1681
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.7555,
+                        "y": 154.4701
+                    },
+                    "uuid": "4b4c2a46-4281-473a-8c96-6b72607c7831"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.7555,
+                "y": 154.4701
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.2175,
+                        "y": 147.3581
+                    },
+                    "uuid": "4dde9ca4-577e-4ccb-b704-4ded4d260e70"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.2175,
+                "y": 147.3581
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.5015,
+                        "y": 149.6441
+                    },
+                    "uuid": "5c254608-adbc-4b42-abe5-30e15218f0a9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.5015,
+                "y": 149.6441
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.9465,
+                        "y": 150.7871
+                    },
+                    "uuid": "892e9837-437c-4ce7-8823-0e62f749fbb9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.9465,
+                "y": 150.7871
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.2795,
+                        "y": 144.1831
+                    },
+                    "uuid": "94b9ad9a-0fb2-4a61-9003-14c5432c1fc8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.2795,
+                "y": 144.1831
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 206.5655,
+                        "y": 149.7711
+                    },
+                    "uuid": "af489ba6-8f46-467e-b74f-e0b899d13c94"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 206.5655,
+                "y": 149.7711
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.0425,
+                        "y": 151.6761
+                    },
+                    "uuid": "b75be055-1cf9-44fb-93a8-dc3a0a86edd0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 213.0425,
+                "y": 151.6761
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.0735,
+                        "y": 148.6281
+                    },
+                    "uuid": "b9161f3b-16ed-4d4b-98d6-5c2196e38c6d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.0735,
+                "y": 148.6281
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 216.7255,
+                        "y": 151.5491
+                    },
+                    "uuid": "c4fc9c00-fb3c-4f88-91ab-d6fa304415c0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 216.7255,
+                "y": 151.5491
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 148.6281
+                    },
+                    "uuid": "ce687f96-17d2-4d87-b527-74ee9cdf5688"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.1205,
+                "y": 148.6281
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 147.2311
+                    },
+                    "uuid": "cecbee30-4c26-4dc6-8486-b8bc9202685c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 218.7575,
+                "y": 147.2311
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 203.7715,
+                        "y": 155.6131
+                    },
+                    "uuid": "e4ab3b63-8b83-44b0-aedd-159a978d0ff4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 203.7715,
+                "y": 155.6131
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 205.1685,
+                        "y": 143.2941
+                    },
+                    "uuid": "f8ba3cd9-be71-4998-acae-28edab6bcbf2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.1685,
+                "y": 143.2941
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.2015,
+                        "y": 156.2481
+                    },
+                    "uuid": "fc529af2-4836-4f25-a99a-2c341da220c8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.2015,
+                "y": 156.2481
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 160.5661
+                    },
+                    "uuid": "d1e7208e-050b-4ade-b65b-40182fea4e90"
+                },
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 215.1507,
+                        "y": 159.8549
+                    },
+                    "uuid": "34b8a889-9dcd-499a-9dbc-d1bfb6639af7"
+                }
+            ],
+            "pos": {
+                "x": 213.499291,
+                "y": 160.513788
+            },
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of X2",
+                    "pos": {
+                        "x": 209.5665,
+                        "y": 142.3261
+                    },
+                    "uuid": "1e880f1e-d461-4e60-b24c-f1dd0b47e6f7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.5665,
+                "y": 142.3261
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6071 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.2805,
+                        "y": 153.3271
+                    },
+                    "uuid": "52b4bbce-b698-4114-b956-8c30af9842e7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.2805,
+                "y": 153.3271
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 218.6465,
+                        "y": 152.7911
+                    },
+                    "uuid": "f2766ea1-7250-4e60-82a8-94879aff1f26"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 218.6465,
+                "y": 152.7911
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of X1",
+                    "pos": {
+                        "x": 210.1685,
+                        "y": 143.6271
+                    },
+                    "uuid": "a735eb0d-071c-482a-b9fc-3cb9357a2494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 210.1685,
+                "y": 143.6271
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 207.7085,
+                        "y": 148.7551
+                    },
+                    "uuid": "d89bad9b-c77f-4235-a2cb-98f3de55c9e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.7085,
+                "y": 148.7551
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 201.6065,
+                        "y": 149.5471
+                    },
+                    "uuid": "4462663b-e666-4108-828d-d91f483414b7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.6065,
+                "y": 149.5471
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 215.1507,
+                        "y": 159.8549
+                    },
+                    "uuid": "34b8a889-9dcd-499a-9dbc-d1bfb6639af7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 215.1507,
+                "y": 159.8549
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of X2",
+                    "pos": {
+                        "x": 209.5665,
+                        "y": 142.3261
+                    },
+                    "uuid": "1e880f1e-d461-4e60-b24c-f1dd0b47e6f7"
+                },
+                {
+                    "description": "Reference field of X1",
+                    "pos": {
+                        "x": 210.1685,
+                        "y": 143.6271
+                    },
+                    "uuid": "a735eb0d-071c-482a-b9fc-3cb9357a2494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.85547,
+                "y": 142.558415
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.1335,
+                        "y": 147.5441
+                    },
+                    "uuid": "7a73e33a-43e9-48a4-bc41-3b297dd1da92"
+                },
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 207.7085,
+                        "y": 148.7551
+                    },
+                    "uuid": "d89bad9b-c77f-4235-a2cb-98f3de55c9e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.1335,
+                "y": 148.544206
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of U1 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.8335,
+                        "y": 147.5441
+                    },
+                    "uuid": "276e18b0-b5a4-4169-ac6b-ee47c6e9a756"
+                },
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 207.7085,
+                        "y": 148.7551
+                    },
+                    "uuid": "d89bad9b-c77f-4235-a2cb-98f3de55c9e3"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.92464,
+                "y": 147.5441
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 201.6065,
+                        "y": 149.5471
+                    },
+                    "uuid": "4462663b-e666-4108-828d-d91f483414b7"
+                },
+                {
+                    "description": "PCB text 'DRV8871' on F.Silkscreen",
+                    "pos": {
+                        "x": 200.9775,
+                        "y": 146.8501
+                    },
+                    "uuid": "fdc2d06d-291f-4eac-b4eb-b50821cac12f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.515471,
+                "y": 148.382808
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 210.5025,
+                        "y": 153.2001
+                    },
+                    "uuid": "43ff0fdd-b5fe-4b11-98e1-356dd40c2d48"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.2805,
+                        "y": 153.3271
+                    },
+                    "uuid": "52b4bbce-b698-4114-b956-8c30af9842e7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.560393,
+                "y": 153.2001
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.2805,
+                        "y": 153.3271
+                    },
+                    "uuid": "52b4bbce-b698-4114-b956-8c30af9842e7"
+                },
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.7625,
+                        "y": 152.6401
+                    },
+                    "uuid": "9c33688a-f1be-45fd-9013-4efacd56edfc"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.560393,
+                "y": 152.635048
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C2 on F.Silkscreen",
+                    "pos": {
+                        "x": 217.5625,
+                        "y": 152.6401
+                    },
+                    "uuid": "02b21ded-2bf3-4c8a-ae19-b6d1fa9a3165"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.2805,
+                        "y": 153.3271
+                    },
+                    "uuid": "52b4bbce-b698-4114-b956-8c30af9842e7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.849469,
+                "y": 152.6401
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 215.1507,
+                        "y": 159.8549
+                    },
+                    "uuid": "34b8a889-9dcd-499a-9dbc-d1bfb6639af7"
+                },
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.1851
+                    },
+                    "uuid": "f8b5d0b7-2427-4bda-9a1d-55d3d1e384ec"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.123819,
+                "y": 159.879029
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'Rlim' on F.Silkscreen",
+                    "pos": {
+                        "x": 218.5035,
+                        "y": 150.1521
+                    },
+                    "uuid": "6aaf5215-0398-4321-b03c-dee3050d0201"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 218.6465,
+                        "y": 152.7911
+                    },
+                    "uuid": "f2766ea1-7250-4e60-82a8-94879aff1f26"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 218.539735,
+                "y": 152.10562
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '3.6A peak w/adj. limit\nSet Rlim=64K/Ilim (A)' on B.Silkscreen",
+                    "pos": {
+                        "x": 210.1215,
+                        "y": 151.9301
+                    },
+                    "uuid": "fd2612bf-48e1-4019-886b-95ab83515e87"
+                },
+                {
+                    "description": "PTH pad P$2 [GND] of U1",
+                    "pos": {
+                        "x": 203.5335,
+                        "y": 150.3941
+                    },
+                    "uuid": "5ffbe977-5c3c-451a-8d2d-7c1f5a69a405"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 203.336071,
+                "y": 150.804043
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '3.6A peak w/adj. limit\nSet Rlim=64K/Ilim (A)' on B.Silkscreen",
+                    "pos": {
+                        "x": 210.1215,
+                        "y": 151.9301
+                    },
+                    "uuid": "fd2612bf-48e1-4019-886b-95ab83515e87"
+                },
+                {
+                    "description": "PTH pad P$3 [GND] of U1",
+                    "pos": {
+                        "x": 205.5335,
+                        "y": 150.3941
+                    },
+                    "uuid": "a3d771ee-a8e0-4864-a257-a8d6d7dbf187"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 205.392261,
+                "y": 150.878863
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

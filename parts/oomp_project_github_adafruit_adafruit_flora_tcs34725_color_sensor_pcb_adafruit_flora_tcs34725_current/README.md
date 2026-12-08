@@ -1,0 +1,40 @@
+# Adafruit Flora TCS34725
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 16 footprints. The last render placed 5 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0805_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q3 | 1 | `electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R6 | 3 | `electronic_resistor_0805_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| LED1 | 45-21/LK2C-B38452C4CB2/2T | EVERLIGHT_45-21 | Component family was inferred, but package size was not. |
+| TP1 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| TP2 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| TP3 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| TP4 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| TP5 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| TP6 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
+| U1 | TCS34725 | TCS3472_FN6 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **103 DRC violations** (74 errors and 29 warnings) and **3 unconnected items**. 8 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Flora-TCS34725-Color-Sensor-PCB)

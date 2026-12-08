@@ -1,0 +1,1694 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T22:52:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 135.8011
+                    },
+                    "uuid": "8280d2fc-8e64-4deb-890d-d3d5083e362d"
+                },
+                {
+                    "description": "PTH pad 2 [N$2] of CONN1",
+                    "pos": {
+                        "x": 179.5145,
+                        "y": 157.3911
+                    },
+                    "uuid": "d710624b-0f7e-4bf0-8810-9c1e4334c370"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 178.2445,
+                "y": 157.3911
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 135.8011
+                    },
+                    "uuid": "8280d2fc-8e64-4deb-890d-d3d5083e362d"
+                },
+                {
+                    "description": "PTH pad 1 [N$1] of CONN1",
+                    "pos": {
+                        "x": 179.5145,
+                        "y": 159.9311
+                    },
+                    "uuid": "e01bf38f-e665-476a-a0dd-3e506022c868"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 178.6255,
+                "y": 159.0421
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 1 [N$2] of CONN3",
+                    "pos": {
+                        "x": 179.5145,
+                        "y": 137.0711
+                    },
+                    "uuid": "6b1c4c28-13f1-4ce7-ba3e-3aa847098e01"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 179.5145,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 2 [N$4] of CONN3",
+                    "pos": {
+                        "x": 182.0545,
+                        "y": 137.0711
+                    },
+                    "uuid": "f1bf44dc-100f-42d9-9bd7-06987d183855"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 182.0545,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 3 [N$3] of CONN1",
+                    "pos": {
+                        "x": 182.0545,
+                        "y": 159.9311
+                    },
+                    "uuid": "2f7224ae-3b25-4caa-b278-effbf97fd38b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 182.0545,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 3 [N$6] of CONN3",
+                    "pos": {
+                        "x": 184.5945,
+                        "y": 137.0711
+                    },
+                    "uuid": "1284f332-7442-4970-bdf4-90d62b24c886"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.5945,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 5 [N$5] of CONN1",
+                    "pos": {
+                        "x": 184.5945,
+                        "y": 159.9311
+                    },
+                    "uuid": "19d2f036-f9f9-4407-bb8d-4b26a0e84554"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 184.5945,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 4 [N$8] of CONN3",
+                    "pos": {
+                        "x": 187.1345,
+                        "y": 137.0711
+                    },
+                    "uuid": "8878d393-4d34-4f0e-997d-258434de59f3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 187.1345,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 7 [N$7] of CONN1",
+                    "pos": {
+                        "x": 187.1345,
+                        "y": 159.9311
+                    },
+                    "uuid": "9d1efd93-2a40-422f-9dc2-915ff126755a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 187.1345,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 5 [N$10] of CONN3",
+                    "pos": {
+                        "x": 189.6745,
+                        "y": 137.0711
+                    },
+                    "uuid": "ede5d73f-1d7b-4f20-92e6-63533e859eac"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.6745,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 9 [N$9] of CONN1",
+                    "pos": {
+                        "x": 189.6745,
+                        "y": 159.9311
+                    },
+                    "uuid": "325ce79c-bf16-4625-ba2e-d6261884b2f6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.6745,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 6 [N$12] of CONN3",
+                    "pos": {
+                        "x": 192.2145,
+                        "y": 137.0711
+                    },
+                    "uuid": "2f2faf28-9436-475e-9047-bc8390a7f2c9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 192.2145,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 11 [N$11] of CONN1",
+                    "pos": {
+                        "x": 192.2145,
+                        "y": 159.9311
+                    },
+                    "uuid": "3cdbaf81-b9b0-471a-a619-b4136860cd75"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 192.2145,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 7 [N$14] of CONN3",
+                    "pos": {
+                        "x": 194.7545,
+                        "y": 137.0711
+                    },
+                    "uuid": "e75db4dc-228f-467c-9b72-8794c78848ad"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.7545,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 13 [N$13] of CONN1",
+                    "pos": {
+                        "x": 194.7545,
+                        "y": 159.9311
+                    },
+                    "uuid": "d227f899-bdd2-40ed-913e-78968edfdf2e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.7545,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 8 [N$16] of CONN3",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 137.0711
+                    },
+                    "uuid": "90b31aa3-7e9c-43c7-a845-0e56118b8e0f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 197.2945,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 15 [N$15] of CONN1",
+                    "pos": {
+                        "x": 197.2945,
+                        "y": 159.9311
+                    },
+                    "uuid": "019a260b-7a15-4d7b-8a31-57a09983bead"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 197.2945,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 9 [N$18] of CONN3",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 137.0711
+                    },
+                    "uuid": "fb79e25f-ce66-4c1b-924e-033bd1a466b5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.8345,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 17 [N$17] of CONN1",
+                    "pos": {
+                        "x": 199.8345,
+                        "y": 159.9311
+                    },
+                    "uuid": "ffc539f5-caee-4482-aa84-59b0b3840f17"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.8345,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 10 [N$20] of CONN3",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 137.0711
+                    },
+                    "uuid": "f8459e96-b1e8-4ccb-9003-f572092bce61"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.3745,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 19 [N$19] of CONN1",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 159.9311
+                    },
+                    "uuid": "264cf8d6-b443-4eca-98e7-55dc73270c0e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.3745,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 11 [N$22] of CONN3",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 137.0711
+                    },
+                    "uuid": "ce27e76b-1626-4343-89e3-d187877fd438"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.9145,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 21 [N$21] of CONN1",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 159.9311
+                    },
+                    "uuid": "8b73b0b5-e6b2-4e1c-acb5-e340f9d710ec"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.9145,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 12 [N$24] of CONN3",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 137.0711
+                    },
+                    "uuid": "3cc676f8-08c2-4b52-bbdf-5c68772d3313"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.4545,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 23 [N$23] of CONN1",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 159.9311
+                    },
+                    "uuid": "b3adb7de-f02c-4c9b-a82d-78c2d1df5921"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.4545,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 13 [N$26] of CONN3",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 137.0711
+                    },
+                    "uuid": "25c8d291-7469-4452-b8bb-3e0fedbeda0c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.9945,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 25 [N$25] of CONN1",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 159.9311
+                    },
+                    "uuid": "126319d3-398f-4d99-9406-7bdfbe32e82b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.9945,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 14 [N$28] of CONN3",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 137.0711
+                    },
+                    "uuid": "26f21eae-5fac-4564-8ee9-f89387bc5c33"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.5345,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 27 [N$27] of CONN1",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 159.9311
+                    },
+                    "uuid": "78ddef51-3a35-41ee-bd5e-5a490d4999ae"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.5345,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 15 [N$30] of CONN3",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 137.0711
+                    },
+                    "uuid": "afd88d4f-020f-4e0c-b7d4-3f4328b01036"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.0745,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 29 [N$29] of CONN1",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 159.9311
+                    },
+                    "uuid": "05647338-84fb-4bfe-9e7c-049a839336d6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.0745,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 16 [N$32] of CONN3",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 137.0711
+                    },
+                    "uuid": "f1067b04-6a95-44bf-81cc-afd2ff038bec"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.6145,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 31 [N$31] of CONN1",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 159.9311
+                    },
+                    "uuid": "29d15e77-c435-4e71-8992-7a656549da47"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.6145,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 17 [N$34] of CONN3",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 137.0711
+                    },
+                    "uuid": "e581dfa6-00f6-40e9-afad-6cd6a832a252"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 220.1545,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 33 [N$33] of CONN1",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 159.9311
+                    },
+                    "uuid": "0b756c94-c6b7-4410-ab78-7c127754a5fc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 220.1545,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 18 [N$36] of CONN3",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 137.0711
+                    },
+                    "uuid": "88d62bcc-94ef-49c9-987c-544f4f82838a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.6945,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 35 [N$35] of CONN1",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 159.9311
+                    },
+                    "uuid": "97893d96-713a-4d8c-8ce0-7b835ef79350"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.6945,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 19 [N$38] of CONN3",
+                    "pos": {
+                        "x": 225.2345,
+                        "y": 137.0711
+                    },
+                    "uuid": "c1399aa4-f4bb-4224-b118-27485ff48b54"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 225.2345,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 37 [N$37] of CONN1",
+                    "pos": {
+                        "x": 225.2345,
+                        "y": 159.9311
+                    },
+                    "uuid": "24ab39c7-78d9-46d8-bbec-f3636a82d503"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 225.2345,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 20 [N$40] of CONN3",
+                    "pos": {
+                        "x": 227.7745,
+                        "y": 137.0711
+                    },
+                    "uuid": "f28090ba-cd94-4b32-8310-7fa1f63276dc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.7745,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 39 [N$39] of CONN1",
+                    "pos": {
+                        "x": 227.7745,
+                        "y": 159.9311
+                    },
+                    "uuid": "340f34d6-9d4a-4ef2-a4e9-86284658e04f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 227.7745,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 21 [N$42] of CONN3",
+                    "pos": {
+                        "x": 230.3145,
+                        "y": 137.0711
+                    },
+                    "uuid": "27997786-9cc6-4b44-b4af-9ecd6f36e94b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 230.3145,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 41 [N$41] of CONN1",
+                    "pos": {
+                        "x": 230.3145,
+                        "y": 159.9311
+                    },
+                    "uuid": "3f5d5611-9735-4523-bd72-fdb1c6321037"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 230.3145,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 22 [N$44] of CONN3",
+                    "pos": {
+                        "x": 232.8545,
+                        "y": 137.0711
+                    },
+                    "uuid": "7e71443c-92db-47b6-bb4c-bda380195933"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.8545,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 43 [N$43] of CONN1",
+                    "pos": {
+                        "x": 232.8545,
+                        "y": 159.9311
+                    },
+                    "uuid": "bc8a467f-1fe9-4e30-abff-2666259fa900"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 232.8545,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 23 [N$46] of CONN3",
+                    "pos": {
+                        "x": 235.3945,
+                        "y": 137.0711
+                    },
+                    "uuid": "6d0055ea-1458-476d-82e4-461834342a9f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.3945,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 45 [N$45] of CONN1",
+                    "pos": {
+                        "x": 235.3945,
+                        "y": 159.9311
+                    },
+                    "uuid": "fc1ba775-00c8-4745-b94a-77a5d4fa26ad"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 235.3945,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 24 [N$48] of CONN3",
+                    "pos": {
+                        "x": 237.9345,
+                        "y": 137.0711
+                    },
+                    "uuid": "b8213d9a-37b6-46b9-937f-7323e8721da6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.9345,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 47 [N$47] of CONN1",
+                    "pos": {
+                        "x": 237.9345,
+                        "y": 159.9311
+                    },
+                    "uuid": "994e7126-2461-49c3-9c9f-c2296cce7445"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 237.9345,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4318 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 135.8011
+                    },
+                    "uuid": "9b8abcd2-f750-44d8-a0f8-194e1845c245"
+                },
+                {
+                    "description": "PTH pad 25 [N$50] of CONN3",
+                    "pos": {
+                        "x": 240.4745,
+                        "y": 137.0711
+                    },
+                    "uuid": "f87e5efb-1276-4032-a29e-c604c9eb9c6d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.4745,
+                "y": 135.8011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 161.2011
+                    },
+                    "uuid": "08c11d92-2843-4150-9d19-c835fec82f01"
+                },
+                {
+                    "description": "PTH pad 49 [N$49] of CONN1",
+                    "pos": {
+                        "x": 240.4745,
+                        "y": 159.9311
+                    },
+                    "uuid": "78138597-b53d-40d3-bfd1-66cdf9cee6f3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 240.4745,
+                "y": 161.2011
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 161.2011
+                    },
+                    "uuid": "e332553c-c11c-4289-bebb-0e5e516452f8"
+                },
+                {
+                    "description": "PTH pad 50 [N$50] of CONN1",
+                    "pos": {
+                        "x": 240.4745,
+                        "y": 157.3911
+                    },
+                    "uuid": "bdbdd891-b21c-4952-a2c7-68765f6e68c0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 241.7445,
+                "y": 157.3911
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN3",
+                    "pos": {
+                        "x": 178.1683,
+                        "y": 135.2423
+                    },
+                    "uuid": "cf04102f-f8a2-4871-8ee8-9c0268edad31"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 178.1683,
+                "y": 135.2423
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN1",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 155.4861
+                    },
+                    "uuid": "9c078b67-1bfb-4c95-bd4b-64440ec3a33f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 178.2445,
+                "y": 155.4861
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of CONN2",
+                    "pos": {
+                        "x": 213.5405,
+                        "y": 139.7621
+                    },
+                    "uuid": "e2896294-21c1-450c-96bf-3c83b4d589b9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.5405,
+                "y": 139.7621
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of CONN1",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 155.4861
+                    },
+                    "uuid": "9c078b67-1bfb-4c95-bd4b-64440ec3a33f"
+                },
+                {
+                    "description": "PCB text '2' on F.Silkscreen",
+                    "pos": {
+                        "x": 179.9717,
+                        "y": 156.0449
+                    },
+                    "uuid": "c085da96-54f3-44ef-a534-851b38b2cd0d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 179.864171,
+                "y": 155.396925
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '4' on F.Silkscreen",
+                    "pos": {
+                        "x": 182.5117,
+                        "y": 156.0449
+                    },
+                    "uuid": "51ee27a7-8cc1-442c-af83-c85fa9711c7c"
+                },
+                {
+                    "description": "Reference field of CONN1",
+                    "pos": {
+                        "x": 178.2445,
+                        "y": 155.4861
+                    },
+                    "uuid": "9c078b67-1bfb-4c95-bd4b-64440ec3a33f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 181.195833,
+                "y": 155.49613
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '26' on F.Silkscreen",
+                    "pos": {
+                        "x": 210.7057,
+                        "y": 140.2969
+                    },
+                    "uuid": "84d78d35-44e2-4e90-8160-c49bdd3a9eac"
+                },
+                {
+                    "description": "Reference field of CONN2",
+                    "pos": {
+                        "x": 213.5405,
+                        "y": 139.7621
+                    },
+                    "uuid": "e2896294-21c1-450c-96bf-3c83b4d589b9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 210.307222,
+                "y": 139.81294
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '28' on F.Silkscreen",
+                    "pos": {
+                        "x": 213.2457,
+                        "y": 140.2969
+                    },
+                    "uuid": "471288cb-0fce-4e3a-9be0-38ea931fd3ce"
+                },
+                {
+                    "description": "Reference field of CONN2",
+                    "pos": {
+                        "x": 213.5405,
+                        "y": 139.7621
+                    },
+                    "uuid": "e2896294-21c1-450c-96bf-3c83b4d589b9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.952566,
+                "y": 139.887671
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '1' on F.Silkscreen",
+                    "pos": {
+                        "x": 196.0245,
+                        "y": 145.9611
+                    },
+                    "uuid": "f7c2b165-5a8e-4cdf-8f4f-59fcccd7f671"
+                },
+                {
+                    "description": "Pad P$1 [N$1] of CONN2 on F.Cu",
+                    "pos": {
+                        "x": 196.4745,
+                        "y": 145.9551
+                    },
+                    "uuid": "d6ed543b-f0a8-402c-976c-48e9a9ff0c20"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 196.285757,
+                "y": 146.378834
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

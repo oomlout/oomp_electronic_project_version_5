@@ -2,7 +2,7 @@
 	(version 20261130)
 	(generator "eeschema")
 	(generator_version "10.99")
-	(uuid "409af445-7c7b-4b79-821f-5d0b1bdc903f")
+	(uuid "b9313988-9d29-4c5e-b530-6780876006d5")
 	(paper "A4")
 	(lib_symbols
 		(symbol "working-eagle-import:FIDUCIAL"
@@ -275,23 +275,13 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 104.14) (xy 157.48 104.14)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4b038caa-79d7-40ed-8d79-45fee86047e1")
-	)
-	(wire
-		(pts
 			(xy 157.48 109.22) (xy 142.24 109.22)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "9f1e5638-4979-435d-aa45-e60866702c0a")
+		(uuid "25e2c451-a737-4b14-afa2-810c88be6e44")
 	)
 	(wire
 		(pts
@@ -301,7 +291,41 @@
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "bc1f1c7a-ff20-49a4-af9b-994bbacd7354")
+		(uuid "30ae68ec-6360-4423-886a-2215b8bb862c")
+	)
+	(wire
+		(pts
+			(xy 142.24 104.14) (xy 157.48 104.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8df536fa-d415-475e-890b-7809bc5be9c1")
+	)
+	(global_label "L"
+		(shape bidirectional)
+		(at 149.86 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left)
+		)
+		(uuid "364ffeed-2f09-497d-8e2b-4fb9cbc738d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.8817 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "R"
 		(shape bidirectional)
@@ -313,7 +337,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3fa80424-c902-459c-a9c0-345173db48e7")
+		(uuid "66451bf7-40cb-43b7-9bc2-93d0a4853136")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.1188 104.14 0)
 			(hide yes)
@@ -337,7 +361,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5caff09f-8fb6-485f-a86a-62403014b3f3")
+		(uuid "74b98e17-da7d-4a2e-83b5-a3a5aeccbf0c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 155.2966 106.68 0)
 			(hide yes)
@@ -351,114 +375,6 @@
 			)
 		)
 	)
-	(global_label "L"
-		(shape bidirectional)
-		(at 149.86 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "a628b060-065e-483e-8e0a-c6908084ee8f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.8817 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:JST_3PIN")
-		(at 139.7 106.68 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b0baa7e-976a-42c5-85d1-8a8c20c4b686")
-		(property "Reference" "CN2"
-			(at 146.05 112.395 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "JST_3PIN"
-			(at 146.05 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "working:JSTPH3"
-			(at 139.7 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "68d27efa-7ee6-4e8c-9533-df1e2d370c54")
-		)
-		(pin "2"
-			(uuid "e85cd57b-ed26-445f-bc4e-47c4dbaa6f69")
-		)
-		(pin "3"
-			(uuid "eb171051-b1a0-4589-8dee-584f4dc4abca")
-		)
-		(instances
-			(project "working"
-				(path "/52edd630-5bce-4012-8612-7f63d5021dbe"
-					(reference "CN2")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "working-eagle-import:FIDUCIAL")
 		(at 149.86 96.52 0)
@@ -469,7 +385,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d5d3a672-36f8-477d-b205-7075c199105b")
+		(uuid "8c71b0f0-f5fa-4269-921e-1f17fa1c9393")
 		(property "Reference" "U$2"
 			(at 149.86 96.52 0)
 			(hide yes)
@@ -527,8 +443,92 @@
 		)
 		(instances
 			(project "working"
-				(path "/52edd630-5bce-4012-8612-7f63d5021dbe"
+				(path "/08df5678-883a-4396-a69a-b017765a1c86"
 					(reference "U$2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:JST_3PIN")
+		(at 139.7 106.68 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de0b8a26-0f0a-407a-94e6-78c12d8ece1c")
+		(property "Reference" "CN2"
+			(at 146.05 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "JST_3PIN"
+			(at 146.05 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "working:JSTPH3"
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3dd046e-1cd9-45ad-a3df-4960c3c2ba45")
+		)
+		(pin "2"
+			(uuid "30a18b9b-551b-4bff-a417-2349afb0c5a1")
+		)
+		(pin "3"
+			(uuid "5c6477e3-4a04-4551-ad1e-4ee0c1f68be4")
+		)
+		(instances
+			(project "working"
+				(path "/08df5678-883a-4396-a69a-b017765a1c86"
+					(reference "CN2")
 					(unit 1)
 				)
 			)
