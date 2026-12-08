@@ -1,0 +1,91 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "MICROMELF-R"
+		(layer "F.Cu")
+		(descr "Micro Melf Diode Reflow soldering VISHAY mcl4148.pdf")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "1585573a-2b54-445f-bb8f-e60e76a427c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "08e23316-f9e9-40c8-9e35-debd9590db8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4e075b6-1168-421d-ae8d-357e4cbdb029")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce6124fe-c65b-4b98-8b25-1a58fdd5df49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.65 -0.55)
+			(end 0.65 -0.55)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f7ada2e4-1709-4da4-9d20-defd266823a7")
+		)
+		(fp_line
+			(start -0.65 0.55)
+			(end 0.65 0.55)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f2a8333a-787d-49b0-abd0-4d54a45f21c4")
+		)
+		(pad "A" smd rect
+			(at 0.8 0)
+			(size 0.8 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "f33c109b-2b9b-4baf-a617-2c138044544a")
+		)
+		(pad "C" smd rect
+			(at -0.8 0)
+			(size 0.8 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b1ee4bc0-4857-4747-9c88-1dbdb76061a1")
+		)
+		(embedded_fonts no)
+	)
+)

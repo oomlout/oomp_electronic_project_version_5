@@ -1,0 +1,44 @@
+# Adafruit Si471x PCB
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **21 of 26 eligible references (80.8%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 16 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| ANT0 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_1_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| C1 | 1 | `electronic_capacitor_0805_22_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C3 | 2 | `electronic_capacitor_0805_470_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4, C5 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C6, C7 | 2 | `electronic_capacitor_0805_20_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D2 | 2 | `electronic_diode_switching_sod_323_onsemi_1n4148ws` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_11_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1, Q2 | 2 | `electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R3, R4, R5, R6 | 6 | `electronic_resistor_0805_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$15, U$17 | 2 | `mechanical_mounting_hole_2_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| L1 | 120nH | _0805 | The exact normalized component is not present in the OOMP parts directory. |
+| U1 | Si471x | SI471X | No supported OOMP component family could be inferred. |
+| U2 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
+| X3 | 3.5mm stereo | 4UCONN_19269 | No supported OOMP component family could be inferred. |
+| Y2 | 32.768 | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **62 DRC violations** (3 errors and 59 warnings) and **11 unconnected items**. 5 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Si4713-PCB)

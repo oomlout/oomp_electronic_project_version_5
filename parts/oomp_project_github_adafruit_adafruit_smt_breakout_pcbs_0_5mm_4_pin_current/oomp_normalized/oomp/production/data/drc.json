@@ -1,0 +1,638 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T20:19:52",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$2)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$2 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 144.6911
+                    },
+                    "uuid": "508808fb-d424-43fc-8371-1be1b9b71206"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.012045,
+                "y": 145.181493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$3)",
+            "items": [
+                {
+                    "description": "Pad 1 [<no net>] of U$3 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 144.6911
+                    },
+                    "uuid": "ffc9a463-a372-4826-869e-318ec39e4899"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.172045,
+                "y": 145.181493
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 4 [N$1] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "4aaa0ada-4edf-4343-b9e5-d864613778da"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.3945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 210.0945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                },
+                {
+                    "description": "Pad 1 [N$4] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "b3f7756c-452d-414f-96f5-4c6a8cf9a172"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 210.3945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 4 [N$1] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "4aaa0ada-4edf-4343-b9e5-d864613778da"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.4945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                },
+                {
+                    "description": "Pad 1 [N$4] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "b3f7756c-452d-414f-96f5-4c6a8cf9a172"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.4945,
+                "y": 146.9181
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.7445,
+                        "y": 146.3431
+                    },
+                    "uuid": "9c45ba0a-892c-4fc4-a100-3f890ee96f13"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 207.2945,
+                        "y": 145.8931
+                    },
+                    "uuid": "17818b82-f7b5-493d-a4b4-66c9a2d82028"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.7445,
+                "y": 146.3431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 207.2945,
+                        "y": 145.8931
+                    },
+                    "uuid": "17818b82-f7b5-493d-a4b4-66c9a2d82028"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.3211,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.965129,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad 4 [N$1] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "4aaa0ada-4edf-4343-b9e5-d864613778da"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.465129,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad 1 [N$4] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "b3f7756c-452d-414f-96f5-4c6a8cf9a172"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.965129,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.465129,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.4445,
+                        "y": 146.8431
+                    },
+                    "uuid": "1c3a99c1-c12c-419e-bfae-119568cb5f0a"
+                },
+                {
+                    "description": "Pad MT [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 212.6945,
+                        "y": 145.8931
+                    },
+                    "uuid": "9aac0ad5-4521-41da-ae77-dfc104960091"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.4445,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.2445,
+                        "y": 146.8431
+                    },
+                    "uuid": "c5351565-f235-498d-b14e-16ad31bed392"
+                },
+                {
+                    "description": "Pad MT2 [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 207.2945,
+                        "y": 145.8931
+                    },
+                    "uuid": "17818b82-f7b5-493d-a4b4-66c9a2d82028"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.2445,
+                "y": 146.8431
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'touch' on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9625,
+                        "y": 149.0091
+                    },
+                    "uuid": "2acdf3a8-eab1-422b-927d-d77dba5825be"
+                },
+                {
+                    "description": "Pad 2 [N$3] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "702bcce6-6271-4104-867c-6c0e83db919c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.03166,
+                "y": 148.248304
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'touch' on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9625,
+                        "y": 149.0091
+                    },
+                    "uuid": "2acdf3a8-eab1-422b-927d-d77dba5825be"
+                },
+                {
+                    "description": "Pad 3 [N$2] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "a8cc09ba-2275-4c7c-8c94-b6f17e54625d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.61835,
+                "y": 148.267334
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'touch' on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9625,
+                        "y": 149.0091
+                    },
+                    "uuid": "2acdf3a8-eab1-422b-927d-d77dba5825be"
+                },
+                {
+                    "description": "Pad 4 [N$1] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 209.2445,
+                        "y": 147.5431
+                    },
+                    "uuid": "4aaa0ada-4edf-4343-b9e5-d864613778da"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.054858,
+                "y": 148.263805
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'touch' on F.Silkscreen",
+                    "pos": {
+                        "x": 207.9625,
+                        "y": 149.0091
+                    },
+                    "uuid": "2acdf3a8-eab1-422b-927d-d77dba5825be"
+                },
+                {
+                    "description": "Pad 1 [N$4] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 210.7445,
+                        "y": 147.5431
+                    },
+                    "uuid": "b3f7756c-452d-414f-96f5-4c6a8cf9a172"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.775622,
+                "y": 148.267334
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.9945,
+                        "y": 143.4931
+                    },
+                    "uuid": "6d6b9b63-faa0-4220-9ed5-a109d47543d0"
+                },
+                {
+                    "description": "Pad MT [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 212.6945,
+                        "y": 145.8931
+                    },
+                    "uuid": "9aac0ad5-4521-41da-ae77-dfc104960091"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.9945,
+                "y": 144.4915
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of CN1 on F.Silkscreen",
+                    "pos": {
+                        "x": 212.9945,
+                        "y": 146.2931
+                    },
+                    "uuid": "2885e589-335a-4bef-9efb-0d4ac9921e9d"
+                },
+                {
+                    "description": "Pad MT [<no net>] of CN1 on F.Cu",
+                    "pos": {
+                        "x": 212.6945,
+                        "y": 145.8931
+                    },
+                    "uuid": "9aac0ad5-4521-41da-ae77-dfc104960091"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.9945,
+                "y": 146.2931
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

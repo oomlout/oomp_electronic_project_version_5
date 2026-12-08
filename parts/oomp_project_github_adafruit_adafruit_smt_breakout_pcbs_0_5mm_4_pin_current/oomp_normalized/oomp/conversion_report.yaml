@@ -1,0 +1,97 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 52363f1e1ac519632652d77628b433a38ec7593a2439f5c0327e9d217d9b5f7d
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6411717c11fc6e65afbb64436c20ca52bb5582b3cac5f427f34a476cea609318
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: de743651d266d7cecea5fa3d726c7eb0c415828d9943a5e93f7eb9d963bb9c78
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: f150685b264e8c629c8bdf081e949a0ce01248f98c396609093c7d1d7f0cd200
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 8123d64d0ff29d09d03e8111e04e7af7656a7b68d9ba3be2c6b3f5ce42c4c810
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current\data_not_in_git\run-jn5tav1b\workbook\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 9f605a2b38012972f356beacfcc3205aa3199e6e37ae6b725b2c094b2ad41ccb
+  working.kicad_sch: 159863151877acacbcab23c7148e15f13647bc48a9d6fe0802787f98f29ee5ce
+  working.kicad_pro: de743651d266d7cecea5fa3d726c7eb0c415828d9943a5e93f7eb9d963bb9c78
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: UNK_HOLE_1
+  source: working-import-fps:dummyfp1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: CN1
+  source: working-import-fps:FPC_0.5MM-4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_0
+  source: working-import-fps:dummyfp0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: working-import-fps:1X04-CLEANBIG
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not an available official master for this OOMP part.
+- reference: U$2
+  source: working-import-fps:FIDUCIAL_1MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$3
+  source: working-import-fps:FIDUCIAL_1MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$1
+  source: working-import-fps:ADAFRUIT200MIL
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - CN1
+  source: working-eagle-import:1X4FPC0.5
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$2
+  source: working-eagle-import:FIDUCIAL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$3
+  source: working-eagle-import:FIDUCIAL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: working-eagle-import:1X4-CLEANBIG
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

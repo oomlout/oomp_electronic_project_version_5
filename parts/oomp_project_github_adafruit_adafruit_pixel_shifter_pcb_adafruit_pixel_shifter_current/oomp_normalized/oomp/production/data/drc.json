@@ -1,0 +1,4067 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T14:30:27",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of JP4",
+                    "pos": {
+                        "x": 202.3745,
+                        "y": 144.6911
+                    },
+                    "uuid": "829f9f17-e11e-4cd7-b800-3a911ad7530a"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.0255,
+                        "y": 148.53235
+                    },
+                    "uuid": "9d51a433-fa03-4873-a1d3-827cf60f9203"
+                }
+            ],
+            "pos": {
+                "x": 202.3745,
+                "y": 144.6911
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.0255,
+                        "y": 148.53235
+                    },
+                    "uuid": "9d51a433-fa03-4873-a1d3-827cf60f9203"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 206.3505,
+                        "y": 150.5331
+                    },
+                    "uuid": "9dd9c436-0ca6-4e70-9f90-9e9cbe6a0ed0"
+                }
+            ],
+            "pos": {
+                "x": 204.0255,
+                "y": 148.53235
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 206.6925,
+                        "y": 142.9791
+                    },
+                    "uuid": "19bfe6cf-b29e-4e16-a794-b39e0a2391bb"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.1639 mm",
+                    "pos": {
+                        "x": 207.706,
+                        "y": 147.2946
+                    },
+                    "uuid": "3970b6d4-90bc-43a7-b8ca-621bf11e9392"
+                }
+            ],
+            "pos": {
+                "x": 206.6925,
+                "y": 142.9791
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3498 mm",
+                    "pos": {
+                        "x": 208.31225,
+                        "y": 151.96135
+                    },
+                    "uuid": "aef775d5-855c-40dc-aab7-40b1e25c706c"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 206.3505,
+                        "y": 150.5331
+                    },
+                    "uuid": "9dd9c436-0ca6-4e70-9f90-9e9cbe6a0ed0"
+                }
+            ],
+            "pos": {
+                "x": 207.9625,
+                "y": 151.96135
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.2425 mm",
+                    "pos": {
+                        "x": 208.9485,
+                        "y": 147.2946
+                    },
+                    "uuid": "bdad17db-4eae-46b9-b8ab-6458203c7682"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 146.37335
+                    },
+                    "uuid": "3c075b7f-84d4-4839-9483-1688d9d2cd78"
+                }
+            ],
+            "pos": {
+                "x": 208.9485,
+                "y": 147.2946
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 209.335,
+                        "y": 150.7386
+                    },
+                    "uuid": "feb70ecc-68db-41c7-bf5c-d7b0235efc42"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.2425 mm",
+                    "pos": {
+                        "x": 208.9485,
+                        "y": 147.2946
+                    },
+                    "uuid": "bdad17db-4eae-46b9-b8ab-6458203c7682"
+                }
+            ],
+            "pos": {
+                "x": 209.335,
+                "y": 150.7386
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 212.7195,
+                        "y": 145.0641
+                    },
+                    "uuid": "c367bb1b-95fe-4709-905d-6daf155444a6"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 146.37335
+                    },
+                    "uuid": "3c075b7f-84d4-4839-9483-1688d9d2cd78"
+                }
+            ],
+            "pos": {
+                "x": 212.7195,
+                "y": 145.0641
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.3125,
+                        "y": 147.89735
+                    },
+                    "uuid": "d5960c43-407d-4b88-a934-dbc7e799e780"
+                },
+                {
+                    "description": "Pad 4 [GND] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 212.7195,
+                        "y": 145.0641
+                    },
+                    "uuid": "c367bb1b-95fe-4709-905d-6daf155444a6"
+                }
+            ],
+            "pos": {
+                "x": 214.3125,
+                "y": 147.89735
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.3125,
+                        "y": 147.89735
+                    },
+                    "uuid": "d5960c43-407d-4b88-a934-dbc7e799e780"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of JP1",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 144.6911
+                    },
+                    "uuid": "287faaa7-5379-442e-a383-978232041399"
+                }
+            ],
+            "pos": {
+                "x": 214.3125,
+                "y": 147.89735
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.3285,
+                        "y": 151.32635
+                    },
+                    "uuid": "fe4ccbce-df5c-4788-9174-c42afdb264db"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.3125,
+                        "y": 147.89735
+                    },
+                    "uuid": "d5960c43-407d-4b88-a934-dbc7e799e780"
+                }
+            ],
+            "pos": {
+                "x": 215.3285,
+                "y": 151.32635
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$9)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$9",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 143.4211
+                    },
+                    "uuid": "caccb4ac-0a25-4c1a-b555-b831c722e8fb"
+                }
+            ],
+            "pos": {
+                "x": 209.983186,
+                "y": 143.409786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$6)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$6",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "0821072c-06c9-4739-b26b-0e662ea6a7cd"
+                }
+            ],
+            "pos": {
+                "x": 209.983186,
+                "y": 153.569786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.1991
+                    },
+                    "uuid": "65bc86f1-0c72-4b19-9a45-82b1fec97521"
+                },
+                {
+                    "description": "Pad 1 [N$6] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 144.4371
+                    },
+                    "uuid": "fc3c4869-457e-4cf2-9e96-631ec06f5261"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 213.0679,
+                "y": 144.8816
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (board minimum clearance 0.2032 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [5.0V] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "31166479-36d4-4abf-a048-b9e8b71d79e8"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.1991
+                    },
+                    "uuid": "65bc86f1-0c72-4b19-9a45-82b1fec97521"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 213.0679,
+                "y": 145.3769
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 151.6126
+                    },
+                    "uuid": "01cf16f2-2fab-45cc-8e60-90242d9bf4fe"
+                },
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 150.5331
+                    },
+                    "uuid": "3f92f255-ef90-49ac-9c96-2a47ab491d96"
+                }
+            ],
+            "layer": "F.Courtyard",
+            "pos": {
+                "x": 212.1745,
+                "y": 151.1281
+            },
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 150.5331
+                    },
+                    "uuid": "3f92f255-ef90-49ac-9c96-2a47ab491d96"
+                },
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 149.4536
+                    },
+                    "uuid": "ed86d4ca-5873-4e7a-9e41-9cf3060f899d"
+                }
+            ],
+            "layer": "F.Courtyard",
+            "pos": {
+                "x": 212.1745,
+                "y": 150.0486
+            },
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Pad 2 [5.0V] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "31166479-36d4-4abf-a048-b9e8b71d79e8"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.233,
+                "y": 144.92605
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Pad 2 [5.0V] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "31166479-36d4-4abf-a048-b9e8b71d79e8"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.1695,
+                "y": 144.9578
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Pad 2 [5.0V] of SJ1 on B.Cu",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "31166479-36d4-4abf-a048-b9e8b71d79e8"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.9696,
+                "y": 145.1991
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Track [N$6] on B.Cu, length 1.2700 mm",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 143.1036
+                    },
+                    "uuid": "3e441e76-3b7f-4456-a8b2-53377b9397e3"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.20125,
+                "y": 145.16735
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Track [5.0V] on B.Cu, length 3.7992 mm",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "99793e83-4fa5-4cdf-9d91-b49e0567e513"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.1695,
+                "y": 145.1991
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                },
+                {
+                    "description": "Track [5.0V] on B.Cu, length 3.7992 mm",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.9611
+                    },
+                    "uuid": "99793e83-4fa5-4cdf-9d91-b49e0567e513"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 213.1695,
+                "y": 145.4404
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 146.37335
+                    },
+                    "uuid": "3c075b7f-84d4-4839-9483-1688d9d2cd78"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 210.2485,
+                "y": 146.37335
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.9625,
+                        "y": 151.96135
+                    },
+                    "uuid": "937a578d-adad-45bb-996d-c5e4795c7f0a"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.9625,
+                "y": 151.96135
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.0255,
+                        "y": 148.53235
+                    },
+                    "uuid": "9d51a433-fa03-4873-a1d3-827cf60f9203"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.0255,
+                "y": 148.53235
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.3125,
+                        "y": 147.89735
+                    },
+                    "uuid": "d5960c43-407d-4b88-a934-dbc7e799e780"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.3125,
+                "y": 147.89735
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 215.3285,
+                        "y": 151.32635
+                    },
+                    "uuid": "fe4ccbce-df5c-4788-9174-c42afdb264db"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 215.3285,
+                "y": 151.32635
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 150.8187
+                    },
+                    "uuid": "4fc79852-d4b6-46fd-8308-41b15d24353d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.217,
+                "y": 150.8187
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 207.518,
+                        "y": 145.8976
+                    },
+                    "uuid": "d90a22fb-baf7-4200-a187-e900da70c2c1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.518,
+                "y": 145.8976
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 149.7392
+                    },
+                    "uuid": "97b669ac-c6d7-4dd9-9a7c-87946c1d790f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.217,
+                "y": 149.7392
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 148.9456
+                    },
+                    "uuid": "51dfdf46-026b-4b3b-a684-ca94869aba02"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 210.2485,
+                "y": 148.9456
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min thickness 0.0800 mm; actual 0.0748 mm)",
+            "items": [
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 147.1041
+                    },
+                    "uuid": "67ec6343-512d-4f85-9628-9f70e2e3320d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.8995,
+                "y": 147.1041
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.662,
+                "y": 148.8886
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 146.5961
+                    },
+                    "uuid": "22dc1797-e957-4407-9ce4-03fc09e50e4f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.8355,
+                "y": 146.5961
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.233,
+                "y": 145.3261
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP4",
+                    "pos": {
+                        "x": 205.9033,
+                        "y": 143.3449
+                    },
+                    "uuid": "e2731c17-4b7d-4d57-8d36-d920d84d8748"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 205.9033,
+                "y": 143.3449
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 214.0857,
+                        "y": 153.6573
+                    },
+                    "uuid": "b65cd683-5aaa-4d1a-b5ac-1db654cd2bbb"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.0857,
+                "y": 153.6573
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 148.6597
+                    },
+                    "uuid": "e973e4fe-3e33-4d04-a471-8da976053ca6"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.217,
+                "y": 148.6597
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 208.6775,
+                        "y": 149.3331
+                    },
+                    "uuid": "9f96fd43-4827-405d-84b9-aef2e85b3f88"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.6775,
+                "y": 149.3331
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 143.5481
+                    },
+                    "uuid": "20b480d7-27a6-4294-b3ae-91ef6fc91751"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 211.8995,
+                "y": 143.5481
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 143.9291
+                    },
+                    "uuid": "5f396d6a-9f22-4b72-8d9b-4942c78a6238"
+                },
+                {
+                    "description": "Reference field of JP4",
+                    "pos": {
+                        "x": 205.9033,
+                        "y": 143.3449
+                    },
+                    "uuid": "e2731c17-4b7d-4d57-8d36-d920d84d8748"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.39194,
+                "y": 143.9291
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1367
+                    },
+                    "uuid": "83dd197f-0bc6-4f5b-8390-47d0b596d78a"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.064687,
+                "y": 154.106287
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0106,
+                        "y": 154.1901
+                    },
+                    "uuid": "5680e2ed-3ca7-4f5a-a844-53939e242def"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.089475,
+                "y": 154.1901
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1863
+                    },
+                    "uuid": "4d343e8e-7145-4f10-acdf-b8b6cc4d9233"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.088264,
+                "y": 154.1863
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1824
+                    },
+                    "uuid": "348cdc1d-4988-4fa3-9912-d63896fd2b1a"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.08703,
+                "y": 154.1824
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0106,
+                        "y": 154.1939
+                    },
+                    "uuid": "ecc9e629-b634-488b-b7c3-b97aef73a684"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.090694,
+                "y": 154.1939
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0106,
+                        "y": 154.1977
+                    },
+                    "uuid": "e9984cfc-e4ba-4ea8-9e20-929e3d6bf021"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.091921,
+                "y": 154.1977
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0106,
+                        "y": 154.2015
+                    },
+                    "uuid": "c7d17016-40ac-43af-91ed-8796f51718cb"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.093157,
+                "y": 154.2015
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0106,
+                        "y": 154.2053
+                    },
+                    "uuid": "19be9d27-17ab-4a19-b34f-2effa1e9b1ce"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.094401,
+                "y": 154.2053
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0068,
+                        "y": 154.2091
+                    },
+                    "uuid": "933741e7-6f98-4939-bb7c-3561131ba4c5"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.095654,
+                "y": 154.2091
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0068,
+                        "y": 154.2129
+                    },
+                    "uuid": "9f4b4528-d04a-4976-bd2e-7a41004eb474"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.096915,
+                "y": 154.2129
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0068,
+                        "y": 154.2167
+                    },
+                    "uuid": "98fabe98-b829-4adc-836e-6d3ec424c445"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.098184,
+                "y": 154.2167
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0068,
+                        "y": 154.2205
+                    },
+                    "uuid": "054bfe82-aba2-4eef-94fc-96b6d525dfa4"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.099462,
+                "y": 154.2205
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.003,
+                        "y": 154.2244
+                    },
+                    "uuid": "5d232c11-504a-4f67-84ee-9e4bef592256"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.100782,
+                "y": 154.2244
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.003,
+                        "y": 154.2282
+                    },
+                    "uuid": "f10f9d95-dfcd-4f10-a9e8-2ba4d01e2b3b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.102077,
+                "y": 154.2282
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.003,
+                        "y": 154.232
+                    },
+                    "uuid": "a376db03-5945-4e85-8152-3930adf8bfec"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.103381,
+                "y": 154.232
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.003,
+                        "y": 154.2358
+                    },
+                    "uuid": "94209d78-8b27-402b-b957-d15c1776eefe"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.104693,
+                "y": 154.2358
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.984,
+                        "y": 154.2815
+                    },
+                    "uuid": "d5530183-b29f-42b2-95e3-b1696b6ec881"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.12115,
+                "y": 154.2815
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9802,
+                        "y": 154.2891
+                    },
+                    "uuid": "f867b612-8090-46bd-a17a-84a99c6341d2"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.124009,
+                "y": 154.2891
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9802,
+                        "y": 154.2853
+                    },
+                    "uuid": "a16f9bb9-e74b-4062-8315-472d9f3d7342"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.122575,
+                "y": 154.2853
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9878,
+                        "y": 154.2739
+                    },
+                    "uuid": "77480012-4e8b-4366-aa02-8687423cfc3e"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.118326,
+                "y": 154.2739
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.984,
+                        "y": 154.2777
+                    },
+                    "uuid": "8d12c931-a58c-4da5-bfba-0ae3aab9db30"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.119733,
+                "y": 154.2777
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9916,
+                        "y": 154.2663
+                    },
+                    "uuid": "2fd9e6c1-dd86-4cdd-a9e2-96d280a188ee"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.115537,
+                "y": 154.2663
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9878,
+                        "y": 154.2701
+                    },
+                    "uuid": "c36548c1-be67-40cb-80a6-15c4f81f5f9c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.116927,
+                "y": 154.2701
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9916,
+                        "y": 154.2625
+                    },
+                    "uuid": "af8fc864-58d9-4fe8-9ac5-790e47d72756"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.114155,
+                "y": 154.2625
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9916,
+                        "y": 154.2586
+                    },
+                    "uuid": "e792d758-81e2-4445-954a-ac84730f5f67"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.112747,
+                "y": 154.2586
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9954,
+                        "y": 154.251
+                    },
+                    "uuid": "fe0ab54c-f0e8-40d4-abda-95cbbe17615e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.110028,
+                "y": 154.251
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9954,
+                        "y": 154.2548
+                    },
+                    "uuid": "f062a270-7b4c-4ed0-84b4-22daa78a760a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.111383,
+                "y": 154.2548
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9992,
+                        "y": 154.2472
+                    },
+                    "uuid": "ce0e368c-4127-4b91-80b5-f4bb62163a25"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.108681,
+                "y": 154.2472
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9992,
+                        "y": 154.2434
+                    },
+                    "uuid": "b7c76fd6-d48a-4674-bc86-130755ea84ec"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.107343,
+                "y": 154.2434
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9992,
+                        "y": 154.2396
+                    },
+                    "uuid": "003517f1-8e50-42f6-a475-17e2f73a2bf5"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.106014,
+                "y": 154.2396
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1786
+                    },
+                    "uuid": "e73cc2d1-dd74-46f2-b651-0beeda20392e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.085837,
+                "y": 154.1786
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1748
+                    },
+                    "uuid": "b4d74643-aeb5-497a-b54f-563ab4ee57f6"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.084651,
+                "y": 154.1748
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.171
+                    },
+                    "uuid": "47ac8615-a693-4f0b-9ce6-9fbaca8b9902"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.082948,
+                "y": 154.169292
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1558
+                    },
+                    "uuid": "9bdd73d5-bec0-4c88-a7ec-79a12443986c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.074791,
+                "y": 154.142097
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1596
+                    },
+                    "uuid": "2ac3a44d-e4dd-4ea6-a9c8-67f774125a45"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.076685,
+                "y": 154.148538
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1634
+                    },
+                    "uuid": "6685fe33-a791-435d-a89f-4bc0c5403584"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.078627,
+                "y": 154.155063
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0144,
+                        "y": 154.1672
+                    },
+                    "uuid": "bbe3540f-fae0-4f16-a3a0-5963e5950c2e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.080603,
+                "y": 154.161617
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.152
+                    },
+                    "uuid": "310569b4-631c-4871-afa5-88fff447ac98"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.072936,
+                "y": 154.135711
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1482
+                    },
+                    "uuid": "b99c2352-b2f1-48c4-8ec7-40dd9204db10"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.071113,
+                "y": 154.129354
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1443
+                    },
+                    "uuid": "9f406392-2abb-45e2-8983-b360f9957886"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.06931,
+                "y": 154.122989
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0183,
+                        "y": 154.1405
+                    },
+                    "uuid": "540fa238-6372-48a8-aac9-370dca7660d5"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.067569,
+                "y": 154.116768
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.2888,
+                        "y": 154.3425
+                    },
+                    "uuid": "d1bb4b14-9eab-4a06-b0e5-8430197f499e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.144135,
+                "y": 154.340147
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3078,
+                        "y": 154.3463
+                    },
+                    "uuid": "bd7f60d2-3664-42e7-9208-2f5972fdc99d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.144919,
+                "y": 154.342054
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3497,
+                        "y": 154.3691
+                    },
+                    "uuid": "42c832fd-3501-4755-bbed-4b11bceb7593"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.148461,
+                "y": 154.350608
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3535,
+                        "y": 154.3729
+                    },
+                    "uuid": "3a33064b-375c-4dd8-8be7-050f2dc9e604"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.14868,
+                "y": 154.351131
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3421,
+                        "y": 154.3615
+                    },
+                    "uuid": "e5b9cfc0-8ad3-4fb9-950b-fb574c10fe8c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.14692,
+                "y": 154.346901
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3459,
+                        "y": 154.3653
+                    },
+                    "uuid": "9bf29b4f-3254-4e0d-89a7-190943cfb144"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.147692,
+                "y": 154.348759
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3345,
+                        "y": 154.3577
+                    },
+                    "uuid": "10b4d2c4-cfca-4a27-9891-c674475e46d2"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.146694,
+                "y": 154.346354
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3192,
+                        "y": 154.3501
+                    },
+                    "uuid": "3848979c-d282-4ddc-a983-4b881b14e372"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.145154,
+                "y": 154.342624
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3269,
+                        "y": 154.3539
+                    },
+                    "uuid": "ecc570a1-5c00-473e-ab5c-51760c345b50"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.145932,
+                "y": 154.344512
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3806
+                    },
+                    "uuid": "0f1ab11a-66c3-4ca5-af62-1425d456965e"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.150241,
+                "y": 154.354863
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3768
+                    },
+                    "uuid": "e005ca7f-501f-43cd-826b-c7bcf119ca6e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.149479,
+                "y": 154.353044
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3844
+                    },
+                    "uuid": "88535b87-5544-4046-b47e-520cb5a27844"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.150437,
+                "y": 154.35533
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3882
+                    },
+                    "uuid": "9fbd1f00-df08-4037-b9e3-b57708952f81"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.151194,
+                "y": 154.357132
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3996
+                    },
+                    "uuid": "1c03db1d-79a8-47d7-a9e0-59392734e374"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.152903,
+                "y": 154.361178
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.3958
+                    },
+                    "uuid": "e23f867b-463e-47bf-b726-58ac1de18a1c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.152153,
+                "y": 154.359404
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.3573,
+                        "y": 154.392
+                    },
+                    "uuid": "01c264fd-ce69-4b89-b633-54ddafdd7f77"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.1514,
+                "y": 154.35762
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9459,
+                        "y": 154.331
+                    },
+                    "uuid": "3c7a91ec-c8fd-4128-b0b8-1777c46fc722"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.140409,
+                "y": 154.331
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9497,
+                        "y": 154.3272
+                    },
+                    "uuid": "33fe7a63-bf89-48c5-a40d-df3f0b8ec5b2"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.138877,
+                "y": 154.3272
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9535,
+                        "y": 154.3234
+                    },
+                    "uuid": "4e269f94-9b59-43e9-8fd0-52520536e048"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.137354,
+                "y": 154.3234
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9573,
+                        "y": 154.3196
+                    },
+                    "uuid": "82f9b04e-ddc8-4f15-9e53-617eb3711897"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.135839,
+                "y": 154.3196
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9763,
+                        "y": 154.2929
+                    },
+                    "uuid": "19d09f2c-3161-479b-ba2b-7405bbe37436"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.125451,
+                "y": 154.2929
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9763,
+                        "y": 154.2967
+                    },
+                    "uuid": "4ebd8243-1ee6-489f-a07f-e22d42cebcea"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.126903,
+                "y": 154.2967
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9725,
+                        "y": 154.3006
+                    },
+                    "uuid": "1c8dd6b3-ef22-4335-8014-059f196c558b"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.128402,
+                "y": 154.3006
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9687,
+                        "y": 154.3044
+                    },
+                    "uuid": "5d292b81-ddcf-4231-9762-ee4a433fd1df"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.129872,
+                "y": 154.3044
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9687,
+                        "y": 154.3082
+                    },
+                    "uuid": "52bdb407-efff-48c6-8388-0fc88d50bdd9"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.13135,
+                "y": 154.3082
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9649,
+                        "y": 154.312
+                    },
+                    "uuid": "2c421ebb-c243-4d8a-a6f9-35b892655efe"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.132838,
+                "y": 154.312
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9611,
+                        "y": 154.3158
+                    },
+                    "uuid": "1d51d509-df92-4f9e-8dd3-2dae86ae5de3"
+                },
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.134334,
+                "y": 154.3158
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.9382,
+                        "y": 154.3348
+                    },
+                    "uuid": "aa8ebd3d-a7b7-4755-8d6c-719bbc440c39"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.141951,
+                "y": 154.3348
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 153.5811
+                    },
+                    "uuid": "9a9f3bdd-e52b-4c93-9a9e-87757ed979d5"
+                },
+                {
+                    "description": "Polygon of U$11 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.7706,
+                        "y": 154.3387
+                    },
+                    "uuid": "d7cdd31c-a0b6-48c2-8812-ad648618b998"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.14335,
+                "y": 154.338229
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 150.8187
+                    },
+                    "uuid": "4fc79852-d4b6-46fd-8308-41b15d24353d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.381583,
+                "y": 150.03484
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                },
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 149.7392
+                    },
+                    "uuid": "97b669ac-c6d7-4dd9-9a7c-87946c1d790f"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 212.381583,
+                "y": 149.099493
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 149.7392
+                    },
+                    "uuid": "97b669ac-c6d7-4dd9-9a7c-87946c1d790f"
+                },
+                {
+                    "description": "Segment of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 149.1996
+                    },
+                    "uuid": "e1536c71-2ded-48df-a709-4973d8d617cb"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.285684,
+                "y": 149.219276
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R3 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 150.2791
+                    },
+                    "uuid": "2e2ba5c2-05c6-4dd6-8fbf-86ee05cd0a27"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 150.8187
+                    },
+                    "uuid": "4fc79852-d4b6-46fd-8308-41b15d24353d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.1695,
+                "y": 150.2791
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of IC1 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.0485,
+                        "y": 145.8446
+                    },
+                    "uuid": "40fce81c-3083-4032-90da-a017446f131b"
+                },
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 147.1041
+                    },
+                    "uuid": "67ec6343-512d-4f85-9628-9f70e2e3320d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 210.839202,
+                "y": 145.8446
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of U$9 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 143.4211
+                    },
+                    "uuid": "378f6ec2-0a51-496c-adac-cbcefd4ecf04"
+                },
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 147.1041
+                    },
+                    "uuid": "67ec6343-512d-4f85-9628-9f70e2e3320d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 210.839202,
+                "y": 144.993179
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 144.7531
+                    },
+                    "uuid": "42e6f9d9-5d17-49e3-93a4-d1cebdd76b7b"
+                },
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.1695,
+                "y": 145.049222
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.1695,
+                        "y": 145.3261
+                    },
+                    "uuid": "78435448-9792-4c5c-be39-90e04e0edda3"
+                },
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.1695,
+                "y": 145.049222
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.0933,
+                        "y": 144.1577
+                    },
+                    "uuid": "2a9e7016-2fb8-4772-805d-abd8ca114a31"
+                },
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.0933,
+                "y": 144.076775
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                },
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 213.2457,
+                        "y": 144.0307
+                    },
+                    "uuid": "f234b29f-ab02-4398-903f-41e7ca1f4c35"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.10898,
+                "y": 144.092455
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of JP4",
+                    "pos": {
+                        "x": 205.9033,
+                        "y": 143.3449
+                    },
+                    "uuid": "e2731c17-4b7d-4d57-8d36-d920d84d8748"
+                },
+                {
+                    "description": "Pad 1 [5.0V] of C1 on F.Cu",
+                    "pos": {
+                        "x": 206.6925,
+                        "y": 144.8791
+                    },
+                    "uuid": "d08714ff-90a4-4910-9556-d7203129a7c4"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.523908,
+                "y": 144.974447
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of JP4",
+                    "pos": {
+                        "x": 205.9033,
+                        "y": 143.3449
+                    },
+                    "uuid": "e2731c17-4b7d-4d57-8d36-d920d84d8748"
+                },
+                {
+                    "description": "Pad 2 [GND] of C1 on F.Cu",
+                    "pos": {
+                        "x": 206.6925,
+                        "y": 142.9791
+                    },
+                    "uuid": "19bfe6cf-b29e-4e16-a794-b39e0a2391bb"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.39194,
+                "y": 143.6499
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 207.518,
+                        "y": 145.8976
+                    },
+                    "uuid": "d90a22fb-baf7-4200-a187-e900da70c2c1"
+                },
+                {
+                    "description": "Pad 2 [GND] of C2 on F.Cu",
+                    "pos": {
+                        "x": 206.883,
+                        "y": 146.4716
+                    },
+                    "uuid": "ca858771-dd56-405f-8fcc-6d203fae7c48"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.251363,
+                "y": 146.452224
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 146.5961
+                    },
+                    "uuid": "22dc1797-e957-4407-9ce4-03fc09e50e4f"
+                },
+                {
+                    "description": "Pad 2 [GND] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.9485,
+                        "y": 147.2946
+                    },
+                    "uuid": "dc12dcef-6790-47e7-99d0-f3d160c93fa3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.307988,
+                "y": 146.988793
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 207.8355,
+                        "y": 146.5961
+                    },
+                    "uuid": "22dc1797-e957-4407-9ce4-03fc09e50e4f"
+                },
+                {
+                    "description": "Pad 3 [VIN] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 208.9485,
+                        "y": 148.2446
+                    },
+                    "uuid": "0615d689-23fe-476e-87e8-b9f19f3bd879"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.390124,
+                "y": 147.9188
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 208.6775,
+                        "y": 149.3331
+                    },
+                    "uuid": "9f96fd43-4827-405d-84b9-aef2e85b3f88"
+                },
+                {
+                    "description": "Pad 2 [N$5] of U1 on F.Cu",
+                    "pos": {
+                        "x": 209.335,
+                        "y": 150.0886
+                    },
+                    "uuid": "926ed38b-e575-45b2-b515-64c9339d735c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.397083,
+                "y": 150.3144
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 208.6775,
+                        "y": 149.3331
+                    },
+                    "uuid": "9f96fd43-4827-405d-84b9-aef2e85b3f88"
+                },
+                {
+                    "description": "Pad 3 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 209.335,
+                        "y": 150.7386
+                    },
+                    "uuid": "bf984037-f839-4ef4-a2b3-26de8890a140"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.364092,
+                "y": 150.5128
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of IC2 on F.Silkscreen",
+                    "pos": {
+                        "x": 207.0005,
+                        "y": 149.8831
+                    },
+                    "uuid": "e9c487a9-72a3-4943-b864-f678658c8ed1"
+                },
+                {
+                    "description": "Pad 1 [DAT_3V] of IC2 on F.Cu",
+                    "pos": {
+                        "x": 206.3505,
+                        "y": 149.8831
+                    },
+                    "uuid": "51112d63-1563-4630-99b1-765699552811"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.8505,
+                "y": 149.8831
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC2",
+                    "pos": {
+                        "x": 208.6775,
+                        "y": 149.3331
+                    },
+                    "uuid": "9f96fd43-4827-405d-84b9-aef2e85b3f88"
+                },
+                {
+                    "description": "Pad 1 [<no net>] of U1 on F.Cu",
+                    "pos": {
+                        "x": 209.335,
+                        "y": 149.4386
+                    },
+                    "uuid": "3ceafc69-87da-4571-b791-26c190677dbd"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.719797,
+                "y": 149.64487
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 148.9456
+                    },
+                    "uuid": "51dfdf46-026b-4b3b-a684-ca94869aba02"
+                },
+                {
+                    "description": "Pad 5 [5.0V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 211.035,
+                        "y": 149.4386
+                    },
+                    "uuid": "40eba81b-6111-4efc-8466-211fa9f27330"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.968083,
+                "y": 149.2128
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                },
+                {
+                    "description": "Pad 1 [N$5] of R2 on F.Cu",
+                    "pos": {
+                        "x": 212.6615,
+                        "y": 149.4536
+                    },
+                    "uuid": "16ef0779-ee85-4d31-a75c-0546032130bd"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.334672,
+                "y": 149.79677
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                },
+                {
+                    "description": "Pad 1 [N$4] of R3 on F.Cu",
+                    "pos": {
+                        "x": 212.6615,
+                        "y": 150.5331
+                    },
+                    "uuid": "36c4c821-47da-4ecc-b671-112265ad3b62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.337512,
+                "y": 150.188032
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 150.8187
+                    },
+                    "uuid": "4fc79852-d4b6-46fd-8308-41b15d24353d"
+                },
+                {
+                    "description": "Pad 1 [N$4] of R3 on F.Cu",
+                    "pos": {
+                        "x": 212.6615,
+                        "y": 150.5331
+                    },
+                    "uuid": "36c4c821-47da-4ecc-b671-112265ad3b62"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.856789,
+                "y": 150.1823
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 149.7392
+                    },
+                    "uuid": "97b669ac-c6d7-4dd9-9a7c-87946c1d790f"
+                },
+                {
+                    "description": "Pad 1 [N$5] of R2 on F.Cu",
+                    "pos": {
+                        "x": 212.6615,
+                        "y": 149.4536
+                    },
+                    "uuid": "16ef0779-ee85-4d31-a75c-0546032130bd"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.856789,
+                "y": 149.648171
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 211.662,
+                        "y": 148.8886
+                    },
+                    "uuid": "05696aad-a8f7-4417-a5ba-08fe1890defe"
+                },
+                {
+                    "description": "Pad 5 [5.0V] of U1 on F.Cu",
+                    "pos": {
+                        "x": 211.035,
+                        "y": 149.4386
+                    },
+                    "uuid": "40eba81b-6111-4efc-8466-211fa9f27330"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.6608,
+                "y": 149.297445
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R2",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 148.6597
+                    },
+                    "uuid": "e973e4fe-3e33-4d04-a471-8da976053ca6"
+                },
+                {
+                    "description": "Pad 1 [N$2] of C3 on F.Cu",
+                    "pos": {
+                        "x": 213.106,
+                        "y": 148.2081
+                    },
+                    "uuid": "661244a7-b806-42a6-b054-e23621035744"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.087732,
+                "y": 148.568671
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 149.7392
+                    },
+                    "uuid": "97b669ac-c6d7-4dd9-9a7c-87946c1d790f"
+                },
+                {
+                    "description": "Pad 2 [DAT_5V] of R2 on F.Cu",
+                    "pos": {
+                        "x": 213.6775,
+                        "y": 149.4536
+                    },
+                    "uuid": "af800a25-37cf-4fb2-92c3-a3bce753ccc2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.3876,
+                "y": 149.1028
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 212.217,
+                        "y": 150.8187
+                    },
+                    "uuid": "4fc79852-d4b6-46fd-8308-41b15d24353d"
+                },
+                {
+                    "description": "Pad 2 [~{DAT_5V}] of R3 on F.Cu",
+                    "pos": {
+                        "x": 213.6775,
+                        "y": 150.5331
+                    },
+                    "uuid": "c82d4615-d858-4ddf-bae5-6f70eb21eb98"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.3267,
+                "y": 150.228098
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 214.0857,
+                        "y": 153.6573
+                    },
+                    "uuid": "b65cd683-5aaa-4d1a-b5ac-1db654cd2bbb"
+                },
+                {
+                    "description": "Pad 2 [CLK_5V] of R1 on F.Cu",
+                    "pos": {
+                        "x": 213.6775,
+                        "y": 151.6126
+                    },
+                    "uuid": "316f5a10-dee4-4aea-9954-cb43a261c130"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.994671,
+                "y": 151.8298
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of IC1",
+                    "pos": {
+                        "x": 210.2485,
+                        "y": 148.9456
+                    },
+                    "uuid": "51dfdf46-026b-4b3b-a684-ca94869aba02"
+                },
+                {
+                    "description": "Pad 4 [N$4] of U1 on F.Cu",
+                    "pos": {
+                        "x": 211.035,
+                        "y": 150.7386
+                    },
+                    "uuid": "dde53b8b-c26c-473f-a030-b1a136079175"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.968083,
+                "y": 150.542156
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 147.1041
+                    },
+                    "uuid": "67ec6343-512d-4f85-9628-9f70e2e3320d"
+                },
+                {
+                    "description": "Pad 6 [N$1] of IC1 on F.Cu",
+                    "pos": {
+                        "x": 211.5485,
+                        "y": 146.3446
+                    },
+                    "uuid": "3b7a37fe-61d3-4e8c-aa2e-d08109bf808f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.780424,
+                "y": 146.382602
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                },
+                {
+                    "description": "Pad 4 [GND] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 212.7195,
+                        "y": 145.0641
+                    },
+                    "uuid": "c367bb1b-95fe-4709-905d-6daf155444a6"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.6141,
+                "y": 145.082214
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 213.233,
+                        "y": 145.3261
+                    },
+                    "uuid": "b0cb229e-d920-4897-b771-861b50ef453c"
+                },
+                {
+                    "description": "Pad 3 [<no net>] of LED1 on F.Cu",
+                    "pos": {
+                        "x": 212.7195,
+                        "y": 144.0641
+                    },
+                    "uuid": "5459b377-7510-4185-bc42-5cca0e887264"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.0203,
+                "y": 144.059463
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of LED1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 147.1041
+                    },
+                    "uuid": "67ec6343-512d-4f85-9628-9f70e2e3320d"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$9",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 143.4211
+                    },
+                    "uuid": "caccb4ac-0a25-4c1a-b555-b831c722e8fb"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.044668,
+                "y": 144.69861
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'LED Pixel\nLevel Shifter\nVin: 3-5VDC\nVout: 5V Logic' on B.Silkscreen",
+                    "pos": {
+                        "x": 209.55,
+                        "y": 148.4376
+                    },
+                    "uuid": "17bada12-1cd9-4b10-88ba-ee4d9482b67a"
+                },
+                {
+                    "description": "Segment of SJ1 on B.Silkscreen",
+                    "pos": {
+                        "x": 213.9315,
+                        "y": 146.8501
+                    },
+                    "uuid": "2da033d2-d364-4c72-9fe8-ebaa4b0932de"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 212.428666,
+                "y": 146.743672
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'LED Pixel\nLevel Shifter\nVin: 3-5VDC\nVout: 5V Logic' on B.Silkscreen",
+                    "pos": {
+                        "x": 209.55,
+                        "y": 148.4376
+                    },
+                    "uuid": "17bada12-1cd9-4b10-88ba-ee4d9482b67a"
+                },
+                {
+                    "description": "Arc of SJ1 on B.Silkscreen",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 146.5961
+                    },
+                    "uuid": "a67f9e6a-e782-42de-ac35-68e24ef08fcc"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 212.4075,
+                "y": 146.8501
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'LED Pixel\nLevel Shifter\nVin: 3-5VDC\nVout: 5V Logic' on B.Silkscreen",
+                    "pos": {
+                        "x": 209.55,
+                        "y": 148.4376
+                    },
+                    "uuid": "17bada12-1cd9-4b10-88ba-ee4d9482b67a"
+                },
+                {
+                    "description": "Segment of SJ1 on B.Silkscreen",
+                    "pos": {
+                        "x": 212.1535,
+                        "y": 143.8021
+                    },
+                    "uuid": "f5b8881d-b75e-4b6e-8b0c-e1f143003e05"
+                }
+            ],
+            "layer": "B.Silkscreen",
+            "pos": {
+                "x": 212.1535,
+                "y": 146.743672
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'LED Pixel\nLevel Shifter\nVin: 3-5VDC\nVout: 5V Logic' on B.Silkscreen",
+                    "pos": {
+                        "x": 209.55,
+                        "y": 148.4376
+                    },
+                    "uuid": "17bada12-1cd9-4b10-88ba-ee4d9482b67a"
+                },
+                {
+                    "description": "Polygon of SJ1 on B.Mask",
+                    "pos": {
+                        "x": 212.4075,
+                        "y": 143.9291
+                    },
+                    "uuid": "b1288f20-e4a1-4e91-b73b-5a144f78c189"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 212.428666,
+                "y": 146.4691
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 211.8995,
+                        "y": 143.5481
+                    },
+                    "uuid": "20b480d7-27a6-4294-b3ae-91ef6fc91751"
+                },
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$9",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 143.4211
+                    },
+                    "uuid": "caccb4ac-0a25-4c1a-b555-b831c722e8fb"
+                }
+            ],
+            "layer": "B.Mask",
+            "pos": {
+                "x": 211.140162,
+                "y": 144.610022
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

@@ -1,0 +1,226 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T21:53:35",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 153.5811
+                    },
+                    "uuid": "d732c7c1-e797-4a28-b3c3-5d17a3e90689"
+                },
+                {
+                    "description": "PTH pad 1 [N$2] of JP1",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 153.5811
+                    },
+                    "uuid": "a5a57d4f-08b1-4fe7-b600-e523241a3698"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.9145,
+                "y": 153.5811
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.1583 mm)",
+            "items": [
+                {
+                    "description": "Arc on Edge.Cuts",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 143.4211
+                    },
+                    "uuid": "2d344f97-5c90-40ed-83a0-6e07020bc4f3"
+                },
+                {
+                    "description": "Pad NC1 [<no net>] of X1 on F.Cu",
+                    "pos": {
+                        "x": 206.5945,
+                        "y": 144.0801
+                    },
+                    "uuid": "04da17f1-b752-4a77-9979-00e3978696c2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 205.766725,
+                "y": 142.305961
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 154.8511
+                    },
+                    "uuid": "c06638ef-1147-4649-8108-31fa1823848d"
+                },
+                {
+                    "description": "PTH pad 2 [N$2] of JP1",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 153.5811
+                    },
+                    "uuid": "85793e65-7e48-4a0f-a9d1-38550b55d166"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 208.7245,
+                "y": 154.8511
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 154.8511
+                    },
+                    "uuid": "c06638ef-1147-4649-8108-31fa1823848d"
+                },
+                {
+                    "description": "PTH pad 3 [N$3] of JP1",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 153.5811
+                    },
+                    "uuid": "d640ba09-db46-4bcc-a065-4747a2d50536"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 211.2645,
+                "y": 154.8511
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2290 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 142.1511
+                    },
+                    "uuid": "e5e18f67-7cb0-4ac7-9189-0a503b4dd7c4"
+                },
+                {
+                    "description": "Pad NC2 [<no net>] of X1 on F.Cu",
+                    "pos": {
+                        "x": 213.3945,
+                        "y": 144.0801
+                    },
+                    "uuid": "2d4c0c8b-328e-41fe-9c34-efa46e1c9b3f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.5945,
+                "y": 142.3801
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3810 mm)",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 154.8511
+                    },
+                    "uuid": "c06638ef-1147-4649-8108-31fa1823848d"
+                },
+                {
+                    "description": "PTH pad 4 [N$3] of JP1",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 153.5811
+                    },
+                    "uuid": "64b079bf-15a2-473e-a1a7-b27efffa6c5d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 213.8045,
+                "y": 154.8511
+            },
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of X1",
+                    "pos": {
+                        "x": 207.772,
+                        "y": 143.6116
+                    },
+                    "uuid": "f88f3fcd-62ee-4990-bae4-79b10ad3ab85"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 207.772,
+                "y": 143.6116
+            },
+            "severity": "warning",
+            "type": "text_height"
+        }
+    ]
+}

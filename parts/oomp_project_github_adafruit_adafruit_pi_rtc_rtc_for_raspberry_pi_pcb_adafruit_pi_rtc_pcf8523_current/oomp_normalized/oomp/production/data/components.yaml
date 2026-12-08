@@ -1,0 +1,269 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: B1
+  value: CR1220
+  footprint: working-import-fps:CR1220
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 206.604029
+    y_mm: -148.4376
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +$1
+    type: smd
+    net: VBAT
+    x_mm: 206.604029
+    y_mm: 156.663
+  - name: +$2
+    type: smd
+    net: VBAT
+    x_mm: 206.604029
+    y_mm: 140.2122
+  - name: '-'
+    type: smd
+    net: GND
+    x_mm: 206.604029
+    y_mm: 148.4376
+- reference: C1
+  value: 10uF
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  lcsc_part_number: C15850
+  manufacturer: Samsung Electro-Mechanics
+  manufacturer_part_number: CL21A106KAYNNNE
+  position:
+    x_mm: 206.451629
+    y_mm: -154.5844
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: VDD
+    x_mm: 205.501629
+    y_mm: 154.5844
+  - name: '2'
+    type: smd
+    net: GND
+    x_mm: 207.401629
+    y_mm: 154.5844
+- reference: IC1
+  value: RTC_PCF8523T
+  footprint: working-import-fps:SOIC8_150MIL
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 206.858029
+    y_mm: -148.6916
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: N$14
+    x_mm: 204.953029
+    y_mm: 146.0916
+  - name: '2'
+    type: smd
+    net: N$15
+    x_mm: 206.223029
+    y_mm: 146.0916
+  - name: '3'
+    type: smd
+    net: VBAT
+    x_mm: 207.493029
+    y_mm: 146.0916
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 208.763029
+    y_mm: 146.0916
+  - name: '5'
+    type: smd
+    net: SDA
+    x_mm: 208.763029
+    y_mm: 151.2916
+  - name: '6'
+    type: smd
+    net: SCL
+    x_mm: 207.493029
+    y_mm: 151.2916
+  - name: '7'
+    type: smd
+    net: null
+    x_mm: 206.223029
+    y_mm: 151.2916
+  - name: '8'
+    type: smd
+    net: VDD
+    x_mm: 204.953029
+    y_mm: 151.2916
+- reference: Q1
+  value: '32.768'
+  footprint: working-import-fps:CRYSTAL_8X3.8
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 207.747029
+    y_mm: -141.4526
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: P$1
+    type: smd
+    net: N$14
+    x_mm: 204.997029
+    y_mm: 139.8526
+  - name: P$2
+    type: smd
+    net: null
+    x_mm: 210.497029
+    y_mm: 139.8526
+  - name: P$3
+    type: smd
+    net: null
+    x_mm: 210.497029
+    y_mm: 143.0526
+  - name: P$4
+    type: smd
+    net: N$15
+    x_mm: 204.997029
+    y_mm: 143.0526
+- reference: R1
+  value: 1K
+  footprint: working-import-fps:0805-NO
+  oomp_id: electronic_resistor_0805_1000_ohm
+  lcsc_part_number: C17513
+  manufacturer: UNI-ROYAL(Uniroyal Elec)
+  manufacturer_part_number: 0805W8F1001T5E
+  position:
+    x_mm: 202.844829
+    y_mm: -154.559
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: 3.3V
+    x_mm: 201.894829
+    y_mm: 154.559
+  - name: '2'
+    type: smd
+    net: VDD
+    x_mm: 203.794829
+    y_mm: 154.559
+- reference: RPI1
+  value: RASPBERRYPI_2X3
+  footprint: working-import-fps:RASPBERRYPI_2X3_THMSMT
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 216.002029
+    y_mm: -148.8186
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 214.732029
+    y_mm: 146.2786
+  - name: 1'
+    type: smd
+    net: 3.3V
+    x_mm: 213.208029
+    y_mm: 146.2786
+  - name: '2'
+    type: thru_hole
+    net: +5V
+    x_mm: 217.272029
+    y_mm: 146.2786
+  - name: 2'
+    type: smd
+    net: +5V
+    x_mm: 218.796029
+    y_mm: 146.2786
+  - name: '3'
+    type: thru_hole
+    net: SDA
+    x_mm: 214.732029
+    y_mm: 148.8186
+  - name: 3'
+    type: smd
+    net: SDA
+    x_mm: 213.208029
+    y_mm: 148.8186
+  - name: '4'
+    type: thru_hole
+    net: +5V
+    x_mm: 217.272029
+    y_mm: 148.8186
+  - name: 4'
+    type: smd
+    net: +5V
+    x_mm: 218.796029
+    y_mm: 148.8186
+  - name: '5'
+    type: thru_hole
+    net: SCL
+    x_mm: 214.732029
+    y_mm: 151.3586
+  - name: 5'
+    type: smd
+    net: SCL
+    x_mm: 213.208029
+    y_mm: 151.3586
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 217.272029
+    y_mm: 151.3586
+  - name: 6'
+    type: smd
+    net: GND
+    x_mm: 218.796029
+    y_mm: 151.3586
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: U$2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$4
+  reasons:
+  - dedicated mounting-hole footprint

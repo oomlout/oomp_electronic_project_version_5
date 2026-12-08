@@ -1,0 +1,40 @@
+# Adafruit_SharpMemoryDisplay
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_sharp_memory_display_pcbs_adafruit_sharp_memory_display_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_sharp_memory_display_pcbs_adafruit_sharp_memory_display_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 23 footprints. The last render placed 9 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0805_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C3 | 2 | `electronic_capacitor_0805_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4, C5 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_9_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R3 | 3 | `electronic_resistor_0805_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$21, U$22, U$27, U$28 | 4 | `mechanical_mounting_hole_3_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| FB1 | FERRITE_0805 | _0805 | The component value could not be normalized into an OOMP ID. |
+| FB2 | FERRITE_0805 | _0805 | The component value could not be normalized into an OOMP ID. |
+| IC1 | LS013B4DN04 | FPC_10PIN_52892-1095 | No supported OOMP component family could be inferred. |
+| U1 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
+| U2 | MCP1824T-3302E/OT | SOT23-5 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **23 DRC violations** (4 errors and 19 warnings) and **13 unconnected items**. 5 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Sharp-Memory-Display-PCBs)

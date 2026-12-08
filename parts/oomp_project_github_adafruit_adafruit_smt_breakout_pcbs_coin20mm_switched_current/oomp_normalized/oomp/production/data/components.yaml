@@ -1,0 +1,151 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: B1
+  value: ''
+  footprint: working-import-fps:CR2032_SMT_BAT-HLD-001
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -142.795534
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +$1
+    type: smd
+    net: 3V
+    x_mm: 221.4245
+    y_mm: 142.795534
+  - name: +$2
+    type: smd
+    net: 3V
+    x_mm: 198.5645
+    y_mm: 142.795534
+  - name: '-'
+    type: smd
+    net: GND
+    x_mm: 209.9945
+    y_mm: 142.795534
+- reference: CN1
+  value: 1X4-CLEANBIG
+  footprint: working-import-fps:1X04-CLEANBIG
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  lcsc_part_number: C42431795
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PZ2.54-S04P-A60
+  position:
+    x_mm: 209.9945
+    y_mm: -161.083534
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 213.8045
+    y_mm: 161.083534
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 211.2645
+    y_mm: 161.083534
+  - name: '3'
+    type: thru_hole
+    net: 3V
+    x_mm: 208.7245
+    y_mm: 161.083534
+  - name: '4'
+    type: thru_hole
+    net: N$3
+    x_mm: 206.1845
+    y_mm: 161.083534
+- reference: SW1
+  value: ''
+  footprint: working-import-fps:EG1390
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 200.0885
+    y_mm: -154.733534
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 200.0885
+    y_mm: 153.233534
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 200.0885
+    y_mm: 156.233534
+  - name: O1
+    type: smd
+    net: null
+    x_mm: 202.8885
+    y_mm: 152.233534
+  - name: O2
+    type: smd
+    net: null
+    x_mm: 197.2885
+    y_mm: 152.233534
+  - name: P1
+    type: smd
+    net: 3V
+    x_mm: 202.8885
+    y_mm: 154.733534
+  - name: P2
+    type: smd
+    net: 3V
+    x_mm: 197.2885
+    y_mm: 154.733534
+  - name: S1
+    type: smd
+    net: N$3
+    x_mm: 202.8885
+    y_mm: 157.233534
+  - name: S2
+    type: smd
+    net: N$3
+    x_mm: 197.2885
+    y_mm: 157.233534
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: U$1
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$2
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$3
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$5
+  reasons:
+  - dedicated mounting-hole footprint
+- reference: U$6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$7
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$8
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.

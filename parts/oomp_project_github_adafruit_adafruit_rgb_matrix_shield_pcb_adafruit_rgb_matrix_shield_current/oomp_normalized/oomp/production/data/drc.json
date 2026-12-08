@@ -1,0 +1,4412 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T18:04:25",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [GND] of S4",
+                    "pos": {
+                        "x": 178.4223,
+                        "y": 123.2535
+                    },
+                    "uuid": "fc262f82-a8bf-410e-ac67-a787a16433b0"
+                },
+                {
+                    "description": "PTH pad P$3 [GND] of MATRIX_PWR0",
+                    "pos": {
+                        "x": 180.9115,
+                        "y": 149.2631
+                    },
+                    "uuid": "d281f730-95ce-416a-b9d5-34e13ed28f95"
+                }
+            ],
+            "pos": {
+                "x": 178.4223,
+                "y": 123.2535
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of S4",
+                    "pos": {
+                        "x": 184.9247,
+                        "y": 123.2535
+                    },
+                    "uuid": "8ad23ddf-3ba7-4051-b40a-8dfe7919f05e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of S4",
+                    "pos": {
+                        "x": 178.4223,
+                        "y": 123.2535
+                    },
+                    "uuid": "fc262f82-a8bf-410e-ac67-a787a16433b0"
+                }
+            ],
+            "pos": {
+                "x": 184.9247,
+                "y": 123.2535
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad GND [GND] of U$41",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 124.3711
+                    },
+                    "uuid": "540f7940-3515-476f-b6ee-fac8c3934ecf"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of JP6",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 128.1811
+                    },
+                    "uuid": "98347225-7718-4d0b-a3c8-77d56996bb99"
+                }
+            ],
+            "pos": {
+                "x": 202.1205,
+                "y": 124.3711
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad GND [GND] of U$41",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 124.3711
+                    },
+                    "uuid": "540f7940-3515-476f-b6ee-fac8c3934ecf"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of S4",
+                    "pos": {
+                        "x": 184.9247,
+                        "y": 123.2535
+                    },
+                    "uuid": "8ad23ddf-3ba7-4051-b40a-8dfe7919f05e"
+                }
+            ],
+            "pos": {
+                "x": 202.1205,
+                "y": 124.3711
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [GND] of JP6",
+                    "pos": {
+                        "x": 202.1205,
+                        "y": 128.1811
+                    },
+                    "uuid": "98347225-7718-4d0b-a3c8-77d56996bb99"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of JP15",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 149.7711
+                    },
+                    "uuid": "025b9f88-4305-4cee-917b-4d2b529cb7f7"
+                }
+            ],
+            "pos": {
+                "x": 202.1205,
+                "y": 128.1811
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of JP4",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 168.8211
+                    },
+                    "uuid": "e576e1dd-328c-4da8-836a-eadaef788e5d"
+                },
+                {
+                    "description": "Track [GND] on B.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 168.6941
+                    },
+                    "uuid": "67a90858-a0e5-4d6f-b5fd-f226d89634e2"
+                }
+            ],
+            "pos": {
+                "x": 216.3445,
+                "y": 168.8211
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [GND] of JP4",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 168.8211
+                    },
+                    "uuid": "e576e1dd-328c-4da8-836a-eadaef788e5d"
+                },
+                {
+                    "description": "PTH pad GND@2 [GND] of U$41",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 172.6311
+                    },
+                    "uuid": "42fcc44d-8413-44cc-bc8b-48ebb31e2c59"
+                }
+            ],
+            "pos": {
+                "x": 216.3445,
+                "y": 168.8211
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad GND@2 [GND] of U$41",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 172.6311
+                    },
+                    "uuid": "42fcc44d-8413-44cc-bc8b-48ebb31e2c59"
+                },
+                {
+                    "description": "PTH pad GND@1 [GND] of U$41",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 172.6311
+                    },
+                    "uuid": "fa91b55a-410a-4c81-84a3-95cf9c22310c"
+                }
+            ],
+            "pos": {
+                "x": 216.3445,
+                "y": 172.6311
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on B.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 218.7575,
+                        "y": 168.6941
+                    },
+                    "uuid": "67a90858-a0e5-4d6f-b5fd-f226d89634e2"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of JP3",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 158.6611
+                    },
+                    "uuid": "aca8094c-4e6c-4e66-9d9a-ea3be802f4eb"
+                }
+            ],
+            "pos": {
+                "x": 218.7575,
+                "y": 168.6941
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [GND] of JP15",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 149.7711
+                    },
+                    "uuid": "025b9f88-4305-4cee-917b-4d2b529cb7f7"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of JP3",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 158.6611
+                    },
+                    "uuid": "aca8094c-4e6c-4e66-9d9a-ea3be802f4eb"
+                }
+            ],
+            "pos": {
+                "x": 220.1545,
+                "y": 149.7711
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 241.7445,
+                        "y": 149.8981
+                    },
+                    "uuid": "c3e59729-1da1-48ee-aaa9-6c295cf0e2a2"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of JP15",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 149.7711
+                    },
+                    "uuid": "025b9f88-4305-4cee-917b-4d2b529cb7f7"
+                }
+            ],
+            "pos": {
+                "x": 241.7445,
+                "y": 149.8981
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ9 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 135.2931
+                    },
+                    "uuid": "963e1684-5b95-4aa1-b2b1-f2424406b2d3"
+                },
+                {
+                    "description": "Pad 1 [D9] of SJ9 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 134.5311
+                    },
+                    "uuid": "d60d74e7-5fe5-4252-9263-28ea4efcbe03"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.8129,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ9 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 135.2931
+                    },
+                    "uuid": "963e1684-5b95-4aa1-b2b1-f2424406b2d3"
+                },
+                {
+                    "description": "Pad 2 [OE] of SJ9 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 136.0551
+                    },
+                    "uuid": "974118e4-a72a-44c2-9689-14bed0ac3443"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.8129,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 135.2931
+                    },
+                    "uuid": "145937fa-80d3-4226-af6e-b6104d01a47e"
+                },
+                {
+                    "description": "Pad 1 [D8] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 134.5311
+                    },
+                    "uuid": "73b316ea-9483-4eb1-b6f6-216dfd571302"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.3529,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 135.2931
+                    },
+                    "uuid": "145937fa-80d3-4226-af6e-b6104d01a47e"
+                },
+                {
+                    "description": "Pad 2 [CLK] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 136.0551
+                    },
+                    "uuid": "498b7434-6759-4cb9-bfdb-dc48b26bffdb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.3529,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 161.7091
+                    },
+                    "uuid": "3efc7918-a3c5-4aa0-88ed-0744a4770172"
+                },
+                {
+                    "description": "Pad 1 [LAT] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "5a8787db-4812-4c56-b6e7-16717aeed50e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.3529,
+                "y": 161.3916
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 161.7091
+                    },
+                    "uuid": "3efc7918-a3c5-4aa0-88ed-0744a4770172"
+                },
+                {
+                    "description": "Pad 2 [D10] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 162.4711
+                    },
+                    "uuid": "e908d096-a7c4-4ad2-ad98-b18cfafa353c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.3529,
+                "y": 161.8869
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 135.2931
+                    },
+                    "uuid": "439496e3-30a7-487b-8fae-49b24e5b1463"
+                },
+                {
+                    "description": "Pad 1 [A2] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 134.5311
+                    },
+                    "uuid": "a9576860-f828-4f28-8653-f60fc900c4b0"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.8929,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [ADDR_C] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 136.0551
+                    },
+                    "uuid": "1e7b15d1-296b-46bf-be16-6d27c0ac5f5f"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 135.2931
+                    },
+                    "uuid": "439496e3-30a7-487b-8fae-49b24e5b1463"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.8929,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [ADDR_D] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 160.9471
+                    },
+                    "uuid": "20b298f7-ef0d-450f-b1cd-f09d97a8123e"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 161.7091
+                    },
+                    "uuid": "3391b6da-be7a-4fa3-8a37-271476df9d3f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.8929,
+                "y": 161.3916
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 161.7091
+                    },
+                    "uuid": "3391b6da-be7a-4fa3-8a37-271476df9d3f"
+                },
+                {
+                    "description": "Pad 2 [A3] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 162.4711
+                    },
+                    "uuid": "90f1fff7-fb6c-4eee-b014-da135f1660fc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.8929,
+                "y": 161.8869
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [A0] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 134.5311
+                    },
+                    "uuid": "2c15f33d-43c6-4055-98eb-a18b46fe3b77"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 135.2931
+                    },
+                    "uuid": "71ab152c-79da-4233-95af-bd0e425a550f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.4329,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 135.2931
+                    },
+                    "uuid": "71ab152c-79da-4233-95af-bd0e425a550f"
+                },
+                {
+                    "description": "Pad 2 [ADDR_A] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 136.0551
+                    },
+                    "uuid": "96292152-6fab-466c-b3f9-e22b51a3df67"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.4329,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [ADDR_B] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.9471
+                    },
+                    "uuid": "46957c0e-b27c-4407-ab4f-5d485b864544"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 161.7091
+                    },
+                    "uuid": "efca646c-090b-42bd-b85f-ba3b2cd30a43"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.4329,
+                "y": 161.3916
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [A1] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 162.4711
+                    },
+                    "uuid": "e7a27ed8-8378-4fa8-b308-b8adabb4a29a"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 161.7091
+                    },
+                    "uuid": "efca646c-090b-42bd-b85f-ba3b2cd30a43"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.4329,
+                "y": 161.8869
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [D7] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 134.5311
+                    },
+                    "uuid": "3e44e232-a47f-41e3-a727-29a2eecc0ff4"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 135.2931
+                    },
+                    "uuid": "609cfd76-d011-4c29-b625-3e241776e19c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.9729,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [B2] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 136.0551
+                    },
+                    "uuid": "38e5ba92-8659-40d7-b05b-e7f84d33a413"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 135.2931
+                    },
+                    "uuid": "609cfd76-d011-4c29-b625-3e241776e19c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.9729,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [D5] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 134.5311
+                    },
+                    "uuid": "9aef9793-41d2-4515-b5b6-c4ec90cb80f6"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 135.2931
+                    },
+                    "uuid": "d0a0b13a-ff40-47b4-89d3-0d4f9ac0d13e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.5129,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 135.2931
+                    },
+                    "uuid": "d0a0b13a-ff40-47b4-89d3-0d4f9ac0d13e"
+                },
+                {
+                    "description": "Pad 2 [R2] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 136.0551
+                    },
+                    "uuid": "e44273aa-46f6-4360-abd7-7dce7d8528d6"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.5129,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [G2] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 160.9471
+                    },
+                    "uuid": "8d00cbaa-137e-45e8-a7a2-2c83cfe7909c"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 161.7091
+                    },
+                    "uuid": "e38f7d3a-cba3-4598-ac34-bf9b7855e694"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.5129,
+                "y": 161.3916
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [D6] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 162.4711
+                    },
+                    "uuid": "4672e477-ddba-4d28-8876-291c227781bd"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 161.7091
+                    },
+                    "uuid": "e38f7d3a-cba3-4598-ac34-bf9b7855e694"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 217.5129,
+                "y": 161.8869
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [D4] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 134.5311
+                    },
+                    "uuid": "3fc2163b-396b-4e38-b743-3ad1b3509608"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 135.2931
+                    },
+                    "uuid": "5c2909a1-3cda-4073-88b2-9283099d5ad1"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 220.0529,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad WIRE [<no net>] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 135.2931
+                    },
+                    "uuid": "5c2909a1-3cda-4073-88b2-9283099d5ad1"
+                },
+                {
+                    "description": "Pad 2 [B1] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 136.0551
+                    },
+                    "uuid": "6d16174c-fd52-4abf-ab30-185b41eee4b5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 220.0529,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [D2] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 134.5311
+                    },
+                    "uuid": "3391bb94-57f8-4326-b6a9-b33e7717ea25"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 135.2931
+                    },
+                    "uuid": "daaa037e-0da5-472b-8ffb-b7c58fe37e63"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.5929,
+                "y": 134.9756
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [R1] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 136.0551
+                    },
+                    "uuid": "08a9542d-821b-4da9-847d-30dbdd738b3b"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 135.2931
+                    },
+                    "uuid": "daaa037e-0da5-472b-8ffb-b7c58fe37e63"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.5929,
+                "y": 135.4709
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [G1] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 160.9471
+                    },
+                    "uuid": "2e6cf871-1b68-4ac6-a2d1-84f85d3f1ce7"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 161.7091
+                    },
+                    "uuid": "dd635950-7451-4e32-80c2-772205709d18"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.5929,
+                "y": 161.3916
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [D3] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 162.4711
+                    },
+                    "uuid": "28593be5-842f-4942-a2d6-eeef4750eb0f"
+                },
+                {
+                    "description": "Pad WIRE [<no net>] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 161.7091
+                    },
+                    "uuid": "dd635950-7451-4e32-80c2-772205709d18"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 222.5929,
+                "y": 161.8869
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ2 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 134.0231
+                    },
+                    "uuid": "82d98c7d-4305-40e4-b3ee-61ad633f4ae4"
+                },
+                {
+                    "description": "Pad 2 [R1] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 136.0551
+                    },
+                    "uuid": "08a9542d-821b-4da9-847d-30dbdd738b3b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.4946,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ2 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 134.0231
+                    },
+                    "uuid": "82d98c7d-4305-40e4-b3ee-61ad633f4ae4"
+                },
+                {
+                    "description": "Pad 2 [R1] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 136.0551
+                    },
+                    "uuid": "08a9542d-821b-4da9-847d-30dbdd738b3b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.6945,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ9 on F.Mask",
+                    "pos": {
+                        "x": 205.6765,
+                        "y": 134.0231
+                    },
+                    "uuid": "a4d8b089-37fc-4bd2-86e4-fb511dd47e05"
+                },
+                {
+                    "description": "Track [D9] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 134.5311
+                    },
+                    "uuid": "09dadc3a-b965-4436-a0f3-a48be4e16b97"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.9145,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ9 on F.Mask",
+                    "pos": {
+                        "x": 205.6765,
+                        "y": 134.0231
+                    },
+                    "uuid": "a4d8b089-37fc-4bd2-86e4-fb511dd47e05"
+                },
+                {
+                    "description": "Track [D9] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 134.5311
+                    },
+                    "uuid": "09dadc3a-b965-4436-a0f3-a48be4e16b97"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.9145,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ12 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 160.4391
+                    },
+                    "uuid": "ed09c86a-fa07-49a7-93df-acafa729aaf3"
+                },
+                {
+                    "description": "Track [ADDR_B] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.9471
+                    },
+                    "uuid": "10585703-42ac-49a7-a44f-0088f36c6df2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.5345,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ12 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 160.4391
+                    },
+                    "uuid": "ed09c86a-fa07-49a7-93df-acafa729aaf3"
+                },
+                {
+                    "description": "Track [ADDR_B] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.9471
+                    },
+                    "uuid": "10585703-42ac-49a7-a44f-0088f36c6df2"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.5345,
+                "y": 161.5186
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ6 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 134.0231
+                    },
+                    "uuid": "1445b936-becb-45e0-87b0-cea8887e1567"
+                },
+                {
+                    "description": "Pad 1 [A0] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 134.5311
+                    },
+                    "uuid": "2c15f33d-43c6-4055-98eb-a18b46fe3b77"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.3346,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ6 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 134.0231
+                    },
+                    "uuid": "1445b936-becb-45e0-87b0-cea8887e1567"
+                },
+                {
+                    "description": "Pad 1 [A0] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 134.5311
+                    },
+                    "uuid": "2c15f33d-43c6-4055-98eb-a18b46fe3b77"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.5345,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ6 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 134.0231
+                    },
+                    "uuid": "1445b936-becb-45e0-87b0-cea8887e1567"
+                },
+                {
+                    "description": "Pad 2 [ADDR_A] of SJ6 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 136.0551
+                    },
+                    "uuid": "96292152-6fab-466c-b3f9-e22b51a3df67"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.5345,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ6 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 134.0231
+                    },
+                    "uuid": "1445b936-becb-45e0-87b0-cea8887e1567"
+                },
+                {
+                    "description": "Track [ADDR_A] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 136.0551
+                    },
+                    "uuid": "bd571c59-5d48-488c-a52a-263ff4e9d2a5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 212.5345,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ3 on F.Mask",
+                    "pos": {
+                        "x": 220.9165,
+                        "y": 134.0231
+                    },
+                    "uuid": "58610e59-5ce9-4a3b-b062-aba8ed623eee"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.7620 mm",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 134.5311
+                    },
+                    "uuid": "1cb8d2f5-21dc-4693-8098-277aae78a25c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.1545,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ3 on F.Mask",
+                    "pos": {
+                        "x": 220.9165,
+                        "y": 134.0231
+                    },
+                    "uuid": "58610e59-5ce9-4a3b-b062-aba8ed623eee"
+                },
+                {
+                    "description": "Track [D4] on F.Cu, length 0.7620 mm",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 134.5311
+                    },
+                    "uuid": "1cb8d2f5-21dc-4693-8098-277aae78a25c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.1545,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ7 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 134.0231
+                    },
+                    "uuid": "6ca18bd6-12b5-43b1-bc55-55639564890b"
+                },
+                {
+                    "description": "Pad 2 [ADDR_C] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 136.0551
+                    },
+                    "uuid": "1e7b15d1-296b-46bf-be16-6d27c0ac5f5f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.7946,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ7 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 134.0231
+                    },
+                    "uuid": "6ca18bd6-12b5-43b1-bc55-55639564890b"
+                },
+                {
+                    "description": "Pad 2 [ADDR_C] of SJ7 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 136.0551
+                    },
+                    "uuid": "1e7b15d1-296b-46bf-be16-6d27c0ac5f5f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ13 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 160.4391
+                    },
+                    "uuid": "7ee6ae44-5d28-4ce1-aa3e-73a94bfbb275"
+                },
+                {
+                    "description": "Pad 1 [ADDR_D] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 160.9471
+                    },
+                    "uuid": "20b298f7-ef0d-450f-b1cd-f09d97a8123e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 210.7946,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ13 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 160.4391
+                    },
+                    "uuid": "7ee6ae44-5d28-4ce1-aa3e-73a94bfbb275"
+                },
+                {
+                    "description": "Pad 1 [ADDR_D] of SJ13 on F.Cu",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 160.9471
+                    },
+                    "uuid": "20b298f7-ef0d-450f-b1cd-f09d97a8123e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 161.8996
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 160.4391
+                    },
+                    "uuid": "f47f77de-de03-4033-9506-ea1bd1708952"
+                },
+                {
+                    "description": "Track [D6] on F.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 162.4711
+                    },
+                    "uuid": "27faf832-1d12-4e89-aa0a-746dda480fb9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 161.8996
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 160.4391
+                    },
+                    "uuid": "f47f77de-de03-4033-9506-ea1bd1708952"
+                },
+                {
+                    "description": "Track [D6] on F.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 162.4711
+                    },
+                    "uuid": "27faf832-1d12-4e89-aa0a-746dda480fb9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ10 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 160.4391
+                    },
+                    "uuid": "8881a0a6-778e-4805-bb9d-b37bc2601c3a"
+                },
+                {
+                    "description": "Pad 2 [D3] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 162.4711
+                    },
+                    "uuid": "28593be5-842f-4942-a2d6-eeef4750eb0f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.4946,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ10 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 160.4391
+                    },
+                    "uuid": "8881a0a6-778e-4805-bb9d-b37bc2601c3a"
+                },
+                {
+                    "description": "Pad 2 [D3] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 162.4711
+                    },
+                    "uuid": "28593be5-842f-4942-a2d6-eeef4750eb0f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.6945,
+                "y": 161.5186
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ10 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 160.4391
+                    },
+                    "uuid": "8881a0a6-778e-4805-bb9d-b37bc2601c3a"
+                },
+                {
+                    "description": "Pad 1 [G1] of SJ10 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 160.9471
+                    },
+                    "uuid": "2e6cf871-1b68-4ac6-a2d1-84f85d3f1ce7"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 223.4946,
+                "y": 161.8996
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ2 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 134.0231
+                    },
+                    "uuid": "82d98c7d-4305-40e4-b3ee-61ad633f4ae4"
+                },
+                {
+                    "description": "Pad 1 [D2] of SJ2 on F.Cu",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 134.5311
+                    },
+                    "uuid": "3391bb94-57f8-4326-b6a9-b33e7717ea25"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.6945,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ4 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 134.0231
+                    },
+                    "uuid": "73604c1c-77b7-4c40-b15a-6b09df7f2a9c"
+                },
+                {
+                    "description": "Track [D5] on F.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 134.5311
+                    },
+                    "uuid": "35a18fa2-1150-4aac-a29b-941d3b99c817"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ4 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 134.0231
+                    },
+                    "uuid": "73604c1c-77b7-4c40-b15a-6b09df7f2a9c"
+                },
+                {
+                    "description": "Track [D5] on F.Cu, length 0.5080 mm",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 134.5311
+                    },
+                    "uuid": "35a18fa2-1150-4aac-a29b-941d3b99c817"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ5 on F.Mask",
+                    "pos": {
+                        "x": 215.8365,
+                        "y": 134.0231
+                    },
+                    "uuid": "a40a8cee-4ce5-479a-8425-ac7342d038b0"
+                },
+                {
+                    "description": "Pad 2 [B2] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 136.0551
+                    },
+                    "uuid": "38e5ba92-8659-40d7-b05b-e7f84d33a413"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.8746,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ5 on F.Mask",
+                    "pos": {
+                        "x": 215.8365,
+                        "y": 134.0231
+                    },
+                    "uuid": "a40a8cee-4ce5-479a-8425-ac7342d038b0"
+                },
+                {
+                    "description": "Pad 2 [B2] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 136.0551
+                    },
+                    "uuid": "38e5ba92-8659-40d7-b05b-e7f84d33a413"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.0745,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ13 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 160.4391
+                    },
+                    "uuid": "7ee6ae44-5d28-4ce1-aa3e-73a94bfbb275"
+                },
+                {
+                    "description": "Track [ADDR_D] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 160.9471
+                    },
+                    "uuid": "3aaa222a-2b27-486d-a5fb-b440b3ed6e10"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 161.5186
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ13 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 160.4391
+                    },
+                    "uuid": "7ee6ae44-5d28-4ce1-aa3e-73a94bfbb275"
+                },
+                {
+                    "description": "Track [ADDR_D] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 160.9471
+                    },
+                    "uuid": "3aaa222a-2b27-486d-a5fb-b440b3ed6e10"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ5 on F.Mask",
+                    "pos": {
+                        "x": 215.8365,
+                        "y": 134.0231
+                    },
+                    "uuid": "a40a8cee-4ce5-479a-8425-ac7342d038b0"
+                },
+                {
+                    "description": "Pad 1 [D7] of SJ5 on F.Cu",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 134.5311
+                    },
+                    "uuid": "3e44e232-a47f-41e3-a727-29a2eecc0ff4"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.0745,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ3 on F.Mask",
+                    "pos": {
+                        "x": 220.9165,
+                        "y": 134.0231
+                    },
+                    "uuid": "58610e59-5ce9-4a3b-b062-aba8ed623eee"
+                },
+                {
+                    "description": "Pad 1 [D4] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 134.5311
+                    },
+                    "uuid": "3fc2163b-396b-4e38-b743-3ad1b3509608"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.9546,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ3 on F.Mask",
+                    "pos": {
+                        "x": 220.9165,
+                        "y": 134.0231
+                    },
+                    "uuid": "58610e59-5ce9-4a3b-b062-aba8ed623eee"
+                },
+                {
+                    "description": "Pad 1 [D4] of SJ3 on F.Cu",
+                    "pos": {
+                        "x": 220.1545,
+                        "y": 134.5311
+                    },
+                    "uuid": "3fc2163b-396b-4e38-b743-3ad1b3509608"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 220.1545,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 160.4391
+                    },
+                    "uuid": "f47f77de-de03-4033-9506-ea1bd1708952"
+                },
+                {
+                    "description": "Pad 2 [D6] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 162.4711
+                    },
+                    "uuid": "4672e477-ddba-4d28-8876-291c227781bd"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.4146,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ1 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 160.4391
+                    },
+                    "uuid": "f47f77de-de03-4033-9506-ea1bd1708952"
+                },
+                {
+                    "description": "Pad 2 [D6] of SJ1 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 162.4711
+                    },
+                    "uuid": "4672e477-ddba-4d28-8876-291c227781bd"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 161.5186
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ12 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 160.4391
+                    },
+                    "uuid": "ed09c86a-fa07-49a7-93df-acafa729aaf3"
+                },
+                {
+                    "description": "Pad 1 [ADDR_B] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.9471
+                    },
+                    "uuid": "46957c0e-b27c-4407-ab4f-5d485b864544"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.3346,
+                "y": 161.8996
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ12 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 160.4391
+                    },
+                    "uuid": "ed09c86a-fa07-49a7-93df-acafa729aaf3"
+                },
+                {
+                    "description": "Pad 1 [ADDR_B] of SJ12 on F.Cu",
+                    "pos": {
+                        "x": 212.5345,
+                        "y": 160.9471
+                    },
+                    "uuid": "46957c0e-b27c-4407-ab4f-5d485b864544"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.3346,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ8 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 134.0231
+                    },
+                    "uuid": "5d104f05-0006-4852-8702-07e5410b4a78"
+                },
+                {
+                    "description": "Pad 2 [CLK] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 136.0551
+                    },
+                    "uuid": "498b7434-6759-4cb9-bfdb-dc48b26bffdb"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.2546,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ8 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 134.0231
+                    },
+                    "uuid": "5d104f05-0006-4852-8702-07e5410b4a78"
+                },
+                {
+                    "description": "Pad 2 [CLK] of SJ8 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 136.0551
+                    },
+                    "uuid": "498b7434-6759-4cb9-bfdb-dc48b26bffdb"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 135.1026
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Pad 1 [LAT] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "5a8787db-4812-4c56-b6e7-16717aeed50e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 161.8996
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Pad 1 [LAT] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "5a8787db-4812-4c56-b6e7-16717aeed50e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 208.2546,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Pad 1 [LAT] of SJ14 on F.Cu",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "5a8787db-4812-4c56-b6e7-16717aeed50e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.3275,
+                "y": 161.9631
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Track [D10] on F.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 207.3275,
+                        "y": 162.5981
+                    },
+                    "uuid": "5b22a092-1dcf-41c9-8a09-bb9dd8a8233b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Track [LAT] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "817523d7-4c4b-47c7-95f3-b03f74174246"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 161.5186
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ14 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 160.4391
+                    },
+                    "uuid": "4fccb09b-3fc9-461c-a8e8-7f0d72546cfd"
+                },
+                {
+                    "description": "Track [LAT] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 160.9471
+                    },
+                    "uuid": "817523d7-4c4b-47c7-95f3-b03f74174246"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.391,
+                "y": 161.7726
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ8 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 134.0231
+                    },
+                    "uuid": "5d104f05-0006-4852-8702-07e5410b4a78"
+                },
+                {
+                    "description": "Track [CLK] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 136.0551
+                    },
+                    "uuid": "5d0b3a6f-0548-4b4c-a7ba-73c7822df66e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ8 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 134.0231
+                    },
+                    "uuid": "5d104f05-0006-4852-8702-07e5410b4a78"
+                },
+                {
+                    "description": "Track [CLK] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 207.4545,
+                        "y": 136.0551
+                    },
+                    "uuid": "5d0b3a6f-0548-4b4c-a7ba-73c7822df66e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 207.4545,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ7 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 134.0231
+                    },
+                    "uuid": "6ca18bd6-12b5-43b1-bc55-55639564890b"
+                },
+                {
+                    "description": "Track [ADDR_C] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 136.0551
+                    },
+                    "uuid": "66bff7ee-04ea-45fc-9761-29a30365a550"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ7 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 134.0231
+                    },
+                    "uuid": "6ca18bd6-12b5-43b1-bc55-55639564890b"
+                },
+                {
+                    "description": "Track [ADDR_C] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 209.9945,
+                        "y": 136.0551
+                    },
+                    "uuid": "66bff7ee-04ea-45fc-9761-29a30365a550"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.9945,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ2 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 134.0231
+                    },
+                    "uuid": "82d98c7d-4305-40e4-b3ee-61ad633f4ae4"
+                },
+                {
+                    "description": "Track [D2] on F.Cu, length 9.1440 mm",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 134.5311
+                    },
+                    "uuid": "6cde39ce-a5e7-4b4e-995f-a584e55d5523"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.6945,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ4 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 134.0231
+                    },
+                    "uuid": "73604c1c-77b7-4c40-b15a-6b09df7f2a9c"
+                },
+                {
+                    "description": "Pad 1 [D5] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 134.5311
+                    },
+                    "uuid": "9aef9793-41d2-4515-b5b6-c4ec90cb80f6"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.6145,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ4 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 134.0231
+                    },
+                    "uuid": "73604c1c-77b7-4c40-b15a-6b09df7f2a9c"
+                },
+                {
+                    "description": "Pad 1 [D5] of SJ4 on F.Cu",
+                    "pos": {
+                        "x": 217.6145,
+                        "y": 134.5311
+                    },
+                    "uuid": "9aef9793-41d2-4515-b5b6-c4ec90cb80f6"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.4146,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ10 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 160.4391
+                    },
+                    "uuid": "8881a0a6-778e-4805-bb9d-b37bc2601c3a"
+                },
+                {
+                    "description": "Track [D3] on F.Cu, length 6.6040 mm",
+                    "pos": {
+                        "x": 222.6945,
+                        "y": 162.4711
+                    },
+                    "uuid": "7e302084-4a7b-4ea3-9593-2dc08164baef"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.6945,
+                "y": 161.7091
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ5 on F.Mask",
+                    "pos": {
+                        "x": 215.8365,
+                        "y": 134.0231
+                    },
+                    "uuid": "a40a8cee-4ce5-479a-8425-ac7342d038b0"
+                },
+                {
+                    "description": "Track [D7] on F.Cu, length 4.4901 mm",
+                    "pos": {
+                        "x": 215.0745,
+                        "y": 134.5311
+                    },
+                    "uuid": "884459bd-e1ec-41db-ac86-9d40728c3524"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.0745,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ9 on F.Mask",
+                    "pos": {
+                        "x": 205.6765,
+                        "y": 134.0231
+                    },
+                    "uuid": "a4d8b089-37fc-4bd2-86e4-fb511dd47e05"
+                },
+                {
+                    "description": "Track [OE] on F.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 136.0551
+                    },
+                    "uuid": "8d243217-efdb-4660-bad1-7d67fd5e6dc5"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.9145,
+                "y": 135.4836
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Polygon of SJ9 on F.Mask",
+                    "pos": {
+                        "x": 205.6765,
+                        "y": 134.0231
+                    },
+                    "uuid": "a4d8b089-37fc-4bd2-86e4-fb511dd47e05"
+                },
+                {
+                    "description": "Pad 2 [OE] of SJ9 on F.Cu",
+                    "pos": {
+                        "x": 204.9145,
+                        "y": 136.0551
+                    },
+                    "uuid": "974118e4-a72a-44c2-9689-14bed0ac3443"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 205.7146,
+                "y": 135.2931
+            },
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 182.9435,
+                        "y": 128.5621
+                    },
+                    "uuid": "f5642659-0166-4142-a910-a9256af4b08c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 182.9435,
+                "y": 128.5621
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 182.9435,
+                        "y": 122.7201
+                    },
+                    "uuid": "dc02432f-0db9-4255-aa97-3b16df8aa8fd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 182.9435,
+                "y": 122.7201
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 180.5305,
+                        "y": 122.7201
+                    },
+                    "uuid": "97fbb95f-190d-4396-aac9-abd7989df7db"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 180.5305,
+                "y": 122.7201
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 180.5305,
+                        "y": 122.7201
+                    },
+                    "uuid": "0791f0f9-5d42-4db1-85ca-7f573e82970e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 180.5305,
+                "y": 122.7201
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 180.4035,
+                        "y": 128.3081
+                    },
+                    "uuid": "ac255c0d-ff11-4d4e-96a9-ba6338604027"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 180.4035,
+                "y": 128.3081
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Line width out of range (board setup constraints silk line width min width 0.0800 mm; actual 0.0508 mm)",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 180.4035,
+                        "y": 128.3081
+                    },
+                    "uuid": "cc2e2152-15c1-4f4c-9da3-6d259ccf61d9"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 180.4035,
+                "y": 128.3081
+            },
+            "severity": "warning",
+            "type": "line_width"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ1",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 160.0581
+                    },
+                    "uuid": "e42c7cc5-c1b5-44e1-8f9e-67d9c63603da"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 218.8845,
+                "y": 160.0581
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 203.5683,
+                        "y": 136.5123
+                    },
+                    "uuid": "384ce645-f558-4679-a167-860fd651abc1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.5683,
+                "y": 136.5123
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ3",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 133.6421
+                    },
+                    "uuid": "35c3850b-fe78-4d56-99b6-717a13dc02d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 221.4245,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ5",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 133.6421
+                    },
+                    "uuid": "7c1eaa34-0845-47f6-a2dd-934e06aff669"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 216.3445,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ2",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 133.6421
+                    },
+                    "uuid": "fc35e43d-84ec-4418-8c66-4f944927230e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 223.9645,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6985 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 240.1307,
+                        "y": 129.8899
+                    },
+                    "uuid": "bba0d8a0-7ff7-4727-8126-2e78f1519651"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 240.1307,
+                "y": 129.8899
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ7",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 133.6421
+                    },
+                    "uuid": "53e25fe8-7f0f-43bf-8263-9baa6e851a6e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.2645,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ14",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 160.0581
+                    },
+                    "uuid": "81cb6111-aaaf-46c4-9cac-fe490230c333"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.7245,
+                "y": 160.0581
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP15",
+                    "pos": {
+                        "x": 223.8645,
+                        "y": 151.1761
+                    },
+                    "uuid": "71197016-6002-4259-b7b2-20061155920a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 223.8645,
+                "y": 151.1761
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ13",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 160.0581
+                    },
+                    "uuid": "b52fa2c5-0fb6-438b-90c1-fe4beb0b9e97"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.2645,
+                "y": 160.0581
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP6",
+                    "pos": {
+                        "x": 209.3547,
+                        "y": 129.7899
+                    },
+                    "uuid": "1bf13f14-b542-46ba-8973-b8e6d212b60b"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 209.3547,
+                "y": 129.7899
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6985 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP4",
+                    "pos": {
+                        "x": 219.3383,
+                        "y": 167.2923
+                    },
+                    "uuid": "053142ec-dc89-45ef-823e-5360b9edd63c"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 219.3383,
+                "y": 167.2923
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP3",
+                    "pos": {
+                        "x": 224.0407,
+                        "y": 160.4899
+                    },
+                    "uuid": "2e841bab-fce4-41f8-aafe-b39d4d705dc5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 224.0407,
+                "y": 160.4899
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ12",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 160.0581
+                    },
+                    "uuid": "85b513b3-b79a-4bc4-875e-199970cfa612"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.8045,
+                "y": 160.0581
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6985 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP8",
+                    "pos": {
+                        "x": 236.9583,
+                        "y": 167.2923
+                    },
+                    "uuid": "d992564b-f7eb-4efc-8fd6-51e0591c5206"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 236.9583,
+                "y": 167.2923
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ10",
+                    "pos": {
+                        "x": 223.9645,
+                        "y": 160.0581
+                    },
+                    "uuid": "3214e443-b761-4d4c-bb1c-f3dab16fdac5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 223.9645,
+                "y": 160.0581
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ6",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 133.6421
+                    },
+                    "uuid": "e82754ba-65bb-473b-a8f2-6886cbcfbf1a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 213.8045,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ4",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 133.6421
+                    },
+                    "uuid": "8af8b078-da80-4f7c-a2ca-5c6c07cff494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 218.8845,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ9",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 133.6421
+                    },
+                    "uuid": "d01696ec-742d-47a6-8c97-ece9399e17a4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.1845,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SJ8",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 133.6421
+                    },
+                    "uuid": "2a4c2296-08f5-4f3e-89b6-c8ace3c347fd"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.7245,
+                "y": 133.6421
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'Reset' on F.Silkscreen",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 129.1971
+                    },
+                    "uuid": "49590b39-69f7-4ed0-87ce-df257f8b7fe6"
+                },
+                {
+                    "description": "Reference field of S4",
+                    "pos": {
+                        "x": 184.7215,
+                        "y": 129.1971
+                    },
+                    "uuid": "efe27ff2-e422-4bcd-8996-e85669df62d0"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 182.880731,
+                "y": 129.881022
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ8 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.4385,
+                        "y": 136.6901
+                    },
+                    "uuid": "148e9d20-525b-4fae-824f-74d0facff206"
+                },
+                {
+                    "description": "Reference field of SJ9",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 133.6421
+                    },
+                    "uuid": "d01696ec-742d-47a6-8c97-ece9399e17a4"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.4385,
+                "y": 134.246158
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ9",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 133.6421
+                    },
+                    "uuid": "d01696ec-742d-47a6-8c97-ece9399e17a4"
+                },
+                {
+                    "description": "Arc of SJ8 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.6925,
+                        "y": 133.8961
+                    },
+                    "uuid": "e12d49b1-2061-4562-8ab8-76645338e6af"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.4385,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ9 on F.Silkscreen",
+                    "pos": {
+                        "x": 203.8985,
+                        "y": 136.6901
+                    },
+                    "uuid": "14f0b8b0-dd20-4f66-8836-c23279377c9d"
+                },
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 203.5683,
+                        "y": 136.5123
+                    },
+                    "uuid": "384ce645-f558-4679-a167-860fd651abc1"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 203.8985,
+                "y": 135.756629
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of JP3",
+                    "pos": {
+                        "x": 224.0407,
+                        "y": 160.4899
+                    },
+                    "uuid": "2e841bab-fce4-41f8-aafe-b39d4d705dc5"
+                },
+                {
+                    "description": "Segment of SJ10 on F.Silkscreen",
+                    "pos": {
+                        "x": 223.7105,
+                        "y": 160.3121
+                    },
+                    "uuid": "3ec973e4-a95f-4c68-9275-7a002c5c3385"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 223.7105,
+                "y": 160.636311
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of SJ12 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.7725,
+                        "y": 160.3121
+                    },
+                    "uuid": "95dc9047-4feb-4dec-96f2-5d31c97f700d"
+                },
+                {
+                    "description": "Reference field of SJ13",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 160.0581
+                    },
+                    "uuid": "b52fa2c5-0fb6-438b-90c1-fe4beb0b9e97"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.5185,
+                "y": 160.3121
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ12 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.5185,
+                        "y": 163.1061
+                    },
+                    "uuid": "1c1bbc61-a214-495e-a0d6-65232e2b8800"
+                },
+                {
+                    "description": "Reference field of SJ13",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 160.0581
+                    },
+                    "uuid": "b52fa2c5-0fb6-438b-90c1-fe4beb0b9e97"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.5185,
+                "y": 160.344779
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ13 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.9785,
+                        "y": 163.1061
+                    },
+                    "uuid": "2608c065-0969-42a1-94b2-39eee2aa3605"
+                },
+                {
+                    "description": "Reference field of SJ14",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 160.0581
+                    },
+                    "uuid": "81cb6111-aaaf-46c4-9cac-fe490230c333"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.9785,
+                "y": 161.582557
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ14",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 160.0581
+                    },
+                    "uuid": "81cb6111-aaaf-46c4-9cac-fe490230c333"
+                },
+                {
+                    "description": "Arc of SJ13 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.2325,
+                        "y": 160.3121
+                    },
+                    "uuid": "9d1a61e8-e228-4a08-8a50-87e7fbd23a12"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.9785,
+                "y": 160.3121
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ8",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 133.6421
+                    },
+                    "uuid": "2a4c2296-08f5-4f3e-89b6-c8ace3c347fd"
+                },
+                {
+                    "description": "Segment of SJ7 on F.Silkscreen",
+                    "pos": {
+                        "x": 208.9785,
+                        "y": 136.6901
+                    },
+                    "uuid": "b8cd85fd-3f4d-45a5-8b8d-a907913f465e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.812105,
+                "y": 135.356984
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ6 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.5185,
+                        "y": 136.6901
+                    },
+                    "uuid": "1194d2a3-ae79-48f9-ac3d-a4ae9e43732d"
+                },
+                {
+                    "description": "Reference field of SJ7",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 133.6421
+                    },
+                    "uuid": "53e25fe8-7f0f-43bf-8263-9baa6e851a6e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.5185,
+                "y": 135.356984
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ5 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.0585,
+                        "y": 136.6901
+                    },
+                    "uuid": "12aefe99-e0af-4e91-a13e-b4bfcf3ba1af"
+                },
+                {
+                    "description": "Reference field of SJ6",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 133.6421
+                    },
+                    "uuid": "e82754ba-65bb-473b-a8f2-6886cbcfbf1a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.0585,
+                "y": 135.356984
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ5",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 133.6421
+                    },
+                    "uuid": "7c1eaa34-0845-47f6-a2dd-934e06aff669"
+                },
+                {
+                    "description": "Segment of SJ4 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.5985,
+                        "y": 136.6901
+                    },
+                    "uuid": "f7525041-5f67-492a-ad61-f676ee12a36e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 216.5985,
+                "y": 135.369
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ3 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.1385,
+                        "y": 136.6901
+                    },
+                    "uuid": "08f359e6-2a34-44b3-8bdc-23e425a13718"
+                },
+                {
+                    "description": "Reference field of SJ4",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 133.6421
+                    },
+                    "uuid": "8af8b078-da80-4f7c-a2ca-5c6c07cff494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 219.1385,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SJ2 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.6785,
+                        "y": 136.6901
+                    },
+                    "uuid": "00bfe7a8-bd2d-4a68-9d1d-1cf19b97cb0d"
+                },
+                {
+                    "description": "Reference field of SJ3",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 133.6421
+                    },
+                    "uuid": "35c3850b-fe78-4d56-99b6-717a13dc02d5"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 221.6785,
+                "y": 135.356984
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ3",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 133.6421
+                    },
+                    "uuid": "35c3850b-fe78-4d56-99b6-717a13dc02d5"
+                },
+                {
+                    "description": "Arc of SJ2 on F.Silkscreen",
+                    "pos": {
+                        "x": 221.9325,
+                        "y": 133.8961
+                    },
+                    "uuid": "87958fbb-14a7-493f-9c36-2705e2037ae0"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 221.6785,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of SJ3 on F.Silkscreen",
+                    "pos": {
+                        "x": 219.3925,
+                        "y": 133.8961
+                    },
+                    "uuid": "5117b7f6-b276-45dc-9264-3a08d5ba34e4"
+                },
+                {
+                    "description": "Reference field of SJ4",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 133.6421
+                    },
+                    "uuid": "8af8b078-da80-4f7c-a2ca-5c6c07cff494"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 219.1385,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of SJ4 on F.Silkscreen",
+                    "pos": {
+                        "x": 216.8525,
+                        "y": 133.8961
+                    },
+                    "uuid": "6220c3f3-de61-4f44-8234-347ff344cf47"
+                },
+                {
+                    "description": "Reference field of SJ5",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 133.6421
+                    },
+                    "uuid": "7c1eaa34-0845-47f6-a2dd-934e06aff669"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 216.5985,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of SJ5 on F.Silkscreen",
+                    "pos": {
+                        "x": 214.3125,
+                        "y": 133.8961
+                    },
+                    "uuid": "c08b92d4-8fff-40de-938a-c581f26a4668"
+                },
+                {
+                    "description": "Reference field of SJ6",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 133.6421
+                    },
+                    "uuid": "e82754ba-65bb-473b-a8f2-6886cbcfbf1a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 214.0585,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Arc of SJ6 on F.Silkscreen",
+                    "pos": {
+                        "x": 211.7725,
+                        "y": 133.8961
+                    },
+                    "uuid": "4898acf2-7ab2-498d-bcfc-6295d7ae9cc7"
+                },
+                {
+                    "description": "Reference field of SJ7",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 133.6421
+                    },
+                    "uuid": "53e25fe8-7f0f-43bf-8263-9baa6e851a6e"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 211.5185,
+                "y": 133.8961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SJ8",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 133.6421
+                    },
+                    "uuid": "2a4c2296-08f5-4f3e-89b6-c8ace3c347fd"
+                },
+                {
+                    "description": "Arc of SJ7 on F.Silkscreen",
+                    "pos": {
+                        "x": 209.2325,
+                        "y": 133.8961
+                    },
+                    "uuid": "4dd6e9c3-9ef2-48dd-a997-869566df8815"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 208.979631,
+                "y": 133.872151
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 180.5305,
+                        "y": 122.4661
+                    },
+                    "uuid": "68233eb2-687f-4bef-8fef-c54535d1c14e"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of S4",
+                    "pos": {
+                        "x": 178.4223,
+                        "y": 123.2535
+                    },
+                    "uuid": "fc262f82-a8bf-410e-ac67-a787a16433b0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 179.4988,
+                "y": 122.504002
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 179.5145,
+                        "y": 128.5621
+                    },
+                    "uuid": "30ad65be-b7d0-4171-aa4b-bdbc9a0a1849"
+                },
+                {
+                    "description": "PTH pad 2 [~{RESET}] of S4",
+                    "pos": {
+                        "x": 178.4223,
+                        "y": 127.7747
+                    },
+                    "uuid": "bef10a3b-2ad9-49bf-9bac-ab30eae02bab"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 179.4988,
+                "y": 128.524198
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 182.9435,
+                        "y": 128.5621
+                    },
+                    "uuid": "549d6a69-5c7e-4ac0-89db-d6f8ca133240"
+                },
+                {
+                    "description": "PTH pad 1 [~{RESET}] of S4",
+                    "pos": {
+                        "x": 184.9247,
+                        "y": 127.7747
+                    },
+                    "uuid": "5418e66f-30a8-4bbb-9c53-191dc6f42386"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 183.8482,
+                "y": 128.524198
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of S4 on F.Silkscreen",
+                    "pos": {
+                        "x": 183.8325,
+                        "y": 122.4661
+                    },
+                    "uuid": "cf102561-9358-4fa9-9779-4c9d87adfe21"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of S4",
+                    "pos": {
+                        "x": 184.9247,
+                        "y": 123.2535
+                    },
+                    "uuid": "8ad23ddf-3ba7-4051-b40a-8dfe7919f05e"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 183.8482,
+                "y": 122.504002
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (13)",
+                    "pos": {
+                        "x": 205.8035,
+                        "y": 125.6411
+                    },
+                    "uuid": "d26ce06d-2732-4bfc-af0a-d56206c88080"
+                },
+                {
+                    "description": "PTH pad D12 [D12] of U$41",
+                    "pos": {
+                        "x": 207.2005,
+                        "y": 124.3711
+                    },
+                    "uuid": "caa8dc1c-dc90-49a7-a1df-72d21ce9e31c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.880714,
+                "y": 124.587761
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ9",
+                    "pos": {
+                        "x": 206.1845,
+                        "y": 133.6421
+                    },
+                    "uuid": "d01696ec-742d-47a6-8c97-ece9399e17a4"
+                },
+                {
+                    "description": "Polygon of SJ8 on F.Mask",
+                    "pos": {
+                        "x": 208.2165,
+                        "y": 134.0231
+                    },
+                    "uuid": "5d104f05-0006-4852-8702-07e5410b4a78"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 206.843388,
+                "y": 134.0231
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of JP2",
+                    "pos": {
+                        "x": 203.5683,
+                        "y": 136.5123
+                    },
+                    "uuid": "384ce645-f558-4679-a167-860fd651abc1"
+                },
+                {
+                    "description": "Polygon of SJ9 on F.Mask",
+                    "pos": {
+                        "x": 205.6765,
+                        "y": 134.0231
+                    },
+                    "uuid": "a4d8b089-37fc-4bd2-86e4-fb511dd47e05"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 204.331047,
+                "y": 136.423125
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of JP3",
+                    "pos": {
+                        "x": 224.0407,
+                        "y": 160.4899
+                    },
+                    "uuid": "2e841bab-fce4-41f8-aafe-b39d4d705dc5"
+                },
+                {
+                    "description": "Polygon of SJ10 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 160.4391
+                    },
+                    "uuid": "8881a0a6-778e-4805-bb9d-b37bc2601c3a"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.801883,
+                "y": 161.180525
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ13",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 160.0581
+                    },
+                    "uuid": "b52fa2c5-0fb6-438b-90c1-fe4beb0b9e97"
+                },
+                {
+                    "description": "Polygon of SJ12 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 160.4391
+                    },
+                    "uuid": "ed09c86a-fa07-49a7-93df-acafa729aaf3"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.859912,
+                "y": 161.614294
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ14",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 160.0581
+                    },
+                    "uuid": "81cb6111-aaaf-46c4-9cac-fe490230c333"
+                },
+                {
+                    "description": "Polygon of SJ13 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 160.4391
+                    },
+                    "uuid": "7ee6ae44-5d28-4ce1-aa3e-73a94bfbb275"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.2325,
+                "y": 161.585158
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ8",
+                    "pos": {
+                        "x": 208.7245,
+                        "y": 133.6421
+                    },
+                    "uuid": "2a4c2296-08f5-4f3e-89b6-c8ace3c347fd"
+                },
+                {
+                    "description": "Polygon of SJ7 on F.Mask",
+                    "pos": {
+                        "x": 210.7565,
+                        "y": 134.0231
+                    },
+                    "uuid": "6ca18bd6-12b5-43b1-bc55-55639564890b"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.383388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ7",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 133.6421
+                    },
+                    "uuid": "53e25fe8-7f0f-43bf-8263-9baa6e851a6e"
+                },
+                {
+                    "description": "Polygon of SJ6 on F.Mask",
+                    "pos": {
+                        "x": 213.2965,
+                        "y": 134.0231
+                    },
+                    "uuid": "1445b936-becb-45e0-87b0-cea8887e1567"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.923388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ6",
+                    "pos": {
+                        "x": 213.8045,
+                        "y": 133.6421
+                    },
+                    "uuid": "e82754ba-65bb-473b-a8f2-6886cbcfbf1a"
+                },
+                {
+                    "description": "Polygon of SJ5 on F.Mask",
+                    "pos": {
+                        "x": 215.8365,
+                        "y": 134.0231
+                    },
+                    "uuid": "a40a8cee-4ce5-479a-8425-ac7342d038b0"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 214.463388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ5",
+                    "pos": {
+                        "x": 216.3445,
+                        "y": 133.6421
+                    },
+                    "uuid": "7c1eaa34-0845-47f6-a2dd-934e06aff669"
+                },
+                {
+                    "description": "Polygon of SJ4 on F.Mask",
+                    "pos": {
+                        "x": 218.3765,
+                        "y": 134.0231
+                    },
+                    "uuid": "73604c1c-77b7-4c40-b15a-6b09df7f2a9c"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 217.003388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ4",
+                    "pos": {
+                        "x": 218.8845,
+                        "y": 133.6421
+                    },
+                    "uuid": "8af8b078-da80-4f7c-a2ca-5c6c07cff494"
+                },
+                {
+                    "description": "Polygon of SJ3 on F.Mask",
+                    "pos": {
+                        "x": 220.9165,
+                        "y": 134.0231
+                    },
+                    "uuid": "58610e59-5ce9-4a3b-b062-aba8ed623eee"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 219.543388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of SJ3",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 133.6421
+                    },
+                    "uuid": "35c3850b-fe78-4d56-99b6-717a13dc02d5"
+                },
+                {
+                    "description": "Polygon of SJ2 on F.Mask",
+                    "pos": {
+                        "x": 223.4565,
+                        "y": 134.0231
+                    },
+                    "uuid": "82d98c7d-4305-40e4-b3ee-61ad633f4ae4"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.083388,
+                "y": 135.388722
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (11)",
+                    "pos": {
+                        "x": 210.8835,
+                        "y": 125.6411
+                    },
+                    "uuid": "1920b6fc-a312-4ccc-bf18-074e08442600"
+                },
+                {
+                    "description": "PTH pad D10 [D10] of U$41",
+                    "pos": {
+                        "x": 212.2805,
+                        "y": 124.3711
+                    },
+                    "uuid": "41bd12f2-588a-48ac-8a39-4eb46de628d9"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 211.3915,
+                "y": 124.723298
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (12)",
+                    "pos": {
+                        "x": 208.3435,
+                        "y": 125.6411
+                    },
+                    "uuid": "5ef7ac7b-cc54-4a25-9c65-071f567de102"
+                },
+                {
+                    "description": "PTH pad D11 [D11] of U$41",
+                    "pos": {
+                        "x": 209.7405,
+                        "y": 124.3711
+                    },
+                    "uuid": "ae8335da-9291-4518-92a2-c88e23136f2d"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 209.598756,
+                "y": 124.587761
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (10)",
+                    "pos": {
+                        "x": 213.4235,
+                        "y": 125.6411
+                    },
+                    "uuid": "b25a57d7-0d4c-41dc-a9dc-e299b34c6505"
+                },
+                {
+                    "description": "PTH pad D9 [D9] of U$41",
+                    "pos": {
+                        "x": 214.8205,
+                        "y": 124.3711
+                    },
+                    "uuid": "8f6f15b4-5897-48cd-b163-d809a06fd223"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 213.9315,
+                "y": 124.587761
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (9)",
+                    "pos": {
+                        "x": 215.4555,
+                        "y": 125.6411
+                    },
+                    "uuid": "f8b9cc52-d592-42c4-b3a9-3bc00743378b"
+                },
+                {
+                    "description": "PTH pad D9 [D9] of U$41",
+                    "pos": {
+                        "x": 214.8205,
+                        "y": 124.3711
+                    },
+                    "uuid": "8f6f15b4-5897-48cd-b163-d809a06fd223"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 215.685023,
+                "y": 124.763813
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (8)",
+                    "pos": {
+                        "x": 217.9955,
+                        "y": 125.6411
+                    },
+                    "uuid": "a76969b6-9cb2-4a96-b08d-af02c062b98c"
+                },
+                {
+                    "description": "PTH pad D8 [D8] of U$41",
+                    "pos": {
+                        "x": 217.3605,
+                        "y": 124.3711
+                    },
+                    "uuid": "66bacfbf-32c8-4db6-bb5d-424505910503"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 218.2495,
+                "y": 124.676782
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (7)",
+                    "pos": {
+                        "x": 222.0595,
+                        "y": 125.6411
+                    },
+                    "uuid": "8d9864c8-06b2-46d2-89f1-110033600a48"
+                },
+                {
+                    "description": "PTH pad D7 [D7] of U$41",
+                    "pos": {
+                        "x": 221.4245,
+                        "y": 124.3711
+                    },
+                    "uuid": "391c493d-3e79-41b9-bfc8-cda7bd754a4f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 222.246504,
+                "y": 124.587761
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (5)",
+                    "pos": {
+                        "x": 227.1395,
+                        "y": 125.6411
+                    },
+                    "uuid": "808bce25-ebf9-46aa-9a84-9213d71fa280"
+                },
+                {
+                    "description": "PTH pad D5 [D5] of U$41",
+                    "pos": {
+                        "x": 226.5045,
+                        "y": 124.3711
+                    },
+                    "uuid": "c15d5824-3e69-41dd-8f2a-d4659ec09034"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 227.3935,
+                "y": 124.723296
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (3)",
+                    "pos": {
+                        "x": 232.2195,
+                        "y": 125.6411
+                    },
+                    "uuid": "bc8bddc6-9ab3-470c-b029-7fa7047dde66"
+                },
+                {
+                    "description": "PTH pad D3 [D3] of U$41",
+                    "pos": {
+                        "x": 231.5845,
+                        "y": 124.3711
+                    },
+                    "uuid": "b8329be6-c98e-44bc-bdab-add8a4f51ab8"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 232.406504,
+                "y": 124.587761
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (2)",
+                    "pos": {
+                        "x": 234.7595,
+                        "y": 125.6411
+                    },
+                    "uuid": "f03833fb-4b41-47a0-a2f0-6dc285419333"
+                },
+                {
+                    "description": "PTH pad D2 [D2] of U$41",
+                    "pos": {
+                        "x": 234.1245,
+                        "y": 124.3711
+                    },
+                    "uuid": "6d780332-11b4-4ccb-a83f-e12100d1ee4f"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 235.0135,
+                "y": 124.632271
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of U$41 (0)",
+                    "pos": {
+                        "x": 239.8395,
+                        "y": 125.6411
+                    },
+                    "uuid": "63e6c7f2-e414-474f-8263-df44a7604ae3"
+                },
+                {
+                    "description": "PTH pad D0 [D0] of U$41",
+                    "pos": {
+                        "x": 239.2045,
+                        "y": 124.3711
+                    },
+                    "uuid": "2a8ec8af-6057-4155-9522-e1dc152ce228"
+                }
+            ],
+            "layer": "F.Mask",
+            "pos": {
+                "x": 240.090552,
+                "y": 124.738115
+            },
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

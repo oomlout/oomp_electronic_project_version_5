@@ -2,7 +2,7 @@
 	(version 20261130)
 	(generator "eeschema")
 	(generator_version "10.99")
-	(uuid "3da69f3f-06b8-40a4-a258-4aa98d1e2641")
+	(uuid "ff06bd21-2dfc-4964-9f99-12d0576580df")
 	(paper "A4")
 	(lib_symbols
 		(symbol "working-eagle-import:FIDUCIAL{dblquote}{dblquote}"
@@ -1004,43 +1004,13 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 101.6) (xy 152.4 101.6)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "1d888bac-7e0f-4bdf-b8db-8ce048374912")
-	)
-	(wire
-		(pts
-			(xy 165.1 91.44) (xy 152.4 91.44)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4906a4f0-8d56-46d9-9357-c26f499ca8ba")
-	)
-	(wire
-		(pts
-			(xy 152.4 93.98) (xy 165.1 96.52)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "5b8a60a0-8544-4691-806a-8146c98cee54")
-	)
-	(wire
-		(pts
 			(xy 152.4 96.52) (xy 165.1 93.98)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "c8223286-e292-4228-a349-fbe392705f9e")
+		(uuid "3a30bf3e-d199-4e65-9291-17a15a01a3b2")
 	)
 	(wire
 		(pts
@@ -1050,31 +1020,37 @@
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "f169df4f-b13b-4b60-b221-14aa21e66974")
+		(uuid "4406b03d-0611-4b5b-a26c-9b8af696d5d0")
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 165.1 101.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
+	(wire
+		(pts
+			(xy 165.1 101.6) (xy 152.4 101.6)
 		)
-		(uuid "24f59a9d-c3e7-482e-8981-c41caf24897c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.4733 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+		(stroke
+			(width 0.1524)
+			(type solid)
 		)
+		(uuid "591a40a2-e30d-435d-bf2f-2d634f546bb6")
+	)
+	(wire
+		(pts
+			(xy 165.1 91.44) (xy 152.4 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b3a042bb-8bc6-4932-8b02-ffbec81a76d6")
+	)
+	(wire
+		(pts
+			(xy 152.4 93.98) (xy 165.1 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b3ee7d6d-2222-412c-bef5-e8caab51da86")
 	)
 	(global_label "VBUS"
 		(shape bidirectional)
@@ -1086,9 +1062,32 @@
 			)
 			(justify left)
 		)
-		(uuid "7f6da881-fba5-4179-9b88-98ec6febed2e")
+		(uuid "57d37a2f-c432-4cbb-adcb-66b3ae240500")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 172.2958 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "D-"
+		(shape bidirectional)
+		(at 152.4 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "6a684bf4-4c61-4bf7-9907-6232c3e362c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.9508 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1109,9 +1108,33 @@
 				(size 1.016 1.016)
 			)
 		)
-		(uuid "c73e1b45-7129-450a-a75c-428a3076fb09")
+		(uuid "75d48f42-d88a-4e84-8a36-b8c4ff27c9a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 157.9508 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 165.1 101.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8da19f93-a16e-4cfa-8244-dd20c60eaec9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.4733 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1133,7 +1156,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d6e3c48f-a703-43f5-a7c3-7d2b31651d13")
+		(uuid "fec3fe87-0064-429e-8d2a-f2fa6ce89d6f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 169.8767 99.06 0)
 			(hide yes)
@@ -1147,479 +1170,6 @@
 			)
 		)
 	)
-	(global_label "D-"
-		(shape bidirectional)
-		(at 152.4 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "d7bd2d1a-a684-4485-8e1c-da5a54aa85f5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.9508 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:FIDUCIAL{dblquote}{dblquote}")
-		(at 127 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0dd5ebf8-5342-4f3d-9029-f1b55308ca0e")
-		(property "Reference" "FID1"
-			(at 127 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FIDUCIAL{dblquote}{dblquote}"
-			(at 127 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "working:FIDUCIAL_1MM"
-			(at 127 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 127 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "BOM" "EXCLUDE"
-			(at 127 109.728 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
-					(reference "FID1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:USBMINIBLARGE")
-		(at 142.24 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "308fa607-e6df-40c2-a2ee-80badf069102")
-		(property "Reference" "X1"
-			(at 132.08 87.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "USBMINIBLARGE"
-			(at 132.08 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "working:USB-MINIB_LARGER"
-			(at 142.24 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 142.24 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 142.24 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "D+"
-			(uuid "7c2328f1-d9db-443a-ace6-1cda0d3909dd")
-		)
-		(pin "D-"
-			(uuid "985d41f1-c8bf-45c0-93ea-ff74ec2fd827")
-		)
-		(pin "GND"
-			(uuid "5b52011d-73ff-49ea-80b1-f2c72736e22d")
-		)
-		(pin "GND1"
-			(uuid "56f2475e-a724-452d-a821-e95ee38d89bd")
-		)
-		(pin "GND2"
-			(uuid "ae438839-8483-41bb-bf0a-f51d68a96866")
-		)
-		(pin "GND3"
-			(uuid "7b04ee72-c4df-4456-a656-c4dc6ed97e9a")
-		)
-		(pin "GND4"
-			(uuid "388a31f0-2e6e-4e89-9002-66363f48806e")
-		)
-		(pin "ID"
-			(uuid "b03cad5d-5e02-4b51-bce5-57714c1dcb9d")
-		)
-		(pin "VBUS"
-			(uuid "e01344d4-1146-4727-8f74-27a6566ff0ae")
-		)
-		(instances
-			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
-					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:FIDUCIAL{dblquote}{dblquote}")
-		(at 132.08 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34e5f6f7-9fec-4a41-83ee-cea5a1aa3a5e")
-		(property "Reference" "FID2"
-			(at 132.08 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FIDUCIAL{dblquote}{dblquote}"
-			(at 132.08 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "working:FIDUCIAL_1MM"
-			(at 132.08 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "BOM" "EXCLUDE"
-			(at 132.08 109.728 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
-					(reference "FID2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:HEADER-1X570MIL")
-		(at 167.64 96.52 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a155847-ac57-47b1-a6f1-62c9fbd6c082")
-		(property "Reference" "JP2"
-			(at 161.29 104.775 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "HEADER-1X570MIL"
-			(at 161.29 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "working:1X05_ROUND_70"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef49e5de-b710-4f2d-b917-17d1c9cf756d")
-		)
-		(pin "2"
-			(uuid "1e15ec39-4028-4ab9-9e81-037f8a2d4713")
-		)
-		(pin "3"
-			(uuid "6cab2d68-efa6-4729-b92f-3fed3aa5106a")
-		)
-		(pin "4"
-			(uuid "1f8f7673-c679-48da-b8f9-fe68a3d35816")
-		)
-		(pin "5"
-			(uuid "0f4f3ff1-c772-4f18-a6af-f9b4aea94e95")
-		)
-		(instances
-			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "working-eagle-import:MOUNTINGHOLE2.5")
-		(at 147.32 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "98c5db1e-c93a-42c0-ad74-d3aa1017d4fb")
-		(property "Reference" "U$2"
-			(at 147.32 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MOUNTINGHOLE2.5"
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "working:MOUNTINGHOLE_2.5_PLATED"
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "BOM" "EXCLUDE"
-			(at 147.32 119.888 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
-					(reference "U$2")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "working-eagle-import:MOUNTINGHOLE2.5")
 		(at 137.16 116.84 0)
@@ -1630,7 +1180,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b672a231-7ff9-4f40-87de-d3f1a0af6fa2")
+		(uuid "08459c6b-19b7-4ce3-a65e-2f33bb5d180f")
 		(property "Reference" "U$1"
 			(at 137.16 116.84 0)
 			(show_name no)
@@ -1698,8 +1248,458 @@
 		)
 		(instances
 			(project "working"
-				(path "/b6d806dd-07a7-4ef4-88c1-3467548da54c"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
 					(reference "U$1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:USBMINIBLARGE")
+		(at 142.24 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d534353-e1b6-4a0a-8c51-78aabfd85c56")
+		(property "Reference" "X1"
+			(at 132.08 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "USBMINIBLARGE"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "working:USB-MINIB_LARGER"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "D+"
+			(uuid "2516d500-2ddf-41b2-87bc-b8871f45c608")
+		)
+		(pin "D-"
+			(uuid "cb1a934d-483f-4f5c-9d85-2ae8197adde8")
+		)
+		(pin "GND"
+			(uuid "0e4503d7-7541-4aa9-9b44-4c455c9a1111")
+		)
+		(pin "GND1"
+			(uuid "12198c75-780a-4320-beaf-f270226aa12f")
+		)
+		(pin "GND2"
+			(uuid "52ef9352-eb1d-43c1-86e2-faad1922e03e")
+		)
+		(pin "GND3"
+			(uuid "ad7bd530-6a70-47c7-9885-0cb0c6c63b71")
+		)
+		(pin "GND4"
+			(uuid "3b4bb13d-c37a-4730-a207-88788f00e50e")
+		)
+		(pin "ID"
+			(uuid "e1fa1087-bf3a-449f-9ce6-7395ac217f7c")
+		)
+		(pin "VBUS"
+			(uuid "07d33765-8ae7-4919-bdcd-e29bc1d2ba1c")
+		)
+		(instances
+			(project "working"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
+					(reference "X1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:FIDUCIAL{dblquote}{dblquote}")
+		(at 127 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cff3e606-6cec-43c0-b1c6-efb03de77bd7")
+		(property "Reference" "FID1"
+			(at 127 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FIDUCIAL{dblquote}{dblquote}"
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "working:FIDUCIAL_1MM"
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM" "EXCLUDE"
+			(at 127 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "working"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:MOUNTINGHOLE2.5")
+		(at 147.32 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d80b198e-2962-43fc-b232-8a55ecb840a8")
+		(property "Reference" "U$2"
+			(at 147.32 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MOUNTINGHOLE2.5"
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "working:MOUNTINGHOLE_2.5_PLATED"
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM" "EXCLUDE"
+			(at 147.32 119.888 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "working"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
+					(reference "U$2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:FIDUCIAL{dblquote}{dblquote}")
+		(at 132.08 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df3f2034-6770-4e06-9a8b-344ae6d233d0")
+		(property "Reference" "FID2"
+			(at 132.08 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FIDUCIAL{dblquote}{dblquote}"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "working:FIDUCIAL_1MM"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "BOM" "EXCLUDE"
+			(at 132.08 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "working"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "working-eagle-import:HEADER-1X570MIL")
+		(at 167.64 96.52 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7b9f98d-5732-4eaf-9be1-60d48e3fe7b2")
+		(property "Reference" "JP2"
+			(at 161.29 104.775 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "HEADER-1X570MIL"
+			(at 161.29 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "working:1X05_ROUND_70"
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbe42e1d-f11f-4e24-8a64-0c3d798a7c0b")
+		)
+		(pin "2"
+			(uuid "8986682f-0cb9-4fdc-af8e-9a999b442db4")
+		)
+		(pin "3"
+			(uuid "0f6782f2-3ac8-4323-89db-c4fd0e518493")
+		)
+		(pin "4"
+			(uuid "4b336d10-ddbe-40c4-b26b-807b643edd07")
+		)
+		(pin "5"
+			(uuid "8f986063-17f5-4020-80c2-1d266e260d26")
+		)
+		(instances
+			(project "working"
+				(path "/720cdb2a-0861-4eca-b2d7-93d011dc605c"
+					(reference "JP2")
 					(unit 1)
 				)
 			)

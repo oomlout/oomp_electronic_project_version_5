@@ -1,0 +1,113 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 3d5800d462f332b985c18f795c4b23ae0193d17c74645fe754e4b02410e7e042
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 7ba09efacb63c36ba6d49858e6a77582d66f0a26ba9dae1ff09f040a34d48235
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 57f7d94576f39710da818d6ab0e56f938cf11645665d419fd20826b67e57c6d8
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 790703b778b052e7d3393c5382a67ca8618907b3b4adf0163ad6fe01f701fba4
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: d0b82f3a140ee9bb237681b32638392fe7f9c3fb65d870d3b36878d60180481a
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_micro_b_current\data_not_in_git\run-mgwavi2o\workbook\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 7b88fb5b640e76870f07b2a5aec43a9bfbf4435cba2937dd42d3c9c078e74d1e
+  working.kicad_sch: b8e21b34dcf0b4ff465572daa557ebbc97ff3e8d55e2212335a4ae2dc44a3fb1
+  working.kicad_pro: 57f7d94576f39710da818d6ab0e56f938cf11645665d419fd20826b67e57c6d8
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: U$1
+  source: working-import-fps:MOUNTINGHOLE_2.5_PLATED
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+- reference: U$4
+  source: working-import-fps:ADAFRUIT_3.5MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: FID1
+  source: working-import-fps:FIDUCIAL_1MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: FID2
+  source: working-import-fps:FIDUCIAL_1MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: working-import-fps:1X05_ROUND_70
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  reason: Source is not an available official master for this OOMP part.
+- reference: X2
+  source: working-import-fps:4UCONN_20329
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$2
+  source: working-import-fps:MOUNTINGHOLE_2.5_PLATED
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+symbols:
+- references:
+  - FID1
+  source: working-eagle-import:FIDUCIAL{dblquote}{dblquote}
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: working-eagle-import:HEADER-1X570MIL
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$1
+  source: working-eagle-import:MOUNTINGHOLE2.5
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_plated
+  reason: OOMP symbol master unavailable.
+  file: kicad_file.kicad_sch
+- references:
+  - X2
+  source: working-eagle-import:USBMICRO_20329
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - FID2
+  source: working-eagle-import:FIDUCIAL{dblquote}{dblquote}
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$2
+  source: working-eagle-import:MOUNTINGHOLE2.5
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_plated
+  reason: OOMP symbol master unavailable.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
