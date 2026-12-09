@@ -1,0 +1,178 @@
+format_version: 1
+generated_by: kicad_agents.production_jlc_agent
+status: generated_needs_review
+strategy: KiCad's native CLI exports fabrication and position data; Python writes JLCPCB CSVs and audit data.
+source_board: data/kicad_file.kicad_pcb
+source_board_sha256: d80aa3a368eb16111c0805b8c4cb760e1575e6ba2e4487e92ad8d248ca3fc2d9
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+kicad_cli: C:\Program Files\KiCad\10.99\bin\kicad-cli.exe
+kicad_version: 10.99.0
+gerber_layers:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+jlc_bom_columns:
+- Comment
+- Designator
+- Footprint
+- 'LCSC Part #'
+jlc_cpl_columns:
+- Designator
+- Mid X
+- Mid Y
+- Rotation
+- Layer
+summary:
+  bom_groups: 14
+  placed_components: 16
+  skipped_components: 8
+  components_missing_lcsc: 7
+  gerber_files: 15
+  drc:
+    violations: 253
+    unconnected_items: 51
+    schematic_parity_items: 0
+settings:
+  production_exclude_references: []
+  production_lcsc_overrides: {}
+  production_rotation_offsets: {}
+  production_position_offsets_mm: {}
+commands:
+- - C:/Program Files/KiCad/10.99/bin/kicad-cli.exe
+  - pcb
+  - export
+  - gerbers
+  - --output
+  - data/production_auto_generate/data/gerbers
+  - --layers
+  - F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts
+  - --subtract-soldermask
+  - --precision
+  - '6'
+  - --check-zones
+  - ./data/kicad_file.kicad_pcb
+- - C:/Program Files/KiCad/10.99/bin/kicad-cli.exe
+  - pcb
+  - export
+  - drill
+  - --output
+  - data/production_auto_generate/data/gerbers
+  - --format
+  - excellon
+  - --drill-origin
+  - absolute
+  - --excellon-zeros-format
+  - decimal
+  - --excellon-oval-format
+  - route
+  - --excellon-units
+  - mm
+  - --excellon-separate-th
+  - --generate-map
+  - --map-format
+  - gerberx2
+  - --generate-report
+  - --report-path
+  - data/production_auto_generate/data/gerbers/drill_report.txt
+  - ./data/kicad_file.kicad_pcb
+- - C:/Program Files/KiCad/10.99/bin/kicad-cli.exe
+  - pcb
+  - export
+  - pos
+  - --format
+  - csv
+  - --units
+  - mm
+  - --side
+  - both
+  - --exclude-dnp
+  - --output
+  - data/production_auto_generate/data/kicad_position_raw.csv
+  - ./data/kicad_file.kicad_pcb
+- - C:/Program Files/KiCad/10.99/bin/kicad-cli.exe
+  - pcb
+  - drc
+  - --output
+  - data/production_auto_generate/data/drc.json
+  - --format
+  - json
+  - --units
+  - mm
+  - --severity-all
+  - ./data/kicad_file.kicad_pcb
+files:
+- path: bom_jlc.csv
+  bytes: 665
+  sha256: dae378739f91f2994d494be47825d77fc06f33b071755e621788ded5662315e1
+- path: bom_missing_lcsc.csv
+  bytes: 637
+  sha256: ce3f3a4244f27598d62c1a3b7a1aa7bc8d0e75a12460da49d886e0d0607095a2
+- path: cpl_jlc.csv
+  bytes: 563
+  sha256: 6f6285518e046e709cf77115a6f5547ebd9d2ac4617166614a00fea9eb94b2ff
+- path: data/components.json
+  bytes: 29799
+  sha256: ed447dbc6bd70ad7032ad4d05070f6ca6c6fdd8a70c2f3343ffe64aa39d93708
+- path: data/components.yaml
+  bytes: 18328
+  sha256: 1fb3eb29868888625a997e7820dc359cc0da2902acd2222c007cf02a750a56fc
+- path: data/drc.json
+  bytes: 227373
+  sha256: 4745f641a7b0b7839bb441700d7108ea16dfc58115a373c146b228268a5a8eb2
+- path: data/gerbers/drill_report.txt
+  bytes: 915
+  sha256: 051dd1c4c9c8c90641269f5821ed70a9efc0a40298a93534a61dd6fb05930c59
+- path: data/gerbers/kicad_file-B_Cu.gbl
+  bytes: 80003
+  sha256: d46e43c1513006a08a58caa2a1137c45dd6812b24eb7bd9e43d1883941da672e
+- path: data/gerbers/kicad_file-B_Mask.gbs
+  bytes: 4075
+  sha256: 6efbb1da8a6c1261768c9cfd2ef3f937190ae6ebf778a52b84fd61a3fbb5fcdb
+- path: data/gerbers/kicad_file-B_Paste.gbp
+  bytes: 506
+  sha256: 26138c4fad67fcaec537fddfe99a591007a5a7086d7dad32bb132e20436b2965
+- path: data/gerbers/kicad_file-B_Silkscreen.gbo
+  bytes: 4087
+  sha256: 343c387cb6a132e851002598c6dc46d7a546f9ee78398d080df9aae05a30cd71
+- path: data/gerbers/kicad_file-Edge_Cuts.gm1
+  bytes: 1926
+  sha256: 6221e20378b8137f89c7ebe451e412018bba9bf221e9ef72ae3adbc7ed4ea19e
+- path: data/gerbers/kicad_file-F_Cu.gtl
+  bytes: 188648
+  sha256: 574cdf9253d7772e59fdecaa57fc665216a1ddc9db5026aab8668599b8e89487
+- path: data/gerbers/kicad_file-F_Mask.gts
+  bytes: 38674
+  sha256: 044c2d86f5862895579ebded3db70af292295a3a5fbd321dc27fd2cf12eb7e99
+- path: data/gerbers/kicad_file-F_Paste.gtp
+  bytes: 2428
+  sha256: 8866a4c22fc38b90fb71de1504db4b0fb701ec6c4deb152a6c2b98c73152f7cc
+- path: data/gerbers/kicad_file-F_Silkscreen.gto
+  bytes: 616119
+  sha256: bc208d010430b450f3f158ecce6597b5c7d37e5fd9b4cf5e43c22825ace0b73f
+- path: data/gerbers/kicad_file-job.gbrjob
+  bytes: 2861
+  sha256: 96639c25e812be4fdabbf330aa382ec01325c7b771fdcc8e2da5a41e98c248b9
+- path: data/gerbers/kicad_file-NPTH-drl_map.gbr
+  bytes: 42001
+  sha256: 4ec06b5562c9ed3c3af67338f59c800c4f0892e2166979e811f72a4f45e2cfd0
+- path: data/gerbers/kicad_file-NPTH.drl
+  bytes: 541
+  sha256: 3eea2ccb9f78036e7dc91677bb06206bcd23724e09e8cd8d3025cc00576dcec5
+- path: data/gerbers/kicad_file-PTH-drl_map.gbr
+  bytes: 137538
+  sha256: 3b19ea2ac147860ac9db7a30f0cf956d016a23ad2a845281a4245a15dd73d4ea
+- path: data/gerbers/kicad_file-PTH.drl
+  bytes: 6031
+  sha256: 3fde42c8dad67596c8221071b04d15d17393d0ddee517449958c27eaea1e6cce
+- path: data/kicad_position_raw.csv
+  bytes: 1625
+  sha256: 361ef9cfaaec3d41fbdc8b9e6a53c9a4c5e57545e66cd2c07e403a7081055e90
+- path: gerbers_jlc.zip
+  bytes: 161473
+  sha256: 459d009d3e02d3554132494ca2376beba94fe49aa2f5844f8befea8991ce6fcb

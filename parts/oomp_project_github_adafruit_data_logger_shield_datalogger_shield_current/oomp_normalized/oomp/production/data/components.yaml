@@ -1,0 +1,1156 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: BAT0
+  value: CR1220
+  footprint: working-import-fps:CR1220-THM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 184.0611
+    y_mm: -168.9481
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '+1'
+    type: thru_hole
+    net: N$1
+    x_mm: 190.6651
+    y_mm: 168.9481
+  - name: '+2'
+    type: thru_hole
+    net: null
+    x_mm: 177.4571
+    y_mm: 168.9481
+  - name: '-'
+    type: thru_hole
+    net: GND
+    x_mm: 184.0611
+    y_mm: 168.9481
+- reference: C1
+  value: 100uF/6V
+  footprint: working-import-fps:E2,5-5
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 216.0651
+    y_mm: -164.6301
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: thru_hole
+    net: +5V
+    x_mm: 216.0651
+    y_mm: 165.9001
+  - name: '-'
+    type: thru_hole
+    net: GND
+    x_mm: 216.0651
+    y_mm: 163.3601
+- reference: C2
+  value: 0.1uF
+  footprint: working-import-fps:C025-025X050
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 211.737
+    y_mm: -163.8732
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +5V
+    x_mm: 211.737
+    y_mm: 165.1432
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 211.737
+    y_mm: 162.6032
+- reference: C3
+  value: 0.1uF
+  footprint: working-import-fps:C025-025X050
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 226.4791
+    y_mm: -164.6301
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +3V3
+    x_mm: 226.4791
+    y_mm: 165.9001
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 226.4791
+    y_mm: 163.3601
+- reference: C4
+  value: 100uF/6V
+  footprint: working-import-fps:E2,5-5
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 231.3051
+    y_mm: -164.6301
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: +
+    type: thru_hole
+    net: +3V3
+    x_mm: 231.3051
+    y_mm: 165.9001
+  - name: '-'
+    type: thru_hole
+    net: GND
+    x_mm: 231.3051
+    y_mm: 163.3601
+- reference: I2C0
+  value: rtc pins
+  footprint: working-import-fps:1X02
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  lcsc_part_number: C492401
+  manufacturer: XFCN(兴飞)
+  manufacturer_part_number: PZ254V-11-02P
+  position:
+    x_mm: 238.0361
+    y_mm: -164.8841
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: RTC_SCL
+    x_mm: 239.3061
+    y_mm: 164.8841
+  - name: '2'
+    type: thru_hole
+    net: RTC_SDA
+    x_mm: 236.7661
+    y_mm: 164.8841
+- reference: IC1
+  value: MCP1700-330
+  footprint: working-import-fps:TO92
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 222.0341
+    y_mm: -165.2651
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 220.7641
+    y_mm: 165.2651
+  - name: '2'
+    type: thru_hole
+    net: +5V
+    x_mm: 222.0341
+    y_mm: 163.3601
+  - name: '3'
+    type: thru_hole
+    net: +3V3
+    x_mm: 223.3041
+    y_mm: 165.2651
+- reference: IC2
+  value: DS1307
+  footprint: working-import-fps:DIL08
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 197.7771
+    y_mm: -169.2021
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$2
+    x_mm: 193.9671
+    y_mm: 165.3921
+  - name: '2'
+    type: thru_hole
+    net: N$3
+    x_mm: 193.9671
+    y_mm: 167.9321
+  - name: '3'
+    type: thru_hole
+    net: N$1
+    x_mm: 193.9671
+    y_mm: 170.4721
+  - name: '4'
+    type: thru_hole
+    net: GND
+    x_mm: 193.9671
+    y_mm: 173.0121
+  - name: '5'
+    type: thru_hole
+    net: RTC_SDA
+    x_mm: 201.5871
+    y_mm: 173.0121
+  - name: '6'
+    type: thru_hole
+    net: RTC_SCL
+    x_mm: 201.5871
+    y_mm: 170.4721
+  - name: '7'
+    type: thru_hole
+    net: SQW
+    x_mm: 201.5871
+    y_mm: 167.9321
+  - name: '8'
+    type: thru_hole
+    net: +5V
+    x_mm: 201.5871
+    y_mm: 165.3921
+- reference: IC3
+  value: 74125N-LARDO
+  footprint: working-import-fps:DIL14-LARDO
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 211.2391
+    y_mm: -139.3571
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 207.4291
+    y_mm: 131.7371
+  - name: '2'
+    type: thru_hole
+    net: SCK
+    x_mm: 207.4291
+    y_mm: 134.2771
+  - name: '3'
+    type: thru_hole
+    net: SD_SCKIN
+    x_mm: 207.4291
+    y_mm: 136.8171
+  - name: '4'
+    type: thru_hole
+    net: GND
+    x_mm: 207.4291
+    y_mm: 139.3571
+  - name: '5'
+    type: thru_hole
+    net: MOSI
+    x_mm: 207.4291
+    y_mm: 141.8971
+  - name: '6'
+    type: thru_hole
+    net: SD_DATAIN
+    x_mm: 207.4291
+    y_mm: 144.4371
+  - name: '7'
+    type: thru_hole
+    net: GND
+    x_mm: 207.4291
+    y_mm: 146.9771
+  - name: '8'
+    type: thru_hole
+    net: SD_CSIN
+    x_mm: 215.0491
+    y_mm: 146.9771
+  - name: '9'
+    type: thru_hole
+    net: SD_CS
+    x_mm: 215.0491
+    y_mm: 144.4371
+  - name: '10'
+    type: thru_hole
+    net: GND
+    x_mm: 215.0491
+    y_mm: 141.8971
+  - name: '11'
+    type: thru_hole
+    net: null
+    x_mm: 215.0491
+    y_mm: 139.3571
+  - name: '12'
+    type: thru_hole
+    net: +3V3
+    x_mm: 215.0491
+    y_mm: 136.8171
+  - name: '13'
+    type: thru_hole
+    net: +3V3
+    x_mm: 215.0491
+    y_mm: 134.2771
+  - name: '14'
+    type: thru_hole
+    net: +3V3
+    x_mm: 215.0491
+    y_mm: 131.7371
+- reference: ICSP0
+  value: ICSP
+  footprint: working-import-fps:2X03
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 238.103
+    y_mm: -133.3046
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: MISO
+    x_mm: 240.643
+    y_mm: 132.0346
+  - name: '2'
+    type: thru_hole
+    net: +5V
+    x_mm: 240.643
+    y_mm: 134.5746
+  - name: '3'
+    type: thru_hole
+    net: SCK
+    x_mm: 238.103
+    y_mm: 132.0346
+  - name: '4'
+    type: thru_hole
+    net: MOSI
+    x_mm: 238.103
+    y_mm: 134.5746
+  - name: '5'
+    type: thru_hole
+    net: RESET
+    x_mm: 235.563
+    y_mm: 132.0346
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 235.563
+    y_mm: 134.5746
+- reference: JP1
+  value: sd pins
+  footprint: working-import-fps:1X04
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  lcsc_part_number: C42431795
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PZ2.54-S04P-A60
+  position:
+    x_mm: 222.6691
+    y_mm: -132.6261
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: MISO
+    x_mm: 218.8591
+    y_mm: 132.6261
+  - name: '2'
+    type: thru_hole
+    net: MOSI
+    x_mm: 221.3991
+    y_mm: 132.6261
+  - name: '3'
+    type: thru_hole
+    net: SD_CS
+    x_mm: 223.9391
+    y_mm: 132.6261
+  - name: '4'
+    type: thru_hole
+    net: SCK
+    x_mm: 226.4791
+    y_mm: 132.6261
+- reference: JP2
+  value: d8-aref
+  footprint: working-import-fps:1X08-BIG
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  lcsc_part_number: C492421
+  manufacturer: XFCN(兴飞)
+  manufacturer_part_number: PZ254V-12-8P
+  position:
+    x_mm: 208.6991
+    y_mm: -128.1303
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$108
+    x_mm: 199.8091
+    y_mm: 128.1303
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 202.3491
+    y_mm: 128.1303
+  - name: '3'
+    type: thru_hole
+    net: SCK
+    x_mm: 204.8891
+    y_mm: 128.1303
+  - name: '4'
+    type: thru_hole
+    net: MISO
+    x_mm: 207.4291
+    y_mm: 128.1303
+  - name: '5'
+    type: thru_hole
+    net: MOSI
+    x_mm: 209.9691
+    y_mm: 128.1303
+  - name: '6'
+    type: thru_hole
+    net: SD_CS
+    x_mm: 212.5091
+    y_mm: 128.1303
+  - name: '7'
+    type: thru_hole
+    net: N$110
+    x_mm: 215.0491
+    y_mm: 128.1303
+  - name: '8'
+    type: thru_hole
+    net: N$111
+    x_mm: 217.5891
+    y_mm: 128.1303
+- reference: JP4
+  value: D0-D7
+  footprint: working-import-fps:1X08-BIG
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  lcsc_part_number: C492421
+  manufacturer: XFCN(兴飞)
+  manufacturer_part_number: PZ254V-12-8P
+  position:
+    x_mm: 230.4161
+    y_mm: -128.1303
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$87
+    x_mm: 239.3061
+    y_mm: 128.1303
+  - name: '2'
+    type: thru_hole
+    net: N$88
+    x_mm: 236.7661
+    y_mm: 128.1303
+  - name: '3'
+    type: thru_hole
+    net: N$89
+    x_mm: 234.2261
+    y_mm: 128.1303
+  - name: '4'
+    type: thru_hole
+    net: N$90
+    x_mm: 231.6861
+    y_mm: 128.1303
+  - name: '5'
+    type: thru_hole
+    net: N$98
+    x_mm: 229.1461
+    y_mm: 128.1303
+  - name: '6'
+    type: thru_hole
+    net: N$99
+    x_mm: 226.6061
+    y_mm: 128.1303
+  - name: '7'
+    type: thru_hole
+    net: N$100
+    x_mm: 224.0661
+    y_mm: 128.1303
+  - name: '8'
+    type: thru_hole
+    net: N$101
+    x_mm: 221.5261
+    y_mm: 128.1303
+- reference: JP7
+  value: ''
+  footprint: working-import-fps:1X06-BIG
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  lcsc_part_number: C37208
+  manufacturer: BOOMELE(博穆精密)
+  manufacturer_part_number: 2.54-1x6P直针
+  position:
+    x_mm: 215.1761
+    y_mm: -168.7703
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$15
+    x_mm: 221.5261
+    y_mm: 168.7703
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 218.9861
+    y_mm: 168.7703
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 216.4461
+    y_mm: 168.7703
+  - name: '4'
+    type: thru_hole
+    net: +5V
+    x_mm: 213.9061
+    y_mm: 168.7703
+  - name: '5'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 211.3661
+    y_mm: 168.7703
+  - name: '6'
+    type: thru_hole
+    net: RESET
+    x_mm: 208.8261
+    y_mm: 168.7703
+- reference: JP9
+  value: ''
+  footprint: working-import-fps:1X06-BIG
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  lcsc_part_number: C37208
+  manufacturer: BOOMELE(博穆精密)
+  manufacturer_part_number: 2.54-1x6P直针
+  position:
+    x_mm: 233.0831
+    y_mm: -168.7703
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$154
+    x_mm: 226.7331
+    y_mm: 168.7703
+  - name: '2'
+    type: thru_hole
+    net: N$164
+    x_mm: 229.2731
+    y_mm: 168.7703
+  - name: '3'
+    type: thru_hole
+    net: N$181
+    x_mm: 231.8131
+    y_mm: 168.7703
+  - name: '4'
+    type: thru_hole
+    net: N$182
+    x_mm: 234.3531
+    y_mm: 168.7703
+  - name: '5'
+    type: thru_hole
+    net: RTC_SDA
+    x_mm: 236.8931
+    y_mm: 168.7703
+  - name: '6'
+    type: thru_hole
+    net: RTC_SCL
+    x_mm: 239.4331
+    y_mm: 168.7703
+- reference: JP11
+  value: led pins
+  footprint: working-import-fps:1X02
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 230.4161
+    y_mm: -132.6261
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$20
+    x_mm: 231.6861
+    y_mm: 132.6261
+  - name: '2'
+    type: thru_hole
+    net: N$17
+    x_mm: 229.1461
+    y_mm: 132.6261
+- reference: JP12
+  value: 3v jumper
+  footprint: working-import-fps:JP1
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 208.3181
+    y_mm: -163.8681
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +3V3
+    x_mm: 208.3181
+    y_mm: 162.5981
+  - name: '2'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 208.3181
+    y_mm: 165.1381
+- reference: JP14
+  value: ''
+  footprint: working-import-fps:1X04
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  lcsc_part_number: C42431795
+  manufacturer: JXTCONN(聚兴泰)
+  manufacturer_part_number: PZ2.54-S04P-A60
+  position:
+    x_mm: 215.6841
+    y_mm: -154.3431
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: SD_CD
+    x_mm: 215.6841
+    y_mm: 150.5331
+  - name: '2'
+    type: thru_hole
+    net: SD_WP
+    x_mm: 215.6841
+    y_mm: 153.0731
+  - name: '3'
+    type: thru_hole
+    net: SQW
+    x_mm: 215.6841
+    y_mm: 155.6131
+  - name: '4'
+    type: thru_hole
+    net: +3V3
+    x_mm: 215.6841
+    y_mm: 158.1531
+- reference: L1
+  value: red
+  footprint: working-import-fps:LED3MM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 177.9651
+    y_mm: -124.6251
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: A
+    type: thru_hole
+    net: N$14
+    x_mm: 177.9651
+    y_mm: 123.3551
+  - name: K
+    type: thru_hole
+    net: GND
+    x_mm: 177.9651
+    y_mm: 125.8951
+- reference: L2
+  value: green
+  footprint: working-import-fps:LED3MM
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 183.5531
+    y_mm: -124.6251
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: A
+    type: thru_hole
+    net: N$18
+    x_mm: 183.5531
+    y_mm: 123.3551
+  - name: K
+    type: thru_hole
+    net: GND
+    x_mm: 183.5531
+    y_mm: 125.8951
+- reference: Q1
+  value: 32.768Khz
+  footprint: working-import-fps:TC38H
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 191.5541
+    y_mm: -161.9631
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$2
+    x_mm: 191.5541
+    y_mm: 160.6931
+  - name: '2'
+    type: thru_hole
+    net: N$3
+    x_mm: 191.5541
+    y_mm: 163.2331
+- reference: R1
+  value: 2.2K
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 204.8891
+    y_mm: -167.8051
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +5V
+    x_mm: 204.8891
+    y_mm: 162.7251
+  - name: '2'
+    type: thru_hole
+    net: RTC_SCL
+    x_mm: 204.8891
+    y_mm: 172.8851
+- reference: R2
+  value: 2.2K
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 208.6991
+    y_mm: -159.8041
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +5V
+    x_mm: 203.6191
+    y_mm: 159.8041
+  - name: '2'
+    type: thru_hole
+    net: RTC_SDA
+    x_mm: 213.7791
+    y_mm: 159.8041
+- reference: R3
+  value: 1k
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 192.0556
+    y_mm: -126.3005
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$14
+    x_mm: 186.9756
+    y_mm: 126.3005
+  - name: '2'
+    type: thru_hole
+    net: N$17
+    x_mm: 197.1356
+    y_mm: 126.3005
+- reference: R4
+  value: 1k
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 192.0621
+    y_mm: -123.8631
+    rotation_degrees_counter_clockwise: 180.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: N$20
+    x_mm: 197.1421
+    y_mm: 123.8631
+  - name: '2'
+    type: thru_hole
+    net: N$18
+    x_mm: 186.9821
+    y_mm: 123.8631
+- reference: R5
+  value: 10K
+  footprint: working-import-fps:0207_10
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 192.0621
+    y_mm: -128.8161
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +5V
+    x_mm: 186.9821
+    y_mm: 128.8161
+  - name: '2'
+    type: thru_hole
+    net: SD_CS
+    x_mm: 197.1421
+    y_mm: 128.8161
+- reference: RESET0
+  value: Reset
+  footprint: working-import-fps:B3F-10XX
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.3918
+    y_mm: -154.029
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: GND
+    x_mm: 211.6524
+    y_mm: 150.7778
+  - name: '2'
+    type: thru_hole
+    net: GND
+    x_mm: 211.6524
+    y_mm: 157.2802
+  - name: '3'
+    type: thru_hole
+    net: RESET
+    x_mm: 207.1312
+    y_mm: 150.7778
+  - name: '4'
+    type: thru_hole
+    net: RESET
+    x_mm: 207.1312
+    y_mm: 157.2802
+- reference: U$1
+  value: ARDUINODUEMILANOVE-NOHOLES
+  footprint: working-import-fps:ARDUINO-NOHOLE
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 175.4251
+    y_mm: -175.1711
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: 3V
+    type: thru_hole
+    net: 3.3V
+    x_mm: 211.4931
+    y_mm: 172.6311
+  - name: 5V
+    type: thru_hole
+    net: +5V
+    x_mm: 214.0331
+    y_mm: 172.6311
+  - name: A0
+    type: thru_hole
+    net: N$154
+    x_mm: 226.7331
+    y_mm: 172.6311
+  - name: A1
+    type: thru_hole
+    net: N$164
+    x_mm: 229.2731
+    y_mm: 172.6311
+  - name: A2
+    type: thru_hole
+    net: N$181
+    x_mm: 231.8131
+    y_mm: 172.6311
+  - name: A3
+    type: thru_hole
+    net: N$182
+    x_mm: 234.3531
+    y_mm: 172.6311
+  - name: A4
+    type: thru_hole
+    net: RTC_SDA
+    x_mm: 236.8931
+    y_mm: 172.6311
+  - name: A5
+    type: thru_hole
+    net: RTC_SCL
+    x_mm: 239.4331
+    y_mm: 172.6311
+  - name: AREF
+    type: thru_hole
+    net: N$108
+    x_mm: 199.8091
+    y_mm: 124.3711
+  - name: D0
+    type: thru_hole
+    net: N$87
+    x_mm: 239.3061
+    y_mm: 124.3711
+  - name: D1
+    type: thru_hole
+    net: N$88
+    x_mm: 236.7661
+    y_mm: 124.3711
+  - name: D2
+    type: thru_hole
+    net: N$89
+    x_mm: 234.2261
+    y_mm: 124.3711
+  - name: D3
+    type: thru_hole
+    net: N$90
+    x_mm: 231.6861
+    y_mm: 124.3711
+  - name: D4
+    type: thru_hole
+    net: N$98
+    x_mm: 229.1461
+    y_mm: 124.3711
+  - name: D5
+    type: thru_hole
+    net: N$99
+    x_mm: 226.6061
+    y_mm: 124.3711
+  - name: D6
+    type: thru_hole
+    net: N$100
+    x_mm: 224.0661
+    y_mm: 124.3711
+  - name: D7
+    type: thru_hole
+    net: N$101
+    x_mm: 221.5261
+    y_mm: 124.3711
+  - name: D8
+    type: thru_hole
+    net: N$111
+    x_mm: 217.5891
+    y_mm: 124.3711
+  - name: D9
+    type: thru_hole
+    net: N$110
+    x_mm: 215.0491
+    y_mm: 124.3711
+  - name: D10
+    type: thru_hole
+    net: SD_CS
+    x_mm: 212.5091
+    y_mm: 124.3711
+  - name: D11
+    type: thru_hole
+    net: MOSI
+    x_mm: 209.9691
+    y_mm: 124.3711
+  - name: D12
+    type: thru_hole
+    net: MISO
+    x_mm: 207.4291
+    y_mm: 124.3711
+  - name: D13
+    type: thru_hole
+    net: SCK
+    x_mm: 204.8891
+    y_mm: 124.3711
+  - name: GND
+    type: thru_hole
+    net: GND
+    x_mm: 202.3491
+    y_mm: 124.3711
+  - name: GND1
+    type: thru_hole
+    net: GND
+    x_mm: 219.1131
+    y_mm: 172.6311
+  - name: GND2
+    type: thru_hole
+    net: GND
+    x_mm: 216.5731
+    y_mm: 172.6311
+  - name: RESET
+    type: thru_hole
+    net: RESET
+    x_mm: 208.9531
+    y_mm: 172.6311
+  - name: VIN
+    type: thru_hole
+    net: N$15
+    x_mm: 221.6531
+    y_mm: 172.6311
+- reference: U$2
+  value: SDMMC06132
+  footprint: working-import-fps:06132
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 201.5871
+    y_mm: -145.1991
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 199.4871
+    y_mm: 133.5991
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 199.4871
+    y_mm: 154.6991
+  - name: '1'
+    type: smd
+    net: SD_CSIN
+    x_mm: 202.4871
+    y_mm: 152.0991
+  - name: '2'
+    type: smd
+    net: SD_DATAIN
+    x_mm: 202.4871
+    y_mm: 149.5991
+  - name: '3'
+    type: smd
+    net: GND
+    x_mm: 202.4871
+    y_mm: 147.0991
+  - name: '4'
+    type: smd
+    net: +3V3
+    x_mm: 202.4871
+    y_mm: 144.5991
+  - name: '5'
+    type: smd
+    net: SD_SCKIN
+    x_mm: 202.4871
+    y_mm: 142.0991
+  - name: '6'
+    type: smd
+    net: GND
+    x_mm: 202.4871
+    y_mm: 139.5991
+  - name: '7'
+    type: smd
+    net: MISO
+    x_mm: 202.4871
+    y_mm: 137.0991
+  - name: '8'
+    type: smd
+    net: null
+    x_mm: 202.4871
+    y_mm: 135.4991
+  - name: '9'
+    type: smd
+    net: null
+    x_mm: 202.4871
+    y_mm: 154.5991
+  - name: CD
+    type: smd
+    net: SD_CD
+    x_mm: 202.4871
+    y_mm: 134.1991
+  - name: GP
+    type: smd
+    net: GND
+    x_mm: 179.7871
+    y_mm: 131.3991
+  - name: GP2
+    type: smd
+    net: null
+    x_mm: 179.7871
+    y_mm: 159.2991
+  - name: GP3
+    type: smd
+    net: GND
+    x_mm: 200.6871
+    y_mm: 156.8991
+  - name: GP4
+    type: smd
+    net: null
+    x_mm: 200.5871
+    y_mm: 131.2991
+  - name: WP
+    type: smd
+    net: SD_WP
+    x_mm: 202.4871
+    y_mm: 132.9991
+skipped_components: []

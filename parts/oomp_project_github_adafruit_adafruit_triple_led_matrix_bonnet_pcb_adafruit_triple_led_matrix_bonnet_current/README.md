@@ -1,0 +1,40 @@
+# Adafruit Triple LED Matrix Bonnet
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_triple_led_matrix_bonnet_pcb_adafruit_triple_led_matrix_bonnet_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_triple_led_matrix_bonnet_pcb_adafruit_triple_led_matrix_bonnet_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **2 of 11 eligible references (18.2%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 99 other references. The PCB contains 88 footprints. The last render placed 2 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| CONN1 | 1 | `electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_3_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| M1 | 2x8 IDC | 2X08_SHROUDED | No supported OOMP component family could be inferred. |
+| M2 | 2x8 IDC | 2X08_SHROUDED | No supported OOMP component family could be inferred. |
+| M3 | 2x8 IDC | 2X08_SHROUDED | No supported OOMP component family could be inferred. |
+| RPI1 | RASPBERRYPI_BPLUS_2X20_THMSMT | RASPI_2X20_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
+| SW1 | SPDT | EG1390 | No supported OOMP component family could be inferred. |
+| U1 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
+| U2 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
+| U3 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
+| U5 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **138 DRC violations** (38 errors and 100 warnings) and **41 unconnected items**. 9 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Triple-LED-Matrix-Bonnet-PCB)

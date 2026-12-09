@@ -1,0 +1,2964 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T09:38:00",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GP8] of R3 on F.Cu",
+                    "pos": {
+                        "x": 95.25,
+                        "y": 92.4925
+                    },
+                    "uuid": "d3a7a0b8-4922-4481-b084-81b12319a661"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 96.511235,
+                "y": 93.907195
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [GP9] of R2 on F.Cu",
+                    "pos": {
+                        "x": 104.34,
+                        "y": 88.9
+                    },
+                    "uuid": "410dd07e-5371-4cba-8693-b13c008623e2"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 103.654084,
+                "y": 87.151809
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [MODE] of R1 on F.Cu",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 39.17
+                    },
+                    "uuid": "0e1153a3-fa04-4575-b26a-7fa8d04e60ad"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 136.103417,
+                "y": 37.58431
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of D2 on F.Cu",
+                    "pos": {
+                        "x": 143.31,
+                        "y": 45.72
+                    },
+                    "uuid": "f399ffc9-459a-4aaf-9e37-4a88824d7dde"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 144.89569,
+                "y": 46.568418
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [+5V] of R6 on F.Cu",
+                    "pos": {
+                        "x": 155.14,
+                        "y": 34.29
+                    },
+                    "uuid": "76b4d6cd-56fd-4496-a5f6-1e7e2f87f1fb"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 153.554309,
+                "y": 35.138416
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [WS2812B_5V] of R6 on F.Cu",
+                    "pos": {
+                        "x": 158.115,
+                        "y": 34.29
+                    },
+                    "uuid": "77d38183-a000-4105-9d8e-dbc7362f0ba9"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 157.016265,
+                "y": 35.867196
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.9000 mm; actual 0.8952 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [WS2812_3V] of R5 on F.Cu",
+                    "pos": {
+                        "x": 160.02,
+                        "y": 44.45
+                    },
+                    "uuid": "7d8fcc34-eee2-40ff-88de-90499674be6d"
+                },
+                {
+                    "description": "Zone [+3V3] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 25.4
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006086dfce"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 158.434309,
+                "y": 45.298416
+            },
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5V] on F.Cu, length 0.8980 mm",
+                    "pos": {
+                        "x": 120.652102,
+                        "y": 38.737102
+                    },
+                    "uuid": "575fd6ae-6374-429e-8e38-5e41740f4edf"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 120.015,
+                "y": 39.37
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "The footprint library 'oled_ssd1306' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 151.765,
+                        "y": 88.9
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604addb7"
+                }
+            ],
+            "pos": {
+                "x": 151.765,
+                "y": 88.011
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 105.8275,
+                        "y": 88.9
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076d32f"
+                }
+            ],
+            "pos": {
+                "x": 105.8275,
+                "y": 88.9
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 135.6725,
+                        "y": 48.895
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606d455a"
+                }
+            ],
+            "pos": {
+                "x": 135.6725,
+                "y": 48.895
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J18",
+                    "pos": {
+                        "x": 97.155,
+                        "y": 67.31
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076aac2"
+                }
+            ],
+            "pos": {
+                "x": 97.155,
+                "y": 62.235
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 143.51,
+                        "y": 36.83
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076be41"
+                }
+            ],
+            "pos": {
+                "x": 142.235,
+                "y": 36.83
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The footprint library 'MCU_RaspberryPi_and_Boards' is not enabled in the current configuration",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 117.729,
+                        "y": 51.562
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604adbe7"
+                }
+            ],
+            "pos": {
+                "x": 117.729,
+                "y": 51.807
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 97.155,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a8e4"
+                }
+            ],
+            "pos": {
+                "x": 97.155,
+                "y": 46.873
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 89.535,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a89f"
+                }
+            ],
+            "pos": {
+                "x": 89.535,
+                "y": 46.873
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a932"
+                }
+            ],
+            "pos": {
+                "x": 81.915,
+                "y": 46.873
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 87.63,
+                        "y": 34.925
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604adee9"
+                }
+            ],
+            "pos": {
+                "x": 87.63,
+                "y": 32.4
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 160.02,
+                        "y": 66.675
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604ade8f"
+                }
+            ],
+            "pos": {
+                "x": 160.02,
+                "y": 60.325
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 149.86,
+                        "y": 66.675
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604ade44"
+                }
+            ],
+            "pos": {
+                "x": 149.86,
+                "y": 60.325
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J12",
+                    "pos": {
+                        "x": 97.155,
+                        "y": 85.09
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060770662"
+                }
+            ],
+            "pos": {
+                "x": 97.155,
+                "y": 78.74
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J13",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 57.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076d55d"
+                }
+            ],
+            "pos": {
+                "x": 81.915,
+                "y": 59.675
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J14",
+                    "pos": {
+                        "x": 144.018,
+                        "y": 27.94
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076c826"
+                }
+            ],
+            "pos": {
+                "x": 146.543,
+                "y": 27.94
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J15",
+                    "pos": {
+                        "x": 162.56,
+                        "y": 27.94
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076c7e1"
+                }
+            ],
+            "pos": {
+                "x": 160.035,
+                "y": 27.94
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J16",
+                    "pos": {
+                        "x": 89.535,
+                        "y": 57.15
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606cd0b5"
+                }
+            ],
+            "pos": {
+                "x": 89.535,
+                "y": 59.675
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J17",
+                    "pos": {
+                        "x": 169.545,
+                        "y": 53.975
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000604aee17"
+                }
+            ],
+            "pos": {
+                "x": 169.545,
+                "y": 56.5
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_SMA' does not match copy in library 'Diode_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 111.76,
+                        "y": 83.09
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076c364"
+                }
+            ],
+            "pos": {
+                "x": 111.76,
+                "y": 83.09
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D8.0mm_P3.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 28.25
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076afae"
+                }
+            ],
+            "pos": {
+                "x": 135.255,
+                "y": 29.902651
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J20",
+                    "pos": {
+                        "x": 97.155,
+                        "y": 34.925
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076aa2d"
+                }
+            ],
+            "pos": {
+                "x": 97.155,
+                "y": 32.4
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23_Handsoldering' does not match copy in library 'Package_TO_SOT_SMD'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 159.155,
+                        "y": 39.37
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060770984"
+                }
+            ],
+            "pos": {
+                "x": 159.155,
+                "y": 39.37
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 37.6825
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076e66a"
+                }
+            ],
+            "pos": {
+                "x": 135.255,
+                "y": 37.6825
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 95.25,
+                        "y": 93.98
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606d539d"
+                }
+            ],
+            "pos": {
+                "x": 95.25,
+                "y": 93.98
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 158.5325,
+                        "y": 44.45
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076b8e0"
+                }
+            ],
+            "pos": {
+                "x": 158.5325,
+                "y": 44.45
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric_Pad1.42x1.75mm_HandSolder' not found in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 156.6275,
+                        "y": 34.29
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076ea37"
+                }
+            ],
+            "pos": {
+                "x": 156.6275,
+                "y": 34.29
+            },
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 149.86,
+                        "y": 43.18
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606b6e95"
+                }
+            ],
+            "pos": {
+                "x": 149.86,
+                "y": 39.38
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J19",
+                    "pos": {
+                        "x": 85.09,
+                        "y": 85.09
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606cd415"
+                }
+            ],
+            "pos": {
+                "x": 85.09,
+                "y": 80.015
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder' does not match copy in library 'LED_SMD'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 141.8225,
+                        "y": 45.72
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606d4415"
+                }
+            ],
+            "pos": {
+                "x": 141.845,
+                "y": 45.72
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J22",
+                    "pos": {
+                        "x": 127.635,
+                        "y": 95.25
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076c3b2"
+                }
+            ],
+            "pos": {
+                "x": 127.635,
+                "y": 91.45
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J23",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 95.25
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076d1ca"
+                }
+            ],
+            "pos": {
+                "x": 135.255,
+                "y": 91.45
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 169.545,
+                        "y": 69.215
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606cedec"
+                }
+            ],
+            "pos": {
+                "x": 168.36262,
+                "y": 69.215
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 76.24,
+                        "y": 69.85
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606ce3ef"
+                }
+            ],
+            "pos": {
+                "x": 77.422379,
+                "y": 69.85
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 76.24,
+                        "y": 36.83
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606ce515"
+                }
+            ],
+            "pos": {
+                "x": 77.422379,
+                "y": 36.83
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 135.215,
+                        "y": 80.01
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606d040c"
+                }
+            ],
+            "pos": {
+                "x": 134.03262,
+                "y": 80.01
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 120.65,
+                        "y": 91.44
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006072d7a5"
+                }
+            ],
+            "pos": {
+                "x": 116.85,
+                "y": 91.44
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J21",
+                    "pos": {
+                        "x": 169.545,
+                        "y": 45.085
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006073514b"
+                }
+            ],
+            "pos": {
+                "x": 169.545,
+                "y": 41.285
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP1",
+                    "pos": {
+                        "x": 170.18,
+                        "y": 77.47
+                    },
+                    "uuid": "00000000-0000-0000-0000-000060735a11"
+                }
+            ],
+            "pos": {
+                "x": 168.905,
+                "y": 77.47
+            },
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.851,
+                        "y": 34.606
+                    },
+                    "uuid": "a7dd4462-cb57-4b86-81a1-3097b6a8718c"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.851,
+                "y": 39.054
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.811,
+                        "y": 34.565
+                    },
+                    "uuid": "272c7a9b-8de3-482c-9db6-c0f532a316ef"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.811,
+                "y": 39.095
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                },
+                {
+                    "description": "Circle of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.49,
+                        "y": 36.83
+                    },
+                    "uuid": "e3bc4c43-7595-4cd8-8b27-9e379f6dd0ed"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.736428,
+                "y": 39.183328
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Circle of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.49,
+                        "y": 36.83
+                    },
+                    "uuid": "e3bc4c43-7595-4cd8-8b27-9e379f6dd0ed"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.49,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.49,
+                        "y": 33.6
+                    },
+                    "uuid": "06f35b86-d931-4992-a175-91ecab8d026e"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.49,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.53,
+                        "y": 33.6
+                    },
+                    "uuid": "f500bdf5-92e1-4922-8851-4a60c00180f7"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.53,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.69,
+                        "y": 33.606
+                    },
+                    "uuid": "7b2926db-f818-413c-9f4f-32176e86a933"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.69,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.65,
+                        "y": 33.603
+                    },
+                    "uuid": "d04688c9-c0a2-41f3-9538-c287982890c6"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.65,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.61,
+                        "y": 33.602
+                    },
+                    "uuid": "efc07e2c-ae70-4f79-b541-48c68ce74dc0"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.61,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.57,
+                        "y": 33.6
+                    },
+                    "uuid": "936b642b-185f-44f6-9cbc-eac04d57e8cb"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.57,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.771,
+                        "y": 37.87
+                    },
+                    "uuid": "6f65ec41-20de-43a3-897d-bb6a197e6a17"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.771,
+                "y": 39.135
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.731,
+                        "y": 37.87
+                    },
+                    "uuid": "13549412-993d-40e8-9d5d-0bd3135f9262"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.731,
+                "y": 39.173
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.691,
+                        "y": 37.87
+                    },
+                    "uuid": "82ea2306-0954-4469-a9f6-4f47101eb82a"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.691,
+                "y": 39.21
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.531,
+                        "y": 37.87
+                    },
+                    "uuid": "f9bda29d-27cf-48da-b922-7316b83391f3"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.736428,
+                "y": 39.183328
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.611,
+                        "y": 37.87
+                    },
+                    "uuid": "97a19ba7-1cad-4730-a1cd-57c29eabe07a"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.611,
+                "y": 39.28
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.571,
+                        "y": 37.87
+                    },
+                    "uuid": "7994dcbd-b482-462e-b283-4ced1b9e0df1"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.571,
+                "y": 39.314
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 79.651,
+                        "y": 37.87
+                    },
+                    "uuid": "73deb284-1374-468f-9da9-55dc04576ba4"
+                },
+                {
+                    "description": "Value field of J7 (I2C0)",
+                    "pos": {
+                        "x": 81.915,
+                        "y": 40.005
+                    },
+                    "uuid": "d4c51851-fa7d-4864-8e85-da716b423b5c"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 79.651,
+                "y": 39.246
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.611,
+                        "y": 37.87
+                    },
+                    "uuid": "cc2310de-9df5-4e9a-853f-0e0aad6f7b9b"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.611,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.651,
+                        "y": 37.87
+                    },
+                    "uuid": "3faa4e82-a5bb-4676-9a31-592fa9ea8c41"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.651,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.531,
+                        "y": 37.87
+                    },
+                    "uuid": "21632069-c92d-43d2-b871-3f8b9e9b084f"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.531,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.571,
+                        "y": 37.87
+                    },
+                    "uuid": "1614a495-90a8-40bd-b209-a672d85f4ea7"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.571,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.451,
+                        "y": 37.87
+                    },
+                    "uuid": "4c7858b9-a5b3-4932-82b1-0926a45a31b6"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.451,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.491,
+                        "y": 37.87
+                    },
+                    "uuid": "04314e1d-a17d-4288-aba5-c3e663ff7daf"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.491,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.411,
+                        "y": 37.87
+                    },
+                    "uuid": "edb90f9e-0078-44b0-ab12-3d41bc2e5859"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.411,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.371,
+                        "y": 37.87
+                    },
+                    "uuid": "af0ba97d-54b0-4734-85e3-81018d783138"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.371,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.331,
+                        "y": 37.87
+                    },
+                    "uuid": "51889888-0907-466a-aaba-0649a7771992"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.331,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.291,
+                        "y": 37.87
+                    },
+                    "uuid": "670ce7fe-0eba-4e84-9439-8dd009ce33c0"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.291,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.251,
+                        "y": 37.87
+                    },
+                    "uuid": "18c6fe15-7512-4884-8eb7-f2dfb5bcdd02"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.251,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.211,
+                        "y": 37.87
+                    },
+                    "uuid": "4bb8b20b-4f34-42bf-b8c9-20ef7f107b01"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.211,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.17,
+                        "y": 37.87
+                    },
+                    "uuid": "2dbc8543-67cc-455f-b315-ac29a4017048"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.17,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.13,
+                        "y": 37.87
+                    },
+                    "uuid": "e895fb06-4d6a-49ea-9def-3af23465250f"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.13,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.97,
+                        "y": 37.87
+                    },
+                    "uuid": "5f4e37b3-94e6-44d5-9feb-96d47650b109"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.97,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.01,
+                        "y": 37.87
+                    },
+                    "uuid": "28060856-0e8b-4c1d-935f-847bdb10e1a4"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.01,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.05,
+                        "y": 37.87
+                    },
+                    "uuid": "fe5daef5-5624-4452-8e9b-edae62a7f7bc"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.05,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 78.09,
+                        "y": 37.87
+                    },
+                    "uuid": "a272a2e6-0242-4395-a017-77f3b0426a94"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 78.09,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.77,
+                        "y": 37.87
+                    },
+                    "uuid": "571d16ae-6879-4c7a-b37b-2617ba40c1d3"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.77,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.81,
+                        "y": 37.87
+                    },
+                    "uuid": "7115ee22-9e43-4e19-8e68-1ed37e0e98e1"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.81,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.85,
+                        "y": 37.87
+                    },
+                    "uuid": "46682236-72d1-4ee2-83a3-23531ca4e39b"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.85,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.89,
+                        "y": 37.87
+                    },
+                    "uuid": "76f3a9e7-7aaf-47de-bbbc-5b01d44290a6"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.89,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.93,
+                        "y": 37.87
+                    },
+                    "uuid": "1b52e1ae-f358-49ac-90b3-ca5ef4151950"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.93,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.SilkS",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 40.005
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a886"
+                },
+                {
+                    "description": "Segment of C4 on F.SilkS",
+                    "pos": {
+                        "x": 77.73,
+                        "y": 37.87
+                    },
+                    "uuid": "77325562-ea97-469c-b66e-444448386544"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 77.73,
+                "y": 40.005
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '+3.3V' on F.SilkS",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 43.18
+                    },
+                    "uuid": "00000000-0000-0000-0000-00006076a86e"
+                },
+                {
+                    "description": "Footprint text of U1 (GP5)",
+                    "pos": {
+                        "x": 104.929,
+                        "y": 42.672
+                    },
+                    "uuid": "b5837e6c-be9f-4129-9f54-1c30f838d581"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 104.04785,
+                "y": 42.890277
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'MOSI' on F.SilkS",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 77.47
+                    },
+                    "uuid": "00000000-0000-0000-0000-0000606cd8cc"
+                },
+                {
+                    "description": "Footprint text of U1 (GP15)",
+                    "pos": {
+                        "x": 104.675,
+                        "y": 75.692
+                    },
+                    "uuid": "dfebb461-21bf-4774-b5b6-d09df61303fe"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 103.485714,
+                "y": 76.809542
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 151.765,
+                        "y": 98.933
+                    },
+                    "uuid": "194bb7e9-5594-48db-ad16-2ac7ca68c742"
+                },
+                {
+                    "description": "Segment of U2 on F.SilkS",
+                    "pos": {
+                        "x": 144.765,
+                        "y": 99.5
+                    },
+                    "uuid": "8f4fcdef-f469-4ea5-b145-c736f7966ad1"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 151.193571,
+                "y": 99.387819
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.655,
+                        "y": 33.321
+                    },
+                    "uuid": "10ed3e19-94ab-4a68-8de5-f124074e6273"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 133.099395,
+                "y": 33.321
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.709,
+                        "y": 33.281
+                    },
+                    "uuid": "168c4002-158e-4da5-b3fb-93ce78d1d61c"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 133.099395,
+                "y": 33.281
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.76,
+                        "y": 33.241
+                    },
+                    "uuid": "f5a0fb47-c0ef-4a7c-b24b-b8ad31f4183b"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 133.099395,
+                "y": 33.241
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.122,
+                        "y": 32.921
+                    },
+                    "uuid": "c41a9b32-a524-49b6-86bf-108af8ac0524"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.388,
+                "y": 32.921
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.081,
+                        "y": 32.961
+                    },
+                    "uuid": "35008040-bb61-45b1-a7e8-0df248492675"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.429,
+                "y": 32.961
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.039,
+                        "y": 33.001
+                    },
+                    "uuid": "570772bc-5c78-4153-897b-58549ec0daf1"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.471,
+                "y": 33.001
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.996,
+                        "y": 33.041
+                    },
+                    "uuid": "e124fe35-9212-45c4-911a-c58d8adb1fd9"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.514,
+                "y": 33.041
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.859,
+                        "y": 33.161
+                    },
+                    "uuid": "1a448b80-3a98-44d8-9e63-08d0a2764f8f"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.94185,
+                "y": 33.161
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.811,
+                        "y": 33.201
+                    },
+                    "uuid": "0dbcfd7b-3f80-444b-89f2-d1042657e1ec"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 133.088516,
+                "y": 33.201
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.906,
+                        "y": 33.121
+                    },
+                    "uuid": "24f6cb53-c6a2-45b7-abdd-d139dc11ef1f"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.795183,
+                "y": 33.121
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 137.952,
+                        "y": 33.081
+                    },
+                    "uuid": "d02f8afb-441f-48de-a084-b9daaf6b9f13"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.648517,
+                "y": 33.081
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.162,
+                        "y": 32.881
+                    },
+                    "uuid": "3d921f11-b82e-4a41-8f04-2faeb4fd8fbe"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.348,
+                "y": 32.881
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of C1 on F.SilkS",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 30.0
+                    },
+                    "uuid": "2949c852-c379-4cea-bd54-4ea108e809c6"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 133.099395,
+                "y": 33.203967
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.2,
+                        "y": 32.841
+                    },
+                    "uuid": "28405d0c-7582-4e22-ba69-8ff1eb89b6ee"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.736429,
+                "y": 32.841
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 138.238,
+                        "y": 32.801
+                    },
+                    "uuid": "bfb5081e-1e2c-4fdd-974c-30ce3e8eb1b1"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.696429,
+                "y": 32.801
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.761
+                    },
+                    "uuid": "bc0de37d-8968-4f57-9c40-b61e19070626"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.656429,
+                "y": 32.761
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.721
+                    },
+                    "uuid": "93a26a9e-2a94-4640-ad7c-56790d612456"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.616429,
+                "y": 32.721
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.681
+                    },
+                    "uuid": "da5cae95-5d7e-45d0-b947-dcb158501a7a"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.576429,
+                "y": 32.681
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.641
+                    },
+                    "uuid": "34cc55d3-7f2d-4389-986e-b7c0a5470c91"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.536429,
+                "y": 32.641
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.561
+                    },
+                    "uuid": "7bf3df36-e504-407d-a8e9-77531a2fc7c2"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.53371,
+                "y": 32.561
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.601
+                    },
+                    "uuid": "3d6fdcf8-d0fc-42a1-9a0f-4a9068cd22d7"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.53371,
+                "y": 32.601
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 134.215,
+                        "y": 32.521
+                    },
+                    "uuid": "a287e4d3-43f7-4638-9673-9784aeaccec3"
+                },
+                {
+                    "description": "Footprint text of U1 (3V3_EN)",
+                    "pos": {
+                        "x": 131.429,
+                        "y": 34.362
+                    },
+                    "uuid": "fbd45b00-4b4d-4b53-b570-0d75cb0b3c77"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 132.53371,
+                "y": 32.521
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of C1 on F.SilkS",
+                    "pos": {
+                        "x": 135.255,
+                        "y": 30.0
+                    },
+                    "uuid": "2949c852-c379-4cea-bd54-4ea108e809c6"
+                },
+                {
+                    "description": "Footprint text of U1 (VSYS)",
+                    "pos": {
+                        "x": 130.929,
+                        "y": 29.972
+                    },
+                    "uuid": "3b607260-9fc7-4662-a67c-01e72e9682d3"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 131.158244,
+                "y": 29.71637
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VSYS)",
+                    "pos": {
+                        "x": 130.929,
+                        "y": 29.972
+                    },
+                    "uuid": "3b607260-9fc7-4662-a67c-01e72e9682d3"
+                },
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 139.334,
+                        "y": 30.12
+                    },
+                    "uuid": "ea962c77-a23f-4b74-a4c7-13eafb34f780"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 131.427618,
+                "y": 29.985744
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 139.335,
+                        "y": 30.04
+                    },
+                    "uuid": "066be55f-b957-41db-bbdb-e796b43ba757"
+                },
+                {
+                    "description": "Footprint text of U1 (VSYS)",
+                    "pos": {
+                        "x": 130.929,
+                        "y": 29.972
+                    },
+                    "uuid": "3b607260-9fc7-4662-a67c-01e72e9682d3"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 131.427618,
+                "y": 30.04
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VSYS)",
+                    "pos": {
+                        "x": 130.929,
+                        "y": 29.972
+                    },
+                    "uuid": "3b607260-9fc7-4662-a67c-01e72e9682d3"
+                },
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 139.335,
+                        "y": 30.08
+                    },
+                    "uuid": "4158e39d-abae-457e-a71c-bc85d3347360"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 131.427618,
+                "y": 29.985744
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (VSYS)",
+                    "pos": {
+                        "x": 130.929,
+                        "y": 29.972
+                    },
+                    "uuid": "3b607260-9fc7-4662-a67c-01e72e9682d3"
+                },
+                {
+                    "description": "Segment of C1 on F.SilkS",
+                    "pos": {
+                        "x": 139.335,
+                        "y": 30.0
+                    },
+                    "uuid": "46b5bf56-9412-45cc-817d-75da2d7a0385"
+                }
+            ],
+            "layer": "F.SilkS",
+            "pos": {
+                "x": 131.427618,
+                "y": 29.985744
+            },
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

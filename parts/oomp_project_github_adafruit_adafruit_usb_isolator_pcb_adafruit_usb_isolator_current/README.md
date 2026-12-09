@@ -1,0 +1,43 @@
+# Adafruit USB Isolator
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 30 footprints. The last render placed 11 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C2, C3, C4, C5, C7, C8, C10 | 8 | `electronic_capacitor_0805_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C6, C9 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | `electronic_led_0805_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R5 | 1 | `electronic_resistor_0805_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$7, U$8, U$9, U$10 | 4 | `mechanical_mounting_hole_2_5_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| R1 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
+| R2 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
+| R3 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
+| R4 | 24 | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
+| SW1 | SWITCH_DPDTEG1390 | EG1390 | No supported OOMP component family could be inferred. |
+| U1 | ADuM4160 | SOIC16WIDE | No supported OOMP component family could be inferred. |
+| U2 | ADuM5000 | SOIC16WIDE | No supported OOMP component family could be inferred. |
+| X2 | 05241 | USB_HOST-PTH | No supported OOMP component family could be inferred. |
+| X3 | 06564 | USB-MINIB_LARGER | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **61 DRC violations** (4 errors and 57 warnings) and **44 unconnected items**. 10 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-USB-Isolator-PCB)

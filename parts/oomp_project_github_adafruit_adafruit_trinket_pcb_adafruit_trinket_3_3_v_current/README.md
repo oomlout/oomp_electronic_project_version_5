@@ -1,0 +1,45 @@
+# Adafruit Trinket 3.3V
+
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
+
+## Component matching
+
+OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 27 footprints. The last render placed 9 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| B1 | 1 | `electronic_led_0805_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| C1, C8 | 2 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| CN3, CN4 | 2 | `electronic_connector_header_2_54_mm_pitch_through_hole_4_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP1, JP2 | 2 | `electronic_connector_header_2_54_mm_pitch_through_hole_1_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| PWR0 | 1 | `electronic_led_0805_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R1, R2 | 2 | `electronic_resistor_0603_68_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3 | 1 | `electronic_resistor_0603_1500_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4, R5 | 2 | `electronic_resistor_0603_470_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$8, U$9 | 2 | `mechanical_mounting_hole_2_2_mm_round_plated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| BAT0 | CON_JST_PH_2PIN | JSTPH2 | No supported OOMP component family could be inferred. |
+| CN1 | USBMINIB | USB-MINIB | Component family was inferred, but package size was not. |
+| D2 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
+| D3 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
+| IC2 | MIC5225-3.3v | SOT23-5L | No supported OOMP component family could be inferred. |
+| IC3 | ATTINY85-20S | SOIC8 | No supported OOMP component family could be inferred. |
+| Q1 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+The last fabrication report lists **134 DRC violations** (40 errors and 94 warnings) and **14 unconnected items**. 9 components lack a verified LCSC order code.
+
+[DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/adafruit/Adafruit-Trinket-PCB)

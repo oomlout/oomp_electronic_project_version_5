@@ -1,0 +1,5196 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T07:18:39",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 2.5400 mm",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5caf2"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 152.781,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.819941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbe3"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.819941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.359941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbe5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.359941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.899941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbe7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.899941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.519941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbed"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.519941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.059941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbef"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.059941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.679941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf5"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.679941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.219941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.219941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.884,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbfa"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.884,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.884,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbfb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.884,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.884,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbfc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.884,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.884,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbfd"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.884,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 92.71
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc0b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 92.71
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 113.157
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc0d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.844,
+                "y": 113.157
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.757,
+                        "y": 90.297
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc0e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.757,
+                "y": 90.297
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.757,
+                        "y": 92.837
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc0f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.757,
+                "y": 92.837
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc10"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc11"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc12"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc13"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 43.053
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc14"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 43.053
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 40.513
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc15"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 40.513
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 55.753
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc16"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 55.753
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 58.293
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc17"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 58.293
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 37.973
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc18"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 150.241,
+                "y": 37.973
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 186.819941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 186.819941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 191.899941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1d"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 191.899941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.439941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1e"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.439941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 196.979941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 199.519941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc20"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 199.519941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 202.059941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc21"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 202.059941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc22"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.599941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.139941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc23"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.139941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 209.679941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc24"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 209.679941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 212.219941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc25"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 212.219941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.759941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc26"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.759941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 43.053
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc3f"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 213.741,
+                "y": 43.053
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 90.17
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc0c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 90.17
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.0042 mm",
+                    "pos": {
+                        "x": 180.975,
+                        "y": 53.213
+                    },
+                    "uuid": "7657d386-71a7-40bd-91d4-7f73e92750e9"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 180.977941,
+                "y": 53.215941
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 2.7940 mm",
+                    "pos": {
+                        "x": 198.247,
+                        "y": 45.593
+                    },
+                    "uuid": "b7375cbc-179f-46ba-a62f-2199345863f7"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 201.041,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.1796 mm",
+                    "pos": {
+                        "x": 186.819941,
+                        "y": 83.82
+                    },
+                    "uuid": "e7b7b8e7-85e7-47e5-8d96-2c30b6f9f96f"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 186.692941,
+                "y": 83.693
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 82.55
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc69dc9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 82.55
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 80.01
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc69dca"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 80.01
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 77.47
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc69dcb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 77.47
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 74.93
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc69dcc"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 148.717,
+                "y": 74.93
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 194.439941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbe9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 194.439941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 214.759941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 214.759941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 189.359941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1c"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 189.359941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.039941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a067"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 169.039941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.579941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a068"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 171.579941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.119941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a069"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 174.119941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.039941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a067"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 169.039941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.579941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a068"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 171.579941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 174.119941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a069"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 174.119941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 64.008
+                    },
+                    "uuid": "aa1a50b4-1572-4d8e-baea-dc481a3c34a2"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 179.07,
+                "y": 64.008
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 4.9285 mm",
+                    "pos": {
+                        "x": 189.359941,
+                        "y": 68.939485
+                    },
+                    "uuid": "e2da91a1-d1d3-4e4f-b377-90a38d6c027b"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 189.359941,
+                "y": 68.939485
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 3.0480 mm",
+                    "pos": {
+                        "x": 194.564,
+                        "y": 74.93
+                    },
+                    "uuid": "971c1650-9b21-4e06-8cd3-ca2a29c09e05"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 197.612,
+                "y": 74.93
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.295,
+                        "y": 58.42
+                    },
+                    "uuid": "b32dc12a-4732-4f79-9b76-6f8895dbe634"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.295,
+                "y": 58.42
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 201.295,
+                        "y": 61.214
+                    },
+                    "uuid": "f7b1609e-6626-4819-bf32-700eec4f96c7"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 201.295,
+                "y": 61.214
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.47,
+                        "y": 64.008
+                    },
+                    "uuid": "02f1069f-b6af-48ee-8917-d322db8dbda8"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.47,
+                "y": 64.008
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 207.01,
+                        "y": 64.008
+                    },
+                    "uuid": "b449f004-f1ad-4e9b-9f7b-9db88b94b287"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 207.01,
+                "y": 64.008
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.53,
+                        "y": 70.739
+                    },
+                    "uuid": "0917b3e6-5dee-4e1b-9a3a-9928eb649006"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 176.53,
+                "y": 70.739
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 70.739
+                    },
+                    "uuid": "a7da142f-7645-4e22-b33d-76d5bf57c8fb"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 179.07,
+                "y": 70.739
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 176.53,
+                        "y": 85.979
+                    },
+                    "uuid": "8c45f8f6-61a5-4dec-b57a-6750a884d7d9"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 176.53,
+                "y": 85.979
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.6135 mm",
+                    "pos": {
+                        "x": 186.819941,
+                        "y": 68.939485
+                    },
+                    "uuid": "3dbf7643-00e5-472f-9966-ad088a5705b8"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 186.819941,
+                "y": 68.939485
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.7405 mm",
+                    "pos": {
+                        "x": 184.279941,
+                        "y": 68.939485
+                    },
+                    "uuid": "db7486a9-d0f7-47e3-a1fa-f4067db4e96e"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 184.279941,
+                "y": 68.939485
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.6135 mm",
+                    "pos": {
+                        "x": 181.739941,
+                        "y": 68.939485
+                    },
+                    "uuid": "c767d22d-1175-4aa5-8396-98517161b8bc"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 181.739941,
+                "y": 68.939485
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.3970 mm",
+                    "pos": {
+                        "x": 160.655,
+                        "y": 104.648
+                    },
+                    "uuid": "f63be6a3-e1d4-4eba-b8b6-92146b702db9"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 160.655,
+                "y": 104.648
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.0160 mm",
+                    "pos": {
+                        "x": 158.877,
+                        "y": 103.886
+                    },
+                    "uuid": "e51f92a2-c196-4aeb-8020-9d541a211919"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 158.877,
+                "y": 103.886
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 0.6350 mm",
+                    "pos": {
+                        "x": 155.067,
+                        "y": 102.616
+                    },
+                    "uuid": "8e2d14ca-990e-4d8f-bab0-960f3b54e796"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 155.067,
+                "y": 102.616
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 85.979
+                    },
+                    "uuid": "7191fd5d-a30f-462f-b78c-5fe2fe06cf3b"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 179.07,
+                "y": 85.979
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 2.0320 mm",
+                    "pos": {
+                        "x": 146.685,
+                        "y": 77.47
+                    },
+                    "uuid": "41b32ad4-3023-4366-ac14-5b69ba8dae9a"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 146.685,
+                "y": 77.47
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.9050 mm",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 80.01
+                    },
+                    "uuid": "bd0c2e46-75ed-461d-9164-9c954c8395a3"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 146.812,
+                "y": 80.01
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.7780 mm",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 82.55
+                    },
+                    "uuid": "caaffbc6-7e8a-4f83-b33e-9f00aae81807"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 146.939,
+                "y": 82.55
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.6510 mm",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 74.93
+                    },
+                    "uuid": "9bb62287-c198-492c-a803-4b6291229ade"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 147.066,
+                "y": 74.93
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 2.2860 mm",
+                    "pos": {
+                        "x": 148.717,
+                        "y": 74.93
+                    },
+                    "uuid": "663dcad1-3bb1-453b-b9bd-f6da9a681257"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 146.431,
+                "y": 74.93
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [<no net>] on B.Cu, length 1.6510 mm",
+                    "pos": {
+                        "x": 150.241,
+                        "y": 58.293
+                    },
+                    "uuid": "294f627a-3d14-49aa-b833-2fe38a428e6c"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 151.892,
+                "y": 58.293
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb68"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6e"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcb"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6e"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcc"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6e"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcd"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6e"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbca"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6e"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc1"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6f"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdc"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6f"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdd"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6f"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc0"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb6f"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbf"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb70"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbda"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb70"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdb"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb70"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbe"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb70"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbd"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb71"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb73"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbc"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb73"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd8"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb73"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd9"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb73"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbb"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb74"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc7"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb74"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc6"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb74"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb74"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb75"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc8"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb75"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd4"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb75"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb75"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc9"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb76"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbba"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb76"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbb9"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb76"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd6"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb76"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd7"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7d"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd1"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7d"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7d"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc4"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb7d"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd0"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8b"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cb8c"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cba5"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf1"
+                }
+            ],
+            "pos": {
+                "x": 204.599941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cba5"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf0"
+                }
+            ],
+            "pos": {
+                "x": 204.599941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbab"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbac"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbb9"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbba"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbb9"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd6"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbb9"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd7"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbba"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd6"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbba"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd7"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbb"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbc"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbb"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd8"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbb"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd9"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbc"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd8"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbc"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd9"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbd"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbda"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbd"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdb"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbd"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbe"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbe"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbda"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbe"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdb"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbf"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdc"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbf"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdd"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbbf"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc0"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc0"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdc"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc0"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdd"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc1"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcb"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc1"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcc"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc1"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcd"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc1"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbca"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc2"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc3"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc4"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd1"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc4"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc4"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd0"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc5"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd1"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc5"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd0"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc6"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc7"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc6"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc6"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc7"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc7"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd2"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc8"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd4"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc8"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc8"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc9"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc9"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd4"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbc9"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbca"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcb"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbca"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcc"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbca"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcd"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcb"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcc"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcb"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcd"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcc"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 115.697
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcd"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 115.697
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbce"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 118.237
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbcf"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 118.237
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd0"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 120.777
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd1"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 120.777
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd2"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 123.317
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd3"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 123.317
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd4"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 148.844,
+                        "y": 125.857
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd5"
+                }
+            ],
+            "pos": {
+                "x": 148.844,
+                "y": 125.857
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd6"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 45.593
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd7"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 45.593
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd8"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 48.133
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbd9"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 48.133
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbda"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 50.673
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdb"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 50.673
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdc"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 213.741,
+                        "y": 53.213
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdd"
+                }
+            ],
+            "pos": {
+                "x": 213.741,
+                "y": 53.213
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.739941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbdf"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.739941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a06c"
+                }
+            ],
+            "pos": {
+                "x": 181.739941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.279941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbe1"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.279941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a06d"
+                }
+            ],
+            "pos": {
+                "x": 184.279941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbea"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 196.979941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbeb"
+                }
+            ],
+            "pos": {
+                "x": 196.979941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf0"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.599941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cbf1"
+                }
+            ],
+            "pos": {
+                "x": 204.599941,
+                "y": 85.957485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.739941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc19"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 181.739941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a06c"
+                }
+            ],
+            "pos": {
+                "x": 181.739941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.279941,
+                        "y": 70.717485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc5cc1a"
+                },
+                {
+                    "description": "Via [<no net>] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.279941,
+                        "y": 85.957485
+                    },
+                    "uuid": "00000000-0000-0000-0000-00005dc6a06d"
+                }
+            ],
+            "pos": {
+                "x": 184.279941,
+                "y": 70.717485
+            },
+            "severity": "warning",
+            "type": "holes_co_located"
+        }
+    ]
+}

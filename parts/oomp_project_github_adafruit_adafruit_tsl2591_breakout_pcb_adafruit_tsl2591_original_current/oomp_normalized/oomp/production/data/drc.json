@@ -1,0 +1,151 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T02:56:34",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "kicad_file.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3267 mm",
+                    "pos": {
+                        "x": 205.1685,
+                        "y": 151.4881
+                    },
+                    "uuid": "acc078e8-3c10-4203-a457-4355ab9a2bdd"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.2464 mm",
+                    "pos": {
+                        "x": 202.7254,
+                        "y": 148.5011
+                    },
+                    "uuid": "5a30a485-7a2f-4a97-b760-238cbed5f075"
+                }
+            ],
+            "pos": {
+                "x": 205.1025,
+                "y": 151.1681
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3055 mm",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 146.3651
+                    },
+                    "uuid": "b62c7c3e-a974-45f6-93ec-e2b411900da9"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.3267 mm",
+                    "pos": {
+                        "x": 205.1685,
+                        "y": 151.4881
+                    },
+                    "uuid": "acc078e8-3c10-4203-a457-4355ab9a2bdd"
+                }
+            ],
+            "pos": {
+                "x": 211.0485,
+                "y": 146.5811
+            },
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area of U$18)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$18",
+                    "pos": {
+                        "x": 203.0095,
+                        "y": 142.7861
+                    },
+                    "uuid": "c5384d71-d348-49ab-99ab-7cd539bc4e8c"
+                }
+            ],
+            "pos": {
+                "x": 202.998186,
+                "y": 142.774786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area of U$19)",
+            "items": [
+                {
+                    "description": "PTH pad P$1 [<no net>] of U$19",
+                    "pos": {
+                        "x": 216.9795,
+                        "y": 142.7861
+                    },
+                    "uuid": "219c3392-8391-4db7-9f97-d2df480c8111"
+                }
+            ],
+            "pos": {
+                "x": 216.968186,
+                "y": 142.774786
+            },
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [INT] on B.Cu, length 1.6510 mm",
+                    "pos": {
+                        "x": 211.2645,
+                        "y": 152.5651
+                    },
+                    "uuid": "a84a2672-c5cb-4ebb-8201-ab8b39de159b"
+                }
+            ],
+            "layer": "B.Cu",
+            "pos": {
+                "x": 211.2645,
+                "y": 152.5651
+            },
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

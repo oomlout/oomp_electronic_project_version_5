@@ -1,0 +1,151 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d7b27a76f8588acc58413ec1fc9edc969f5cf1f5fdc8a101aa9e0f52287d1587
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 76feb52ba1fe8a6473b632ac449f0af3a9770c2712895a074a409eb3491bc5b4
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: e8a886c64676552aa11353a0c531034892481e02ed52bac386e6f8575208a2cf
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 35fbb5daf0a774106ea165ffc23ecfe9a6bd8c19508c43036ad19bc0bcee481c
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: de0efde66ccbb276ffbe9c3dd46385404a126abf86ff684a2edb020d564935e0
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\gh\oomp_electronic_project_version_5\parts\oomp_project_github_adafruit_adafruit_txb0108_pcb_adafruit_txb0108_current\data_not_in_git\run-hlbbhhb8\workbook\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: d3aec928231fbeb095728a3d35055f002e62c2e4b43f4a20d4065ca080343f30
+  working.kicad_sch: 959ec0e191bb751d013b148e85f314c7907f0c09c5eb29796842aebd60aa865e
+  working.kicad_pro: e8a886c64676552aa11353a0c531034892481e02ed52bac386e6f8575208a2cf
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 11
+footprints:
+- reference: U$6
+  source: working-import-fps:FIDUCIAL_1MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: working-import-fps:C0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+- reference: R1
+  source: working-import-fps:R0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+- reference: U$4
+  source: working-import-fps:ADAFRUIT200MIL
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: working-import-fps:1X10_ROUND_76
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: Source is not an available official master for this OOMP part.
+- reference: U1
+  source: working-import-fps:TSSOP20
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: working-import-fps:1X10_ROUND_76
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: Source is not an available official master for this OOMP part.
+- reference: C1
+  source: working-import-fps:C0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+symbols:
+- references:
+  - R1
+  source: working-eagle-import:R-US_R0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: working-eagle-import:HEADER-1X10THICKER
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: working-eagle-import:HEADER-1X10THICKER
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$1'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$3'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FRAME1'
+  source: working-eagle-import:FRAME_A4
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: working-eagle-import:C-USC0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: working-eagle-import:TXB0108PWR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:C-USC0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$6
+  source: working-eagle-import:FIDUCIAL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$2'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 20
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

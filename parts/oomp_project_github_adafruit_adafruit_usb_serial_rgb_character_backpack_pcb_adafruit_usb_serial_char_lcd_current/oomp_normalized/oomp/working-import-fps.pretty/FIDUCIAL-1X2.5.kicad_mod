@@ -1,0 +1,144 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "FIDUCIAL-1X2.5"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "308b4502-ebb8-4939-ae9f-430ce0e50bd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d08d51c4-5b19-451f-ad79-8114cd132121")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1534205-f2f1-4d7a-9427-64a71ed22048")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6b711a5-d221-43b2-b119-7f646a7a1422")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.1 0)
+			(stroke
+				(width 1.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Mask")
+			(uuid "ce608ab1-c22e-4bf4-8ddd-3c5ac98e58d2")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.1 0)
+			(stroke
+				(width 1.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "6f82e5e1-79e0-4535-be80-71c20a255688")
+		)
+		(fp_text user "1mm"
+			(at -0.508 1.016 0)
+			(layer "F.SilkS")
+			(uuid "f45915e7-e8d5-481a-94dc-dc4099210c13")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" smd roundrect
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.5)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "f514c2ca-82bc-445a-98e6-d1a1499afa05")
+		)
+		(zone
+			(layer "F.Cu")
+			(uuid "ec5558b3-081e-49ca-b054-bce4efb59e6d")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 1.7 0) (xy 1.680077 -0.259504) (xy 1.620774 -0.512925) (xy 1.523481 -0.754324) (xy 1.39048 -0.978042)
+					(xy 1.224887 -1.178835) (xy 1.030583 -1.351998) (xy 0.812124 -1.493471) (xy 0.574629 -1.599938)
+					(xy 0.323665 -1.668904) (xy 0.065115 -1.698753) (xy -0.194962 -1.688784) (xy -0.450469 -1.639231)
+					(xy -0.695417 -1.551256) (xy -0.924065 -1.426921) (xy -1.131054 -1.26914) (xy -1.311532 -1.081612)
+					(xy -1.461268 -0.868732) (xy -1.576754 -0.635489) (xy -1.655282 -0.387351) (xy -1.695012 -0.130134)
+					(xy -1.695012 0.130134) (xy -1.655282 0.387351) (xy -1.576754 0.635489) (xy -1.461268 0.868732)
+					(xy -1.311532 1.081612) (xy -1.131054 1.26914) (xy -0.924065 1.426921) (xy -0.695417 1.551256)
+					(xy -0.450469 1.639231) (xy -0.194962 1.688784) (xy 0.065115 1.698753) (xy 0.323665 1.668904) (xy 0.574629 1.599938)
+					(xy 0.812124 1.493471) (xy 1.030583 1.351998) (xy 1.224887 1.178835) (xy 1.39048 0.978042) (xy 1.523481 0.754324)
+					(xy 1.620774 0.512925) (xy 1.680077 0.259504) (xy 1.7 0)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.5 0) (xy 0.479746 -0.140866) (xy 0.420627 -0.27032) (xy 0.32743 -0.377875) (xy 0.207708 -0.454816)
+					(xy 0.071157 -0.494911) (xy -0.071157 -0.494911) (xy -0.207708 -0.454816) (xy -0.32743 -0.377875)
+					(xy -0.420627 -0.27032) (xy -0.479746 -0.140866) (xy -0.5 0) (xy -0.479746 0.140866) (xy -0.420627 0.27032)
+					(xy -0.32743 0.377875) (xy -0.207708 0.454816) (xy -0.071157 0.494911) (xy 0.071157 0.494911) (xy 0.207708 0.454816)
+					(xy 0.32743 0.377875) (xy 0.420627 0.27032) (xy 0.479746 0.140866)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

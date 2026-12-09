@@ -1,0 +1,242 @@
+{
+  "format_version": 1,
+  "generated_by": "kicad_agents.production_jlc_agent",
+  "status": "generated_needs_review",
+  "strategy": "KiCad's native CLI exports fabrication and position data; Python writes JLCPCB CSVs and audit data.",
+  "source_board": "data/kicad_file.kicad_pcb",
+  "source_board_sha256": "725c59602f5b905e3967e5f27c4e94e3d83d8e50bfe7b737749c0492aa705f79",
+  "oomp_metadata_board": "data/oomp_design/working.kicad_pcb",
+  "kicad_cli": "C:\\Program Files\\KiCad\\10.99\\bin\\kicad-cli.exe",
+  "kicad_version": "10.99.0",
+  "gerber_layers": [
+    "F.Cu",
+    "B.Cu",
+    "F.Paste",
+    "B.Paste",
+    "F.Silkscreen",
+    "B.Silkscreen",
+    "F.Mask",
+    "B.Mask",
+    "Edge.Cuts"
+  ],
+  "jlc_bom_columns": [
+    "Comment",
+    "Designator",
+    "Footprint",
+    "LCSC Part #"
+  ],
+  "jlc_cpl_columns": [
+    "Designator",
+    "Mid X",
+    "Mid Y",
+    "Rotation",
+    "Layer"
+  ],
+  "summary": {
+    "bom_groups": 20,
+    "placed_components": 32,
+    "skipped_components": 15,
+    "components_missing_lcsc": 12,
+    "gerber_files": 15,
+    "drc": {
+      "violations": 298,
+      "unconnected_items": 12,
+      "schematic_parity_items": 0
+    }
+  },
+  "settings": {
+    "production_exclude_references": [],
+    "production_lcsc_overrides": {},
+    "production_rotation_offsets": {},
+    "production_position_offsets_mm": {}
+  },
+  "commands": [
+    [
+      "C:/Program Files/KiCad/10.99/bin/kicad-cli.exe",
+      "pcb",
+      "export",
+      "gerbers",
+      "--output",
+      "data/production_auto_generate/data/gerbers",
+      "--layers",
+      "F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts",
+      "--subtract-soldermask",
+      "--precision",
+      "6",
+      "--check-zones",
+      "./data/kicad_file.kicad_pcb"
+    ],
+    [
+      "C:/Program Files/KiCad/10.99/bin/kicad-cli.exe",
+      "pcb",
+      "export",
+      "drill",
+      "--output",
+      "data/production_auto_generate/data/gerbers",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-zeros-format",
+      "decimal",
+      "--excellon-oval-format",
+      "route",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--map-format",
+      "gerberx2",
+      "--generate-report",
+      "--report-path",
+      "data/production_auto_generate/data/gerbers/drill_report.txt",
+      "./data/kicad_file.kicad_pcb"
+    ],
+    [
+      "C:/Program Files/KiCad/10.99/bin/kicad-cli.exe",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "--exclude-dnp",
+      "--output",
+      "data/production_auto_generate/data/kicad_position_raw.csv",
+      "./data/kicad_file.kicad_pcb"
+    ],
+    [
+      "C:/Program Files/KiCad/10.99/bin/kicad-cli.exe",
+      "pcb",
+      "drc",
+      "--output",
+      "data/production_auto_generate/data/drc.json",
+      "--format",
+      "json",
+      "--units",
+      "mm",
+      "--severity-all",
+      "./data/kicad_file.kicad_pcb"
+    ]
+  ],
+  "files": [
+    {
+      "path": "bom_jlc.csv",
+      "bytes": 1011,
+      "sha256": "282acd4ef91ef5d4bc6e897efb1cffb5364a9e11977e942084b51e309eafe049"
+    },
+    {
+      "path": "bom_missing_lcsc.csv",
+      "bytes": 1066,
+      "sha256": "f8a135ef257b064dc42935d5a9c403bab43b6c925a9c491070e5c0134b85b1bc"
+    },
+    {
+      "path": "cpl_jlc.csv",
+      "bytes": 1096,
+      "sha256": "57cd6dfdff19ed015c8fed72b0b5afffe23ec3d8bcdd3b1358c93f1096a9b4e4"
+    },
+    {
+      "path": "data/components.json",
+      "bytes": 46386,
+      "sha256": "b8b34777fca6d19228f8a0277f05ee29494d758cba1dc69a31a08ae85d92bf44"
+    },
+    {
+      "path": "data/components.yaml",
+      "bytes": 29047,
+      "sha256": "0f163e581766b89e0508cef9380d660217678dab4e2813ff0f3698254902fed7"
+    },
+    {
+      "path": "data/drc.json",
+      "bytes": 253857,
+      "sha256": "fdd68af1820a13bf65416930f647ece4b914414fdaa37cb8edd0dd83bb7230d9"
+    },
+    {
+      "path": "data/gerbers/drill_report.txt",
+      "bytes": 877,
+      "sha256": "b1afe916f9c75cc8810aaf1728daa1a097b6ff269a64e442aa527ab2418b30ae"
+    },
+    {
+      "path": "data/gerbers/kicad_file-B_Cu.gbl",
+      "bytes": 142297,
+      "sha256": "1c7f2d98c66a14a5d35f977827a0ef2fc28fde9c084563eb8614c5cca95bae1a"
+    },
+    {
+      "path": "data/gerbers/kicad_file-B_Mask.gbs",
+      "bytes": 6025,
+      "sha256": "a1a484be2530552ced416cbc78b7b9b0d971e0023f8020d71378a2cd0ec7bd08"
+    },
+    {
+      "path": "data/gerbers/kicad_file-B_Paste.gbp",
+      "bytes": 506,
+      "sha256": "66cecd8a25e7e28874862dde09a5f5e8d98f82b02fee758faf8aad8b4b56c3cd"
+    },
+    {
+      "path": "data/gerbers/kicad_file-B_Silkscreen.gbo",
+      "bytes": 525113,
+      "sha256": "5323e7755fba90e606553b8abd784b1c043579c2bcce4ab219f48b054a1b9e38"
+    },
+    {
+      "path": "data/gerbers/kicad_file-Edge_Cuts.gm1",
+      "bytes": 1241,
+      "sha256": "3337e7621d37b1f8c5314c5f96d06ecdd6d9326dfa50c4252b98505eaf0654d6"
+    },
+    {
+      "path": "data/gerbers/kicad_file-F_Cu.gtl",
+      "bytes": 40510,
+      "sha256": "78666a85189665ba5c8a0d7f9828070512ede7bf7ef02c4f10f6ee8c17af0cc4"
+    },
+    {
+      "path": "data/gerbers/kicad_file-F_Mask.gts",
+      "bytes": 10716,
+      "sha256": "3c97e771bcdc52f16ed91f7e7a30f173a1b0547e1f35bfae8bde96f99c17ddac"
+    },
+    {
+      "path": "data/gerbers/kicad_file-F_Paste.gtp",
+      "bytes": 3821,
+      "sha256": "7bbb4d57ab42c26005b321c92c27329aab42eba8ae51235c69b54940cfc3b839"
+    },
+    {
+      "path": "data/gerbers/kicad_file-F_Silkscreen.gto",
+      "bytes": 355214,
+      "sha256": "0829f51638dd36a1be5a02c00acd5fbd4d1018c868579564913e4845db17fc1b"
+    },
+    {
+      "path": "data/gerbers/kicad_file-job.gbrjob",
+      "bytes": 2859,
+      "sha256": "969e9378903ef2a62dc74277d6503e45a47ba24293ef02497c3f1014f995b133"
+    },
+    {
+      "path": "data/gerbers/kicad_file-NPTH-drl_map.gbr",
+      "bytes": 59521,
+      "sha256": "739f37629b68f161c60e93dcff02549ac0aa5ad9206f7dbbd77ed89c50f18812"
+    },
+    {
+      "path": "data/gerbers/kicad_file-NPTH.drl",
+      "bytes": 608,
+      "sha256": "c18ddde2edd4813085b9a4439cd8768f389f6e99e9906b3760ca4659eaf5a093"
+    },
+    {
+      "path": "data/gerbers/kicad_file-PTH-drl_map.gbr",
+      "bytes": 97258,
+      "sha256": "d0fe1182e3c508ea26c4d6641ce2cd03c596eed9b82b38ab5095ef3e2575421a"
+    },
+    {
+      "path": "data/gerbers/kicad_file-PTH.drl",
+      "bytes": 4742,
+      "sha256": "a82e82c035877cc000fa1b2c88b279ba8d2682b2d68a6a03b5011ebe58521cdc"
+    },
+    {
+      "path": "data/kicad_position_raw.csv",
+      "bytes": 3209,
+      "sha256": "5b092e6349b4fdbd8944bfe6614db24298764c591b638660a2fa8177a829cb6d"
+    },
+    {
+      "path": "gerbers_jlc.zip",
+      "bytes": 180112,
+      "sha256": "25704aef4b7ae4fa3efaa56fab1d4249d6f7d1d82b7d1ee30f5df4d26ed6218e"
+    }
+  ]
+}

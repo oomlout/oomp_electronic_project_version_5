@@ -1,0 +1,1531 @@
+format_version: 1
+source_board: data/kicad_file.kicad_pcb
+oomp_metadata_board: data/oomp_design/working.kicad_pcb
+components:
+- reference: CONN1
+  value: STEMMA_I2C_QT
+  footprint: working-import-fps:JST_SH4
+  oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+  lcsc_part_number: C160404
+  manufacturer: JST
+  manufacturer_part_number: SM04B-SRSS-TB
+  position:
+    x_mm: 191.4645
+    y_mm: -160.5491
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: GND
+    x_mm: 189.9645
+    y_mm: 158.5431
+  - name: '2'
+    type: smd
+    net: 3.3V
+    x_mm: 190.9645
+    y_mm: 158.5431
+  - name: '3'
+    type: smd
+    net: SDA
+    x_mm: 191.9645
+    y_mm: 158.5431
+  - name: '4'
+    type: smd
+    net: SCL
+    x_mm: 192.9645
+    y_mm: 158.5431
+  - name: MT1
+    type: smd
+    net: GND
+    x_mm: 188.6645
+    y_mm: 162.4431
+  - name: MT2
+    type: smd
+    net: GND
+    x_mm: 194.2645
+    y_mm: 162.4431
+- reference: JP1
+  value: ''
+  footprint: working-import-fps:1X03_ROUND_76
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  lcsc_part_number: C49257
+  manufacturer: BOOMELE(博穆精密)
+  manufacturer_part_number: 2.54-1*3P针
+  position:
+    x_mm: 179.3995
+    y_mm: -154.8341
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: +5V
+    x_mm: 179.3995
+    y_mm: 152.2941
+  - name: '2'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 179.3995
+    y_mm: 154.8341
+  - name: '3'
+    type: thru_hole
+    net: GND
+    x_mm: 179.3995
+    y_mm: 157.3741
+- reference: M1
+  value: 2x8 IDC
+  footprint: working-import-fps:2X08_SHROUDED
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.6255
+    y_mm: -159.2791
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: M1_R1
+    x_mm: 200.7355
+    y_mm: 160.5491
+  - name: '2'
+    type: thru_hole
+    net: M1_G1
+    x_mm: 200.7355
+    y_mm: 158.0091
+  - name: '3'
+    type: thru_hole
+    net: M1_B1
+    x_mm: 203.2755
+    y_mm: 160.5491
+  - name: '4'
+    type: thru_hole
+    net: ADDR_E_4
+    x_mm: 203.2755
+    y_mm: 158.0091
+  - name: '5'
+    type: thru_hole
+    net: M1_R2
+    x_mm: 205.8155
+    y_mm: 160.5491
+  - name: '6'
+    type: thru_hole
+    net: M1_G2
+    x_mm: 205.8155
+    y_mm: 158.0091
+  - name: '7'
+    type: thru_hole
+    net: M1_B2
+    x_mm: 208.3555
+    y_mm: 160.5491
+  - name: '8'
+    type: thru_hole
+    net: ADDR_E_8
+    x_mm: 208.3555
+    y_mm: 158.0091
+  - name: '9'
+    type: thru_hole
+    net: ADDR_A
+    x_mm: 210.8955
+    y_mm: 160.5491
+  - name: '10'
+    type: thru_hole
+    net: ADDR_B
+    x_mm: 210.8955
+    y_mm: 158.0091
+  - name: '11'
+    type: thru_hole
+    net: ADDR_C
+    x_mm: 213.4355
+    y_mm: 160.5491
+  - name: '12'
+    type: thru_hole
+    net: ADDR_D
+    x_mm: 213.4355
+    y_mm: 158.0091
+  - name: '13'
+    type: thru_hole
+    net: CLK
+    x_mm: 215.9755
+    y_mm: 160.5491
+  - name: '14'
+    type: thru_hole
+    net: LAT
+    x_mm: 215.9755
+    y_mm: 158.0091
+  - name: '15'
+    type: thru_hole
+    net: OE
+    x_mm: 218.5155
+    y_mm: 160.5491
+  - name: '16'
+    type: thru_hole
+    net: GND
+    x_mm: 218.5155
+    y_mm: 158.0091
+- reference: M2
+  value: 2x8 IDC
+  footprint: working-import-fps:2X08_SHROUDED
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 191.8455
+    y_mm: -146.5156
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: M3_R1
+    x_mm: 182.9555
+    y_mm: 147.7856
+  - name: '2'
+    type: thru_hole
+    net: M3_G1
+    x_mm: 182.9555
+    y_mm: 145.2456
+  - name: '3'
+    type: thru_hole
+    net: M3_B1
+    x_mm: 185.4955
+    y_mm: 147.7856
+  - name: '4'
+    type: thru_hole
+    net: ADDR_E_4
+    x_mm: 185.4955
+    y_mm: 145.2456
+  - name: '5'
+    type: thru_hole
+    net: M3_R2
+    x_mm: 188.0355
+    y_mm: 147.7856
+  - name: '6'
+    type: thru_hole
+    net: M3_G2
+    x_mm: 188.0355
+    y_mm: 145.2456
+  - name: '7'
+    type: thru_hole
+    net: M3_B2
+    x_mm: 190.5755
+    y_mm: 147.7856
+  - name: '8'
+    type: thru_hole
+    net: ADDR_E_8
+    x_mm: 190.5755
+    y_mm: 145.2456
+  - name: '9'
+    type: thru_hole
+    net: ADDR_A
+    x_mm: 193.1155
+    y_mm: 147.7856
+  - name: '10'
+    type: thru_hole
+    net: ADDR_B
+    x_mm: 193.1155
+    y_mm: 145.2456
+  - name: '11'
+    type: thru_hole
+    net: ADDR_C
+    x_mm: 195.6555
+    y_mm: 147.7856
+  - name: '12'
+    type: thru_hole
+    net: ADDR_D
+    x_mm: 195.6555
+    y_mm: 145.2456
+  - name: '13'
+    type: thru_hole
+    net: CLK
+    x_mm: 198.1955
+    y_mm: 147.7856
+  - name: '14'
+    type: thru_hole
+    net: LAT
+    x_mm: 198.1955
+    y_mm: 145.2456
+  - name: '15'
+    type: thru_hole
+    net: OE
+    x_mm: 200.7355
+    y_mm: 147.7856
+  - name: '16'
+    type: thru_hole
+    net: GND
+    x_mm: 200.7355
+    y_mm: 145.2456
+- reference: M3
+  value: 2x8 IDC
+  footprint: working-import-fps:2X08_SHROUDED
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 228.2945
+    y_mm: -146.5791
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: thru_hole
+    net: M2_R1
+    x_mm: 219.4045
+    y_mm: 147.8491
+  - name: '2'
+    type: thru_hole
+    net: M2_G1
+    x_mm: 219.4045
+    y_mm: 145.3091
+  - name: '3'
+    type: thru_hole
+    net: M2_B1
+    x_mm: 221.9445
+    y_mm: 147.8491
+  - name: '4'
+    type: thru_hole
+    net: ADDR_E_4
+    x_mm: 221.9445
+    y_mm: 145.3091
+  - name: '5'
+    type: thru_hole
+    net: M2_R2
+    x_mm: 224.4845
+    y_mm: 147.8491
+  - name: '6'
+    type: thru_hole
+    net: M2_G2
+    x_mm: 224.4845
+    y_mm: 145.3091
+  - name: '7'
+    type: thru_hole
+    net: M2_B2
+    x_mm: 227.0245
+    y_mm: 147.8491
+  - name: '8'
+    type: thru_hole
+    net: ADDR_E_8
+    x_mm: 227.0245
+    y_mm: 145.3091
+  - name: '9'
+    type: thru_hole
+    net: ADDR_A
+    x_mm: 229.5645
+    y_mm: 147.8491
+  - name: '10'
+    type: thru_hole
+    net: ADDR_B
+    x_mm: 229.5645
+    y_mm: 145.3091
+  - name: '11'
+    type: thru_hole
+    net: ADDR_C
+    x_mm: 232.1045
+    y_mm: 147.8491
+  - name: '12'
+    type: thru_hole
+    net: ADDR_D
+    x_mm: 232.1045
+    y_mm: 145.3091
+  - name: '13'
+    type: thru_hole
+    net: CLK
+    x_mm: 234.6445
+    y_mm: 147.8491
+  - name: '14'
+    type: thru_hole
+    net: LAT
+    x_mm: 234.6445
+    y_mm: 145.3091
+  - name: '15'
+    type: thru_hole
+    net: OE
+    x_mm: 237.1845
+    y_mm: 147.8491
+  - name: '16'
+    type: thru_hole
+    net: GND
+    x_mm: 237.1845
+    y_mm: 145.3091
+- reference: RPI1
+  value: RASPBERRYPI_BPLUS_2X20_THMSMT
+  footprint: working-import-fps:RASPI_2X20_THMSMT
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 209.9945
+    y_mm: -137.3511
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 187.1345
+    y_mm: 137.3511
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 232.8545
+    y_mm: 137.3511
+  - name: '1'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 185.8645
+    y_mm: 138.6211
+  - name: '2'
+    type: thru_hole
+    net: +5V
+    x_mm: 185.8645
+    y_mm: 136.0811
+  - name: '3'
+    type: thru_hole
+    net: SDA
+    x_mm: 188.4045
+    y_mm: 138.6211
+  - name: '4'
+    type: thru_hole
+    net: +5V
+    x_mm: 188.4045
+    y_mm: 136.0811
+  - name: '5'
+    type: thru_hole
+    net: SCL
+    x_mm: 190.9445
+    y_mm: 138.6211
+  - name: '6'
+    type: thru_hole
+    net: GND
+    x_mm: 190.9445
+    y_mm: 136.0811
+  - name: '7'
+    type: thru_hole
+    net: GPIO4
+    x_mm: 193.4845
+    y_mm: 138.6211
+  - name: '8'
+    type: thru_hole
+    net: TXD
+    x_mm: 193.4845
+    y_mm: 136.0811
+  - name: '9'
+    type: thru_hole
+    net: GND
+    x_mm: 196.0245
+    y_mm: 138.6211
+  - name: '10'
+    type: thru_hole
+    net: RXD
+    x_mm: 196.0245
+    y_mm: 136.0811
+  - name: '11'
+    type: thru_hole
+    net: GPIO17
+    x_mm: 198.5645
+    y_mm: 138.6211
+  - name: '12'
+    type: thru_hole
+    net: GPIO18
+    x_mm: 198.5645
+    y_mm: 136.0811
+  - name: '13'
+    type: thru_hole
+    net: GPIO27
+    x_mm: 201.1045
+    y_mm: 138.6211
+  - name: '14'
+    type: thru_hole
+    net: GND
+    x_mm: 201.1045
+    y_mm: 136.0811
+  - name: '15'
+    type: thru_hole
+    net: GPIO22
+    x_mm: 203.6445
+    y_mm: 138.6211
+  - name: '16'
+    type: thru_hole
+    net: GPIO23
+    x_mm: 203.6445
+    y_mm: 136.0811
+  - name: '17'
+    type: thru_hole
+    net: 3.3V
+    x_mm: 206.1845
+    y_mm: 138.6211
+  - name: '18'
+    type: thru_hole
+    net: GPIO24
+    x_mm: 206.1845
+    y_mm: 136.0811
+  - name: '19'
+    type: thru_hole
+    net: SPI_MOSI
+    x_mm: 208.7245
+    y_mm: 138.6211
+  - name: '20'
+    type: thru_hole
+    net: GND
+    x_mm: 208.7245
+    y_mm: 136.0811
+  - name: '21'
+    type: thru_hole
+    net: SPI_MISO
+    x_mm: 211.2645
+    y_mm: 138.6211
+  - name: '22'
+    type: thru_hole
+    net: GPIO25
+    x_mm: 211.2645
+    y_mm: 136.0811
+  - name: '23'
+    type: thru_hole
+    net: SPI_SCLK
+    x_mm: 213.8045
+    y_mm: 138.6211
+  - name: '24'
+    type: thru_hole
+    net: SPI_CE0
+    x_mm: 213.8045
+    y_mm: 136.0811
+  - name: '25'
+    type: thru_hole
+    net: GND
+    x_mm: 216.3445
+    y_mm: 138.6211
+  - name: '26'
+    type: thru_hole
+    net: SPI_CE1
+    x_mm: 216.3445
+    y_mm: 136.0811
+  - name: '27'
+    type: thru_hole
+    net: EEDATA
+    x_mm: 218.8845
+    y_mm: 138.6211
+  - name: '28'
+    type: thru_hole
+    net: EECLK
+    x_mm: 218.8845
+    y_mm: 136.0811
+  - name: '29'
+    type: thru_hole
+    net: GPIO5
+    x_mm: 221.4245
+    y_mm: 138.6211
+  - name: '30'
+    type: thru_hole
+    net: GND
+    x_mm: 221.4245
+    y_mm: 136.0811
+  - name: '31'
+    type: thru_hole
+    net: GPIO6
+    x_mm: 223.9645
+    y_mm: 138.6211
+  - name: '32'
+    type: thru_hole
+    net: GPIO12
+    x_mm: 223.9645
+    y_mm: 136.0811
+  - name: '33'
+    type: thru_hole
+    net: GPIO13
+    x_mm: 226.5045
+    y_mm: 138.6211
+  - name: '34'
+    type: thru_hole
+    net: GND
+    x_mm: 226.5045
+    y_mm: 136.0811
+  - name: '35'
+    type: thru_hole
+    net: GPIO19
+    x_mm: 229.0445
+    y_mm: 138.6211
+  - name: '36'
+    type: thru_hole
+    net: GPIO16
+    x_mm: 229.0445
+    y_mm: 136.0811
+  - name: '37'
+    type: thru_hole
+    net: GPIO26
+    x_mm: 231.5845
+    y_mm: 138.6211
+  - name: '38'
+    type: thru_hole
+    net: GPIO20
+    x_mm: 231.5845
+    y_mm: 136.0811
+  - name: '39'
+    type: thru_hole
+    net: GND
+    x_mm: 234.1245
+    y_mm: 138.6211
+  - name: '40'
+    type: thru_hole
+    net: GPIO21
+    x_mm: 234.1245
+    y_mm: 136.0811
+  - name: S1
+    type: smd
+    net: 3.3V
+    x_mm: 185.8641
+    y_mm: 139.8927
+  - name: S2
+    type: smd
+    net: +5V
+    x_mm: 185.8641
+    y_mm: 134.8127
+  - name: S3
+    type: smd
+    net: SDA
+    x_mm: 188.4041
+    y_mm: 139.8927
+  - name: S4
+    type: smd
+    net: +5V
+    x_mm: 188.4041
+    y_mm: 134.8127
+  - name: S5
+    type: smd
+    net: SCL
+    x_mm: 190.9441
+    y_mm: 139.5117
+  - name: S6
+    type: smd
+    net: GND
+    x_mm: 190.9441
+    y_mm: 135.1937
+  - name: S7
+    type: smd
+    net: GPIO4
+    x_mm: 193.4841
+    y_mm: 139.5117
+  - name: S8
+    type: smd
+    net: TXD
+    x_mm: 193.4841
+    y_mm: 135.1937
+  - name: S9
+    type: smd
+    net: GND
+    x_mm: 196.0241
+    y_mm: 139.5117
+  - name: S10
+    type: smd
+    net: RXD
+    x_mm: 196.0241
+    y_mm: 135.1937
+  - name: S11
+    type: smd
+    net: GPIO17
+    x_mm: 198.5641
+    y_mm: 139.5117
+  - name: S12
+    type: smd
+    net: GPIO18
+    x_mm: 198.5641
+    y_mm: 135.1937
+  - name: S13
+    type: smd
+    net: GPIO27
+    x_mm: 201.1041
+    y_mm: 139.5117
+  - name: S14
+    type: smd
+    net: GND
+    x_mm: 201.1041
+    y_mm: 135.1937
+  - name: S15
+    type: smd
+    net: GPIO22
+    x_mm: 203.6441
+    y_mm: 139.5117
+  - name: S16
+    type: smd
+    net: GPIO23
+    x_mm: 203.6441
+    y_mm: 135.1937
+  - name: S17
+    type: smd
+    net: 3.3V
+    x_mm: 206.1841
+    y_mm: 139.5117
+  - name: S18
+    type: smd
+    net: GPIO24
+    x_mm: 206.1841
+    y_mm: 135.1937
+  - name: S19
+    type: smd
+    net: SPI_MOSI
+    x_mm: 208.7241
+    y_mm: 139.5117
+  - name: S20
+    type: smd
+    net: GND
+    x_mm: 208.7241
+    y_mm: 135.1937
+  - name: S21
+    type: smd
+    net: SPI_MISO
+    x_mm: 211.2641
+    y_mm: 139.5117
+  - name: S22
+    type: smd
+    net: GPIO25
+    x_mm: 211.2641
+    y_mm: 135.1937
+  - name: S23
+    type: smd
+    net: SPI_SCLK
+    x_mm: 213.8041
+    y_mm: 139.5117
+  - name: S24
+    type: smd
+    net: SPI_CE0
+    x_mm: 213.8041
+    y_mm: 135.1937
+  - name: S25
+    type: smd
+    net: GND
+    x_mm: 216.3441
+    y_mm: 139.5117
+  - name: S26
+    type: smd
+    net: SPI_CE1
+    x_mm: 216.3441
+    y_mm: 135.1937
+  - name: S27
+    type: smd
+    net: EEDATA
+    x_mm: 218.8841
+    y_mm: 139.5117
+  - name: S28
+    type: smd
+    net: EECLK
+    x_mm: 218.8841
+    y_mm: 135.1937
+  - name: S29
+    type: smd
+    net: GPIO5
+    x_mm: 221.4241
+    y_mm: 139.5117
+  - name: S30
+    type: smd
+    net: GND
+    x_mm: 221.4241
+    y_mm: 135.1937
+  - name: S31
+    type: smd
+    net: GPIO6
+    x_mm: 223.9641
+    y_mm: 139.5117
+  - name: S32
+    type: smd
+    net: GPIO12
+    x_mm: 223.9641
+    y_mm: 135.1937
+  - name: S33
+    type: smd
+    net: GPIO13
+    x_mm: 226.5041
+    y_mm: 139.5117
+  - name: S34
+    type: smd
+    net: GND
+    x_mm: 226.5041
+    y_mm: 135.1937
+  - name: S35
+    type: smd
+    net: GPIO19
+    x_mm: 229.0441
+    y_mm: 139.5117
+  - name: S36
+    type: smd
+    net: GPIO16
+    x_mm: 229.0441
+    y_mm: 135.1937
+  - name: S37
+    type: smd
+    net: GPIO26
+    x_mm: 231.5841
+    y_mm: 139.8927
+  - name: S38
+    type: smd
+    net: GPIO20
+    x_mm: 231.5841
+    y_mm: 134.8127
+  - name: S39
+    type: smd
+    net: GND
+    x_mm: 234.1241
+    y_mm: 139.8927
+  - name: S40
+    type: smd
+    net: GPIO21
+    x_mm: 234.1241
+    y_mm: 134.8127
+- reference: SW1
+  value: SPDT
+  footprint: working-import-fps:EG1390
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 185.2415
+    y_mm: -154.9611
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Top
+  pad_name_source: oomp_design
+  pads:
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 183.7415
+    y_mm: 154.9611
+  - name: ''
+    type: np_thru_hole
+    net: null
+    x_mm: 186.7415
+    y_mm: 154.9611
+  - name: O1
+    type: smd
+    net: ADDR_E
+    x_mm: 182.7415
+    y_mm: 152.1611
+  - name: O2
+    type: smd
+    net: GND
+    x_mm: 182.7415
+    y_mm: 157.7611
+  - name: P1
+    type: smd
+    net: ADDR_E_4
+    x_mm: 185.2415
+    y_mm: 152.1611
+  - name: P2
+    type: smd
+    net: ADDR_E_8
+    x_mm: 185.2415
+    y_mm: 157.7611
+  - name: S1
+    type: smd
+    net: GND
+    x_mm: 187.7415
+    y_mm: 152.1611
+  - name: S2
+    type: smd
+    net: ADDR_E
+    x_mm: 187.7415
+    y_mm: 157.7611
+- reference: U1
+  value: 74AHCT245
+  footprint: working-import-fps:TSSOP20
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 234.7715
+    y_mm: -154.4531
+    rotation_degrees_counter_clockwise: -90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 237.6893
+    y_mm: 151.5281
+  - name: '2'
+    type: smd
+    net: GPIO6
+    x_mm: 237.6893
+    y_mm: 152.1781
+  - name: '3'
+    type: smd
+    net: GPIO12
+    x_mm: 237.6893
+    y_mm: 152.8281
+  - name: '4'
+    type: smd
+    net: GPIO13
+    x_mm: 237.6893
+    y_mm: 153.4781
+  - name: '5'
+    type: smd
+    net: GPIO16
+    x_mm: 237.6893
+    y_mm: 154.1281
+  - name: '6'
+    type: smd
+    net: GPIO19
+    x_mm: 237.6893
+    y_mm: 154.7781
+  - name: '7'
+    type: smd
+    net: GPIO20
+    x_mm: 237.6893
+    y_mm: 155.4281
+  - name: '8'
+    type: smd
+    net: GPIO26
+    x_mm: 237.6893
+    y_mm: 156.0781
+  - name: '9'
+    type: smd
+    net: GPIO21
+    x_mm: 237.6893
+    y_mm: 156.7281
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 237.6893
+    y_mm: 157.3781
+  - name: '11'
+    type: smd
+    net: M3_B2
+    x_mm: 231.8537
+    y_mm: 157.3781
+  - name: '12'
+    type: smd
+    net: M3_R2
+    x_mm: 231.8537
+    y_mm: 156.7281
+  - name: '13'
+    type: smd
+    net: M2_B2
+    x_mm: 231.8537
+    y_mm: 156.0781
+  - name: '14'
+    type: smd
+    net: M2_R2
+    x_mm: 231.8537
+    y_mm: 155.4281
+  - name: '15'
+    type: smd
+    net: M3_G2
+    x_mm: 231.8537
+    y_mm: 154.7781
+  - name: '16'
+    type: smd
+    net: M2_G2
+    x_mm: 231.8537
+    y_mm: 154.1281
+  - name: '17'
+    type: smd
+    net: M2_R1
+    x_mm: 231.8537
+    y_mm: 153.4781
+  - name: '18'
+    type: smd
+    net: M2_B1
+    x_mm: 231.8537
+    y_mm: 152.8281
+  - name: '19'
+    type: smd
+    net: GND
+    x_mm: 231.8537
+    y_mm: 152.1781
+  - name: '20'
+    type: smd
+    net: +5V
+    x_mm: 231.8537
+    y_mm: 151.5281
+- reference: U2
+  value: 74AHCT245
+  footprint: working-import-fps:TSSOP20
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 188.9245
+    y_mm: -159.2791
+    rotation_degrees_counter_clockwise: 90.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 186.0067
+    y_mm: 162.2041
+  - name: '2'
+    type: smd
+    net: SDA
+    x_mm: 186.0067
+    y_mm: 161.5541
+  - name: '3'
+    type: smd
+    net: SCL
+    x_mm: 186.0067
+    y_mm: 160.9041
+  - name: '4'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 160.2541
+  - name: '5'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 159.6041
+  - name: '6'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 158.9541
+  - name: '7'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 158.3041
+  - name: '8'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 157.6541
+  - name: '9'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 157.0041
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 186.0067
+    y_mm: 156.3541
+  - name: '11'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 156.3541
+  - name: '12'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 157.0041
+  - name: '13'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 157.6541
+  - name: '14'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 158.3041
+  - name: '15'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 158.9541
+  - name: '16'
+    type: smd
+    net: null
+    x_mm: 191.8423
+    y_mm: 159.6041
+  - name: '17'
+    type: smd
+    net: M3_B1
+    x_mm: 191.8423
+    y_mm: 160.2541
+  - name: '18'
+    type: smd
+    net: M3_G1
+    x_mm: 191.8423
+    y_mm: 160.9041
+  - name: '19'
+    type: smd
+    net: GND
+    x_mm: 191.8423
+    y_mm: 161.5541
+  - name: '20'
+    type: smd
+    net: +5V
+    x_mm: 191.8423
+    y_mm: 162.2041
+- reference: U3
+  value: 74AHCT245
+  footprint: working-import-fps:TSSOP20
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 205.775
+    y_mm: -147.9761
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 202.85
+    y_mm: 145.0583
+  - name: '2'
+    type: smd
+    net: GPIO4
+    x_mm: 203.5
+    y_mm: 145.0583
+  - name: '3'
+    type: smd
+    net: TXD
+    x_mm: 204.15
+    y_mm: 145.0583
+  - name: '4'
+    type: smd
+    net: RXD
+    x_mm: 204.8
+    y_mm: 145.0583
+  - name: '5'
+    type: smd
+    net: GPIO17
+    x_mm: 205.45
+    y_mm: 145.0583
+  - name: '6'
+    type: smd
+    net: GPIO18
+    x_mm: 206.1
+    y_mm: 145.0583
+  - name: '7'
+    type: smd
+    net: GPIO27
+    x_mm: 206.75
+    y_mm: 145.0583
+  - name: '8'
+    type: smd
+    net: GPIO22
+    x_mm: 207.4
+    y_mm: 145.0583
+  - name: '9'
+    type: smd
+    net: GPIO23
+    x_mm: 208.05
+    y_mm: 145.0583
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 208.7
+    y_mm: 145.0583
+  - name: '11'
+    type: smd
+    net: ADDR_B
+    x_mm: 208.7
+    y_mm: 150.8939
+  - name: '12'
+    type: smd
+    net: ADDR_A
+    x_mm: 208.05
+    y_mm: 150.8939
+  - name: '13'
+    type: smd
+    net: M1_G1
+    x_mm: 207.4
+    y_mm: 150.8939
+  - name: '14'
+    type: smd
+    net: OE
+    x_mm: 206.75
+    y_mm: 150.8939
+  - name: '15'
+    type: smd
+    net: CLK
+    x_mm: 206.1
+    y_mm: 150.8939
+  - name: '16'
+    type: smd
+    net: ADDR_E
+    x_mm: 205.45
+    y_mm: 150.8939
+  - name: '17'
+    type: smd
+    net: M3_R1
+    x_mm: 204.8
+    y_mm: 150.8939
+  - name: '18'
+    type: smd
+    net: LAT
+    x_mm: 204.15
+    y_mm: 150.8939
+  - name: '19'
+    type: smd
+    net: GND
+    x_mm: 203.5
+    y_mm: 150.8939
+  - name: '20'
+    type: smd
+    net: +5V
+    x_mm: 202.85
+    y_mm: 150.8939
+- reference: U5
+  value: 74AHCT245
+  footprint: working-import-fps:TSSOP20
+  oomp_id: null
+  lcsc_part_number: null
+  manufacturer: null
+  manufacturer_part_number: null
+  position:
+    x_mm: 214.411
+    y_mm: -146.8331
+    rotation_degrees_counter_clockwise: 0.0
+    layer: Bottom
+  pad_name_source: oomp_design
+  pads:
+  - name: '1'
+    type: smd
+    net: +5V
+    x_mm: 211.486
+    y_mm: 143.9153
+  - name: '2'
+    type: smd
+    net: GPIO24
+    x_mm: 212.136
+    y_mm: 143.9153
+  - name: '3'
+    type: smd
+    net: SPI_MOSI
+    x_mm: 212.786
+    y_mm: 143.9153
+  - name: '4'
+    type: smd
+    net: SPI_MISO
+    x_mm: 213.436
+    y_mm: 143.9153
+  - name: '5'
+    type: smd
+    net: GPIO25
+    x_mm: 214.086
+    y_mm: 143.9153
+  - name: '6'
+    type: smd
+    net: SPI_SCLK
+    x_mm: 214.736
+    y_mm: 143.9153
+  - name: '7'
+    type: smd
+    net: SPI_CE0
+    x_mm: 215.386
+    y_mm: 143.9153
+  - name: '8'
+    type: smd
+    net: SPI_CE1
+    x_mm: 216.036
+    y_mm: 143.9153
+  - name: '9'
+    type: smd
+    net: GPIO5
+    x_mm: 216.686
+    y_mm: 143.9153
+  - name: '10'
+    type: smd
+    net: GND
+    x_mm: 217.336
+    y_mm: 143.9153
+  - name: '11'
+    type: smd
+    net: M2_G1
+    x_mm: 217.336
+    y_mm: 149.7509
+  - name: '12'
+    type: smd
+    net: M1_B1
+    x_mm: 216.686
+    y_mm: 149.7509
+  - name: '13'
+    type: smd
+    net: M1_R2
+    x_mm: 216.036
+    y_mm: 149.7509
+  - name: '14'
+    type: smd
+    net: M1_R1
+    x_mm: 215.386
+    y_mm: 149.7509
+  - name: '15'
+    type: smd
+    net: ADDR_D
+    x_mm: 214.736
+    y_mm: 149.7509
+  - name: '16'
+    type: smd
+    net: M1_G2
+    x_mm: 214.086
+    y_mm: 149.7509
+  - name: '17'
+    type: smd
+    net: M1_B2
+    x_mm: 213.436
+    y_mm: 149.7509
+  - name: '18'
+    type: smd
+    net: ADDR_C
+    x_mm: 212.786
+    y_mm: 149.7509
+  - name: '19'
+    type: smd
+    net: GND
+    x_mm: 212.136
+    y_mm: 149.7509
+  - name: '20'
+    type: smd
+    net: +5V
+    x_mm: 211.486
+    y_mm: 149.7509
+skipped_components:
+- reference: FID1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: FID6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+  - reference starts with FID
+- reference: PLABEL0
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL4
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL5
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL6
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL7
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL8
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL9
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL10
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL11
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL12
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL13
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL14
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL15
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL16
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL17
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL18
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL19
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL20
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL21
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL22
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL23
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL24
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL25
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL26
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL27
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL28
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL29
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL30
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL31
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL32
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL33
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL34
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL35
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL36
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL37
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL38
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL39
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL40
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL41
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL42
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL43
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL44
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL45
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL46
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL47
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL48
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL49
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL50
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL51
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL52
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL53
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL54
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL55
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL56
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL57
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL58
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL59
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL60
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL61
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL62
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL63
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: PLABEL64
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: U$3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_0
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_1
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_2
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
+- reference: UNK_HOLE_3
+  reasons:
+  - PCB artwork, labels, fiducials, test points and copper features do not require a purchased component.
