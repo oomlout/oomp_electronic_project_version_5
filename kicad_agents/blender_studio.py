@@ -86,7 +86,7 @@ def aim(obj, target):
     obj.rotation_euler = (target - obj.location).to_track_quat('-Z', 'Y').to_euler()
 
 
-def render(source, config, output):
+def render(source, config, output, save_scene=False):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.ops.import_scene.gltf(filepath=str(source))
     meshes = [obj for obj in bpy.context.scene.objects if obj.type == 'MESH']
@@ -136,9 +136,13 @@ def render(source, config, output):
     scene.render.resolution_y = config['height']
     scene.render.image_settings.file_format = 'PNG'
     scene.render.filepath = str(output)
-    bpy.ops.render.render(write_still=True)
+    if save_scene:
+        bpy.ops.wm.save_as_mainfile(filepath=str(output))
+    else:
+        bpy.ops.render.render(write_still=True)
 
 
 if __name__ == '__main__':
-    source, preset, output = map(Path, sys.argv[sys.argv.index('--') + 1:])
-    render(source, json.loads(preset.read_text(encoding='utf-8')), output)
+    args = sys.argv[sys.argv.index('--') + 1:]
+    source, preset, output = map(Path, args[:3])
+    render(source, json.loads(preset.read_text(encoding='utf-8')), output, save_scene='--save-scene' in args[3:])

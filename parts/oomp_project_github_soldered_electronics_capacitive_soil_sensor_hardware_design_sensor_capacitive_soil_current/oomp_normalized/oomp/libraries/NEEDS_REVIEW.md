@@ -1,0 +1,9 @@
+# KiCad assets needing review
+
+These entries are incomplete. No missing footprint geometry or symbol pinout was guessed.
+
+| OOMP part | Missing assets / reason |
+| --- | --- |
+| [electronic_diode_schottky_sod_323_infineon_bat20j](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_diode_schottky_sod_323_infineon_bat20j) | Official symbol master unavailable: not selected |
+| [electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_amplifier_operational_amplifier_msop_8_sg_micro_sgm358yms_tr) | Official symbol master unavailable: not selected |
+| [electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd](https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_ic_timer_555_timer_soic_8_texas_instruments_tlc555cd) | Official symbol master unavailable: not selected |

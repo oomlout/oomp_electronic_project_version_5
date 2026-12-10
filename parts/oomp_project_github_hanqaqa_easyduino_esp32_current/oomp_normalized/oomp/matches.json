@@ -1,6 +1,6 @@
 {
   "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "d2dd3c92439affa60ebdc21635ed2d7306412e1afb6d10b5a7c01dccc864e887",
+  "analysis_sha256": "8cd2ab4807422a8ebc6a0f1f61309e357df05dc56266d8bb7dc389220be5c0ef",
   "pcb_sha256": "0a93568e6ad0f5d713e319fa3bef144e21762a6361f49e5d57ea461282a36fd9",
   "references": {
     "#FLG01": {
@@ -1024,10 +1024,10 @@
       "candidates": []
     },
     "U1": {
-      "status": "blocked",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r",
       "inferred": {
         "kind": "connector",
@@ -1036,7 +1036,7 @@
         "mpn": null
       },
       "reasons": [
-        "BOM C6568, upstream PDF and README identify CP2102-GMR, but the actual schematic symbol is CP2102N-Axx-xQFN28. CP2102-GMR has been added to OOMP; confirm which chip is intended before accepting a match."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
       "candidates": []
     },
@@ -1075,7 +1075,7 @@
       "candidates": []
     },
     "U4": {
-      "status": "blocked",
+      "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1087,7 +1087,7 @@
         "mpn": null
       },
       "reasons": [
-        "ESP32-DevKitC is a combined 38-pad carrier/header footprint, not an additional DevKit board: the source photo shows two 19-pin male headers. Both headers already exist as electronic_connector_header_2_54_mm_pitch_through_hole_19_pin, but a one-footprint-to-two-parts mapping needs confirmation. Do not buy another DevKitC."
+        "No supported OOMP component family could be inferred."
       ],
       "candidates": []
     }

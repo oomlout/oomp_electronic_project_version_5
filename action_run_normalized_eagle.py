@@ -373,8 +373,9 @@ def run_stages(work, run, models, mode):
 
     cache = run/'cache'
     stages = WorkbookStages(cache, models, regenerate_pngs=True)
-    if mode == 'full':
-        graph = stages.make(['docs', 'images', 'ibom', 'production', 'blender'])
+    if mode in ('full', 'setup'):
+        graph = stages.make(['docs', 'images', 'ibom', 'production',
+                             'blender' if mode == 'full' else 'assembly'])
     else:
         selected = ('extract', 'match') if mode == 'match' else ('images', 'assembly', 'blender')
         available = stages.make(selected)
@@ -560,7 +561,9 @@ def run_action(board, mode, checkpoints=None, files=None):
     with queue_lock(scratch):
         if mode == 'clear-match':
             return clear_matches(board)
-        inputs = conversion_inputs(board) if mode in ('convert', 'full') else None
+        if mode == 'render':
+            return render_prepared_scene(board, scratch)
+        inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
         if mode == 'match' and match_is_current(board, files or FileHashes()):
             progress('Skipped matching | inputs unchanged and saved analysis available', indent=4)
@@ -586,6 +589,29 @@ def run_action(board, mode, checkpoints=None, files=None):
                 checkpoint_call(checkpoints.record, board)
 
 
+def render_prepared_scene(board, scratch):
+    scene = scratch/'studio.blend'
+    if not scene.is_file():
+        raise ValueError('Prepared Blender scene missing. Run action_setup_no_render.bat first.')
+    run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+    publish = run/'publish/presentation'
+    presentation = board/'oomp_normalized/presentation'
+    if not presentation.is_dir():
+        raise ValueError('Presentation missing. Run action_setup_no_render.bat first.')
+    shutil.copytree(presentation, publish)
+    from kicad_agents.oomp_assembly import run_checked
+    run_checked([blender_executable(), '--background', str(scene), '-o', str(run/'studio'),
+                 '-F', 'PNG', '-f', '1'], 1800)
+    rendered = run/'studio0001.png'
+    from PIL import Image
+    with Image.open(rendered) as result:
+        result.verify()
+    destination = publish/'images/pcb_studio.png'
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    rendered.replace(destination)
+    publish_outputs(board, run, ('presentation',))
+
+
 def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
     normalized = board/'oomp_normalized'
     run = Path(tempfile.mkdtemp(prefix='run-', dir=scratch))
@@ -593,7 +619,9 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
     publish.mkdir()
     progress(f'Working files: {run}', indent=4)
     converted = normalized/'original_converted'
-    if mode in ('full', 'convert'):
+    if mode in ('full', 'convert', 'setup'):
+        if mode == 'setup':
+            (scratch/'studio.blend').unlink(missing_ok=True)
         converted = convert_sources(board, run, inputs)
         if mode == 'convert':
             publish_outputs(board, run, ('original_converted',), inputs=inputs, checkpoint_pending=checkpoint_pending)
@@ -621,7 +649,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
 
     work = prepare_workbook(board, run, converted)
     models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
-    if mode in ('full', 'render'):
+    if mode in ('full', 'setup'):
         progress(f'Blender: {blender_executable()} | Model library: {models}', indent=4)
         if not models.is_dir():
             raise ValueError(f'Missing electronics model library: {models}')
@@ -633,10 +661,21 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         with activity('Drawing the front and back from saved matches', indent=4):
             render_board_faces(work)
     run_stages(work, run, models, mode)
+    if mode == 'setup':
+        from kicad_agents.oomp_assembly import run_checked
+        scene = run/'studio.blend'
+        run_checked([blender_executable(), '--background', '--factory-startup', '--python-exit-code', '1',
+                     '--python', str(ROOT/'kicad_agents/blender_studio.py'), '--',
+                     str(run/'cache'/work.name/'assembly.glb'), str(ROOT/'styles/blender_studio.json'),
+                     str(scene), '--save-scene'], 1800)
+        if not scene.is_file() or not scene.stat().st_size:
+            raise RuntimeError('Blender did not save the prepared scene')
     with activity('Publishing ' + mode + ' outputs', indent=4):
-        if mode == 'full':
+        if mode in ('full', 'setup'):
             collect_outputs(board, run, work)
             publish_outputs(board, run, inputs=inputs)
+            if mode == 'setup':
+                scene.replace(scratch/'studio.blend')
             return
         if mode == 'match':
             collect_matches(publish, work)
@@ -656,7 +695,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('board', help='Board folder name under parts')
-    parser.add_argument('--action', choices=('full', 'convert', 'match', 'clear-match', 'render', 'readme'), default='full')
+    parser.add_argument('--action', choices=('full', 'setup', 'convert', 'match', 'clear-match', 'render', 'readme'), default='full')
     parser.add_argument('--github-checkpoints', action='store_true',
                         help='Commit and push to origin/main after each 100 distinct completed boards')
     args = parser.parse_args()
@@ -668,10 +707,10 @@ def main():
     board = ROOT/'parts'/args.board
     if not all_matches and not board.is_dir():
         parser.error(f'Missing board folder for {args.board}')
-    if not all_matches and args.action != 'clear-match' and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
+    if not all_matches and args.action not in ('clear-match', 'render') and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
     from kicad_agents.board_checkpoints import BoardCheckpoints
-    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints and args.action != 'clear-match' else None
+    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints and args.action not in ('clear-match', 'render') else None
     if all_matches:
         raise SystemExit(match_queue(args.action, checkpoints))
     if args.action == 'match' and checkpoints:

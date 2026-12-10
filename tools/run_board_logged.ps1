@@ -6,13 +6,14 @@ param(
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $usage = @'
-Usage: action_main.bat [full|convert|match|clear-match|render|readme] [all|board-folder]
+Usage: action_main.bat [full|setup|convert|match|clear-match|render|readme] [all|board-folder]
 Default: full workflow on all migrated boards with source files, in folder-name order.
   full     Convert sources, match, build documentation and fabrication outputs, render, write README.
+  setup    Run the full workflow and save a Blender scene without rendering it.
   convert  Import Eagle or copy native KiCad sources to original_converted.
   match    Extract and match converted boards with changed inputs or missing results.
   clear-match  Remove published match results so the next match run rebuilds them.
-  render   Render the previously matched board and save front, back, isometric, populated and studio views.
+  render   Render only a previously prepared Blender studio scene.
   readme   Write the board-root README from the available published results.
 Every 100 distinct successful boards are committed and pushed to origin/main.
 Pass a board-folder to run one board. Stage shortcuts skip boards missing prerequisite outputs. Each run writes to parts/<board-folder>/log/.
@@ -22,7 +23,7 @@ if ($Action -in $helpFlags -or $Board -in $helpFlags -or ($Options.Count -eq 1 -
     Write-Output $usage
     exit 0
 }
-if ($Action -notin @('full','convert','match','clear-match','render','readme') -or $Options -or ($Board -ne 'all' -and $Board -notmatch '^oomp_project_[a-zA-Z0-9_-]+$')) {
+if ($Action -notin @('full','setup','convert','match','clear-match','render','readme') -or $Options -or ($Board -ne 'all' -and $Board -notmatch '^oomp_project_[a-zA-Z0-9_-]+$')) {
     [Console]::Error.WriteLine($usage)
     exit 2
 }
@@ -35,10 +36,14 @@ $env:PYTHONIOENCODING = 'utf-8'
 
 function Get-SkipReason([string]$BoardPath) {
     $normalized = Join-Path $BoardPath 'oomp_normalized'
+    if ($Action -eq 'render') {
+        if (!(Test-Path -LiteralPath (Join-Path $BoardPath 'data_not_in_git/studio.blend') -PathType Leaf)) { return 'run setup first' }
+        return
+    }
     if (!(Test-Path -LiteralPath "$normalized/original/source_manifest.yaml" -PathType Leaf)) {
         return 'missing normalized source manifest'
     }
-    if ($Action -in 'full','convert') {
+    if ($Action -in 'full','setup','convert') {
         if (!(Test-Path -LiteralPath "$normalized/original/working.kicad_pcb" -PathType Leaf) -and
             !((Test-Path -LiteralPath "$normalized/original/working.brd" -PathType Leaf) -and
               (Test-Path -LiteralPath "$normalized/original/working.sch" -PathType Leaf))) {
