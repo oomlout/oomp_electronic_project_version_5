@@ -1,39 +1,24 @@
 {
   "project": "workbook",
-  "board_sha256": "cdbbb281bb36ef036ee1e2d88b9935da3991d794241c7a33684222e41585df6f",
+  "board_sha256": "f858311b76aad371e830dd448af43a0a038665559668c8106802ec13d267fa26",
   "model_source": "oomp_electronic_version_5",
   "placements": [
     {
-      "reference": "C3",
-      "footprint_uuid": "0a348615-b331-4506-837f-74d290964020",
-      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
-        }
-      ]
+      "reference": "UNK_HOLE_0",
+      "footprint_uuid": "013c01cf-bb1a-45cb-ad2a-15cbd527b245",
+      "oomp_id": null,
+      "status": "excluded"
     },
     {
-      "reference": "U2",
-      "footprint_uuid": "0b617909-1fb3-4f37-aba8-933b1705657f",
-      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.1951,
-      "models": [
-        {
-          "path": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
-          "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
-        }
-      ]
+      "reference": "D2",
+      "footprint_uuid": "14ce3a36-3072-443b-8ac7-91bda2af129a",
+      "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
+      "status": "placement_review",
+      "reason": "Numbered pad sets do not establish placement"
     },
     {
-      "reference": "R4",
-      "footprint_uuid": "1046f57c-9cff-4d43-ae3c-0e78c060ba99",
+      "reference": "R1",
+      "footprint_uuid": "2f83772f-fde2-4c08-b63c-0e93bc09aa42",
       "oomp_id": "electronic_resistor_0603_10000_ohm",
       "status": "placed",
       "side": "F.Cu",
@@ -46,28 +31,27 @@
       ]
     },
     {
-      "reference": "C2",
-      "footprint_uuid": "2716e672-fba2-4314-8075-53eeadfa0f8f",
-      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
-        }
-      ]
+      "reference": "U$1",
+      "footprint_uuid": "4bc67a97-22b4-4aad-a771-53af36826e8d",
+      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+      "status": "excluded"
     },
     {
-      "reference": "U$4",
-      "footprint_uuid": "495c982f-ad63-4ba3-aad2-5be438fed1d5",
+      "reference": "Q2",
+      "footprint_uuid": "583a97af-6506-44b2-bb09-65534620f180",
+      "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+      "status": "missing_model",
+      "reason": "No OOMP footprint for placement"
+    },
+    {
+      "reference": "FID4",
+      "footprint_uuid": "6a255cd7-e860-4c10-9016-fa91f1d959c7",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "CONN4",
-      "footprint_uuid": "4a118e3c-7e22-43e7-83fb-15fdd6869710",
+      "reference": "CONN3",
+      "footprint_uuid": "6cb512d0-9382-4526-a073-ebf4285beba1",
       "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb",
       "status": "placed",
       "side": "F.Cu",
@@ -80,20 +64,8 @@
       ]
     },
     {
-      "reference": "UNK_HOLE_1",
-      "footprint_uuid": "50ed3674-413c-41e2-bd3f-09299081eabb",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$1",
-      "footprint_uuid": "51d42650-3319-4cdf-bb5c-01f2d03fdd2f",
-      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
-      "status": "excluded"
-    },
-    {
       "reference": "C1",
-      "footprint_uuid": "58cb0188-2da5-4e02-ab6c-36999353f466",
+      "footprint_uuid": "7ee2dcaf-941e-47d5-87ce-ab2bf7567459",
       "oomp_id": "electronic_capacitor_0603_100_nano_farad",
       "status": "placed",
       "side": "F.Cu",
@@ -106,116 +78,8 @@
       ]
     },
     {
-      "reference": "D1",
-      "footprint_uuid": "5a36cdc8-40b9-4353-94bd-591518ac8972",
-      "oomp_id": "electronic_led_0603_green",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0375,
-      "models": [
-        {
-          "path": "LED_SMD.3dshapes/LED_0603_1608Metric.step",
-          "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
-        }
-      ]
-    },
-    {
-      "reference": "Q2",
-      "footprint_uuid": "61cb50f2-7552-418b-9ac4-6c455e935049",
-      "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-      "status": "missing_model",
-      "reason": "No OOMP footprint for placement"
-    },
-    {
-      "reference": "UNK_HOLE_0",
-      "footprint_uuid": "70842c03-f453-4023-b64a-80ce70878fe3",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "D2",
-      "footprint_uuid": "77eac8e9-73fd-4cfc-84dc-6d28c25f5b9a",
-      "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-      "status": "placement_review",
-      "reason": "Numbered pad sets do not establish placement"
-    },
-    {
-      "reference": "R5",
-      "footprint_uuid": "9174153a-2644-40e8-9f9c-2a2d82b5ca93",
-      "oomp_id": "electronic_resistor_0603_10000_ohm",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.025,
-      "models": [
-        {
-          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
-          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
-        }
-      ]
-    },
-    {
-      "reference": "R3",
-      "footprint_uuid": "a27ff17d-3c4f-4050-8bec-6fa66ae3a865",
-      "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.1118,
-      "models": [
-        {
-          "path": "Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step",
-          "sha256": "bec072c4d44e4c5ff693e18ede4078c7e66e7a670d53b00a20edd2c0aecdf3c2"
-        }
-      ]
-    },
-    {
-      "reference": "JP1",
-      "footprint_uuid": "d81cfd7e-c45f-4e77-9e5f-9b2411088481",
-      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_7_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin/data/model_3d.step",
-          "sha256": "a6e2f20554d2b0642be52baa811263c54fcc91083d9ac330a0b4e628e259fbe1"
-        }
-      ]
-    },
-    {
-      "reference": "R1",
-      "footprint_uuid": "d969786a-7481-4f73-b6d6-ec237bf4bedf",
-      "oomp_id": "electronic_resistor_0603_10000_ohm",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.025,
-      "models": [
-        {
-          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
-          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
-        }
-      ]
-    },
-    {
-      "reference": "FID4",
-      "footprint_uuid": "dc76294a-c522-498c-8f6a-01251ee1b41d",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$17",
-      "footprint_uuid": "e3a425c7-a470-470b-b254-7d8aaaf40286",
-      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
-      "status": "excluded"
-    },
-    {
-      "reference": "FID3",
-      "footprint_uuid": "e67d4820-40d3-4115-91fe-7d2f03c3d4b5",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "CONN3",
-      "footprint_uuid": "fa2414d8-7db6-405c-9d0d-ffb9779381c3",
+      "reference": "CONN4",
+      "footprint_uuid": "84e24901-b989-4df9-b7a8-6011bdbdddf3",
       "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb",
       "status": "placed",
       "side": "F.Cu",
@@ -228,32 +92,168 @@
       ]
     },
     {
+      "reference": "U$17",
+      "footprint_uuid": "86061fd7-10f0-490c-8c19-643addc82242",
+      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+      "status": "excluded"
+    },
+    {
+      "reference": "R4",
+      "footprint_uuid": "90efccdc-9af1-400f-80c0-ad9da1576d56",
+      "oomp_id": "electronic_resistor_0603_10000_ohm",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.025,
+      "models": [
+        {
+          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+        }
+      ]
+    },
+    {
+      "reference": "D1",
+      "footprint_uuid": "aa40a212-888a-49ba-b83b-1f338cfe0ff8",
+      "oomp_id": "electronic_led_0603_green",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0375,
+      "models": [
+        {
+          "path": "LED_SMD.3dshapes/LED_0603_1608Metric.step",
+          "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
+        }
+      ]
+    },
+    {
+      "reference": "R5",
+      "footprint_uuid": "ba542a3d-f91b-4ce8-8ac6-6df295b2c165",
+      "oomp_id": "electronic_resistor_0603_10000_ohm",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.025,
+      "models": [
+        {
+          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+        }
+      ]
+    },
+    {
       "reference": "U1",
-      "footprint_uuid": "fe15a04e-00b2-440c-a7ac-09a93fa947b6",
+      "footprint_uuid": "c44a8cfb-3466-4267-81fa-287458751aef",
       "oomp_id": null,
       "status": "unmatched"
     },
     {
-      "reference": "U$31",
-      "footprint_uuid": "2331cb00-45b8-4f5b-9073-5d30a7a5437a",
+      "reference": "C2",
+      "footprint_uuid": "c519cc88-28b8-4eba-b743-122d4fa85a42",
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
+    },
+    {
+      "reference": "R3",
+      "footprint_uuid": "d042bc33-c427-4cd1-8c4c-812765b7bbb6",
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.1118,
+      "models": [
+        {
+          "path": "Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step",
+          "sha256": "bec072c4d44e4c5ff693e18ede4078c7e66e7a670d53b00a20edd2c0aecdf3c2"
+        }
+      ]
+    },
+    {
+      "reference": "FID3",
+      "footprint_uuid": "d91ec91d-5ff4-4315-8937-7b727de21e17",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "UNK_HOLE_1",
+      "footprint_uuid": "dc210f6f-fceb-45de-b833-9f5c5e87b7c2",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "C3",
+      "footprint_uuid": "e36d3cb1-c248-4616-ae5c-cce63d223d49",
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
+    },
+    {
+      "reference": "JP1",
+      "footprint_uuid": "f33786f0-5ca3-4f62-bca0-3caf4eb355cf",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_7_pin",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin/data/model_3d.step",
+          "sha256": "a6e2f20554d2b0642be52baa811263c54fcc91083d9ac330a0b4e628e259fbe1"
+        }
+      ]
+    },
+    {
+      "reference": "U$4",
+      "footprint_uuid": "f63d71e1-1ae4-4d49-8c1f-38e18e705eea",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U2",
+      "footprint_uuid": "ff88e17a-f77d-4177-ab26-2bef14d0ce95",
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.1951,
+      "models": [
+        {
+          "path": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7"
+        }
+      ]
+    },
+    {
+      "reference": "U$25",
+      "footprint_uuid": "26f7a69f-bc32-4f6d-8779-12838c4c71bd",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "SJ1",
-      "footprint_uuid": "67da5e44-86dc-4d68-8ba4-4d9bb0112915",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$25",
-      "footprint_uuid": "8aefd02d-7130-4676-af57-6dde7fffcc03",
+      "footprint_uuid": "bd37eaa0-c47e-434b-956f-85969ab0bbec",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "U$30",
-      "footprint_uuid": "f5ca0f8a-686a-496f-b7e7-afd419584022",
+      "footprint_uuid": "c09cf47a-c684-42b2-b216-cfe7a4a3a223",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$31",
+      "footprint_uuid": "d8d360be-267d-43bd-ba29-b782dc884e1f",
       "oomp_id": null,
       "status": "excluded"
     }

@@ -1,31 +1,65 @@
 {
   "project": "workbook",
-  "board_sha256": "80a58f983de92cc1c03e6d8c77d8fcc0f9d4ceddd5a574e0f660b6a3e2292035",
+  "board_sha256": "89dc51593852d38224197120a6ecb7c27cb3cba3194b6119aba28272051421ca",
   "model_source": "oomp_electronic_version_5",
   "placements": [
     {
-      "reference": "UNK_HOLE_2",
-      "footprint_uuid": "1bd44f9d-8482-44cb-8cdb-6f753beda8e7",
+      "reference": "UNK_HOLE_3",
+      "footprint_uuid": "09b46a79-22fe-40a5-8de0-3703a2a0bd17",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "R2",
-      "footprint_uuid": "2531232b-62ba-4478-803c-8d382167474a",
-      "oomp_id": "electronic_resistor_0805_10000_ohm",
+      "reference": "U$4",
+      "footprint_uuid": "1cd2382a-827d-4a9f-b927-16ec5187af7c",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "P0\\0",
+      "footprint_uuid": "1f4b8837-5248-4ab8-bf8c-25aa996bd8fe",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
       "status": "placed",
       "side": "F.Cu",
-      "pad_error_mm": 0.0875,
+      "pad_error_mm": 0.0,
       "models": [
         {
-          "path": "Resistor_SMD.3dshapes/R_0805_2012Metric.step",
-          "sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
+          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/data/model_3d.step",
+          "sha256": "13e0a91678a8fa59fce868b19a07513b308e0c3ad866b9954f5eba68df0beb9e"
         }
       ]
     },
     {
-      "reference": "R3",
-      "footprint_uuid": "267cb111-185c-4f77-9dd9-b3a8adcd777f",
+      "reference": "C7",
+      "footprint_uuid": "47728801-a8e6-43c2-b133-4f393398140e",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.05,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
+    },
+    {
+      "reference": "C5",
+      "footprint_uuid": "5c335077-4160-4a5c-abd3-f6c1d6ae78e2",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.05,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
+    },
+    {
+      "reference": "R1",
+      "footprint_uuid": "622c719f-e7f4-4910-b34e-db2dcbd84255",
       "oomp_id": "electronic_resistor_0805_10000_ohm",
       "status": "placed",
       "side": "F.Cu",
@@ -39,7 +73,7 @@
     },
     {
       "reference": "C4",
-      "footprint_uuid": "370dcd69-0f95-4102-9373-1282a8a22a78",
+      "footprint_uuid": "6f97a251-daba-4dc6-92bf-5edb4ec7c8c5",
       "oomp_id": "electronic_capacitor_0805_1_micro_farad",
       "status": "placed",
       "side": "F.Cu",
@@ -52,84 +86,8 @@
       ]
     },
     {
-      "reference": "R4",
-      "footprint_uuid": "44210edc-69d3-4a0c-8f6a-b5821ef74bb5",
-      "oomp_id": "electronic_resistor_0805_390000_ohm",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0875,
-      "models": [
-        {
-          "path": "Resistor_SMD.3dshapes/R_0805_2012Metric.step",
-          "sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
-        }
-      ]
-    },
-    {
-      "reference": "C5",
-      "footprint_uuid": "4b562e87-7a86-40f5-83f7-45f65e2776cd",
-      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.05,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
-        }
-      ]
-    },
-    {
-      "reference": "P0\\0",
-      "footprint_uuid": "51ad9e10-6a19-41a3-bfe5-a03bddca197d",
-      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/data/model_3d.step",
-          "sha256": "13e0a91678a8fa59fce868b19a07513b308e0c3ad866b9954f5eba68df0beb9e"
-        }
-      ]
-    },
-    {
-      "reference": "U$4",
-      "footprint_uuid": "5856d4e6-82f6-46a8-a33e-adc170c30d15",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "C3",
-      "footprint_uuid": "5e41029b-7453-46a6-8d1a-d7629911d761",
-      "oomp_id": "electronic_capacitor_0805_2_2_micro_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.05,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
-        }
-      ]
-    },
-    {
-      "reference": "B1",
-      "footprint_uuid": "5fc2d04c-0795-4d3e-980f-a1b5158bb00b",
-      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/data/model_3d.step",
-          "sha256": "13e0a91678a8fa59fce868b19a07513b308e0c3ad866b9954f5eba68df0beb9e"
-        }
-      ]
-    },
-    {
-      "reference": "C1",
-      "footprint_uuid": "63d8d13d-d707-419c-b5de-e3f2757bd084",
+      "reference": "C2",
+      "footprint_uuid": "74cdc8a8-f5e1-44ad-b9b4-a3a9dd026997",
       "oomp_id": "electronic_capacitor_0805_1_micro_farad",
       "status": "placed",
       "side": "F.Cu",
@@ -140,34 +98,22 @@
           "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
         }
       ]
-    },
-    {
-      "reference": "UNK_HOLE_1",
-      "footprint_uuid": "6b7b6154-6f0c-43cc-bf40-3f203ce72971",
-      "oomp_id": null,
-      "status": "excluded"
     },
     {
       "reference": "UNK_HOLE_0",
-      "footprint_uuid": "77e487ad-9eb8-4a1e-812f-ebc223ebffb1",
+      "footprint_uuid": "89be9856-52ff-4ea3-be7c-f4c8c5d990ff",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "U$2",
-      "footprint_uuid": "7c60221d-c4c0-4474-911b-2b0b319a2a42",
+      "reference": "UNK_HOLE_2",
+      "footprint_uuid": "8deb774a-9337-4bb6-be48-ac5d494ae8d7",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "UNK_HOLE_3",
-      "footprint_uuid": "82de4127-95de-41ab-bbe3-3b8543a7c2ad",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "R1",
-      "footprint_uuid": "8c2da869-c53a-49ab-8cb0-55e79f354077",
+      "reference": "R3",
+      "footprint_uuid": "92895992-8736-4976-a9f2-19332071af56",
       "oomp_id": "electronic_resistor_0805_10000_ohm",
       "status": "placed",
       "side": "F.Cu",
@@ -181,7 +127,7 @@
     },
     {
       "reference": "C6",
-      "footprint_uuid": "9e57fbb8-c76a-40fe-9166-2ae48844f2fd",
+      "footprint_uuid": "9dba2c2f-885e-4047-b413-97dd0c3cfac3",
       "oomp_id": "electronic_capacitor_0805_2_2_micro_farad",
       "status": "placed",
       "side": "F.Cu",
@@ -194,22 +140,74 @@
       ]
     },
     {
-      "reference": "C7",
-      "footprint_uuid": "af40c63c-7d82-4738-abd0-bf3c4c4b4d28",
-      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reference": "R2",
+      "footprint_uuid": "a4ced20a-6697-40c1-9721-e5133b08a9fd",
+      "oomp_id": "electronic_resistor_0805_10000_ohm",
       "status": "placed",
       "side": "F.Cu",
-      "pad_error_mm": 0.05,
+      "pad_error_mm": 0.0875,
       "models": [
         {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+          "path": "Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+          "sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
         }
       ]
     },
     {
-      "reference": "C2",
-      "footprint_uuid": "e2ea56b0-4241-41fc-be47-8403b7baa0c3",
+      "reference": "U$1",
+      "footprint_uuid": "b0568387-8284-436f-b7ac-f2e31e2253b0",
+      "oomp_id": null,
+      "status": "unmatched"
+    },
+    {
+      "reference": "UNK_HOLE_1",
+      "footprint_uuid": "bd53910b-725d-4390-bd25-06a774a090ef",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$2",
+      "footprint_uuid": "d7ed3895-9a82-4afb-a73b-4c0d9892191d",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "B1",
+      "footprint_uuid": "da06e3c1-e1e2-414a-bd43-aadb01ca7394",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin/data/model_3d.step",
+          "sha256": "13e0a91678a8fa59fce868b19a07513b308e0c3ad866b9954f5eba68df0beb9e"
+        }
+      ]
+    },
+    {
+      "reference": "R4",
+      "footprint_uuid": "e01d300e-b354-4b74-8f58-0a638a7d5fe5",
+      "oomp_id": "electronic_resistor_0805_390000_ohm",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0875,
+      "models": [
+        {
+          "path": "Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+          "sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2"
+        }
+      ]
+    },
+    {
+      "reference": "U$3",
+      "footprint_uuid": "e87dde1e-1a11-4136-9024-1e8340d83882",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "C1",
+      "footprint_uuid": "ee39448c-445f-4092-80c6-627fd4818e70",
       "oomp_id": "electronic_capacitor_0805_1_micro_farad",
       "status": "placed",
       "side": "F.Cu",
@@ -222,16 +220,18 @@
       ]
     },
     {
-      "reference": "U$1",
-      "footprint_uuid": "f29bdf3f-7424-43c9-9c6c-378065db173a",
-      "oomp_id": null,
-      "status": "unmatched"
-    },
-    {
-      "reference": "U$3",
-      "footprint_uuid": "fd50407a-70f1-4bfe-9879-04e6df9aa234",
-      "oomp_id": null,
-      "status": "excluded"
+      "reference": "C3",
+      "footprint_uuid": "fd943fd5-a525-4cbf-bad5-09f5956c88fe",
+      "oomp_id": "electronic_capacitor_0805_2_2_micro_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.05,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
     }
   ],
   "counts": {

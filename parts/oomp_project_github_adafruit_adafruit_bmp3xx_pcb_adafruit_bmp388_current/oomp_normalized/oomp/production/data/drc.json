@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-07T14:36:54",
+    "date": "2026-12-11T10:38:41",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -42,7 +42,7 @@
                         "x": 206.1845,
                         "y": 154.2161
                     },
-                    "uuid": "736795a3-04dd-463e-82c6-b612ce7af320"
+                    "uuid": "48a3bb0e-489b-45b6-bab1-5d30dadc1202"
                 },
                 {
                     "description": "Track [GND] on F.Cu, length 0.7184 mm",
@@ -50,7 +50,7 @@
                         "x": 203.8985,
                         "y": 150.5331
                     },
-                    "uuid": "483d0d4f-cbd1-40ee-869f-9ffefe6f7a0a"
+                    "uuid": "9cd28cf1-6bd4-4d8f-b5f4-a9908f166ab8"
                 }
             ],
             "pos": {
@@ -64,12 +64,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "Track [GND] on F.Cu, length 0.4008 mm",
+                    "description": "Track [GND] on F.Cu, length 0.3063 mm",
                     "pos": {
-                        "x": 208.6269,
-                        "y": 147.8661
+                        "x": 208.5601,
+                        "y": 147.3661
                     },
-                    "uuid": "59a42045-e68f-4bdf-8bd0-edd443a24cb8"
+                    "uuid": "28ff78ea-9238-44e5-a36c-5207547ec72c"
                 },
                 {
                     "description": "Track [GND] on F.Cu, length 1.5510 mm",
@@ -77,7 +77,7 @@
                         "x": 206.1845,
                         "y": 148.2081
                     },
-                    "uuid": "db87c7d8-48b0-49af-93f3-b7ab433cebca"
+                    "uuid": "b05306e8-cf8b-4ec7-8672-bca6586d6fb8"
                 }
             ],
             "pos": {
@@ -96,7 +96,7 @@
                         "x": 209.232,
                         "y": 147.8661
                     },
-                    "uuid": "70ca7142-e38c-4cd5-924d-255e5caa2746"
+                    "uuid": "e1f0998d-3e25-4d2d-af79-115d7a0ec265"
                 },
                 {
                     "description": "Track [GND] on F.Cu, length 1.3751 mm",
@@ -104,7 +104,7 @@
                         "x": 210.757,
                         "y": 148.3661
                     },
-                    "uuid": "65a6d0f7-b41d-4c7d-a071-c9a9e7d5d30e"
+                    "uuid": "25a2c37f-f0e4-428a-be3d-52fd8155a70f"
                 }
             ],
             "pos": {
@@ -125,7 +125,7 @@
                         "x": 201.7395,
                         "y": 142.7861
                     },
-                    "uuid": "513a1abf-4f1d-46da-8690-c9da4b980721"
+                    "uuid": "aa1588e0-1f20-4693-b6e1-26db157c5e62"
                 }
             ],
             "pos": {
@@ -144,7 +144,7 @@
                         "x": 218.2495,
                         "y": 142.7861
                     },
-                    "uuid": "377fe73a-7c88-4a18-9495-51c06d83844a"
+                    "uuid": "1e91ea82-c9e9-4669-9da5-1356509a8fdc"
                 }
             ],
             "pos": {
@@ -160,30 +160,10 @@
                 {
                     "description": "Via [GND] on F.Cu - B.Cu",
                     "pos": {
-                        "x": 204.4065,
-                        "y": 149.9957
-                    },
-                    "uuid": "64a3e2c0-6845-4612-bdf1-550ae04c3123"
-                }
-            ],
-            "layer": "F.Cu",
-            "pos": {
-                "x": 204.4065,
-                "y": 149.9957
-            },
-            "severity": "warning",
-            "type": "via_dangling"
-        },
-        {
-            "description": "Via is not connected or connected on only one layer",
-            "items": [
-                {
-                    "description": "Via [GND] on F.Cu - B.Cu",
-                    "pos": {
                         "x": 208.3435,
                         "y": 147.5827
                     },
-                    "uuid": "863fc689-8da6-4c6b-96b7-fd775a94e717"
+                    "uuid": "668d941f-c2f1-4d82-ab47-b4e8d6f69933"
                 }
             ],
             "layer": "F.Cu",
@@ -203,13 +183,33 @@
                         "x": 210.7565,
                         "y": 149.7417
                     },
-                    "uuid": "e84a5006-dcd0-43b3-9a3d-19c8ac0593b3"
+                    "uuid": "a26aea0f-7f2f-4901-9146-f044d2b7fb18"
                 }
             ],
             "layer": "F.Cu",
             "pos": {
                 "x": 210.7565,
                 "y": 149.7417
+            },
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 204.4065,
+                        "y": 149.9957
+                    },
+                    "uuid": "db2d6827-7d0f-4207-b68d-f53e3d86b3a4"
+                }
+            ],
+            "layer": "F.Cu",
+            "pos": {
+                "x": 204.4065,
+                "y": 149.9957
             },
             "severity": "warning",
             "type": "via_dangling"
@@ -223,7 +223,7 @@
                         "x": 207.4545,
                         "y": 149.7711
                     },
-                    "uuid": "d7fb9b40-0697-4b04-b554-e9362a5badd2"
+                    "uuid": "bc1daadc-4e9f-41eb-91ea-739c751a2874"
                 }
             ],
             "layer": "F.Cu",
@@ -243,7 +243,7 @@
                         "x": 209.744524,
                         "y": 148.616124
                     },
-                    "uuid": "82171d9b-d16f-4c8e-957a-ed8acc33c3b8"
+                    "uuid": "2570b7f8-5273-4b6a-8faf-bab14b8b35cc"
                 }
             ],
             "layer": "F.Cu",
@@ -258,12 +258,72 @@
             "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
             "items": [
                 {
+                    "description": "Reference field of C1",
+                    "pos": {
+                        "x": 201.295,
+                        "y": 149.8346
+                    },
+                    "uuid": "c0ca24f4-f4e0-4fa7-bf39-e5e71a1b5954"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 201.295,
+                "y": 149.8346
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 217.4875,
+                        "y": 145.8341
+                    },
+                    "uuid": "af57ad7a-fc39-4b74-b6b8-29d6ef4e8db7"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 217.4875,
+                "y": 145.8341
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of JP1",
+                    "pos": {
+                        "x": 199.7583,
+                        "y": 152.3873
+                    },
+                    "uuid": "877ee634-28aa-4eda-92cf-b602d0fbd382"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 199.7583,
+                "y": 152.3873
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
                     "description": "Reference field of R4",
                     "pos": {
                         "x": 209.804,
                         "y": 150.2156
                     },
-                    "uuid": "52fd21ab-0a27-46d7-973b-440664258666"
+                    "uuid": "105e3925-9af8-40b2-b332-c025a76c89f1"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -278,12 +338,72 @@
             "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
             "items": [
                 {
+                    "description": "Reference field of R3",
+                    "pos": {
+                        "x": 216.5225,
+                        "y": 149.9741
+                    },
+                    "uuid": "1cf358da-c9b4-4e1d-824a-675b5a44409d"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 216.5225,
+                "y": 149.9741
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 202.5555,
+                        "y": 147.1041
+                    },
+                    "uuid": "da34f7d7-3eef-4559-9282-967266b2213a"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 202.5555,
+                "y": 147.1041
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                }
+            ],
+            "layer": "F.Silkscreen",
+            "pos": {
+                "x": 206.0575,
+                "y": 149.1361
+            },
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
+            "items": [
+                {
                     "description": "Reference field of Q1",
                     "pos": {
                         "x": 214.4395,
                         "y": 148.1201
                     },
-                    "uuid": "16131679-8f59-4516-bbac-a9c9fab7a3a6"
+                    "uuid": "07b06123-1d4b-4aa7-bb7f-27fbbbfa23a7"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -303,113 +423,13 @@
                         "x": 205.232,
                         "y": 146.9136
                     },
-                    "uuid": "1a58e635-4ffc-4398-a38b-081f47708b68"
+                    "uuid": "ef13cfb1-7ab5-4b8a-96e5-c68173f48d95"
                 }
             ],
             "layer": "F.Silkscreen",
             "pos": {
                 "x": 205.232,
                 "y": 146.9136
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
-            "items": [
-                {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 206.0575,
-                "y": 149.1361
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
-            "items": [
-                {
-                    "description": "Reference field of U2",
-                    "pos": {
-                        "x": 202.5555,
-                        "y": 147.1041
-                    },
-                    "uuid": "b57de74c-9c96-41c4-9d0f-826a79237e67"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 202.5555,
-                "y": 147.1041
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
-            "items": [
-                {
-                    "description": "Reference field of R3",
-                    "pos": {
-                        "x": 216.5225,
-                        "y": 149.9741
-                    },
-                    "uuid": "77eb10af-4e24-46e7-89c3-542e88dab77b"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 216.5225,
-                "y": 149.9741
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
-            "items": [
-                {
-                    "description": "Reference field of C1",
-                    "pos": {
-                        "x": 201.295,
-                        "y": 149.8346
-                    },
-                    "uuid": "74d5a334-3e8e-486f-8ab3-3426f1d91700"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 201.295,
-                "y": 149.8346
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6665 mm)",
-            "items": [
-                {
-                    "description": "Reference field of JP1",
-                    "pos": {
-                        "x": 199.7583,
-                        "y": 152.3873
-                    },
-                    "uuid": "66548e43-59d1-4b51-9491-2f58d8b88572"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 199.7583,
-                "y": 152.3873
             },
             "severity": "warning",
             "type": "text_height"
@@ -423,33 +443,13 @@
                         "x": 210.9265,
                         "y": 144.7071
                     },
-                    "uuid": "519381e7-8089-49ff-aa74-56eb08972e56"
+                    "uuid": "82eb374a-c1a3-4852-a22b-551922ac074d"
                 }
             ],
             "layer": "F.Silkscreen",
             "pos": {
                 "x": 210.9265,
                 "y": 144.7071
-            },
-            "severity": "warning",
-            "type": "text_height"
-        },
-        {
-            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6928 mm)",
-            "items": [
-                {
-                    "description": "Reference field of R1",
-                    "pos": {
-                        "x": 217.4875,
-                        "y": 145.8341
-                    },
-                    "uuid": "4ef5a503-b4e4-400e-801e-048a850a702b"
-                }
-            ],
-            "layer": "F.Silkscreen",
-            "pos": {
-                "x": 217.4875,
-                "y": 145.8341
             },
             "severity": "warning",
             "type": "text_height"
@@ -463,7 +463,7 @@
                         "x": 205.232,
                         "y": 146.9136
                     },
-                    "uuid": "1a58e635-4ffc-4398-a38b-081f47708b68"
+                    "uuid": "ef13cfb1-7ab5-4b8a-96e5-c68173f48d95"
                 },
                 {
                     "description": "Segment of C3 on F.Silkscreen",
@@ -471,7 +471,7 @@
                         "x": 205.0415,
                         "y": 147.3581
                     },
-                    "uuid": "3bcf6e80-ddf5-42a4-8571-e3b74c04f0d5"
+                    "uuid": "f482c068-9207-4e17-9684-cbdbdd2ccd90"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -491,7 +491,7 @@
                         "x": 201.7395,
                         "y": 150.0251
                     },
-                    "uuid": "0f1bca58-81ee-4a38-bb14-edcd572cc779"
+                    "uuid": "8d59de73-f132-47c3-a9b3-0486c4e35fe4"
                 },
                 {
                     "description": "Reference field of C1",
@@ -499,7 +499,7 @@
                         "x": 201.295,
                         "y": 149.8346
                     },
-                    "uuid": "74d5a334-3e8e-486f-8ab3-3426f1d91700"
+                    "uuid": "c0ca24f4-f4e0-4fa7-bf39-e5e71a1b5954"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -514,20 +514,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "PCB text 'VIN' on F.Silkscreen",
-                    "pos": {
-                        "x": 202.5015,
-                        "y": 152.0571
-                    },
-                    "uuid": "0c0c094f-a26c-4893-a07d-0b2e06fca279"
-                },
-                {
                     "description": "Reference field of JP1",
                     "pos": {
                         "x": 199.7583,
                         "y": 152.3873
                     },
-                    "uuid": "66548e43-59d1-4b51-9491-2f58d8b88572"
+                    "uuid": "877ee634-28aa-4eda-92cf-b602d0fbd382"
+                },
+                {
+                    "description": "PCB text 'VIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 202.5015,
+                        "y": 152.0571
+                    },
+                    "uuid": "a4c8b120-0f34-4be3-9e9c-7c00a5bedd55"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -547,7 +547,7 @@
                         "x": 209.804,
                         "y": 150.2156
                     },
-                    "uuid": "52fd21ab-0a27-46d7-973b-440664258666"
+                    "uuid": "105e3925-9af8-40b2-b332-c025a76c89f1"
                 },
                 {
                     "description": "Segment of R4 on F.Silkscreen",
@@ -555,7 +555,7 @@
                         "x": 208.5785,
                         "y": 150.6601
                     },
-                    "uuid": "67f62a33-44b5-4350-afd0-884f09ef15c7"
+                    "uuid": "ccbc799d-a1af-4b0f-975d-2e286597dd5b"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -575,7 +575,7 @@
                         "x": 206.3756,
                         "y": 150.342
                     },
-                    "uuid": "2546dc27-3c99-493b-9562-8a17fa8eebac"
+                    "uuid": "395a75b8-12f9-41c3-b9f8-781dc3281c0a"
                 },
                 {
                     "description": "Reference field of C2",
@@ -583,7 +583,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -603,7 +603,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -611,7 +611,7 @@
                         "x": 206.2537,
                         "y": 150.3382
                     },
-                    "uuid": "fa785a30-1c77-4c4d-bb67-8bcf526048bf"
+                    "uuid": "f6d00bda-3f0e-431e-b56b-d92379be140a"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -626,20 +626,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.2194,
                         "y": 150.3305
                     },
-                    "uuid": "d45a3690-d6ce-4e6c-ba8b-5fecf4a33d7b"
+                    "uuid": "4a01c7fd-53c9-406e-82b5-20b84a7e0866"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -659,7 +659,7 @@
                         "x": 206.1966,
                         "y": 150.3229
                     },
-                    "uuid": "26dfb617-677a-49ae-812e-c20f7d5b6b53"
+                    "uuid": "0586bfe9-4d8b-41b3-abcf-66389bed49d2"
                 },
                 {
                     "description": "Reference field of C2",
@@ -667,7 +667,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -687,7 +687,7 @@
                         "x": 206.208,
                         "y": 150.3267
                     },
-                    "uuid": "85d21110-ef5d-450c-902f-7ed8fdc37676"
+                    "uuid": "318c227c-1d77-4b74-b75f-4b2339d8f0b7"
                 },
                 {
                     "description": "Reference field of C2",
@@ -695,7 +695,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -710,20 +710,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1585,
                         "y": 150.3077
                     },
-                    "uuid": "ea3d506e-48d6-486d-b53e-dddbf5343d0f"
+                    "uuid": "732186e8-539e-40e4-8afa-3b22b0935d51"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -743,7 +743,7 @@
                         "x": 206.1661,
                         "y": 150.3115
                     },
-                    "uuid": "8fe4dfda-61c3-42e3-953c-4015c3f6fcdc"
+                    "uuid": "380fc396-7e23-4ad0-8ffc-83a1b8bce4f8"
                 },
                 {
                     "description": "Reference field of C2",
@@ -751,7 +751,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -766,20 +766,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1737,
                         "y": 150.3153
                     },
-                    "uuid": "ce1b8e55-36d6-4a99-b8a5-13905611780a"
+                    "uuid": "9663316d-cc98-421a-b8c5-55ee4fbcb01a"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -799,7 +799,7 @@
                         "x": 206.1851,
                         "y": 150.3191
                     },
-                    "uuid": "aee2746e-5e09-4490-9938-4909d5b2abf5"
+                    "uuid": "448b0bd1-8aff-46ae-b273-d386bc6d0ef0"
                 },
                 {
                     "description": "Reference field of C2",
@@ -807,7 +807,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -827,7 +827,7 @@
                         "x": 206.1356,
                         "y": 150.2962
                     },
-                    "uuid": "3d8bde3a-7de5-4e18-bb76-89a02854d8aa"
+                    "uuid": "71985b24-7301-4a0b-bde6-42a5d0b60b8e"
                 },
                 {
                     "description": "Reference field of C2",
@@ -835,7 +835,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -850,20 +850,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.1432,
-                        "y": 150.3001
-                    },
-                    "uuid": "64940a40-3342-481c-b4e4-77b4526b57e8"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.1432,
+                        "y": 150.3001
+                    },
+                    "uuid": "eba43707-4bd7-4f5d-812c-7c76f7e97ad6"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -878,20 +878,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1508,
                         "y": 150.3039
                     },
-                    "uuid": "c19f8c80-c24b-4aef-a43d-2ee3e26e0a15"
+                    "uuid": "1168a092-f898-4e49-8dcb-0b4f719bedb0"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -911,7 +911,7 @@
                         "x": 206.2347,
                         "y": 150.3343
                     },
-                    "uuid": "b10e8554-d7bf-49c7-8f7a-9c889fac5eb1"
+                    "uuid": "12656a5d-9621-4511-9846-9649f83cb952"
                 },
                 {
                     "description": "Reference field of C2",
@@ -919,7 +919,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -934,20 +934,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.7452,
                         "y": 150.3496
                     },
-                    "uuid": "d12e341b-067f-4397-9827-53214ed522c2"
+                    "uuid": "43d6d50f-423e-4501-bbc2-2378f0ece647"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -962,20 +962,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.7376,
                         "y": 150.3458
                     },
-                    "uuid": "ff9dc4d8-2c7f-4ddb-b117-4c5a39a5ba23"
+                    "uuid": "260f63f0-4cca-499a-b845-d238441f557a"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -995,7 +995,7 @@
                         "x": 206.749,
                         "y": 150.3534
                     },
-                    "uuid": "4bd3dec5-4ba3-45ee-9e67-22a5e55887c4"
+                    "uuid": "90a77258-11f6-4246-9501-ac3921431591"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1003,7 +1003,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1018,20 +1018,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.7071,
-                        "y": 150.1477
-                    },
-                    "uuid": "47554a16-5663-49b1-9541-5d047e5f276a"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.7071,
+                        "y": 150.1477
+                    },
+                    "uuid": "f3f4f01f-9ce9-4cbe-891e-033c34574ff1"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1051,7 +1051,7 @@
                         "x": 206.7147,
                         "y": 150.1591
                     },
-                    "uuid": "0ede9be5-3413-4f83-a2e4-170e31fc0372"
+                    "uuid": "7e40e312-742b-4dcc-bc83-0057f4b02fc1"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1059,7 +1059,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1079,7 +1079,7 @@
                         "x": 206.7185,
                         "y": 150.1629
                     },
-                    "uuid": "20e619dc-afcd-4854-9703-85d7344054e0"
+                    "uuid": "456c86c1-af6a-46c9-8be8-50b0e0073ecc"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1087,7 +1087,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1107,7 +1107,7 @@
                         "x": 206.7223,
                         "y": 150.1667
                     },
-                    "uuid": "9beb1d96-5a7b-44c8-bc2b-51c3d352cf4f"
+                    "uuid": "5b963870-4af6-4ede-81eb-c22fcd8ab336"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1115,7 +1115,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1135,7 +1135,7 @@
                         "x": 206.7223,
                         "y": 150.1705
                     },
-                    "uuid": "25188428-5d02-4627-b77b-c6df46973f62"
+                    "uuid": "af65bf75-7379-4278-b480-8550b66efb0e"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1143,7 +1143,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1158,20 +1158,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.7262,
                         "y": 150.1781
                     },
-                    "uuid": "db88543a-8247-4e8c-8c61-62647b6c7d22"
+                    "uuid": "41aa97ab-6a84-46ad-90f5-cdeb85170372"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1186,20 +1186,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.7262,
                         "y": 150.1743
                     },
-                    "uuid": "d5cd86b2-bd88-40a9-b7d6-5ce8f5ab5ab6"
+                    "uuid": "a3bfe5a6-4287-401e-9abb-04ec9b8e1437"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1219,7 +1219,7 @@
                         "x": 206.73,
                         "y": 150.1819
                     },
-                    "uuid": "162b8990-8dea-4c92-a305-38dafb6fa0f5"
+                    "uuid": "427c3a47-7136-452c-b37a-2b68b5c784f7"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1227,7 +1227,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1247,7 +1247,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -1255,7 +1255,7 @@
                         "x": 206.73,
                         "y": 150.1858
                     },
-                    "uuid": "fbc85b7d-4720-4990-b616-7cc6a48a6d2f"
+                    "uuid": "f541d806-93f7-4794-8f5d-956188b15fbf"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1270,20 +1270,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.73,
-                        "y": 150.1896
-                    },
-                    "uuid": "5c9368c2-6837-49ee-bb90-a3bc2c726e6d"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.73,
+                        "y": 150.1896
+                    },
+                    "uuid": "e50f8007-f91c-4eca-9f9b-90c297c055ae"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1303,7 +1303,7 @@
                         "x": 206.73,
                         "y": 150.2086
                     },
-                    "uuid": "284ec785-d59d-48ef-a7d7-da2028c1c6af"
+                    "uuid": "52e8a1d4-dabe-4884-95d3-ec1b38e8bbc9"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1311,7 +1311,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1331,7 +1331,7 @@
                         "x": 206.73,
                         "y": 150.2048
                     },
-                    "uuid": "3ddb9ae4-ca92-44ad-8ecf-d1c6fe831115"
+                    "uuid": "3f6e090e-791e-4369-9e86-bc8d130505d9"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1339,7 +1339,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1359,7 +1359,7 @@
                         "x": 206.7262,
                         "y": 150.2124
                     },
-                    "uuid": "895eaf1c-620d-4a0c-b239-db0442ef5ba1"
+                    "uuid": "acacfe27-f54b-4ca3-abc1-3b356067fd98"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1367,7 +1367,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1382,20 +1382,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.7262,
                         "y": 150.2162
                     },
-                    "uuid": "f404582d-27a8-400e-a28a-aa678dd29328"
+                    "uuid": "c74d220d-50a2-4893-816f-ecdaf194b85f"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1415,7 +1415,7 @@
                         "x": 206.73,
                         "y": 150.1972
                     },
-                    "uuid": "3853d48f-4103-4aa7-b9d4-b5234176c49f"
+                    "uuid": "a1a55f3c-6b65-4458-92f1-6389673caff0"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1423,7 +1423,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1443,7 +1443,7 @@
                         "x": 206.73,
                         "y": 150.201
                     },
-                    "uuid": "b33e57c6-1d0f-4c01-86c1-4ad789d54e8b"
+                    "uuid": "b0451395-80f3-4b0d-8f42-e69fce5daf03"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1451,7 +1451,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1466,20 +1466,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.73,
                         "y": 150.1934
                     },
-                    "uuid": "df03e4d4-699b-4b4b-83e5-5a0462b125e3"
+                    "uuid": "1ed0b69f-bf96-4da9-a6d5-8ec58a65a992"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1499,7 +1499,7 @@
                         "x": 206.6957,
                         "y": 150.2315
                     },
-                    "uuid": "48a55fcd-2f8e-45a3-97df-b9da60226aa7"
+                    "uuid": "5fd8b6ee-6d7f-4f06-a0ea-acafd2341756"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1507,7 +1507,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1522,20 +1522,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.7109,
-                        "y": 150.2277
-                    },
-                    "uuid": "1b54b732-d374-4f37-9e34-cac938d4e339"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.7109,
+                        "y": 150.2277
+                    },
+                    "uuid": "f69ec001-6375-4af8-89aa-35a98145c830"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1555,7 +1555,7 @@
                         "x": 206.7185,
                         "y": 150.2239
                     },
-                    "uuid": "545b23d5-66f1-4893-93a1-cf6f4bd48dc0"
+                    "uuid": "82330a41-5fbe-41f9-bc9e-14e3b2e90f41"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1563,7 +1563,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1583,7 +1583,7 @@
                         "x": 206.7223,
                         "y": 150.22
                     },
-                    "uuid": "a2df5bfd-f883-449d-8444-2a7d5bc8a415"
+                    "uuid": "88c827fd-cfcb-4ec3-9cce-9b3823da9ed3"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1591,7 +1591,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1611,7 +1611,7 @@
                         "x": 206.6919,
                         "y": 150.1324
                     },
-                    "uuid": "7b1e34b7-7a44-46a3-8527-cd56182e9173"
+                    "uuid": "8b373f2c-8b54-4f33-8af6-2e885580eabd"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1619,7 +1619,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1639,7 +1639,7 @@
                         "x": 206.6957,
                         "y": 150.1362
                     },
-                    "uuid": "1b7c79fe-c9f0-41dc-b4e0-420bc5b53d06"
+                    "uuid": "d836721b-02c6-4201-bba7-32f265460581"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1647,7 +1647,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1667,7 +1667,7 @@
                         "x": 206.6995,
                         "y": 150.14
                     },
-                    "uuid": "1f4d864f-d3a9-453f-9c10-816c02b5b1c1"
+                    "uuid": "9da57e31-356b-43af-91e7-d0c4e252e1e6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1675,7 +1675,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1690,20 +1690,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.7033,
-                        "y": 150.1438
-                    },
-                    "uuid": "297076cd-12bf-4407-a232-f33d4524578c"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.7033,
+                        "y": 150.1438
+                    },
+                    "uuid": "fd3390fe-1273-4d18-993f-8f7e27a309d0"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1723,7 +1723,7 @@
                         "x": 206.6766,
                         "y": 150.1172
                     },
-                    "uuid": "1ab9fed1-62d8-4243-8f93-49a8b15b2f92"
+                    "uuid": "a4835590-26fc-4fbe-a4eb-0be9cf1ae8e8"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1731,7 +1731,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1751,7 +1751,7 @@
                         "x": 206.6804,
                         "y": 150.121
                     },
-                    "uuid": "6df6e9a8-10f6-470e-90c7-638346705e08"
+                    "uuid": "2a514a5c-3137-4c4b-bb96-1e47000f1382"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1759,7 +1759,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1779,7 +1779,7 @@
                         "x": 206.6881,
                         "y": 150.1286
                     },
-                    "uuid": "7e3506bd-2100-4784-84d3-376d16310eb2"
+                    "uuid": "bbad0496-a79b-48ab-b282-3399291e40b6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1787,7 +1787,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1802,20 +1802,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.6842,
                         "y": 150.1248
                     },
-                    "uuid": "ddc0ca7c-4c1b-4f13-a191-6ae7621e99b5"
+                    "uuid": "c5fd40bf-682d-4702-9585-3c54ef442d5a"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1835,7 +1835,7 @@
                         "x": 206.669,
                         "y": 150.1134
                     },
-                    "uuid": "a77163f1-33b6-47fb-848d-9a50e648e4d6"
+                    "uuid": "20c7ba3a-624e-45f0-8596-998c3b3a61c6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1843,7 +1843,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1863,7 +1863,7 @@
                         "x": 206.7147,
                         "y": 150.1553
                     },
-                    "uuid": "5f078cb1-51e4-4020-8b38-0d37ba50ad29"
+                    "uuid": "c0a84f3d-2d94-418a-8241-4fe0a2b16d55"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1871,7 +1871,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1891,7 +1891,7 @@
                         "x": 206.7109,
                         "y": 150.1515
                     },
-                    "uuid": "3a20d3a8-a030-42cb-a152-45167f57eb69"
+                    "uuid": "8c1806f7-6152-4a4e-a9e5-3fb8134d21ac"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1899,7 +1899,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1919,7 +1919,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -1927,7 +1927,7 @@
                         "x": 206.0975,
                         "y": 150.2734
                     },
-                    "uuid": "f235fbe2-b76a-4ff6-a54a-e92433d6f8c7"
+                    "uuid": "f874670b-0754-47c3-afbd-cb0147211bc8"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1947,7 +1947,7 @@
                         "x": 206.0899,
                         "y": 150.2696
                     },
-                    "uuid": "4479af78-0d90-4309-9ba7-6457eb0cb68f"
+                    "uuid": "3e38482e-37a0-493a-97b5-b3ab52e15f69"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1955,7 +1955,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1975,7 +1975,7 @@
                         "x": 206.0861,
                         "y": 150.2658
                     },
-                    "uuid": "10dbdb2b-a18a-4a39-8057-7eafac4d7d50"
+                    "uuid": "8176542e-68a9-4888-9826-e1eedd89e676"
                 },
                 {
                     "description": "Reference field of C2",
@@ -1983,7 +1983,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -1998,20 +1998,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0823,
                         "y": 150.262
                     },
-                    "uuid": "f5673d6e-da2d-430e-978b-62a83dd74cd6"
+                    "uuid": "d22dbd9e-a473-45b0-b434-7df8043a3ae9"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2026,20 +2026,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0746,
                         "y": 150.2581
                     },
-                    "uuid": "ca91ea25-94bb-4630-89c1-3edcbbd5fb8c"
+                    "uuid": "2ccd5cb7-ff2d-4db7-abbf-6913d01e45a1"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2059,7 +2059,7 @@
                         "x": 206.0708,
                         "y": 150.2543
                     },
-                    "uuid": "5be10032-2a2c-4e80-a23d-63e3e4243eb1"
+                    "uuid": "23b6c551-8026-4263-a8aa-3f61961417e3"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2067,7 +2067,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2087,7 +2087,7 @@
                         "x": 206.067,
                         "y": 150.2505
                     },
-                    "uuid": "4077fe7d-812a-4775-871c-3e32958c25c6"
+                    "uuid": "3f90ae8a-05cb-46ef-bf9a-b2189f48f2f4"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2095,7 +2095,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2115,7 +2115,7 @@
                         "x": 206.0632,
                         "y": 150.2467
                     },
-                    "uuid": "791281ca-133f-4d3b-a658-efb7fbaf02c4"
+                    "uuid": "1c782d7a-6007-4715-8da4-e0db9c6119cf"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2123,7 +2123,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2143,7 +2143,7 @@
                         "x": 206.0556,
                         "y": 150.2429
                     },
-                    "uuid": "3a9e2276-ef10-435b-b0a3-e82bffaeb4cd"
+                    "uuid": "6a6dba71-2a63-4ef5-b454-8c76201e24f2"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2151,7 +2151,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2171,7 +2171,7 @@
                         "x": 206.048,
                         "y": 150.2353
                     },
-                    "uuid": "6206ab45-125f-4d95-8b00-221951f3f6b1"
+                    "uuid": "b0118288-7bb2-4f78-b8fc-30402848ef51"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2179,7 +2179,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2199,7 +2199,7 @@
                         "x": 206.0518,
                         "y": 150.2391
                     },
-                    "uuid": "8a861061-4c81-4f37-b2f9-efd208dc0dfa"
+                    "uuid": "a319090b-8ade-42bf-a98e-fdaf552390be"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2207,7 +2207,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2222,20 +2222,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.349,
-                        "y": 150.3496
-                    },
-                    "uuid": "6ce4a4fe-6568-4299-ad34-2be403d56683"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.349,
+                        "y": 150.3496
+                    },
+                    "uuid": "e6adfdcc-bcec-47a1-b5ed-b259fbfb327c"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2255,7 +2255,7 @@
                         "x": 206.3604,
                         "y": 150.3458
                     },
-                    "uuid": "303abdaa-f927-4667-a4cc-050240aee968"
+                    "uuid": "946be922-7d1d-4e8f-a04f-f0236020fba5"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2263,7 +2263,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2278,20 +2278,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1013,
                         "y": 150.2772
                     },
-                    "uuid": "e7673209-39bc-40a5-9b73-2cb750cc1aa5"
+                    "uuid": "cd827035-dc89-4688-84ef-18da59fb1449"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2311,7 +2311,7 @@
                         "x": 206.1089,
                         "y": 150.281
                     },
-                    "uuid": "1fda7873-d586-410d-9f5e-df53e44b4df3"
+                    "uuid": "20c90dce-5001-48fd-84a4-8d0966a72eeb"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2319,7 +2319,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2339,7 +2339,7 @@
                         "x": 206.1166,
                         "y": 150.2848
                     },
-                    "uuid": "182d00c9-ee56-4e30-a07c-3e6f052fdc79"
+                    "uuid": "6a72ed3e-8e6f-4613-b767-73776a1784ff"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2347,7 +2347,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2367,7 +2367,7 @@
                         "x": 206.1204,
                         "y": 150.2886
                     },
-                    "uuid": "61694ad1-9cc5-483a-8718-5c2f712ec0ed"
+                    "uuid": "ce84d21b-f6cd-4379-b77b-eadd887a4687"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2375,7 +2375,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2395,7 +2395,7 @@
                         "x": 206.128,
                         "y": 150.2924
                     },
-                    "uuid": "387444d6-90f5-46b6-b64f-0f0b7e3723c7"
+                    "uuid": "158a2776-0b8e-4637-bcd8-bd63e46a64dc"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2403,7 +2403,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2423,7 +2423,7 @@
                         "x": 206.6652,
                         "y": 150.1096
                     },
-                    "uuid": "1e2ced9e-dc4f-4e71-ba38-9e1d048d4462"
+                    "uuid": "0c36f014-07ca-408f-a99b-3adb44f5b82d"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2431,7 +2431,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2451,7 +2451,7 @@
                         "x": 206.6614,
                         "y": 150.1057
                     },
-                    "uuid": "4b6a42f2-da57-471f-84d9-d46cda783e1d"
+                    "uuid": "56f1e1eb-f0e6-40d4-ae0b-1cea8aa78e5c"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2459,7 +2459,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2479,7 +2479,7 @@
                         "x": 206.6538,
                         "y": 150.1019
                     },
-                    "uuid": "3f6b7144-c908-45f9-846b-101eead2fadc"
+                    "uuid": "b37998bf-acad-4639-b4b7-5f06eaf57ece"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2487,7 +2487,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2507,7 +2507,7 @@
                         "x": 206.5585,
                         "y": 150.0524
                     },
-                    "uuid": "2d61f967-818c-4e33-913d-2326c868d721"
+                    "uuid": "5c15f4a3-1bb5-4039-9930-b6dfc80edf54"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2515,7 +2515,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2530,20 +2530,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.5471,
                         "y": 150.0486
                     },
-                    "uuid": "d3331537-14a4-4f57-88b5-2a4eccb41e18"
+                    "uuid": "3910be72-b80f-4d0f-8d84-46a3aec90062"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2563,7 +2563,7 @@
                         "x": 206.5699,
                         "y": 150.0562
                     },
-                    "uuid": "5f9a12fe-d8ba-48f7-9f59-32a6d3e158cc"
+                    "uuid": "4d6cf325-4e68-4b47-8569-6cfab3382be2"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2571,7 +2571,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2586,20 +2586,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.5776,
                         "y": 150.06
                     },
-                    "uuid": "d4343ef2-0853-45ca-897f-4a53418504dc"
+                    "uuid": "cece3fe9-3163-4661-8d17-048510030179"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2619,7 +2619,7 @@
                         "x": 206.589,
                         "y": 150.0638
                     },
-                    "uuid": "6db9d1b6-5d74-44fc-abfe-bb7957389953"
+                    "uuid": "533e2ddd-07b2-490d-8690-9fd3f759aad9"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2627,7 +2627,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2642,20 +2642,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.5966,
                         "y": 150.0676
                     },
-                    "uuid": "cfb6fa49-1a89-4c7f-98c5-f34b6eaaf337"
+                    "uuid": "92d81f92-936e-4952-be47-b53f68e0f512"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2675,7 +2675,7 @@
                         "x": 206.6042,
                         "y": 150.0715
                     },
-                    "uuid": "a5a2747d-ff85-4edf-a9f4-70ca7ed05675"
+                    "uuid": "7ef78067-5450-42fd-9817-c15a0d85b048"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2683,7 +2683,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2703,7 +2703,7 @@
                         "x": 206.6119,
                         "y": 150.0753
                     },
-                    "uuid": "22796fd7-f17b-47e5-ba9b-3d3342a127a5"
+                    "uuid": "5785acad-5e67-43b2-ae82-9f65b525b101"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2711,7 +2711,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2731,7 +2731,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -2739,7 +2739,7 @@
                         "x": 206.6233,
                         "y": 150.0829
                     },
-                    "uuid": "b934eccb-bf6f-4029-b6a7-71d0dee67b50"
+                    "uuid": "f3c6f83d-0ecb-4374-9bbe-f958054e9018"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2759,7 +2759,7 @@
                         "x": 206.6195,
                         "y": 150.0791
                     },
-                    "uuid": "7c13e677-8782-4a68-9617-3cf307ed5f04"
+                    "uuid": "6ac801fc-70aa-4707-9700-e3779e3d1f33"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2767,7 +2767,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2787,7 +2787,7 @@
                         "x": 206.6385,
                         "y": 150.0905
                     },
-                    "uuid": "174c22eb-5849-473a-a171-cdc06336b90f"
+                    "uuid": "0816d5b0-65bf-43ee-8099-3d5fbd07cfdd"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2795,7 +2795,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2815,7 +2815,7 @@
                         "x": 206.6309,
                         "y": 150.0867
                     },
-                    "uuid": "013d6ae8-e7ab-467e-90d0-1eadee326e92"
+                    "uuid": "32abb57a-60f0-43cf-a490-363c4caa98b0"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2823,7 +2823,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2843,7 +2843,7 @@
                         "x": 206.6423,
                         "y": 150.0943
                     },
-                    "uuid": "3f95a588-296b-4bea-bc3d-b276ab40366b"
+                    "uuid": "7cb00dd7-5b47-4d66-a7e7-1f478b81a3dd"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2851,7 +2851,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2866,20 +2866,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.65,
                         "y": 150.0981
                     },
-                    "uuid": "bea2f113-d7c4-4f06-a2e6-18dc8c5b1aa8"
+                    "uuid": "530f1124-5ee4-4b2f-b569-f20d0e66e3ee"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2894,20 +2894,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.5204,
                         "y": 150.041
                     },
-                    "uuid": "ea5c443b-ba5d-48b7-a3d7-2d077e83cce2"
+                    "uuid": "825bd5c8-0d0a-422f-a50d-733fad9f5731"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2927,7 +2927,7 @@
                         "x": 206.5357,
                         "y": 150.0448
                     },
-                    "uuid": "2cc6a80b-6043-4f95-a4af-7b2a71c81a89"
+                    "uuid": "417164b9-8bb5-4c72-8908-a750c9526d78"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2935,7 +2935,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2955,7 +2955,7 @@
                         "x": 206.4976,
                         "y": 150.0372
                     },
-                    "uuid": "7b9af97e-71fe-4d86-b367-c6c6491635ec"
+                    "uuid": "216f8ed8-81cb-4310-9914-fed5d6fd75e0"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2963,7 +2963,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -2983,7 +2983,7 @@
                         "x": 205.827,
                         "y": 149.9572
                     },
-                    "uuid": "69f2b4a6-af57-42aa-956f-168a2310a73a"
+                    "uuid": "77e1ca6e-373b-4c32-be3b-fdcfefc2fae2"
                 },
                 {
                     "description": "Reference field of C2",
@@ -2991,7 +2991,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3011,7 +3011,7 @@
                         "x": 205.8232,
                         "y": 149.9533
                     },
-                    "uuid": "1a47f177-b3bd-4010-b4f3-80fa6eaefd68"
+                    "uuid": "33c09063-a94e-4cca-ae70-6fdf2a42d22b"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3019,7 +3019,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3039,7 +3039,7 @@
                         "x": 205.8308,
                         "y": 149.9648
                     },
-                    "uuid": "509ef75f-5fc4-41f0-bfa4-9b47f1125141"
+                    "uuid": "7f0c2cbf-4740-4699-88d4-ffe965248b37"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3047,7 +3047,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3067,7 +3067,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -3075,7 +3075,7 @@
                         "x": 205.827,
                         "y": 149.961
                     },
-                    "uuid": "e6417cdc-b8eb-4717-a5ad-a826c5a218bb"
+                    "uuid": "eab54b43-94a1-4e41-8cb2-1eba497f5f4a"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3090,20 +3090,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.8384,
-                        "y": 149.9762
-                    },
-                    "uuid": "310dc70d-d417-4415-bdfa-1fdd15d8f4cd"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.8384,
+                        "y": 149.9762
+                    },
+                    "uuid": "d924aa45-ffa5-452e-bb6e-e5fc8faaabaa"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3123,7 +3123,7 @@
                         "x": 205.8422,
                         "y": 149.98
                     },
-                    "uuid": "1cfb00a3-6b41-4464-abb9-982cde04ccb4"
+                    "uuid": "6a182ce6-2475-4be9-8a8b-07916559c971"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3131,7 +3131,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3146,20 +3146,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.8384,
-                        "y": 149.9724
-                    },
-                    "uuid": "1f57642d-bc22-48f4-9f8a-5cee126abb2b"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.8384,
+                        "y": 149.9724
+                    },
+                    "uuid": "f50819c8-acc6-4822-906a-7cc37de697ee"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3174,20 +3174,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.8346,
-                        "y": 149.9686
-                    },
-                    "uuid": "7f30180e-64e1-4d4e-8b5c-9c0f17f52ecb"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.8346,
+                        "y": 149.9686
+                    },
+                    "uuid": "e4c71ba4-1eeb-4740-b56d-a968894134f1"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3202,20 +3202,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.8651,
-                        "y": 150.0105
-                    },
-                    "uuid": "80479885-6c86-4115-9f92-0d10320d77d7"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.8651,
+                        "y": 150.0105
+                    },
+                    "uuid": "dfffdb1e-6b7d-4dc9-8403-c063bc271cdf"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3235,7 +3235,7 @@
                         "x": 205.8613,
                         "y": 150.0067
                     },
-                    "uuid": "5ffd9116-14d9-4f77-ad94-dc4bd1d75c39"
+                    "uuid": "cee8a551-7647-439d-a8d5-cc95454cce62"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3243,7 +3243,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3258,20 +3258,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.8613,
                         "y": 150.0029
                     },
-                    "uuid": "de42ffe1-0c52-4090-b253-ad566147ab5b"
+                    "uuid": "9b4d037c-925a-40fc-8809-c8279ce2427e"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3291,7 +3291,7 @@
                         "x": 205.8575,
                         "y": 149.9991
                     },
-                    "uuid": "08550933-be4c-4835-bc16-b9899fcc95cf"
+                    "uuid": "afbfa2af-adb2-459e-a9bc-c0891cd1eadc"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3299,7 +3299,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3319,7 +3319,7 @@
                         "x": 205.8537,
                         "y": 149.9953
                     },
-                    "uuid": "ade84c3b-6819-43e0-964e-b3cbd6505629"
+                    "uuid": "3731db32-d22b-4ebb-a76c-cc779bb13abd"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3327,7 +3327,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3347,7 +3347,7 @@
                         "x": 205.8499,
                         "y": 149.9914
                     },
-                    "uuid": "3aaba5fc-6745-4b8a-a8e4-90a0ae6f3899"
+                    "uuid": "1119834b-0c0a-4218-bd4e-8e8e7752ed4a"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3355,7 +3355,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3375,7 +3375,7 @@
                         "x": 205.8499,
                         "y": 149.9876
                     },
-                    "uuid": "8304e0be-8cc4-41f8-8fa9-ee7ba48ef52c"
+                    "uuid": "2dcb854d-a1b3-4893-bf2c-b3101b6392c4"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3383,7 +3383,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3398,20 +3398,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.846,
                         "y": 149.9838
                     },
-                    "uuid": "e5d26c6b-417e-4596-b366-647a9ee418a5"
+                    "uuid": "0761ab75-4229-4ff4-9c01-9bb8eeafdf35"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3431,7 +3431,7 @@
                         "x": 205.8727,
                         "y": 150.0181
                     },
-                    "uuid": "2739967f-0b4a-438c-9aee-ac09d57a1fb8"
+                    "uuid": "c2038ea3-17ee-4dbd-bfab-9f1b06f7cfc9"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3439,7 +3439,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3459,7 +3459,7 @@
                         "x": 205.8689,
                         "y": 150.0143
                     },
-                    "uuid": "86509cd8-e411-4ceb-a99b-901ea0b4e3a1"
+                    "uuid": "bbe246a1-0221-4d83-a669-7f1f147353eb"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3467,7 +3467,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3487,7 +3487,7 @@
                         "x": 205.8765,
                         "y": 150.0257
                     },
-                    "uuid": "1908849c-4549-46d6-8e5c-f69fab0c11a7"
+                    "uuid": "7593f71d-c65b-4fb5-8a98-e20f6920066d"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3495,7 +3495,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3515,7 +3515,7 @@
                         "x": 205.8727,
                         "y": 150.0219
                     },
-                    "uuid": "ab67082d-c290-4aab-854b-16c30a1331ec"
+                    "uuid": "93177001-4172-4dc0-ae04-f49e18c0091f"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3523,7 +3523,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3538,20 +3538,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.8803,
                         "y": 150.0295
                     },
-                    "uuid": "e2ec005d-d2bc-4038-82b6-cf4f85607a82"
+                    "uuid": "40da3bb2-4ca0-44be-8ec8-d04891d910a1"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3571,7 +3571,7 @@
                         "x": 205.8803,
                         "y": 150.0334
                     },
-                    "uuid": "8d05b03a-5cf0-4b43-9627-89d5af5fc41a"
+                    "uuid": "3aee023a-84ad-4af3-86cc-340304ceb466"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3579,7 +3579,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3599,7 +3599,7 @@
                         "x": 206.608,
                         "y": 149.8048
                     },
-                    "uuid": "76dc655e-70ff-4e10-bc59-c58c797239b6"
+                    "uuid": "1b15b298-4d21-4041-94c1-16365c36e7a5"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3607,7 +3607,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3627,7 +3627,7 @@
                         "x": 206.608,
                         "y": 149.8086
                     },
-                    "uuid": "6e5500e3-3b37-4465-ba6d-0e96eb76c94d"
+                    "uuid": "74b14038-b44c-487b-bde7-432a72bd5675"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3635,7 +3635,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3655,7 +3655,7 @@
                         "x": 206.6119,
                         "y": 149.8124
                     },
-                    "uuid": "860fb9f1-9a96-47f7-92d5-87ca58e07c33"
+                    "uuid": "61ee2897-05bb-4fda-8d3e-9be191a9a8f4"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3663,7 +3663,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3683,7 +3683,7 @@
                         "x": 206.6195,
                         "y": 149.8314
                     },
-                    "uuid": "1df1c2b1-3b64-49cf-9294-5ced549a3a19"
+                    "uuid": "5a2fe20e-9cda-457c-b3c3-90e9524065c6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3691,7 +3691,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3706,20 +3706,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.6157,
                         "y": 149.8276
                     },
-                    "uuid": "cd3b5a44-9df2-46f6-aaa9-036e9c7b620b"
+                    "uuid": "81e405a2-6dd2-4423-95fe-38cdfc1adbf3"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3739,7 +3739,7 @@
                         "x": 206.6157,
                         "y": 149.8238
                     },
-                    "uuid": "2ae6f40c-e3eb-4a33-93f2-a1b4729b2f90"
+                    "uuid": "b2a29d56-1cea-4f7f-a946-6058314c349d"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3747,7 +3747,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3762,20 +3762,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.6157,
                         "y": 149.82
                     },
-                    "uuid": "faad5b56-ff51-49a0-9e10-3f78f6f0f2ca"
+                    "uuid": "9cb6c844-abd9-4e88-9f86-22f74f9f38c3"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3795,7 +3795,7 @@
                         "x": 206.6119,
                         "y": 149.8162
                     },
-                    "uuid": "0a5e5e09-e3f9-4503-b5a6-ddd244624888"
+                    "uuid": "a3130335-4131-45ca-bcc8-e70c987c8141"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3803,7 +3803,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3823,7 +3823,7 @@
                         "x": 206.6195,
                         "y": 149.8352
                     },
-                    "uuid": "48b40f6a-06f0-40d6-84f7-821f36a274ab"
+                    "uuid": "0a5fa1fa-e971-4096-aec3-2f6ef0a953c2"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3831,7 +3831,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3851,7 +3851,7 @@
                         "x": 206.6195,
                         "y": 149.839
                     },
-                    "uuid": "143c4a2a-01c5-4c65-a4c6-3a8e60536dcf"
+                    "uuid": "985eb21d-0773-4f92-a6fa-73575f86166f"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3859,7 +3859,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3879,7 +3879,7 @@
                         "x": 206.6233,
                         "y": 149.8429
                     },
-                    "uuid": "583799d5-1c55-4e9d-9639-b6eec6a4808d"
+                    "uuid": "549cae63-1b46-4c6c-8061-d5878092a17e"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3887,7 +3887,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3907,7 +3907,7 @@
                         "x": 206.6233,
                         "y": 149.8467
                     },
-                    "uuid": "9b8889f3-d887-4de9-a706-2ae5ac4b7e25"
+                    "uuid": "7c8e891c-2805-4004-85db-117e409b2d2e"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3915,7 +3915,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3935,7 +3935,7 @@
                         "x": 205.8079,
                         "y": 149.9305
                     },
-                    "uuid": "8a16ee6f-2d62-40c2-b86f-e987352939d0"
+                    "uuid": "290e1d27-4396-4491-bedd-5d1b17562cf6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3943,7 +3943,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3963,7 +3963,7 @@
                         "x": 205.8079,
                         "y": 149.9343
                     },
-                    "uuid": "4b208057-c89b-4d61-9555-c7cc7431dfc3"
+                    "uuid": "536183d5-0e03-4420-93f2-415ed5391c65"
                 },
                 {
                     "description": "Reference field of C2",
@@ -3971,7 +3971,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -3986,20 +3986,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.8118,
                         "y": 149.9381
                     },
-                    "uuid": "f7838f22-381a-4341-b70b-b6957916ac1a"
+                    "uuid": "2f0d5bfb-0c1d-4b26-9bb0-17dadd7308bd"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4019,7 +4019,7 @@
                         "x": 205.8156,
                         "y": 149.9419
                     },
-                    "uuid": "6a66fbf8-23f5-456b-ad31-c191196229db"
+                    "uuid": "b5876769-095a-4ddc-a117-02c853687434"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4027,7 +4027,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4042,20 +4042,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.8194,
                         "y": 149.9457
                     },
-                    "uuid": "ee58eeb7-d9a4-4fd5-987e-e6c8c071c152"
+                    "uuid": "2571aad0-b4c6-412b-9173-8a2ca2e6979a"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4075,7 +4075,7 @@
                         "x": 205.8194,
                         "y": 149.9495
                     },
-                    "uuid": "891bcfed-8a8d-4a40-b19a-d64da5388a8b"
+                    "uuid": "82d05219-6b45-496b-b6d2-d6c26969ec0a"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4083,7 +4083,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4098,20 +4098,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.8041,
                         "y": 149.9267
                     },
-                    "uuid": "d43399d7-86a4-4a33-908d-c81a38f5a9b0"
+                    "uuid": "090a20d1-53f5-4ff9-b902-ce87507ab8c4"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4126,20 +4126,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.8003,
-                        "y": 149.9229
-                    },
-                    "uuid": "3356d718-3cd6-4334-9ce4-289b74e625ad"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.8003,
+                        "y": 149.9229
+                    },
+                    "uuid": "f497d5ff-1397-4914-80fe-d2845da4ca57"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4159,7 +4159,7 @@
                         "x": 206.0327,
                         "y": 150.22
                     },
-                    "uuid": "434e1ea7-6fdb-4c0f-a53b-a8edcda4415a"
+                    "uuid": "6a2db463-3fdc-41ef-a2bc-26b620973a10"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4167,7 +4167,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4187,7 +4187,7 @@
                         "x": 206.0365,
                         "y": 150.2239
                     },
-                    "uuid": "319ff9ef-de96-4ee6-b083-473d8bb06fbf"
+                    "uuid": "9174812d-f277-40df-80c1-29c448765279"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4195,7 +4195,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4210,20 +4210,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0442,
                         "y": 150.2315
                     },
-                    "uuid": "dacd9344-4216-4f4e-84ae-b11438301eaa"
+                    "uuid": "3ad904e0-8a2b-4594-bd69-c2abfd9f9dd8"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4238,20 +4238,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0404,
                         "y": 150.2277
                     },
-                    "uuid": "c771aaaf-10d3-49bf-ab43-c2b9ecb5004a"
+                    "uuid": "75a8109c-3977-4982-a119-343835758662"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4266,20 +4266,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.2613,
-                        "y": 150.3801
-                    },
-                    "uuid": "8b85a4e2-2a6e-45b9-b2d6-6b6bc7dda0e6"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.2613,
+                        "y": 150.3801
+                    },
+                    "uuid": "e2e25dca-629a-4dbf-8e77-2d16543d2f6f"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4299,7 +4299,7 @@
                         "x": 206.288,
                         "y": 150.3686
                     },
-                    "uuid": "380c5ff3-48e6-4581-b1ac-a0225688beb6"
+                    "uuid": "ac0731bb-bb5b-44c8-97d6-d480283d6e61"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4307,7 +4307,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4327,7 +4327,7 @@
                         "x": 206.2804,
                         "y": 150.3724
                     },
-                    "uuid": "46443dcf-3b57-45f1-947b-24ef6a4ad634"
+                    "uuid": "79a5dfdb-ed1c-4db8-be67-70625a1c8038"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4335,7 +4335,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4350,20 +4350,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.2728,
                         "y": 150.3763
                     },
-                    "uuid": "fb32137a-dd9c-48ab-b611-f9e02d882e7d"
+                    "uuid": "0402fc52-dfec-4bec-8738-fedf509517ba"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4383,7 +4383,7 @@
                         "x": 206.2575,
                         "y": 150.3839
                     },
-                    "uuid": "3b7b2a54-f89a-4cfa-9b37-dbcabcd564a3"
+                    "uuid": "9530d941-87e9-4b28-8a28-07390e3ee227"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4391,7 +4391,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4406,20 +4406,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.2499,
                         "y": 150.3877
                     },
-                    "uuid": "e4a7b0d0-fce9-4f1a-80d7-5cab33b7a328"
+                    "uuid": "6fd2cea2-287a-414a-bef0-f2a54c5a9a89"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4434,20 +4434,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.2423,
-                        "y": 150.3915
-                    },
-                    "uuid": "9fd581fd-1002-46ef-861f-ea2463c4de53"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.2423,
+                        "y": 150.3915
+                    },
+                    "uuid": "e0c94607-acf7-443c-864e-7c4bbb62c6af"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4467,7 +4467,7 @@
                         "x": 206.1928,
                         "y": 150.4258
                     },
-                    "uuid": "90c1874a-01c1-4899-9427-11305323e9bb"
+                    "uuid": "7fb50a2d-d912-40a0-9e21-c32c498f2082"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4475,7 +4475,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4495,7 +4495,7 @@
                         "x": 206.1889,
                         "y": 150.4296
                     },
-                    "uuid": "4164dfeb-dbe9-4e90-9d43-72c4ab93b12b"
+                    "uuid": "620e8f77-e50b-40d5-88c8-29358a5622e0"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4503,7 +4503,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4523,7 +4523,7 @@
                         "x": 206.1851,
                         "y": 150.4334
                     },
-                    "uuid": "8f2b9747-117e-49a4-99e7-e77083acd02f"
+                    "uuid": "c01067e2-447d-4845-8eb3-f095a5da04ad"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4531,7 +4531,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4546,20 +4546,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1813,
                         "y": 150.4372
                     },
-                    "uuid": "c08654ad-dfb8-4dd1-a614-ed60b161808f"
+                    "uuid": "44391f2c-4c21-43b5-a2e1-c7c269dc60df"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4574,20 +4574,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.1661,
-                        "y": 150.4525
-                    },
-                    "uuid": "52aa7f75-0738-4897-8d22-1030fc91d0b6"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.1661,
+                        "y": 150.4525
+                    },
+                    "uuid": "e990a506-d99f-4cf1-84e4-7c41bcb216c8"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4607,7 +4607,7 @@
                         "x": 206.1699,
                         "y": 150.4486
                     },
-                    "uuid": "18a2909a-5373-439a-9715-8149b0a12a53"
+                    "uuid": "2858faf8-f5ae-43bf-9735-228512de6da5"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4615,7 +4615,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4635,7 +4635,7 @@
                         "x": 206.1737,
                         "y": 150.4448
                     },
-                    "uuid": "73091004-7f33-4b08-b2c0-d7f2dca497f8"
+                    "uuid": "0953f2cf-8204-4bf7-8459-b2ab38ab7b08"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4643,7 +4643,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4663,7 +4663,7 @@
                         "x": 206.1775,
                         "y": 150.441
                     },
-                    "uuid": "2c5a7692-e5ed-484a-ab30-7260071efce5"
+                    "uuid": "34a2738c-1dc4-4836-b0b9-0cd2e1b38d75"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4671,7 +4671,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4691,7 +4691,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -4699,7 +4699,7 @@
                         "x": 206.1547,
                         "y": 150.4639
                     },
-                    "uuid": "de35f07e-0189-4bd2-a029-79eb479452ac"
+                    "uuid": "f7dbd8da-5097-4c16-bc25-68f6311df290"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4719,7 +4719,7 @@
                         "x": 206.1508,
                         "y": 150.4677
                     },
-                    "uuid": "4142109b-f7ff-4320-a1d9-d6d08b8f9acc"
+                    "uuid": "0b78136b-eb7b-46bd-b319-3653e17c5044"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4727,7 +4727,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4747,7 +4747,7 @@
                         "x": 206.1432,
                         "y": 150.4753
                     },
-                    "uuid": "b3e604c2-07cf-4759-89d2-586cc63211ba"
+                    "uuid": "1ae3a316-8bff-452d-869c-c32f885773a5"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4755,7 +4755,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4770,20 +4770,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.147,
                         "y": 150.4715
                     },
-                    "uuid": "eacf4f0c-745c-47b0-9521-2f55fcd65098"
+                    "uuid": "525b906b-fada-4d08-84e9-322d38f44224"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4798,20 +4798,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1394,
                         "y": 150.4829
                     },
-                    "uuid": "c27c7cad-b94f-432d-af57-02fcbe6e1eed"
+                    "uuid": "b7d069eb-d47d-4fc6-a009-5e30cd368f13"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4826,20 +4826,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1432,
                         "y": 150.4791
                     },
-                    "uuid": "fc2c6ef1-ad3d-4c45-ad19-4979bcc65f0f"
+                    "uuid": "c54cb42a-6256-4543-a74e-5963a6e13da2"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4854,20 +4854,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.1585,
                         "y": 150.4601
                     },
-                    "uuid": "fe396186-b6e9-4ec2-afbc-21e9cb5cecec"
+                    "uuid": "31833b07-1e4d-4489-85fb-c2d12ea697f1"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4882,20 +4882,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.1623,
-                        "y": 150.4563
-                    },
-                    "uuid": "899a47a9-60ca-4785-8c9f-9ad555940252"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.1623,
+                        "y": 150.4563
+                    },
+                    "uuid": "e7671f85-d2fe-4b75-b1ad-dcff6d631a26"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4915,7 +4915,7 @@
                         "x": 206.2004,
                         "y": 150.422
                     },
-                    "uuid": "00eb64fc-8d02-4072-9334-544725fea5cf"
+                    "uuid": "0a469d0a-e817-49c9-aee6-988b7c74e06d"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4923,7 +4923,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4943,7 +4943,7 @@
                         "x": 206.2042,
                         "y": 150.4182
                     },
-                    "uuid": "138e72ef-61eb-4169-b274-ddb482fe2876"
+                    "uuid": "a8e84867-49f1-4e9e-9545-7e1f1b7b12d5"
                 },
                 {
                     "description": "Reference field of C2",
@@ -4951,7 +4951,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4966,20 +4966,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.208,
-                        "y": 150.4144
-                    },
-                    "uuid": "3e8d373e-6770-4ae2-9ffd-fc19daab0f68"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.208,
+                        "y": 150.4144
+                    },
+                    "uuid": "f9687714-f44d-451f-ae0b-9d5a5b46d61f"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -4994,20 +4994,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.2118,
                         "y": 150.4105
                     },
-                    "uuid": "d1875a3e-6f08-4dfc-9052-abd6e13aca88"
+                    "uuid": "4c638c71-e020-415f-b1ba-16ddc4531bd8"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5027,7 +5027,7 @@
                         "x": 206.2194,
                         "y": 150.4067
                     },
-                    "uuid": "2797db41-2ad7-415e-bb82-001e5903b782"
+                    "uuid": "183166d0-95b2-47bd-a834-be1f36cfad00"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5035,7 +5035,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5055,7 +5055,7 @@
                         "x": 206.2309,
                         "y": 150.3991
                     },
-                    "uuid": "a33e04da-2f82-4b86-bcf7-52d7f9a514f2"
+                    "uuid": "77267adb-1e64-4f65-8fb4-664e1f90323b"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5063,7 +5063,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5083,7 +5083,7 @@
                         "x": 206.2232,
                         "y": 150.4029
                     },
-                    "uuid": "07bbff34-8259-4209-9ffb-9a75a4a28058"
+                    "uuid": "636bd23d-3ea0-410c-bc2a-2533f3cffb08"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5091,7 +5091,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5106,20 +5106,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.2347,
                         "y": 150.3953
                     },
-                    "uuid": "b9c4806a-0688-49ca-ba52-c85a04d7b330"
+                    "uuid": "28e6e8a8-574c-4689-8908-e610b3b8e209"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5134,20 +5134,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.3337,
                         "y": 150.3534
                     },
-                    "uuid": "d85d9d07-e084-4891-ac92-c10b120a2fa3"
+                    "uuid": "3e1b1019-7895-49cc-8202-da5f02097f9e"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5167,7 +5167,7 @@
                         "x": 206.3223,
                         "y": 150.3572
                     },
-                    "uuid": "3e725710-9ac6-4c6a-bb5b-6ddd7b70927a"
+                    "uuid": "cc23300e-41b7-46f0-878a-f2d2c5915746"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5175,7 +5175,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5195,7 +5195,7 @@
                         "x": 206.3109,
                         "y": 150.361
                     },
-                    "uuid": "6d935c6a-1f01-43f6-ad24-d203b1f8f7e1"
+                    "uuid": "9b546279-461e-43f2-b420-ff8661820567"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5203,7 +5203,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5223,7 +5223,7 @@
                         "x": 206.2994,
                         "y": 150.3648
                     },
-                    "uuid": "9656fdc5-db9a-4ffb-94d2-929e16ded865"
+                    "uuid": "1a964f01-e714-4e0d-8298-fba6e26fb4fb"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5231,7 +5231,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5251,7 +5251,7 @@
                         "x": 206.2956,
                         "y": 150.342
                     },
-                    "uuid": "5622784e-9843-4066-be3d-ccbe14f9f674"
+                    "uuid": "35b85364-53ac-4898-9bc9-3203b864e3a8"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5259,7 +5259,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5274,20 +5274,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 206.0289,
-                        "y": 150.2162
-                    },
-                    "uuid": "98604596-c2df-4c69-a2a9-02bbdefdfbcc"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 206.0289,
+                        "y": 150.2162
+                    },
+                    "uuid": "e03b945c-72c4-4856-ba10-a5703f2ffefa"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5302,20 +5302,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0213,
                         "y": 150.2124
                     },
-                    "uuid": "e0eb0e9e-cf5f-4c3f-91c5-a7750fd36f05"
+                    "uuid": "8d5b4851-6f19-4b31-b427-b1aa8d68363e"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5335,7 +5335,7 @@
                         "x": 206.0175,
                         "y": 150.2086
                     },
-                    "uuid": "2efdc44c-b25a-4267-a5f3-f1bc98476b0c"
+                    "uuid": "7260c87e-2256-4b4f-8e35-4681aac8353a"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5343,7 +5343,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5363,7 +5363,7 @@
                         "x": 205.9756,
                         "y": 150.1591
                     },
-                    "uuid": "8a3f82e7-93f5-4749-a49d-58b595fc68ff"
+                    "uuid": "9ae8de03-2709-4159-abc7-9689b83d540a"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5371,7 +5371,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5391,7 +5391,7 @@
                         "x": 206.0099,
                         "y": 150.1972
                     },
-                    "uuid": "8c3c93e6-a505-4fa2-8248-61f185d114c8"
+                    "uuid": "0275dd03-2811-4215-9671-0aa06ef9e702"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5399,7 +5399,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5414,20 +5414,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0061,
                         "y": 150.1934
                     },
-                    "uuid": "bd2fbee2-8fdb-4adc-8d0d-9146e74e4526"
+                    "uuid": "0eefc7e2-cb43-45f9-8951-11a2e662e165"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5442,20 +5442,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 206.0023,
                         "y": 150.1896
                     },
-                    "uuid": "f1175ee1-04ed-44e8-8c91-ff67b0bfa3b1"
+                    "uuid": "4f19f85a-30d5-42aa-a70e-8d9c9fc6f2e8"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5475,7 +5475,7 @@
                         "x": 205.9946,
                         "y": 150.1819
                     },
-                    "uuid": "4d64f77e-ddd4-4c4a-b35c-074dfca46939"
+                    "uuid": "335903b3-7c4d-4f01-8119-ad9f81f6f490"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5483,7 +5483,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5498,20 +5498,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.9984,
-                        "y": 150.1858
-                    },
-                    "uuid": "90937999-de6a-4a4d-9705-cb076f7c72b5"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.9984,
+                        "y": 150.1858
+                    },
+                    "uuid": "fea242bb-bde8-455d-9d73-49c9762b12e1"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5526,20 +5526,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.987,
                         "y": 150.1743
                     },
-                    "uuid": "c6e07a7c-470d-4da4-95f3-5d8b8cdf6ef8"
+                    "uuid": "80343e78-9bac-4b55-b499-f273d1fc4bdf"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5559,7 +5559,7 @@
                         "x": 205.9908,
                         "y": 150.1781
                     },
-                    "uuid": "6378f204-a542-4d7e-aff9-42bdcd926156"
+                    "uuid": "6ee26f61-13b2-4738-8efb-51e6c82b9741"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5567,7 +5567,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5587,7 +5587,7 @@
                         "x": 205.9832,
                         "y": 150.1705
                     },
-                    "uuid": "7d5a2e76-2bf3-4623-9550-7854232395d4"
+                    "uuid": "97374c37-20bf-4ca8-84d6-865f2773875b"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5595,7 +5595,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5615,7 +5615,7 @@
                         "x": 205.9794,
                         "y": 150.1667
                     },
-                    "uuid": "4d705ec0-cf61-4d71-aeec-2c50c35fd98d"
+                    "uuid": "6bd90e56-f7e9-4e88-b277-707cda2c3300"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5623,7 +5623,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5643,7 +5643,7 @@
                         "x": 205.9794,
                         "y": 150.1629
                     },
-                    "uuid": "b1e33190-032e-4ff1-917b-1985255170b4"
+                    "uuid": "8f8bf84b-2404-4a27-971e-f33437e6d046"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5651,7 +5651,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5671,7 +5671,7 @@
                         "x": 205.9718,
                         "y": 150.1553
                     },
-                    "uuid": "8a11c24f-3e10-40e6-945f-b33136c66da1"
+                    "uuid": "ca89e20a-cd17-4369-a4c3-74cb8530b3c8"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5679,7 +5679,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5699,7 +5699,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -5707,7 +5707,7 @@
                         "x": 205.968,
                         "y": 150.1515
                     },
-                    "uuid": "d986b42f-f94b-4cec-8948-0d942fca0dd1"
+                    "uuid": "fc793bb9-74fc-4182-86c3-94c5ad9bebdb"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5727,7 +5727,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 },
                 {
                     "description": "Polygon of U$6 on F.Silkscreen",
@@ -5735,7 +5735,7 @@
                         "x": 205.9642,
                         "y": 150.1477
                     },
-                    "uuid": "ce8e1e3c-56fc-49ca-b999-78624a6d2479"
+                    "uuid": "ead9f2ef-b3be-464d-853c-602ef0af7f02"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5755,7 +5755,7 @@
                         "x": 205.9642,
                         "y": 150.1438
                     },
-                    "uuid": "59d840ee-dd37-4e2c-891f-bd33b9614787"
+                    "uuid": "965d6ce2-7f33-47f2-93ed-b403b3b1b9ce"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5763,7 +5763,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5778,20 +5778,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Polygon of U$6 on F.Silkscreen",
-                    "pos": {
-                        "x": 205.9603,
-                        "y": 150.14
-                    },
-                    "uuid": "98a782dd-fd2d-4021-b3eb-8b27a43ffa8b"
-                },
-                {
                     "description": "Reference field of C2",
                     "pos": {
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
+                },
+                {
+                    "description": "Polygon of U$6 on F.Silkscreen",
+                    "pos": {
+                        "x": 205.9603,
+                        "y": 150.14
+                    },
+                    "uuid": "e707e6be-f0a3-43cd-a1f1-4c18979d45aa"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5806,20 +5806,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.9565,
                         "y": 150.1324
                     },
-                    "uuid": "ffd9ee7f-9362-4bf6-92c4-7b024ccf8855"
+                    "uuid": "59f93815-423c-4ad9-a6ef-143348839a37"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5839,7 +5839,7 @@
                         "x": 205.9565,
                         "y": 150.1362
                     },
-                    "uuid": "68842d97-e066-468e-af98-8b9aae02adaf"
+                    "uuid": "779f0239-dabf-487e-9b41-5675c3518f98"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5847,7 +5847,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5867,7 +5867,7 @@
                         "x": 205.9451,
                         "y": 150.1172
                     },
-                    "uuid": "12c2ac29-5509-44d9-aa77-91c09e353710"
+                    "uuid": "0b4de6aa-6b46-42ed-8512-6bdea991be01"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5875,7 +5875,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5890,20 +5890,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.9337,
                         "y": 150.1019
                     },
-                    "uuid": "e1991db3-55fd-4ef6-8776-e162af431bf6"
+                    "uuid": "523096c1-24f2-45cd-bab2-bf4490f4c6a5"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5918,20 +5918,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.9337,
                         "y": 150.1057
                     },
-                    "uuid": "f66ef334-d11f-488a-a978-91e207f28006"
+                    "uuid": "590e421a-fc3f-42d1-874f-f3129127ee40"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5951,7 +5951,7 @@
                         "x": 205.9375,
                         "y": 150.1096
                     },
-                    "uuid": "58bbceb8-e0f3-4ae5-99eb-ab1a758edf3b"
+                    "uuid": "088fcce5-8e27-4a6b-9f6d-869a9a6b84ee"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5959,7 +5959,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -5979,7 +5979,7 @@
                         "x": 205.9413,
                         "y": 150.1134
                     },
-                    "uuid": "1e31bb43-265f-4720-b168-d78db7b58794"
+                    "uuid": "7c18966a-1164-483f-809f-cc4afc4e59a6"
                 },
                 {
                     "description": "Reference field of C2",
@@ -5987,7 +5987,7 @@
                         "x": 206.0575,
                         "y": 149.1361
                     },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -6002,20 +6002,20 @@
             "description": "Silkscreen clearance",
             "items": [
                 {
-                    "description": "Reference field of C2",
-                    "pos": {
-                        "x": 206.0575,
-                        "y": 149.1361
-                    },
-                    "uuid": "b8f73609-5233-46f9-bda2-4948db8036d4"
-                },
-                {
                     "description": "Polygon of U$6 on F.Silkscreen",
                     "pos": {
                         "x": 205.9451,
                         "y": 150.121
                     },
-                    "uuid": "c6b0a3aa-4b27-4ee8-be2b-7bd780df0ba7"
+                    "uuid": "0bc88faf-1ee5-4497-a22a-3917e8bb6328"
+                },
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 206.0575,
+                        "y": 149.1361
+                    },
+                    "uuid": "d8d4c0b2-af73-4d63-a3a4-760915c18579"
                 }
             ],
             "layer": "F.Silkscreen",
@@ -6035,7 +6035,7 @@
                         "x": 208.9945,
                         "y": 146.8661
                     },
-                    "uuid": "614c47b3-93e5-42f8-a757-bc655a279e4f"
+                    "uuid": "6cfc91b7-c054-41fc-8586-f3924e3fb4bb"
                 },
                 {
                     "description": "Pad 7 [INT] of IC1 on F.Cu",
@@ -6043,7 +6043,7 @@
                         "x": 209.7445,
                         "y": 147.1161
                     },
-                    "uuid": "8be96e83-086d-458c-bc00-f3c911c4035c"
+                    "uuid": "438aeb81-9b9c-454d-8383-1e9f7c76cf3d"
                 }
             ],
             "layer": "F.Mask",
@@ -6063,7 +6063,7 @@
                         "x": 208.9945,
                         "y": 146.8661
                     },
-                    "uuid": "614c47b3-93e5-42f8-a757-bc655a279e4f"
+                    "uuid": "6cfc91b7-c054-41fc-8586-f3924e3fb4bb"
                 },
                 {
                     "description": "Pad 6 [CS_3V] of IC1 on F.Cu",
@@ -6071,7 +6071,7 @@
                         "x": 210.2445,
                         "y": 147.1161
                     },
-                    "uuid": "5cba76f4-04b4-43c8-91e6-4ae1220e542c"
+                    "uuid": "0c841daf-ac0f-450c-90e6-cb8d536953cb"
                 }
             ],
             "layer": "F.Mask",
@@ -6091,7 +6091,7 @@
                         "x": 208.9945,
                         "y": 148.8661
                     },
-                    "uuid": "cf2204e5-9345-4e90-9536-dedd5bc55e8f"
+                    "uuid": "cd548cdf-4037-4884-bd1d-4e1170ac0747"
                 },
                 {
                     "description": "Pad 8 [GND] of IC1 on F.Cu",
@@ -6099,7 +6099,7 @@
                         "x": 209.232,
                         "y": 147.3661
                     },
-                    "uuid": "a0499b3b-6abf-4a8c-bd82-9711462d78e8"
+                    "uuid": "2c1e30c0-cfba-4394-9e44-bb7c25a4f247"
                 }
             ],
             "layer": "F.Mask",
@@ -6119,7 +6119,7 @@
                         "x": 208.9945,
                         "y": 148.8661
                     },
-                    "uuid": "cf2204e5-9345-4e90-9536-dedd5bc55e8f"
+                    "uuid": "cd548cdf-4037-4884-bd1d-4e1170ac0747"
                 },
                 {
                     "description": "Pad 10 [3.3V] of IC1 on F.Cu",
@@ -6127,7 +6127,7 @@
                         "x": 209.232,
                         "y": 148.3661
                     },
-                    "uuid": "62b80d85-7f52-4bbf-9c6b-17e3f78ffab5"
+                    "uuid": "980d8aeb-66b0-4afa-bc1d-36bc42e815df"
                 }
             ],
             "layer": "F.Mask",
@@ -6147,7 +6147,7 @@
                         "x": 208.9945,
                         "y": 148.8661
                     },
-                    "uuid": "cf2204e5-9345-4e90-9536-dedd5bc55e8f"
+                    "uuid": "cd548cdf-4037-4884-bd1d-4e1170ac0747"
                 },
                 {
                     "description": "Pad 9 [GND] of IC1 on F.Cu",
@@ -6155,7 +6155,7 @@
                         "x": 209.232,
                         "y": 147.8661
                     },
-                    "uuid": "936ff7f3-c70b-4576-9f47-a1ecdb9452b1"
+                    "uuid": "051dfda5-a6b6-4b5c-8b81-a056f574428b"
                 }
             ],
             "layer": "F.Mask",
@@ -6175,7 +6175,7 @@
                         "x": 205.232,
                         "y": 146.9136
                     },
-                    "uuid": "1a58e635-4ffc-4398-a38b-081f47708b68"
+                    "uuid": "ef13cfb1-7ab5-4b8a-96e5-c68173f48d95"
                 },
                 {
                     "description": "Pad 1 [3.3V] of C3 on F.Cu",
@@ -6183,7 +6183,7 @@
                         "x": 204.5335,
                         "y": 146.4081
                     },
-                    "uuid": "0f8d6376-ab93-4df9-9091-6bec946b25aa"
+                    "uuid": "218fb686-2740-4f0e-8809-68eccb8b32ce"
                 }
             ],
             "layer": "F.Mask",
@@ -6203,7 +6203,7 @@
                         "x": 205.232,
                         "y": 146.9136
                     },
-                    "uuid": "1a58e635-4ffc-4398-a38b-081f47708b68"
+                    "uuid": "ef13cfb1-7ab5-4b8a-96e5-c68173f48d95"
                 },
                 {
                     "description": "Pad 2 [GND] of C3 on F.Cu",
@@ -6211,7 +6211,7 @@
                         "x": 204.5335,
                         "y": 148.3081
                     },
-                    "uuid": "df8ba1cb-89df-412b-b957-9bc0cd6abfca"
+                    "uuid": "7a00d647-c795-4e24-9a0a-ce2786e7f1a6"
                 }
             ],
             "layer": "F.Mask",
@@ -6231,7 +6231,7 @@
                         "x": 201.295,
                         "y": 149.8346
                     },
-                    "uuid": "74d5a334-3e8e-486f-8ab3-3426f1d91700"
+                    "uuid": "c0ca24f4-f4e0-4fa7-bf39-e5e71a1b5954"
                 },
                 {
                     "description": "Pad 2 [GND] of C1 on F.Cu",
@@ -6239,7 +6239,7 @@
                         "x": 202.6895,
                         "y": 150.5331
                     },
-                    "uuid": "82eeffd9-5810-4d32-b42c-e387a550fdf3"
+                    "uuid": "70cb9b83-e72c-4b36-b06e-ab6d65a77c70"
                 }
             ],
             "layer": "F.Mask",
@@ -6259,7 +6259,7 @@
                         "x": 201.295,
                         "y": 149.8346
                     },
-                    "uuid": "74d5a334-3e8e-486f-8ab3-3426f1d91700"
+                    "uuid": "c0ca24f4-f4e0-4fa7-bf39-e5e71a1b5954"
                 },
                 {
                     "description": "Pad 1 [VIN] of C1 on F.Cu",
@@ -6267,7 +6267,7 @@
                         "x": 200.7895,
                         "y": 150.5331
                     },
-                    "uuid": "ce765160-07bb-4ab4-97e9-b6e153f765f9"
+                    "uuid": "f735ee57-1f76-40e6-ad38-683f720aed7b"
                 }
             ],
             "layer": "F.Mask",
@@ -6287,7 +6287,7 @@
                         "x": 209.804,
                         "y": 150.2156
                     },
-                    "uuid": "52fd21ab-0a27-46d7-973b-440664258666"
+                    "uuid": "105e3925-9af8-40b2-b332-c025a76c89f1"
                 },
                 {
                     "description": "Pad 1 [SDO/ADR] of R4 on F.Cu",
@@ -6295,7 +6295,7 @@
                         "x": 208.9785,
                         "y": 151.5101
                     },
-                    "uuid": "0ef4f88f-9f05-469e-b709-bd87241131b1"
+                    "uuid": "40a444fb-efef-4039-aff6-3e24db0f7342"
                 }
             ],
             "layer": "F.Mask",
@@ -6315,7 +6315,7 @@
                         "x": 209.804,
                         "y": 150.2156
                     },
-                    "uuid": "52fd21ab-0a27-46d7-973b-440664258666"
+                    "uuid": "105e3925-9af8-40b2-b332-c025a76c89f1"
                 },
                 {
                     "description": "Pad 2 [3.3V] of R4 on F.Cu",
@@ -6323,7 +6323,7 @@
                         "x": 208.9785,
                         "y": 149.8101
                     },
-                    "uuid": "0db9578d-da76-45e9-9e04-a7d0cec2c509"
+                    "uuid": "b693bf7a-7d0c-4d11-b3ec-c1ff02c91b24"
                 }
             ],
             "layer": "F.Mask",
@@ -6343,7 +6343,7 @@
                         "x": 210.9945,
                         "y": 148.8661
                     },
-                    "uuid": "abd81fb2-c8e2-40b4-83fe-8f464f2e0550"
+                    "uuid": "cb537e59-6b58-4ce4-946c-c6c5beb9240d"
                 },
                 {
                     "description": "Pad 1 [3.3V] of IC1 on F.Cu",
@@ -6351,7 +6351,7 @@
                         "x": 209.7445,
                         "y": 148.6161
                     },
-                    "uuid": "bc1d70e0-0614-49dc-8aff-fdf233cae290"
+                    "uuid": "5a3013f2-3a76-40ab-ba31-eb9f19e0c542"
                 }
             ],
             "layer": "F.Mask",
@@ -6371,7 +6371,7 @@
                         "x": 210.9945,
                         "y": 148.8661
                     },
-                    "uuid": "abd81fb2-c8e2-40b4-83fe-8f464f2e0550"
+                    "uuid": "cb537e59-6b58-4ce4-946c-c6c5beb9240d"
                 },
                 {
                     "description": "Pad 2 [SCK_3V] of IC1 on F.Cu",
@@ -6379,7 +6379,7 @@
                         "x": 210.2445,
                         "y": 148.6161
                     },
-                    "uuid": "aae9c55b-8e1d-4ec4-819c-1126d0b532d0"
+                    "uuid": "de43ca81-3274-4182-ad2d-54e5a52f230f"
                 }
             ],
             "layer": "F.Mask",
@@ -6399,7 +6399,7 @@
                         "x": 216.5225,
                         "y": 149.9741
                     },
-                    "uuid": "77eb10af-4e24-46e7-89c3-542e88dab77b"
+                    "uuid": "1cf358da-c9b4-4e1d-824a-675b5a44409d"
                 },
                 {
                     "description": "Pad 2 [3.3V] of Q1 on F.Cu",
@@ -6407,7 +6407,7 @@
                         "x": 215.4665,
                         "y": 149.7711
                     },
-                    "uuid": "1d13e076-bf5b-4031-b5e1-aa842583269e"
+                    "uuid": "7be3797f-09a3-4c05-b653-f2399118b6b8"
                 }
             ],
             "layer": "F.Mask",
@@ -6427,7 +6427,7 @@
                         "x": 216.5225,
                         "y": 149.9741
                     },
-                    "uuid": "77eb10af-4e24-46e7-89c3-542e88dab77b"
+                    "uuid": "1cf358da-c9b4-4e1d-824a-675b5a44409d"
                 },
                 {
                     "description": "Pad 3 [SDI/SDA] of Q1 on F.Cu",
@@ -6435,7 +6435,7 @@
                         "x": 215.4665,
                         "y": 149.0211
                     },
-                    "uuid": "1cd6b861-f4d2-4d0a-b6c3-26e5356110d5"
+                    "uuid": "98cb297d-5668-4543-a5b0-54faf11e8593"
                 }
             ],
             "layer": "F.Mask",
@@ -6455,7 +6455,7 @@
                         "x": 210.9945,
                         "y": 146.8661
                     },
-                    "uuid": "241a2471-b7c6-40e8-9b83-b60e53414e73"
+                    "uuid": "466e6819-cf14-468e-bbeb-481dd647eda7"
                 },
                 {
                     "description": "Pad 3 [GND] of IC1 on F.Cu",
@@ -6463,7 +6463,7 @@
                         "x": 210.757,
                         "y": 148.3661
                     },
-                    "uuid": "f48e26b5-8993-4eca-923d-6939b1c4d66a"
+                    "uuid": "823002d5-3f61-49f4-bdc8-988cbf0492ad"
                 }
             ],
             "layer": "F.Mask",
@@ -6483,7 +6483,7 @@
                         "x": 210.9945,
                         "y": 146.8661
                     },
-                    "uuid": "241a2471-b7c6-40e8-9b83-b60e53414e73"
+                    "uuid": "466e6819-cf14-468e-bbeb-481dd647eda7"
                 },
                 {
                     "description": "Pad 4 [SDI_3V] of IC1 on F.Cu",
@@ -6491,7 +6491,7 @@
                         "x": 210.757,
                         "y": 147.8661
                     },
-                    "uuid": "b8582764-1aa4-4a9c-966f-96307abf1e1a"
+                    "uuid": "964ec9d3-e00b-4744-9ec1-cfd118d2ff5b"
                 }
             ],
             "layer": "F.Mask",
@@ -6511,7 +6511,7 @@
                         "x": 210.9945,
                         "y": 146.8661
                     },
-                    "uuid": "241a2471-b7c6-40e8-9b83-b60e53414e73"
+                    "uuid": "466e6819-cf14-468e-bbeb-481dd647eda7"
                 },
                 {
                     "description": "Pad 5 [SDO/ADR] of IC1 on F.Cu",
@@ -6519,7 +6519,7 @@
                         "x": 210.757,
                         "y": 147.3661
                     },
-                    "uuid": "10de44b7-0c16-4a66-abc7-d8040e060fb8"
+                    "uuid": "aba6385c-b96c-4e6e-9d2f-a1375dffa317"
                 }
             ],
             "layer": "F.Mask",

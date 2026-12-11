@@ -46,7 +46,7 @@ OOMP matched **14 of 28 eligible references (50.0%)**. Those matches cover 10 di
 
 Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
 
-The last fabrication report lists **300 DRC violations** (8 errors and 292 warnings) and **43 unconnected items**. 16 components lack a verified LCSC order code.
+The last fabrication report lists **299 DRC violations** (7 errors and 292 warnings) and **43 unconnected items**. 16 components lack a verified LCSC order code.
 
 [DRC report](oomp_normalized/oomp/production/data/drc.json) · [Missing order codes](oomp_normalized/oomp/production/bom_missing_lcsc.csv) · [Fabrication outputs](oomp_normalized/oomp/production/)
 

@@ -3,249 +3,304 @@
 <style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
 <rect class="sch-page" x="13.7198" y="14.0500" width="267.9502" height="185.8955" />
 <g class="sch-page" data-page="kicad_file.kicad_sch" transform="translate(0.0000 0.0000)">
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 58.4200 L213.3600 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 58.4200 L213.3600 58.4200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 83.8200 L111.7600 93.9800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 83.8200 L111.7600 93.9800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" stroke-width="0.3000" d="M116.8400 63.5000 L116.8400 71.1200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" d="M116.8400 63.5000 L116.8400 71.1200" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M203.2000 53.3400 L198.1200 53.3400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M203.2000 53.3400 L198.1200 53.3400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M152.4000 152.4000 L152.4000 154.9400" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M152.4000 152.4000 L152.4000 154.9400" />
-<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M99.0600 81.2800 L101.6000 81.2800" />
-<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M99.0600 81.2800 L101.6000 81.2800" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:99.0600,96.5200" stroke-width="0.3000" d="M99.0600 96.5200 L109.2200 96.5200" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:99.0600,96.5200" d="M99.0600 96.5200 L109.2200 96.5200" />
-<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 93.9800 L223.5200 93.9800" />
-<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 93.9800 L223.5200 93.9800" />
-<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800" stroke-width="0.3000" d="M60.9600 81.2800 L45.7200 81.2800" />
-<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800" d="M60.9600 81.2800 L45.7200 81.2800" />
-<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M101.6000 81.2800 L101.6000 78.7400" />
-<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M101.6000 81.2800 L101.6000 78.7400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 93.9800 L111.7600 101.6000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 93.9800 L111.7600 101.6000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 88.9000 L40.6400 88.9000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 88.9000 L40.6400 88.9000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 66.0400 L193.0400 68.5800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 66.0400 L193.0400 68.5800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 81.2800 L193.0400 81.2800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 81.2800 L193.0400 81.2800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 88.9000 L40.6400 109.2200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 88.9000 L40.6400 109.2200" />
-<path class="sch-wire" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" stroke-width="0.3000" d="M137.1600 170.1800 L137.1600 172.7200" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" d="M137.1600 170.1800 L137.1600 172.7200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 58.4200 L213.3600 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 58.4200 L213.3600 66.0400" />
-<path class="sch-wire" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" stroke-width="0.3000" d="M137.1600 60.9600 L139.7000 60.9600" />
-<path class="sch-wire sch-wire-hit" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" d="M137.1600 60.9600 L139.7000 60.9600" />
-<path class="sch-wire" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" stroke-width="0.3000" d="M137.1600 152.4000 L127.0000 152.4000" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" d="M137.1600 152.4000 L127.0000 152.4000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 127.0000 L40.6400 127.0000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 127.0000 L40.6400 127.0000" />
-<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 93.9800 L220.9800 91.4400" />
-<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 93.9800 L220.9800 91.4400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M147.3200 172.7200 L152.4000 172.7200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M147.3200 172.7200 L152.4000 172.7200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 76.2000 L213.3600 76.2000" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 76.2000 L213.3600 76.2000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M203.2000 66.0400 L193.0400 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M203.2000 66.0400 L193.0400 66.0400" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M198.1200 48.2600 L198.1200 50.8000" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M198.1200 48.2600 L198.1200 50.8000" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:213.3600,111.7600" stroke-width="0.3000" d="M223.5200 111.7600 L213.3600 111.7600" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:213.3600,111.7600" d="M223.5200 111.7600 L213.3600 111.7600" />
 <path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" stroke-width="0.3000" d="M139.7000 48.2600 L139.7000 45.7200" />
 <path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" d="M139.7000 48.2600 L139.7000 45.7200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 58.4200 L210.8200 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 58.4200 L210.8200 58.4200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 68.5800 L193.0400 73.6600" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 68.5800 L193.0400 73.6600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 111.7600 L193.0400 109.2200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 111.7600 L193.0400 109.2200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M147.3200 170.1800 L147.3200 172.7200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M147.3200 170.1800 L147.3200 172.7200" />
 <path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 114.3000 L111.7600 119.3800" />
 <path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 114.3000 L111.7600 119.3800" />
-<path class="sch-wire" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" stroke-width="0.3000" d="M139.7000 60.9600 L139.7000 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" d="M139.7000 60.9600 L139.7000 58.4200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 109.2200 L40.6400 127.0000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 109.2200 L40.6400 127.0000" />
 <path class="sch-wire" data-run="kicad_file.kicad_sch:45.7200,114.3000" stroke-width="0.3000" d="M60.9600 114.3000 L45.7200 114.3000" />
 <path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:45.7200,114.3000" d="M60.9600 114.3000 L45.7200 114.3000" />
 <path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 93.9800 L111.7600 93.9800" />
 <path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 93.9800 L111.7600 93.9800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M147.3200 152.4000 L152.4000 152.4000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M147.3200 152.4000 L152.4000 152.4000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 116.8400 L193.0400 121.9200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 116.8400 L193.0400 121.9200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 71.1200 L213.3600 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 71.1200 L213.3600 66.0400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M205.7400 111.7600 L193.0400 111.7600" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M205.7400 111.7600 L193.0400 111.7600" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" stroke-width="0.3000" d="M223.5200 119.3800 L220.9800 119.3800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" d="M223.5200 119.3800 L220.9800 119.3800" />
-<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M101.6000 78.7400 L101.6000 76.2000" />
-<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M101.6000 78.7400 L101.6000 76.2000" />
-<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M223.5200 91.4400 L220.9800 91.4400" />
-<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M223.5200 91.4400 L220.9800 91.4400" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:210.8200,53.3400" stroke-width="0.3000" d="M223.5200 53.3400 L210.8200 53.3400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:210.8200,53.3400" d="M223.5200 53.3400 L210.8200 53.3400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 58.4200 L193.0400 45.7200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 58.4200 L193.0400 45.7200" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:73.6600,139.7000" stroke-width="0.3000" d="M73.6600 139.7000 L73.6600 154.9400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:73.6600,139.7000" d="M73.6600 139.7000 L73.6600 154.9400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 63.5000 L193.0400 63.5000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 63.5000 L193.0400 63.5000" />
-<path class="sch-wire" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200" stroke-width="0.3000" d="M60.9600 96.5200 L48.2600 96.5200" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200" d="M60.9600 96.5200 L48.2600 96.5200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 73.6600 L193.0400 81.2800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 73.6600 L193.0400 81.2800" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 76.2000 L213.3600 71.1200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 76.2000 L213.3600 71.1200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" stroke-width="0.3000" d="M220.9800 119.3800 L220.9800 121.9200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" d="M220.9800 119.3800 L220.9800 121.9200" />
-<path class="sch-wire" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600" stroke-width="0.3000" d="M48.2600 86.3600 L60.9600 86.3600" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600" d="M48.2600 86.3600 L60.9600 86.3600" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" stroke-width="0.3000" d="M129.5400 91.4400 L129.5400 93.9800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" d="M129.5400 91.4400 L129.5400 93.9800" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" stroke-width="0.3000" d="M129.5400 81.2800 L129.5400 83.8200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" d="M129.5400 81.2800 L129.5400 83.8200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 116.8400 L193.0400 114.3000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 116.8400 L193.0400 114.3000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M152.4000 154.9400 L152.4000 157.4800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M152.4000 154.9400 L152.4000 157.4800" />
-<path class="sch-wire" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" stroke-width="0.3000" d="M73.6600 180.3400 L73.6600 187.9600" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" d="M73.6600 180.3400 L73.6600 187.9600" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" stroke-width="0.3000" d="M60.9600 99.0600 L43.1800 99.0600" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" d="M60.9600 99.0600 L43.1800 99.0600" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:83.8200,162.5600" stroke-width="0.3000" d="M83.8200 162.5600 L99.0600 162.5600" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:83.8200,162.5600" d="M83.8200 162.5600 L99.0600 162.5600" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M203.2000 48.2600 L198.1200 48.2600" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M203.2000 48.2600 L198.1200 48.2600" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 114.3000 L193.0400 111.7600" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 114.3000 L193.0400 111.7600" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:210.8200,48.2600" stroke-width="0.3000" d="M223.5200 48.2600 L210.8200 48.2600" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:210.8200,48.2600" d="M223.5200 48.2600 L210.8200 48.2600" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M198.1200 50.8000 L223.5200 50.8000" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M198.1200 50.8000 L223.5200 50.8000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 127.0000 L40.6400 132.0800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 127.0000 L40.6400 132.0800" />
-<path class="sch-wire" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" stroke-width="0.3000" d="M127.0000 170.1800 L137.1600 170.1800" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" d="M127.0000 170.1800 L137.1600 170.1800" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:45.7200,116.8400" stroke-width="0.3000" d="M45.7200 116.8400 L60.9600 116.8400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:45.7200,116.8400" d="M45.7200 116.8400 L60.9600 116.8400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 109.2200 L213.3600 109.2200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 109.2200 L213.3600 109.2200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 68.5800 L193.0400 68.5800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 68.5800 L193.0400 68.5800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 101.6000 L111.7600 101.6000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 101.6000 L111.7600 101.6000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 101.6000 L111.7600 114.3000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 101.6000 L111.7600 114.3000" />
-<path class="sch-wire" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" stroke-width="0.3000" d="M137.1600 152.4000 L137.1600 154.9400" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" d="M137.1600 152.4000 L137.1600 154.9400" />
-<path class="sch-wire" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000" stroke-width="0.3000" d="M223.5200 88.9000 L198.1200 88.9000" />
-<path class="sch-wire sch-wire-hit" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000" d="M223.5200 88.9000 L198.1200 88.9000" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 71.1200 L223.5200 71.1200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 71.1200 L223.5200 71.1200" />
-<path class="sch-wire" data-net="GPIO27" data-run="kicad_file.kicad_sch:48.2600,93.9800" stroke-width="0.3000" d="M48.2600 93.9800 L60.9600 93.9800" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO27" data-run="kicad_file.kicad_sch:48.2600,93.9800" d="M48.2600 93.9800 L60.9600 93.9800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 116.8400 L193.0400 116.8400" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 116.8400 L193.0400 116.8400" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:86.3600,167.6400" stroke-width="0.3000" d="M86.3600 167.6400 L99.0600 167.6400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:86.3600,167.6400" d="M86.3600 167.6400 L99.0600 167.6400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M198.1200 114.3000 L193.0400 114.3000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M198.1200 114.3000 L193.0400 114.3000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M147.3200 170.1800 L147.3200 172.7200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M147.3200 170.1800 L147.3200 172.7200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 66.0400 L210.8200 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 66.0400 L210.8200 66.0400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 114.3000 L111.7600 114.3000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 114.3000 L111.7600 114.3000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 83.8200 L111.7600 83.8200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 83.8200 L111.7600 83.8200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 66.0400 L213.3600 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 66.0400 L213.3600 66.0400" />
 <path class="sch-wire" data-run="kicad_file.kicad_sch:205.7400,114.3000" stroke-width="0.3000" d="M223.5200 114.3000 L205.7400 114.3000" />
 <path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:205.7400,114.3000" d="M223.5200 114.3000 L205.7400 114.3000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M147.3200 152.4000 L152.4000 152.4000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M147.3200 152.4000 L152.4000 152.4000" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 76.2000 L213.3600 76.2000" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 76.2000 L213.3600 76.2000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M203.2000 58.4200 L193.0400 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M203.2000 58.4200 L193.0400 58.4200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 101.6000 L111.7600 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 101.6000 L111.7600 101.6000" />
+<path class="sch-wire" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000" stroke-width="0.3000" d="M223.5200 88.9000 L198.1200 88.9000" />
+<path class="sch-wire sch-wire-hit" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000" d="M223.5200 88.9000 L198.1200 88.9000" />
+<path class="sch-wire" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" stroke-width="0.3000" d="M137.1600 170.1800 L137.1600 172.7200" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" d="M137.1600 170.1800 L137.1600 172.7200" />
+<path class="sch-wire" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" stroke-width="0.3000" d="M137.1600 152.4000 L137.1600 154.9400" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" d="M137.1600 152.4000 L137.1600 154.9400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" stroke-width="0.3000" d="M223.5200 119.3800 L220.9800 119.3800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" d="M223.5200 119.3800 L220.9800 119.3800" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" stroke-width="0.3000" d="M129.5400 81.2800 L129.5400 83.8200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" d="M129.5400 81.2800 L129.5400 83.8200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 81.2800 L193.0400 81.2800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 81.2800 L193.0400 81.2800" />
+<path class="sch-wire" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" stroke-width="0.3000" d="M139.7000 60.9600 L139.7000 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" d="M139.7000 60.9600 L139.7000 58.4200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 109.2200 L213.3600 109.2200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 109.2200 L213.3600 109.2200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M147.3200 154.9400 L152.4000 154.9400" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M147.3200 154.9400 L152.4000 154.9400" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:210.8200,48.2600" stroke-width="0.3000" d="M223.5200 48.2600 L210.8200 48.2600" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:210.8200,48.2600" d="M223.5200 48.2600 L210.8200 48.2600" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:99.0600,96.5200" stroke-width="0.3000" d="M99.0600 96.5200 L109.2200 96.5200" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:99.0600,96.5200" d="M99.0600 96.5200 L109.2200 96.5200" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" stroke-width="0.3000" d="M60.9600 78.7400 L55.8800 78.7400" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" d="M60.9600 78.7400 L55.8800 78.7400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 114.3000 L111.7600 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 114.3000 L111.7600 114.3000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 116.8400 L193.0400 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 116.8400 L193.0400 114.3000" />
+<path class="sch-wire" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200" stroke-width="0.3000" d="M60.9600 96.5200 L48.2600 96.5200" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200" d="M60.9600 96.5200 L48.2600 96.5200" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 93.9800 L223.5200 93.9800" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 93.9800 L223.5200 93.9800" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M198.1200 114.3000 L193.0400 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M198.1200 114.3000 L193.0400 114.3000" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 71.1200 L213.3600 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 71.1200 L213.3600 66.0400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M152.4000 152.4000 L152.4000 154.9400" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M152.4000 152.4000 L152.4000 154.9400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M203.2000 66.0400 L193.0400 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M203.2000 66.0400 L193.0400 66.0400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 116.8400 L193.0400 116.8400" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 116.8400 L193.0400 116.8400" />
+<path class="sch-wire" data-net="GPIO27" data-run="kicad_file.kicad_sch:48.2600,93.9800" stroke-width="0.3000" d="M48.2600 93.9800 L60.9600 93.9800" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO27" data-run="kicad_file.kicad_sch:48.2600,93.9800" d="M48.2600 93.9800 L60.9600 93.9800" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 63.5000 L193.0400 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 63.5000 L193.0400 58.4200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 88.9000 L40.6400 109.2200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 88.9000 L40.6400 109.2200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 88.9000 L40.6400 88.9000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 88.9000 L40.6400 88.9000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 73.6600 L193.0400 81.2800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 73.6600 L193.0400 81.2800" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 93.9800 L111.7600 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 93.9800 L111.7600 101.6000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 58.4200 L193.0400 45.7200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 58.4200 L193.0400 45.7200" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M223.5200 91.4400 L220.9800 91.4400" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M223.5200 91.4400 L220.9800 91.4400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" stroke-width="0.3000" d="M78.7400 177.8000 L76.2000 177.8000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" d="M78.7400 177.8000 L76.2000 177.8000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 83.8200 L111.7600 93.9800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 83.8200 L111.7600 93.9800" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M198.1200 50.8000 L223.5200 50.8000" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M198.1200 50.8000 L223.5200 50.8000" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800" stroke-width="0.3000" d="M60.9600 81.2800 L45.7200 81.2800" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800" d="M60.9600 81.2800 L45.7200 81.2800" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 114.3000 L193.0400 111.7600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 114.3000 L193.0400 111.7600" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 91.4400 L198.1200 91.4400" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 91.4400 L198.1200 91.4400" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M198.1200 55.8800 L223.5200 55.8800" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M198.1200 55.8800 L223.5200 55.8800" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 66.0400 L213.3600 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 66.0400 L213.3600 66.0400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 127.0000 L40.6400 127.0000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 127.0000 L40.6400 127.0000" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 76.2000 L213.3600 71.1200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 76.2000 L213.3600 71.1200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 68.5800 L193.0400 68.5800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 68.5800 L193.0400 68.5800" />
 <path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 81.2800 L193.0400 109.2200" />
 <path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 81.2800 L193.0400 109.2200" />
 <path class="sch-wire" data-net="RST" data-run="kicad_file.kicad_sch:198.1200,78.7400" stroke-width="0.3000" d="M223.5200 78.7400 L198.1200 78.7400" />
 <path class="sch-wire sch-wire-hit" data-net="RST" data-run="kicad_file.kicad_sch:198.1200,78.7400" d="M223.5200 78.7400 L198.1200 78.7400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M152.4000 172.7200 L152.4000 175.2600" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M152.4000 172.7200 L152.4000 175.2600" />
-<path class="sch-wire" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200" stroke-width="0.3000" d="M60.9600 83.8200 L45.7200 83.8200" />
-<path class="sch-wire sch-wire-hit" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200" d="M60.9600 83.8200 L45.7200 83.8200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 119.3800 L111.7600 132.0800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 119.3800 L111.7600 132.0800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 45.7200 L193.0400 45.7200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 45.7200 L193.0400 45.7200" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" stroke-width="0.3000" d="M60.9600 78.7400 L55.8800 78.7400" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" d="M60.9600 78.7400 L55.8800 78.7400" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:48.2600,167.6400" stroke-width="0.3000" d="M60.9600 167.6400 L48.2600 167.6400" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:48.2600,167.6400" d="M60.9600 167.6400 L48.2600 167.6400" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M198.1200 55.8800 L223.5200 55.8800" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M198.1200 55.8800 L223.5200 55.8800" />
-<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 91.4400 L198.1200 91.4400" />
-<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 91.4400 L198.1200 91.4400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" stroke-width="0.3000" d="M78.7400 177.8000 L76.2000 177.8000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" d="M78.7400 177.8000 L76.2000 177.8000" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 63.5000 L193.0400 66.0400" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 63.5000 L193.0400 66.0400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M203.2000 58.4200 L193.0400 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M203.2000 58.4200 L193.0400 58.4200" />
-<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M198.1200 53.3400 L198.1200 55.8800" />
-<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M198.1200 53.3400 L198.1200 55.8800" />
-<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 38.1000 L213.3600 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 38.1000 L213.3600 58.4200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 119.3800 L111.7600 119.3800" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 119.3800 L111.7600 119.3800" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M147.3200 154.9400 L152.4000 154.9400" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M147.3200 154.9400 L152.4000 154.9400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 73.6600 L193.0400 73.6600" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 73.6600 L193.0400 73.6600" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 63.5000 L193.0400 58.4200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 63.5000 L193.0400 58.4200" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 111.7600 L193.0400 109.2200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 111.7600 L193.0400 109.2200" />
-<path class="sch-wire" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400" stroke-width="0.3000" d="M60.9600 91.4400 L48.2600 91.4400" />
-<path class="sch-wire sch-wire-hit" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400" d="M60.9600 91.4400 L48.2600 91.4400" />
-<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M99.0600 78.7400 L101.6000 78.7400" />
-<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M99.0600 78.7400 L101.6000 78.7400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 109.2200 L40.6400 109.2200" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 109.2200 L40.6400 109.2200" />
 <path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" stroke-width="0.3000" d="M116.8400 58.4200 L116.8400 53.3400" />
 <path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" d="M116.8400 58.4200 L116.8400 53.3400" />
-<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 109.2200 L40.6400 127.0000" />
-<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 109.2200 L40.6400 127.0000" />
-<text class="sch-note-text" x="40.6400" y="63.5000" font-size="1.7780" text-anchor="start" dominant-baseline="auto">= 011110+SA0+RW</text>
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 45.7200 L193.0400 45.7200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 45.7200 L193.0400 45.7200" />
+<path class="sch-wire" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" stroke-width="0.3000" d="M73.6600 180.3400 L73.6600 187.9600" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" d="M73.6600 180.3400 L73.6600 187.9600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" stroke-width="0.3000" d="M129.5400 91.4400 L129.5400 93.9800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" d="M129.5400 91.4400 L129.5400 93.9800" />
+<path class="sch-wire" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400" stroke-width="0.3000" d="M60.9600 91.4400 L48.2600 91.4400" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400" d="M60.9600 91.4400 L48.2600 91.4400" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:45.7200,116.8400" stroke-width="0.3000" d="M45.7200 116.8400 L60.9600 116.8400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:45.7200,116.8400" d="M45.7200 116.8400 L60.9600 116.8400" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 38.1000 L213.3600 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 38.1000 L213.3600 58.4200" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:210.8200,53.3400" stroke-width="0.3000" d="M223.5200 53.3400 L210.8200 53.3400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:210.8200,53.3400" d="M223.5200 53.3400 L210.8200 53.3400" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" stroke-width="0.3000" d="M60.9600 99.0600 L43.1800 99.0600" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" d="M60.9600 99.0600 L43.1800 99.0600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 73.6600 L193.0400 73.6600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 73.6600 L193.0400 73.6600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M223.5200 63.5000 L193.0400 63.5000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M223.5200 63.5000 L193.0400 63.5000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 83.8200 L111.7600 83.8200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 83.8200 L111.7600 83.8200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M99.0600 119.3800 L111.7600 119.3800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M99.0600 119.3800 L111.7600 119.3800" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M198.1200 53.3400 L198.1200 55.8800" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M198.1200 53.3400 L198.1200 55.8800" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:213.3600,111.7600" stroke-width="0.3000" d="M223.5200 111.7600 L213.3600 111.7600" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:213.3600,111.7600" d="M223.5200 111.7600 L213.3600 111.7600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" stroke-width="0.3000" d="M116.8400 63.5000 L116.8400 71.1200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" d="M116.8400 63.5000 L116.8400 71.1200" />
+<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M101.6000 78.7400 L101.6000 76.2000" />
+<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M101.6000 78.7400 L101.6000 76.2000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M40.6400 127.0000 L40.6400 132.0800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M40.6400 127.0000 L40.6400 132.0800" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,53.3400" stroke-width="0.3000" d="M203.2000 53.3400 L198.1200 53.3400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,53.3400" d="M203.2000 53.3400 L198.1200 53.3400" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:86.3600,167.6400" stroke-width="0.3000" d="M86.3600 167.6400 L99.0600 167.6400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:86.3600,167.6400" d="M86.3600 167.6400 L99.0600 167.6400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" stroke-width="0.3000" d="M220.9800 119.3800 L220.9800 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:220.9800,119.3800" d="M220.9800 119.3800 L220.9800 121.9200" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 66.0400 L210.8200 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 66.0400 L210.8200 66.0400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" stroke-width="0.3000" d="M60.9600 109.2200 L40.6400 109.2200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" d="M60.9600 109.2200 L40.6400 109.2200" />
+<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M99.0600 78.7400 L101.6000 78.7400" />
+<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M99.0600 78.7400 L101.6000 78.7400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 101.6000 L111.7600 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 101.6000 L111.7600 114.3000" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" stroke-width="0.3000" d="M111.7600 119.3800 L111.7600 132.0800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" d="M111.7600 119.3800 L111.7600 132.0800" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 58.4200 L213.3600 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 58.4200 L213.3600 66.0400" />
+<path class="sch-wire" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600" stroke-width="0.3000" d="M48.2600 86.3600 L60.9600 86.3600" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600" d="M48.2600 86.3600 L60.9600 86.3600" />
+<path class="sch-wire" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" stroke-width="0.3000" d="M137.1600 152.4000 L127.0000 152.4000" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" d="M137.1600 152.4000 L127.0000 152.4000" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:83.8200,162.5600" stroke-width="0.3000" d="M83.8200 162.5600 L99.0600 162.5600" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:83.8200,162.5600" d="M83.8200 162.5600 L99.0600 162.5600" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 71.1200 L223.5200 71.1200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 71.1200 L223.5200 71.1200" />
+<path class="sch-wire" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" stroke-width="0.3000" d="M127.0000 170.1800 L137.1600 170.1800" />
+<path class="sch-wire sch-wire-hit" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800" d="M127.0000 170.1800 L137.1600 170.1800" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 63.5000 L193.0400 66.0400" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 63.5000 L193.0400 66.0400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 116.8400 L193.0400 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 116.8400 L193.0400 121.9200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 68.5800 L193.0400 73.6600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 68.5800 L193.0400 73.6600" />
+<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M99.0600 81.2800 L101.6000 81.2800" />
+<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M99.0600 81.2800 L101.6000 81.2800" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M213.3600 58.4200 L210.8200 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M213.3600 58.4200 L210.8200 58.4200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M205.7400 111.7600 L193.0400 111.7600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M205.7400 111.7600 L193.0400 111.7600" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M147.3200 172.7200 L152.4000 172.7200" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M147.3200 172.7200 L152.4000 172.7200" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:48.2600,167.6400" stroke-width="0.3000" d="M60.9600 167.6400 L48.2600 167.6400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:48.2600,167.6400" d="M60.9600 167.6400 L48.2600 167.6400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" stroke-width="0.3000" d="M152.4000 172.7200 L152.4000 175.2600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" d="M152.4000 172.7200 L152.4000 175.2600" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:73.6600,139.7000" stroke-width="0.3000" d="M73.6600 139.7000 L73.6600 154.9400" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:73.6600,139.7000" d="M73.6600 139.7000 L73.6600 154.9400" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M203.2000 48.2600 L198.1200 48.2600" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M203.2000 48.2600 L198.1200 48.2600" />
+<path class="sch-wire" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" stroke-width="0.3000" d="M101.6000 81.2800 L101.6000 78.7400" />
+<path class="sch-wire sch-wire-hit" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" d="M101.6000 81.2800 L101.6000 78.7400" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" stroke-width="0.3000" d="M152.4000 154.9400 L152.4000 157.4800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" d="M152.4000 154.9400 L152.4000 157.4800" />
+<path class="sch-wire" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" stroke-width="0.3000" d="M223.5200 58.4200 L213.3600 58.4200" />
+<path class="sch-wire sch-wire-hit" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" d="M223.5200 58.4200 L213.3600 58.4200" />
+<path class="sch-wire" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200" stroke-width="0.3000" d="M60.9600 83.8200 L45.7200 83.8200" />
+<path class="sch-wire sch-wire-hit" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200" d="M60.9600 83.8200 L45.7200 83.8200" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" stroke-width="0.3000" d="M193.0400 66.0400 L193.0400 68.5800" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" d="M193.0400 66.0400 L193.0400 68.5800" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:198.1200,48.2600" stroke-width="0.3000" d="M198.1200 48.2600 L198.1200 50.8000" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:198.1200,48.2600" d="M198.1200 48.2600 L198.1200 50.8000" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" stroke-width="0.3000" d="M220.9800 93.9800 L220.9800 91.4400" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400" d="M220.9800 93.9800 L220.9800 91.4400" />
+<path class="sch-wire" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" stroke-width="0.3000" d="M137.1600 60.9600 L139.7000 60.9600" />
+<path class="sch-wire sch-wire-hit" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" d="M137.1600 60.9600 L139.7000 60.9600" />
 <text class="sch-note-text" x="40.6400" y="66.0400" font-size="1.7780" text-anchor="start" dominant-baseline="auto">= 0x7A with DC/SA0_5.0V floating/high</text>
-<text class="sch-note-text" x="40.6400" y="58.4200" font-size="1.7780" text-anchor="start" dominant-baseline="auto">I2C Address</text>
 <text class="sch-note-text" x="40.6400" y="68.5800" font-size="1.7780" text-anchor="start" dominant-baseline="auto">= 0x78 with DC/SA0_5.0V at GND</text>
-<circle class="sch-junction" cx="111.7600" cy="114.3000" r="0.4500" />
-<circle class="sch-junction" cx="40.6400" cy="109.2200" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="111.7600" r="0.4500" />
-<circle class="sch-junction" cx="111.7600" cy="101.6000" r="0.4500" />
-<circle class="sch-junction" cx="220.9800" cy="91.4400" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="66.0400" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="116.8400" r="0.4500" />
-<circle class="sch-junction" cx="40.6400" cy="127.0000" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="81.2800" r="0.4500" />
-<circle class="sch-junction" cx="137.1600" cy="170.1800" r="0.4500" />
+<text class="sch-note-text" x="40.6400" y="58.4200" font-size="1.7780" text-anchor="start" dominant-baseline="auto">I2C Address</text>
+<text class="sch-note-text" x="40.6400" y="63.5000" font-size="1.7780" text-anchor="start" dominant-baseline="auto">= 011110+SA0+RW</text>
 <circle class="sch-junction" cx="193.0400" cy="58.4200" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="73.6600" r="0.4500" />
-<circle class="sch-junction" cx="101.6000" cy="78.7400" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="114.3000" r="0.4500" />
+<circle class="sch-junction" cx="40.6400" cy="127.0000" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="68.5800" r="0.4500" />
 <circle class="sch-junction" cx="193.0400" cy="63.5000" r="0.4500" />
+<circle class="sch-junction" cx="152.4000" cy="154.9400" r="0.4500" />
+<circle class="sch-junction" cx="147.3200" cy="172.7200" r="0.4500" />
+<circle class="sch-junction" cx="137.1600" cy="152.4000" r="0.4500" />
+<circle class="sch-junction" cx="111.7600" cy="114.3000" r="0.4500" />
+<circle class="sch-junction" cx="213.3600" cy="58.4200" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="114.3000" r="0.4500" />
+<circle class="sch-junction" cx="220.9800" cy="91.4400" r="0.4500" />
+<circle class="sch-junction" cx="111.7600" cy="101.6000" r="0.4500" />
+<circle class="sch-junction" cx="111.7600" cy="93.9800" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="111.7600" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="66.0400" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="109.2200" r="0.4500" />
 <circle class="sch-junction" cx="213.3600" cy="66.0400" r="0.4500" />
 <circle class="sch-junction" cx="111.7600" cy="119.3800" r="0.4500" />
-<circle class="sch-junction" cx="147.3200" cy="172.7200" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="68.5800" r="0.4500" />
-<circle class="sch-junction" cx="111.7600" cy="93.9800" r="0.4500" />
-<circle class="sch-junction" cx="193.0400" cy="109.2200" r="0.4500" />
-<circle class="sch-junction" cx="152.4000" cy="154.9400" r="0.4500" />
-<circle class="sch-junction" cx="213.3600" cy="58.4200" r="0.4500" />
 <circle class="sch-junction" cx="213.3600" cy="71.1200" r="0.4500" />
-<circle class="sch-junction" cx="137.1600" cy="152.4000" r="0.4500" />
-<g class="sch-symbol" data-reference="C7" data-value="2.2uF" tabindex="0"
- data-bounds="205.3900,64.4200,3.2400,3.2400"
+<circle class="sch-junction" cx="137.1600" cy="170.1800" r="0.4500" />
+<circle class="sch-junction" cx="101.6000" cy="78.7400" r="0.4500" />
+<circle class="sch-junction" cx="40.6400" cy="109.2200" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="73.6600" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="116.8400" r="0.4500" />
+<circle class="sch-junction" cx="193.0400" cy="81.2800" r="0.4500" />
+<g class="sch-symbol" data-reference="#U$12" data-value="3.3V" tabindex="0"
 >
-<g transform="translate(208.2800 66.0400) rotate(-90.0000)">
+<g transform="translate(139.7000 43.1800)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$12" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" x1="139.7000" y1="45.7200" x2="139.7000" y2="43.1800" />
+<text class="sch-pin-number" x="140.5500" y="44.9580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="138.8000" y="43.9420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="139.7000" y="43.1800" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$12</text>
+<text class="sch-value" x="138.3760" y="42.1640" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
+<g class="sch-symbol" data-reference="#U$3" data-value="3.3V" tabindex="0"
+>
+<g transform="translate(55.8800 76.2000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$3" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" x1="55.8800" y1="78.7400" x2="55.8800" y2="76.2000" />
+<text class="sch-pin-number" x="56.7300" y="77.9780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="54.9800" y="76.9620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="55.8800" y="76.2000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$3</text>
+<text class="sch-value" x="54.5560" y="75.1840" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
+<g class="sch-symbol" data-reference="R1" data-value="10K" tabindex="0"
+ data-bounds="138.0800,50.4500,3.2400,5.7800"
+>
+<g transform="translate(139.7000 53.3400) rotate(-90.0000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -1.2700 L2.5400 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 1.2700 L-2.5400 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 -1.2700 L2.5400 1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 1.2700 L-2.5400 1.2700" />
+<line class="sch-pin" x1="-5.0800" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
+<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="2.5400" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="R1" data-pin="1" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" x1="139.7000" y1="58.4200" x2="139.7000" y2="55.8800" />
+<line class="sch-pin-hit" data-reference="R1" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" x1="139.7000" y1="48.2600" x2="139.7000" y2="50.8000" />
+<text class="sch-ref" x="137.0300" y="53.3400" font-size="2.2000" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 137.0300 53.3400)">R1</text>
+<text class="sch-value" x="134.3760" y="53.3400" font-size="1.6000" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 134.3760 53.3400)">10K</text>
+</g>
+<g class="sch-symbol" data-reference="#U$22" data-value="3.3V" tabindex="0"
+>
+<g transform="translate(213.3600 35.5600)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$22" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="213.3600" y1="38.1000" x2="213.3600" y2="35.5600" />
+<text class="sch-pin-number" x="214.2100" y="37.3380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="212.4600" y="36.3220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="213.3600" y="35.5600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$22</text>
+<text class="sch-value" x="212.0360" y="34.5440" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
+<g class="sch-symbol" data-reference="C4" data-value="2.2uF" tabindex="0"
+ data-bounds="205.3900,51.7200,3.2400,3.2400"
+>
+<g transform="translate(208.2800 53.3400) rotate(-90.0000)">
 <rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
 <rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
 <path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
@@ -253,10 +308,26 @@
 <line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
 <line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
 </g>
-<line class="sch-pin-hit" data-reference="C7" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="203.2000" y1="66.0400" x2="205.7400" y2="66.0400" />
-<line class="sch-pin-hit" data-reference="C7" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="210.8200" y1="66.0400" x2="208.2800" y2="66.0400" />
-<text class="sch-ref" x="204.5996" y="66.0400" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 66.0400)">C7</text>
-<text class="sch-value" x="203.0201" y="66.0400" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 66.0400)">2.2uF</text>
+<line class="sch-pin-hit" data-reference="C4" data-pin="1" data-run="kicad_file.kicad_sch:198.1200,53.3400" x1="203.2000" y1="53.3400" x2="205.7400" y2="53.3400" />
+<line class="sch-pin-hit" data-reference="C4" data-pin="2" data-run="kicad_file.kicad_sch:210.8200,53.3400" x1="210.8200" y1="53.3400" x2="208.2800" y2="53.3400" />
+<text class="sch-ref" x="204.5996" y="53.3400" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 53.3400)">C4</text>
+<text class="sch-value" x="203.0201" y="53.3400" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 53.3400)">2.2uF</text>
+</g>
+<g class="sch-symbol" data-reference="C6" data-value="2.2uF" tabindex="0"
+ data-bounds="205.3900,56.8000,3.2400,3.2400"
+>
+<g transform="translate(208.2800 58.4200) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="C6" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="203.2000" y1="58.4200" x2="205.7400" y2="58.4200" />
+<line class="sch-pin-hit" data-reference="C6" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="210.8200" y1="58.4200" x2="208.2800" y2="58.4200" />
+<text class="sch-ref" x="204.5996" y="58.4200" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 58.4200)">C6</text>
+<text class="sch-value" x="203.0201" y="58.4200" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 58.4200)">2.2uF</text>
 </g>
 <g class="sch-symbol" data-reference="U1" data-value="UG-2864HSWEG01" tabindex="0"
  data-bounds="225.7100,42.8300,45.1500,79.4400"
@@ -416,102 +487,172 @@
 <text class="sch-value" x="294.3342" y="82.5500" font-size="2.8800" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.0000 294.3342 82.5500)">2864HSWEG01</text>
 <text class="sch-value" x="298.8702" y="82.5500" font-size="2.8800" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.0000 298.8702 82.5500)">UG-</text>
 </g>
-<g class="sch-symbol" data-reference="C8" data-value="2.2uF" tabindex="0"
- data-bounds="207.9300,110.1400,3.2400,3.2400"
+<g class="sch-symbol" data-reference="SW1" data-value="EVQQ" tabindex="0"
+ data-bounds="139.2230,147.6050,6.0340,7.6850"
 >
-<g transform="translate(210.8200 111.7600) rotate(-90.0000)">
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="C8" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="205.7400" y1="111.7600" x2="208.2800" y2="111.7600" />
-<line class="sch-pin-hit" data-reference="C8" data-pin="2" data-run="kicad_file.kicad_sch:213.3600,111.7600" x1="213.3600" y1="111.7600" x2="210.8200" y2="111.7600" />
-<text class="sch-ref" x="207.1396" y="111.7600" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 207.1396 111.7600)">C8</text>
-<text class="sch-value" x="205.5601" y="111.7600" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 205.5601 111.7600)">2.2uF</text>
-</g>
-<g class="sch-symbol" data-reference="C4" data-value="2.2uF" tabindex="0"
- data-bounds="205.3900,51.7200,3.2400,3.2400"
->
-<g transform="translate(208.2800 53.3400) rotate(-90.0000)">
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="C4" data-pin="1" data-run="kicad_file.kicad_sch:198.1200,53.3400" x1="203.2000" y1="53.3400" x2="205.7400" y2="53.3400" />
-<line class="sch-pin-hit" data-reference="C4" data-pin="2" data-run="kicad_file.kicad_sch:210.8200,53.3400" x1="210.8200" y1="53.3400" x2="208.2800" y2="53.3400" />
-<text class="sch-ref" x="204.5996" y="53.3400" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 53.3400)">C4</text>
-<text class="sch-value" x="203.0201" y="53.3400" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 53.3400)">2.2uF</text>
-</g>
-<g class="sch-symbol" data-reference="SW3" data-value="NAVSWITCHSKQUABAUE010" tabindex="0"
- data-bounds="65.6900,159.6700,15.9400,15.9400"
->
-<g transform="translate(73.6600 167.6400)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 -7.6200 L7.6200 -7.6200" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 7.6200 L-7.6200 -7.6200" />
-<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 -7.6200 L7.6200 7.6200" />
-<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 7.6200 L-7.6200 7.6200" />
-<line class="sch-pin" x1="0.0000" y1="-12.7000" x2="-0.0000" y2="-7.6200" />
-<line class="sch-pin" x1="-12.7000" y1="-0.0000" x2="-7.6200" y2="-0.0000" />
-<line class="sch-pin" x1="0.0000" y1="12.7000" x2="0.0000" y2="7.6200" />
-<line class="sch-pin" x1="2.5400" y1="10.1600" x2="2.5400" y2="7.6200" />
-<line class="sch-pin" x1="12.7000" y1="-0.0000" x2="7.6200" y2="-0.0000" />
-<line class="sch-pin" x1="10.1600" y1="-5.0800" x2="7.6200" y2="-5.0800" />
-</g>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="1" data-run="kicad_file.kicad_sch:73.6600,139.7000" x1="73.6600" y1="154.9400" x2="73.6600" y2="160.0200" />
-<text class="sch-pin-number" x="72.8100" y="156.4640" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="73.6600" y="161.2200" font-size="1.5000" text-anchor="middle" dominant-baseline="central">N</text>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="2" data-run="kicad_file.kicad_sch:48.2600,167.6400" x1="60.9600" y1="167.6400" x2="66.0400" y2="167.6400" />
-<text class="sch-pin-number" x="62.4840" y="168.4900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
-<text class="sch-pin-name" x="66.7150" y="167.6400" font-size="1.5000" text-anchor="start" dominant-baseline="central">W</text>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="3" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" x1="73.6600" y1="180.3400" x2="73.6600" y2="175.2600" />
-<text class="sch-pin-number" x="74.5100" y="178.8160" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
-<text class="sch-pin-name" x="73.6600" y="174.8850" font-size="1.5000" text-anchor="middle" dominant-baseline="central">S</text>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="4" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" x1="76.2000" y1="177.8000" x2="76.2000" y2="175.2600" />
-<text class="sch-pin-number" x="77.0500" y="177.0380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
-<text class="sch-pin-name" x="76.2000" y="174.8850" font-size="1.5000" text-anchor="middle" dominant-baseline="central">COM</text>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="5" data-run="kicad_file.kicad_sch:86.3600,167.6400" x1="86.3600" y1="167.6400" x2="81.2800" y2="167.6400" />
-<text class="sch-pin-number" x="84.8360" y="166.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5</text>
-<text class="sch-pin-name" x="80.6050" y="167.6400" font-size="1.5000" text-anchor="end" dominant-baseline="central">E</text>
-<line class="sch-pin-hit" data-reference="SW3" data-pin="6" data-run="kicad_file.kicad_sch:83.8200,162.5600" x1="83.8200" y1="162.5600" x2="81.2800" y2="162.5600" />
-<text class="sch-pin-number" x="83.0580" y="161.7100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">6</text>
-<text class="sch-pin-name" x="80.6050" y="162.5600" font-size="1.5000" text-anchor="end" dominant-baseline="central">IN</text>
-<text class="sch-ref" x="73.6600" y="157.9200" font-size="3.6000" text-anchor="middle" dominant-baseline="central">SW3</text>
-<text class="sch-value" x="73.6600" y="155.0043" font-size="1.0367" text-anchor="middle" dominant-baseline="central">KQUABAUE010</text>
-<text class="sch-value" x="73.6600" y="153.3715" font-size="1.0367" text-anchor="middle" dominant-baseline="central">NAVSWITCHS</text>
-</g>
-<g class="sch-symbol" data-reference="R3" data-value="390K" tabindex="0"
- data-bounds="215.5500,107.6000,5.7800,3.2400"
->
-<g transform="translate(218.4400 109.2200)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -1.2700 L2.5400 -1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 1.2700 L-2.5400 -1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 -1.2700 L2.5400 1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 1.2700 L-2.5400 1.2700" />
+<g transform="translate(142.2400 152.4000)">
+<circle class="sch-graphic" stroke-width="0.3000" cx="-2.5400" cy="-0.0000" r="0.1270" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -0.0000 L1.9050 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 2.5400 L-2.5400 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.9050 -4.4450 L-1.9050 -3.1750" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -4.4450 L-1.9050 -4.4450" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -4.4450 L0.0000 -3.1750" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.9050" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -1.2700 L0.0000 -0.6350" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -4.4450 L0.0000 -4.4450" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -4.4450 L1.9050 -3.1750" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -0.0000 L2.5400 -0.0000" />
+<circle class="sch-graphic" stroke-width="0.3000" cx="2.5400" cy="-0.0000" r="0.1270" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 2.5400 L2.5400 -0.0000" />
 <line class="sch-pin" x1="-5.0800" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
+<line class="sch-pin" x1="-5.0800" y1="2.5400" x2="-2.5400" y2="2.5400" />
 <line class="sch-pin" x1="5.0800" y1="-0.0000" x2="2.5400" y2="-0.0000" />
+<line class="sch-pin" x1="5.0800" y1="2.5400" x2="2.5400" y2="2.5400" />
 </g>
-<line class="sch-pin-hit" data-reference="R3" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="213.3600" y1="109.2200" x2="215.9000" y2="109.2200" />
-<line class="sch-pin-hit" data-reference="R3" data-pin="2" data-run="kicad_file.kicad_sch:223.5200,109.2200" x1="223.5200" y1="109.2200" x2="220.9800" y2="109.2200" />
-<text class="sch-ref" x="218.4400" y="106.5500" font-size="2.2000" text-anchor="middle" dominant-baseline="central">R3</text>
-<text class="sch-value" x="218.4400" y="103.8960" font-size="1.6000" text-anchor="middle" dominant-baseline="central">390K</text>
+<line class="sch-pin-hit" data-reference="SW1" data-pin="A" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" x1="137.1600" y1="152.4000" x2="139.7000" y2="152.4000" />
+<text class="sch-pin-number" x="137.9220" y="153.2500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A</text>
+<text class="sch-pin-name" x="138.9380" y="151.5000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">P</text>
+<line class="sch-pin-hit" data-reference="SW1" data-pin="A'" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" x1="137.1600" y1="154.9400" x2="139.7000" y2="154.9400" />
+<text class="sch-pin-number" x="137.9220" y="155.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A'</text>
+<text class="sch-pin-name" x="138.9380" y="154.0400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">P1</text>
+<line class="sch-pin-hit" data-reference="SW1" data-pin="B" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="147.3200" y1="152.4000" x2="144.7800" y2="152.4000" />
+<text class="sch-pin-number" x="146.5580" y="151.5500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">B</text>
+<text class="sch-pin-name" x="145.5420" y="153.3000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">S</text>
+<line class="sch-pin-hit" data-reference="SW1" data-pin="B'" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="147.3200" y1="154.9400" x2="144.7800" y2="154.9400" />
+<text class="sch-pin-number" x="146.5580" y="154.0900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">B'</text>
+<text class="sch-pin-name" x="145.5420" y="155.8400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">S1</text>
+<text class="sch-ref" x="142.2400" y="146.5550" font-size="2.2000" text-anchor="middle" dominant-baseline="central">SW1</text>
+<text class="sch-value" x="142.2400" y="143.9010" font-size="1.6000" text-anchor="middle" dominant-baseline="central">EVQQ</text>
 </g>
-<g class="sch-symbol" data-reference="#U$4" data-value="GND" tabindex="0"
+<g class="sch-symbol" data-reference="C7" data-value="2.2uF" tabindex="0"
+ data-bounds="205.3900,64.4200,3.2400,3.2400"
 >
-<g transform="translate(111.7600 134.6200)">
+<g transform="translate(208.2800 66.0400) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="C7" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="203.2000" y1="66.0400" x2="205.7400" y2="66.0400" />
+<line class="sch-pin-hit" data-reference="C7" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="210.8200" y1="66.0400" x2="208.2800" y2="66.0400" />
+<text class="sch-ref" x="204.5996" y="66.0400" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 66.0400)">C7</text>
+<text class="sch-value" x="203.0201" y="66.0400" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 66.0400)">2.2uF</text>
+</g>
+<g class="sch-symbol" data-reference="C3" data-value="2.2uF" tabindex="0"
+ data-bounds="205.3900,46.6400,3.2400,3.2400"
+>
+<g transform="translate(208.2800 48.2600) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="C3" data-pin="1" data-run="kicad_file.kicad_sch:198.1200,48.2600" x1="203.2000" y1="48.2600" x2="205.7400" y2="48.2600" />
+<line class="sch-pin-hit" data-reference="C3" data-pin="2" data-run="kicad_file.kicad_sch:210.8200,48.2600" x1="210.8200" y1="48.2600" x2="208.2800" y2="48.2600" />
+<text class="sch-ref" x="204.5996" y="48.2600" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 48.2600)">C3</text>
+<text class="sch-value" x="203.0201" y="48.2600" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 48.2600)">2.2uF</text>
+</g>
+<g class="sch-symbol" data-reference="#U$7" data-value="3.3V" tabindex="0"
+>
+<g transform="translate(116.8400 50.8000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$7" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" x1="116.8400" y1="53.3400" x2="116.8400" y2="50.8000" />
+<text class="sch-pin-number" x="117.6900" y="52.5780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="115.9400" y="51.5620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="116.8400" y="50.8000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$7</text>
+<text class="sch-value" x="115.5160" y="49.7840" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
+<g class="sch-symbol" data-reference="#U$9" data-value="GND" tabindex="0"
+>
+<g transform="translate(116.8400 73.6600)">
 <path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
 <line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
 </g>
-<line class="sch-pin-hit" data-reference="#U$4" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" x1="111.7600" y1="132.0800" x2="111.7600" y2="134.6200" />
-<text class="sch-pin-number" x="110.9100" y="132.8420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="112.6600" y="133.8580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="111.7600" y="134.6200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$4</text>
-<text class="sch-value" x="110.4360" y="137.1600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+<line class="sch-pin-hit" data-reference="#U$9" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" x1="116.8400" y1="71.1200" x2="116.8400" y2="73.6600" />
+<text class="sch-pin-number" x="115.9900" y="71.8820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="117.7400" y="72.8980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="116.8400" y="73.6600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$9</text>
+<text class="sch-value" x="115.5160" y="76.2000" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="#U$16" data-value="GND" tabindex="0"
+>
+<g transform="translate(152.4000 160.0200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$16" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="152.4000" y1="157.4800" x2="152.4000" y2="160.0200" />
+<text class="sch-pin-number" x="151.5500" y="158.2420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="153.3000" y="159.2580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="152.4000" y="160.0200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$16</text>
+<text class="sch-value" x="151.0760" y="162.5600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="#U$17" data-value="GND" tabindex="0"
+>
+<g transform="translate(78.7400 180.3400)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$17" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" x1="78.7400" y1="177.8000" x2="78.7400" y2="180.3400" />
+<text class="sch-pin-number" x="77.8900" y="178.5620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="79.6400" y="179.5780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="78.7400" y="180.3400" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$17</text>
+<text class="sch-value" x="77.4160" y="182.8800" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="#U$14" data-value="5.0V" tabindex="0"
+>
+<g transform="translate(101.6000 73.6600)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$14" data-pin="1" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" x1="101.6000" y1="76.2000" x2="101.6000" y2="73.6600" />
+<text class="sch-pin-number" x="102.4500" y="75.4380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="100.7000" y="74.4220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5.0V</text>
+<text class="sch-ref" x="101.6000" y="73.6600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$14</text>
+<text class="sch-value" x="100.2760" y="72.6440" font-size="1.2700" text-anchor="start" dominant-baseline="auto">5.0V</text>
+</g>
+<g class="sch-symbol" data-reference="#U$15" data-value="GND" tabindex="0"
+>
+<g transform="translate(152.4000 177.8000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$15" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" x1="152.4000" y1="175.2600" x2="152.4000" y2="177.8000" />
+<text class="sch-pin-number" x="151.5500" y="176.0220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="153.3000" y="177.0380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="152.4000" y="177.8000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$15</text>
+<text class="sch-value" x="151.0760" y="180.3400" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="IC1" data-value="APX803" tabindex="0"
+ data-bounds="121.5700,55.5300,10.8600,10.8600"
+>
+<g transform="translate(127.0000 60.9600)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -5.0800 L5.0800 -5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 5.0800 L-5.0800 -5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M5.0800 -5.0800 L5.0800 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M5.0800 5.0800 L-5.0800 5.0800" />
+<line class="sch-pin" x1="-10.1600" y1="2.5400" x2="-5.0800" y2="2.5400" />
+<line class="sch-pin" x1="10.1600" y1="-0.0000" x2="5.0800" y2="-0.0000" />
+<line class="sch-pin" x1="-10.1600" y1="-2.5400" x2="-5.0800" y2="-2.5400" />
+</g>
+<line class="sch-pin-hit" data-reference="IC1" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" x1="116.8400" y1="63.5000" x2="121.9200" y2="63.5000" />
+<text class="sch-pin-number" x="118.3640" y="64.3500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="122.5950" y="63.5000" font-size="1.5000" text-anchor="start" dominant-baseline="central">GND</text>
+<line class="sch-pin-hit" data-reference="IC1" data-pin="2" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" x1="137.1600" y1="60.9600" x2="132.0800" y2="60.9600" />
+<text class="sch-pin-number" x="135.6360" y="60.1100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="131.4752" y="60.9600" font-size="1.3439" text-anchor="end" dominant-baseline="central">/RESET</text>
+<line class="sch-pin-hit" data-reference="IC1" data-pin="3" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" x1="116.8400" y1="58.4200" x2="121.9200" y2="58.4200" />
+<text class="sch-pin-number" x="118.3640" y="59.2700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="122.5950" y="58.4200" font-size="1.5000" text-anchor="start" dominant-baseline="central">VCC</text>
+<text class="sch-ref" x="127.0000" y="53.7800" font-size="3.6000" text-anchor="middle" dominant-baseline="central">IC1</text>
+<text class="sch-value" x="127.0000" y="49.6168" font-size="2.4190" text-anchor="middle" dominant-baseline="central">APX803</text>
 </g>
 <g class="sch-symbol" data-reference="SW2" data-value="EVQQ" tabindex="0"
  data-bounds="139.2230,165.3850,6.0340,7.6850"
@@ -550,120 +691,6 @@
 <text class="sch-ref" x="142.2400" y="164.3350" font-size="2.2000" text-anchor="middle" dominant-baseline="central">SW2</text>
 <text class="sch-value" x="142.2400" y="161.6810" font-size="1.6000" text-anchor="middle" dominant-baseline="central">EVQQ</text>
 </g>
-<g class="sch-symbol" data-reference="R1" data-value="10K" tabindex="0"
- data-bounds="138.0800,50.4500,3.2400,5.7800"
->
-<g transform="translate(139.7000 53.3400) rotate(-90.0000)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -1.2700 L2.5400 -1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 1.2700 L-2.5400 -1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 -1.2700 L2.5400 1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 1.2700 L-2.5400 1.2700" />
-<line class="sch-pin" x1="-5.0800" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
-<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="2.5400" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="R1" data-pin="1" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" x1="139.7000" y1="58.4200" x2="139.7000" y2="55.8800" />
-<line class="sch-pin-hit" data-reference="R1" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" x1="139.7000" y1="48.2600" x2="139.7000" y2="50.8000" />
-<text class="sch-ref" x="137.0300" y="53.3400" font-size="2.2000" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 137.0300 53.3400)">R1</text>
-<text class="sch-value" x="134.3760" y="53.3400" font-size="1.6000" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 134.3760 53.3400)">10K</text>
-</g>
-<g class="sch-symbol" data-reference="#U$16" data-value="GND" tabindex="0"
->
-<g transform="translate(152.4000 160.0200)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$16" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="152.4000" y1="157.4800" x2="152.4000" y2="160.0200" />
-<text class="sch-pin-number" x="151.5500" y="158.2420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="153.3000" y="159.2580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="152.4000" y="160.0200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$16</text>
-<text class="sch-value" x="151.0760" y="162.5600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="IC1" data-value="APX803" tabindex="0"
- data-bounds="121.5700,55.5300,10.8600,10.8600"
->
-<g transform="translate(127.0000 60.9600)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -5.0800 L5.0800 -5.0800" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 5.0800 L-5.0800 -5.0800" />
-<path class="sch-graphic" stroke-width="0.3000" d="M5.0800 -5.0800 L5.0800 5.0800" />
-<path class="sch-graphic" stroke-width="0.3000" d="M5.0800 5.0800 L-5.0800 5.0800" />
-<line class="sch-pin" x1="-10.1600" y1="2.5400" x2="-5.0800" y2="2.5400" />
-<line class="sch-pin" x1="10.1600" y1="-0.0000" x2="5.0800" y2="-0.0000" />
-<line class="sch-pin" x1="-10.1600" y1="-2.5400" x2="-5.0800" y2="-2.5400" />
-</g>
-<line class="sch-pin-hit" data-reference="IC1" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" x1="116.8400" y1="63.5000" x2="121.9200" y2="63.5000" />
-<text class="sch-pin-number" x="118.3640" y="64.3500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="122.5950" y="63.5000" font-size="1.5000" text-anchor="start" dominant-baseline="central">GND</text>
-<line class="sch-pin-hit" data-reference="IC1" data-pin="2" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600" x1="137.1600" y1="60.9600" x2="132.0800" y2="60.9600" />
-<text class="sch-pin-number" x="135.6360" y="60.1100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
-<text class="sch-pin-name" x="131.4752" y="60.9600" font-size="1.3439" text-anchor="end" dominant-baseline="central">/RESET</text>
-<line class="sch-pin-hit" data-reference="IC1" data-pin="3" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" x1="116.8400" y1="58.4200" x2="121.9200" y2="58.4200" />
-<text class="sch-pin-number" x="118.3640" y="59.2700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
-<text class="sch-pin-name" x="122.5950" y="58.4200" font-size="1.5000" text-anchor="start" dominant-baseline="central">VCC</text>
-<text class="sch-ref" x="127.0000" y="53.7800" font-size="3.6000" text-anchor="middle" dominant-baseline="central">IC1</text>
-<text class="sch-value" x="127.0000" y="49.6168" font-size="2.4190" text-anchor="middle" dominant-baseline="central">APX803</text>
-</g>
-<g class="sch-symbol" data-reference="#U$21" data-value="GND" tabindex="0"
->
-<g transform="translate(193.0400 124.4600)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$21" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="193.0400" y1="121.9200" x2="193.0400" y2="124.4600" />
-<text class="sch-pin-number" x="192.1900" y="122.6820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="193.9400" y="123.6980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="193.0400" y="124.4600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$21</text>
-<text class="sch-value" x="191.7160" y="127.0000" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="#U$7" data-value="3.3V" tabindex="0"
->
-<g transform="translate(116.8400 50.8000)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$7" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:116.8400,53.3400" x1="116.8400" y1="53.3400" x2="116.8400" y2="50.8000" />
-<text class="sch-pin-number" x="117.6900" y="52.5780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="115.9400" y="51.5620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="116.8400" y="50.8000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$7</text>
-<text class="sch-value" x="115.5160" y="49.7840" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
-</g>
-<g class="sch-symbol" data-reference="#U$15" data-value="GND" tabindex="0"
->
-<g transform="translate(152.4000 177.8000)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$15" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,170.1800" x1="152.4000" y1="175.2600" x2="152.4000" y2="177.8000" />
-<text class="sch-pin-number" x="151.5500" y="176.0220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="153.3000" y="177.0380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="152.4000" y="177.8000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$15</text>
-<text class="sch-value" x="151.0760" y="180.3400" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="#U$11" data-value="GND" tabindex="0"
->
-<g transform="translate(129.5400 96.5200)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$11" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" x1="129.5400" y1="93.9800" x2="129.5400" y2="96.5200" />
-<text class="sch-pin-number" x="128.6900" y="94.7420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="130.4400" y="95.7580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="129.5400" y="96.5200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$11</text>
-<text class="sch-value" x="128.2160" y="99.0600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="#U$3" data-value="3.3V" tabindex="0"
->
-<g transform="translate(55.8800 76.2000)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$3" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:55.8800,78.7400" x1="55.8800" y1="78.7400" x2="55.8800" y2="76.2000" />
-<text class="sch-pin-number" x="56.7300" y="77.9780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="54.9800" y="76.9620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="55.8800" y="76.2000" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$3</text>
-<text class="sch-value" x="54.5560" y="75.1840" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
-</g>
 <g class="sch-symbol" data-reference="C2" data-value="10uF" tabindex="0"
  data-bounds="127.9200,86.0100,3.2400,3.2400"
 >
@@ -680,6 +707,79 @@
 <text class="sch-ref" x="127.1296" y="87.6300" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 127.1296 87.6300)">C2</text>
 <text class="sch-value" x="125.3864" y="87.6300" font-size="0.9071" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 125.3864 87.6300)">10uF</text>
 </g>
+<g class="sch-symbol" data-reference="C8" data-value="2.2uF" tabindex="0"
+ data-bounds="207.9300,110.1400,3.2400,3.2400"
+>
+<g transform="translate(210.8200 111.7600) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="C8" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="205.7400" y1="111.7600" x2="208.2800" y2="111.7600" />
+<line class="sch-pin-hit" data-reference="C8" data-pin="2" data-run="kicad_file.kicad_sch:213.3600,111.7600" x1="213.3600" y1="111.7600" x2="210.8200" y2="111.7600" />
+<text class="sch-ref" x="207.1396" y="111.7600" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 207.1396 111.7600)">C8</text>
+<text class="sch-value" x="205.5601" y="111.7600" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 205.5601 111.7600)">2.2uF</text>
+</g>
+<g class="sch-symbol" data-reference="C5" data-value="10uF" tabindex="0"
+ data-bounds="200.3100,112.6800,3.2400,3.2400"
+>
+<g transform="translate(203.2000 114.3000) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="C5" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="198.1200" y1="114.3000" x2="200.6600" y2="114.3000" />
+<line class="sch-pin-hit" data-reference="C5" data-pin="2" data-run="kicad_file.kicad_sch:205.7400,114.3000" x1="205.7400" y1="114.3000" x2="203.2000" y2="114.3000" />
+<text class="sch-ref" x="199.5196" y="114.3000" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 199.5196 114.3000)">C5</text>
+<text class="sch-value" x="197.7764" y="114.3000" font-size="0.9071" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 197.7764 114.3000)">10uF</text>
+</g>
+<g class="sch-symbol" data-reference="R3" data-value="390K" tabindex="0"
+ data-bounds="215.5500,107.6000,5.7800,3.2400"
+>
+<g transform="translate(218.4400 109.2200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -1.2700 L2.5400 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 1.2700 L-2.5400 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 -1.2700 L2.5400 1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 1.2700 L-2.5400 1.2700" />
+<line class="sch-pin" x1="-5.0800" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
+<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="2.5400" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="R3" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="213.3600" y1="109.2200" x2="215.9000" y2="109.2200" />
+<line class="sch-pin-hit" data-reference="R3" data-pin="2" data-run="kicad_file.kicad_sch:223.5200,109.2200" x1="223.5200" y1="109.2200" x2="220.9800" y2="109.2200" />
+<text class="sch-ref" x="218.4400" y="106.5500" font-size="2.2000" text-anchor="middle" dominant-baseline="central">R3</text>
+<text class="sch-value" x="218.4400" y="103.8960" font-size="1.6000" text-anchor="middle" dominant-baseline="central">390K</text>
+</g>
+<g class="sch-symbol" data-reference="#U$4" data-value="GND" tabindex="0"
+>
+<g transform="translate(111.7600 134.6200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$4" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:99.0600,83.8200" x1="111.7600" y1="132.0800" x2="111.7600" y2="134.6200" />
+<text class="sch-pin-number" x="110.9100" y="132.8420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="112.6600" y="133.8580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="111.7600" y="134.6200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$4</text>
+<text class="sch-value" x="110.4360" y="137.1600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="#U$13" data-value="3.3V" tabindex="0"
+>
+<g transform="translate(43.1800 96.5200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$13" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" x1="43.1800" y1="99.0600" x2="43.1800" y2="96.5200" />
+<text class="sch-pin-number" x="44.0300" y="98.2980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="42.2800" y="97.2820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="43.1800" y="96.5200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$13</text>
+<text class="sch-value" x="41.8560" y="95.5040" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
 <g class="sch-symbol" data-reference="FID1" data-value="FIDUCIAL_1MM" tabindex="0"
  data-bounds="257.4600,171.1000,3.2400,3.2400"
 >
@@ -691,6 +791,18 @@
 <text class="sch-ref" x="259.0800" y="170.7298" font-size="0.8404" text-anchor="middle" dominant-baseline="central">FID1</text>
 <text class="sch-value" x="259.0800" y="169.9946" font-size="0.3024" text-anchor="middle" dominant-baseline="central">1MM</text>
 <text class="sch-value" x="259.0800" y="169.5184" font-size="0.3024" text-anchor="middle" dominant-baseline="central">FIDUCIAL_</text>
+</g>
+<g class="sch-symbol" data-reference="#U$11" data-value="GND" tabindex="0"
+>
+<g transform="translate(129.5400 96.5200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$11" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:129.5400,91.4400" x1="129.5400" y1="93.9800" x2="129.5400" y2="96.5200" />
+<text class="sch-pin-number" x="128.6900" y="94.7420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="130.4400" y="95.7580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="129.5400" y="96.5200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$11</text>
+<text class="sch-value" x="128.2160" y="99.0600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
 </g>
 <g class="sch-symbol" data-reference="#U$1" data-value="FRAME_A4_ADAFRUIT" tabindex="0"
 >
@@ -3654,6 +3766,80 @@
 </g>
 <text class="sch-ref" x="20.3200" y="198.1200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$1</text>
 </g>
+<g class="sch-symbol" data-reference="#U$10" data-value="3.3V" tabindex="0"
+>
+<g transform="translate(129.5400 78.7400)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$10" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" x1="129.5400" y1="81.2800" x2="129.5400" y2="78.7400" />
+<text class="sch-pin-number" x="130.3900" y="80.5180" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="128.6400" y="79.5020" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
+<text class="sch-ref" x="129.5400" y="78.7400" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$10</text>
+<text class="sch-value" x="128.2160" y="77.7240" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+</g>
+<g class="sch-symbol" data-reference="FID2" data-value="FIDUCIAL_1MM" tabindex="0"
+ data-bounds="267.6200,166.0200,3.2400,3.2400"
+>
+<g transform="translate(269.2400 167.6400)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-0.7620 -0.7620 L0.7620 0.7620" />
+<circle class="sch-graphic" stroke-width="0.3000" cx="0.0000" cy="-0.0000" r="1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.7620 -0.7620 L-0.7620 0.7620" />
+</g>
+<text class="sch-ref" x="269.2400" y="165.6498" font-size="0.8404" text-anchor="middle" dominant-baseline="central">FID2</text>
+<text class="sch-value" x="269.2400" y="164.9146" font-size="0.3024" text-anchor="middle" dominant-baseline="central">1MM</text>
+<text class="sch-value" x="269.2400" y="164.4384" font-size="0.3024" text-anchor="middle" dominant-baseline="central">FIDUCIAL_</text>
+</g>
+<g class="sch-symbol" data-reference="#U$8" data-value="GND" tabindex="0"
+>
+<g transform="translate(40.6400 134.6200)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="#U$8" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" x1="40.6400" y1="132.0800" x2="40.6400" y2="134.6200" />
+<text class="sch-pin-number" x="39.7900" y="132.8420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="41.5400" y="133.8580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="40.6400" y="134.6200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$8</text>
+<text class="sch-value" x="39.3160" y="137.1600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
+</g>
+<g class="sch-symbol" data-reference="SW3" data-value="NAVSWITCHSKQUABAUE010" tabindex="0"
+ data-bounds="65.6900,159.6700,15.9400,15.9400"
+>
+<g transform="translate(73.6600 167.6400)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 -7.6200 L7.6200 -7.6200" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 7.6200 L-7.6200 -7.6200" />
+<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 -7.6200 L7.6200 7.6200" />
+<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 7.6200 L-7.6200 7.6200" />
+<line class="sch-pin" x1="0.0000" y1="-12.7000" x2="-0.0000" y2="-7.6200" />
+<line class="sch-pin" x1="-12.7000" y1="-0.0000" x2="-7.6200" y2="-0.0000" />
+<line class="sch-pin" x1="0.0000" y1="12.7000" x2="0.0000" y2="7.6200" />
+<line class="sch-pin" x1="2.5400" y1="10.1600" x2="2.5400" y2="7.6200" />
+<line class="sch-pin" x1="12.7000" y1="-0.0000" x2="7.6200" y2="-0.0000" />
+<line class="sch-pin" x1="10.1600" y1="-5.0800" x2="7.6200" y2="-5.0800" />
+</g>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="1" data-run="kicad_file.kicad_sch:73.6600,139.7000" x1="73.6600" y1="154.9400" x2="73.6600" y2="160.0200" />
+<text class="sch-pin-number" x="72.8100" y="156.4640" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="73.6600" y="161.2200" font-size="1.5000" text-anchor="middle" dominant-baseline="central">N</text>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="2" data-run="kicad_file.kicad_sch:48.2600,167.6400" x1="60.9600" y1="167.6400" x2="66.0400" y2="167.6400" />
+<text class="sch-pin-number" x="62.4840" y="168.4900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="66.7150" y="167.6400" font-size="1.5000" text-anchor="start" dominant-baseline="central">W</text>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="3" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" x1="73.6600" y1="180.3400" x2="73.6600" y2="175.2600" />
+<text class="sch-pin-number" x="74.5100" y="178.8160" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="73.6600" y="174.8850" font-size="1.5000" text-anchor="middle" dominant-baseline="central">S</text>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="4" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" x1="76.2000" y1="177.8000" x2="76.2000" y2="175.2600" />
+<text class="sch-pin-number" x="77.0500" y="177.0380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
+<text class="sch-pin-name" x="76.2000" y="174.8850" font-size="1.5000" text-anchor="middle" dominant-baseline="central">COM</text>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="5" data-run="kicad_file.kicad_sch:86.3600,167.6400" x1="86.3600" y1="167.6400" x2="81.2800" y2="167.6400" />
+<text class="sch-pin-number" x="84.8360" y="166.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5</text>
+<text class="sch-pin-name" x="80.6050" y="167.6400" font-size="1.5000" text-anchor="end" dominant-baseline="central">E</text>
+<line class="sch-pin-hit" data-reference="SW3" data-pin="6" data-run="kicad_file.kicad_sch:83.8200,162.5600" x1="83.8200" y1="162.5600" x2="81.2800" y2="162.5600" />
+<text class="sch-pin-number" x="83.0580" y="161.7100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">6</text>
+<text class="sch-pin-name" x="80.6050" y="162.5600" font-size="1.5000" text-anchor="end" dominant-baseline="central">IN</text>
+<text class="sch-ref" x="73.6600" y="157.9200" font-size="3.6000" text-anchor="middle" dominant-baseline="central">SW3</text>
+<text class="sch-value" x="73.6600" y="155.0043" font-size="1.0367" text-anchor="middle" dominant-baseline="central">KQUABAUE010</text>
+<text class="sch-value" x="73.6600" y="153.3715" font-size="1.0367" text-anchor="middle" dominant-baseline="central">NAVSWITCHS</text>
+</g>
 <g class="sch-symbol" data-reference="#U$19" data-value="GND" tabindex="0"
 >
 <g transform="translate(220.9800 124.4600)">
@@ -3666,63 +3852,17 @@
 <text class="sch-ref" x="220.9800" y="124.4600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$19</text>
 <text class="sch-value" x="219.6560" y="127.0000" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
 </g>
-<g class="sch-symbol" data-reference="C6" data-value="2.2uF" tabindex="0"
- data-bounds="205.3900,56.8000,3.2400,3.2400"
+<g class="sch-symbol" data-reference="#U$21" data-value="GND" tabindex="0"
 >
-<g transform="translate(208.2800 58.4200) rotate(-90.0000)">
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
+<g transform="translate(193.0400 124.4600)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
+<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
 </g>
-<line class="sch-pin-hit" data-reference="C6" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="203.2000" y1="58.4200" x2="205.7400" y2="58.4200" />
-<line class="sch-pin-hit" data-reference="C6" data-pin="2" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="210.8200" y1="58.4200" x2="208.2800" y2="58.4200" />
-<text class="sch-ref" x="204.5996" y="58.4200" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 58.4200)">C6</text>
-<text class="sch-value" x="203.0201" y="58.4200" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 58.4200)">2.2uF</text>
-</g>
-<g class="sch-symbol" data-reference="C3" data-value="2.2uF" tabindex="0"
- data-bounds="205.3900,46.6400,3.2400,3.2400"
->
-<g transform="translate(208.2800 48.2600) rotate(-90.0000)">
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="C3" data-pin="1" data-run="kicad_file.kicad_sch:198.1200,48.2600" x1="203.2000" y1="48.2600" x2="205.7400" y2="48.2600" />
-<line class="sch-pin-hit" data-reference="C3" data-pin="2" data-run="kicad_file.kicad_sch:210.8200,48.2600" x1="210.8200" y1="48.2600" x2="208.2800" y2="48.2600" />
-<text class="sch-ref" x="204.5996" y="48.2600" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 204.5996 48.2600)">C3</text>
-<text class="sch-value" x="203.0201" y="48.2600" font-size="0.7257" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 203.0201 48.2600)">2.2uF</text>
-</g>
-<g class="sch-symbol" data-reference="#U$14" data-value="5.0V" tabindex="0"
->
-<g transform="translate(101.6000 73.6600)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$14" data-pin="1" data-net="5.0V" data-run="kicad_file.kicad_sch:99.0600,78.7400" x1="101.6000" y1="76.2000" x2="101.6000" y2="73.6600" />
-<text class="sch-pin-number" x="102.4500" y="75.4380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="100.7000" y="74.4220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5.0V</text>
-<text class="sch-ref" x="101.6000" y="73.6600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$14</text>
-<text class="sch-value" x="100.2760" y="72.6440" font-size="1.2700" text-anchor="start" dominant-baseline="auto">5.0V</text>
-</g>
-<g class="sch-symbol" data-reference="#U$22" data-value="3.3V" tabindex="0"
->
-<g transform="translate(213.3600 35.5600)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$22" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:210.8200,58.4200" x1="213.3600" y1="38.1000" x2="213.3600" y2="35.5600" />
-<text class="sch-pin-number" x="214.2100" y="37.3380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="212.4600" y="36.3220" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="213.3600" y="35.5600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$22</text>
-<text class="sch-value" x="212.0360" y="34.5440" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
+<line class="sch-pin-hit" data-reference="#U$21" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="193.0400" y1="121.9200" x2="193.0400" y2="124.4600" />
+<text class="sch-pin-number" x="192.1900" y="122.6820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="193.9400" y="123.6980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="193.0400" y="124.4600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$21</text>
+<text class="sch-value" x="191.7160" y="127.0000" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
 </g>
 <g class="sch-symbol" data-reference="RPI1" data-value="RASPBERRYPI_BPLUS_BONNET_THMSMT" tabindex="0"
  data-bounds="65.6900,75.8500,28.6400,54.0400"
@@ -3978,225 +4118,85 @@
 <text class="sch-value" x="80.0100" y="70.9580" font-size="1.2876" text-anchor="middle" dominant-baseline="central">BONNET_THMSMT</text>
 <text class="sch-value" x="80.0100" y="68.9301" font-size="1.2876" text-anchor="middle" dominant-baseline="central">RASPBERRYPI_BPLUS_</text>
 </g>
-<g class="sch-symbol" data-reference="SW1" data-value="EVQQ" tabindex="0"
- data-bounds="139.2230,147.6050,6.0340,7.6850"
->
-<g transform="translate(142.2400 152.4000)">
-<circle class="sch-graphic" stroke-width="0.3000" cx="-2.5400" cy="-0.0000" r="0.1270" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -0.0000 L1.9050 -1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 2.5400 L-2.5400 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.9050 -4.4450 L-1.9050 -3.1750" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -4.4450 L-1.9050 -4.4450" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -4.4450 L0.0000 -3.1750" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.9050" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -1.2700 L0.0000 -0.6350" />
-<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -4.4450 L0.0000 -4.4450" />
-<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -4.4450 L1.9050 -3.1750" />
-<path class="sch-graphic" stroke-width="0.3000" d="M1.9050 -0.0000 L2.5400 -0.0000" />
-<circle class="sch-graphic" stroke-width="0.3000" cx="2.5400" cy="-0.0000" r="0.1270" />
-<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 2.5400 L2.5400 -0.0000" />
-<line class="sch-pin" x1="-5.0800" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
-<line class="sch-pin" x1="-5.0800" y1="2.5400" x2="-2.5400" y2="2.5400" />
-<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="2.5400" y2="-0.0000" />
-<line class="sch-pin" x1="5.0800" y1="2.5400" x2="2.5400" y2="2.5400" />
-</g>
-<line class="sch-pin-hit" data-reference="SW1" data-pin="A" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" x1="137.1600" y1="152.4000" x2="139.7000" y2="152.4000" />
-<text class="sch-pin-number" x="137.9220" y="153.2500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A</text>
-<text class="sch-pin-name" x="138.9380" y="151.5000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">P</text>
-<line class="sch-pin-hit" data-reference="SW1" data-pin="A'" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000" x1="137.1600" y1="154.9400" x2="139.7000" y2="154.9400" />
-<text class="sch-pin-number" x="137.9220" y="155.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A'</text>
-<text class="sch-pin-name" x="138.9380" y="154.0400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">P1</text>
-<line class="sch-pin-hit" data-reference="SW1" data-pin="B" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="147.3200" y1="152.4000" x2="144.7800" y2="152.4000" />
-<text class="sch-pin-number" x="146.5580" y="151.5500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">B</text>
-<text class="sch-pin-name" x="145.5420" y="153.3000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">S</text>
-<line class="sch-pin-hit" data-reference="SW1" data-pin="B'" data-net="GND" data-run="kicad_file.kicad_sch:147.3200,152.4000" x1="147.3200" y1="154.9400" x2="144.7800" y2="154.9400" />
-<text class="sch-pin-number" x="146.5580" y="154.0900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">B'</text>
-<text class="sch-pin-name" x="145.5420" y="155.8400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">S1</text>
-<text class="sch-ref" x="142.2400" y="146.5550" font-size="2.2000" text-anchor="middle" dominant-baseline="central">SW1</text>
-<text class="sch-value" x="142.2400" y="143.9010" font-size="1.6000" text-anchor="middle" dominant-baseline="central">EVQQ</text>
-</g>
-<g class="sch-symbol" data-reference="FID2" data-value="FIDUCIAL_1MM" tabindex="0"
- data-bounds="267.6200,166.0200,3.2400,3.2400"
->
-<g transform="translate(269.2400 167.6400)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-0.7620 -0.7620 L0.7620 0.7620" />
-<circle class="sch-graphic" stroke-width="0.3000" cx="0.0000" cy="-0.0000" r="1.2700" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.7620 -0.7620 L-0.7620 0.7620" />
-</g>
-<text class="sch-ref" x="269.2400" y="165.6498" font-size="0.8404" text-anchor="middle" dominant-baseline="central">FID2</text>
-<text class="sch-value" x="269.2400" y="164.9146" font-size="0.3024" text-anchor="middle" dominant-baseline="central">1MM</text>
-<text class="sch-value" x="269.2400" y="164.4384" font-size="0.3024" text-anchor="middle" dominant-baseline="central">FIDUCIAL_</text>
-</g>
-<g class="sch-symbol" data-reference="#U$12" data-value="3.3V" tabindex="0"
->
-<g transform="translate(139.7000 43.1800)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$12" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:139.7000,45.7200" x1="139.7000" y1="45.7200" x2="139.7000" y2="43.1800" />
-<text class="sch-pin-number" x="140.5500" y="44.9580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="138.8000" y="43.9420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="139.7000" y="43.1800" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$12</text>
-<text class="sch-value" x="138.3760" y="42.1640" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
-</g>
-<g class="sch-symbol" data-reference="C5" data-value="10uF" tabindex="0"
- data-bounds="200.3100,112.6800,3.2400,3.2400"
->
-<g transform="translate(203.2000 114.3000) rotate(-90.0000)">
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-2.0320" width="2.5400" height="0.5080" />
-<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.2700" y="-1.0160" width="2.5400" height="0.5080" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -2.5400 L0.0000 -1.7780" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.7620 L0.0000 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="C5" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:193.0400,45.7200" x1="198.1200" y1="114.3000" x2="200.6600" y2="114.3000" />
-<line class="sch-pin-hit" data-reference="C5" data-pin="2" data-run="kicad_file.kicad_sch:205.7400,114.3000" x1="205.7400" y1="114.3000" x2="203.2000" y2="114.3000" />
-<text class="sch-ref" x="199.5196" y="114.3000" font-size="1.6809" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 199.5196 114.3000)">C5</text>
-<text class="sch-value" x="197.7764" y="114.3000" font-size="0.9071" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 197.7764 114.3000)">10uF</text>
-</g>
-<g class="sch-symbol" data-reference="#U$17" data-value="GND" tabindex="0"
->
-<g transform="translate(78.7400 180.3400)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$17" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:76.2000,177.8000" x1="78.7400" y1="177.8000" x2="78.7400" y2="180.3400" />
-<text class="sch-pin-number" x="77.8900" y="178.5620" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="79.6400" y="179.5780" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="78.7400" y="180.3400" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$17</text>
-<text class="sch-value" x="77.4160" y="182.8800" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="#U$13" data-value="3.3V" tabindex="0"
->
-<g transform="translate(43.1800 96.5200)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$13" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:43.1800,99.0600" x1="43.1800" y1="99.0600" x2="43.1800" y2="96.5200" />
-<text class="sch-pin-number" x="44.0300" y="98.2980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="42.2800" y="97.2820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="43.1800" y="96.5200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$13</text>
-<text class="sch-value" x="41.8560" y="95.5040" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
-</g>
-<g class="sch-symbol" data-reference="#U$9" data-value="GND" tabindex="0"
->
-<g transform="translate(116.8400 73.6600)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$9" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:116.8400,63.5000" x1="116.8400" y1="71.1200" x2="116.8400" y2="73.6600" />
-<text class="sch-pin-number" x="115.9900" y="71.8820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="117.7400" y="72.8980" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="116.8400" y="73.6600" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$9</text>
-<text class="sch-value" x="115.5160" y="76.2000" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-symbol" data-reference="#U$10" data-value="3.3V" tabindex="0"
->
-<g transform="translate(129.5400 78.7400)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L0.0000 -0.0000" />
-<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L1.2700 1.2700" />
-<line class="sch-pin" x1="0.0000" y1="2.5400" x2="0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$10" data-pin="1" data-net="3.3V" data-run="kicad_file.kicad_sch:129.5400,81.2800" x1="129.5400" y1="81.2800" x2="129.5400" y2="78.7400" />
-<text class="sch-pin-number" x="130.3900" y="80.5180" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="128.6400" y="79.5020" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3.3V</text>
-<text class="sch-ref" x="129.5400" y="78.7400" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$10</text>
-<text class="sch-value" x="128.2160" y="77.7240" font-size="1.2700" text-anchor="start" dominant-baseline="auto">3.3V</text>
-</g>
-<g class="sch-symbol" data-reference="#U$8" data-value="GND" tabindex="0"
->
-<g transform="translate(40.6400 134.6200)">
-<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L1.2700 -0.0000" />
-<line class="sch-pin" x1="0.0000" y1="-2.5400" x2="-0.0000" y2="-0.0000" />
-</g>
-<line class="sch-pin-hit" data-reference="#U$8" data-pin="1" data-net="GND" data-run="kicad_file.kicad_sch:40.6400,88.9000" x1="40.6400" y1="132.0800" x2="40.6400" y2="134.6200" />
-<text class="sch-pin-number" x="39.7900" y="132.8420" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
-<text class="sch-pin-name" x="41.5400" y="133.8580" font-size="1.4000" text-anchor="middle" dominant-baseline="central">GND</text>
-<text class="sch-ref" x="40.6400" y="134.6200" font-size="1.2700" text-anchor="middle" dominant-baseline="central">#U$8</text>
-<text class="sch-value" x="39.3160" y="137.1600" font-size="1.2700" text-anchor="start" dominant-baseline="auto">GND</text>
-</g>
-<g class="sch-global" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200">
-<path class="sch-label-pill" d="M48.2600 94.9050 L56.7260 94.9050 L58.0180 96.5200 L56.7260 98.1350 L48.2600 98.1350 Z" />
-<text class="sch-label-pill-text" x="49.2800" y="96.5200" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO22</text>
-</g>
-<g class="sch-global" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200">
-<path class="sch-label-pill" d="M45.7200 82.2050 L50.9730 82.2050 L52.2650 83.8200 L50.9730 85.4350 L45.7200 85.4350 Z" />
-<text class="sch-label-pill-text" x="46.7400" y="83.8200" font-size="1.7000" text-anchor="start" dominant-baseline="central">SCL</text>
-</g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:45.7200,114.3000">
-<path class="sch-label-pill" d="M48.2600 112.6850 L55.6550 112.6850 L56.9470 114.3000 L55.6550 115.9150 L48.2600 115.9150 Z" />
-<text class="sch-label-pill-text" x="49.2800" y="114.3000" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO5</text>
-</g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:45.7200,116.8400">
-<path class="sch-label-pill" d="M48.2600 115.2250 L55.6550 115.2250 L56.9470 116.8400 L55.6550 118.4550 L48.2600 118.4550 Z" />
-<text class="sch-label-pill-text" x="49.2800" y="116.8400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO6</text>
-</g>
-<g class="sch-global" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600">
-<path class="sch-label-pill" d="M48.2600 84.7450 L55.6550 84.7450 L56.9470 86.3600 L55.6550 87.9750 L48.2600 87.9750 Z" />
-<text class="sch-label-pill-text" x="49.2800" y="86.3600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO4</text>
+<g class="sch-global" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800">
+<path class="sch-label-pill" d="M45.7200 79.6650 L50.9730 79.6650 L52.2650 81.2800 L50.9730 82.8950 L45.7200 82.8950 Z" />
+<text class="sch-label-pill-text" x="46.7400" y="81.2800" font-size="1.7000" text-anchor="start" dominant-baseline="central">SDA</text>
 </g>
 <g class="sch-global" data-net="GPIO6" data-run="kicad_file.kicad_sch:127.0000,152.4000">
 <path class="sch-label-pill" d="M127.0000 150.7850 L134.3950 150.7850 L135.6870 152.4000 L134.3950 154.0150 L127.0000 154.0150 Z" />
 <text class="sch-label-pill-text" x="128.0200" y="152.4000" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO6</text>
 </g>
+<g class="sch-global" data-net="RST" data-run="kicad_file.kicad_sch:198.1200,78.7400">
+<path class="sch-label-pill" d="M198.1200 77.1250 L203.3730 77.1250 L204.6650 78.7400 L203.3730 80.3550 L198.1200 80.3550 Z" />
+<text class="sch-label-pill-text" x="199.1400" y="78.7400" font-size="1.7000" text-anchor="start" dominant-baseline="central">RST</text>
+</g>
+<g class="sch-global" data-net="GPIO4" data-run="kicad_file.kicad_sch:48.2600,86.3600">
+<path class="sch-label-pill" d="M48.2600 84.7450 L55.6550 84.7450 L56.9470 86.3600 L55.6550 87.9750 L48.2600 87.9750 Z" />
+<text class="sch-label-pill-text" x="49.2800" y="86.3600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO4</text>
+</g>
 <g class="sch-global" data-net="GPIO27" data-run="kicad_file.kicad_sch:48.2600,93.9800">
 <path class="sch-label-pill" d="M48.2600 92.3650 L56.7260 92.3650 L58.0180 93.9800 L56.7260 95.5950 L48.2600 95.5950 Z" />
 <text class="sch-label-pill-text" x="49.2800" y="93.9800" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO27</text>
 </g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:48.2600,167.6400">
-<path class="sch-label-pill" d="M50.8000 166.0250 L59.2660 166.0250 L60.5580 167.6400 L59.2660 169.2550 L50.8000 169.2550 Z" />
-<text class="sch-label-pill-text" x="51.8200" y="167.6400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO27</text>
-</g>
-<g class="sch-global" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400">
-<path class="sch-label-pill" d="M48.2600 89.8250 L56.7260 89.8250 L58.0180 91.4400 L56.7260 93.0550 L48.2600 93.0550 Z" />
-<text class="sch-label-pill-text" x="49.2800" y="91.4400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO17</text>
-</g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:73.6600,139.7000" transform="rotate(-90.0000 73.6600 152.4000)">
-<path class="sch-label-pill" d="M73.6600 150.7850 L82.1260 150.7850 L83.4180 152.4000 L82.1260 154.0150 L73.6600 154.0150 Z" />
-<text class="sch-label-pill-text" x="74.6800" y="152.4000" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO17</text>
-</g>
-<g class="sch-global" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600">
-<path class="sch-label-pill" d="M137.1600 59.3450 L142.4130 59.3450 L143.7050 60.9600 L142.4130 62.5750 L137.1600 62.5750 Z" />
-<text class="sch-label-pill-text" x="138.1800" y="60.9600" font-size="1.7000" text-anchor="start" dominant-baseline="central">RST</text>
-</g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:99.0600,96.5200">
-<path class="sch-label-pill" d="M101.6000 94.9050 L110.0660 94.9050 L111.3580 96.5200 L110.0660 98.1350 L101.6000 98.1350 Z" />
-<text class="sch-label-pill-text" x="102.6200" y="96.5200" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO23</text>
-</g>
-<g class="sch-global" data-run="kicad_file.kicad_sch:86.3600,167.6400">
-<path class="sch-label-pill" d="M88.9000 166.0250 L97.3660 166.0250 L98.6580 167.6400 L97.3660 169.2550 L88.9000 169.2550 Z" />
-<text class="sch-label-pill-text" x="89.9200" y="167.6400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO23</text>
-</g>
-<g class="sch-global" data-net="SDA" data-run="kicad_file.kicad_sch:45.7200,81.2800">
-<path class="sch-label-pill" d="M45.7200 79.6650 L50.9730 79.6650 L52.2650 81.2800 L50.9730 82.8950 L45.7200 82.8950 Z" />
-<text class="sch-label-pill-text" x="46.7400" y="81.2800" font-size="1.7000" text-anchor="start" dominant-baseline="central">SDA</text>
-</g>
-<g class="sch-global" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000">
-<path class="sch-label-pill" d="M198.1200 87.2850 L203.3730 87.2850 L204.6650 88.9000 L203.3730 90.5150 L198.1200 90.5150 Z" />
-<text class="sch-label-pill-text" x="199.1400" y="88.9000" font-size="1.7000" text-anchor="start" dominant-baseline="central">SCL</text>
+<g class="sch-global" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" transform="rotate(-90.0000 73.6600 187.9600)">
+<path class="sch-label-pill" d="M73.6600 186.3450 L82.1260 186.3450 L83.4180 187.9600 L82.1260 189.5750 L73.6600 189.5750 Z" />
+<text class="sch-label-pill-text" x="74.6800" y="187.9600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO22</text>
 </g>
 <g class="sch-global" data-run="kicad_file.kicad_sch:83.8200,162.5600">
 <path class="sch-label-pill" d="M88.9000 160.9450 L96.2950 160.9450 L97.5870 162.5600 L96.2950 164.1750 L88.9000 164.1750 Z" />
 <text class="sch-label-pill-text" x="89.9200" y="162.5600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO4</text>
 </g>
-<g class="sch-global" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800">
-<path class="sch-label-pill" d="M127.0000 168.5650 L134.3950 168.5650 L135.6870 170.1800 L134.3950 171.7950 L127.0000 171.7950 Z" />
-<text class="sch-label-pill-text" x="128.0200" y="170.1800" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO5</text>
+<g class="sch-global" data-run="kicad_file.kicad_sch:86.3600,167.6400">
+<path class="sch-label-pill" d="M88.9000 166.0250 L97.3660 166.0250 L98.6580 167.6400 L97.3660 169.2550 L88.9000 169.2550 Z" />
+<text class="sch-label-pill-text" x="89.9200" y="167.6400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO23</text>
 </g>
-<g class="sch-global" data-net="RST" data-run="kicad_file.kicad_sch:198.1200,78.7400">
-<path class="sch-label-pill" d="M198.1200 77.1250 L203.3730 77.1250 L204.6650 78.7400 L203.3730 80.3550 L198.1200 80.3550 Z" />
-<text class="sch-label-pill-text" x="199.1400" y="78.7400" font-size="1.7000" text-anchor="start" dominant-baseline="central">RST</text>
+<g class="sch-global" data-net="GPIO17" data-run="kicad_file.kicad_sch:48.2600,91.4400">
+<path class="sch-label-pill" d="M48.2600 89.8250 L56.7260 89.8250 L58.0180 91.4400 L56.7260 93.0550 L48.2600 93.0550 Z" />
+<text class="sch-label-pill-text" x="49.2800" y="91.4400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO17</text>
 </g>
 <g class="sch-global" data-net="SDA" data-run="kicad_file.kicad_sch:198.1200,91.4400">
 <path class="sch-label-pill" d="M198.1200 89.8250 L203.3730 89.8250 L204.6650 91.4400 L203.3730 93.0550 L198.1200 93.0550 Z" />
 <text class="sch-label-pill-text" x="199.1400" y="91.4400" font-size="1.7000" text-anchor="start" dominant-baseline="central">SDA</text>
 </g>
-<g class="sch-global" data-net="GPIO22" data-run="kicad_file.kicad_sch:73.6600,180.3400" transform="rotate(-90.0000 73.6600 187.9600)">
-<path class="sch-label-pill" d="M73.6600 186.3450 L82.1260 186.3450 L83.4180 187.9600 L82.1260 189.5750 L73.6600 189.5750 Z" />
-<text class="sch-label-pill-text" x="74.6800" y="187.9600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO22</text>
+<g class="sch-global" data-run="kicad_file.kicad_sch:99.0600,96.5200">
+<path class="sch-label-pill" d="M101.6000 94.9050 L110.0660 94.9050 L111.3580 96.5200 L110.0660 98.1350 L101.6000 98.1350 Z" />
+<text class="sch-label-pill-text" x="102.6200" y="96.5200" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO23</text>
+</g>
+<g class="sch-global" data-net="GPIO22" data-run="kicad_file.kicad_sch:48.2600,96.5200">
+<path class="sch-label-pill" d="M48.2600 94.9050 L56.7260 94.9050 L58.0180 96.5200 L56.7260 98.1350 L48.2600 98.1350 Z" />
+<text class="sch-label-pill-text" x="49.2800" y="96.5200" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO22</text>
+</g>
+<g class="sch-global" data-run="kicad_file.kicad_sch:73.6600,139.7000" transform="rotate(-90.0000 73.6600 152.4000)">
+<path class="sch-label-pill" d="M73.6600 150.7850 L82.1260 150.7850 L83.4180 152.4000 L82.1260 154.0150 L73.6600 154.0150 Z" />
+<text class="sch-label-pill-text" x="74.6800" y="152.4000" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO17</text>
+</g>
+<g class="sch-global" data-net="GPIO5" data-run="kicad_file.kicad_sch:127.0000,170.1800">
+<path class="sch-label-pill" d="M127.0000 168.5650 L134.3950 168.5650 L135.6870 170.1800 L134.3950 171.7950 L127.0000 171.7950 Z" />
+<text class="sch-label-pill-text" x="128.0200" y="170.1800" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO5</text>
+</g>
+<g class="sch-global" data-net="SCL" data-run="kicad_file.kicad_sch:45.7200,83.8200">
+<path class="sch-label-pill" d="M45.7200 82.2050 L50.9730 82.2050 L52.2650 83.8200 L50.9730 85.4350 L45.7200 85.4350 Z" />
+<text class="sch-label-pill-text" x="46.7400" y="83.8200" font-size="1.7000" text-anchor="start" dominant-baseline="central">SCL</text>
+</g>
+<g class="sch-global" data-net="RST" data-run="kicad_file.kicad_sch:137.1600,60.9600">
+<path class="sch-label-pill" d="M137.1600 59.3450 L142.4130 59.3450 L143.7050 60.9600 L142.4130 62.5750 L137.1600 62.5750 Z" />
+<text class="sch-label-pill-text" x="138.1800" y="60.9600" font-size="1.7000" text-anchor="start" dominant-baseline="central">RST</text>
+</g>
+<g class="sch-global" data-net="SCL" data-run="kicad_file.kicad_sch:198.1200,88.9000">
+<path class="sch-label-pill" d="M198.1200 87.2850 L203.3730 87.2850 L204.6650 88.9000 L203.3730 90.5150 L198.1200 90.5150 Z" />
+<text class="sch-label-pill-text" x="199.1400" y="88.9000" font-size="1.7000" text-anchor="start" dominant-baseline="central">SCL</text>
+</g>
+<g class="sch-global" data-run="kicad_file.kicad_sch:45.7200,116.8400">
+<path class="sch-label-pill" d="M48.2600 115.2250 L55.6550 115.2250 L56.9470 116.8400 L55.6550 118.4550 L48.2600 118.4550 Z" />
+<text class="sch-label-pill-text" x="49.2800" y="116.8400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO6</text>
+</g>
+<g class="sch-global" data-run="kicad_file.kicad_sch:45.7200,114.3000">
+<path class="sch-label-pill" d="M48.2600 112.6850 L55.6550 112.6850 L56.9470 114.3000 L55.6550 115.9150 L48.2600 115.9150 Z" />
+<text class="sch-label-pill-text" x="49.2800" y="114.3000" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO5</text>
+</g>
+<g class="sch-global" data-run="kicad_file.kicad_sch:48.2600,167.6400">
+<path class="sch-label-pill" d="M50.8000 166.0250 L59.2660 166.0250 L60.5580 167.6400 L59.2660 169.2550 L50.8000 169.2550 Z" />
+<text class="sch-label-pill-text" x="51.8200" y="167.6400" font-size="1.7000" text-anchor="start" dominant-baseline="central">GPIO27</text>
 </g>
 </g>
 </svg>

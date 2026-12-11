@@ -1,17 +1,123 @@
 {
   "project": "workbook",
-  "board_sha256": "009165cdef918fc5521833cf752b85b15ab8a6a086fd246bc13bdd1ae8873093",
+  "board_sha256": "6599afcc9333ef04384daba177dde1837e8e2d2497dfa4a0bfe546a569de71c2",
   "model_source": "oomp_electronic_version_5",
   "placements": [
     {
-      "reference": "FID3",
-      "footprint_uuid": "0057e8ce-1128-467b-9d09-6d39b51e9b9d",
+      "reference": "IC2",
+      "footprint_uuid": "10809ead-43bd-47c3-a4a6-1d1e43f3f07c",
+      "oomp_id": null,
+      "status": "unmatched"
+    },
+    {
+      "reference": "C3",
+      "footprint_uuid": "17636958-d56c-4719-92c4-0de7c239408a",
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
+        }
+      ]
+    },
+    {
+      "reference": "PLABEL10",
+      "footprint_uuid": "23e5dacb-4833-4acd-b407-bc068e9e9ba5",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "C4",
+      "footprint_uuid": "24657ba1-9ff7-4708-adf3-70e57f648ccc",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.075,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+          "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+        }
+      ]
+    },
+    {
+      "reference": "PLABEL4",
+      "footprint_uuid": "25064423-7202-4cbc-963c-6454fc7c0146",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL5",
+      "footprint_uuid": "2c5c5c88-1a56-48cd-aee7-a41a80116452",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$4",
+      "footprint_uuid": "43a95600-69a7-45bc-a6b0-30e4ee0349dc",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL0",
+      "footprint_uuid": "481e0da2-9894-4424-88cb-8c59724b970a",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "D1",
+      "footprint_uuid": "65ada372-a94c-4ad7-8be0-6cfc93f91dec",
+      "oomp_id": "electronic_led_0603_green",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0375,
+      "models": [
+        {
+          "path": "LED_SMD.3dshapes/LED_0603_1608Metric.step",
+          "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
+        }
+      ]
+    },
+    {
+      "reference": "JP1",
+      "footprint_uuid": "70fc2e43-8c14-4354-b38b-039d7347c45e",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_6_pin",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin/data/model_3d.step",
+          "sha256": "942fecea9fd90e4d0d1b8f120518e5c1f00686d6282cccc5484aca34bc872897"
+        }
+      ]
+    },
+    {
+      "reference": "JP2",
+      "footprint_uuid": "75f95570-2c1e-4ba6-aa11-e28afa4d211c",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin/data/model_3d.step",
+          "sha256": "fcf9096856a4a0bb633be095635452b32df8b586408859341b8ac05779009e69"
+        }
+      ]
+    },
+    {
+      "reference": "U$2",
+      "footprint_uuid": "812b8a22-0592-47fa-a19c-2549036dec7f",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "R1",
-      "footprint_uuid": "03e3cb64-a529-4df7-8d08-3ced601af71a",
+      "footprint_uuid": "8911f160-fe00-4b93-afda-d39f2f6ff8f8",
       "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
       "status": "placed",
       "side": "F.Cu",
@@ -24,26 +130,20 @@
       ]
     },
     {
-      "reference": "U$2",
-      "footprint_uuid": "0aae27e2-108b-4485-ba18-cc4a932adf4d",
+      "reference": "PLABEL9",
+      "footprint_uuid": "95577613-d0c3-4e18-bf82-bda9128320dd",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "U$4",
-      "footprint_uuid": "0f190f0b-013b-4717-87fa-cc5f77ef56ba",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL4",
-      "footprint_uuid": "190131e6-e3d5-42fa-a992-9caa4bb7a4e5",
+      "reference": "FID3",
+      "footprint_uuid": "a930b6a8-558d-4199-8027-ed7a3a7ea9eb",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "CONN4",
-      "footprint_uuid": "2067f75c-53b3-4df0-bc26-a5de3f59d019",
+      "footprint_uuid": "a953fcc8-6adf-42be-8fae-96263718d5f2",
       "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb",
       "status": "placed",
       "side": "F.Cu",
@@ -56,20 +156,104 @@
       ]
     },
     {
-      "reference": "PLABEL9",
-      "footprint_uuid": "2077af95-9a1a-4864-9564-a470e16c097e",
+      "reference": "FID4",
+      "footprint_uuid": "ae691021-0559-4a54-afd8-65e1bee6aec9",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "PLABEL5",
-      "footprint_uuid": "20c641db-a380-489c-9d5f-25cd24687083",
+      "reference": "U$20",
+      "footprint_uuid": "b1136f16-60b6-401d-ba7c-5e4633a8e8a5",
+      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL2",
+      "footprint_uuid": "b1ec3327-1c40-4a82-9933-0936c2378f3f",
       "oomp_id": null,
       "status": "excluded"
+    },
+    {
+      "reference": "R2",
+      "footprint_uuid": "bddb7aa8-4067-416c-9c95-1d558170b5a2",
+      "oomp_id": "electronic_resistor_0603_10000_ohm",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.025,
+      "models": [
+        {
+          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+        }
+      ]
+    },
+    {
+      "reference": "U$25",
+      "footprint_uuid": "c2c6189f-8cf3-4e35-8234-1a7f06d4f938",
+      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+      "status": "excluded"
+    },
+    {
+      "reference": "U$21",
+      "footprint_uuid": "c9c91b98-f9a9-4c7c-acd3-6caf96453022",
+      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL7",
+      "footprint_uuid": "ca5b58de-ce3e-462b-b8b1-637ce4c30c26",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "CONN3",
+      "footprint_uuid": "d1342aa9-ff8a-4564-be8c-153b2bd153da",
+      "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0167,
+      "models": [
+        {
+          "path": "Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step",
+          "sha256": "4b0f89a75d3758add0041ca9e5ded3a780c23ef4e3e99bcc398b41177dff5d0f"
+        }
+      ]
+    },
+    {
+      "reference": "C1",
+      "footprint_uuid": "d4130276-1afe-4aa6-a24c-2336cc53d9d8",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.075,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+          "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+        }
+      ]
+    },
+    {
+      "reference": "PLABEL1",
+      "footprint_uuid": "d4166347-855e-4566-91f0-248a7141c065",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL6",
+      "footprint_uuid": "d4ff80bb-e408-40b2-8f7e-117e8379a72c",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "X1",
+      "footprint_uuid": "db4613d0-f435-49fe-9188-cc32b89f0a40",
+      "oomp_id": null,
+      "status": "unmatched"
     },
     {
       "reference": "JP3",
-      "footprint_uuid": "251a7ef5-200b-43fb-8985-c2deb0d8e241",
+      "footprint_uuid": "dec1b3cd-1289-478f-a618-fcb270e4ab31",
       "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
       "status": "placed",
       "side": "F.Cu",
@@ -83,269 +267,85 @@
     },
     {
       "reference": "PLABEL3",
-      "footprint_uuid": "27623bb1-82d8-4d7d-8aac-3cc32b169d87",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "C3",
-      "footprint_uuid": "2d630f1f-98f2-4bc4-9238-47a4f9ef99dd",
-      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
-          "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c"
-        }
-      ]
-    },
-    {
-      "reference": "C1",
-      "footprint_uuid": "34048170-46d5-4751-9007-f50579c2e22b",
-      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.075,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
-          "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
-        }
-      ]
-    },
-    {
-      "reference": "PLABEL10",
-      "footprint_uuid": "3648afc8-940b-471b-82e1-d7027b0c2b70",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL8",
-      "footprint_uuid": "3860c2bb-6933-492d-83ef-f9ad69eeaed8",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "IC2",
-      "footprint_uuid": "594acfd0-a35d-4590-a064-22607e287d7f",
-      "oomp_id": null,
-      "status": "unmatched"
-    },
-    {
-      "reference": "D1",
-      "footprint_uuid": "5dc4be1b-4f47-4ab4-93ae-7e2dedc9029c",
-      "oomp_id": "electronic_led_0603_green",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0375,
-      "models": [
-        {
-          "path": "LED_SMD.3dshapes/LED_0603_1608Metric.step",
-          "sha256": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d"
-        }
-      ]
-    },
-    {
-      "reference": "C4",
-      "footprint_uuid": "5e31a470-a70b-44b8-8379-44b13a75f6ae",
-      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.075,
-      "models": [
-        {
-          "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
-          "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
-        }
-      ]
-    },
-    {
-      "reference": "PLABEL0",
-      "footprint_uuid": "63173622-0ed0-4177-b84c-649ab792f319",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "CONN3",
-      "footprint_uuid": "786cfc79-087a-4696-a331-8c9886ce8321",
-      "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0167,
-      "models": [
-        {
-          "path": "Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step",
-          "sha256": "4b0f89a75d3758add0041ca9e5ded3a780c23ef4e3e99bcc398b41177dff5d0f"
-        }
-      ]
-    },
-    {
-      "reference": "U$25",
-      "footprint_uuid": "87481250-9b31-47da-8a82-791647ea67ad",
-      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
-      "status": "excluded"
-    },
-    {
-      "reference": "JP1",
-      "footprint_uuid": "8e4bb87d-669c-4a72-9d92-00057ca499ea",
-      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_6_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin/data/model_3d.step",
-          "sha256": "942fecea9fd90e4d0d1b8f120518e5c1f00686d6282cccc5484aca34bc872897"
-        }
-      ]
-    },
-    {
-      "reference": "PLABEL6",
-      "footprint_uuid": "9d6ef691-6332-47d7-9bf7-2f082dcbf93a",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL2",
-      "footprint_uuid": "a51df351-c4bb-4c1d-9dea-8264ffd44b70",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$20",
-      "footprint_uuid": "a77626da-2902-4273-a88a-17cc11dea63e",
-      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL7",
-      "footprint_uuid": "a95713d0-f0f8-4300-9066-202f979cbfd0",
+      "footprint_uuid": "e6978e06-97f4-4baa-8ebd-84b53f65f3e6",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "U$27",
-      "footprint_uuid": "adefd3ee-4455-452e-b5a1-a8a1059f5f92",
+      "footprint_uuid": "fbb33d73-ac2f-4994-be74-e5bc06c903b6",
       "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
       "status": "excluded"
     },
     {
-      "reference": "PLABEL1",
-      "footprint_uuid": "b29dcf20-06b0-4aef-a44b-b810b048f6db",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "FID4",
-      "footprint_uuid": "bd0d0811-0d28-4c87-bc27-e4190c413236",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "JP2",
-      "footprint_uuid": "c219b334-bf3f-4bab-a6a9-34e7340cf0b1",
-      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.0,
-      "models": [
-        {
-          "path": "parts/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin/data/model_3d.step",
-          "sha256": "fcf9096856a4a0bb633be095635452b32df8b586408859341b8ac05779009e69"
-        }
-      ]
-    },
-    {
-      "reference": "U$21",
-      "footprint_uuid": "ca0b6521-6af2-4603-a899-12c2cc5b2d49",
-      "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
-      "status": "excluded"
-    },
-    {
-      "reference": "R2",
-      "footprint_uuid": "db5db9c5-d8e8-4b2a-968f-810ed194c895",
-      "oomp_id": "electronic_resistor_0603_10000_ohm",
-      "status": "placed",
-      "side": "F.Cu",
-      "pad_error_mm": 0.025,
-      "models": [
-        {
-          "path": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
-          "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
-        }
-      ]
-    },
-    {
-      "reference": "X1",
-      "footprint_uuid": "fb2878be-a7ce-403a-a8f1-24e819c56511",
-      "oomp_id": null,
-      "status": "unmatched"
-    },
-    {
-      "reference": "PLABEL11",
-      "footprint_uuid": "12cbbe2c-2e5e-4f9f-a720-8bdd3a40d333",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "SJ1",
-      "footprint_uuid": "4b78bfc2-4877-4935-b960-3319c91a278f",
+      "reference": "PLABEL8",
+      "footprint_uuid": "fd214e1d-abe6-4cf7-9f3f-8d6e70a253e5",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "U$8",
-      "footprint_uuid": "73a5d8cf-0818-4f92-8b4a-e6f5385c6e6e",
+      "footprint_uuid": "0236895e-602a-458c-8819-24652dd00a2e",
       "oomp_id": null,
       "status": "excluded"
     },
     {
-      "reference": "PLABEL12",
-      "footprint_uuid": "7a3068fc-5883-41c7-91b0-f27408623e94",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL14",
-      "footprint_uuid": "7a952ed2-e520-4614-aa21-b21decfc7ad1",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL13",
-      "footprint_uuid": "81c434f0-4188-4796-82cb-1439871a81d7",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$7",
-      "footprint_uuid": "9ff336ac-9532-42a1-9c1d-3756eb686546",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$5",
-      "footprint_uuid": "c0bb43cf-551d-4fd4-a7fb-a33c453190b7",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "PLABEL15",
-      "footprint_uuid": "c14ef15e-ef4f-40f8-aae0-f73bdbb6bb80",
-      "oomp_id": null,
-      "status": "excluded"
-    },
-    {
-      "reference": "U$32",
-      "footprint_uuid": "ce304f15-2207-43cb-98c6-8ee009154f0b",
+      "reference": "SJ1",
+      "footprint_uuid": "4af691ac-5aea-421e-9094-233c51d45e97",
       "oomp_id": null,
       "status": "excluded"
     },
     {
       "reference": "U$31",
-      "footprint_uuid": "e2eb82e7-ad08-483e-bf1a-dc32a559f966",
+      "footprint_uuid": "5459e565-2a16-4843-b848-1301d5b89337",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL15",
+      "footprint_uuid": "636d2dd4-9097-4eca-8fb3-ab79d57c2020",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL11",
+      "footprint_uuid": "b27e0608-52ca-4753-a1bf-efdac1784a8a",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$7",
+      "footprint_uuid": "b3298ce4-a347-4511-81c5-aeb744480089",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL14",
+      "footprint_uuid": "b54b26b8-bb16-4503-aa98-9361052c4e27",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL12",
+      "footprint_uuid": "d2a9fe9b-dc88-4c50-9ac9-4d99105e7db3",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$32",
+      "footprint_uuid": "e141991e-cab6-40d9-8e11-688dc46db9f3",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "U$5",
+      "footprint_uuid": "efbedca1-4313-49fa-96b7-a190e0a428d4",
+      "oomp_id": null,
+      "status": "excluded"
+    },
+    {
+      "reference": "PLABEL13",
+      "footprint_uuid": "f4cfabdd-f857-4c23-a656-c5e48ac3917f",
       "oomp_id": null,
       "status": "excluded"
     }
