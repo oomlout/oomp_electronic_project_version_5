@@ -90,10 +90,10 @@ function Invoke-LoggedBoard([System.IO.DirectoryInfo]$Directory) {
     return $code
 }
 
-if ($Action -in 'convert','match','clear-match' -and $Board -eq 'all') {
+if ($Action -eq 'match' -or ($Action -in 'convert','clear-match' -and $Board -eq 'all')) {
     # Pipe console streams explicitly for the bundled KiCad Python on Windows.
     $ErrorActionPreference = 'Continue'
-    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') all --action $Action --github-checkpoints 2>&1 |
+    & $python -u (Join-Path $root 'action_run_normalized_eagle.py') $Board --action $Action --github-checkpoints 2>&1 |
         ForEach-Object { [Console]::WriteLine([string]$_) }
     exit $LASTEXITCODE
 }

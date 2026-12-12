@@ -111,7 +111,7 @@ processing another board.
 | --- | --- | --- |
 | `full` | `action_main.bat` | Runs conversion, extraction, matching, documentation, interactive BOM, fabrication, renders and the board README. |
 | `convert` | `action_convert_only.bat` | Verifies the source manifest and publishes imported Eagle or native KiCad files under `original_converted/`. |
-| `match` | `action_match_only.bat` | Skips boards whose extraction and matching inputs and saved results are current. Rebuilds missing match reports or analysis. |
+| `match` | `action_match_only.bat`, `action_generate_no_render.bat` | Reads converted KiCad sources and refreshes match results. Reuses boards whose inputs and saved results are current. |
 | `clear-match` | `action_clear_match_only.bat` | Clears the three published match reports (matches, part counts and unmatched parts). Defaults to all boards, or accepts one board folder. Run `action_match_only.bat` afterwards to extract and match again. |
 | `render` | `action_render.bat` | Uses the converted board and saved match analysis to generate five board views and placement coverage. |
 | `readme` | `action_make_readme.bat` | Rebuilds the board-root README from published matches and available presentation and fabrication outputs. |
@@ -130,6 +130,35 @@ fresh board, run `convert` before `match`. After `match`, you can run `render`
 and `readme` independently. Run `readme` after `render` to include the new
 images. If the local match analysis was removed from `data_not_in_git/`,
 run `match` to recreate it for rendering.
+
+### Extract and match without rendering
+
+Run `action_generate_no_render.bat` to match all boards with converted KiCad
+sources. Pass a board folder or use `--filter` to match part of a folder name.
+
+```powershell
+.\action_generate_no_render.bat --work-minutes 20 --seed 42
+.\action_generate_no_render.bat --filter adafruit_rgb_lcd_shield
+```
+
+The queue visits boards in folder-name order by default. `--seed` shuffles the
+order reproducibly. `--work-minutes` limits when new boards can start and the
+current board finishes. Use `--force` to rebuild current match results.
+
+Matching reads `oomp_normalized/original_converted/working.kicad_pcb` and the
+saved schematic when available. It updates `oomp_normalized/oomp/matches.json`
+and the `part_counts.json` and `unmatched_parts.json` files under
+`oomp_normalized/presentation/`. Full analysis stays in `data_not_in_git/`.
+
+The latest matching pass writes `build/normalized_match/build_result.json` with
+completed, reused, skipped, failed and pending boards. Its
+`quick_wins.json` ranks review items from the completed and reused boards in
+that pass. The legacy generator writes its own reports under `report/`.
+
+The batch launcher uses the Git checkpoints described above. Pass
+`--no-github-checkpoints` to run matching locally without Git publication.
+
+### Legacy workbook commands
 
 Copy its ID from a project page. For example:
 
@@ -166,9 +195,6 @@ between jobs and resume from local checkpoints under `build/workbooks/`.
 ```powershell
 # Give all ready matching and asset stages a 20-minute window to start jobs.
 .\action_generate.bat --work-minutes 20 --seed 42
-
-# Extract and match boards without generating drawings or renders.
-.\action_generate_no_render.bat --work-minutes 20 --seed 42
 
 # Check saved progress from a second terminal while the queue runs.
 .\action_generate.bat --status

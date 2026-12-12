@@ -1,4 +1,7 @@
+import subprocess
 from unittest.mock import Mock
+
+import pytest
 
 import action_run_normalized_eagle as runner
 
@@ -51,9 +54,51 @@ def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):
     original = normalized/'original'
     original.mkdir()
     (original/'source_manifest.yaml').write_text('{}')
+    unconverted = tmp_path/'parts/oomp_project_unconverted'
+    (unconverted/'oomp_normalized/original').mkdir(parents=True)
+    (unconverted/'oomp_normalized/original/source_manifest.yaml').write_text('{}')
     with monkeypatch.context() as local:
         local.setattr(runner, 'ROOT', tmp_path)
         assert runner.match_queue('match', None) == 0
+    reports = tmp_path/'build/normalized_match'
+    result = runner.load_json(reports/'build_result.json')
+    assert result['counts'] == {'current': 1, 'skipped': 1}
+    reused, skipped = result['jobs']
+    assert all((tmp_path/path).is_file() for path in reused['outputs'])
+    assert skipped['project'] == unconverted.name
+    assert skipped['reason'] == 'Run action_convert_only.bat first'
+    review = runner.load_json(reports/'quick_wins.json')
+    assert review['completed_boards_by_stage'] == {'match': 1}
     log, = (board/'log').glob('run-*.log')
     assert 'Skipped matching' in log.read_text(encoding='utf-8')
     assert len(list(runs.glob('run-*'))) == 3
+
+
+def test_match_publication_without_local_ledger(tmp_path, monkeypatch):
+    monkeypatch.setattr(runner, 'ROOT', tmp_path)
+    board = tmp_path/'parts/oomp_project_example'
+    normalized = board/'oomp_normalized'
+    run = board/'data_not_in_git/run-example'
+    for name in runner.MATCH_OUTPUTS:
+        runner.save_json(normalized/name, {'result': 'committed'})
+        runner.save_json(run/'publish'/name, {'result': 'regenerated'})
+
+    def git(*args):
+        subprocess.run(['git', *args], cwd=tmp_path, check=True, capture_output=True, stdin=subprocess.DEVNULL)
+
+    git('init', '-q')
+    git('config', 'core.autocrlf', 'false')
+    git('add', str(normalized))
+    git('-c', 'user.name=Test', '-c', 'user.email=test@example.com', '-c', 'commit.gpgsign=false',
+        'commit', '-qm', 'Saved match results')
+
+    edited = normalized/runner.MATCH_OUTPUTS[-1]
+    runner.save_json(edited, {'result': 'local edit'})
+    with pytest.raises(RuntimeError, match='Existing output has local changes'):
+        runner.publish_outputs(board, run, runner.MATCH_OUTPUTS)
+    assert runner.load_json(edited) == {'result': 'local edit'}
+    assert runner.load_json(normalized/runner.MATCH_OUTPUTS[0]) == {'result': 'committed'}
+
+    git('restore', '--', str(edited))
+    runner.publish_outputs(board, run, runner.MATCH_OUTPUTS)
+    assert all(runner.load_json(normalized/name) == {'result': 'regenerated'} for name in runner.MATCH_OUTPUTS)

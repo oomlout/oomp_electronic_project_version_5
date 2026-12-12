@@ -1,8 +1,11 @@
 """Build a normalized board or refresh one set of published outputs."""
 import argparse
+from collections import Counter, defaultdict
 from contextlib import redirect_stdout, redirect_stderr
 from datetime import datetime
 import hashlib
+import math
+import random
 import re
 import shutil
 import subprocess
@@ -19,7 +22,7 @@ from kicad_agents.kicad_cli import find_kicad_cli, supports_project_import
 from kicad_agents.normalized_readme import board_readme
 from kicad_agents.oomp_assembly import blender_executable
 from kicad_agents.project_git_action import referenced_sheets
-from kicad_agents.review_log import print_match_report, read_evidence
+from kicad_agents.review_log import group_key, print_match_report, read_evidence, review_result
 from kicad_agents.work_queue import FileHashes, activity, load_json, progress, queue_lock, run_queue, save_json
 from kicad_agents.workbook_stages import WorkbookStages
 
@@ -205,6 +208,18 @@ def collect_outputs(board, run, work):
                                       load_json(data/'blender/coverage.json')), encoding='utf-8')
 
 
+def matches_committed_output(path, digest):
+    if not path.is_relative_to(ROOT):
+        return False
+    relative = path.relative_to(ROOT).as_posix()
+    try:
+        result = subprocess.run(['git', 'cat-file', 'blob', f'HEAD:{relative}'], cwd=ROOT,
+                                stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    except FileNotFoundError:
+        return False
+    return result.returncode == 0 and hashlib.sha256(result.stdout).hexdigest() == digest
+
+
 def publish_outputs(board, run, published=('original_converted', 'oomp', 'presentation', 'README.md'),
                     *, inputs=None, checkpoint_pending=False):
     normalized = board/'oomp_normalized'
@@ -223,6 +238,10 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
             old = (old or {}).get(filename)
         if path.exists():
             actual = digest(path)
+            # A fresh checkout can have committed reports but no local publication ledger.
+            if old is None and published == MATCH_OUTPUTS and isinstance(actual, str):
+                if matches_committed_output(path, actual):
+                    old = actual
             if actual != old and not (name == 'original_converted' and isinstance(old, dict)
                                       and isinstance(actual, dict) and actual.items() <= old.items()):
                 raise RuntimeError(f'Existing output has local changes: {path}. New output is in {run / "publish"}')
@@ -454,7 +473,7 @@ class BoardLog:
         self.terminal.flush()
 
 
-def run_logged_action(board, mode, checkpoints, files=None):
+def run_logged_action(board, mode, checkpoints, files=None, *, force=False):
     logs = board/'log'
     logs.mkdir(exist_ok=True)
     path = logs/f'run-{datetime.now():%Y%m%d-%H%M%S-%f}.log'
@@ -468,7 +487,7 @@ def run_logged_action(board, mode, checkpoints, files=None):
             code = 1
             status = None
             try:
-                status = run_action(board, mode, checkpoints, files)
+                status = run_action(board, mode, checkpoints, files, force=force)
                 code = 0
             except KeyboardInterrupt:
                 code = 130
@@ -476,7 +495,8 @@ def run_logged_action(board, mode, checkpoints, files=None):
             except SystemExit as error:
                 code = error.code
                 raise
-            except Exception:
+            except Exception as error:
+                status = str(error)
                 traceback.print_exc()
             finally:
                 progress(f'Finished in {time.monotonic() - start:.1f}s with exit code {code}')
@@ -527,36 +547,94 @@ def conversion_queue():
     return 1 if failed or not (completed or current) else 0
 
 
-def match_queue(mode, checkpoints):
-    boards = sorted(board for board in (ROOT/'parts').glob('oomp_project_*') if board.is_dir())
-    files = FileHashes()
-    completed = skipped = 0
+def match_queue(mode, checkpoints, *, board=None, filter_text='', minutes=None, seed=None, force=False):
+    boards = [board] if board else sorted(
+        part for part in (ROOT/'parts').glob('oomp_project_*') if part.is_dir() and filter_text in part.name)
+    if seed is not None:
+        random.Random(seed).shuffle(boards)
+    if mode == 'match':
+        report_dir = ROOT/'build/normalized_match'
+        with queue_lock(report_dir):
+            return run_match_queue(boards, checkpoints, report_dir, minutes, seed, force, single=board is not None)
+
     failed = []
-    if checkpoints:
-        checkpoint_call(checkpoints.resume)
-    for index, board in enumerate(boards, 1):
-        label = f'[{index}/{len(boards)}] {board.name}'
-        normalized = board/'oomp_normalized'
-        if mode == 'match' and not ((normalized/'original/source_manifest.yaml').is_file() and
-                                    (normalized/'original_converted/working.kicad_pcb').is_file()):
-            progress(f'{label} | skipped: needs converted sources')
-            skipped += 1
-            continue
-        progress(f'{label} | {mode}')
-        code, status = run_logged_action(board, mode, checkpoints, files)
+    counts = Counter()
+    for index, part in enumerate(boards, 1):
+        progress(f'[{index}/{len(boards)}] {part.name} | {mode}')
+        code, status = run_logged_action(part, mode, checkpoints)
+        counts['failed' if code else status or 'completed'] += 1
         if code:
-            failed.append(board.name)
-        elif status == 'current':
-            skipped += 1
-        else:
-            completed += 1
-    progress(f'Finished {mode} | {completed} completed, {skipped} skipped, {len(failed)} failed')
+            failed.append(part.name)
+    progress(f"Finished {mode} | {counts['completed']} completed, {counts['current']} skipped, {counts['failed']} failed")
     for name in failed:
         progress(name, indent=4)
     return 1 if failed else 0
 
 
-def run_action(board, mode, checkpoints=None, files=None):
+def run_match_queue(boards, checkpoints, report_dir, minutes, seed, force, *, single):
+    files = FileHashes()
+    jobs, failures, skipped = [], [], []
+    groups = defaultdict(list)
+    deadline = time.monotonic() + 60 * minutes if minutes is not None else math.inf
+    if checkpoints:
+        checkpoint_call(checkpoints.resume)
+    for index, board in enumerate(boards):
+        if time.monotonic() >= deadline:
+            jobs.extend({'project': part.name, 'status': 'pending'} for part in boards[index:])
+            break
+        label = f'[{index + 1}/{len(boards)}] {board.name}'
+        job = {'project': board.name}
+        jobs.append(job)
+        normalized = board/'oomp_normalized'
+        converted = normalized/'original_converted'
+        if not (normalized/'original/source_manifest.yaml').is_file():
+            reason = 'Missing normalized source manifest'
+        elif not (converted/'working.kicad_pcb').is_file():
+            reason = 'Run action_convert_only.bat first'
+        else:
+            reason = None
+        if reason:
+            progress(f'{label} | skipped: {reason}')
+            job.update(status='skipped', reason=reason)
+            skipped.append({'project': board.name, 'stage': 'match', 'reason': reason})
+            continue
+        progress(f'{label} | match')
+        code, status = run_logged_action(board, 'match', checkpoints, files, force=force)
+        if not code:
+            try:
+                matches = load_json(normalized/MATCH_OUTPUTS[0])
+                if not isinstance(matches, dict):
+                    raise ValueError('Missing or invalid published matches')
+                analysis = matched_analysis(board, converted, matches)
+                evidence = read_evidence(analysis.parents[2], 'match')
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                code, status = 1, f'Could not read published match evidence: {error}'
+        if code:
+            job.update(status='failed', error=status)
+            failures.append({'project': board.name, 'stage': 'match', 'error': status})
+            progress(f'{label} | failed: {status}')
+            continue
+        source = (normalized/MATCH_OUTPUTS[0]).relative_to(ROOT).as_posix()
+        job.update(status=status or 'completed', match_summary=evidence['match_summary'], source=source,
+                   outputs=[(normalized/name).relative_to(ROOT).as_posix() for name in MATCH_OUTPUTS])
+        for issue in evidence['issues']:
+            reference = {'project': board.name, 'source': source, **issue}
+            groups[group_key(reference)].append(reference)
+
+    counts = Counter(job['status'] for job in jobs)
+    result_path = report_dir/'build_result.json'
+    save_json(result_path, {'workflow': 'normalized_match', 'seed': seed, 'jobs': jobs, 'counts': dict(counts)})
+    review = review_result(groups, {'match': counts['completed'] + counts['current']}, failures, skipped)
+    review_path = report_dir/'quick_wins.json'
+    save_json(review_path, review)
+    ranked = review['quick_wins']
+    progress(f'{len(ranked)} review groups | {sum(g["affected_references"] for g in ranked)} affected references | {review_path}')
+    progress(f"Finished match | {counts['completed']} completed, {counts['current']} reused, "
+             f"{counts['skipped']} skipped, {counts['failed']} failed, {counts['pending']} pending | {result_path}")
+    return 1 if failures or not boards or (single and skipped) else 0
+
+
+def run_action(board, mode, checkpoints=None, files=None, *, force=False):
     scratch = board/'data_not_in_git'
     with queue_lock(scratch):
         if mode == 'clear-match':
@@ -565,7 +643,7 @@ def run_action(board, mode, checkpoints=None, files=None):
             return render_prepared_scene(board, scratch)
         inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
-        if mode == 'match' and match_is_current(board, files or FileHashes()):
+        if mode == 'match' and not force and match_is_current(board, files or FileHashes()):
             progress('Skipped matching | inputs unchanged and saved analysis available', indent=4)
             if checkpoints and load_json(ledger, {}).get('match_needs_checkpoint'):
                 checkpoint_call(checkpoints.resume)
@@ -694,28 +772,46 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('board', help='Board folder name under parts')
-    parser.add_argument('--action', choices=('full', 'setup', 'convert', 'match', 'clear-match', 'render', 'readme'), default='full')
-    parser.add_argument('--github-checkpoints', action='store_true',
+    parser.add_argument('board', nargs='?', help='Board folder name under parts, or all (default for matching)')
+    action = parser.add_mutually_exclusive_group()
+    action.add_argument('--action', choices=('full', 'setup', 'convert', 'match', 'clear-match', 'render', 'readme'), default='full')
+    action.add_argument('--match-only', action='store_true', help='Extract and match normalized boards')
+    parser.add_argument('--filter', default='', help='Match board folders containing this text')
+    parser.add_argument('--seed', type=int, help='Shuffle the matching order with this seed')
+    parser.add_argument('--work-minutes', type=float, help='Time available to start matching boards')
+    parser.add_argument('--force', action='store_true', help='Rebuild existing match results')
+    parser.add_argument('--github-checkpoints', action=argparse.BooleanOptionalAction, default=False,
                         help='Commit and push to origin/main after each 100 distinct completed boards')
     args = parser.parse_args()
-    if args.board == 'all' and args.action == 'convert' and args.github_checkpoints:
+    mode = 'match' if args.match_only else args.action
+    if args.board is None:
+        if mode != 'match':
+            parser.error('Pass a board folder or all')
+        args.board = 'all'
+    if (args.filter or args.seed is not None or args.work_minutes is not None or args.force) and mode != 'match':
+        parser.error('Queue options apply only to matching')
+    if args.filter and args.board != 'all':
+        parser.error('Pass a board folder or use --filter')
+    if args.work_minutes is not None and (not math.isfinite(args.work_minutes) or args.work_minutes <= 0):
+        parser.error('--work-minutes must be positive and finite')
+    if args.board == 'all' and mode == 'convert' and args.github_checkpoints:
         raise SystemExit(conversion_queue())
-    all_matches = args.board == 'all' and args.action in ('match', 'clear-match')
+    all_matches = args.board == 'all' and mode in ('match', 'clear-match')
     if not all_matches and (not args.board.startswith('oomp_project_') or Path(args.board).name != args.board):
         parser.error('Expected a single project folder name')
     board = ROOT/'parts'/args.board
     if not all_matches and not board.is_dir():
         parser.error(f'Missing board folder for {args.board}')
-    if not all_matches and args.action not in ('clear-match', 'render') and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
+    if mode not in ('match', 'clear-match', 'render') and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
     from kicad_agents.board_checkpoints import BoardCheckpoints
-    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints and args.action not in ('clear-match', 'render') else None
+    checkpoints = checkpoint_call(BoardCheckpoints, ROOT) if args.github_checkpoints and mode not in ('clear-match', 'render') else None
+    if mode == 'match':
+        raise SystemExit(match_queue(mode, checkpoints, board=None if all_matches else board,
+                                     filter_text=args.filter, minutes=args.work_minutes, seed=args.seed, force=args.force))
     if all_matches:
-        raise SystemExit(match_queue(args.action, checkpoints))
-    if args.action == 'match' and checkpoints:
-        checkpoint_call(checkpoints.resume)
-    run_action(board, args.action, checkpoints)
+        raise SystemExit(match_queue(mode, checkpoints))
+    run_action(board, mode, checkpoints)
 
 
 if __name__ == '__main__':

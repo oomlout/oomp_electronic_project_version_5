@@ -192,6 +192,29 @@ def export_review(report_dir, cache, parts):
                 reference = {'project': board.name, 'source': source, **row}
                 groups[group_key(reference)].append(reference)
 
+    result = review_result(groups, coverage, failures, skipped)
+    report_dir.mkdir(parents=True, exist_ok=True)
+    if backfill:
+        with queue_lock(report_dir.parent/'build/workbooks/.review-journal', wait=True):
+            recorded = {(e['project'], e['stage'], e['time']) for _, e in journal_entries(journal, offset)}
+            for entry in backfill:
+                if (entry['project'], entry['stage'], entry['time']) not in recorded:
+                    append_entry(journal, entry)
+    target = report_dir/RANKING
+    # A status export and the end of a worker run can publish concurrently.
+    with NamedTemporaryFile(dir=report_dir, prefix=RANKING+'.', suffix='.tmp', delete=False) as tmp:
+        temp = Path(tmp.name)
+    try:
+        temp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+        temp.replace(target)
+    finally:
+        temp.unlink(missing_ok=True)
+    ranked = result['quick_wins']
+    progress(f'{len(ranked)} review groups | {sum(g["affected_references"] for g in ranked)} affected references | {target}')
+    return result
+
+
+def review_result(groups, coverage, failures, skipped):
     ranked, blocked = [], []
     for key, refs in groups.items():
         first = refs[0]
@@ -212,24 +235,6 @@ def export_review(report_dir, cache, parts):
     for group_list in (ranked, blocked):
         group_list.sort(key=lambda g: (-g['affected_references'], -g['boards'], -len(g['evidence_hints']),
                                        group_key(g['references'][0])))
-    result = {'as_of_utc': datetime.now(timezone.utc).isoformat(), 'completed_boards_by_stage': dict(coverage),
+    return {'as_of_utc': datetime.now(timezone.utc).isoformat(), 'completed_boards_by_stage': dict(coverage),
               'ranking': 'Most affected references first (including schematic-only records), then distinct boards, then available identity evidence. Candidate scores are suggestions.',
               'quick_wins': ranked, 'blocked_by_review': blocked, 'stage_failures': failures, 'skipped': skipped}
-    report_dir.mkdir(parents=True, exist_ok=True)
-    if backfill:
-        with queue_lock(report_dir.parent/'build/workbooks/.review-journal', wait=True):
-            recorded = {(e['project'], e['stage'], e['time']) for _, e in journal_entries(journal, offset)}
-            for entry in backfill:
-                if (entry['project'], entry['stage'], entry['time']) not in recorded:
-                    append_entry(journal, entry)
-    target = report_dir/RANKING
-    # A status export and the end of a worker run can publish concurrently.
-    with NamedTemporaryFile(dir=report_dir, prefix=RANKING+'.', suffix='.tmp', delete=False) as tmp:
-        temp = Path(tmp.name)
-    try:
-        temp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
-        temp.replace(target)
-    finally:
-        temp.unlink(missing_ok=True)
-    progress(f'{len(ranked)} review groups | {sum(g["affected_references"] for g in ranked)} affected references | {target}')
-    return result
