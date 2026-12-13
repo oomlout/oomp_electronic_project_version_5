@@ -1,5 +1,6 @@
 """Write the board overview using the evidence from one normalized build."""
 from collections import Counter, defaultdict
+from filecmp import cmp
 from urllib.parse import quote
 
 import yaml
@@ -10,6 +11,60 @@ from project_config import BOARD_VIEWER_ROUTES, PAGES_URL
 
 def cell(value):
     return str(value or "—").replace("|", r"\|").replace("\n", " ")
+
+
+def board_images(presentation):
+    """Prefer the studio render and the full-size OOMP component drawing."""
+    images = presentation / "images"
+    drawings = presentation / "data/generated_data/src"
+    media = "oomp_normalized/presentation"
+
+    def available(path):
+        return path.is_file() and path.stat().st_size > 0
+
+    def drawing(stem, copy=None):
+        paths = [drawings / f"{stem}.png"]
+        if copy:
+            paths.append(images / copy)
+        paths.extend([drawings / f"{stem}.svg", drawings / f"{stem}_300.png"])
+        return next((path for path in paths if available(path)), None)
+
+    def embed(label, path):
+        url = f"{media}/{quote(path.relative_to(presentation).as_posix())}"
+        return f"![{label}]({url})"
+
+    renders = [
+        ("Studio render of the populated PCB", images / "pcb_studio.png"),
+        ("KiCad populated view", images / "pcb_3d_populated.png"),
+        ("Isometric view", images / "pcb_isometric.png"),
+    ]
+    renders = [(label, path) for label, path in renders if available(path)]
+    lines = []
+    if renders:
+        lines += [embed(*renders.pop(0)), ""]
+    front = drawing("board", "pcb_front.png")
+    if front:
+        lines += ["## OOMP component placement", "", embed("OOMP component placement", front), ""]
+
+    back = drawing("board_bottom", "pcb_back.png")
+    views = renders + [
+        ("Back placement", back),
+        ("Mechanical drawing", drawing("board_mechanical")),
+    ]
+    for label, stem, face in (("Front pin labels", "board_pins", front),
+                              ("Back pin labels", "board_pins_bottom", back)):
+        pins = drawing(stem)
+        if pins and (not face or not cmp(pins, face, shallow=False)):
+            views.append((label, pins))
+    views = [(label, path) for label, path in views if path]
+    if views:
+        lines += ["## Other board views", ""]
+        for start in range(0, len(views), 2):
+            pair = views[start:start + 2]
+            lines += ["| " + " | ".join(label for label, _ in pair) + " |",
+                      "| " + " | ".join(":---:" for _ in pair) + " |",
+                      "| " + " | ".join(embed(label, path) for label, path in pair) + " |", ""]
+    return lines
 
 
 def board_readme(original, outputs, coverage):
@@ -32,19 +87,18 @@ def board_readme(original, outputs, coverage):
     media = "oomp_normalized/presentation"
     cad = "oomp_normalized/oomp"
     lines = [f"# {source['upstream_design']}", ""]
-    if (presentation/'images/pcb_studio.png').is_file():
-        lines += [f"![Studio render of the populated PCB]({media}/images/pcb_studio.png)", ""]
     views = [("Board explorer", "board_explorer.html"), ("Interactive BOM", "ibom.html"),
              ("Schematic", "data/generated_data/src/schematic.svg"),
              ("Front", "images/pcb_front.png"), ("Back", "images/pcb_back.png")]
     board_url = f"{PAGES_URL.rstrip('/')}/parts/{quote(original.parents[1].name, safe='')}"
     links = []
     for label, path in views:
-        if (presentation/path).is_file():
+        if (presentation/path).is_file() and (presentation/path).stat().st_size:
             url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
             links.append(f"[{label}]({url})")
     if links:
         lines += [" · ".join(links), ""]
+    lines += board_images(presentation)
     assembly = (f"The last render placed {coverage['counts']['placed']} component models."
                 if coverage else "Assembly placement coverage is unavailable.")
     lines += [

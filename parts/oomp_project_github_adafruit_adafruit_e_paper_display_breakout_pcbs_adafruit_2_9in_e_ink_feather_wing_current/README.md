@@ -2,6 +2,22 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
 
+![KiCad populated view](oomp_normalized/presentation/images/pcb_3d_populated.png)
+
+## OOMP component placement
+
+![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| Isometric view | Back placement |
+| :---: | :---: |
+| ![Isometric view](oomp_normalized/presentation/images/pcb_isometric.png) | ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) |
+
+| Mechanical drawing | Front pin labels |
+| :---: | :---: |
+| ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) | ![Front pin labels](oomp_normalized/presentation/data/generated_data/src/board_pins.png) |
+
 ## Component matching
 
 OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 59 footprints. The last render placed 16 component models.

@@ -13,7 +13,7 @@ Default: full workflow on all migrated boards with source files, in folder-name 
   convert  Import Eagle or copy native KiCad sources to original_converted.
   match    Extract and match converted boards with changed inputs or missing results.
   clear-match  Remove published match results so the next match run rebuilds them.
-  render   Render only a previously prepared Blender studio scene.
+  render   Reuse or prepare the Blender scene, publish the studio image, then refresh the board README.
   readme   Write the board-root README from the available published results.
 Every 100 distinct successful boards are committed and pushed to origin/main.
 Pass a board-folder to run one board. Stage shortcuts skip boards missing prerequisite outputs. Each run writes to parts/<board-folder>/log/.
@@ -36,10 +36,6 @@ $env:PYTHONIOENCODING = 'utf-8'
 
 function Get-SkipReason([string]$BoardPath) {
     $normalized = Join-Path $BoardPath 'oomp_normalized'
-    if ($Action -eq 'render') {
-        if (!(Test-Path -LiteralPath (Join-Path $BoardPath 'data_not_in_git/studio.blend') -PathType Leaf)) { return 'run setup first' }
-        return
-    }
     if (!(Test-Path -LiteralPath "$normalized/original/source_manifest.yaml" -PathType Leaf)) {
         return 'missing normalized source manifest'
     }
@@ -50,10 +46,7 @@ function Get-SkipReason([string]$BoardPath) {
             return 'missing native KiCad PCB or paired Eagle sources'
         }
     }
-    if ($Action -in 'match','render' -and !(Test-Path -LiteralPath "$normalized/original_converted/working.kicad_pcb" -PathType Leaf)) {
-        return 'run conversion first'
-    }
-    if ($Action -in 'render','readme' -and !(Test-Path -LiteralPath "$normalized/oomp/matches.json" -PathType Leaf)) {
+    if ($Action -eq 'readme' -and !(Test-Path -LiteralPath "$normalized/oomp/matches.json" -PathType Leaf)) {
         return 'run matching first'
     }
 }
@@ -90,7 +83,7 @@ function Invoke-LoggedBoard([System.IO.DirectoryInfo]$Directory) {
     return $code
 }
 
-if ($Action -eq 'match' -or ($Action -in 'convert','clear-match' -and $Board -eq 'all')) {
+if ($Action -in 'match','render' -or ($Action -in 'convert','clear-match' -and $Board -eq 'all')) {
     # Pipe console streams explicitly for the bundled KiCad Python on Windows.
     $ErrorActionPreference = 'Continue'
     & $python -u (Join-Path $root 'action_run_normalized_eagle.py') $Board --action $Action --github-checkpoints 2>&1 |

@@ -2,6 +2,26 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [Front](oomp_normalized/presentation/images/pcb_front.png) · [Back](oomp_normalized/presentation/images/pcb_back.png)
 
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## OOMP component placement
+
+![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| KiCad populated view | Isometric view |
+| :---: | :---: |
+| ![KiCad populated view](oomp_normalized/presentation/images/pcb_3d_populated.png) | ![Isometric view](oomp_normalized/presentation/images/pcb_isometric.png) |
+
+| Back placement | Mechanical drawing |
+| :---: | :---: |
+| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+
+| Front pin labels |
+| :---: |
+| ![Front pin labels](oomp_normalized/presentation/data/generated_data/src/board_pins.png) |
+
 ## Component matching
 
 OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 45 footprints. The last render placed 26 component models.

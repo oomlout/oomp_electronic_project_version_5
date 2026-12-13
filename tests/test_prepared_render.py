@@ -1,20 +1,126 @@
 import json
 
+from pathlib import Path
+
 import pytest
 from PIL import Image
 
 import action_run_normalized_eagle as runner
 import kicad_agents.oomp_assembly as assembly
+from kicad_agents.normalized_readme import board_images
 
 
-def test_render_requires_prepared_scene(tmp_path):
-    scratch = tmp_path/'data_not_in_git'
-    scratch.mkdir()
-    with pytest.raises(ValueError, match='Prepared Blender scene missing'):
-        runner.render_prepared_scene(tmp_path, scratch)
+def test_readme_orders_available_views_and_avoids_duplicate_drawings(tmp_path):
+    images = tmp_path/'images'
+    drawings = tmp_path/'data/generated_data/src'
+    assert board_images(tmp_path) == []
+    images.mkdir()
+    drawings.mkdir(parents=True)
+    for name in ('pcb_3d_populated.png', 'pcb_isometric.png', 'pcb_front.png', 'pcb_back.png'):
+        (images/name).write_bytes(name.encode())
+    (images/'pcb_studio.png').touch()
+    (drawings/'board_pins_bottom.png').write_bytes(b'pcb_back.png')
+    (drawings/'board_mechanical_300.png').write_bytes(b'preview')
+    fallback = '\n'.join(board_images(tmp_path))
+    assert fallback.index('pcb_3d_populated.png') < fallback.index('pcb_front.png') < fallback.index('pcb_isometric.png')
+    assert 'board_mechanical_300.png' in fallback and 'pcb_studio.png' not in fallback
+    assert 'board_pins_bottom.png' not in fallback
+
+    (images/'pcb_studio.png').write_bytes(b'studio')
+    (drawings/'board.png').write_bytes(b'pcb_front.png')
+    (drawings/'board_pins.png').write_bytes(b'pins')
+    (drawings/'board_mechanical.png').write_bytes(b'mechanical')
+    gallery = '\n'.join(board_images(tmp_path))
+    assert gallery.index('pcb_studio.png') < gallery.index('/board.png') < gallery.index('pcb_3d_populated.png')
+    assert 'pcb_front.png' not in gallery and '_300.png' not in gallery
+    assert 'board_pins.png' in gallery and 'board_mechanical.png' in gallery
 
 
-def test_render_uses_saved_scene_and_publishes_image(tmp_path, monkeypatch):
+def matched_board(board):
+    normalized = board/'oomp_normalized'
+    pcb = normalized/'original_converted/working.kicad_pcb'
+    pcb.parent.mkdir(parents=True)
+    pcb.write_text('PCB')
+    analysis = board/'data_not_in_git/run-match/workbook/data/generated_data/project.json'
+    runner.save_json(analysis, {'components': []})
+    runner.save_json(normalized/'original/source_manifest.yaml', {'format': 'kicad', 'upstream_design': 'Fixture'})
+    runner.save_json(normalized/'presentation/part_counts.json', {'non_physical_symbol_count': 0, 'pcb_footprint_count': 0})
+    runner.save_json(normalized/'presentation/unmatched_parts.json', {'components': []})
+    runner.save_json(normalized/'oomp/matches.json', {
+        'pcb_sha256': runner.checksum(pcb), 'analysis_sha256': runner.checksum(analysis), 'references': {}})
+    return pcb, analysis
+
+
+@pytest.mark.parametrize('missing', ['pcb', 'matches', 'analysis', 'changed'])
+def test_render_skips_unavailable_setup_inputs(tmp_path, monkeypatch, missing):
+    pcb, analysis = matched_board(tmp_path)
+    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    (tmp_path/'parts').mkdir()
+    if missing == 'changed':
+        pcb.write_text('changed')
+    else:
+        files = {'pcb': pcb, 'matches': tmp_path/'oomp_normalized/oomp/matches.json', 'analysis': analysis}
+        files[missing].unlink()
+    assert runner.run_action(tmp_path, 'render') == 'skipped'
+    assert not list((tmp_path/'data_not_in_git').glob('render-*'))
+    assert not (tmp_path/'README.md').exists()
+
+
+def test_render_queue_prepares_missing_scene_then_reuses_it(tmp_path, monkeypatch, capsys):
+    skipped = tmp_path/'parts/oomp_project_a'
+    skipped.mkdir(parents=True)
+    board = tmp_path/'parts/oomp_project_b'
+    pcb, analysis = matched_board(board)
+    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
+    calls = []
+
+    def export(work, models, cache):
+        assert (work/'data/kicad_file.kicad_pcb').read_bytes() == pcb.read_bytes()
+        assert (work/'data/generated_data/project.json').read_bytes() == analysis.read_bytes()
+        cache.mkdir()
+        (cache/'assembly.glb').write_bytes(b'assembly')
+        runner.save_json(work/'data/blender/coverage.json', {'placements': [], 'counts': {'placed': 0}})
+        calls.append('assembly')
+
+    def blender(command, timeout):
+        if '--save-scene' in command:
+            assert Path(command[-4]).read_bytes() == b'assembly'
+            Path(command[-2]).write_bytes(b'scene')
+            calls.append('setup')
+        else:
+            assert Path(command[2]).read_bytes() == b'scene'
+            Image.new('RGB', (2, 2)).save(command[command.index('-o') + 1] + '0001.png')
+            calls.append('render')
+
+    monkeypatch.setattr(assembly, 'export_assembly', export)
+    monkeypatch.setattr(assembly, 'run_checked', blender)
+    assert runner.logged_queue([skipped, board], 'render') == 0
+    assert '1 completed, 1 skipped, 0 failed' in capsys.readouterr().out
+    assert 'working.kicad_pcb' in next((skipped/'log').glob('*.log')).read_text(encoding='utf-8')
+    presentation = board/'oomp_normalized/presentation'
+    assert (presentation/'coverage.json').is_file()
+    assert (presentation/'images/pcb_studio.png').is_file()
+    assert (board/'data_not_in_git/studio.blend').read_bytes() == b'scene'
+    readme = board/'README.md'
+    first = readme.read_text(encoding='utf-8')
+    assert '](oomp_normalized/presentation/images/pcb_studio.png)' in first
+    assert 'placed 0 component models' in first
+    assert 'Board explorer' not in first
+    (presentation/'board_explorer.html').write_text('explorer')
+    runner.run_action(board, 'render')
+    assert calls == ['assembly', 'setup', 'render', 'render']
+    refreshed = readme.read_text(encoding='utf-8')
+    assert '[Board explorer](https://' in refreshed
+    assert '](oomp_normalized/presentation/images/pcb_studio.png)' in refreshed
+    ledger = runner.load_json(board/'data_not_in_git/published_sha256.json')
+    assert ledger['README.md'] == runner.checksum(readme)
+    assert ledger['presentation']['images/pcb_studio.png'] == runner.checksum(presentation/'images/pcb_studio.png')
+    runner.run_action(board, 'readme')
+    assert readme.read_text(encoding='utf-8') == refreshed
+
+
+def test_render_uses_saved_scene_and_publishes_image(tmp_path, monkeypatch, capsys):
     scratch = tmp_path/'data_not_in_git'
     scratch.mkdir()
     scene = scratch/'studio.blend'
@@ -38,3 +144,4 @@ def test_render_uses_saved_scene_and_publishes_image(tmp_path, monkeypatch):
     assert '--python' not in calls[0]
     assert (presentation/'images/pcb_studio.png').is_file()
     assert (presentation/'other.txt').read_text() == 'keep'
+    assert 'Skipped README refresh | missing original/source_manifest.yaml' in capsys.readouterr().out

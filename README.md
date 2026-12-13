@@ -113,7 +113,7 @@ processing another board.
 | `convert` | `action_convert_only.bat` | Verifies the source manifest and publishes imported Eagle or native KiCad files under `original_converted/`. |
 | `match` | `action_match_only.bat`, `action_generate_no_render.bat` | Reads converted KiCad sources and refreshes match results. Reuses boards whose inputs and saved results are current. |
 | `clear-match` | `action_clear_match_only.bat` | Clears the three published match reports (matches, part counts and unmatched parts). Defaults to all boards, or accepts one board folder. Run `action_match_only.bat` afterwards to extract and match again. |
-| `render` | `action_render.bat` | Uses the converted board and saved match analysis to generate five board views and placement coverage. |
+| `render` | `action_render.bat` | Publishes `presentation/images/pcb_studio.png`, then refreshes the board README. If the scene is missing, it builds the assembly from the converted PCB and saved match analysis, saves placement coverage and caches `data_not_in_git/studio.blend`. Missing inputs are logged as skips. |
 | `readme` | `action_make_readme.bat` | Rebuilds the board-root README from published matches and available presentation and fabrication outputs. |
 
 Each stage shortcut runs a pass over all boards by default. Convert-only checks
@@ -126,9 +126,9 @@ stops the queue so the pending publication can be retried. The board-named
 Adafruit and SparkFun batch files also default to the full queue.
 
 Each shortcut accepts the optional board folder as its first argument. On a
-fresh board, run `convert` before `match`. After `match`, you can run `render`
-and `readme` independently. Run `readme` after `render` to include the new
-images. If the local match analysis was removed from `data_not_in_git/`,
+fresh board, run `convert` before `match`. After `match`, run `render` to generate
+the studio image and update the README, or `readme` to refresh it from existing
+files. If the local match analysis was removed from `data_not_in_git/`,
 run `match` to recreate it for rendering.
 
 ### Extract and match without rendering

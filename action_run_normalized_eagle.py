@@ -239,7 +239,7 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
         if path.exists():
             actual = digest(path)
             # A fresh checkout can have committed reports but no local publication ledger.
-            if old is None and published == MATCH_OUTPUTS and isinstance(actual, str):
+            if old is None and isinstance(actual, str):
                 if matches_committed_output(path, actual):
                     old = actual
             if actual != old and not (name == 'original_converted' and isinstance(old, dict)
@@ -255,14 +255,14 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
     if inputs is not None:
         current.update(conversion_inputs=inputs, conversion_needs_checkpoint=checkpoint_pending)
     backup = run/'previous'
-    backup.mkdir()
+    backup.mkdir(exist_ok=True)
     moved, installed = [], []
     try:
         for name in published:
             path = destinations[name]
-            path.parent.mkdir(exist_ok=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
             if path.exists():
-                (backup/name).parent.mkdir(exist_ok=True)
+                (backup/name).parent.mkdir(parents=True, exist_ok=True)
                 path.rename(backup/name)
                 moved.append(name)
             (run/'publish'/name).rename(path)
@@ -556,7 +556,10 @@ def match_queue(mode, checkpoints, *, board=None, filter_text='', minutes=None, 
         report_dir = ROOT/'build/normalized_match'
         with queue_lock(report_dir):
             return run_match_queue(boards, checkpoints, report_dir, minutes, seed, force, single=board is not None)
+    return logged_queue(boards, mode, checkpoints)
 
+
+def logged_queue(boards, mode, checkpoints=None):
     failed = []
     counts = Counter()
     for index, part in enumerate(boards, 1):
@@ -565,7 +568,8 @@ def match_queue(mode, checkpoints, *, board=None, filter_text='', minutes=None, 
         counts['failed' if code else status or 'completed'] += 1
         if code:
             failed.append(part.name)
-    progress(f"Finished {mode} | {counts['completed']} completed, {counts['current']} skipped, {counts['failed']} failed")
+    skipped = counts['current'] + counts['skipped']
+    progress(f"Finished {mode} | {counts['completed']} completed, {skipped} skipped, {counts['failed']} failed")
     for name in failed:
         progress(name, indent=4)
     return 1 if failed else 0
@@ -667,27 +671,101 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
                 checkpoint_call(checkpoints.record, board)
 
 
-def render_prepared_scene(board, scratch):
-    scene = scratch/'studio.blend'
-    if not scene.is_file():
-        raise ValueError('Prepared Blender scene missing. Run action_setup_no_render.bat first.')
-    run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
-    publish = run/'publish/presentation'
-    presentation = board/'oomp_normalized/presentation'
-    if not presentation.is_dir():
-        raise ValueError('Presentation missing. Run action_setup_no_render.bat first.')
-    shutil.copytree(presentation, publish)
+def save_studio_scene(assembly, scene):
     from kicad_agents.oomp_assembly import run_checked
-    run_checked([blender_executable(), '--background', str(scene), '-o', str(run/'studio'),
-                 '-F', 'PNG', '-f', '1'], 1800)
+
+    with activity('Preparing Blender studio scene', indent=4):
+        run_checked([blender_executable(), '--background', '--factory-startup', '--python-exit-code', '1',
+                     '--python', str(ROOT/'kicad_agents/blender_studio.py'), '--',
+                     str(assembly), str(ROOT/'styles/blender_studio.json'), str(scene), '--save-scene'], 1800)
+        if not scene.is_file() or not scene.stat().st_size:
+            raise RuntimeError('Blender did not save the prepared scene')
+
+
+def render_prepared_scene(board, scratch):
+    from kicad_agents.oomp_assembly import export_assembly, run_checked
+
+    scene = scratch/'studio.blend'
+    normalized = board/'oomp_normalized'
+    if scene.is_file() and scene.stat().st_size:
+        if not (normalized/'presentation').is_dir():
+            progress('Skipped render | missing presentation folder', indent=4)
+            return 'skipped'
+        progress('Using saved Blender studio scene', indent=4)
+        run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+    else:
+        converted = normalized/'original_converted'
+        pcb = converted/'working.kicad_pcb'
+        report = normalized/'oomp/matches.json'
+        models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+        for path in (pcb, report, ROOT/'styles/blender_studio.json', ROOT/'kicad_agents/blender_studio.py'):
+            if not path.is_file() or not path.stat().st_size:
+                progress(f'Skipped render | missing or empty input: {path}', indent=4)
+                return 'skipped'
+        if not models.is_dir():
+            progress(f'Skipped render | missing electronics model library: {models}', indent=4)
+            return 'skipped'
+        matches = load_json(report)
+        try:
+            analysis = matched_analysis(board, converted, matches)
+        except ValueError as error:
+            progress(f'Skipped render | {error}', indent=4)
+            return 'skipped'
+
+        run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+        work = run/'workbook'
+        data = work/'data'
+        (data/'generated_data').mkdir(parents=True)
+        shutil.copy2(pcb, data/'kicad_file.kicad_pcb')
+        shutil.copy2(analysis, data/'generated_data/project.json')
+        with activity('Building 3D assembly from converted PCB and saved matches', indent=4):
+            export_assembly(work, models, run/'cache')
+        save_studio_scene(run/'cache/assembly.glb', run/'studio.blend')
+        coverage = 'presentation/coverage.json'
+        (run/'publish/presentation').mkdir(parents=True)
+        shutil.copy2(data/'blender/coverage.json', run/'publish'/coverage)
+        publish_outputs(board, run, (coverage,))
+        (run/'studio.blend').replace(scene)
+        progress(f'Saved {scene}', indent=8)
+
+    with activity('Rendering studio image', indent=4):
+        run_checked([blender_executable(), '--background', str(scene), '-o', str(run/'studio'),
+                     '-F', 'PNG', '-f', '1'], 1800)
     rendered = run/'studio0001.png'
     from PIL import Image
     with Image.open(rendered) as result:
         result.verify()
-    destination = publish/'images/pcb_studio.png'
+    image = 'presentation/images/pcb_studio.png'
+    destination = run/'publish'/image
     destination.parent.mkdir(parents=True, exist_ok=True)
     rendered.replace(destination)
-    publish_outputs(board, run, ('presentation',))
+    publish_outputs(board, run, (image,))
+    for name in ('original/source_manifest.yaml', *MATCH_OUTPUTS):
+        if not (normalized/name).is_file():
+            progress(f'Skipped README refresh | missing {name}', indent=4)
+            return
+    publish_board_readme(board, run)
+
+
+def publish_board_readme(board, run):
+    normalized = board/'oomp_normalized'
+    converted = normalized/'original_converted'
+    matches = load_json(normalized/'oomp/matches.json')
+    if matches is None:
+        raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
+    coverage = load_json(normalized/'presentation/coverage.json')
+    if coverage is None and 'analysis_sha256' not in matches and converted.is_dir():
+        # Compatibility with the first normalized full build.
+        try:
+            analysis = matched_analysis(board, converted, matches, with_coverage=True)
+        except ValueError:
+            pass
+        else:
+            coverage = load_json(analysis.parents[1]/'blender/coverage.json')
+    with activity('Refreshing board README from published files', indent=4):
+        content = board_readme(normalized/'original', normalized, coverage)
+        (run/'publish/README.md').write_text(content, encoding='utf-8')
+        publish_outputs(board, run, ('README.md',))
 
 
 def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
@@ -705,24 +783,8 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             publish_outputs(board, run, ('original_converted',), inputs=inputs, checkpoint_pending=checkpoint_pending)
             return
 
-    if mode in ('render', 'readme'):
-        matches = load_json(normalized/'oomp/matches.json')
-        if matches is None:
-            raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
     if mode == 'readme':
-        coverage = load_json(normalized/'presentation/coverage.json')
-        if coverage is None and 'analysis_sha256' not in matches and converted.is_dir():
-            # Compatibility with the first normalized full build.
-            try:
-                analysis = matched_analysis(board, converted, matches, with_coverage=True)
-            except ValueError:
-                pass
-            else:
-                coverage = load_json(analysis.parents[1]/'blender/coverage.json')
-        with activity('Writing the board overview from published outputs', indent=4):
-            (publish/'README.md').write_text(board_readme(normalized/'original', normalized,
-                                                         coverage), encoding='utf-8')
-        publish_outputs(board, run, ('README.md',))
+        publish_board_readme(board, run)
         return
 
     work = prepare_workbook(board, run, converted)
@@ -732,6 +794,9 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         if not models.is_dir():
             raise ValueError(f'Missing electronics model library: {models}')
     if mode == 'render':
+        matches = load_json(normalized/'oomp/matches.json')
+        if matches is None:
+            raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
         analysis = matched_analysis(board, converted, matches)
         generated = work/'data/generated_data'
         generated.mkdir()
@@ -740,14 +805,8 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             render_board_faces(work)
     run_stages(work, run, models, mode)
     if mode == 'setup':
-        from kicad_agents.oomp_assembly import run_checked
         scene = run/'studio.blend'
-        run_checked([blender_executable(), '--background', '--factory-startup', '--python-exit-code', '1',
-                     '--python', str(ROOT/'kicad_agents/blender_studio.py'), '--',
-                     str(run/'cache'/work.name/'assembly.glb'), str(ROOT/'styles/blender_studio.json'),
-                     str(scene), '--save-scene'], 1800)
-        if not scene.is_file() or not scene.stat().st_size:
-            raise RuntimeError('Blender did not save the prepared scene')
+        save_studio_scene(run/'cache'/work.name/'assembly.glb', scene)
     with activity('Publishing ' + mode + ' outputs', indent=4):
         if mode in ('full', 'setup'):
             collect_outputs(board, run, work)
@@ -768,6 +827,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         shutil.copytree(work/'images', publish/'presentation/images', dirs_exist_ok=True)
         shutil.copy2(work/'data/blender/coverage.json', publish/'presentation/coverage.json')
         publish_outputs(board, run, names)
+        publish_board_readme(board, run)
 
 
 def main():
@@ -796,12 +856,17 @@ def main():
         parser.error('--work-minutes must be positive and finite')
     if args.board == 'all' and mode == 'convert' and args.github_checkpoints:
         raise SystemExit(conversion_queue())
+    if args.board == 'all' and mode == 'render':
+        boards = sorted(part for part in (ROOT/'parts').glob('oomp_project_*') if part.is_dir())
+        raise SystemExit(logged_queue(boards, mode))
     all_matches = args.board == 'all' and mode in ('match', 'clear-match')
     if not all_matches and (not args.board.startswith('oomp_project_') or Path(args.board).name != args.board):
         parser.error('Expected a single project folder name')
     board = ROOT/'parts'/args.board
     if not all_matches and not board.is_dir():
         parser.error(f'Missing board folder for {args.board}')
+    if mode == 'render':
+        raise SystemExit(logged_queue([board], mode))
     if mode not in ('match', 'clear-match', 'render') and not (board/'oomp_normalized/original/source_manifest.yaml').is_file():
         parser.error(f'Missing source manifest for {args.board}')
     from kicad_agents.board_checkpoints import BoardCheckpoints
