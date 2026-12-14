@@ -1,12 +1,26 @@
 """Write the board overview using the evidence from one normalized build."""
 from collections import Counter, defaultdict
 from filecmp import cmp
+from functools import lru_cache
 from urllib.parse import quote
 
 import yaml
 
 from kicad_agents.work_queue import load_json
-from project_config import BOARD_VIEWER_ROUTES, PAGES_URL
+from project_config import BOARD_VIEWER_ROUTES, HOLDER_URL, PAGES_URL, ROOT
+
+
+@lru_cache(maxsize=1)
+def holder_directories():
+    """Keep README builds independent of a local checkout of the holder repo."""
+    return yaml.safe_load((ROOT / "config/holders.yaml").read_bytes()) or {}
+
+
+def holder_link(board_id):
+    holder = holder_directories().get(board_id)
+    if holder:
+        return f"[3D-printable OOBB holder]({HOLDER_URL}/tree/main/parts/{quote(holder, safe='')}/)"
+    return f"[OOBB holder catalogue]({HOLDER_URL})"
 
 
 def cell(value):
@@ -90,14 +104,15 @@ def board_readme(original, outputs, coverage):
     views = [("Board explorer", "board_explorer.html"), ("Interactive BOM", "ibom.html"),
              ("Schematic", "data/generated_data/src/schematic.svg"),
              ("Front", "images/pcb_front.png"), ("Back", "images/pcb_back.png")]
-    board_url = f"{PAGES_URL.rstrip('/')}/parts/{quote(original.parents[1].name, safe='')}"
+    board_id = original.parents[1].name
+    board_url = f"{PAGES_URL.rstrip('/')}/parts/{quote(board_id, safe='')}"
     links = []
     for label, path in views:
         if (presentation/path).is_file() and (presentation/path).stat().st_size:
             url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
             links.append(f"[{label}]({url})")
-    if links:
-        lines += [" · ".join(links), ""]
+    links.append(holder_link(board_id))
+    lines += [" · ".join(links), ""]
     lines += board_images(presentation)
     assembly = (f"The last render placed {coverage['counts']['placed']} component models."
                 if coverage else "Assembly placement coverage is unavailable.")

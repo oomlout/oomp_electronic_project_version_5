@@ -11,6 +11,7 @@ PROJECT_PARTS = ROOT / 'parts'
 COMPONENT_PARTS = ROOT / 'component_catalog' / 'parts'
 PROJECT_URL = CONFIG['project_repository_url']
 COMPONENT_URL = CONFIG['component_repository_url']
+HOLDER_URL = CONFIG['holder_repository_url'].rstrip('/')
 PAGES_URL = CONFIG['project_pages_url']
 # Presentation filenames and their established GitHub Pages routes under each board.
 BOARD_VIEWER_ROUTES = {

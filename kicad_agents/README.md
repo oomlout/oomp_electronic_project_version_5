@@ -9,7 +9,7 @@ KiCad design copies, and reviewable manufacturing outputs.
 
 | Task | Guide |
 | --- | --- |
-| Set up tools and build a selected board | [Setup and commands](../README.md#build-a-selected-project) |
+| Set up tools and build a selected board | [Setup and commands](../BUILDING.md#build-a-selected-project) |
 | Register a board or another revision | [Adding projects](../ADDING_PROJECTS.md) |
 | Explore components, pins, and routed nets | [Board explorer controls](BOARD_EXPLORER_GUIDE.md) |
 | Understand converted designs and local libraries | [Conversion guide](KICAD_LIBRARY_GUIDE.md) |
@@ -48,4 +48,4 @@ python -S tools/run_isolated_tests.py -q
 The doctor reports installed prerequisites. The isolated suite blocks filesystem
 access to sibling checkouts, so it also checks the project's independence.
 Historical test findings from the split are retained in the
-[migration notes](../README.md#maintainer-reference).
+[migration notes](../BUILDING.md#maintainer-reference).

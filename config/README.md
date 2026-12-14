@@ -17,6 +17,17 @@ The three preserved revisions live in `historical.yaml` with their saved build
 options. The harvester writes its product shortlist to [boards.yaml](boards.yaml),
 including candidates still awaiting a PCB decision.
 
+## Board holders
+
+[holders.yaml](holders.yaml) maps exact project folder names to folder names under
+[`parts/` in the OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts).
+Before adding a link, check the board revision, PCB dimensions and mounting hole
+positions against the holder's `working.yaml`. Confirm that its folder includes
+printable files. Run `action_make_readme.bat` to refresh the links. Projects
+without a confirmed match link to the catalogue.
+
+## Vendor product records
+
 Verified vendor product records also live in `harvested/<provider>/<product-id>.yaml`.
 Each record identifies the product and its board type and includes a `project` mapping
 with the GitHub owner, repository and a `version` mapping in the format below.

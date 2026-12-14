@@ -51,6 +51,22 @@ def matched_board(board):
     return pcb, analysis
 
 
+def test_readme_links_only_the_matching_holder_revision(tmp_path):
+    repo = 'https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5'
+    prefix = 'oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_'
+    holder = 'oobb_part_holder_electronic_breakout_sensor_electrical_current_voltage_ina219_stemma_qt_adafruit_904'
+    for revision, link in [
+        ('stemma_qt_current', f'[3D-printable OOBB holder]({repo}/tree/main/parts/{holder}/)'),
+        ('cur_power_monitor_current', f'[OOBB holder catalogue]({repo})'),
+    ]:
+        board = tmp_path / (prefix + revision)
+        matched_board(board)
+        runner.run_action(board, 'readme')
+        readme = (board/'README.md').read_text(encoding='utf-8')
+        assert link in readme.splitlines()[2]
+        assert readme.count(repo) == 1
+
+
 @pytest.mark.parametrize('missing', ['pcb', 'matches', 'analysis', 'changed'])
 def test_render_skips_unavailable_setup_inputs(tmp_path, monkeypatch, missing):
     pcb, analysis = matched_board(tmp_path)
