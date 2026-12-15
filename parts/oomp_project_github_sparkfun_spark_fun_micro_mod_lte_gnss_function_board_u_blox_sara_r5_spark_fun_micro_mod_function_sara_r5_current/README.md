@@ -1,0 +1,73 @@
+# Hardware/SparkFun_MicroMod_Function_SARA-R5
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **55 of 76 eligible references (72.4%)**. Those matches cover 25 distinct catalogue entries. The matcher excluded 135 other references. The PCB contains 129 footprints. The last render placed 51 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0603_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C5, C9, C17, C19, C25, C32, C36 | 8 | `electronic_capacitor_0402_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3, C37, C38, C39, C40 | 5 | `electronic_capacitor_0603_47_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4 | 1 | `electronic_capacitor_0402_27_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C18 | 1 | `electronic_capacitor_0603_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C20 | 1 | `electronic_capacitor_0603_68_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C22 | 1 | `electronic_capacitor_0603_15_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C23, C30 | 2 | `electronic_capacitor_0603_220_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C24 | 1 | `electronic_capacitor_0603_8_2_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C28 | 1 | `electronic_capacitor_0603_4_7_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C33 | 1 | `electronic_capacitor_0402_33_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D2 | 2 | `electronic_diode_schottky_sod_323_infineon_bat60a` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| D3, D16, D17 | 3 | `electronic_led_0603_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D18 | 1 | `electronic_led_0603_blue` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| FB1 | 1 | `electronic_ferrite_bead_0603_600_ohm_500_milliamp` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| J2, J4 | 2 | `electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| R1, R2, R3, R32, R39, R47, R50 | 7 | `electronic_resistor_0402_100000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4 | 1 | `electronic_resistor_0402_4700_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5, R11, R23 | 3 | `electronic_resistor_0402_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6, R10, R49 | 3 | `electronic_resistor_0402_2200_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8, R9 | 2 | `electronic_resistor_0402_5100_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R24 | 1 | `electronic_resistor_0603_10_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R40, R41, R45, R48 | 4 | `electronic_resistor_0402_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R46 | 1 | `electronic_resistor_0603_100_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| C21 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| D4 | PESD0402-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
+| D6 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
+| D10 | PESD0402-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
+| D15 | DT1042-04SO-7 | SOT23-6L | Component family was inferred, but package size was not. |
+| F2 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
+| J1 | MICROMOD_FUNCTION_STANDARD | M.2-CARD-E-22_FUNCTION_STANDARD | No supported OOMP component family could be inferred. |
+| J3 | USB_C_2-LAYER_PADS | USB-C-16P-2LAYER-PADS | Component family was inferred, but package size was not. |
+| J9 | NANO_SIM | NANO_SIM_PP | No supported OOMP component family could be inferred. |
+| L2 | 68nH | 0402_COILCRAFT | The exact normalized component is not present in the OOMP parts directory. |
+| Q2 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
+| Q3 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
+| Q5 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
+| Q6 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
+| R43 | 240 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
+| S3 | PWR_ON | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
+| U1 | SARA-R510M8S | SARA-LGA | No supported OOMP component family could be inferred. |
+| U2 | SN74AVC4T774PW | SOP65P640X120-16N | No supported OOMP component family could be inferred. |
+| U4 | EEPROM | SO08 | No supported OOMP component family could be inferred. |
+| U5 | AP7361C-33FGE | UDFN-8 | No supported OOMP component family could be inferred. |
+| U11 | 74HC1G04 | SOT353 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_MicroMod_LTE_GNSS_Function_Board_u-blox_SARA-R5)

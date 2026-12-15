@@ -1,0 +1,46 @@
+# HARDWARE/HAT/SparkFun_Pi_AVR_Programmer_HAT
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 85 footprints. The last render placed 27 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C3, C4, C7 | 4 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | `electronic_capacitor_0603_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D4, D5, D6, D7, D9 | 6 | `electronic_led_1206_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| D2, D3, D8, D10 | 4 | `electronic_led_1206_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R1, R2, R3, R4, R5, R6, R7, R8, R9, R19, R20 | 11 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R10, R11, R12, R13, R14, R15, R16, R17, R18, R21, R22 | 11 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| C5 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C6 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| J1 | RASPBERRYPI-B+-GPIO | 2X20-SHROUDED | No supported OOMP component family could be inferred. |
+| J2 | SPI | 1X06-SMD_RA_MALE | PCB pad count or mounting type conflicts with the inferred part. |
+| JP5 | JUMPER-SMT_2_NC_PASTE_SILK | SMT-JUMPER_2_NC_PASTE_SILK | No supported OOMP component family could be inferred. |
+| Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
+| Q2 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
+| Q3 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
+| Q4 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
+| Q5 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
+| S1 | SWITCH-MOMENTARY-2SMD | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
+| U1 | AT42QT1010 - UDFN | UDFN_USON_8_PAD | No supported OOMP component family could be inferred. |
+| U2 | 74LVC4066 | SO14 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/SparkFun_Pi_AVR_Programmer_HAT)

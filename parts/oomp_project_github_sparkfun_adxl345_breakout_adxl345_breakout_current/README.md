@@ -2,19 +2,21 @@
 
 [3D-printable OOBB holder](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_header_breakout_sparkfun_sen_09836/)
 
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
 ## Component matching
 
-OOMP matched **7 of 7 eligible references (100.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 11 footprints. Assembly placement coverage is unavailable.
+OOMP matched **7 of 7 eligible references (100.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 11 footprints. The last render placed 3 component models.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| C1, CIO0 | 2 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| C2 | 1 | `electronic_capacitor_1206_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_8_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| JP2, JP3 | 2 | `mechanical_mounting_hole_3_302_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| U2 | 1 | `electronic_sensor_accelerometer_lga_14_analog_devices_adxl345` | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C1, CIO0 | 2 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | `electronic_capacitor_1206_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_8_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP2, JP3 | 2 | `mechanical_mounting_hole_3_302_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| U2 | 1 | `electronic_sensor_accelerometer_lga_14_analog_devices_adxl345` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 
 ### Unmatched parts
 

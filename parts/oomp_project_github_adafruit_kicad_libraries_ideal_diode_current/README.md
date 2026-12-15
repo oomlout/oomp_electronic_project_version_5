@@ -1,0 +1,37 @@
+# design_blocks/Espressif.kicad_blocks/Ideal Diode.kicad_block/Ideal Diode
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 3 other references. The PCB contains 5 footprints. The last render placed 3 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C34 | 1 | `electronic_capacitor_0402_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C35 | 1 | `electronic_capacitor_0402_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | no footprint |
+| R7 | 1 | `electronic_resistor_0402_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8 | 1 | `electronic_resistor_0402_51000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R9 | 1 | `electronic_resistor_0402_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | no footprint |
+| R10 | 1 | `electronic_resistor_0402_51000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | no footprint |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| Q1 | MBT3906DW1 | Package_TO_SOT_SMD:SOT-363_SC-70-6 | Component family was inferred, but package size was not. |
+| Q2 | AO3401A | Package_TO_SOT_SMD:SOT-23 | Component family was inferred, but package size was not. |
+| Q3 | MBT3906DW1 | Package_TO_SOT_SMD:SOT-363_SC-70-6 | Component family was inferred, but package size was not. |
+| Q4 | AO3401A | Package_TO_SOT_SMD:SOT-23 | Component family was inferred, but package size was not. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/kicad-libraries)

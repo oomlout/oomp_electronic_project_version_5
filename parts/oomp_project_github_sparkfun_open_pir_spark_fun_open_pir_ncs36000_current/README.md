@@ -1,0 +1,45 @@
+# Hardware/SparkFun-OpenPIR-NCS36000
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. The last render placed 13 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C3 | 2 | `electronic_capacitor_0805_22_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C4 | 2 | `electronic_capacitor_0603_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5, C6, C7 | 3 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | `electronic_led_1206_bottom_green` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| H1, H2, H3, H4 | 4 | `mechanical_mounting_hole_3_302_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| J8 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_4_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R3 | 2 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | `electronic_resistor_0603_560000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6 | 1 | `electronic_resistor_0603_51000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8 | 1 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| J2 | CONN_04JST-PTH-VERT-NS | JST-4-PTH-VERT-NS | Component family was inferred, but package size was not. |
+| R4 | 1M | TRIMPOT-TC33X | PCB pad count or mounting type conflicts with the inferred part. |
+| R5 | 43k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
+| R7 | 1M | TRIMPOT-TC33X | PCB pad count or mounting type conflicts with the inferred part. |
+| S1 | SWITCH-SPDT-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
+| SJ1 | LED-EN | SJ_2S | Component family was inferred, but package size was not. |
+| U1 | NCS36000 | SO14 | No supported OOMP component family could be inferred. |
+| U2 | PIR | PIR | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/OpenPIR)

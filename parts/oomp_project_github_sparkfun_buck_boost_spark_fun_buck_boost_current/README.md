@@ -1,0 +1,44 @@
+# Hardware/SparkFun_Buck-Boost
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 67 footprints. The last render placed 14 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C4 | 2 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2, C3, C5, C9 | 4 | `electronic_capacitor_0805_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C6, C7, C8 | 3 | `electronic_capacitor_0805_22_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | `electronic_led_0603_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| H1, H2, H3, H4 | 4 | `mechanical_mounting_hole_3_302_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| J3 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_7_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R7 | 2 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6 | 1 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| J1 | CONN_023.5MM-NO_SILK | SCREWTERMINAL-3.5MM-2-NS | Component family was inferred, but package size was not. |
+| J4 | CONN_023.5MM-NO_SILK | SCREWTERMINAL-3.5MM-2-NS | Component family was inferred, but package size was not. |
+| L1 | 1.5uH | XFL4020 | Component family was inferred, but package size was not. |
+| R2 | 68.1k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
+| R3 | 213k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
+| R4 | 365k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
+| R5 | CUSTOM | AXIAL-0.3 | Component family was inferred, but package size was not. |
+| S1 | SWITCH-SP3T-SMD | SWITCH_SP3T_SMD | No supported OOMP component family could be inferred. |
+| U1 | TPS63070 | VQFN-15-HR(3X2.5) | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Buck-Boost)

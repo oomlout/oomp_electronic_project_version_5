@@ -1,0 +1,57 @@
+# hardware/SparkFunMP3Shield
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **34 of 48 eligible references (70.8%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 62 footprints. The last render placed 34 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C2, C5, C7, C13, C14, C15, C16 | 7 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3, C8 | 2 | `electronic_capacitor_0603_22_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4 | 1 | `electronic_capacitor_0603_470_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C9 | 1 | `electronic_capacitor_0603_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C10, C11 | 2 | `electronic_capacitor_0603_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C12 | 1 | `electronic_capacitor_0603_47_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP3 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_3_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| LED1 | 1 | `electronic_led_0603_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | `electronic_resistor_0603_1000000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2, R3, R4, R5, R10, R11, R12 | 7 | `electronic_resistor_0603_100000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6, R7 | 2 | `electronic_resistor_0603_20_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8 | 1 | `electronic_resistor_0603_330_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R9 | 1 | `electronic_resistor_0603_10_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R13, R14 | 2 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R15, R16 | 2 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R21, R22 | 2 | `electronic_resistor_0603_470_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| C1 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C6 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C17 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C18 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| J1 | ISP/SPI | 2X3 | No supported OOMP component family could be inferred. |
+| JP1 | AUDIO-JACKSMD2 | AUDIO-JACK-3.5MM-SMD | No supported OOMP component family could be inferred. |
+| Q1 | 12.288MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
+| S2 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
+| U1 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
+| U2 | ARDUINO_R3_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
+| U3 | VS1053 | LQFP-48 | No supported OOMP component family could be inferred. |
+| U4 | 1.8V | SC70 | No supported OOMP component family could be inferred. |
+| U6 | USD-SOCKET | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
+| U7 | 74HC4050 LVL CONVERTER | SO016 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/MP3_Player_Shield)

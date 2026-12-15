@@ -1,0 +1,30 @@
+# CAD/V1.1.1/Hall_effect_sensor_analog
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **5 of 5 eligible references (100.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 21 footprints. The last render placed 2 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| H1, H2 | 2 | `mechanical_mounting_hole_3_2_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| K1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_3_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | `electronic_ic_sensor_hall_effect_sot_23_5_silicon_labs_si7211_b_00_iv` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+
+### Unmatched parts
+
+Every eligible reference has an accepted OOMP match.
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/Hall-effect-sensor-breakout-with-analog-output-hardware-design)

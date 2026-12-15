@@ -1,0 +1,35 @@
+# Hardware/SparkFun_Energy_Harvester_Breakout-LTC3588
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## Component matching
+
+OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 11 footprints. The last render placed 4 component models.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1 | 1 | `electronic_capacitor_0402_4_7_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3 | 1 | `electronic_capacitor_0402_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C7 | 1 | `electronic_capacitor_1206_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| JP2, JP4 | 2 | `electronic_connector_header_2_54_mm_pitch_through_hole_5_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| SJ1 | D1 | SJ_3_PASTE2&3 | No supported OOMP component family could be inferred. |
+| SJ2 | D0 | SJ_3_PASTE1&2 | No supported OOMP component family could be inferred. |
+| U1 | LTC3588 | MSOP-10-GNDPAD | No supported OOMP component family could be inferred. |
+| U2 | 10uH | CDRH3D28 | Component family was inferred, but package size was not. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/Energy_Harvester_Breakout-LTC3588)
