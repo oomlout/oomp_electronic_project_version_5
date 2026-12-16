@@ -1,8 +1,22 @@
 # CAD/V1.1.1/Obstacle_sensor_easyC
 
-[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/board_explorer.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
 ![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## OOMP component placement
+
+![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| Back placement | Mechanical drawing |
+| :---: | :---: |
+| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+
+| Front pin labels | Back pin labels |
+| :---: | :---: |
+| ![Front pin labels](oomp_normalized/presentation/data/generated_data/src/board_pins.png) | ![Back pin labels](oomp_normalized/presentation/data/generated_data/src/board_pins_bottom.png) |
 
 ## Component matching
 
