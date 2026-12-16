@@ -18,6 +18,10 @@ from kicad_agents.kicad_cli import find_kicad_cli
 from kicad_agents.run_error_report import log_run_error
 
 
+class MissingSheetError(FileNotFoundError):
+    """A saved hierarchical schematic references a sheet that is unavailable."""
+
+
 def referenced_sheets(root_file):
     """Follow actual hierarchical references, retaining their relative folders."""
     from kicad_agents import kicad_sexpr as sx
@@ -37,7 +41,7 @@ def referenced_sheets(root_file):
             if not filename or not target.is_relative_to(base):
                 raise ValueError(f'External or invalid hierarchical sheet reference: {filename}')
             if not target.is_file():
-                raise FileNotFoundError(f'Missing hierarchical sheet: {target}')
+                raise MissingSheetError(f'Missing hierarchical sheet: {target}')
             pending.append(target)
     return found[1:]
 
@@ -248,7 +252,8 @@ def refresh_project_files(details):
             _run_git(["-C", repository_directory, "checkout", "--detach", git_reference])
 
         copied_files = []
-        source_project_directory = repository_directory / source_folder
+        # referenced_sheets resolves Windows short names in the temp directory.
+        source_project_directory = (repository_directory / source_folder).resolve()
         if source_format == "eagle":
             source_board = source_project_directory / f"{source_basename}.brd"
             source_schematic = source_project_directory / f"{source_basename}.sch"

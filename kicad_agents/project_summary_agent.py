@@ -9,6 +9,7 @@ import math
 import re
 import shutil
 import subprocess
+import tempfile
 import time
 from pathlib import Path
 
@@ -1357,24 +1358,30 @@ def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=
                 "image_file": "",
                 "reason": "Neither CairoSVG nor Inkscape is available; the generated SVG remains available.",
             }
-        completed = subprocess.run(
-            [
-                inkscape,
-                "--pipe",
-                "--export-type=png",
-                f"--export-filename={png_path}",
-                f"--export-width={output_width}",
-                f"--export-height={output_height}",
-            ],
-            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
-            input=png_svg_text,
-            capture_output=True,
-            text=True,
-            timeout=120,
-        )
-        if completed.returncode != 0 or not png_path.is_file():
-            reason = completed.stderr.strip() or completed.stdout.strip() or "Inkscape PNG rendering failed."
-            return {"available": False, "image_file": "", "reason": reason}
+        # Inkscape can fail to create PNGs in deeply nested Windows workbooks.
+        with tempfile.TemporaryDirectory(prefix="oomp-") as temp:
+            output = Path(temp) / "board.png"
+            completed = subprocess.run(
+                [
+                    inkscape,
+                    "--pipe",
+                    "--export-type=png",
+                    f"--export-filename={output}",
+                    f"--export-width={output_width}",
+                    f"--export-height={output_height}",
+                ],
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                input=png_svg_text,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=120,
+            )
+            if completed.returncode != 0 or not output.is_file() or not output.stat().st_size:
+                reason = completed.stderr.strip() or completed.stdout.strip() or "Inkscape PNG rendering failed."
+                return {"available": False, "image_file": "", "reason": reason}
+            shutil.copyfile(output, png_path)
     return {
         "available": True,
         "image_file": image_file,

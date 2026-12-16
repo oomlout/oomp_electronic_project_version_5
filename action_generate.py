@@ -139,6 +139,7 @@ def main():
     p.add_argument('--ibom',action='store_true')
     p.add_argument('--regenerate-pngs',action='store_true')
     from kicad_agents.workbook_stages import DEPS, WorkbookStages
+    from kicad_agents.project_stages import ProjectStages, workbook
     from kicad_agents.work_queue import activity, progress, print_checkpoint_status, queue_lock, run_queue, save_json, load_json, FileHashes
     from project_config import CONFIG
     import math
@@ -151,7 +152,7 @@ def main():
     p.add_argument('--seed', type=int, help='Seed the weighted order of boards')
     p.add_argument('--work-minutes', type=float, help='Time available to start jobs; the current job finishes')
     p.add_argument('--force', action='store_true', help='Rebuild the selected stages and prerequisites')
-    p.add_argument('--github-checkpoints', action='store_true',
+    p.add_argument('--github-checkpoints', action=argparse.BooleanOptionalAction, default=False,
                    help='Commit and push each group of 100 completed boards to origin/main')
     args = p.parse_args()
     cache = ROOT/'build/workbooks'
@@ -222,7 +223,9 @@ def main():
                 with activity(f'Refreshing upstream sources for {board.name}'):
                     details = yaml.safe_load((board/'working.yaml').read_text(encoding='utf-8'))
                     refresh_project_files({**details, 'directory': str(board)})
-        stages = WorkbookStages(cache, model_parts, args.regenerate_pngs).make(requested)
+        # Explicit upstream refresh writes directly to the original workbook layout.
+        builder = WorkbookStages if args.refresh_sources else ProjectStages
+        stages = builder(cache, model_parts, args.regenerate_pngs).make(requested)
         seed = previous_run['seed'] if previous_run else args.seed
         if seed is None:
             seed = secrets.randbits(63)
@@ -247,7 +250,7 @@ def main():
         updates = []
         from kicad_agents.workbook_stages import PROJECT
         for board in selected:
-            project_file = board/PROJECT
+            project_file = (board if args.refresh_sources else workbook(board))/PROJECT
             # A light timestamp check avoids rereading every saved extraction.
             stat = project_file.stat() if project_file.is_file() else None
             marker = [stat.st_size, stat.st_mtime_ns] if stat else None
@@ -273,7 +276,7 @@ def main():
                 export_review(ROOT/'report', cache, PROJECT_PARTS)
         ran = sum(job['status'] == 'ran' for job in report['jobs'])
         reused = sum(job['status'] == 'current' for job in report['jobs'])
-        progress(f"{ran} completed, {reused} reused, {len(report['failures'])} failed, "
+        progress(f"{ran} completed, {reused} reused, {len(report['skipped'])} boards skipped, {len(report['failures'])} failed, "
                  f"{report['pending']} pending (including {len(report['blocked'])} blocked). "
                  f"Report: {ROOT/'report/build_result.json'}")
         if report['failures']:

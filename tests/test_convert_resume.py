@@ -13,6 +13,32 @@ def manifest(original, fmt):
     return rows
 
 
+def test_windows_long_eagle_paths_use_a_short_import_folder(tmp_path, monkeypatch):
+    board = tmp_path / ('sensor_' * 23)
+    original = board / 'oomp_normalized/original'
+    original.mkdir(parents=True)
+    for name in ('working.brd', 'working.sch'):
+        (original / name).write_text(name)
+    manifest(original, 'eagle')
+    monkeypatch.setattr(runner.sys, 'platform', 'win32')
+    monkeypatch.setattr(runner, 'find_kicad_cli', lambda: 'kicad-cli')
+    monkeypatch.setattr(runner, 'supports_project_import', lambda cli: True)
+
+    def fake_import(cli, source, destination):
+        assert board not in destination.parents
+        assert (source / 'working.brd').read_text() == 'working.brd'
+        assert (source / 'working.sch').read_text() == 'working.sch'
+        for ext in ('kicad_pcb', 'kicad_sch', 'kicad_pro'):
+            (destination / f'working.{ext}').write_text('converted')
+        (destination / 'symbols.pretty').mkdir()
+        (destination / 'symbols.pretty/sensor.kicad_mod').write_text('footprint')
+
+    monkeypatch.setattr(runner, 'import_eagle', fake_import)
+    runner.run_action(board, 'convert')
+    assert (original.parent / 'original_converted/symbols.pretty/sensor.kicad_mod').read_text() == 'footprint'
+    assert runner.run_action(board, 'convert') == 'current'
+
+
 def test_native_resume_source_change_missing_and_edited_outputs(tmp_path):
     original = tmp_path/'oomp_normalized/original'
     original.mkdir(parents=True)

@@ -118,7 +118,7 @@ def document_project_part(details, project_data):
             preview = _make_board_png(svg, svg.with_name(f'{basename}_300.png'),
                                       maximum_dimension=300, regenerate_pngs=regenerate_pngs)
             if not preview.get('available'):
-                raise RuntimeError(f'Preview rendering failed: {svg}')
+                raise RuntimeError(f"Preview rendering failed: {svg} | {preview.get('reason', 'No PNG produced')}")
     explorer_path = generate_board_explorer(
         part_directory,
         project_data,

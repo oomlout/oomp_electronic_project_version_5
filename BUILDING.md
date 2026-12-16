@@ -141,7 +141,26 @@ The preview goes to `build/gallery-preview.png`. The full render updates
 `docs/project-gallery.png`. The gallery changes the solder mask and pad colours
 in memory and leaves the saved board scenes intact.
 
-## Legacy workbook commands
+## Generate board documentation
+
+Run `action_generate.bat` to extract, match and document the collection.
+For migrated boards the generator reads `oomp_normalized/original_converted/`
+and keeps its working files under `data_not_in_git/run-generate/`. It publishes
+the explorer and drawings under `oomp_normalized/presentation/`, refreshes
+the match reports and writes the board README. A documentation pass preserves
+existing renders, interactive BOMs and fabrication outputs. The generator also
+supports older workbooks with `data/kicad_file.kicad_pcb`.
+
+The first pass builds local checkpoints. Subsequent runs reuse completed
+stages when their inputs and outputs are current. The batch launcher enables
+Git checkpoints by default. To run a single project locally, use
+`action_generate.bat --filter <project-id> --no-github-checkpoints`.
+
+`report/build_result.json` lists skipped boards and the missing prerequisites.
+For a missing conversion, run `action_convert_only.bat <project-id>` first.
+For a missing source or hierarchical sheet, restore the source files and
+update the source manifest before conversion. A PCB without a root schematic
+can still build from its footprints.
 
 Use the project folder name as the ID.
 

@@ -18,6 +18,7 @@ if str(REPOSITORY_ROOT) not in sys.path:
     sys.path.insert(0, str(REPOSITORY_ROOT))
 
 from project_config import PROJECT_URL, PAGES_URL
+from kicad_agents.project_stages import evidence_path
 REPOSITORY_PARTS_URL = PROJECT_URL + "/tree/main/parts"
 PAGES_PARTS_URL = PAGES_URL + "/parts"
 
@@ -38,7 +39,7 @@ def build_usage_index(parts_directory="parts", projects=None):
     for working_file in sorted(records):
         project_directory = working_file.parent
         metadata = yaml.safe_load(working_file.read_text(encoding="utf-8")) or {}
-        project_file = project_directory / "data" / "generated_data" / "project.json"
+        project_file = evidence_path(project_directory, "data/generated_data/project.json")
         if not project_file.is_file():
             unavailable.append(project_directory.name)
             continue

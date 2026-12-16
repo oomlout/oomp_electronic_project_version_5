@@ -118,6 +118,23 @@ def convert_sources(board, run, inputs):
     cli = find_kicad_cli()
     if not supports_project_import(cli):
         raise RuntimeError('Eagle conversion requires KiCad CLI project import')
+    # CreateProcess can reject a long working directory even when Python can
+    # access the same files. Keep both the import and its generated library paths short.
+    if sys.platform == 'win32' and len(str(converted.resolve()/'working.kicad_pcb')) >= 248:
+        with tempfile.TemporaryDirectory(prefix='oomp-') as temp:
+            short = Path(temp)
+            for ext in ('brd', 'sch'):
+                shutil.copy2(original/f'working.{ext}', short/f'working.{ext}')
+            output = short/'out'
+            output.mkdir()
+            import_eagle(cli, short, output)
+            shutil.copytree(output, converted, dirs_exist_ok=True)
+    else:
+        import_eagle(cli, original, converted)
+    return converted
+
+
+def import_eagle(cli, original, converted):
     command = [str(cli), 'import', '--output', str(converted/'working'),
                str(original/'working.brd'), str(original/'working.sch')]
     with activity('Importing the Eagle PCB and schematic together', indent=4):
@@ -137,7 +154,6 @@ def convert_sources(board, run, inputs):
     for ext in ('kicad_pro', 'kicad_pcb', 'kicad_sch'):
         if not (converted/f'working.{ext}').stat().st_size:
             raise ValueError(f'Empty imported {ext}')
-    return converted
 
 
 def prepare_workbook(board, run, converted):
@@ -152,7 +168,7 @@ def prepare_workbook(board, run, converted):
             source.rename(data/f'kicad_file.{ext}')
     schematic = converted/'working.kicad_sch'
     for sheet in referenced_sheets(schematic) if schematic.exists() else ():
-        target = data/'kicad_file_sheets'/sheet.relative_to(converted)
+        target = data/'kicad_file_sheets'/sheet.relative_to(converted.resolve())
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(sheet, target)
     for suffix in ('.brd', '.sch'):

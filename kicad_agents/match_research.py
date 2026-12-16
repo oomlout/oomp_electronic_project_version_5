@@ -2,6 +2,7 @@
 from collections import defaultdict
 
 from .work_queue import load_json, save_json
+from .project_stages import evidence_path
 
 
 def update_research(path, boards):
@@ -14,7 +15,7 @@ def update_research(path, boards):
         key = tuple(group['fields'][k] for k in keys)
         groups[key].extend(item for item in group['references'] if item['project'] not in selected)
     for board in boards:
-        unmatched = load_json(board/'data/generated_data/unmatched_parts.json')
+        unmatched = load_json(evidence_path(board, 'data/generated_data/unmatched_parts.json'))
         if unmatched is None:
             continue
         covered.add(board.name)

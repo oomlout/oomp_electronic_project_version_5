@@ -92,7 +92,10 @@ def print_checkpoint_status(cache, filter_text=''):
     for timestamp, board, stage in recent:
         if stage == 'blender':
             when = time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(timestamp))
-            print(f'Latest studio render checkpoint: {when} | parts/{board}/images/pcb_studio.png')
+            base = Path('parts') / board
+            if (base / 'oomp_normalized').is_dir():
+                base /= 'oomp_normalized/presentation'
+            print(f'Latest studio render checkpoint: {when} | {base.as_posix()}/images/pcb_studio.png')
             break
 
 
@@ -171,6 +174,10 @@ def _stage_result_details(name, board, cache):
     return None
 
 
+class MissingPrerequisite(Exception):
+    """A board cannot enter the queue until its source inputs are available."""
+
+
 def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=None, clock=time.monotonic,
               on_result=None):
     """Stage objects supply dependencies, input fingerprints, output files and execution."""
@@ -184,11 +191,14 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
     paths = {board.name: board for board in boards}
     complete = set()
     failed = set()
-    report = {'seed': seed, 'jobs': [], 'failures': [], 'projects': len(boards)}
+    report = {'seed': seed, 'jobs': [], 'failures': [], 'skipped': [], 'projects': len(boards)}
+    skipped = set()
     now = time.time()
     last_edit = {}
     for directory in boards:
-        sources = [directory/'working.yaml', directory/'data/kicad_file.kicad_pcb', directory/'data/kicad_file.kicad_sch']
+        sources = [directory/'working.yaml', directory/'data/kicad_file.kicad_pcb', directory/'data/kicad_file.kicad_sch',
+                   directory/'oomp_normalized/original_converted/working.kicad_pcb',
+                   directory/'oomp_normalized/original_converted/working.kicad_sch']
         last_edit[directory.name] = max((p.stat().st_mtime for p in sources if p.is_file()), default=0)
     for board, name in sorted(pending):
         state.setdefault(board, {}).setdefault(name, {'waiting_since': now})
@@ -217,6 +227,8 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
         jobs = ((job['project'], job['stage']) for job in replay)
 
     for board, name in jobs:
+        if board in skipped:
+            continue
         if minutes is not None and clock() - started >= minutes * 60:
             break
         if (board, name) not in pending or not all((board, dep) in complete for dep in stages[name].dependencies):
@@ -227,6 +239,7 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
         stage = stages[name]
         directory = paths[board]
         record = state[board][name]
+        record.pop('skipped', None)
         event = {'project': board, 'stage': name}
         if board != last_board:
             progress(f'Board: {board}')
@@ -277,6 +290,17 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
                 event['status'] = 'current'
                 progress('Already current, reused', indent=8)
             complete.add((board, name))
+        except MissingPrerequisite as error:
+            skipped.add(board)
+            pending.difference_update((board, stage) for stage in stages)
+            record.pop('error', None)
+            record.pop('failed_at', None)
+            record.pop('inputs', None)
+            record['skipped'] = str(error)
+            save_json(cache / board / "jobs.json", state[board])
+            event.update(status='skipped', reason=[str(error)])
+            report['skipped'].append(event.copy())
+            progress(f'Skipped board | {error}', indent=8)
         except Exception as error:
             record.pop('inputs', None)
             record.update(error=str(error), failed_at=time.time())
@@ -286,7 +310,7 @@ def run_queue(boards, stages, cache, *, seed, minutes=None, force=(), replay=Non
             failed.add((board, name))
             progress(f'Failed after {time.monotonic() - job_started:.1f}s: {error}', indent=8)
         report['jobs'].append(event)
-        if on_result is not None:
+        if on_result is not None and board not in skipped:
             on_result(directory, event, record)
     report['pending'] = len(pending)
     blocked = set(failed)

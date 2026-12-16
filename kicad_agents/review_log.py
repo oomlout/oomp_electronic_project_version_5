@@ -7,6 +7,7 @@ from tempfile import NamedTemporaryFile
 
 from .oomp_matching_agent import component_fields
 from .work_queue import load_json, progress, queue_lock
+from .project_stages import evidence_path
 
 
 EVIDENCE = {'match': 'data/generated_data/project.json', 'assembly': 'data/blender/coverage.json'}
@@ -60,7 +61,7 @@ def match_issues(project):
 
 
 def read_evidence(board, stage):
-    data = load_json(board/EVIDENCE[stage])
+    data = load_json(evidence_path(board, EVIDENCE[stage]))
     if data is None:
         raise FileNotFoundError(board/EVIDENCE[stage])
     if stage == 'match':
@@ -103,7 +104,7 @@ def log_job(report_dir, board, event, record):
     if status == 'failed':
         entry['error'] = event['error']
     elif stage in EVIDENCE:
-        entry['source'] = f'parts/{board.name}/{EVIDENCE[stage]}'
+        entry['source'] = 'parts/' + evidence_path(board, EVIDENCE[stage]).relative_to(board.parent).as_posix()
         try:
             entry.update(read_evidence(board, stage))
             counts = Counter(row['kind'] for row in entry['issues'])
@@ -184,7 +185,7 @@ def export_review(report_dir, cache, parts):
                 skipped.append({'project': board.name, 'stage': stage, 'reason': 'Checkpoint changed during export'})
                 continue
             coverage[stage] += 1
-            source = f'parts/{board.name}/{EVIDENCE[stage]}'
+            source = 'parts/' + evidence_path(board, EVIDENCE[stage]).relative_to(board.parent).as_posix()
             if entry.get('time') != record['completed_at']:
                 backfill.append({'project': board.name, 'stage': stage, 'status': 'ran', 'origin': 'checkpoint',
                                  'time': record['completed_at'], 'source': source, **evidence})
