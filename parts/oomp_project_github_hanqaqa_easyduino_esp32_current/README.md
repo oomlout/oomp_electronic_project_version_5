@@ -24,7 +24,7 @@
 
 ## Component matching
 
-OOMP matched **28 of 29 eligible references (96.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 29 footprints. The last render placed 27 component models.
+OOMP matched **27 of 27 eligible references (100.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 29 footprints. The last render placed 27 component models.
 
 ### Matched parts
 
@@ -41,15 +41,12 @@ OOMP matched **28 of 29 eligible references (96.6%)**. Those matches cover 14 di
 | R2, R3, R8 | 3 | `electronic_resistor_0402_5100_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | `electronic_resistor_0402_2000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | SW1, SW2 | 2 | `electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| U1 | 1 | `electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | `electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U3 | 1 | `electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| U4 | ESP32-DevKitC | Espressif:ESP32-DevKitC | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 

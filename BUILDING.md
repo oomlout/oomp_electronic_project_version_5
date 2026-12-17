@@ -76,7 +76,7 @@ processing another board.
 | `convert` | `action_convert_only.bat` | Verifies the source manifest and publishes imported Eagle or native KiCad files under `original_converted/`. |
 | `match` | `action_match_only.bat`, `action_generate_no_render.bat` | Reads converted KiCad sources and refreshes match results. Reuses boards whose inputs and saved results are current. |
 | `clear-match` | `action_clear_match_only.bat` | Clears the three published match reports (matches, part counts and unmatched parts). Defaults to all boards, or accepts one board folder. Run `action_match_only.bat` afterwards to extract and match again. |
-| `render` | `action_render.bat` | Publishes `presentation/images/pcb_studio.png`, then refreshes the board README. If the scene is missing, it builds the assembly from the converted PCB and saved match analysis, saves placement coverage and caches `data_not_in_git/studio.blend`. Missing inputs are logged as skips. |
+| `render` | `action_render.bat` | Checks each saved render, publishes missing or changed `presentation/images/pcb_studio.png` files and refreshes the board README when needed. |
 | `readme` | `action_make_readme.bat` | Rebuilds the board-root README from published matches and available presentation and fabrication outputs. |
 
 Each stage shortcut runs a pass over all boards by default. Convert-only checks
@@ -93,6 +93,21 @@ fresh board, run `convert` before `match`. After `match`, run `render` to genera
 the studio image and update the README, or `readme` to refresh it from existing
 files. If the local match analysis was removed from `data_not_in_git/`,
 run `match` to recreate it for rendering.
+
+### What triggers a render
+
+`action_render.bat` checks the converted PCB, component placements, model files
+and studio settings against `data_not_in_git/render_state.json` for each board.
+The first pass checks existing scenes against their coverage, input timestamps
+and published checksums. Later passes use content hashes. The log distinguishes
+current images from boards that still need conversion or matching.
+
+Changes to the converted board, accepted placements or their 3D models rebuild
+the assembly. If the PCB has changed since matching, run matching first.
+Lighting and camera changes can reuse a cached assembly. An edited
+`studio.blend` or a missing PNG only needs the image rendered again.
+Changes to README links or match explanations can refresh the board page
+without launching Blender. A failed render is retried on the next pass.
 
 ### Extract and match without rendering
 

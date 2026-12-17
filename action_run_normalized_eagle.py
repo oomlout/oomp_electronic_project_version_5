@@ -252,7 +252,8 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
         old = previous.get(group)
         if filename:
             old = (old or {}).get(filename)
-        if path.exists():
+        empty_render = name == 'presentation/images/pcb_studio.png' and path.is_file() and not path.stat().st_size
+        if path.exists() and not empty_render:
             actual = digest(path)
             # A fresh checkout can have committed reports but no local publication ledger.
             if old is None and isinstance(actual, str):
@@ -293,9 +294,10 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
         raise
 
 
-def matched_analysis(board, converted, matches, *, with_coverage=False):
+def matched_analysis(board, converted, matches, *, with_coverage=False, files=None):
     """Find the exact local analysis behind the published reference report."""
-    digest = checksum(converted/'working.kicad_pcb')
+    hash_file = files.get if files else checksum
+    digest = hash_file(converted/'working.kicad_pcb')
     if matches.get('pcb_sha256', digest) != digest:
         raise ValueError('The converted board changed. Run action_match_only.bat first.')
     scratch = board/'data_not_in_git'
@@ -304,7 +306,7 @@ def matched_analysis(board, converted, matches, *, with_coverage=False):
         if with_coverage and not (project.parents[1]/'blender/coverage.json').is_file():
             continue
         if matches.get('analysis_sha256'):
-            if checksum(project) == matches['analysis_sha256']:
+            if hash_file(project) == matches['analysis_sha256']:
                 return project
         else:
             # Workbooks published before individual actions have no analysis digest.
@@ -578,14 +580,16 @@ def match_queue(mode, checkpoints, *, board=None, filter_text='', minutes=None, 
 def logged_queue(boards, mode, checkpoints=None):
     failed = []
     counts = Counter()
+    files = FileHashes()
     for index, part in enumerate(boards, 1):
         progress(f'[{index}/{len(boards)}] {part.name} | {mode}')
-        code, status = run_logged_action(part, mode, checkpoints)
+        code, status = run_logged_action(part, mode, checkpoints, files)
         counts['failed' if code else status or 'completed'] += 1
         if code:
             failed.append(part.name)
     skipped = counts['current'] + counts['skipped']
-    progress(f"Finished {mode} | {counts['completed']} completed, {skipped} skipped, {counts['failed']} failed")
+    progress(f"Finished {mode} | {counts['completed']} completed, {skipped} skipped, {counts['failed']} failed"
+             f" | {counts['current']} already current, {counts['skipped']} missing prerequisites")
     for name in failed:
         progress(name, indent=4)
     return 1 if failed else 0
@@ -660,7 +664,7 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
         if mode == 'clear-match':
             return clear_matches(board)
         if mode == 'render':
-            return render_prepared_scene(board, scratch)
+            return render_prepared_scene(board, scratch, files=files, force=force)
         inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
         if mode == 'match' and not force and match_is_current(board, files or FileHashes()):
@@ -698,22 +702,73 @@ def save_studio_scene(assembly, scene):
             raise RuntimeError('Blender did not save the prepared scene')
 
 
-def render_prepared_scene(board, scratch):
-    from kicad_agents.oomp_assembly import export_assembly, run_checked
+def prepare_render_scene(board, run, analysis, models, changed, previous, files):
+    from kicad_agents.oomp_assembly import export_assembly
+    from kicad_agents.render_cache import cached_assembly
 
-    scene = scratch/'studio.blend'
+    scratch = run.parent
     normalized = board/'oomp_normalized'
-    if scene.is_file() and scene.stat().st_size:
+    scene = scratch/'studio.blend'
+    pcb = normalized/'original_converted/working.kicad_pcb'
+    coverage = 'presentation/coverage.json'
+    coverage_hash = files.get(normalized/coverage)
+    glb = cached_assembly(scratch, previous, coverage_hash, files) if set(changed) <= {'studio'} else None
+    if glb:
+        progress('Reusing saved 3D assembly', indent=8)
+    else:
+        work = run/'workbook'
+        data = work/'data'
+        (data/'generated_data').mkdir(parents=True)
+        shutil.copy2(pcb, data/'kicad_file.kicad_pcb')
+        shutil.copy2(analysis, data/'generated_data/project.json')
+        bindings = analysis.parents[1]/'blender/model_bindings.json'
+        if bindings.is_file():
+            (data/'blender').mkdir()
+            shutil.copy2(bindings, data/'blender/model_bindings.json')
+        with activity('Building 3D assembly from converted PCB and saved matches', indent=4):
+            export_assembly(work, models, run/'cache')
+        glb = run/'cache/assembly.glb'
+        (run/'publish/presentation').mkdir(parents=True)
+        shutil.copy2(data/'blender/coverage.json', run/'publish'/coverage)
+        publish_outputs(board, run, (coverage,))
+        coverage_hash = files.get(normalized/coverage)
+    save_studio_scene(glb, run/'studio.blend')
+    (run/'studio.blend').replace(scene)
+    cache = {'assembly_path': glb.relative_to(scratch).as_posix(), 'assembly_hash': files.get(glb)}
+    progress(f'Saved {scene}', indent=8)
+    return cache, coverage_hash
+
+
+def render_prepared_scene(board, scratch, *, files=None, force=False):
+    from kicad_agents.oomp_assembly import run_checked
+    from kicad_agents.render_cache import StaleMatches, render_inputs, existing_scene_matches
+
+    files = files or FileHashes()
+    scene = scratch/'studio.blend'
+    state_path = scratch/'render_state.json'
+    previous = load_json(state_path, {})
+    normalized = board/'oomp_normalized'
+    converted = normalized/'original_converted'
+    pcb = converted/'working.kicad_pcb'
+    report = normalized/'oomp/matches.json'
+    image = 'presentation/images/pcb_studio.png'
+    coverage = 'presentation/coverage.json'
+    png = normalized/image
+    models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    scene_hash = files.get(scene) if scene.is_file() and scene.stat().st_size else None
+    image_hash = files.get(png) if png.is_file() and png.stat().st_size else None
+    coverage_hash = files.get(normalized/coverage)
+    dependencies = {}
+    run = None
+    # A standalone Blender scene can be used even when there is no source workbook.
+    standalone = (scene_hash and not pcb.exists() and not report.exists()
+                  and not previous.get('inputs') and not (normalized/'original').exists())
+    if standalone:
         if not (normalized/'presentation').is_dir():
             progress('Skipped render | missing presentation folder', indent=4)
             return 'skipped'
-        progress('Using saved Blender studio scene', indent=4)
-        run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+        inputs = {}
     else:
-        converted = normalized/'original_converted'
-        pcb = converted/'working.kicad_pcb'
-        report = normalized/'oomp/matches.json'
-        models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
         for path in (pcb, report, ROOT/'styles/blender_studio.json', ROOT/'kicad_agents/blender_studio.py'):
             if not path.is_file() or not path.stat().st_size:
                 progress(f'Skipped render | missing or empty input: {path}', indent=4)
@@ -723,43 +778,75 @@ def render_prepared_scene(board, scratch):
             return 'skipped'
         matches = load_json(report)
         try:
-            analysis = matched_analysis(board, converted, matches)
+            analysis = matched_analysis(board, converted, matches, files=files)
         except ValueError as error:
             progress(f'Skipped render | {error}', indent=4)
             return 'skipped'
+        try:
+            inputs, dependencies, paths, model_hashes = render_inputs(
+                ROOT, pcb, analysis, matches, models, blender_executable(), find_kicad_cli(), files, previous)
+        except StaleMatches as error:
+            progress(f'Skipped render | {error}', indent=4)
+            return 'skipped'
+        if not previous and scene_hash and coverage_hash:
+            paths.extend(map(Path, dependencies['paths']))
+            published = load_json(scratch/'published_sha256.json', {}).get('presentation', {})
+            if (published.get('coverage.json') == coverage_hash and
+                    existing_scene_matches(scene, load_json(normalized/coverage), inputs, paths, model_hashes, matches)):
+                previous = {'inputs': inputs, 'scene': scene_hash, 'coverage': coverage_hash}
+                if (image_hash and image_hash == published.get('images/pcb_studio.png')
+                        and png.stat().st_mtime_ns >= scene.stat().st_mtime_ns):
+                    previous['image'] = image_hash
+                    progress('Verified existing studio image and saved scene', indent=4)
 
-        run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
-        work = run/'workbook'
-        data = work/'data'
-        (data/'generated_data').mkdir(parents=True)
-        shutil.copy2(pcb, data/'kicad_file.kicad_pcb')
-        shutil.copy2(analysis, data/'generated_data/project.json')
-        with activity('Building 3D assembly from converted PCB and saved matches', indent=4):
-            export_assembly(work, models, run/'cache')
-        save_studio_scene(run/'cache/assembly.glb', run/'studio.blend')
-        coverage = 'presentation/coverage.json'
-        (run/'publish/presentation').mkdir(parents=True)
-        shutil.copy2(data/'blender/coverage.json', run/'publish'/coverage)
-        publish_outputs(board, run, (coverage,))
-        (run/'studio.blend').replace(scene)
-        progress(f'Saved {scene}', indent=8)
+        changed = [name for name, value in inputs.items() if previous.get('inputs', {}).get(name) != value]
+        if not coverage_hash or previous.get('coverage') != coverage_hash:
+            changed.append('coverage')
+        if changed or not scene_hash:
+            reason = ', '.join(changed) if changed else 'missing scene'
+            progress(f'Preparing studio scene | {reason}', indent=4)
+            run = Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+            previous, coverage_hash = prepare_render_scene(board, run, analysis, models, changed, previous, files)
+            scene_hash = files.get(scene)
 
-    with activity('Rendering studio image', indent=4):
-        run_checked([blender_executable(), '--background', str(scene), '-o', str(run/'studio'),
-                     '-F', 'PNG', '-f', '1'], 1800)
-    rendered = run/'studio0001.png'
-    from PIL import Image
-    with Image.open(rendered) as result:
-        result.verify()
-    image = 'presentation/images/pcb_studio.png'
-    destination = run/'publish'/image
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    rendered.replace(destination)
-    publish_outputs(board, run, (image,))
+    state = dict(previous, inputs=inputs, dependencies=dependencies, scene=scene_hash, coverage=coverage_hash)
+    current = (not force and image_hash and previous.get('image') == image_hash
+               and previous.get('scene') == scene_hash)
+    if current:
+        progress('Skipped Blender | scene inputs and published image unchanged', indent=4)
+        if state != previous or not state_path.exists():
+            save_json(state_path, state)
+    else:
+        # A failed render must leave the new scene reusable, without marking an old PNG current.
+        state.pop('image', None)
+        save_json(state_path, state)
+        run = run or Path(tempfile.mkdtemp(prefix='render-', dir=scratch))
+        with activity('Rendering studio image', indent=4):
+            run_checked([blender_executable(), '--background', str(scene), '-o', str(run/'studio'),
+                         '-F', 'PNG', '-f', '1'], 1800)
+        rendered = run/'studio0001.png'
+        from PIL import Image
+        with Image.open(rendered) as result:
+            result.verify()
+        destination = run/'publish'/image
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        rendered.replace(destination)
+        publish_outputs(board, run, (image,))
+        state['image'] = files.get(png)
+        save_json(state_path, state)
+
     for name in ('original/source_manifest.yaml', *MATCH_OUTPUTS):
         if not (normalized/name).is_file():
             progress(f'Skipped README refresh | missing {name}', indent=4)
-            return
+            return 'current' if current else None
+    if current:
+        content = board_readme(normalized/'original', normalized, load_json(normalized/coverage))
+        readme = board/'README.md'
+        if not readme.exists() or readme.read_text(encoding='utf-8') != content:
+            with tempfile.TemporaryDirectory(dir=scratch) as tmp:
+                (Path(tmp)/'publish').mkdir()
+                publish_board_readme(board, Path(tmp))
+        return 'current'
     publish_board_readme(board, run)
 
 
@@ -829,6 +916,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             publish_outputs(board, run, inputs=inputs)
             if mode == 'setup':
                 scene.replace(scratch/'studio.blend')
+                (scratch/'render_state.json').unlink(missing_ok=True)
             return
         if mode == 'match':
             collect_matches(publish, work)

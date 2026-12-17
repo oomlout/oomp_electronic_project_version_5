@@ -124,8 +124,10 @@ def test_render_queue_prepares_missing_scene_then_reuses_it(tmp_path, monkeypatc
     assert 'placed 0 component models' in first
     assert 'Board explorer' not in first
     (presentation/'board_explorer.html').write_text('explorer')
-    runner.run_action(board, 'render')
-    assert calls == ['assembly', 'setup', 'render', 'render']
+    runs = list((board/'data_not_in_git').glob('render-*'))
+    assert runner.run_action(board, 'render') == 'current'
+    assert calls == ['assembly', 'setup', 'render']
+    assert list((board/'data_not_in_git').glob('render-*')) == runs
     refreshed = readme.read_text(encoding='utf-8')
     assert '[Board explorer](https://' in refreshed
     assert '](oomp_normalized/presentation/images/pcb_studio.png)' in refreshed
@@ -134,6 +136,16 @@ def test_render_queue_prepares_missing_scene_then_reuses_it(tmp_path, monkeypatc
     assert ledger['presentation']['images/pcb_studio.png'] == runner.checksum(presentation/'images/pcb_studio.png')
     runner.run_action(board, 'readme')
     assert readme.read_text(encoding='utf-8') == refreshed
+    (presentation/'images/pcb_studio.png').unlink()
+    runner.run_action(board, 'render')
+    assert calls == ['assembly', 'setup', 'render', 'render']
+    assert runner.run_action(board, 'render') == 'current'
+    (presentation/'images/pcb_studio.png').write_bytes(b'')
+    runner.run_action(board, 'render')
+    assert calls == ['assembly', 'setup', 'render', 'render', 'render']
+    pcb.write_text('changed')
+    assert runner.run_action(board, 'render') == 'skipped'
+    assert len(calls) == 5
 
 
 def test_render_uses_saved_scene_and_publishes_image(tmp_path, monkeypatch, capsys):
@@ -161,3 +173,123 @@ def test_render_uses_saved_scene_and_publishes_image(tmp_path, monkeypatch, caps
     assert (presentation/'images/pcb_studio.png').is_file()
     assert (presentation/'other.txt').read_text() == 'keep'
     assert 'Skipped README refresh | missing original/source_manifest.yaml' in capsys.readouterr().out
+    assert runner.run_action(tmp_path, 'render') == 'current'
+    assert len(calls) == 1
+    scene.write_bytes(b'edited scene')
+    runner.run_action(tmp_path, 'render')
+    assert len(calls) == 2
+
+
+def test_render_changes_and_retry(tmp_path, monkeypatch):
+    board = tmp_path/'board'
+    pcb, analysis = matched_board(board)
+    scratch = board/'data_not_in_git'
+    report = board/'oomp_normalized/oomp/matches.json'
+    image = board/'oomp_normalized/presentation/images/pcb_studio.png'
+    metadata = runner.load_json(report)
+    item = {'status': 'matched', 'accepted': True, 'oomp_id': 'part_a', 'reasons': ['verified']}
+    metadata['references'] = {'U1': item}
+
+    def save_matches():
+        runner.save_json(analysis, {'components': [{'reference': 'U1', 'pcb': {'uuid': '1'}, 'oomp': item}]})
+        metadata['analysis_sha256'] = runner.checksum(analysis)
+        runner.save_json(report, metadata)
+
+    save_matches()
+    monkeypatch.setattr(runner, 'ROOT', tmp_path)
+    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
+    style = tmp_path/'styles/blender_studio.json'
+    runner.save_json(style, {'samples': 4})
+    (tmp_path/'kicad_agents').mkdir()
+    (tmp_path/'kicad_agents/blender_studio.py').write_text('studio')
+    part = tmp_path/'parts/part_a/data/kicad/machine_solder'
+    part.mkdir(parents=True)
+    (part/'part_a.kicad_mod').write_text('(footprint "part_a" (model "part.step"))')
+    model = part/'part.step'
+    calls = []
+
+    def export(work, models, cache):
+        calls.append('export')
+        cache.mkdir()
+        (cache/'assembly.glb').write_bytes(b'glb')
+        runner.save_json(work/'data/blender/coverage.json', {'placements': [], 'counts': {'placed': 0}})
+
+    def blender(command, timeout):
+        if '--save-scene' in command:
+            calls.append('setup')
+            Path(command[-2]).write_bytes(b'scene')
+        else:
+            calls.append('render')
+            Image.new('RGB', (2, 2)).save(command[command.index('-o') + 1] + '0001.png')
+
+    monkeypatch.setattr(assembly, 'export_assembly', export)
+    monkeypatch.setattr(assembly, 'run_checked', blender)
+    runner.run_action(board, 'render')
+    assert calls == ['export', 'setup', 'render']
+    calls.clear()
+    (tmp_path/'parts/unrelated.step').write_bytes(b'unrelated')
+    pcb.touch()
+    item['reasons'] = ['reviewed again']
+    save_matches()
+    assert runner.run_action(board, 'render') == 'current'
+    assert calls == []
+    assert 'reviewed again' in (board/'README.md').read_text(encoding='utf-8')
+
+    runner.save_json(style, {'samples': 8})
+    runner.run_action(board, 'render')
+    assert calls == ['setup', 'render']
+    calls.clear()
+    for change in (b'newly available', b'updated model'):
+        model.write_bytes(change)
+        runner.run_action(board, 'render')
+        assert calls == ['export', 'setup', 'render']
+        calls.clear()
+    item['oomp_id'] = 'part_b'
+    save_matches()
+    runner.run_action(board, 'render')
+    assert calls == ['export', 'setup', 'render']
+    calls.clear()
+    model.write_bytes(b'no longer used')
+    assert runner.run_action(board, 'render') == 'current'
+    assert not calls
+
+    old_png = image.read_bytes()
+    (scratch/'studio.blend').write_bytes(b'edited scene')
+    def fail(command, timeout):
+        raise RuntimeError('interrupted')
+    monkeypatch.setattr(assembly, 'run_checked', fail)
+    with pytest.raises(RuntimeError, match='interrupted'):
+        runner.run_action(board, 'render')
+    assert image.read_bytes() == old_png
+    assert 'image' not in runner.load_json(scratch/'render_state.json')
+    monkeypatch.setattr(assembly, 'run_checked', blender)
+    runner.run_action(board, 'render')
+    assert calls == ['render']
+
+
+def test_adopt_existing_render_without_launching_tools(tmp_path, monkeypatch):
+    board = tmp_path/'board'
+    pcb, _ = matched_board(board)
+    scratch = board/'data_not_in_git'
+    media = board/'oomp_normalized/presentation'
+    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    (tmp_path/'parts').mkdir()
+    monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
+    monkeypatch.setattr(assembly, 'run_checked', lambda *_: pytest.fail('unexpected external tool'))
+    monkeypatch.setattr(assembly, 'export_assembly', lambda *_: pytest.fail('unexpected export'))
+    runner.save_json(media/'coverage.json', {
+        'board_sha256': runner.checksum(pcb), 'placements': [], 'counts': {'placed': 0}})
+    (scratch/'studio.blend').write_bytes(b'existing')
+    (media/'images').mkdir()
+    image = media/'images/pcb_studio.png'
+    Image.new('RGB', (2, 2)).save(image)
+    runner.save_json(scratch/'published_sha256.json', {'presentation': runner.inventory(media)})
+    assert runner.run_action(board, 'render') == 'current'
+    checkpoint = scratch/'render_state.json'
+    assert runner.load_json(checkpoint)['image'] == runner.checksum(image)
+    assert not list(scratch.glob('render-*'))
+    outputs = [checkpoint, image, board/'README.md', scratch/'published_sha256.json']
+    timestamps = [path.stat().st_mtime_ns for path in outputs]
+    assert runner.run_action(board, 'render') == 'current'
+    assert timestamps == [path.stat().st_mtime_ns for path in outputs]

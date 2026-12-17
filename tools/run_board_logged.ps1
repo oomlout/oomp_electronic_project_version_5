@@ -13,7 +13,7 @@ Default: full workflow on all migrated boards with source files, in folder-name 
   convert  Import Eagle or copy native KiCad sources to original_converted.
   match    Extract and match converted boards with changed inputs or missing results.
   clear-match  Remove published match results so the next match run rebuilds them.
-  render   Reuse or prepare the Blender scene, publish the studio image, then refresh the board README.
+  render   Skip current images, rebuild changed scenes, and refresh board READMEs as needed.
   readme   Write the board-root README from the available published results.
 Every 100 distinct successful boards are committed and pushed to origin/main.
 Pass a board-folder to run one board. Stage shortcuts skip boards missing prerequisite outputs. Each run writes to parts/<board-folder>/log/.
