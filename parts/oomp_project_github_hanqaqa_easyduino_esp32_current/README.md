@@ -24,7 +24,7 @@
 
 ## Component matching
 
-OOMP matched **27 of 27 eligible references (100.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 29 footprints. The last render placed 27 component models.
+OOMP matched **27 of 27 eligible references (100.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 29 footprints. The last render placed 26 component models.
 
 ### Matched parts
 
