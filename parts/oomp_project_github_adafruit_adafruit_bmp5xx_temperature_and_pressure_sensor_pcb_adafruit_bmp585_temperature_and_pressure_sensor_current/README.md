@@ -1,8 +1,22 @@
 # Adafruit BMP585 Temperature and Pressure Sensor rev B
 
-[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bmp5xx_temperature_and_pressure_sensor_pcb_adafruit_bmp585_temperature_and_pressure_sensor_current/board_explorer.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
 ![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+
+## OOMP component placement
+
+![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| Back placement | Mechanical drawing |
+| :---: | :---: |
+| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+
+| Front pin labels |
+| :---: |
+| ![Front pin labels](oomp_normalized/presentation/data/generated_data/src/board_pins.png) |
 
 ## Component matching
 
