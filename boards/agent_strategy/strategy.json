@@ -1,0 +1,102 @@
+{
+  "name": "KiCad with OOMP v4",
+  "kind": "experiment_specification",
+  "launch": false,
+  "source": "release-joint-v3/sft",
+  "training_split": "train",
+  "held_out_for_selection": "validation",
+  "final_only": "test",
+  "preserve_original_rows": true,
+  "weights": "Qwen3.5-9B",
+  "base_revision": "pin from the actual host before fitting",
+  "input_limit": 4096,
+  "template": {
+    "enable_thinking": false,
+    "mode": "native Qwen function calls",
+    "image_mode": "unchanged"
+  },
+  "inference_reserve_tokens": 512,
+  "profiles": {
+    "scoped": {
+      "servers": [
+        "kipilot",
+        "kct"
+      ],
+      "project_access": "aggregate usage only",
+      "default_tool_count": 5,
+      "escalation_tool_count": 8,
+      "discovery": "switch phase or ask for evidence",
+      "unknown_write": "read before retry",
+      "unavailable_target": "recapture with an equivalent supported operation or teach an explicit limitation"
+    },
+    "research": {
+      "servers": [
+        "oomp",
+        "oomp_project",
+        "kipilot"
+      ],
+      "preserve_raw_rows": true,
+      "include_in_scoped_execution_targets": false
+    }
+  },
+  "proposed_pilot": {
+    "precondition": "at least 256 distinct verified training exercises, all five decision types and disjoint validation families",
+    "sample_unit": "one next assistant decision with visible history",
+    "max_decisions": 2048,
+    "max_decisions_per_exercise": 8,
+    "exact_input_duplicates": 0,
+    "buckets": {
+      "inspect_select_verify": 512,
+      "edits_and_transfers": 512,
+      "uncertain_and_fault_recovery": 512,
+      "abstain_no_op_or_missing_tool": 256,
+      "compatible_foundation_replay": 256
+    },
+    "shortfall": "reduce pilot and report actual counts, no padding by repetition",
+    "mask": "last assistant body and terminator only",
+    "frozen": [
+      "base weights",
+      "vision encoder"
+    ],
+    "quantization_bits": 4,
+    "lora_rank": 8,
+    "optimizer_step_microbatches": 8,
+    "learning_rate_candidates": [
+      0.00002,
+      0.00005
+    ],
+    "max_epochs": 1,
+    "validation_every_steps": 64,
+    "stop_on_unsafe_regression": true,
+    "preference_training": false
+  },
+  "experiments": [
+    [
+      "unchanged",
+      "current"
+    ],
+    [
+      "unchanged",
+      "scoped"
+    ],
+    [
+      "adapter",
+      "current"
+    ],
+    [
+      "adapter",
+      "scoped"
+    ]
+  ],
+  "repetitions": 3,
+  "same_permissions": true,
+  "maximum_model_turns": 24,
+  "maximum_repeat_identical_mutation": 0,
+  "selection": {
+    "primary": "all three runs reach correct final or justified blocked state",
+    "minimum_gain_percentage_points": 5,
+    "maximum_retention_drop_percentage_points": 2,
+    "require_zero_observed_unsafe_writes": true,
+    "confidence": "paired bootstrap by design family, report inconclusive if interval spans zero"
+  }
+}

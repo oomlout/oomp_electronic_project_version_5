@@ -3,13 +3,14 @@ import importlib.util
 import json
 import shutil
 from pathlib import Path
-from project_config import CONFIG, ROOT
+from project_config import ROOT, COMPONENT_PARTS, COMPONENT_CHECKOUT
+from component_library import available
 
 def diagnose():
     checks={}
     for module in ('yaml','jinja2','PIL'):
         checks[module]=bool(importlib.util.find_spec(module))
-    checks['component_snapshot']=(ROOT/'component_catalog/manifest.json').is_file()
+    checks['component_library'] = str(COMPONENT_CHECKOUT) if available(COMPONENT_CHECKOUT) else False
     checks['project_definitions']=(ROOT/'config').is_dir()
     from kicad_agents.kicad_library_agent import find_kicad_root
     try: checks['kicad']=str(find_kicad_root())
@@ -21,7 +22,7 @@ def diagnose():
     from kicad_agents.interactive_html_bom_action import pcbnew_runtime
     runtime = pcbnew_runtime()
     checks['optional_capabilities']['ibom_python'] = str(runtime[0]) if runtime else False
-    parts = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    parts = COMPONENT_PARTS
     checks['optional_capabilities']['oomp_model_parts'] = str(parts) if parts.is_dir() else False
     from kicad_agents.oomp_assembly import blender_executable
     try:

@@ -37,13 +37,10 @@ InteractiveHtmlBom uses Python with KiCad’s `pcbnew` bindings. Set
 `KICAD_PYTHON` to that interpreter when it is installed separately. For newer
 PCB formats the BOM stage asks KiCad to export a compatible temporary copy.
 
-The committed component snapshot supplies matching metadata and existing artwork.
-New catalogue syncs copy text records and KiCad text library definitions. They
-save checksums for shared artwork. When the electronics checkout is available,
-drawings read those verified SVGs in place. An offline build can draw the actual PCB pads.
-Set `OOMP_ARTWORK_PARTS` when the shared parts folder is in another location.
-Its compiled matching index contains the same IDs and explicit generic rules as
-the saved component records, avoiding thousands of metadata reads per board.
+The matcher, drawings and Blender read the same OOMP Electronics checkout.
+The project uses the local checkout when present. On first use without one,
+it clones the library into the ignored `component_catalog/` directory.
+See [component library setup](#component-library-setup) for paths and updates.
 
 ## Build a selected project
 
@@ -292,30 +289,61 @@ footprint frame. It still must pass pad registration.
 
 ### Add a board
 
-Edit `config/<owner>/<category>.yaml` using the
+Edit `config/part_details/<id>/working.yaml` using the
 [worked example](ADDING_PROJECTS.md) and [definition guide](config/README.md).
 Project IDs and existing
 `parts/<project-id>` paths remain stable. Project records under `parts_source`
 are derived from these definitions.
-Historical records no longer present in the active definitions remain selectable
-by their existing ID and are marked `definition_source: preserved_working_record`.
-Their saved Git reference, inputs and review decisions are retained.
+Historical records have their own folders, saved Git references and review decisions.
 
-## Update the component snapshot
+### Local board builds
+
+Install the packages in `requirements.txt`. The following actions do not checkpoint or push.
+
+| Command | Work performed |
+| --- | --- |
+| `make.bat <id>` | Populate one project from its definition, convert, match and refresh the board README and printable assets |
+| `make.bat <id> --fetch` | First recover the configured GitHub files if the original set is missing |
+| `make.bat <id> --full` | Run the complete normalized workflow including Blender and KiCad exports |
+| `make.bat <id> --assets-only --cad-exports` | Add KiCad STEP, DRC, ERC, missing render views and schematic previews to saved outputs |
+| `action_generate_board_assets.bat all --extract-only` | Update only the generated CAD block in every board definition |
+| `action_generate_board_assets.bat all --jobs 3` | Build reference sheets from saved CAD and matches, skipping unchanged packages |
+| `action_generate_board_assets.bat all --cad-exports --jobs 1` | Include the much slower KiCad checks, STEP models and schematic views for the whole collection |
+| `python -m boards.verification.working` | Verify source and publication hashes, PDF page counts and coverage |
+
+The asset action also accepts an exact ID in place of `all`. Use `--force` to rebuild a reference package.
+The Python equivalents are `python -m boards.build.working` and `python action_board_assets.py`.
+KiCad exports use the OOMP design when available, otherwise the converted or native design.
+Inkscape adds PNG previews to the SVG schematic pages. STEP geometry depends on the available models.
+DRC and ERC reports can contain violations even when the export completes.
+
+## Component library setup
+
+To prepare the library ahead of a build or check the selected path, run
 
 ```powershell
-python action_sync_component_catalog.py --source C:\gh\oomp_electronic_version_5
+.\action_sync_component_catalog.bat
 ```
 
-The default source is configured in [`project_config.json`](project_config.json)
-and can point to a different location. The sync command and optional shared asset readers use that location. Updates are copied and checksum-verified in staging,
-then installed as a complete snapshot. A previous snapshot is retained at
-`component_catalog.previous`. Archive it before another update. Inspect the
-snapshot manifest and matching changes before committing an update.
+1. The project looks for `../oomp_electronic_version_5/parts`. Change
+   `component_sync_source` in [project_config.json](project_config.json) to point
+   at another electronics checkout root. Local edits are visible to the project.
+2. If the configured checkout is unavailable, the project reuses
+   `component_catalog/` or shallow-clones the full working tree from
+   `component_repository_url` there. First use in this case requires Git and network access.
+   Move an unrelated or incomplete directory aside if it blocks the clone.
+   If another Git client is still cloning the configured checkout, let it finish
+   before running a board job.
+3. Both checkouts are read-only after setup. Update the selected electronics repository
+   yourself between runs. There is no automatic pull, reset or switch of branches.
+   Keep the checkout stable during a batch. The next matching run checks the
+   component metadata and rebuilds changed entries automatically.
 
-Snapshot hashes describe actual imported files. The source commit is recorded
-for provenance. Local source modifications are not represented by that commit.
-Missing component assets are listed explicitly in the manifest.
+The matching index and hashes live in `build/component_catalog/matching_index.json`.
+The index is disposable. Changed metadata can invalidate previous matches.
+Full and setup queues compile it once and verify its fingerprint per board.
+Per-board KiCad library generation works on private copies. For a manual check
+without a batch file, run `python action_sync_component_catalog.py`.
 
 ## Links and publishing
 
@@ -331,7 +359,7 @@ Repository settings must use GitHub Actions as the Pages publishing source.
 
 ## IC naming
 
-IC component IDs in the frozen catalogue use
+IC component IDs in the electronics catalogue use
 `electronic_ic_<function>_<subtype>_<package>_<manufacturer>_<mpn>`.
 Function, subtype, and package occupy taxonomy levels **3, 4, and 5**; levels
 6–13 are empty and manufacturer/MPN remain at **14/15**. The package is the last

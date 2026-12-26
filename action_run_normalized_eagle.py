@@ -17,7 +17,7 @@ from pathlib import Path
 
 import yaml
 
-from project_config import ROOT, CONFIG, COMPONENT_PARTS
+from project_config import ROOT, COMPONENT_PARTS, COMPONENT_INDEX, ensure_components
 from kicad_agents.kicad_cli import find_kicad_cli, supports_project_import
 from kicad_agents.normalized_readme import board_readme
 from kicad_agents.oomp_assembly import blender_executable
@@ -41,7 +41,8 @@ def inventory(directory):
 
 
 def conversion_inputs(board):
-    original = board / 'oomp_normalized/original'
+    from boards.definitions.sources.working import materialize
+    original = materialize(board)
     manifest = yaml.safe_load((original/'source_manifest.yaml').read_bytes())
     records = {row['path']: row['sha256'] for row in manifest['files']}
     for name in records:
@@ -56,6 +57,12 @@ def conversion_inputs(board):
         return {'format': 'kicad', 'files': records}
     if manifest['format'] == 'eagle' and {'working.brd', 'working.sch'} <= records.keys():
         return {'format': 'eagle', 'files': records}
+    if manifest['format'] == 'eagle' and manifest.get('eagle_via_array') and 'working.brd' in records:
+        from boards.ingestion.eagle.working import via_array
+        array = via_array((original/'working.brd').read_bytes())
+        if array != manifest['eagle_via_array'] or (original/'working.sch').exists():
+            raise ValueError('Reviewed Eagle board-only source has changed')
+        return {'format': 'eagle', 'files': records, 'eagle_via_array': array}
     raise ValueError('Conversion requires a KiCad PCB or a paired Eagle board and schematic')
 
 
@@ -81,6 +88,10 @@ def conversion_is_current(board, inputs):
     previous = saved.get('original_converted')
     native = inputs['format'] == 'kicad'
     required = inputs['files'] if native else ('working.kicad_pcb', 'working.kicad_sch', 'working.kicad_pro')
+    if inputs.get('eagle_via_array'):
+        required = ('working.kicad_pcb',)
+        if (destination/'working.kicad_sch').exists():
+            return False
     if any(not (destination/name).is_file() for name in set(previous or ()) | set(required)):
         return False
     if not all((destination/name).stat().st_size for name in required if name.startswith('working.kicad_')):
@@ -116,6 +127,11 @@ def convert_sources(board, run, inputs):
         progress('Copied verified native KiCad sources', indent=8)
         return converted
     cli = find_kicad_cli()
+    if inputs.get('eagle_via_array'):
+        from boards.ingestion.eagle.working import import_array
+        with activity('Importing reviewed Eagle via array without a schematic', indent=4):
+            import_array(cli, original, converted, inputs['eagle_via_array'])
+        return converted
     if not supports_project_import(cli):
         raise RuntimeError('Eagle conversion requires KiCad CLI project import')
     # CreateProcess can reject a long working directory even when Python can
@@ -189,7 +205,7 @@ def collect_matches(publish, work):
     generated = work/'data/generated_data'
     project = load_json(generated/'project.json')
     save_json(publish/'oomp/matches.json', {
-        'catalogue_sha256': checksum(ROOT/'component_catalog/manifest.json'),
+        'catalogue_sha256': checksum(COMPONENT_INDEX),
         'analysis_sha256': checksum(generated/'project.json'),
         'pcb_sha256': checksum(work/'data/kicad_file.kicad_pcb'),
         'references': {c['reference']: c['oomp'] for c in project['components']}})
@@ -455,7 +471,8 @@ def conversion_status(board, checkpoints=None):
     original = normalized/'original'
     if not (original/'source_manifest.yaml').is_file() or not (
             (original/'working.kicad_pcb').is_file() or
-            all((original/name).is_file() for name in ('working.brd', 'working.sch'))):
+            ((original/'working.brd').is_file() and ((original/'working.sch').is_file() or
+             yaml.safe_load((original/'source_manifest.yaml').read_bytes()).get('eagle_via_array')))):
         return 'missing inputs'
     if (normalized/'original_converted').is_dir():
         scratch = board/'data_not_in_git'
@@ -664,7 +681,10 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
         if mode == 'clear-match':
             return clear_matches(board)
         if mode == 'render':
-            return render_prepared_scene(board, scratch, files=files, force=force)
+            result = render_prepared_scene(board, scratch, files=files, force=force)
+            if result == 'current':
+                refresh_reference(board)
+            return result
         inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
         if mode == 'match' and not force and match_is_current(board, files or FileHashes()):
@@ -754,7 +774,6 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
     image = 'presentation/images/pcb_studio.png'
     coverage = 'presentation/coverage.json'
     png = normalized/image
-    models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
     scene_hash = files.get(scene) if scene.is_file() and scene.stat().st_size else None
     image_hash = files.get(png) if png.is_file() and png.stat().st_size else None
     coverage_hash = files.get(normalized/coverage)
@@ -773,9 +792,6 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
             if not path.is_file() or not path.stat().st_size:
                 progress(f'Skipped render | missing or empty input: {path}', indent=4)
                 return 'skipped'
-        if not models.is_dir():
-            progress(f'Skipped render | missing electronics model library: {models}', indent=4)
-            return 'skipped'
         matches = load_json(report)
         try:
             analysis = matched_analysis(board, converted, matches, files=files)
@@ -783,6 +799,7 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
             progress(f'Skipped render | {error}', indent=4)
             return 'skipped'
         try:
+            models = ensure_components()
             inputs, dependencies, paths, model_hashes = render_inputs(
                 ROOT, pcb, analysis, matches, models, blender_executable(), find_kicad_cli(), files, previous)
         except StaleMatches as error:
@@ -850,11 +867,33 @@ def render_prepared_scene(board, scratch, *, files=None, force=False):
     publish_board_readme(board, run)
 
 
+def refresh_cad_record(board):
+    from boards.definitions.working import definition_path
+    if definition_path(board.parents[1], board.name).is_file():
+        from boards.cad.record.working import refresh
+        with activity('Updating CAD evidence in the board definition', indent=4):
+            refresh(board)
+
+
+def refresh_reference(board):
+    from boards.definitions.working import definition_path
+    if definition_path(board.parents[1],board.name).is_file():
+        from boards.presentation.working import generate
+        with activity('Refreshing dimensions, connectors and printable board sheets', indent=4):
+            generate(board)
+            from boards.documentation.working import update
+            update(board)
+
+
 def publish_board_readme(board, run):
     normalized = board/'oomp_normalized'
     converted = normalized/'original_converted'
     matches = load_json(normalized/'oomp/matches.json')
     if matches is None:
+        from boards.definitions.working import definition_path
+        if definition_path(board.parents[1],board.name).is_file():
+            refresh_reference(board)
+            return
         raise ValueError('Match results missing. Run action_match_only.bat for this board first.')
     coverage = load_json(normalized/'presentation/coverage.json')
     if coverage is None and 'analysis_sha256' not in matches and converted.is_dir():
@@ -869,6 +908,23 @@ def publish_board_readme(board, run):
         content = board_readme(normalized/'original', normalized, coverage)
         (run/'publish/README.md').write_text(content, encoding='utf-8')
         publish_outputs(board, run, ('README.md',))
+        refresh_reference(board)
+
+
+def stage_conversion(board, run, inputs):
+    """Keep validated imported IDs stable when promoting a reference build to a full build."""
+    saved = load_json(board/'data_not_in_git/published_sha256.json', {})
+    previous = saved.get('original_converted')
+    source = board/'oomp_normalized/original_converted'
+    if (previous and saved.get('conversion_inputs') == inputs
+            and conversion_is_current(board, inputs) and inventory(source) == previous):
+        staged = run/'publish/original_converted'
+        shutil.copytree(source, staged)
+        if inventory(staged) != previous:
+            raise RuntimeError('Converted sources changed while staging')
+        progress('Reusing verified conversion | source and converted hashes unchanged', indent=4)
+        return staged
+    return convert_sources(board, run, inputs)
 
 
 def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
@@ -881,9 +937,10 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
     if mode in ('full', 'convert', 'setup'):
         if mode == 'setup':
             (scratch/'studio.blend').unlink(missing_ok=True)
-        converted = convert_sources(board, run, inputs)
+        converted = stage_conversion(board, run, inputs) if mode == 'full' else convert_sources(board, run, inputs)
         if mode == 'convert':
             publish_outputs(board, run, ('original_converted',), inputs=inputs, checkpoint_pending=checkpoint_pending)
+            refresh_cad_record(board)
             return
 
     if mode == 'readme':
@@ -891,7 +948,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         return
 
     work = prepare_workbook(board, run, converted)
-    models = (ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    models = ensure_components()
     if mode in ('full', 'setup'):
         progress(f'Blender: {blender_executable()} | Model library: {models}', indent=4)
         if not models.is_dir():
@@ -914,6 +971,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         if mode in ('full', 'setup'):
             collect_outputs(board, run, work)
             publish_outputs(board, run, inputs=inputs)
+            refresh_reference(board)
             if mode == 'setup':
                 scene.replace(scratch/'studio.blend')
                 (scratch/'render_state.json').unlink(missing_ok=True)
@@ -921,6 +979,7 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         if mode == 'match':
             collect_matches(publish, work)
             publish_outputs(board, run, MATCH_OUTPUTS, checkpoint_pending=checkpoint_pending)
+            refresh_cad_record(board)
             return
         names = ('presentation',)
         for name in names:

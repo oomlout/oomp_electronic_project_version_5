@@ -1,4 +1,4 @@
-"""Populate and build projects using only this repository and its snapshot."""
+"""Populate and build projects using the selected read-only electronics checkout."""
 import argparse
 import json
 from pathlib import Path
@@ -44,50 +44,9 @@ def navigation_fields(record):
 
 
 def populate(filter_text='', navigation_changes=None, *, identifiers=None):
-    import working_oomp_populate_project
-    import working_oomp_metadata
-    options=[]
-    working_oomp_populate_project.main(options=options)
-    working_oomp_metadata.add_readable_metadata(options)
-    seen=set(); selected=[]
-    for option in options:
-        identifier=project_identifier(option)
-        if identifier in seen: raise ValueError('Duplicate project ID: '+identifier)
-        seen.add(identifier)
-        if identifiers is not None and identifier not in identifiers: continue
-        if filter_text and filter_text not in identifier: continue
-        directory=PROJECT_PARTS/identifier
-        directory.mkdir(parents=True,exist_ok=True)
-        source=ROOT/'parts_source'/identifier/'working.yaml'
-        source.parent.mkdir(parents=True,exist_ok=True)
-        write_record(source, option)
-        existing=directory/'working.yaml'
-        data=yaml.safe_load(existing.read_text(encoding='utf-8')) if existing.exists() else {}
-        data=data or {}
-        previous_navigation = navigation_fields(data)
-        data.update(option)
-        data.pop('definition_source',None)
-        finalize_record(data,identifier)
-        if navigation_changes is not None and navigation_fields(data) != previous_navigation:
-            navigation_changes.add(identifier)
-        write_record(existing, data)
-        selected.append(directory)
-    # Historical records remain valid saved build inputs even when the active
-    # definitions have collapsed to a single current version.
-    for directory in sorted(PROJECT_PARTS.glob('oomp_project_*')):
-        identifier=directory.name
-        if identifiers is not None and identifier not in identifiers: continue
-        if identifier in seen or (filter_text and filter_text not in identifier): continue
-        working=directory/'working.yaml'
-        if not working.is_file(): continue
-        data=yaml.safe_load(working.read_text(encoding='utf-8')) or {}
-        if data.get('taxonomy_1')!='oomp' or data.get('taxonomy_2')!='project':
-            raise ValueError('Invalid preserved project record: '+identifier)
-        finalize_record(data,identifier)
-        data['definition_source']='preserved_working_record'
-        write_record(working, data)
-        selected.append(directory)
-    return selected
+    from boards.population.working import populate as populate_boards
+    return populate_boards(ROOT, PROJECT_PARTS, filter_text, navigation_changes, identifiers=identifiers)
+
 
 def build(directory, *, refresh=False, production=False, images=False, ibom=False, regenerate_pngs=False):
     from kicad_agents.project_readme_action import compile_project_part, _project_sources_ready
@@ -141,7 +100,7 @@ def main():
     from kicad_agents.workbook_stages import DEPS, WorkbookStages
     from kicad_agents.project_stages import ProjectStages, workbook
     from kicad_agents.work_queue import activity, progress, print_checkpoint_status, queue_lock, run_queue, save_json, load_json, FileHashes
-    from project_config import CONFIG
+    from project_config import ensure_components
     import math
     import secrets
 
@@ -171,7 +130,7 @@ def main():
         p.error('Replay requires a staged build report')
     if previous_run:
         args.filter = previous_run.get('filter', '')
-    model_parts = (args.model_parts or ROOT/CONFIG['component_sync_source']/'parts').resolve()
+    model_parts = (args.model_parts or COMPONENT_PARTS).resolve()
     os.chdir(ROOT)
     from kicad_agents.board_checkpoints import BoardCheckpoints
     checkpoints = BoardCheckpoints(ROOT) if args.github_checkpoints else None
@@ -207,8 +166,6 @@ def main():
                 for board in selected:
                     checkpoints.record(board)
             return
-        if not (COMPONENT_PARTS.parent/'manifest.json').is_file():
-            raise SystemExit('Missing component snapshot')
         defaults = ['docs', 'images', 'ibom', 'production', 'blender'] if args.work_minutes else ['docs']
         requested = list(args.stage or defaults)
         for enabled, stage in [(args.production, 'production'), (args.images, 'images'),
@@ -217,6 +174,8 @@ def main():
                 requested.append(stage)
         if previous_run:
             requested = previous_run['requested']
+        if any(stage not in ('extract', 'ibom') for stage in requested):
+            progress(f'Reading OOMP components from {ensure_components()}')
         if args.refresh_sources:
             from kicad_agents.project_git_action import refresh_project_files
             for board in selected:

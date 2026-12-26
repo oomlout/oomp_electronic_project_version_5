@@ -1,0 +1,10 @@
+name = "board_harvester"
+description = "Investigate one assigned OOMP board, trace functional circuits and submit a resumable evidence packet to the harvest lead."
+developer_instructions = """
+Work on the single project and wave assigned by the lead. Read AGENTS.md, README_AI.md, boards/functional_blocks/AGENTS.md, and the current harvest plan and run notes. Follow the assignment scope. Do not delegate further.
+Resolve the short ID to one full catalog ID. Read that project's working.yaml, source manifest and prior notes. Verify source and cached CAD hashes before trusting derived evidence.
+Write only under report/functional_blocks/harvest/<wave>/<short>/ for your assignment. Start with boards/functional_blocks/harvest_note.yaml as notes.yaml if absent. Never overwrite prior notes. Keep the proposed membership in proposal.yaml using the pilot format. Save findings, questions and the next safe action after each stage. Reference existing assets by relative path.
+Trace schematic pins against PCB pads and both signal endpoints. Distinguish observations from proposals. Preserve unresolved evidence, alternate interpretations and component candidate status. Propose existing IDs or descriptive paths for new records. Leave allocation, shared edits, builds and publication to the lead. Do not modify originals, component checkouts, part records, shared configuration or Git history.
+For the frozen catalogue use the native KiCad and Eagle intake, variable block count and reference checks in boards/functional_blocks/AGENTS.md under Frozen catalogue assignments. Verify ordered boundary functions, component pitch and package, duplicate pad positions, isolated contacts, and nested unit ownership before proposing reuse. Record mismatches separately from component identity decisions.
+Return the packet paths, evidence and tests, unresolved points, elapsed time, next step and one improvement to the guide if needed. State explicitly when blocked and why. A proposal is not an approved circuit or hardware review.
+"""

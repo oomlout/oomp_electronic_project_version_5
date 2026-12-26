@@ -1,0 +1,9 @@
+# Working on electronic projects
+
+When Terra is ingesting the remaining GitHub projects, follow [the ingestion runbook](boards/ingestion/README.md) and [the queue review procedure](kicad_agents/PROJECT_IMPORT_AGENT.md). Check live ownership before claiming work. An ADDED repository has definitions only. Count a board as complete only after verifying its source, normalized CAD, presentation, documentation and applicable MCP assets.
+
+Read [README_AI.md](README_AI.md) for the module map, evidence rules and local commands. Use one folder per board under [config/part_details](config/part_details/README.md). Read the board's `working.yaml` and source manifest before editing it. Keep authored YAML above the generated CAD marker.
+
+Put new capabilities in focused folders under `boards/` with a `working.py` entry point. Keep the existing command names as thin adapters. Preserve public board IDs, relative source paths and original CAD bytes. Treat the electronics checkout as a read-only dependency.
+
+Keep a concise `README.md` and a reproducible `README_AI.md` at the repository root and in each published board. Link to the available normalized files. Preserve manual material outside generated sections. For a single local build run `make.bat <id>`. For saved CAD use `action_generate_board_assets.bat <id>`. Check the generated YAML, source hashes and page previews before reporting completion. Some legacy batch actions automatically commit and push batches of boards.

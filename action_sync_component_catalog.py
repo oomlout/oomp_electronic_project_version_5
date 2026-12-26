@@ -1,103 +1,101 @@
-"""Explicitly import a versioned component snapshot; normal builds never sync."""
-from component_taxonomy import package_token
-import argparse
+"""Prepare the selected read-only library and compile a project-local matching index."""
 import hashlib
 import json
+import os
+from functools import lru_cache
 from pathlib import Path
-import shutil
-import subprocess
-import tempfile
-from concurrent.futures import ThreadPoolExecutor
+from tempfile import NamedTemporaryFile
+
 import yaml
-from project_config import ROOT, CONFIG
 
-ARTWORK = ('data/working_svg_assembly.svg',
-          'data/working_svg_assembly_pins.svg', 'data/working_svg_square_pins.svg',
-          'data/working_svg_outline.svg')
+from component_taxonomy import package_token
+from project_config import COMPONENT_INDEX, ensure_components
 
-def digest(path):
-    with path.open('rb') as source:
-        return hashlib.file_digest(source, 'sha256').hexdigest()
 
-def write_matching_index(catalog, files):
-    """Compile the same ID and generic rules used by OompPartIndex once per sync."""
-    records=[entry for entry in files if entry['path'].endswith('/working.yaml')]
-    def metadata(entry):
-        path=catalog/entry['path']
-        if digest(path)!=entry['sha256']:
-            raise RuntimeError('Snapshot metadata checksum mismatch: '+entry['path'])
-        data=yaml.load(path.read_text(encoding='utf-8'),Loader=getattr(yaml,'CSafeLoader',yaml.SafeLoader)) or {}
-        identifier=path.parent.name
-        generic=None
-        if identifier.startswith('electronic_') and data.get('generic_match'):
-            generic={'oomp_id':identifier,'kind':data.get('taxonomy_2',''),
-                     'package':package_token(data),'rules':data['generic_match']}
-        return identifier,generic
-    with ThreadPoolExecutor(max_workers=8) as workers:
-        rows=sorted(workers.map(metadata,records))
-    payload={'schema_version':1,'part_ids':[row[0] for row in rows],
-             'generic_parts':[row[1] for row in rows if row[1]]}
-    target=catalog/'matching_index.json'
-    target.write_text(json.dumps(payload,indent=2)+'\n',encoding='utf-8')
-    return {'path':target.name,'sha256':digest(target),'size':target.stat().st_size}
-
-def sync(source):
-    source = Path(source).resolve()
-    if source == ROOT or not (source/'parts').is_dir():
-        raise ValueError('Expected an electronics checkout containing parts/')
-    stage = Path(tempfile.mkdtemp(prefix='component_catalog_stage_', dir=ROOT))
+def compile_index(parts, target):
+    """Hash the live metadata once per run. Only parse new or changed records."""
+    if target.resolve().is_relative_to(parts.resolve().parent):
+        raise ValueError("Component indexes must be outside the electronics checkout")
     try:
-        paths=[]; availability={}; artwork = {}
-        for part in sorted((source/'parts').iterdir()):
-            if not part.name.startswith(('electronic_', 'mechanical_')) or not (part/'working.yaml').is_file():
-                continue
-            availability[part.name]={'missing_assets':[]}
-            paths.append(part/'working.yaml')
-            for name in ARTWORK:
-                path=part/name
-                if path.is_file(): artwork[path.relative_to(source/'parts').as_posix()] = digest(path)
-                else: availability[part.name]['missing_assets'].append(name)
-            library=part/'data/kicad'
-            if library.is_dir():
-                text_types = {'.md', '.yaml', '.json', '.kicad_mod', '.kicad_sym'}
-                paths.extend(p for p in library.rglob('*') if p.is_file() and p.suffix.lower() in text_types)
-        def copy(path):
-            relative=path.relative_to(source)
-            target=stage/relative
-            target.parent.mkdir(parents=True,exist_ok=True)
-            before=digest(path)
-            shutil.copy2(path,target)
-            if before != digest(target) or before != digest(path):
-                raise RuntimeError('Unstable or corrupt source: '+str(path))
-            return {'path':relative.as_posix(),'sha256':before,'size':target.stat().st_size}
-        with ThreadPoolExecutor(max_workers=6) as workers:
-            files=list(workers.map(copy,paths))
-        files.append(write_matching_index(stage,files))
-        art_index = stage/'artwork_index.json'
-        art_index.write_text(json.dumps(artwork, indent=2, sort_keys=True)+'\n', encoding='utf-8')
-        files.append({'path': art_index.name, 'size': art_index.stat().st_size, 'sha256': digest(art_index)})
-        revision=subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip()
-        # Hashes describe the actual working snapshot, including local changes;
-        # the commit is provenance and is not claimed to identify every byte.
-        manifest={'schema_version':1,'source_repository':CONFIG['component_repository_url'],
-                  'source_commit':revision,'source_state':'working-tree snapshot; file hashes are authoritative',
-                  'files':files,'components':availability}
-        (stage/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
-        destination=ROOT/'component_catalog'
-        previous=ROOT/'component_catalog.previous'
-        if previous.exists():
-            raise RuntimeError('Previous snapshot already exists; archive it before another refresh')
-        if destination.exists(): destination.rename(previous)
-        try: stage.rename(destination)
-        except Exception:
-            if previous.exists(): previous.rename(destination)
-            raise
-        print(f'Snapshot: {len(availability)} components, {len(files)} verified files')
-    except Exception:
-        print('Incomplete staging directory retained:',stage)
-        raise
+        old = json.loads(target.read_bytes())
+    except (FileNotFoundError, ValueError):
+        old = {}
+    if not isinstance(old, dict) or old.get("schema_version") != 2:
+        old = {}
+    prior = {row["oomp_id"]: row for row in old.get("generic_parts", [])}
+    hashes = {}
+    generic = []
+    for directory in sorted(parts.iterdir()):
+        if not directory.name.startswith(("electronic_", "mechanical_")):
+            continue
+        path = directory / "working.yaml"
+        if not path.is_file():
+            continue
+        identifier = directory.name
+        raw = path.read_bytes()
+        hashes[identifier] = hashlib.sha256(raw).hexdigest()
+        if not identifier.startswith("electronic_"):
+            continue
+        if old.get("hashes", {}).get(identifier) == hashes[identifier]:
+            if identifier in prior:
+                generic.append(prior[identifier])
+            continue
+        # Generated OOMP YAML uses literal field names. Avoid parsing descriptions
+        # and drawing data when the record only contributes an ID and checksum.
+        if b"generic_match" not in raw and b"\0" not in raw:
+            continue
+        metadata = yaml.load(raw, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
+        if metadata.get("generic_match"):
+            generic.append({"oomp_id": identifier, "kind": metadata.get("taxonomy_2", ""),
+                            "package": package_token(metadata), "rules": metadata["generic_match"]})
+    if not parts.is_dir():
+        raise FileNotFoundError(f"Component checkout disappeared while indexing {parts}. Restart the action.")
+    if not hashes:
+        raise ValueError(f"No OOMP component records in {parts}")
+    index = {"schema_version": 2, "part_ids": list(hashes), "generic_parts": generic, "hashes": hashes}
+    if index != old:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with NamedTemporaryFile(dir=target.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            stream.write((json.dumps(index, sort_keys=True, indent=2) + "\n").encode())
+        try:
+            os.replace(temporary, target)
+        finally:
+            temporary.unlink(missing_ok=True)
+    return index
 
-if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source',type=Path,default=ROOT/CONFIG['component_sync_source'])
-    sync(parser.parse_args().source)
+
+def batch_token(parts, data):
+    return hashlib.sha256(os.fsencode(parts) + b"\0" + data).hexdigest()
+
+
+@lru_cache(maxsize=1)
+def matching_index():
+    parts = ensure_components()
+    expected = os.environ.get("OOMP_PROJECT_BATCH_INDEX")
+    if expected:
+        # Full/setup queues launch separate Python processes for each board.
+        data = COMPONENT_INDEX.read_bytes()
+        if batch_token(parts, data) != expected:
+            raise RuntimeError("The OOMP checkout or matching index changed. Restart the board queue.")
+        return json.loads(data)
+    return compile_index(parts, COMPONENT_INDEX)
+
+
+def main():
+    import argparse
+    from action_generate import attach_batch_console
+    attach_batch_console()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch", action="store_true", help="Print the index fingerprint for a multi-board queue")
+    args = parser.parse_args()
+    print("Reading OOMP components from", ensure_components(), flush=True)
+    index = matching_index()
+    print(f"Indexed {len(index['part_ids'])} components and {len(index['generic_parts'])} generic rules")
+    print("Project index:", COMPONENT_INDEX)
+    if args.batch:
+        print(batch_token(ensure_components(), COMPONENT_INDEX.read_bytes()))
+
+
+if __name__ == "__main__":
+    main()

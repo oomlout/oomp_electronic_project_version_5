@@ -1,0 +1,18 @@
+abac98:
+  reference: U1
+  identity: BME280
+  basis: User confirmed BME280 and attributed the discrepancy to the footprint ID. Keep the BMP280 silkscreen and project name in the evidence.
+  label: BME280
+  check: Silkscreen says BMP280. The project owner confirmed BME280 and a footprint ID error. Verify the CSB default.
+3530cc:
+  schematic_to_pcb: {U1: LIS3DH, JP1: I2C_EN, JP2: I2C_ADDR, JP3: VDD_IO_3V3}
+eee778:
+  schematic_to_pcb: {C35: C34, Q3: Q1, Q4: Q2, R9: R7, R10: R8}
+6d421f:
+  eagle_aliases: {'0X44': UNK0X44, '0X45': UNK0X45, '0X46': UNK0X46, LED: LED0, I2C_PU: I2C_PU0}
+b0346a:
+  eagle_aliases: {'0X44': UNK0X44, '0X45': UNK0X45, '0X46': UNK0X46, LED: LED0, I2C_PU: I2C_PU0}
+92a57e:
+  eagle_aliases: {'0X2C': UNK0X2C0, '0X2B': UNK0X2B0, '0X2A': UNK0X2A0}
+4afe56:
+  discrepancy: Original Eagle and normalized PCB ground IC2 pins 5 through 12. The converted netlist marks all eight unconnected.

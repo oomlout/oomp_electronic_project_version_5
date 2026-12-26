@@ -1,0 +1,917 @@
+{
+  "menu_cost": {
+    "all": {
+      "tools": 64,
+      "full": 10555,
+      "short": 8718
+    },
+    "catalog": {
+      "tools": 4,
+      "full": 574,
+      "short": 527
+    },
+    "workspace": {
+      "tools": 6,
+      "full": 850,
+      "short": 718
+    },
+    "schematic": {
+      "tools": 7,
+      "full": 1644,
+      "short": 1019
+    },
+    "verify": {
+      "tools": 6,
+      "full": 832,
+      "short": 710
+    },
+    "transfer": {
+      "tools": 5,
+      "full": 1020,
+      "short": 995
+    },
+    "board": {
+      "tools": 6,
+      "full": 991,
+      "short": 841
+    },
+    "parts": {
+      "tools": 8,
+      "full": 1300,
+      "short": 1300
+    },
+    "layout": {
+      "tools": 8,
+      "full": 2068,
+      "short": 1705
+    },
+    "discovery": {
+      "tools": 4,
+      "full": 1080,
+      "short": 1027
+    },
+    "research": {
+      "tools": 9,
+      "full": 1579,
+      "short": 1512
+    },
+    "engineering": {
+      "tools": 7,
+      "full": 1002,
+      "short": 893
+    },
+    "inspect_pcb": {
+      "tools": 8,
+      "full": 1549,
+      "short": 1288
+    }
+  },
+  "total": {
+    "rows": 335,
+    "image_rows": 27,
+    "tool_rows": 331,
+    "first_menu_hit": 86,
+    "exact_menu": 12,
+    "tool_rows_ending_text": 212,
+    "assistant_turns": 943,
+    "last_over_256": 0,
+    "all_tokens": 547225,
+    "target_tokens": 51374,
+    "last_tokens": 15430,
+    "original": {
+      "n": 331,
+      "median": 1543,
+      "p95": 2550,
+      "maximum": 3836,
+      "fit4096": 331,
+      "reserve512": 329
+    },
+    "short": {
+      "n": 331,
+      "median": 1459,
+      "p95": 2287,
+      "maximum": 3140,
+      "fit4096": 331,
+      "reserve512": 331
+    },
+    "all_tools": {
+      "n": 331,
+      "median": 11072,
+      "p95": 11569,
+      "maximum": 12529,
+      "fit4096": 0,
+      "reserve512": 0
+    },
+    "phase_mapped": 322,
+    "phase_capable": 233,
+    "phase_fit": 233,
+    "missed_tools": {
+      "oomp_project__get_components": 34,
+      "kipilot__kicad_sch_place_symbol_from_library": 13,
+      "kipilot__kicad_find_footprints": 6,
+      "kipilot__kicad_get_items_by_net": 15,
+      "oomp_project__get_net_route": 15,
+      "oomp__list_evidence": 7,
+      "oomp__search_components": 7,
+      "oomp_project__get_board": 2,
+      "oomp_project__get_pinout": 4,
+      "oomp__get_component": 13,
+      "oomp__get_pinout": 3,
+      "oomp__where_used": 3,
+      "kipilot__kicad_create_track_segments": 1
+    },
+    "staged": {
+      "n": 233,
+      "median": 1910,
+      "p95": 2578,
+      "maximum": 3343,
+      "fit4096": 233,
+      "reserve512": 233
+    }
+  },
+  "subsets": {
+    "component_intelligence": {
+      "rows": 42,
+      "image_rows": 0,
+      "tool_rows": 42,
+      "first_menu_hit": 9,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 42,
+      "assistant_turns": 119,
+      "last_over_256": 0,
+      "all_tokens": 58847,
+      "target_tokens": 4553,
+      "last_tokens": 953,
+      "original": {
+        "n": 42,
+        "median": 1392,
+        "p95": 1700,
+        "maximum": 1958,
+        "fit4096": 42,
+        "reserve512": 42
+      },
+      "short": {
+        "n": 42,
+        "median": 1349,
+        "p95": 1636,
+        "maximum": 1892,
+        "fit4096": 42,
+        "reserve512": 42
+      },
+      "all_tools": {
+        "n": 42,
+        "median": 11059,
+        "p95": 11190,
+        "maximum": 11569,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 42,
+      "phase_capable": 42,
+      "phase_fit": 42,
+      "missed_tools": {},
+      "staged": {
+        "n": 42,
+        "median": 1804,
+        "p95": 1935,
+        "maximum": 2314,
+        "fit4096": 42,
+        "reserve512": 42
+      }
+    },
+    "design_review": {
+      "rows": 4,
+      "image_rows": 0,
+      "tool_rows": 4,
+      "first_menu_hit": 1,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 4,
+      "assistant_turns": 13,
+      "last_over_256": 0,
+      "all_tokens": 8741,
+      "target_tokens": 386,
+      "last_tokens": 67,
+      "original": {
+        "n": 4,
+        "median": 2145,
+        "p95": 2234,
+        "maximum": 2427,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "short": {
+        "n": 4,
+        "median": 1721,
+        "p95": 1804,
+        "maximum": 1816,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 10911,
+        "p95": 10970,
+        "maximum": 11027,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 4,
+      "phase_capable": 4,
+      "phase_fit": 4,
+      "missed_tools": {},
+      "staged": {
+        "n": 4,
+        "median": 1644,
+        "p95": 1703,
+        "maximum": 1760,
+        "fit4096": 4,
+        "reserve512": 4
+      }
+    },
+    "engineering_workflows": {
+      "rows": 61,
+      "image_rows": 0,
+      "tool_rows": 61,
+      "first_menu_hit": 12,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 207,
+      "last_over_256": 0,
+      "all_tokens": 115206,
+      "target_tokens": 12546,
+      "last_tokens": 3451,
+      "original": {
+        "n": 61,
+        "median": 1826,
+        "p95": 2491,
+        "maximum": 2614,
+        "fit4096": 61,
+        "reserve512": 61
+      },
+      "short": {
+        "n": 61,
+        "median": 1752,
+        "p95": 2332,
+        "maximum": 2446,
+        "fit4096": 61,
+        "reserve512": 61
+      },
+      "all_tools": {
+        "n": 61,
+        "median": 11306,
+        "p95": 11412,
+        "maximum": 11417,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 61,
+      "phase_capable": 14,
+      "phase_fit": 14,
+      "missed_tools": {
+        "oomp_project__get_components": 32,
+        "kipilot__kicad_sch_place_symbol_from_library": 13,
+        "kipilot__kicad_find_footprints": 6,
+        "kipilot__kicad_get_items_by_net": 15,
+        "oomp_project__get_net_route": 15
+      },
+      "staged": {
+        "n": 14,
+        "median": 1547,
+        "p95": 1679,
+        "maximum": 1742,
+        "fit4096": 14,
+        "reserve512": 14
+      }
+    },
+    "fundamentals": {
+      "rows": 4,
+      "image_rows": 3,
+      "tool_rows": 1,
+      "first_menu_hit": 0,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 1,
+      "assistant_turns": 5,
+      "last_over_256": 0,
+      "all_tokens": 2760,
+      "target_tokens": 137,
+      "last_tokens": 116,
+      "original": {
+        "n": 1,
+        "median": 1366,
+        "p95": 1366,
+        "maximum": 1366,
+        "fit4096": 1,
+        "reserve512": 1
+      },
+      "short": {
+        "n": 1,
+        "median": 914,
+        "p95": 914,
+        "maximum": 914,
+        "fit4096": 1,
+        "reserve512": 1
+      },
+      "all_tools": {
+        "n": 1,
+        "median": 10728,
+        "p95": 10728,
+        "maximum": 10728,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 0,
+      "phase_capable": 0,
+      "phase_fit": 0,
+      "missed_tools": {},
+      "staged": {}
+    },
+    "kipilot_workflows": {
+      "rows": 4,
+      "image_rows": 0,
+      "tool_rows": 4,
+      "first_menu_hit": 1,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 4,
+      "last_over_256": 0,
+      "all_tokens": 6654,
+      "target_tokens": 149,
+      "last_tokens": 149,
+      "original": {
+        "n": 4,
+        "median": 1567,
+        "p95": 1727,
+        "maximum": 1867,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "short": {
+        "n": 4,
+        "median": 1286,
+        "p95": 1292,
+        "maximum": 1367,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 10670,
+        "p95": 10672,
+        "maximum": 10682,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 0,
+      "phase_capable": 0,
+      "phase_fit": 0,
+      "missed_tools": {},
+      "staged": {}
+    },
+    "mcp_discovery": {
+      "rows": 45,
+      "image_rows": 0,
+      "tool_rows": 45,
+      "first_menu_hit": 15,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 45,
+      "assistant_turns": 99,
+      "last_over_256": 0,
+      "all_tokens": 55196,
+      "target_tokens": 3638,
+      "last_tokens": 1224,
+      "original": {
+        "n": 45,
+        "median": 1193,
+        "p95": 1729,
+        "maximum": 2110,
+        "fit4096": 45,
+        "reserve512": 45
+      },
+      "short": {
+        "n": 45,
+        "median": 1142,
+        "p95": 1624,
+        "maximum": 2005,
+        "fit4096": 45,
+        "reserve512": 45
+      },
+      "all_tools": {
+        "n": 45,
+        "median": 10911,
+        "p95": 11062,
+        "maximum": 11099,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 45,
+      "phase_capable": 23,
+      "phase_fit": 23,
+      "missed_tools": {
+        "oomp__list_evidence": 7,
+        "oomp__search_components": 7,
+        "oomp_project__get_board": 2,
+        "oomp_project__get_pinout": 4,
+        "oomp_project__get_components": 2
+      },
+      "staged": {
+        "n": 23,
+        "median": 1383,
+        "p95": 1409,
+        "maximum": 1424,
+        "fit4096": 23,
+        "reserve512": 23
+      }
+    },
+    "pcb_reconstruction": {
+      "rows": 4,
+      "image_rows": 4,
+      "tool_rows": 4,
+      "first_menu_hit": 0,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 8,
+      "last_over_256": 0,
+      "all_tokens": 12776,
+      "target_tokens": 726,
+      "last_tokens": 577,
+      "original": {
+        "n": 4,
+        "median": 3118,
+        "p95": 3260,
+        "maximum": 3836,
+        "fit4096": 4,
+        "reserve512": 3
+      },
+      "short": {
+        "n": 4,
+        "median": 2620,
+        "p95": 2939,
+        "maximum": 3140,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 11646,
+        "p95": 12192,
+        "maximum": 12193,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 4,
+      "phase_capable": 4,
+      "phase_fit": 4,
+      "missed_tools": {},
+      "staged": {
+        "n": 4,
+        "median": 2796,
+        "p95": 3342,
+        "maximum": 3343,
+        "fit4096": 4,
+        "reserve512": 4
+      }
+    },
+    "pcb_understanding": {
+      "rows": 4,
+      "image_rows": 1,
+      "tool_rows": 3,
+      "first_menu_hit": 0,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 3,
+      "assistant_turns": 7,
+      "last_over_256": 0,
+      "all_tokens": 10092,
+      "target_tokens": 169,
+      "last_tokens": 57,
+      "original": {
+        "n": 3,
+        "median": 2437,
+        "p95": 2437,
+        "maximum": 3361,
+        "fit4096": 3,
+        "reserve512": 3
+      },
+      "short": {
+        "n": 3,
+        "median": 2114,
+        "p95": 2114,
+        "maximum": 2748,
+        "fit4096": 3,
+        "reserve512": 3
+      },
+      "all_tools": {
+        "n": 3,
+        "median": 11257,
+        "p95": 11257,
+        "maximum": 11802,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 3,
+      "phase_capable": 3,
+      "phase_fit": 3,
+      "missed_tools": {},
+      "staged": {
+        "n": 3,
+        "median": 1990,
+        "p95": 1990,
+        "maximum": 2535,
+        "fit4096": 3,
+        "reserve512": 3
+      }
+    },
+    "placement": {
+      "rows": 20,
+      "image_rows": 6,
+      "tool_rows": 20,
+      "first_menu_hit": 5,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 68,
+      "last_over_256": 0,
+      "all_tokens": 37409,
+      "target_tokens": 3715,
+      "last_tokens": 1651,
+      "original": {
+        "n": 20,
+        "median": 1834,
+        "p95": 2432,
+        "maximum": 2732,
+        "fit4096": 20,
+        "reserve512": 20
+      },
+      "short": {
+        "n": 20,
+        "median": 1715,
+        "p95": 2265,
+        "maximum": 2519,
+        "fit4096": 20,
+        "reserve512": 20
+      },
+      "all_tools": {
+        "n": 20,
+        "median": 11324,
+        "p95": 11597,
+        "maximum": 11623,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 20,
+      "phase_capable": 20,
+      "phase_fit": 20,
+      "missed_tools": {},
+      "staged": {
+        "n": 20,
+        "median": 2474,
+        "p95": 2747,
+        "maximum": 2773,
+        "fit4096": 20,
+        "reserve512": 20
+      }
+    },
+    "practical": {
+      "rows": 9,
+      "image_rows": 1,
+      "tool_rows": 9,
+      "first_menu_hit": 9,
+      "exact_menu": 9,
+      "tool_rows_ending_text": 9,
+      "assistant_turns": 44,
+      "last_over_256": 0,
+      "all_tokens": 16092,
+      "target_tokens": 2452,
+      "last_tokens": 426,
+      "original": {
+        "n": 9,
+        "median": 1839,
+        "p95": 1985,
+        "maximum": 2954,
+        "fit4096": 9,
+        "reserve512": 9
+      },
+      "short": {
+        "n": 9,
+        "median": 1748,
+        "p95": 1985,
+        "maximum": 2617,
+        "fit4096": 9,
+        "reserve512": 9
+      },
+      "all_tools": {
+        "n": 9,
+        "median": 11753,
+        "p95": 12198,
+        "maximum": 12529,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 9,
+      "phase_capable": 9,
+      "phase_fit": 9,
+      "missed_tools": {},
+      "staged": {
+        "n": 9,
+        "median": 1917,
+        "p95": 2170,
+        "maximum": 2993,
+        "fit4096": 9,
+        "reserve512": 9
+      }
+    },
+    "reference_research": {
+      "rows": 102,
+      "image_rows": 2,
+      "tool_rows": 102,
+      "first_menu_hit": 24,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 100,
+      "assistant_turns": 237,
+      "last_over_256": 0,
+      "all_tokens": 142789,
+      "target_tokens": 13892,
+      "last_tokens": 3166,
+      "original": {
+        "n": 102,
+        "median": 1351,
+        "p95": 1849,
+        "maximum": 2414,
+        "fit4096": 102,
+        "reserve512": 102
+      },
+      "short": {
+        "n": 102,
+        "median": 1286,
+        "p95": 1747,
+        "maximum": 2329,
+        "fit4096": 102,
+        "reserve512": 102
+      },
+      "all_tools": {
+        "n": 102,
+        "median": 10986,
+        "p95": 11259,
+        "maximum": 11514,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 102,
+      "phase_capable": 83,
+      "phase_fit": 83,
+      "missed_tools": {
+        "oomp__get_component": 13,
+        "oomp__get_pinout": 3,
+        "oomp__where_used": 3
+      },
+      "staged": {
+        "n": 83,
+        "median": 1929,
+        "p95": 2224,
+        "maximum": 2471,
+        "fit4096": 83,
+        "reserve512": 83
+      }
+    },
+    "routing": {
+      "rows": 20,
+      "image_rows": 6,
+      "tool_rows": 20,
+      "first_menu_hit": 5,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 68,
+      "last_over_256": 0,
+      "all_tokens": 39430,
+      "target_tokens": 4916,
+      "last_tokens": 2836,
+      "original": {
+        "n": 20,
+        "median": 1990,
+        "p95": 2409,
+        "maximum": 2717,
+        "fit4096": 20,
+        "reserve512": 20
+      },
+      "short": {
+        "n": 20,
+        "median": 1827,
+        "p95": 2236,
+        "maximum": 2520,
+        "fit4096": 20,
+        "reserve512": 20
+      },
+      "all_tools": {
+        "n": 20,
+        "median": 11353,
+        "p95": 11710,
+        "maximum": 11741,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 20,
+      "phase_capable": 20,
+      "phase_fit": 20,
+      "missed_tools": {},
+      "staged": {
+        "n": 20,
+        "median": 2503,
+        "p95": 2860,
+        "maximum": 2891,
+        "fit4096": 20,
+        "reserve512": 20
+      }
+    },
+    "schematic_reconstruction": {
+      "rows": 4,
+      "image_rows": 0,
+      "tool_rows": 4,
+      "first_menu_hit": 1,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 8,
+      "last_over_256": 0,
+      "all_tokens": 9010,
+      "target_tokens": 484,
+      "last_tokens": 392,
+      "original": {
+        "n": 4,
+        "median": 2250,
+        "p95": 2269,
+        "maximum": 2436,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "short": {
+        "n": 4,
+        "median": 1758,
+        "p95": 1807,
+        "maximum": 1942,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 11024,
+        "p95": 11024,
+        "maximum": 11024,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 4,
+      "phase_capable": 4,
+      "phase_fit": 4,
+      "missed_tools": {},
+      "staged": {
+        "n": 4,
+        "median": 1488,
+        "p95": 1488,
+        "maximum": 1488,
+        "fit4096": 4,
+        "reserve512": 4
+      }
+    },
+    "schematic_to_pcb": {
+      "rows": 4,
+      "image_rows": 2,
+      "tool_rows": 4,
+      "first_menu_hit": 0,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 0,
+      "assistant_turns": 15,
+      "last_over_256": 0,
+      "all_tokens": 11950,
+      "target_tokens": 656,
+      "last_tokens": 263,
+      "original": {
+        "n": 4,
+        "median": 2671,
+        "p95": 3099,
+        "maximum": 3794,
+        "fit4096": 4,
+        "reserve512": 3
+      },
+      "short": {
+        "n": 4,
+        "median": 2144,
+        "p95": 2608,
+        "maximum": 3009,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 11029,
+        "p95": 11549,
+        "maximum": 11874,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 4,
+      "phase_capable": 3,
+      "phase_fit": 3,
+      "missed_tools": {
+        "kipilot__kicad_create_track_segments": 1
+      },
+      "staged": {
+        "n": 3,
+        "median": 1762,
+        "p95": 1762,
+        "maximum": 2282,
+        "fit4096": 3,
+        "reserve512": 3
+      }
+    },
+    "schematic_understanding": {
+      "rows": 4,
+      "image_rows": 2,
+      "tool_rows": 4,
+      "first_menu_hit": 2,
+      "exact_menu": 0,
+      "tool_rows_ending_text": 4,
+      "assistant_turns": 8,
+      "last_over_256": 0,
+      "all_tokens": 9537,
+      "target_tokens": 117,
+      "last_tokens": 25,
+      "original": {
+        "n": 4,
+        "median": 2248,
+        "p95": 2333,
+        "maximum": 2837,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "short": {
+        "n": 4,
+        "median": 1624,
+        "p95": 1925,
+        "maximum": 2078,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 10727,
+        "p95": 11073,
+        "maximum": 11077,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 4,
+      "phase_capable": 4,
+      "phase_fit": 4,
+      "missed_tools": {},
+      "staged": {
+        "n": 4,
+        "median": 1191,
+        "p95": 1537,
+        "maximum": 1541,
+        "fit4096": 4,
+        "reserve512": 4
+      }
+    },
+    "starter_workflows": {
+      "rows": 4,
+      "image_rows": 0,
+      "tool_rows": 4,
+      "first_menu_hit": 2,
+      "exact_menu": 3,
+      "tool_rows_ending_text": 4,
+      "assistant_turns": 33,
+      "last_over_256": 0,
+      "all_tokens": 10736,
+      "target_tokens": 2838,
+      "last_tokens": 77,
+      "original": {
+        "n": 4,
+        "median": 3021,
+        "p95": 3021,
+        "maximum": 3033,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "short": {
+        "n": 4,
+        "median": 2415,
+        "p95": 2415,
+        "maximum": 2427,
+        "fit4096": 4,
+        "reserve512": 4
+      },
+      "all_tools": {
+        "n": 4,
+        "median": 12029,
+        "p95": 12029,
+        "maximum": 12041,
+        "fit4096": 0,
+        "reserve512": 0
+      },
+      "phase_mapped": 0,
+      "phase_capable": 0,
+      "phase_fit": 0,
+      "missed_tools": {},
+      "staged": {}
+    }
+  },
+  "sample_sha256": "245bae64234f00fa7dd8a9397cfb23218faf8092263bf1ed964e1b49d694112e",
+  "processor_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Board atlas · OOMP</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152f33;--sea:#00636c;--rule:#c6d6d4;--paper:#f4f7f5}
+body{font:15px/1.45 system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:auto;max-width:1660px;padding:0 4vw 5rem}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-top:7px solid var(--sea);padding:30px 0 20px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4vw,55px);line-height:1.15;letter-spacing:-.045em}
+small,label{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+a{color:var(--sea);text-underline-offset:3px}a:hover{color:#a4451d}
+nav{justify-content:start}nav a{font-weight:600}
+form{padding:20px;background:var(--ink);color:white;border-radius:8px;background-image:radial-gradient(#335154 1px,transparent 1px);background-size:12px 12px}
+input,select,button{border:1px solid var(--rule);border-radius:4px;background:white;color:var(--ink);padding:10px;font:15px system-ui;max-width:100%}
+button{cursor:pointer;font-weight:600}button:hover,button[aria-pressed=true]{background:var(--sea);color:white}button:disabled{opacity:.4;cursor:default}
+#search{width:100%;font-size:18px;padding:12px}#filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin-top:12px}
+select{display:block;width:100%}label{min-width:0}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:16px}
+article{background:white;border:1px solid var(--rule);padding:17px;border-radius:6px;display:flex;flex-direction:column;gap:11px;overflow-wrap:anywhere}
+article img{width:100%;height:164px;object-fit:contain}
+h3{font-size:19px;line-height:1.25}h3 a{text-decoration:none;color:var(--ink)}
+article small{color:var(--sea)}article nav{font-size:14px;margin-top:auto}
+.tags{font-size:13px;color:#465d60}.stats{font-variant-numeric:tabular-nums;border-block:1px solid var(--rule);padding:8px 0}
+.bar{padding:16px 0}footer{padding-top:24px}.scroll{overflow:auto}
+table{background:white;border-collapse:collapse;width:100%;margin-bottom:16px}th,td{text-align:left;padding:10px;border:1px solid var(--rule)}
+summary{cursor:pointer}details{font-size:13px}details p{margin-top:7px}
+</style>
+<header><div><small>OOMP &nbsp; / &nbsp; CAD reference library</small><h1>Board atlas</h1></div>
+<nav><a href="README.md">Browse groups</a><a href="../../report/board_atlas/README.md">Coverage</a>
+<a href="../../report/board_atlas/contact.png">Pilot sheets</a><button type="button" id="pilot">Show pilot</button></nav></header>
+<form id="form">
+<label>Search the collection<input id="search" type="search" placeholder="Board name, IC marking, component ID, revision or block part ID"></label>
+<div id="filters"></div>
+</form>
+<div class="row bar"><strong id="count" aria-live="polite"></strong><nav>
+<button id="clear">Reset filters</button><button id="prev">Previous</button><button id="next">Next</button></nav></div>
+<div id="compare" class="scroll"></div>
+<div id="cards"></div>
+<footer>Manufacturer uses the source repository owner. Interfaces, form factors and complexity are inferred.
+Function tags use the saved MCP classification. Connector counts include heuristic detections. Check the source before wiring.</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), rows=JSON.parse($('data').textContent);
+const labels={manufacturer:'Manufacturer',function:'Function',interface:'Interface',complexity:'Complexity',
+ form_factor:'Form factor',component:'Component',gaps:'Documentation gap',block_part_id:'Block part ID'};
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list=(r,k)=>[].concat(r[k]||[]), pretty=s=>String(s).replaceAll('_',' ');
+let page=0,pilot=false;
+const chosen=new Set(), size=36;
+for(const [key,title] of Object.entries(labels)){
+ const all=[...new Set(rows.flatMap(r=>list(r,key)))].sort(), label=document.createElement('label');
+ label.textContent=title;
+ const select=document.createElement('select'); select.id=key;
+ select.add(new Option(all.length?'All':'Pending',''));
+ for(const v of all) select.add(new Option(pretty(v),v));
+ label.append(select);$('filters').append(label);
+}
+const haystack=rows.map(r=>[r.id,r.title,r.revision,...Object.keys(labels).flatMap(k=>list(r,k)),...r.values].join(' ').toLowerCase());
+const path=(r,k)=>'../../parts/'+r.id+'/oomp_normalized/'+r.assets[k];
+const link=(r,k,t)=>r.assets[k]?'<a href="'+escape(path(r,k))+'">'+escape(t)+'</a>':'';
+const dimensions=r=>r.width&&r.height?[r.width,r.height].map(v=>+v.toFixed(2)).join(' × ')+' mm':'No outline';
+function card(r,i){
+ const selected=chosen.has(i);
+ return '<article><div class="row"><small>'+escape(pretty(r.manufacturer))+' / '+escape(r.revision)+'</small>'+
+ '<button aria-pressed="'+selected+'" data-id="'+i+'">'+(selected?'Remove':'Compare')+'</button></div>'+
+ '<a href="'+escape(path(r,r.assets.atlas?'atlas':'page'))+'"><img loading="lazy" alt="'+escape(r.title)+' preview" src="'+escape(path(r,r.assets.preview?'preview':'thumbnail'))+'"></a>'+
+ '<h3>'+link(r,'page',r.title)+'</h3><p class="tags">'+escape(pretty(r.function.join(' · ')))+' ('+escape(r.function_source)+')<br>'+
+ escape(r.interface.join(' · ')||'Interface unresolved')+' · '+escape(r.complexity)+' · '+escape(r.form_factor.join(' · '))+' (inferred)</p>'+
+ '<p class="stats">'+dimensions(r)+' · '+r.components+' parts · '+r.pins+' pads · '+(r.layers??'?')+' layers</p>'+
+ '<details><summary>Documentation &amp; components</summary><p>'+escape(r.gaps.join(' / '))+'</p><p>'+escape(r.values.join(', '))+'</p></details>'+
+ '<nav>'+Object.entries({atlas:'Atlas PDF',reference:'Reference',sheets:'Schematic',bom:'BOM',pinout:'Pins',diagram:'Blocks',status:'Status'}).map(([k,t])=>link(r,k,t)).join('')+'</nav></article>';
+}
+function render(){
+ const filters=Object.keys(labels).filter(k=>$(k).value), words=$('search').value.trim().toLowerCase().split(/\s+/);
+ const found=rows.map((r,i)=>i).filter(i=>(!pilot||rows[i].assets.atlas)&&words.every(w=>haystack[i].includes(w))&&
+ filters.every(k=>list(rows[i],k).includes($(k).value)));
+ $('count').textContent=found.length.toLocaleString()+' boards'+(found.length?'  /  page '+(page+1)+' of '+Math.ceil(found.length/size):'');
+ $('prev').disabled=!page;$('next').disabled=(page+1)*size>=found.length;
+ $('pilot').setAttribute('aria-pressed',pilot);
+ $('cards').innerHTML=found.slice(page*size,(page+1)*size).map(i=>card(rows[i],i)).join('')||'No boards match. Try removing a filter.';
+ $('compare').innerHTML=chosen.size?'<table><tr><th>Board</th><th>Revision</th><th>Bounds</th><th>Parts</th><th>Pads</th><th>Layers</th><th>Vias</th><th>Inferred interface</th><th></th></tr>'+
+ [...chosen].map(i=>{const r=rows[i];return '<tr><td>'+link(r,'page',r.title)+'</td>'+[r.revision,dimensions(r),r.components,r.pins,r.layers??'?',r.vias??'?',r.interface.join(', ')||'?'].map(v=>'<td>'+escape(v)+'</td>').join('')+'<td><button data-id="'+i+'">Remove</button></td></tr>'}).join('')+'</table>':'';
+}
+$('form').onsubmit=e=>e.preventDefault();
+$('form').oninput=()=>{page=0;render()};
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
+$('clear').onclick=()=>{$('form').reset();page=0;pilot=false;render()};
+$('pilot').onclick=()=>{pilot=!pilot;page=0;$('form').reset();render()};
+document.addEventListener('click',e=>{if(e.target.dataset.id!==undefined){
+ const i=Number(e.target.dataset.id);if(chosen.has(i))chosen.delete(i);else chosen.add(i);render();
+}});
+render();
+</script></html>

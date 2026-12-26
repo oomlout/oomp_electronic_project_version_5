@@ -1,0 +1,37 @@
+# Copy once to report/functional_blocks/harvest/<wave>/<short>/notes.yaml.
+# All file paths are relative to the repository root. Use UTC timestamps.
+wave: null
+short: null
+project_id: null
+worker: null
+status: pending  # pending, active, proposed, blocked, checked, reviewed
+stage: intake
+inputs:
+  source_manifest: null
+  manifest_sha256: null
+  source_hashes_verified: null
+  schematic_sha256: null
+  pcb_sha256: null
+  generator_revision: null
+  authored_config_sha256: null
+  bom_sha256: null
+# Append a row for every attempt. Preserve failures and superseded decisions.
+# - {at_utc: ..., stage: ..., elapsed_seconds: 0, mode: first_run, action: ..., outcome: ..., reason: ..., artifacts: []}
+attempts: []
+# Cite a path plus page, reference, unit, pin, net or PCB layer as appropriate.
+# - {key: E1, file: ..., location: ..., observation: ...}
+evidence: []
+# - {key: D1, proposal: ..., evidence: [E1], alternatives: [], rationale: ..., supersedes: null}
+decisions: []
+pattern_proposals: []
+block_proposals: []
+reuse_candidates: []
+unassigned_pins: []
+missing_components: []
+# - {issue: ..., evidence: [], impact: ..., owner: ..., next_check: ...}
+questions: []
+# - {check: ..., reviewer: ..., at_utc: ..., result: ..., evidence: [], correction: ...}
+reviews: []
+artifacts: []
+lessons: []
+next_action: null

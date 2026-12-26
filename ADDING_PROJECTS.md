@@ -1,125 +1,25 @@
 # Adding projects
 
-This repository owns boards and their generated outputs. See [setup and commands](README.md).
-Normal builds use saved sources and the committed component snapshot. Source fetching and
-component synchronisation are explicit operations.
+[Set up the tools](BUILDING.md) · [Board folder guide](config/part_details/README.md) · [Import a GitHub repository](kicad_agents/PROJECT_IMPORT_AGENT.md)
 
-## 1. Add a board
+## 1. Define the board
 
-Open the relevant user's `config/<user>/<category>.yaml`. Add the version to
-the repository's `versions` list. This is the real Easyduino entry:
+Use the importer for a queued repository. It writes each selected design to its own `config/part_details/<id>/working.yaml`. For a manual entry, use the [Easyduino Uno definition](config/part_details/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/working.yaml) as the pattern. Start with only the authored portion above the generated marker.
 
-```yaml
-github_user: Hanqaqa
-projects:
-  - github_repository: easyduino
-    github_url: https://github.com/Hanqaqa/Easyduino
-    repository_url: https://github.com/Hanqaqa/Easyduino.git
-    versions:
-      - board: atmega328p_arduino_uno
-        board_name: ATmega328P Arduino Uno
-        board_url: https://github.com/Hanqaqa/Easyduino/tree/master/Atmega328p%20Arduino%20Uno
-        version: current
-        git_ref: master
-        sparse_checkout: true
-        project_file_folder: Atmega328p Arduino Uno
-        project_file_basename: Easyduino_Atmega
-        project_file_path: Atmega328p Arduino Uno/Easyduino_Atmega
-```
+- Set the taxonomy in order. Start with `oomp`, `project`, `github`, owner and repository. Add the board slug when needed, then the revision. Join the non-empty levels with underscores for the folder name.
+- Set `project_github_user`, `project_github_repository`, `project_github_url`, `project_git_url`, `project_git_ref` and `project_version`. Keep repository and file spelling exact. Use `current` for the moving revision. Give older releases their own folders.
+- Set the board name, URL and `project_file_path` without an extension. Keep `project_file_folder` and `project_file_basename` consistent. For Eagle set `project_source_format: eagle`. For KiCad declare the actual `project_file_extensions`.
+- Clear inherited source files, product links, holder links, reviews and production overrides. A new board can start with `source: {files: []}`.
 
-This is already present; do not add it twice. Copy the pattern for another
-board and replace the values with that board's actual details.
+## 2. Supply the inputs
 
-| Field | What to type |
-| --- | --- |
-| `github_user`, `github_repository` | User-owned source identifiers. Taxonomy is normalized automatically; preserve real repository spelling. |
-| `github_url`, `repository_url` | Actual upstream URLs. Preserve their real spelling, case and hyphens. |
-| `board` | Optional extra taxonomy level for a repository containing several boards. Lowercase with underscores. Omit for a single-board repository. |
-| `board_name` | Readable board title, including distinguishing model/revision details. |
-| `board_url` | Link to this board's folder on GitHub; used by the generated project page. |
-| `version` | `current` for the moving latest version; defaults to `current`. Use a stable name such as `rev_a` for a historical version. |
-| `git_ref` | Actual upstream branch, tag or commit. `current` pulls that branch; historical versions check out the specified ref without pulling. Defaults to `main`, so specify `master` when appropriate. |
-| `sparse_checkout` | `true` to check out only the selected board folder and root files. Useful for multi-board repositories. |
-| `project_file_folder` | Directory inside the repository, with original case and spaces. Use `/`, and `""` if files are at repository root. |
-| `project_file_basename` | Common filename stem, without an extension. |
-| `project_file_path` | Folder plus filename stem; keep consistent with the previous two fields. |
-| `source_format` | Omit (or use `kicad`) for native KiCad. Use `eagle` for paired `.brd` and `.sch` sources; the refresh action preserves both and runs `kicad-cli import` into the normal KiCad PCB, schematic, and project paths. This requires a KiCad CLI version that provides the top-level `import` command. |
-| `production_exclude_references` | Optional plain list of references omitted from the JLCPCB BOM and CPL. |
-| `production_lcsc_overrides` | Optional reference-to-LCSC-number dictionary for verified project-specific purchasing choices. |
-| `production_rotation_offsets` | Optional reference-to-degree dictionary for JLC placement rotation corrections. |
-| `production_position_offsets_mm` | Optional reference-to-`[x, y]` dictionary for placement-centre corrections in millimetres. |
+Run `make.bat <id> --fetch` to acquire the declared GitHub design once. This uses the configured ref and relative path. It retains downloaded source hashes and follows local schematic sheet references.
 
-A PCB is required; a schematic and project file may also be supplied. Paired Eagle sources use the explicit refresh/conversion path described above. Followed
-hierarchical sheets are copied automatically; unrelated schematics elsewhere
-in the repository are not imported as extra boards.
+For offline work place `working.brd` and `working.sch`, or `working.kicad_pcb` plus available KiCad companions, under the definition's `original/`. Include local sheets and libraries in their relative folders. List every input relative to `original/` in `source.files` and run `make.bat <id>`. Keep the manufacturer's original licence with the design.
 
-### Taxonomy and versions
+## 3. Check the publication
 
-Single-board repository:
+Open `parts/<id>/README.md`. Confirm the outline size and hole centres against the source. Check connector pad order, face and labels against the schematic. Apply [reviewed corrections](config/part_details/README.md#review-a-connector) above the marker. Investigate unmatched components in `oomp_normalized/presentation/unmatched_parts.json`. Record exclusions in `project_match_blocked` with reasons and use `project_review_notes` for context.
 
-```text
-oomp / project / github / user / repo / current
-```
-
-Multi-board repository:
-
-```text
-oomp / project / github / user / repo / board / current
-```
-
-The Easyduino ID is:
-
-```text
-oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current
-```
-
-For another board in the **same** repository, append another entry to `versions`
-with a different `board`, source folder and file stem. For a previous version,
-copy that board's entry, keep `board` unchanged, change `version` and `git_ref`,
-and adjust the file path only if it differed in that revision. This produces
-another part, rather than overwriting `current`.
-
-### Generate and check the board
-
-1. Run `action_generate.bat --filter <full-project-id> --refresh-sources --production --images --ibom`.
-2. Open `parts/<id>/README.md` and `parts/<id>/board_explorer.html`. The prominent explorer link uses GitHub Pages to serve the HTML, not GitHub's source-file view.
-3. Review `data/generated_data/unmatched_parts.yaml` (or JSON) and the browser
-   research queue. Do not accept a near match just to remove a warning.
-4. Add missing components in the separate electronics repository, build them,
-   then explicitly run `action_sync_component_catalog.py` here. When an exact identity is verified, add a reusable matcher
-   rule based on its value, footprint and symbol identity in
-   `kicad_agents/oomp_matching_agent.py`, then rerun the same project command.
-
-Matcher rules are declarations of an exact identity, not search hints. Never
-force an IC, USB connector or crystal onto a similar-looking but electrically
-different part. Unknown parts still appear in structured data and the explorer
-with their actual PCB pads; they do not get an invented OOMP definition.
-
-For conflicting source records, keep the reason in the same version dictionary:
-
-```python
-"match_blocked": {
-    "U1": "The schematic says CP2102N, but the BOM orders CP2102-GMR. Confirm the intended chip.",
-},
-"review_notes": [
-    "J1: distributor identity is verified; original footprint equivalence still needs checking.",
-],
-```
-
-Blocked references stay unmatched even if an automatic rule would otherwise
-match. Remove the block when the conflict is resolved. These notes persist in project JSON/YAML,
-the project README and `data/generated_data/COMPONENT_REVIEW.md`; the reasons
-also appear in each blocked component's OOMP data.
-
-The action also generates InteractiveHtmlBom and a guarded OOMP KiCad design
-copy. Read `data/oomp_design/conversion_report.yaml` and `validation.yaml`.
-Only symbols/footprints that match official KiCad defaults are replaced.
-Custom or changed items are retained and reported. Original files are preserved
-in `data/original/`; the ignored checkout is under `data/git/`.
-
-It also creates the JLCPCB upload bundle under
-`data/production_auto_generate/`. Review `gerbers_jlc.zip`, `bom_jlc.csv`,
-`cpl_jlc.csv`, `data/drc.json`, and especially `bom_missing_lcsc.csv` before an
-order. Production details and simple correction dictionaries are documented in
-[kicad_agents/PRODUCTION_JLC_GUIDE.md](kicad_agents/PRODUCTION_JLC_GUIDE.md).
+Use `make.bat <id> --full` for the complete KiCad, interactive and Blender pipeline. Use `--assets-only --cad-exports` to add STEP, KiCad checks and schematic views to a saved conversion. Review [fabrication outputs](kicad_agents/PRODUCTION_JLC_GUIDE.md) independently before ordering. These local commands leave Git publishing to you.
 

@@ -23,7 +23,7 @@ TEMPLATE_DIR = REPOSITORY_ROOT / "source_file" / "template_jinja" / "navigation"
 def _collect_part_rows(parts_directory: Path, filter_text: str = ""):
     parts = []
     for part_directory in sorted(parts_directory.iterdir(), key=lambda path: path.name.lower()):
-        if not part_directory.is_dir():
+        if part_directory.name.startswith("functional_block") or not part_directory.is_dir():
             continue
         if filter_text and filter_text not in part_directory.name:
             continue
@@ -81,7 +81,11 @@ def generate(filter_text=""):
         if not page_path.is_file() or page_path.read_text(encoding="utf-8") != text:
             page_path.write_text(text, encoding="utf-8")
     for obsolete in stale:
-        obsolete.unlink()
+        if 'functional_block' not in obsolete.relative_to(NAVIGATION_ROOT).parts:
+            obsolete.unlink()
+    if (REPOSITORY_ROOT/'functional_block_parts/index.yaml').is_file():
+        from boards.functional_blocks.navigation.working import publish_navigation
+        publish_navigation()
 
     return NAVIGATION_ROOT
 

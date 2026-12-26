@@ -1,0 +1,11 @@
+# Publish OOMP KiCad Curriculum
+
+Use **[oomp-kicad-curriculum](oomp-kicad-curriculum/README.md)** for the 206,078-conversation edition. The older `oomp-kicad-design` package contains the original board tasks alone. The two packages have separate upload helpers. No training computer, runtime directories or credentials belong in the dataset repository.
+
+1. Review the [dataset card](oomp-kicad-curriculum/README.md), [license and credits](oomp-kicad-curriculum/LICENSE.md) and [source index](oomp-kicad-curriculum/provenance/sources.csv). The source declaration is CC BY-SA with no single version supplied. Confirm applicable source credits, license versions and rights for original contributions before making the repository public.
+2. From this directory, run `py -3.12 upload_curriculum_private.py` for an offline inventory and integrity check. Keep the folder clean. The helper rejects missing, changed or additional files, including Python bytecode caches. Keep experiments outside the upload folder and use `python -B` for local examples.
+3. Sign in to the intended Hugging Face account with `hf auth login` on the computer that will upload the dataset. On the generator computer the CLI is in the dataset environment. On another computer install `huggingface_hub` with `py -3.12 -m pip install huggingface_hub`. Keep access tokens out of project files.
+4. When ready to transfer files, open [upload_curriculum_private.bat](upload_curriculum_private.bat). Enter a **new** dataset ID such as `YOUR_ACCOUNT/oomp-kicad-curriculum`. Check the destination before typing `UPLOAD`. The helper checks the manifest, creates a private dataset repository and uploads only this edition. It refuses an existing repository.
+5. Review the private dataset card, graphics, first examples, split selectors and license. Confirm viewer access for `all`, `practice` and `design`. Save the Hub commit ID with the release notes. Public visibility is a separate decision.
+
+If using a separate publishing workflow, upload the **contents** of the curriculum directory to the dataset repository root so that README.md and data/ are at the top level. Exclude this guide and the upload scripts. No ZIP extraction or remote loader script is required.
