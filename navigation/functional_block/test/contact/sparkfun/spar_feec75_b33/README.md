@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_1240 · Spark Fun Thing Plus ESP32 WROOM C](../../../../../../parts/functional_block_test_contact/example/example_1240/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_feec75_b33](../../../../../../parts/functional_block_test_contact_sparkfun_spar_feec75_b33/README.md)
-
-[![Example from feec75](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Thing Plus ESP32 WROOM C · feec75](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_feec75_b33`
+<!-- block-examples:end -->

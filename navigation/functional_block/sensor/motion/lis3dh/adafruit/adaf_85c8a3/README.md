@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3dh
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3dh/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3DH
+[example_0006 · Adafruit MEMENTO Camera Board](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3dh_adafruit_adaf_85c8a3](../../../../../../../parts/functional_block_sensor_motion_lis3dh_adafruit_adaf_85c8a3/README.md)
-
-[![Example from 85c8a3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MEMENTO Camera Board · 85c8a3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B13](../../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3dh_adafruit_adaf_85c8a3`
+<!-- block-examples:end -->

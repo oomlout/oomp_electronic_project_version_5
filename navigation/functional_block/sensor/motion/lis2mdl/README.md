@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis2mdl
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [lis2mdl](README.md)
 
-[functional_block_sensor_motion_lis2mdl](../../../../../parts/functional_block_sensor_motion_lis2mdl/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_lis2mdl/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from cce162](../../../../../parts/oomp_project_github_adafruit_adafruit_lis2_mdl_pcb_adafruit_lis2_mdl_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_lis2_mdl_pcb_adafruit_lis2_mdl_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_lis2mdl/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS2 MDL · cce162](../../../../../parts/oomp_project_github_adafruit_adafruit_lis2_mdl_pcb_adafruit_lis2_mdl_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_lis2_mdl_pcb_adafruit_lis2_mdl_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_lis2mdl/example/example_0001/README.md) · Adafruit LIS2 MDL · B6
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mma8451
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [mma8451](README.md)
 
-[functional_block_sensor_motion_mma8451](../../../../../parts/functional_block_sensor_motion_mma8451/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_mma8451/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e23dff](../../../../../parts/oomp_project_github_adafruit_adafruit_mma8451_breakout_pcb_adafruit_mma8451_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mma8451_breakout_pcb_adafruit_mma8451_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_mma8451/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MMA8451 · e23dff](../../../../../parts/oomp_project_github_adafruit_adafruit_mma8451_breakout_pcb_adafruit_mma8451_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_mma8451_breakout_pcb_adafruit_mma8451_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_mma8451/example/example_0001/README.md) · Adafruit MMA8451 · B4
+<!-- block-examples:end -->

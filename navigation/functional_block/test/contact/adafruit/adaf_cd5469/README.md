@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0335 · Adafruit Metro M0 Express](../../../../../../parts/functional_block_test_contact/example/example_0335/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_cd5469](../../../../../../parts/functional_block_test_contact_adafruit_adaf_cd5469/README.md)
-
-[![Example from cd5469](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m0_express_pcb_adafruit_metro_m0_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m0_express_pcb_adafruit_metro_m0_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Metro M0 Express · cd5469](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m0_express_pcb_adafruit_metro_m0_express_current/README.md) | [B48](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m0_express_pcb_adafruit_metro_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_cd5469`
+<!-- block-examples:end -->

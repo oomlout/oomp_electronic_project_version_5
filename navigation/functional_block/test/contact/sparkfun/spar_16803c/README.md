@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0561 · Serial LCD Backpack](../../../../../../parts/functional_block_test_contact/example/example_0561/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_16803c](../../../../../../parts/functional_block_test_contact_sparkfun_spar_16803c/README.md)
-
-[![Example from 16803c](../../../../../../parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial LCD Backpack · 16803c](../../../../../../parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_serial_enabled_lcd_backpack_serial_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_16803c`
+<!-- block-examples:end -->

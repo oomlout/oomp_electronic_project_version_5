@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor magnetic tlv493d
 
+[Parent function](../../../../../../../parts/functional_block_sensor_magnetic_tlv493d/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_magnetic_tlv493d/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# TLV493D
+[example_0001 · Adafruit TLV493 D](../../../../../../../parts/functional_block_sensor_magnetic_tlv493d/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_magnetic_tlv493d_adafruit_adaf_5ce53e](../../../../../../../parts/functional_block_sensor_magnetic_tlv493d_adafruit_adaf_5ce53e/README.md)
-
-[![Example from 5ce53e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TLV493 D · 5ce53e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_magnetic_tlv493d_adafruit_adaf_5ce53e`
+<!-- block-examples:end -->

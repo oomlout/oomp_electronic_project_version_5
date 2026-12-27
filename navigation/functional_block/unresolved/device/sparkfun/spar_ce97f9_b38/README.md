@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Unresolved device
 
+[Parent function](../../../../../../parts/functional_block_unresolved_device/README.md) · [All examples](../../../../../../parts/functional_block_unresolved_device/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Device
+[example_0167 · Shield Card](../../../../../../parts/functional_block_unresolved_device/example/example_0167/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_unresolved_device_sparkfun_spar_ce97f9_b38](../../../../../../parts/functional_block_unresolved_device_sparkfun_spar_ce97f9_b38/README.md)
-
-[![Example from ce97f9](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Shield Card · ce97f9](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_unresolved_device_sparkfun_spar_ce97f9_b38`
+<!-- block-examples:end -->

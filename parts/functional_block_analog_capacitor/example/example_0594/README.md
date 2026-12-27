@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Capacitor · Example 594
+
+[functional_block_analog_capacitor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · dangerousprototypes / dang_a452a8_b20
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [buspirate5_hardware · a452a8](../../../oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md#inside-the-board) | [B20](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a452a8&block=B20) | layout_001 | C315 | partial |
+
+## Components
+
+[electronic_capacitor_0402_100_nano_farad](https://oom.lt/electronic_capacitor_0402_100_nano_farad)
+
+First listed board · [a452a8 analysis](../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_capacitor_dangerousprototypes_dang_a452a8_b20`
+<!-- block-examples:end -->

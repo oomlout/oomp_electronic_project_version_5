@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor light
 
+[Parent function](../../../../../../parts/functional_block_sensor_light/README.md) · [All examples](../../../../../../parts/functional_block_sensor_light/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Light sensing
+[example_0009 · Lily Pad Proto Snap Plus](../../../../../../parts/functional_block_sensor_light/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_light_sparkfun_spar_30d43c](../../../../../../parts/functional_block_sensor_light_sparkfun_spar_30d43c/README.md)
-
-[![Example from 30d43c](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Proto Snap Plus · 30d43c](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_light_sparkfun_spar_30d43c`
+<!-- block-examples:end -->

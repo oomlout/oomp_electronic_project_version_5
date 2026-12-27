@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lsm303dlhc
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lsm303dlhc/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lsm303dlhc/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LSM303DLHC
+[example_0003 · Adafuit 10 DOF](../../../../../../../parts/functional_block_sensor_motion_lsm303dlhc/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lsm303dlhc_adafruit_adaf_cc8a6e_b6](../../../../../../../parts/functional_block_sensor_motion_lsm303dlhc_adafruit_adaf_cc8a6e_b6/README.md)
-
-[![Example from cc8a6e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafuit 10 DOF · cc8a6e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lsm303dlhc_adafruit_adaf_cc8a6e_b6`
+<!-- block-examples:end -->

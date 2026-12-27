@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Interrupter
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [interrupter](README.md)
 
-[functional_block_sensor_optical_interrupter](../../../../../parts/functional_block_sensor_optical_interrupter/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_interrupter/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8de0aa](../../../../../parts/oomp_project_github_sparkfun_photo_interrupter_breakout_photo_interrupter_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_photo_interrupter_breakout_photo_interrupter_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_interrupter/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photo Interrupter Breakout · 8de0aa](../../../../../parts/oomp_project_github_sparkfun_photo_interrupter_breakout_photo_interrupter_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_photo_interrupter_breakout_photo_interrupter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_interrupter/example/example_0001/README.md) · Photo Interrupter Breakout · B1
+<!-- block-examples:end -->

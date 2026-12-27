@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max31856
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [thermocouple](../README.md) / [max31856](README.md)
 
-[functional_block_sensor_thermocouple_max31856](../../../../../parts/functional_block_sensor_thermocouple_max31856/README.md)
+[Part record](../../../../../parts/functional_block_sensor_thermocouple_max31856/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 90b439](../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_thermocouple_max31856/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31856 · 90b439](../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Tiny Reflow Controller · 72705e](../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/README.md) | [B1](../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_thermocouple_max31856/example/example_0001/README.md) · Adafruit MAX31856 · B1
+- [example_0002](../../../../../parts/functional_block_sensor_thermocouple_max31856/example/example_0002/README.md) · Tiny Reflow Controller · B1
+<!-- block-examples:end -->

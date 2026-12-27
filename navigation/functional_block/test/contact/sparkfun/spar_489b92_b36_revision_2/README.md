@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0707 · weather bit](../../../../../../parts/functional_block_test_contact/example/example_0707/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_489b92_b36_revision_2](../../../../../../parts/functional_block_test_contact_sparkfun_spar_489b92_b36_revision_2/README.md)
-
-[![Example from 489b92](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [weather bit · 489b92](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B36](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_489b92_b36_revision_2`
+<!-- block-examples:end -->

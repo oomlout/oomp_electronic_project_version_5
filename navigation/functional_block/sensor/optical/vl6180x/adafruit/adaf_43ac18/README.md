@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical vl6180x
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_vl6180x/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_vl6180x/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VL6180X
+[example_0001 · Adafruit VL6180 X](../../../../../../../parts/functional_block_sensor_optical_vl6180x/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_vl6180x_adafruit_adaf_43ac18](../../../../../../../parts/functional_block_sensor_optical_vl6180x_adafruit_adaf_43ac18/README.md)
-
-[![Example from 43ac18](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_x_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VL6180 X · 43ac18](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_x_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vl6180_x_to_f_distance_sensor_pcb_adafruit_vl6180_x_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_vl6180x_adafruit_adaf_43ac18`
+<!-- block-examples:end -->

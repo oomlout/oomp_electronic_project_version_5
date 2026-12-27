@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0097 · Adafruit Servo HAT](../../../../../../parts/functional_block_test_contact/example/example_0097/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_382da2_b22](../../../../../../parts/functional_block_test_contact_adafruit_adaf_382da2_b22/README.md)
-
-[![Example from 382da2](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Servo HAT · 382da2](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) | [B22](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Servo Bonnet · 171381](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/README.md) | [B22](../../../../../../parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_servo_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_382da2_b22`
+<!-- block-examples:end -->

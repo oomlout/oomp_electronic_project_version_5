@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical reflective tcrt1000
 
+[Parent function](../../../../../../../../parts/functional_block_sensor_optical_reflective_tcrt1000/README.md) · [All examples](../../../../../../../../parts/functional_block_sensor_optical_reflective_tcrt1000/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reflective sensor
+[example_0001 · Adafruit STEMMA Reflective Photo Interrupt Sensor](../../../../../../../../parts/functional_block_sensor_optical_reflective_tcrt1000/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_reflective_tcrt1000_adafruit_adaf_b08476](../../../../../../../../parts/functional_block_sensor_optical_reflective_tcrt1000_adafruit_adaf_b08476/README.md)
-
-[![Example from b08476](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_reflective_photo_interrupt_sensor_pcb_adafruit_stemma_reflective_photo_interrupt_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_reflective_photo_interrupt_sensor_pcb_adafruit_stemma_reflective_photo_interrupt_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STEMMA Reflective Photo Interrupt Sensor · b08476](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_reflective_photo_interrupt_sensor_pcb_adafruit_stemma_reflective_photo_interrupt_sensor_current/README.md) | [B1](../../../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_reflective_photo_interrupt_sensor_pcb_adafruit_stemma_reflective_photo_interrupt_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_reflective_tcrt1000_adafruit_adaf_b08476`
+<!-- block-examples:end -->

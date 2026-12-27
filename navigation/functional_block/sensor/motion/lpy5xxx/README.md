@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lpy5xxx
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [lpy5xxx](README.md)
 
-[functional_block_sensor_motion_lpy5xxx](../../../../../parts/functional_block_sensor_motion_lpy5xxx/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_lpy5xxx/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 42e4be](../../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_lpy5xxx/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Gyro Breakout LPY503 AL · 42e4be](../../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_gyro_breakout_lpy503_al_spark_fun_gyro_breakout_lpy503_al_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_lpy5xxx/example/example_0001/README.md) · Spark Fun Gyro Breakout LPY503 AL · B4
+<!-- block-examples:end -->

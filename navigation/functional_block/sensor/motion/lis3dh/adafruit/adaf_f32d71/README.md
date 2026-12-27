@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3dh
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3dh/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3DH
+[example_0012 · Adafruit Mag Tag 2.9in](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3dh_adafruit_adaf_f32d71](../../../../../../../parts/functional_block_sensor_motion_lis3dh_adafruit_adaf_f32d71/README.md)
-
-[![Example from f32d71](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Mag Tag 2.9in · f32d71](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/README.md) | [B12](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3dh_adafruit_adaf_f32d71`
+<!-- block-examples:end -->

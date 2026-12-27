@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bno080
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [bno080](README.md)
 
-[functional_block_sensor_motion_bno080](../../../../../parts/functional_block_sensor_motion_bno080/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_bno080/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 768ce9](../../../../../parts/oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_motion_bno080/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BNO08x · 768ce9](../../../../../parts/oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Qwiic IMU Bonobo · b7dc4d](../../../../../parts/oomp_project_github_sparkfun_qwiic_imu_bno080_qwiic_imu_bonobo_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_qwiic_imu_bno080_qwiic_imu_bonobo_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_bno080/example/example_0001/README.md) · Adafruit BNO08x · B7
+- [example_0002](../../../../../parts/functional_block_sensor_motion_bno080/example/example_0002/README.md) · Qwiic IMU Bonobo · B4
+<!-- block-examples:end -->

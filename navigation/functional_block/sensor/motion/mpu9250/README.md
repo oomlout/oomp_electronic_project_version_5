@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mpu9250
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [mpu9250](README.md)
 
-[functional_block_sensor_motion_mpu9250](../../../../../parts/functional_block_sensor_motion_mpu9250/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_mpu9250/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from bc601f](../../../../../parts/oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_motion_mpu9250/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ICM20948 · bc601f](../../../../../parts/oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-| [Spark Fun MPU 9250 Breakout · bcf978](../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [sparkfun 9dof razor imu · e43454](../../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_mpu9250/example/example_0001/README.md) · Adafruit ICM20948 · B7
+- [example_0002](../../../../../parts/functional_block_sensor_motion_mpu9250/example/example_0002/README.md) · Spark Fun MPU 9250 Breakout · B1
+- [example_0003](../../../../../parts/functional_block_sensor_motion_mpu9250/example/example_0003/README.md) · sparkfun 9dof razor imu · B9
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lsm6ds3
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lsm6ds3/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lsm6ds3/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LSM6DS3
+[example_0003 · LSM6 DS3 Breakout](../../../../../../../parts/functional_block_sensor_motion_lsm6ds3/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lsm6ds3_sparkfun_spar_6b6528](../../../../../../../parts/functional_block_sensor_motion_lsm6ds3_sparkfun_spar_6b6528/README.md)
-
-[![Example from 6b6528](../../../../../../../parts/oomp_project_github_sparkfun_lsm6_ds3_breakout_lsm6_ds3_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_lsm6_ds3_breakout_lsm6_ds3_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LSM6 DS3 Breakout · 6b6528](../../../../../../../parts/oomp_project_github_sparkfun_lsm6_ds3_breakout_lsm6_ds3_breakout_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_lsm6_ds3_breakout_lsm6_ds3_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lsm6ds3_sparkfun_spar_6b6528`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0073 · Adafruit SIM808 Breakout](../../../../../../parts/functional_block_test_contact/example/example_0073/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_2ed476](../../../../../../parts/functional_block_test_contact_adafruit_adaf_2ed476/README.md)
-
-[![Example from 2ed476](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SIM808 Breakout · 2ed476](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/README.md) | [B33](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_2ed476`
+<!-- block-examples:end -->

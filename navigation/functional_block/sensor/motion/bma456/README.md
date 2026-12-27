@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bma456
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [bma456](README.md)
 
-[functional_block_sensor_motion_bma456](../../../../../parts/functional_block_sensor_motion_bma456/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_bma456/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 256672](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_bma456/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic) · 256672](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_bma456/example/example_0001/README.md) · SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic) · B2
+<!-- block-examples:end -->

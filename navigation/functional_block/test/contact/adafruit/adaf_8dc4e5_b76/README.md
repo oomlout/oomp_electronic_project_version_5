@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0256 · Adafruit Py Badge](../../../../../../parts/functional_block_test_contact/example/example_0256/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_8dc4e5_b76](../../../../../../parts/functional_block_test_contact_adafruit_adaf_8dc4e5_b76/README.md)
-
-[![Example from 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Badge · 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) | [B76](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.html#B76) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_8dc4e5_b76`
+<!-- block-examples:end -->

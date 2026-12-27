@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental
 
+[Parent function](../../../../../../parts/functional_block_sensor_environmental/README.md) · [All examples](../../../../../../parts/functional_block_sensor_environmental/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MS8607-02BA01
+[example_0002 · Spark Fun Artemis Global Tracker](../../../../../../parts/functional_block_sensor_environmental/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sparkfun_spar_88f851](../../../../../../parts/functional_block_sensor_environmental_sparkfun_spar_88f851/README.md)
-
-[![Example from 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Global Tracker · 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sparkfun_spar_88f851`
+<!-- block-examples:end -->

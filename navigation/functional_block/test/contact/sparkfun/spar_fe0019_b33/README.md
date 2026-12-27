@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_1234 · sparkfun photon redboard](../../../../../../parts/functional_block_test_contact/example/example_1234/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_fe0019_b33](../../../../../../parts/functional_block_test_contact_sparkfun_spar_fe0019_b33/README.md)
-
-[![Example from fe0019](../../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun photon redboard · fe0019](../../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_fe0019_b33`
+<!-- block-examples:end -->

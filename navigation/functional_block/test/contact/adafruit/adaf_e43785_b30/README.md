@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0400 · Adafruit n RF52840 Bluefruit Feather Express](../../../../../../parts/functional_block_test_contact/example/example_0400/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_e43785_b30](../../../../../../parts/functional_block_test_contact_adafruit_adaf_e43785_b30/README.md)
-
-[![Example from e43785](../../../../../../parts/oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52840_bluefruit_feather_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52840_bluefruit_feather_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit n RF52840 Bluefruit Feather Express · e43785](../../../../../../parts/oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52840_bluefruit_feather_express_current/README.md) | [B30](../../../../../../parts/oomp_project_github_adafruit_adafruit_n_rf52_bluefruit_feather_pcb_adafruit_n_rf52840_bluefruit_feather_express_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Adafruit Feather n RF52840 Sense · 09ee16](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/README.md) | [B40](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_e43785_b30`
+<!-- block-examples:end -->

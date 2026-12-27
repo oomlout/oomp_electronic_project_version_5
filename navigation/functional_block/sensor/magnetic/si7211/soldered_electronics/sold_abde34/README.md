@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Sensor magnetic si7211
 
+[Parent function](../../../../../../../parts/functional_block_sensor_magnetic_si7211/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_magnetic_si7211/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SI7211-B-00-IV
+[example_0002 · Hall Effect Analog Output easyC](../../../../../../../parts/functional_block_sensor_magnetic_si7211/example/example_0002/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_sensor_magnetic_si7211_soldered_electronics_sold_abde34](../../../../../../../parts/functional_block_sensor_magnetic_si7211_soldered_electronics_sold_abde34/README.md)
-
-[![Example from abde34](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Hall Effect Analog Output easyC · abde34](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_easy_c_hardware_design_sensor_hall_analog_easyc_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Hall Effect Analog Output qwiic · 57dea1](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_analog_output_qwiic_hardware_design_sensor_hall_analog_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_magnetic_si7211_soldered_electronics_sold_abde34`
+<!-- block-examples:end -->

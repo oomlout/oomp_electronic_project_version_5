@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bno055
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [bno055](README.md)
 
-[functional_block_sensor_motion_bno055](../../../../../parts/functional_block_sensor_motion_bno055/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_bno055/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6dc38a](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_motion_bno055/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BNO055 · 6dc38a](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit BNO055 STEMMA QT · 96da05](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit BNO055 and BMP280 BFF · f03a49](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_bmp280_bff_pcb_adafruit_bno055_and_bmp280_bff_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_bno055/example/example_0001/README.md) · Adafruit BNO055 · B4
+- [example_0002](../../../../../parts/functional_block_sensor_motion_bno055/example/example_0002/README.md) · Adafruit BNO055 STEMMA QT · B6
+- [example_0003](../../../../../parts/functional_block_sensor_motion_bno055/example/example_0003/README.md) · Adafruit BNO055 and BMP280 BFF · B3
+<!-- block-examples:end -->

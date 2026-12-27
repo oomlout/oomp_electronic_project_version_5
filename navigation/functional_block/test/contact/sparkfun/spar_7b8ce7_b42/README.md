@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0798 · SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic)](../../../../../../parts/functional_block_test_contact/example/example_0798/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_7b8ce7_b42](../../../../../../parts/functional_block_test_contact_sparkfun_spar_7b8ce7_b42/README.md)
-
-[![Example from 7b8ce7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic) · 7b8ce7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/README.md) | [B42](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_7b8ce7_b42`
+<!-- block-examples:end -->

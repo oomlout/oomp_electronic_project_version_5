@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0263 · Adafruit EZ SFX with Amp](../../../../../../parts/functional_block_test_contact/example/example_0263/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_95f0d6_b31](../../../../../../parts/functional_block_test_contact_adafruit_adaf_95f0d6_b31/README.md)
-
-[![Example from 95f0d6](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EZ SFX with Amp · 95f0d6](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) | [B31](../../../../../../parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_95f0d6_b31`
+<!-- block-examples:end -->

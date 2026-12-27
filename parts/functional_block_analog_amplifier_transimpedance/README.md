@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transimpedance
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [amplifier](../functional_block_analog_amplifier/README.md) / [transimpedance](../functional_block_analog_amplifier_transimpedance/README.md)
 
-[functional_block_analog_amplifier_transimpedance](README.md)
+## More specific functions
 
-[![Example from aa77f9](../oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+- [Mcp6001](../functional_block_analog_amplifier_transimpedance_mcp6001/README.md)
 
-[Parent category](../../navigation/functional_block/analog/amplifier/README.md)
-
-### Subcategories
-
-- [mcp6001](../../navigation/functional_block/analog/amplifier/transimpedance/mcp6001/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GUVA UV · aa77f9](../oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

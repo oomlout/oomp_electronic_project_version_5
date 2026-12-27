@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Si7201
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [si7201](README.md)
 
-[functional_block_sensor_magnetic_si7201](../../../../../parts/functional_block_sensor_magnetic_si7201/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_si7201/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 5a36e3](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_magnetic_si7201/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Hall Effect Digital Output easyC · 5a36e3](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/README.md) | [B4](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Hall Effect Digital Output qwiic · 206ba1](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/README.md) | [B4](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_qwiic_hardware_design_sensor_hall_digital_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Hall Effect Digital Output · ac9e2d](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_hardware_design_sensor_hall_digital_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_hardware_design_sensor_hall_digital_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_si7201/example/example_0001/README.md) · Hall Effect Digital Output easyC · B4
+- [example_0002](../../../../../parts/functional_block_sensor_magnetic_si7201/example/example_0002/README.md) · Hall Effect Digital Output · B1
+<!-- block-examples:end -->

@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Capacitor · Example 1542
+
+[functional_block_analog_capacitor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_c6430b_b22
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [SparkFun Thing Plus - RA6M5 · c6430b](../../../oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/README.md#inside-the-board) | [B22](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b&block=B22) | layout_001 | C9 | proposed |
+
+## Components
+
+9.1pF
+
+First listed board · [c6430b analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_capacitor_sparkfun_spar_c6430b_b22`
+<!-- block-examples:end -->

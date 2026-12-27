@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis3mdl
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [motion](../../README.md) / [magnetometer](../README.md) / [lis3mdl](README.md)
 
-[functional_block_sensor_motion_magnetometer_lis3mdl](../../../../../../parts/functional_block_sensor_motion_magnetometer_lis3mdl/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_motion_magnetometer_lis3mdl/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 12d373](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_sensor_motion_magnetometer_lis3mdl/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3MDL + LSM6DS33 · 12d373](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_motion_magnetometer_lis3mdl/example/example_0001/README.md) · Adafruit LIS3MDL + LSM6DS33 · B3
+<!-- block-examples:end -->

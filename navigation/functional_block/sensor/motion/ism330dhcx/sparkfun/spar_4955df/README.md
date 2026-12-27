@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion ism330dhcx
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_ism330dhcx/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ISM330DHCX
+[example_0001 · Spark Fun 9 Do F ISM330 DHCX MMC5983 MA](../../../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_ism330dhcx_sparkfun_spar_4955df](../../../../../../../parts/functional_block_sensor_motion_ism330dhcx_sparkfun_spar_4955df/README.md)
-
-[![Example from 4955df](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun 9 Do F ISM330 DHCX MMC5983 MA · 4955df](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_ism330dhcx_sparkfun_spar_4955df`
+<!-- block-examples:end -->

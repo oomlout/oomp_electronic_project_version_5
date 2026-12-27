@@ -1,27 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adxl33x
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [motion](../../README.md) / [accelerometer](../README.md) / [adxl33x](README.md)
 
-[functional_block_sensor_motion_accelerometer_adxl33x](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 43ba0d](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL326 · 43ba0d](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit ADXL335 · ff6864](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl335_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [ADXL335 Breakout · cfe2b9](../../../../../../parts/oomp_project_github_sparkfun_adxl335_breakout_adxl335_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_adxl335_breakout_adxl335_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [ADXL337 Breakout · 359871](../../../../../../parts/oomp_project_github_sparkfun_adxl337_breakout_adxl337_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_adxl337_breakout_adxl337_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/example/example_0001/README.md) · Adafruit ADXL326 · B2
+- [example_0002](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/example/example_0002/README.md) · ADXL337 Breakout · B1
+- [example_0003](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl33x/example/example_0003/README.md) · ADXL335 Breakout · B1
+<!-- block-examples:end -->

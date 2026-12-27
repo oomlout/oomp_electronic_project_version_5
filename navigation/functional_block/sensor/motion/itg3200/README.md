@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Itg3200
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [itg3200](README.md)
 
-[functional_block_sensor_motion_itg3200](../../../../../parts/functional_block_sensor_motion_itg3200/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_itg3200/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b6a500](../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_motion_itg3200/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · b6a500](../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Triple axis digital output gyro ITG 3200 Breakout · b69e0c](../../../../../parts/oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_itg3200/example/example_0001/README.md) · Triple axis digital output gyro ITG 3200 Breakout · B2
+- [example_0002](../../../../../parts/functional_block_sensor_motion_itg3200/example/example_0002/README.md) · IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · B3
+<!-- block-examples:end -->

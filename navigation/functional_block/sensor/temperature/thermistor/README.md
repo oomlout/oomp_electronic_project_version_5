@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Thermistor
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [temperature](../README.md) / [thermistor](README.md)
 
-[functional_block_sensor_temperature_thermistor](../../../../../parts/functional_block_sensor_temperature_thermistor/README.md)
+[Part record](../../../../../parts/functional_block_sensor_temperature_thermistor/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8d11ce](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_temperature_thermistor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_temperature_thermistor/example/example_0001/README.md) · Adafruit Circuit Playground Bluefruit · B3
+<!-- block-examples:end -->

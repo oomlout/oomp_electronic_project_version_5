@@ -1,24 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lmv358
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [amplifier](../functional_block_analog_amplifier/README.md) / [lmv358](../functional_block_analog_amplifier_lmv358/README.md)
 
-[functional_block_analog_amplifier_lmv358](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic Flex Glove Controller · B1
+- [example_0002](example/example_0002/README.md) · Spark Fun Op Amp Breakout LMV358 · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/analog/amplifier/lmv358/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Op Amp Breakout LMV358 · f718d0](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/README.md) | [B1](../oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Flex Glove Controller · 7f454c](../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

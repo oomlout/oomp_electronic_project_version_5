@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical tmf8801
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_tmf8801/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_tmf8801/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# TMF8801
+[example_0001 · Adafruit TMF8801 Time of Flight Sensor](../../../../../../../parts/functional_block_sensor_optical_tmf8801/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_tmf8801_adafruit_adaf_bd32da](../../../../../../../parts/functional_block_sensor_optical_tmf8801_adafruit_adaf_bd32da/README.md)
-
-[![Example from bd32da](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMF8801 Time of Flight Sensor · bd32da](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_tmf8801_adafruit_adaf_bd32da`
+<!-- block-examples:end -->

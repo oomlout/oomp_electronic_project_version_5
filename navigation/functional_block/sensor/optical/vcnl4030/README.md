@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vcnl4030
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [vcnl4030](README.md)
 
-[functional_block_sensor_optical_vcnl4030](../../../../../parts/functional_block_sensor_optical_vcnl4030/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_vcnl4030/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 15c4c0](../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4030_proximity_and_lux_sensor_pcb_adafruit_vcnl4030_proximity_and_lux_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4030_proximity_and_lux_sensor_pcb_adafruit_vcnl4030_proximity_and_lux_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_vcnl4030/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VCNL4030 Proximity and Lux Breakout · 15c4c0](../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4030_proximity_and_lux_sensor_pcb_adafruit_vcnl4030_proximity_and_lux_breakout_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4030_proximity_and_lux_sensor_pcb_adafruit_vcnl4030_proximity_and_lux_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_vcnl4030/example/example_0001/README.md) · Adafruit VCNL4030 Proximity and Lux Breakout · B6
+<!-- block-examples:end -->

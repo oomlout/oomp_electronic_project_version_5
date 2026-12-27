@@ -1,29 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis3mdl
 
-**7 boards** · 7 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [lis3mdl](README.md)
 
-[functional_block_sensor_motion_lis3mdl](../../../../../parts/functional_block_sensor_motion_lis3mdl/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_lis3mdl/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e84a77](../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 6](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3 MDL · e84a77](../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit LIS3 MDL + LSM6 DSOX · 02dfe8](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [LIS3 MDL + LSM6 DS3 · 130393](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_ds3_tr_c_lis3_mdl_pcb_lis3_mdl_lsm6_ds3_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit ISM330 DHCX + LIS3 MDL Feather Wing · 7bcdbe](../../../../../parts/oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_ism330_dhcx_lis3_mdl_feather_wing_pcb_adafruit_ism330_dhcx_lis3_mdl_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · d163ec](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit Feather n RF52840 Sense · 09ee16](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/README.md) | [B10](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit CLUE n RF52840 Express · 60de65](../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B9](../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0001/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B6
+- [example_0002](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0002/README.md) · Adafruit Feather n RF52840 Sense · B10
+- [example_0003](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0003/README.md) · Adafruit CLUE n RF52840 Express · B9
+- [example_0004](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0004/README.md) · Adafruit ISM330 DHCX + LIS3 MDL Feather Wing · B5
+- [example_0005](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0005/README.md) · Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · B5
+- [example_0006](../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0006/README.md) · Adafruit LIS3 MDL · B6
+<!-- block-examples:end -->

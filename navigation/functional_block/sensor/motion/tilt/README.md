@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tilt
 
-**1 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [tilt](README.md)
 
-[functional_block_sensor_motion_tilt](../../../../../parts/functional_block_sensor_motion_tilt/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_tilt/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 39bdac](../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_motion_tilt/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Simon Tilts · 39bdac](../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_simon_tilts_simon_tilts_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_tilt/example/example_0001/README.md) · Simon Tilts · B9
+- [example_0002](../../../../../parts/functional_block_sensor_motion_tilt/example/example_0002/README.md) · Simon Tilts · B10
+- [example_0003](../../../../../parts/functional_block_sensor_motion_tilt/example/example_0003/README.md) · Simon Tilts · B11
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0334 · picodvi](../../../../../../parts/functional_block_test_contact/example/example_0334/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_caf987](../../../../../../parts/functional_block_test_contact_adafruit_adaf_caf987/README.md)
-
-[![Example from caf987](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · caf987](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) | [B15](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_caf987`
+<!-- block-examples:end -->

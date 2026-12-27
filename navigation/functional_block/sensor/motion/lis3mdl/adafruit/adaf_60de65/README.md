@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3mdl
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3MDL
+[example_0003 · Adafruit CLUE n RF52840 Express](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3mdl_adafruit_adaf_60de65](../../../../../../../parts/functional_block_sensor_motion_lis3mdl_adafruit_adaf_60de65/README.md)
-
-[![Example from 60de65](../../../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CLUE n RF52840 Express · 60de65](../../../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/README.md) | [B9](../../../../../../../parts/oomp_project_github_adafruit_adafruit_clue_pcb_adafruit_clue_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3mdl_adafruit_adaf_60de65`
+<!-- block-examples:end -->

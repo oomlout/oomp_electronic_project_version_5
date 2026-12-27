@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3mdl
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3MDL
+[example_0006 · Adafruit LIS3 MDL](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3mdl_adafruit_adaf_e84a77](../../../../../../../parts/functional_block_sensor_motion_lis3mdl_adafruit_adaf_e84a77/README.md)
-
-[![Example from e84a77](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3 MDL · e84a77](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lis3_mdl_pcb_adafruit_lis3_mdl_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3mdl_adafruit_adaf_e84a77`
+<!-- block-examples:end -->

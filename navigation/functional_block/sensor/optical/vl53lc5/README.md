@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vl53lc5
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [vl53lc5](README.md)
 
-[functional_block_sensor_optical_vl53lc5](../../../../../parts/functional_block_sensor_optical_vl53lc5/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_vl53lc5/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8bb123](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l5_cx_time_of_flight_pcb_adafruit_vl53_l5_cx_time_of_flight_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l5_cx_time_of_flight_pcb_adafruit_vl53_l5_cx_time_of_flight_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_vl53lc5/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic · 8bb123](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l5_cx_time_of_flight_pcb_adafruit_vl53_l5_cx_time_of_flight_rev_b_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l5_cx_time_of_flight_pcb_adafruit_vl53_l5_cx_time_of_flight_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_vl53lc5/example/example_0001/README.md) · Adafruit VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic · B7
+<!-- block-examples:end -->

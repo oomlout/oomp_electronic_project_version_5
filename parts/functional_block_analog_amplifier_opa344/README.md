@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Opa344
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [amplifier](../functional_block_analog_amplifier/README.md) / [opa344](../functional_block_analog_amplifier_opa344/README.md)
 
-[functional_block_analog_amplifier_opa344](README.md)
+**3 designs** · 3 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from e9043f](../oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · ACS712 30A · B2
+- [example_0002](example/example_0002/README.md) · Spark Fun ACS712 Low Current Sensor Board · B2
+- [example_0003](example/example_0003/README.md) · ACS723 Low Current Sensor · B2
 
-### Subcategories
-
-- [soldered_electronics](../../navigation/functional_block/analog/amplifier/opa344/soldered_electronics/README.md)
-- [sparkfun](../../navigation/functional_block/analog/amplifier/opa344/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ACS723 Low Current Sensor · e9043f](../oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/README.md) | [B2](../oomp_project_github_sparkfun_current_sensor_breakout_acs723_low_current_acs723_low_current_sensor_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun ACS712 Low Current Sensor Board · 995e57](../oomp_project_github_sparkfun_low_current_sensor_breakout_acs712_spark_fun_acs712_low_current_sensor_board_current/README.md) | [B2](../oomp_project_github_sparkfun_low_current_sensor_breakout_acs712_spark_fun_acs712_low_current_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [ACS712 30A · 12c54e](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/README.md) | [B2](../oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,46 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Device
 
-**23 boards** · 182 examples · No ideal selected
+[functional_block](../../README.md) / [unresolved](../README.md) / [device](README.md)
 
-[functional_block_unresolved_device](../../../../parts/functional_block_unresolved_device/README.md)
+[Part record](../../../../parts/functional_block_unresolved_device/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b8811a](../../../../parts/oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 182](../../../../parts/functional_block_unresolved_device/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun T5403 Barometer Breakout · b8811a](../../../../parts/oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/README.md) | [B6](../../../../parts/oomp_project_github_sparkfun_spark_fun_t5403_barometric_breakout_spark_fun_t5403_barometer_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit PMSA003 I · 6609c1](../../../../parts/oomp_project_github_adafruit_adafruit_pmsa003_i_pcb_adafruit_pmsa003_i_current/README.md) | [B14](../../../../parts/oomp_project_github_adafruit_adafruit_pmsa003_i_pcb_adafruit_pmsa003_i_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-| [Spark Fun LSM303 C 6 DOF IMU Breakout · 3f2db9](../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/README.md) | [B12](../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Spark Fun Pulse Oximeter Heart Rate Sensor · 381743](../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/README.md) | [B16](../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-| [Spark Fun Qwiic CO2 Sensor XENSIV PAS · c686ca](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/README.md) | [B23](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-| [Spectacle Accelerometer Input Board · 65bfe5](../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/README.md) | [B26](../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | partial |
-| [ZX Distance and Gesture Sensor PTH · 1b639e](../../../../parts/oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/README.md) | [B35](../../../../parts/oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-| [ZX Gesture Sensor SMD · b1b4a6](../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) | [B34](../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | partial |
-| [SparkFun Fingerprint Sensor - FPC2534 (Qwiic) · eea23a](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_fingerprint_sensor_fpc2534_spark_fun_qwiic_fingerprint_sensor_fpc2534_current/README.md) | [B25](../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_fingerprint_sensor_fpc2534_spark_fun_qwiic_fingerprint_sensor_fpc2534_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | partial |
-| [Alphabet Boards · 2df3b9](../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pico dev · 308c4f](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/README.md) | [B30](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | partial |
-| [pico hub75 · b5f219](../../../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/README.md) | [B27](../../../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-| [Shield Card · ce97f9](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [pmod hyperram · b77063](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-| [pmod qspi psram · 033b43](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-| [pico dev · e556e4](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/README.md) | [B39](../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-| [calculator2 · 0cdb2d](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current/README.md) | [B41](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | partial |
-| [calculator2 rounded · 845569](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current/README.md) | [B41](../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | partial |
-| [picodvi · 0d6455](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B38](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | partial |
-| [feather five · 03505a](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) | [B40](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | partial |
-| [feather ice40 · 26a310](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) | [B33](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
-| [Micro ATX · db9253](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Red Board Edge · 80114c](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/README.md) | [B59](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/oomp_normalized/presentation/functional_blocks.html#B59) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_unresolved_device/example/example_0001/README.md) · pmod qspi psram · B7
+- [example_0002](../../../../parts/functional_block_unresolved_device/example/example_0002/README.md) · feather five · B40
+- [example_0003](../../../../parts/functional_block_unresolved_device/example/example_0003/README.md) · feather five · B41
+- [example_0004](../../../../parts/functional_block_unresolved_device/example/example_0004/README.md) · feather five · B42
+- [example_0005](../../../../parts/functional_block_unresolved_device/example/example_0005/README.md) · feather five · B43
+- [example_0006](../../../../parts/functional_block_unresolved_device/example/example_0006/README.md) · feather five · B44
+<!-- block-examples:end -->

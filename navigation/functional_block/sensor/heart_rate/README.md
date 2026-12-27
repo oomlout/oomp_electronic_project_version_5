@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Heart rate
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [sensor](../README.md) / [heart_rate](README.md)
 
-[functional_block_sensor_heart_rate](../../../../parts/functional_block_sensor_heart_rate/README.md)
+[Part record](../../../../parts/functional_block_sensor_heart_rate/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 4ed183](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [rmcm01](rmcm01/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Polar Heart Rate · 4ed183](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_polar_heart_rate_monitor_interface_spark_fun_polar_heart_rate_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Rmcm01](rmcm01/README.md)
+<!-- block-examples:end -->

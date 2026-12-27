@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical vl6180
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_vl6180/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_vl6180/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VL6180
+[example_0002 · Spark Fun VL6180 Sensor](../../../../../../../parts/functional_block_sensor_optical_vl6180/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_vl6180_sparkfun_spar_2bef46_b5](../../../../../../../parts/functional_block_sensor_optical_vl6180_sparkfun_spar_2bef46_b5/README.md)
-
-[![Example from 2bef46](../../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun VL6180 Sensor · 2bef46](../../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_sensor_vl6180_spark_fun_vl6180_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_vl6180_sparkfun_spar_2bef46_b5`
+<!-- block-examples:end -->

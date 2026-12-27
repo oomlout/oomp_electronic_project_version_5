@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0178 · Adafruit Circuit Playground](../../../../../../parts/functional_block_test_contact/example/example_0178/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_6c20dd_b54](../../../../../../parts/functional_block_test_contact_adafruit_adaf_6c20dd_b54/README.md)
-
-[![Example from 6c20dd](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Circuit Playground · 6c20dd](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_pcb_adafruit_circuit_playground_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_6c20dd_b54`
+<!-- block-examples:end -->

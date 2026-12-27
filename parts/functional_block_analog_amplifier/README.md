@@ -1,14 +1,29 @@
-<!-- functional-block:start -->
-# Analog amplifier
+<!-- block-examples:start -->
+# Amplifier
 
-Topology · 0 boards · 0 occurrences
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [amplifier](../functional_block_analog_amplifier/README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[analog](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog)\_[amplifier](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/analog/amplifier)
+**34 designs** · 35 block occurrences · [Browse numbered examples](example/README.md)
 
-[Parent module](../functional_block_analog/README.md) · [All functional blocks](../functional_block/README.md)
+## More specific functions
 
-No examples assigned yet.
+- [Ad8232](../functional_block_analog_amplifier_ad8232/README.md)
+- [Lmv324](../functional_block_analog_amplifier_lmv324/README.md)
+- [Lmv358](../functional_block_analog_amplifier_lmv358/README.md)
+- [Opa344](../functional_block_analog_amplifier_opa344/README.md)
+- [Sgm358](../functional_block_analog_amplifier_sgm358/README.md)
+- [Transimpedance](../functional_block_analog_amplifier_transimpedance/README.md)
+- [Tsh82](../functional_block_analog_amplifier_tsh82/README.md)
 
+## Examples
 
-[AI notes](README_AI.md) · [Record](working.yaml)
-<!-- functional-block:end -->
+- [example_0001](example/example_0001/README.md) · Metro THM+LDO · B8
+- [example_0002](example/example_0002/README.md) · Adafruit Circuit Playground · B11
+- [example_0003](example/example_0003/README.md) · buspirate5_hardware · B8
+- [example_0004](example/example_0004/README.md) · buspirate5_hardware · B10
+- [example_0005](example/example_0005/README.md) · buspirate5_hardware · B11
+
+[All 34 examples](example/README.md)
+
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

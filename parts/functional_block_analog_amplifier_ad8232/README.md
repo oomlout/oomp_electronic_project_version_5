@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ad8232
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [amplifier](../functional_block_analog_amplifier/README.md) / [ad8232](../functional_block_analog_amplifier_ad8232/README.md)
 
-[functional_block_analog_amplifier_ad8232](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 3062dd](../oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/amplifier/README.md)
+- [example_0001](example/example_0001/README.md) · AD8232 Heart Rate Monitor · B1
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/analog/amplifier/ad8232/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AD8232 Heart Rate Monitor · 3062dd](../oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/README.md) | [B1](../oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

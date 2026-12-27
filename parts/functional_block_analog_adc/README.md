@@ -1,28 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adc
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [adc](../functional_block_analog_adc/README.md)
 
-[functional_block_analog_adc](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 02bc7c](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/analog/README.md)
+- [Hx711](../functional_block_analog_adc_hx711/README.md)
+- [Nau7802](../functional_block_analog_adc_nau7802/README.md)
 
-### Subcategories
+## Examples
 
-- [hx711](../../navigation/functional_block/analog/adc/hx711/README.md)
-- [nau7802](../../navigation/functional_block/analog/adc/nau7802/README.md)
-- [sparkfun](../../navigation/functional_block/analog/adc/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · SparkFun Magnetic Imaging Tile - 8x8 · B5
 
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Watershed Monitor · 02bc7c](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/README.md) | [B16](../oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Spark Fun open Scale · 3bf145](../oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md) | [B1](../oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [SparkFun Magnetic Imaging Tile - 8x8 · 6e8748](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/README.md) | [B5](../oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [SparkFun OpenScale - IoT · b49130](../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

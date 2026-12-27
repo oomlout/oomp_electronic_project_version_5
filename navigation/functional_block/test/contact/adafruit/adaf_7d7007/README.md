@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0238 · Pixie](../../../../../../parts/functional_block_test_contact/example/example_0238/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_7d7007](../../../../../../parts/functional_block_test_contact_adafruit_adaf_7d7007/README.md)
-
-[![Example from 7d7007](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pixie · 7d7007](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_7d7007`
+<!-- block-examples:end -->

@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Temt6000
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [temt6000](README.md)
 
-[functional_block_sensor_optical_temt6000](../../../../../parts/functional_block_sensor_optical_temt6000/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_temt6000/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 05fc76](../../../../../parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_sensor_optical_temt6000/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pico Board · 05fc76](../../../../../parts/oomp_project_github_sparkfun_pico_board_pico_board_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_pico_board_pico_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Lily Pad Light Sensor · be8523](../../../../../parts/oomp_project_github_sparkfun_lily_pad_light_sensor_lily_pad_light_sensor_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_lily_pad_light_sensor_lily_pad_light_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun TEMT6000 Breakout · 78439c](../../../../../parts/oomp_project_github_sparkfun_ambient_light_sensor_breakout_temt6000_spark_fun_temt6000_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_ambient_light_sensor_breakout_temt6000_spark_fun_temt6000_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [gator Bytes Sensor board · a26beb](../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_temt6000/example/example_0001/README.md) · Pico Board · B2
+- [example_0002](../../../../../parts/functional_block_sensor_optical_temt6000/example/example_0002/README.md) · Spark Fun TEMT6000 Breakout · B1
+- [example_0003](../../../../../parts/functional_block_sensor_optical_temt6000/example/example_0003/README.md) · gator Bytes Sensor board · B1
+- [example_0004](../../../../../parts/functional_block_sensor_optical_temt6000/example/example_0004/README.md) · Lily Pad Light Sensor · B1
+<!-- block-examples:end -->

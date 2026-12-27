@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion itg3200
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_itg3200/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_itg3200/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ITG-32001:1
+[example_0002 · IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345](../../../../../../../parts/functional_block_sensor_motion_itg3200/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_itg3200_sparkfun_spar_b6a500](../../../../../../../parts/functional_block_sensor_motion_itg3200_sparkfun_spar_b6a500/README.md)
-
-[![Example from b6a500](../../../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345 · b6a500](../../../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_imu_digital_combo_board_imu_digital_combo_board_6_degrees_of_freedom_itg3200_adxl345_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_itg3200_sparkfun_spar_b6a500`
+<!-- block-examples:end -->

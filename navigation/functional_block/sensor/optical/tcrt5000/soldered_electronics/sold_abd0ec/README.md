@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical tcrt5000
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_tcrt5000/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_tcrt5000/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reflectance sensor
+[example_0001 · Obstacle Sensor TCRT5000](../../../../../../../parts/functional_block_sensor_optical_tcrt5000/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_tcrt5000_soldered_electronics_sold_abd0ec](../../../../../../../parts/functional_block_sensor_optical_tcrt5000_soldered_electronics_sold_abd0ec/README.md)
-
-[![Example from abd0ec](../../../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Obstacle Sensor TCRT5000 · abd0ec](../../../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_tcrt5000_soldered_electronics_sold_abd0ec`
+<!-- block-examples:end -->

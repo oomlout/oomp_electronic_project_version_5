@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor thermocouple ad8495
 
+[Parent function](../../../../../../../parts/functional_block_sensor_thermocouple_ad8495/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_thermocouple_ad8495/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Thermocouple
+[example_0002 · AD8495 Breakout](../../../../../../../parts/functional_block_sensor_thermocouple_ad8495/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_thermocouple_ad8495_soldered_electronics_sold_25e881](../../../../../../../parts/functional_block_sensor_thermocouple_ad8495_soldered_electronics_sold_25e881/README.md)
-
-[![Example from 25e881](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AD8495 Breakout · 25e881](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_thermocouple_ad8495_soldered_electronics_sold_25e881`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlv493d
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [tlv493d](README.md)
 
-[functional_block_sensor_magnetic_tlv493d](../../../../../parts/functional_block_sensor_magnetic_tlv493d/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_tlv493d/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 5ce53e](../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_magnetic_tlv493d/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TLV493 D · 5ce53e](../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_tlv493d/example/example_0001/README.md) · Adafruit TLV493 D · B1
+<!-- block-examples:end -->

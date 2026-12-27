@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0980 · XRP Controller Beta](../../../../../../parts/functional_block_test_contact/example/example_0980/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_b51eec_b71](../../../../../../parts/functional_block_test_contact_sparkfun_spar_b51eec_b71/README.md)
-
-[![Example from b51eec](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [XRP Controller Beta · b51eec](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/README.md) | [B71](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.html#B71) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_b51eec_b71`
+<!-- block-examples:end -->

@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max30101
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [max30101](README.md)
 
-[functional_block_sensor_optical_max30101](../../../../../parts/functional_block_sensor_optical_max30101/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_max30101/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 381743](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_optical_max30101/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pulse Oximeter Heart Rate Sensor · 381743](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-| [Spark Fun MAX30101 Qwiic · 733f16](../../../../../parts/oomp_project_github_sparkfun_spark_fun_photodetector_breakout_max30101_qwiic_spark_fun_max30101_qwiic_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_photodetector_breakout_max30101_qwiic_spark_fun_max30101_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_max30101/example/example_0001/README.md) · Spark Fun Pulse Oximeter Heart Rate Sensor · B5
+- [example_0002](../../../../../parts/functional_block_sensor_optical_max30101/example/example_0002/README.md) · Spark Fun MAX30101 Qwiic · B6
+<!-- block-examples:end -->

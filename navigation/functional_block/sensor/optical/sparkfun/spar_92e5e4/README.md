@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical
 
+[Parent function](../../../../../../parts/functional_block_sensor_optical/README.md) · [All examples](../../../../../../parts/functional_block_sensor_optical/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIGHTSENSORALS
+[example_0004 · Digital Sandbox](../../../../../../parts/functional_block_sensor_optical/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_sparkfun_spar_92e5e4](../../../../../../parts/functional_block_sensor_optical_sparkfun_spar_92e5e4/README.md)
-
-[![Example from 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_sparkfun_spar_92e5e4`
+<!-- block-examples:end -->

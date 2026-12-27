@@ -1,23 +1,7 @@
+<!-- block-examples:start -->
+# Sensor radiation geiger
 
+[Parent function](../../../../../../parts/functional_block_sensor_radiation_geiger/README.md) · [All examples](../../../../../../parts/functional_block_sensor_radiation_geiger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_radiation_geiger_sparkfun](../../../../../../parts/functional_block_sensor_radiation_geiger_sparkfun/README.md)
-
-[![Example from 510018](../../../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_510018](spar_510018/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Geiger Counter · 510018](../../../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_radiation_geiger_sparkfun`
+<!-- block-examples:end -->

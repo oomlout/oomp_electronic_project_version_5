@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor thermocouple max31855
 
+[Parent function](../../../../../../../parts/functional_block_sensor_thermocouple_max31855/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_thermocouple_max31855/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Thermocouple
+[example_0001 · Spark Fun Thermocouple Breakout](../../../../../../../parts/functional_block_sensor_thermocouple_max31855/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_thermocouple_max31855_sparkfun_spar_c9afe0](../../../../../../../parts/functional_block_sensor_thermocouple_max31855_sparkfun_spar_c9afe0/README.md)
-
-[![Example from c9afe0](../../../../../../../parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Thermocouple Breakout · c9afe0](../../../../../../../parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_max31855_k_thermocouple_breakout_spark_fun_thermocouple_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_thermocouple_max31855_sparkfun_spar_c9afe0`
+<!-- block-examples:end -->

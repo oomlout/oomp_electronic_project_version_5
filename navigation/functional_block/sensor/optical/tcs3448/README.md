@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tcs3448
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [tcs3448](README.md)
 
-[functional_block_sensor_optical_tcs3448](../../../../../parts/functional_block_sensor_optical_tcs3448/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_tcs3448/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8cf001](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_tcs3448/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA QT / Qwiic · 8cf001](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_tcs3448_14_channel_light_color_sensor_breakout_pcb_adafruit_tcs3448_14_channel_light_color_sensor_breakout_rev_e_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_tcs3448/example/example_0001/README.md) · Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA QT / Qwiic · B5
+<!-- block-examples:end -->

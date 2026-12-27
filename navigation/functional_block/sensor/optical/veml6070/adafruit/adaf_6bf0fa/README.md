@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical veml6070
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_veml6070/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_veml6070/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VEML6070
+[example_0001 · Adafruit VEML6070](../../../../../../../parts/functional_block_sensor_optical_veml6070/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_veml6070_adafruit_adaf_6bf0fa](../../../../../../../parts/functional_block_sensor_optical_veml6070_adafruit_adaf_6bf0fa/README.md)
-
-[![Example from 6bf0fa](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VEML6070 · 6bf0fa](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_veml6070_adafruit_adaf_6bf0fa`
+<!-- block-examples:end -->

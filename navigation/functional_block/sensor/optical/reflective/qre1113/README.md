@@ -1,26 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Qre1113
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [optical](../../README.md) / [reflective](../README.md) / [qre1113](README.md)
 
-[functional_block_sensor_optical_reflective_qre1113](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8309b6](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun QRE1113 Analog · 8309b6](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Red Bot Line Sensor · 5eaea7](../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun QRE1113 Line Sensor Breakout Digital · 242986](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Magician encoder · 906b14](../../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0001/README.md) · Spark Fun QRE1113 Line Sensor Breakout Digital · B1
+- [example_0002](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0002/README.md) · Red Bot Line Sensor · B1
+- [example_0003](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0003/README.md) · SparkFun QRE1113 Analog · B2
+- [example_0004](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0004/README.md) · Magician encoder · B1
+- [example_0005](../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0005/README.md) · Magician encoder · B2
+<!-- block-examples:end -->

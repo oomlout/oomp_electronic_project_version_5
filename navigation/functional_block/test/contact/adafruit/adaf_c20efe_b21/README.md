@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0323 · PCA9546 STEMMA QT](../../../../../../parts/functional_block_test_contact/example/example_0323/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_c20efe_b21](../../../../../../parts/functional_block_test_contact_adafruit_adaf_c20efe_b21/README.md)
-
-[![Example from c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PCA9546 STEMMA QT · c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_c20efe_b21`
+<!-- block-examples:end -->

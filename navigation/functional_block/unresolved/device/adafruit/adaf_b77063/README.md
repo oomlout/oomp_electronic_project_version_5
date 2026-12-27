@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Unresolved device
 
+[Parent function](../../../../../../parts/functional_block_unresolved_device/README.md) · [All examples](../../../../../../parts/functional_block_unresolved_device/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Device
+[example_0017 · pmod hyperram](../../../../../../parts/functional_block_unresolved_device/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_unresolved_device_adafruit_adaf_b77063](../../../../../../parts/functional_block_unresolved_device_adafruit_adaf_b77063/README.md)
-
-[![Example from b77063](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pmod hyperram · b77063](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_unresolved_device_adafruit_adaf_b77063`
+<!-- block-examples:end -->

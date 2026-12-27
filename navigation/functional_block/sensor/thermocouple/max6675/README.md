@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max6675
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [thermocouple](../README.md) / [max6675](README.md)
 
-[functional_block_sensor_thermocouple_max6675](../../../../../parts/functional_block_sensor_thermocouple_max6675/README.md)
+[Part record](../../../../../parts/functional_block_sensor_thermocouple_max6675/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from aa2d6b](../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_thermocouple_max6675/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MAX6675 Breakout · aa2d6b](../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_thermocouple_max6675/example/example_0001/README.md) · MAX6675 Breakout · B1
+<!-- block-examples:end -->

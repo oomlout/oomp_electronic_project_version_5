@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental si7021
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_si7021/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_si7021/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Si7021-A20
+[example_0001 · Adafruit Si7021 Temperature and Humidity](../../../../../../../parts/functional_block_sensor_environmental_si7021/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_si7021_adafruit_adaf_226edc](../../../../../../../parts/functional_block_sensor_environmental_si7021_adafruit_adaf_226edc/README.md)
-
-[![Example from 226edc](../../../../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Si7021 Temperature and Humidity · 226edc](../../../../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_si7021_pcb_adafruit_si7021_temperature_and_humidity_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_si7021_adafruit_adaf_226edc`
+<!-- block-examples:end -->

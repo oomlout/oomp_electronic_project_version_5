@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical vcnl4040
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_vcnl4040/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_vcnl4040/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VCNL4040M3OE
+[example_0001 · Adafruit VCNL4040](../../../../../../../parts/functional_block_sensor_optical_vcnl4040/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_vcnl4040_adafruit_adaf_aee917_b6](../../../../../../../parts/functional_block_sensor_optical_vcnl4040_adafruit_adaf_aee917_b6/README.md)
-
-[![Example from aee917](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VCNL4040 · aee917](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vcnl4040_pcb_adafruit_vcnl4040_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_vcnl4040_adafruit_adaf_aee917_b6`
+<!-- block-examples:end -->

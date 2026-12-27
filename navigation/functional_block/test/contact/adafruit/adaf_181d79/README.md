@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0045 · Adafruit QT Py](../../../../../../parts/functional_block_test_contact/example/example_0045/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_test_contact_adafruit_adaf_181d79](../../../../../../parts/functional_block_test_contact_adafruit_adaf_181d79/README.md)
-
-[![Example from 181d79](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py · 181d79](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_adafruit_adaf_181d79`
+<!-- block-examples:end -->

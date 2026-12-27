@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion bno055
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_bno055/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_bno055/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# BNO055
+[example_0002 · Adafruit BNO055 STEMMA QT](../../../../../../../parts/functional_block_sensor_motion_bno055/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_bno055_adafruit_adaf_96da05](../../../../../../../parts/functional_block_sensor_motion_bno055_adafruit_adaf_96da05/README.md)
-
-[![Example from 96da05](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BNO055 STEMMA QT · 96da05](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_bno055_adafruit_adaf_96da05`
+<!-- block-examples:end -->

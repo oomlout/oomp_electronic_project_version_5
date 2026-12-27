@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental sht41
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_sht41/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_sht41/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SHT41
+[example_0001 · Adafruit SHT41](../../../../../../../parts/functional_block_sensor_environmental_sht41/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sht41_adafruit_adaf_1fc662_b6](../../../../../../../parts/functional_block_sensor_environmental_sht41_adafruit_adaf_1fc662_b6/README.md)
-
-[![Example from 1fc662](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT41 · 1fc662](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sht41_adafruit_adaf_1fc662_b6`
+<!-- block-examples:end -->

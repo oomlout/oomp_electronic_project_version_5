@@ -1,25 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Am312
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [am312](README.md)
 
-[functional_block_sensor_motion_am312](../../../../../parts/functional_block_sensor_motion_am312/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_am312/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c34e50](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_am312/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PIR Movement Sensor easyC · c34e50](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/README.md) | [B4](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_with_easy_c_hardware_design_sensor_pir_movement_easyc_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [PIR Movement Sensor qwiic · 177d20](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_qwiic_hardware_design_sensor_pir_movement_qwiic_current/README.md) | [B4](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_qwiic_hardware_design_sensor_pir_movement_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [PIR Movement Sensor · 69b36d](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_hardware_design_sensor_pir_movement_current/README.md) | [B4](../../../../../parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_hardware_design_sensor_pir_movement_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_am312/example/example_0001/README.md) · PIR Movement Sensor easyC · B4
+<!-- block-examples:end -->

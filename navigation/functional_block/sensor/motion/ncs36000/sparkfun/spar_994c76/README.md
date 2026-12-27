@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion ncs36000
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_ncs36000/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_ncs36000/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# PIR signal processing
+[example_0001 · Spark Fun Open PIR NCS36000](../../../../../../../parts/functional_block_sensor_motion_ncs36000/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_ncs36000_sparkfun_spar_994c76](../../../../../../../parts/functional_block_sensor_motion_ncs36000_sparkfun_spar_994c76/README.md)
-
-[![Example from 994c76](../../../../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Open PIR NCS36000 · 994c76](../../../../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_ncs36000_sparkfun_spar_994c76`
+<!-- block-examples:end -->

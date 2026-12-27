@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lis3dh
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [motion](../../README.md) / [accelerometer](../README.md) / [lis3dh](README.md)
 
-[functional_block_sensor_motion_accelerometer_lis3dh](../../../../../../parts/functional_block_sensor_motion_accelerometer_lis3dh/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_motion_accelerometer_lis3dh/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3530cc](../../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_sensor_motion_accelerometer_lis3dh/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [jedp](jedp/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Jed Parsons LIS3DH · 3530cc](../../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_motion_accelerometer_lis3dh/example/example_0001/README.md) · Jed Parsons LIS3DH · B2
+<!-- block-examples:end -->

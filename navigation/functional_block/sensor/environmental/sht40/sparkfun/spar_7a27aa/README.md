@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental sht40
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_sht40/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_sht40/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SHT40
+[example_0001 · SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic)](../../../../../../../parts/functional_block_sensor_environmental_sht40/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sht40_sparkfun_spar_7a27aa](../../../../../../../parts/functional_block_sensor_environmental_sht40_sparkfun_spar_7a27aa/README.md)
-
-[![Example from 7a27aa](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic) · 7a27aa](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sht40_sparkfun_spar_7a27aa`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor ultrasonic receiver
 
+[Parent function](../../../../../../../parts/functional_block_sensor_ultrasonic_receiver/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_ultrasonic_receiver/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Receiver input
+[example_0001 · Zio Ultrasonic Distance Sensor](../../../../../../../parts/functional_block_sensor_ultrasonic_receiver/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_ultrasonic_receiver_sparkfun_spar_15a576](../../../../../../../parts/functional_block_sensor_ultrasonic_receiver_sparkfun_spar_15a576/README.md)
-
-[![Example from 15a576](../../../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Zio Ultrasonic Distance Sensor · 15a576](../../../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_ultrasonic_receiver_sparkfun_spar_15a576`
+<!-- block-examples:end -->

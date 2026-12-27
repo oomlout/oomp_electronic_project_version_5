@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Unresolved device
 
+[Parent function](../../../../../../parts/functional_block_unresolved_device/README.md) · [All examples](../../../../../../parts/functional_block_unresolved_device/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Device
+[example_0027 · Alphabet Boards](../../../../../../parts/functional_block_unresolved_device/example/example_0027/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_unresolved_device_sparkfun_spar_2df3b9_b11](../../../../../../parts/functional_block_unresolved_device_sparkfun_spar_2df3b9_b11/README.md)
-
-[![Example from 2df3b9](../../../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Alphabet Boards · 2df3b9](../../../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_alphabet_boards_alphabet_boards_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_unresolved_device_sparkfun_spar_2df3b9_b11`
+<!-- block-examples:end -->

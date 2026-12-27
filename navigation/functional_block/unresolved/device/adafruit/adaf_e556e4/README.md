@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Unresolved device
 
+[Parent function](../../../../../../parts/functional_block_unresolved_device/README.md) · [All examples](../../../../../../parts/functional_block_unresolved_device/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Device
+[example_0018 · pico dev](../../../../../../parts/functional_block_unresolved_device/example/example_0018/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_unresolved_device_adafruit_adaf_e556e4](../../../../../../parts/functional_block_unresolved_device_adafruit_adaf_e556e4/README.md)
-
-[![Example from e556e4](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pico dev · e556e4](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/README.md) | [B39](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_unresolved_device_adafruit_adaf_e556e4`
+<!-- block-examples:end -->

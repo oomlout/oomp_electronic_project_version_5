@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hmc6343
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [hmc6343](README.md)
 
-[functional_block_sensor_magnetic_hmc6343](../../../../../parts/functional_block_sensor_magnetic_hmc6343/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_hmc6343/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 7342c3](../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_magnetic_hmc6343/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun HMC6343 Breakout · 7342c3](../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_hmc6343/example/example_0001/README.md) · Spark Fun HMC6343 Breakout · B2
+<!-- block-examples:end -->

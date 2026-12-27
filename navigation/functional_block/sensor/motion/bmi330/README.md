@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bmi330
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [bmi330](README.md)
 
-[functional_block_sensor_motion_bmi330](../../../../../parts/functional_block_sensor_motion_bmi330/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_bmi330/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 130274](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_bmi330/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun 6DoF IMU Breakout - BMI330 (Qwiic) · 130274](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_bmi330/example/example_0001/README.md) · SparkFun 6DoF IMU Breakout - BMI330 (Qwiic) · B4
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0602 · Artemis Thing Plus](../../../../../../parts/functional_block_test_contact/example/example_0602/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_267692_b38](../../../../../../parts/functional_block_test_contact_sparkfun_spar_267692_b38/README.md)
-
-[![Example from 267692](../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Thing Plus · 267692](../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [exp Lo Ra BLE Thing Plus · 11dbdf](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_thing_plus_exp_lo_ra_ble_exp_lo_ra_ble_thing_plus_current/README.md) | [B41](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_thing_plus_exp_lo_ra_ble_exp_lo_ra_ble_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_267692_b38`
+<!-- block-examples:end -->

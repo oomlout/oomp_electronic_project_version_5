@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tcrt5000
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [tcrt5000](README.md)
 
-[functional_block_sensor_optical_tcrt5000](../../../../../parts/functional_block_sensor_optical_tcrt5000/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_tcrt5000/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ccb118](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_optical_tcrt5000/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Obstacle Sensor easyC · ccb118](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_with_easy_c_hardware_design_sensor_obstacle_easyc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Obstacle Sensor qwiic · 5b04df](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Obstacle Sensor TCRT5000 · abd0ec](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_obstacle_sensor_tcrt5000_breakout_hardware_design_sensor_obstacle_tcrt5000_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_tcrt5000/example/example_0001/README.md) · Obstacle Sensor TCRT5000 · B1
+- [example_0002](../../../../../parts/functional_block_sensor_optical_tcrt5000/example/example_0002/README.md) · Obstacle Sensor easyC · B1
+<!-- block-examples:end -->

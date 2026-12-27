@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical max44009
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_max44009/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_max44009/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MAX44009EDT+
+[example_0001 · Adafruit MAX44009 Lux Light Sensor](../../../../../../../parts/functional_block_sensor_optical_max44009/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_max44009_adafruit_adaf_415090](../../../../../../../parts/functional_block_sensor_optical_max44009_adafruit_adaf_415090/README.md)
-
-[![Example from 415090](../../../../../../../parts/oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX44009 Lux Light Sensor · 415090](../../../../../../../parts/oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_max44009_lux_light_sensor_pcb_adafruit_max44009_lux_light_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_max44009_adafruit_adaf_415090`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mmc56x3
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [mmc56x3](README.md)
 
-[functional_block_sensor_magnetic_mmc56x3](../../../../../parts/functional_block_sensor_magnetic_mmc56x3/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_mmc56x3/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 752be4](../../../../../parts/oomp_project_github_adafruit_adafruit_mmc5603_pcb_mmc56x3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mmc5603_pcb_mmc56x3_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_magnetic_mmc56x3/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MMC56x3 · 752be4](../../../../../parts/oomp_project_github_adafruit_adafruit_mmc5603_pcb_mmc56x3_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_mmc5603_pcb_mmc56x3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_mmc56x3/example/example_0001/README.md) · MMC56x3 · B1
+<!-- block-examples:end -->

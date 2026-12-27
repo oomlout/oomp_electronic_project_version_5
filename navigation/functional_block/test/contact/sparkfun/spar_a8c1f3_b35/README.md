@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Test contact
 
+[Parent function](../../../../../../parts/functional_block_test_contact/README.md) · [All examples](../../../../../../parts/functional_block_test_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0890 · Lily Pad USB Plus Standalone](../../../../../../parts/functional_block_test_contact/example/example_0890/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_test_contact_sparkfun_spar_a8c1f3_b35](../../../../../../parts/functional_block_test_contact_sparkfun_spar_a8c1f3_b35/README.md)
-
-[![Example from a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad USB Plus Standalone · a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/README.md) | [B35](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | proposed |
-| [Lily Pad Proto Snap Plus · 30d43c](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B53](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_test_contact_sparkfun_spar_a8c1f3_b35`
+<!-- block-examples:end -->

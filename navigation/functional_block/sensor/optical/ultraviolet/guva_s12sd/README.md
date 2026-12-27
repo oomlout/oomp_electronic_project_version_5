@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Guva s12sd
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [optical](../../README.md) / [ultraviolet](../README.md) / [guva_s12sd](README.md)
 
-[functional_block_sensor_optical_ultraviolet_guva_s12sd](../../../../../../parts/functional_block_sensor_optical_ultraviolet_guva_s12sd/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_optical_ultraviolet_guva_s12sd/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from aa77f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_sensor_optical_ultraviolet_guva_s12sd/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit GUVA UV · aa77f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_optical_ultraviolet_guva_s12sd/example/example_0001/README.md) · Adafruit GUVA UV · B3
+<!-- block-examples:end -->

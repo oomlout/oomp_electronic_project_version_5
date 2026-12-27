@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Capacitor · Example 470
+
+[functional_block_analog_capacitor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_cc8a6e_b8_revision_2
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafuit 10 DOF · cc8a6e](../../../oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc8a6e&block=B8) | layout_001 | C1 | partial |
+
+## Components
+
+[electronic_capacitor_0805_10_nano_farad](https://oom.lt/electronic_capacitor_0805_10_nano_farad)
+
+First listed board · [cc8a6e analysis](../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_capacitor_adafruit_adaf_cc8a6e_b8_revision_2`
+<!-- block-examples:end -->

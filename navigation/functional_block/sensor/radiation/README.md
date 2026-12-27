@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Radiation
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [sensor](../README.md) / [radiation](README.md)
 
-[functional_block_sensor_radiation](../../../../parts/functional_block_sensor_radiation/README.md)
+[Part record](../../../../parts/functional_block_sensor_radiation/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 510018](../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [geiger](geiger/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Geiger Counter · 510018](../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Geiger](geiger/README.md)
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical veml6075
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_veml6075/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_veml6075/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VEML6075
+[example_0001 · Adafruit VEML6075](../../../../../../../parts/functional_block_sensor_optical_veml6075/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_veml6075_adafruit_adaf_e8b92a](../../../../../../../parts/functional_block_sensor_optical_veml6075_adafruit_adaf_e8b92a/README.md)
-
-[![Example from e8b92a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VEML6075 · e8b92a](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_veml6075_adafruit_adaf_e8b92a`
+<!-- block-examples:end -->

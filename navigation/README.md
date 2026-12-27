@@ -19,7 +19,7 @@ Generated from the populated OOMP taxonomy by Roboclick and Jinja.
 
 ## [Functional blocks](functional_block/README.md)
 
-[<img src="../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Example circuit" width="370">](functional_block/README.md)
+[<img src="../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0003/oomp_normalized/presentation/layout_001_dac161.webp" alt="Example circuit" width="370">](functional_block/README.md)
 
 <!-- oomp-modules:end -->
 

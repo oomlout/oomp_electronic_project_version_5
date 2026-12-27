@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor environmental sht41
 
+[Parent function](../../../../../../../parts/functional_block_sensor_environmental_sht41/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_environmental_sht41/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SHT41
+[example_0002 · Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor](../../../../../../../parts/functional_block_sensor_environmental_sht41/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_environmental_sht41_adafruit_adaf_758303](../../../../../../../parts/functional_block_sensor_environmental_sht41_adafruit_adaf_758303/README.md)
-
-[![Example from 758303](../../../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · 758303](../../../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_environmental_sht41_adafruit_adaf_758303`
+<!-- block-examples:end -->

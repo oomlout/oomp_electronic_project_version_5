@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ism330dhcx
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [ism330dhcx](README.md)
 
-[functional_block_sensor_motion_ism330dhcx](../../../../../parts/functional_block_sensor_motion_ism330dhcx/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_ism330dhcx/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 65c499](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun 6 Do F ISM330 DHCX · 65c499](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun 6 Do F ISM330 DHCX Qwiic Micro · 6ffae7](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_qwiic_micro_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_6_do_f_ism330_dhcx_spark_fun_6_do_f_ism330_dhcx_qwiic_micro_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun 9 Do F ISM330 DHCX MMC5983 MA · 4955df](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_ism330_dhcx_mmc5983_ma_spark_fun_9_do_f_ism330_dhcx_mmc5983_ma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/example_0001/README.md) · Spark Fun 9 Do F ISM330 DHCX MMC5983 MA · B1
+- [example_0002](../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/example_0002/README.md) · Spark Fun 6 Do F ISM330 DHCX · B1
+- [example_0003](../../../../../parts/functional_block_sensor_motion_ism330dhcx/example/example_0003/README.md) · Spark Fun 6 Do F ISM330 DHCX Qwiic Micro · B1
+<!-- block-examples:end -->

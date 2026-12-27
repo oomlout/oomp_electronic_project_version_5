@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vl53l5cx
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [vl53l5cx](README.md)
 
-[functional_block_sensor_optical_vl53l5cx](../../../../../parts/functional_block_sensor_optical_vl53l5cx/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_vl53l5cx/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f7782f](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_optical_vl53l5cx/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic To F Imager VL53 L5 CX · f7782f](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun Qwiic To F Imager VL53 L5 CX Mini · dc98a9](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_spark_fun_qwiic_to_f_imager_vl53_l5_cx_mini_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_vl53l5cx/example/example_0001/README.md) · Spark Fun Qwiic To F Imager VL53 L5 CX Mini · B4
+- [example_0002](../../../../../parts/functional_block_sensor_optical_vl53l5cx/example/example_0002/README.md) · Spark Fun Qwiic To F Imager VL53 L5 CX · B3
+<!-- block-examples:end -->

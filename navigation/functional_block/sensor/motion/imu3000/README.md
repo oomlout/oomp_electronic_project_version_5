@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Imu3000
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [imu3000](README.md)
 
-[functional_block_sensor_motion_imu3000](../../../../../parts/functional_block_sensor_motion_imu3000/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_imu3000/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 7a2636](../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_motion_imu3000/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IMU Fusion Board · 7a2636](../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_imu_fusion_board_spark_fun_imu_fusion_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_imu3000/example/example_0001/README.md) · Spark Fun IMU Fusion Board · B4
+<!-- block-examples:end -->

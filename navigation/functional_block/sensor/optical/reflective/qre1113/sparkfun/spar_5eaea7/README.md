@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical reflective qre1113
 
+[Parent function](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/README.md) · [All examples](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Line sensor
+[example_0002 · Red Bot Line Sensor](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_5eaea7](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_5eaea7/README.md)
-
-[![Example from 5eaea7](../../../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Bot Line Sensor · 5eaea7](../../../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/README.md) | [B1](../../../../../../../../parts/oomp_project_github_sparkfun_red_bot_line_sensor_red_bot_line_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_5eaea7`
+<!-- block-examples:end -->

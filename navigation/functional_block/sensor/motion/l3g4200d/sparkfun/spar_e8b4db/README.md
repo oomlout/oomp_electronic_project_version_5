@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion l3g4200d
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_l3g4200d/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_l3g4200d/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# L3G4200D
+[example_0001 · Spark Fun Gyro Breakout L3 G4200 D](../../../../../../../parts/functional_block_sensor_motion_l3g4200d/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_l3g4200d_sparkfun_spar_e8b4db](../../../../../../../parts/functional_block_sensor_motion_l3g4200d_sparkfun_spar_e8b4db/README.md)
-
-[![Example from e8b4db](../../../../../../../parts/oomp_project_github_sparkfun_tri_axis_gyro_breakout_l3_g4200_d_spark_fun_gyro_breakout_l3_g4200_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_tri_axis_gyro_breakout_l3_g4200_d_spark_fun_gyro_breakout_l3_g4200_d_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Gyro Breakout L3 G4200 D · e8b4db](../../../../../../../parts/oomp_project_github_sparkfun_tri_axis_gyro_breakout_l3_g4200_d_spark_fun_gyro_breakout_l3_g4200_d_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_tri_axis_gyro_breakout_l3_g4200_d_spark_fun_gyro_breakout_l3_g4200_d_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_l3g4200d_sparkfun_spar_e8b4db`
+<!-- block-examples:end -->

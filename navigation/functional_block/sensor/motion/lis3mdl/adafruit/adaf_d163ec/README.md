@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3mdl
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3MDL
+[example_0005 · Adafruit LIS3 MDL + LSM6 DSOX Feather Wing](../../../../../../../parts/functional_block_sensor_motion_lis3mdl/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3mdl_adafruit_adaf_d163ec](../../../../../../../parts/functional_block_sensor_motion_lis3mdl_adafruit_adaf_d163ec/README.md)
-
-[![Example from d163ec](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LIS3 MDL + LSM6 DSOX Feather Wing · d163ec](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm6_dsox_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_dsox_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3mdl_adafruit_adaf_d163ec`
+<!-- block-examples:end -->

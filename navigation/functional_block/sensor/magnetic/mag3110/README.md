@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mag3110
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [mag3110](README.md)
 
-[functional_block_sensor_magnetic_mag3110](../../../../../parts/functional_block_sensor_magnetic_mag3110/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_mag3110/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 904c9d](../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_magnetic_mag3110/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MAG3110 Breakout · 904c9d](../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_mag3110/example/example_0001/README.md) · MAG3110 Breakout · B2
+<!-- block-examples:end -->

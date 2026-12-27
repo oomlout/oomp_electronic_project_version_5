@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical temt6000
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_temt6000/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_temt6000/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ambient light
+[example_0003 · gator Bytes Sensor board](../../../../../../../parts/functional_block_sensor_optical_temt6000/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_temt6000_sparkfun_spar_a26beb](../../../../../../../parts/functional_block_sensor_optical_temt6000_sparkfun_spar_a26beb/README.md)
-
-[![Example from a26beb](../../../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [gator Bytes Sensor board · a26beb](../../../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_temt6000_sparkfun_spar_a26beb`
+<!-- block-examples:end -->

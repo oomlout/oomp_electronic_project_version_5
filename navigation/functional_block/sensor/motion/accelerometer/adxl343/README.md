@@ -1,16 +1,11 @@
+<!-- block-examples:start -->
 # Adxl343
 
-[Up one level](../README.md) · [Module record](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343/README.md)
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [motion](../../README.md) / [accelerometer](../README.md) / [adxl343](README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[sensor](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor)\_[motion](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/motion)\_[accelerometer](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/motion/accelerometer)\_[adxl343](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/sensor/motion/accelerometer/adxl343)
+[Part record](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-**Example** · [ADXL345 STEMMA QT · ADXL343 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B3)
+## [Examples · 1](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343/example/README.md)
 
-[<img src="../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · ADXL343 · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B3)
-
-## Explore
-
-| [Adafruit](adafruit/README.md) · Analog · 1 |
-| :---: |
-| [<img width="245" src="../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](adafruit/README.md) |
-
+- [example_0001](../../../../../../parts/functional_block_sensor_motion_accelerometer_adxl343/example/example_0001/README.md) · ADXL345 STEMMA QT · B3
+<!-- block-examples:end -->

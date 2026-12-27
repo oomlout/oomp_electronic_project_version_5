@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical reflective qre1113
 
+[Parent function](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/README.md) · [All examples](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Timed line sensor
+[example_0001 · Spark Fun QRE1113 Line Sensor Breakout Digital](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_242986](../../../../../../../../parts/functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_242986/README.md)
-
-[![Example from 242986](../../../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun QRE1113 Line Sensor Breakout Digital · 242986](../../../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/README.md) | [B1](../../../../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_242986`
+<!-- block-examples:end -->

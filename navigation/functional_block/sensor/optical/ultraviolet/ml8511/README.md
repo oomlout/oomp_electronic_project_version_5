@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ml8511
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [sensor](../../../README.md) / [optical](../../README.md) / [ultraviolet](../README.md) / [ml8511](README.md)
 
-[functional_block_sensor_optical_ultraviolet_ml8511](../../../../../../parts/functional_block_sensor_optical_ultraviolet_ml8511/README.md)
+[Part record](../../../../../../parts/functional_block_sensor_optical_ultraviolet_ml8511/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 34ad5f](../../../../../../parts/oomp_project_github_sparkfun_ml8511_breakout_ml8511_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ml8511_breakout_ml8511_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_sensor_optical_ultraviolet_ml8511/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ML8511 Breakout · 34ad5f](../../../../../../parts/oomp_project_github_sparkfun_ml8511_breakout_ml8511_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_ml8511_breakout_ml8511_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_sensor_optical_ultraviolet_ml8511/example/example_0001/README.md) · ML8511 Breakout · B1
+<!-- block-examples:end -->

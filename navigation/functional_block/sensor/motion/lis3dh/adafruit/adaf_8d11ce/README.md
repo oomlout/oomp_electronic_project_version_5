@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion lis3dh
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_lis3dh/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LIS3DH
+[example_0007 · Adafruit Circuit Playground Bluefruit](../../../../../../../parts/functional_block_sensor_motion_lis3dh/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_lis3dh_adafruit_adaf_8d11ce](../../../../../../../parts/functional_block_sensor_motion_lis3dh_adafruit_adaf_8d11ce/README.md)
-
-[![Example from 8d11ce](../../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_lis3dh_adafruit_adaf_8d11ce`
+<!-- block-examples:end -->

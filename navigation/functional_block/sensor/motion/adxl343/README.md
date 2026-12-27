@@ -1,28 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adxl343
 
-**6 boards** · 6 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [motion](../README.md) / [adxl343](README.md)
 
-[functional_block_sensor_motion_adxl343](../../../../../parts/functional_block_sensor_motion_adxl343/README.md)
+[Part record](../../../../../parts/functional_block_sensor_motion_adxl343/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a404ce](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_sensor_motion_adxl343/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADXL343 · a404ce](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit ADXL343 STEMMA QT · 69bc24](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adafruit_adxl343_stemma_qt_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adafruit_adxl343_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-| [Adafruit ADXL375 · 43f33f](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl375_pcb_adafruit_adxl375_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit ADXL343 ADT7410 Featherwing · abc215](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit ADXL343 ADT7410 Feather Wing · 36cce0](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-| [Adafruit Neo Trellis M4 · 726526](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/README.md) | [B39](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_motion_adxl343/example/example_0001/README.md) · Adafruit ADXL375 · B6
+- [example_0002](../../../../../parts/functional_block_sensor_motion_adxl343/example/example_0002/README.md) · Adafruit Neo Trellis M4 · B39
+- [example_0003](../../../../../parts/functional_block_sensor_motion_adxl343/example/example_0003/README.md) · ADXL343 · B4
+- [example_0004](../../../../../parts/functional_block_sensor_motion_adxl343/example/example_0004/README.md) · Adafruit ADXL343 ADT7410 Featherwing · B6
+<!-- block-examples:end -->

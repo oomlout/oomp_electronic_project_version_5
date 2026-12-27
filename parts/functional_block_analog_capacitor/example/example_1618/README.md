@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Capacitor · Example 1618
+
+[functional_block_analog_capacitor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_d4c7f6
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [n RF2401 A Chip · d4c7f6](../../../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4c7f6&block=B3) | layout_001 | C3 | proposed |
+
+## Components
+
+33nF
+
+First listed board · [d4c7f6 analysis](../../../../parts/oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_capacitor_sparkfun_spar_d4c7f6`
+<!-- block-examples:end -->

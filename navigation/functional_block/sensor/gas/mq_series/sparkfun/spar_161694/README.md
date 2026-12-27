@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor gas mq series
 
+[Parent function](../../../../../../../parts/functional_block_sensor_gas_mq_series/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_gas_mq_series/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Gas branch
+[example_0003 · Sensor Board](../../../../../../../parts/functional_block_sensor_gas_mq_series/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_gas_mq_series_sparkfun_spar_161694](../../../../../../../parts/functional_block_sensor_gas_mq_series_sparkfun_spar_161694/README.md)
-
-[![Example from 161694](../../../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sensor Board · 161694](../../../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_gas_mq_series_sparkfun_spar_161694`
+<!-- block-examples:end -->

@@ -1,23 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Hall
 
-**1 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [magnetic](../README.md) / [hall](README.md)
 
-[functional_block_sensor_magnetic_hall](../../../../../parts/functional_block_sensor_magnetic_hall/README.md)
+[Part record](../../../../../parts/functional_block_sensor_magnetic_hall/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ff6def](../../../../../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_sensor_magnetic_hall/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Blackberry Trackballer Breakout · ff6def](../../../../../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_magnetic_hall/example/example_0001/README.md) · Spark Fun Blackberry Trackballer Breakout · B1
+- [example_0002](../../../../../parts/functional_block_sensor_magnetic_hall/example/example_0002/README.md) · Spark Fun Blackberry Trackballer Breakout · B2
+- [example_0003](../../../../../parts/functional_block_sensor_magnetic_hall/example/example_0003/README.md) · Spark Fun Blackberry Trackballer Breakout · B3
+- [example_0004](../../../../../parts/functional_block_sensor_magnetic_hall/example/example_0004/README.md) · Spark Fun Blackberry Trackballer Breakout · B4
+<!-- block-examples:end -->

@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Veml6075
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [veml6075](README.md)
 
-[functional_block_sensor_optical_veml6075](../../../../../parts/functional_block_sensor_optical_veml6075/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_veml6075/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e8b92a](../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_sensor_optical_veml6075/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VEML6075 · e8b92a](../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_veml6075_uv_sensor_pcb_adafruit_veml6075_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Qwiic UV Sensor VEML6075 · 58e346](../../../../../parts/oomp_project_github_sparkfun_spark_fun_uv_sensor_qwiic_uv_sensor_veml6075_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_spark_fun_uv_sensor_qwiic_uv_sensor_veml6075_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Micro Mod Weather Carrier · 58bfda](../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_veml6075/example/example_0001/README.md) · Adafruit VEML6075 · B4
+- [example_0002](../../../../../parts/functional_block_sensor_optical_veml6075/example/example_0002/README.md) · Micro Mod Weather Carrier · B9
+- [example_0003](../../../../../parts/functional_block_sensor_optical_veml6075/example/example_0003/README.md) · Qwiic UV Sensor VEML6075 · B4
+<!-- block-examples:end -->

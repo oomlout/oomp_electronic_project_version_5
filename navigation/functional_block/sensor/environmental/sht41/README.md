@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sht41
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [environmental](../README.md) / [sht41](README.md)
 
-[functional_block_sensor_environmental_sht41](../../../../../parts/functional_block_sensor_environmental_sht41/README.md)
+[Part record](../../../../../parts/functional_block_sensor_environmental_sht41/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 1fc662](../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_sensor_environmental_sht41/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT41 · 1fc662](../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_sht40_pcb_adafruit_sht41_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · 758303](../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_environmental_sht41/example/example_0001/README.md) · Adafruit SHT41 · B6
+- [example_0002](../../../../../parts/functional_block_sensor_environmental_sht41/example/example_0002/README.md) · Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · B6
+<!-- block-examples:end -->

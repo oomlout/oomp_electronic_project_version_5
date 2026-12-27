@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ltr303
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [sensor](../../README.md) / [optical](../README.md) / [ltr303](README.md)
 
-[functional_block_sensor_optical_ltr303](../../../../../parts/functional_block_sensor_optical_ltr303/README.md)
+[Part record](../../../../../parts/functional_block_sensor_optical_ltr303/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ab2d9f](../../../../../parts/oomp_project_github_adafruit_adafruit_ltr_329_ltr_303_pcb_adafruit_ltr_303_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ltr_329_ltr_303_pcb_adafruit_ltr_303_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_ltr303/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LTR 303 · ab2d9f](../../../../../parts/oomp_project_github_adafruit_adafruit_ltr_329_ltr_303_pcb_adafruit_ltr_303_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_ltr_329_ltr_303_pcb_adafruit_ltr_303_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_sensor_optical_ltr303/example/example_0001/README.md) · Adafruit LTR 303 · B6
+<!-- block-examples:end -->

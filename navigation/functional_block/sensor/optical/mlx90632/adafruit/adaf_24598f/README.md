@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor optical mlx90632
 
+[Parent function](../../../../../../../parts/functional_block_sensor_optical_mlx90632/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_optical_mlx90632/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MLX90632
+[example_0001 · Adafruit MLX90632 FIR Remote Temperature Sensor](../../../../../../../parts/functional_block_sensor_optical_mlx90632/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_optical_mlx90632_adafruit_adaf_24598f](../../../../../../../parts/functional_block_sensor_optical_mlx90632_adafruit_adaf_24598f/README.md)
-
-[![Example from 24598f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MLX90632 FIR Remote Temperature Sensor · 24598f](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_mlx90632_fir_remote_thermal_temperature_sensor_pcb_adafruit_mlx90632_fir_remote_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_optical_mlx90632_adafruit_adaf_24598f`
+<!-- block-examples:end -->

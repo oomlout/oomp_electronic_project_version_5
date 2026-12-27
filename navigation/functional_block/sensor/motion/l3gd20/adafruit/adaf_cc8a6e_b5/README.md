@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Sensor motion l3gd20
 
+[Parent function](../../../../../../../parts/functional_block_sensor_motion_l3gd20/README.md) · [All examples](../../../../../../../parts/functional_block_sensor_motion_l3gd20/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# L3GD20
+[example_0002 · Adafuit 10 DOF](../../../../../../../parts/functional_block_sensor_motion_l3gd20/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_sensor_motion_l3gd20_adafruit_adaf_cc8a6e_b5](../../../../../../../parts/functional_block_sensor_motion_l3gd20_adafruit_adaf_cc8a6e_b5/README.md)
-
-[![Example from cc8a6e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafuit 10 DOF · cc8a6e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_9_dof_and_10_dof_pcbs_adafuit_10_dof_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_sensor_motion_l3gd20_adafruit_adaf_cc8a6e_b5`
+<!-- block-examples:end -->
