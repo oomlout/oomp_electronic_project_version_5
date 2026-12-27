@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector coaxial
 
+[Parent function](../../../../../../parts/functional_block_connector_coaxial/README.md) · [All examples](../../../../../../parts/functional_block_connector_coaxial/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coaxial
+[example_0008 · L86-M33 GNSS](../../../../../../parts/functional_block_connector_coaxial/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_coaxial_soldered_electronics_sold_f7d9d3](../../../../../../parts/functional_block_connector_coaxial_soldered_electronics_sold_f7d9d3/README.md)
-
-[![Example from f7d9d3](../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L86-M33 GNSS · f7d9d3](../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B13](../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_coaxial_soldered_electronics_sold_f7d9d3`
+<!-- block-examples:end -->

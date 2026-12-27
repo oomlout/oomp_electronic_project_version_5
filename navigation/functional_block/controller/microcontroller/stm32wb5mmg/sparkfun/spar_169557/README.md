@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller stm32wb5mmg
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_stm32wb5mmg/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_stm32wb5mmg/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# STM32WB5MMG
+[example_0001 · Micro Mod Processor STM32 WB5 MMG](../../../../../../../parts/functional_block_controller_microcontroller_stm32wb5mmg/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_stm32wb5mmg_sparkfun_spar_169557](../../../../../../../parts/functional_block_controller_microcontroller_stm32wb5mmg_sparkfun_spar_169557/README.md)
-
-[![Example from 169557](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Processor STM32 WB5 MMG · 169557](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_stm32wb5mmg_sparkfun_spar_169557`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration uart handshake
 
+[Parent function](../../../../../../parts/functional_block_configuration_uart_handshake/README.md) · [All examples](../../../../../../parts/functional_block_configuration_uart_handshake/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Handshake select
+[example_0001 · FTDI Friend Rev A](../../../../../../parts/functional_block_configuration_uart_handshake/example/example_0001/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_uart_handshake_adafruit_adaf_75c7ec](../../../../../../parts/functional_block_configuration_uart_handshake_adafruit_adaf_75c7ec/README.md)
-
-[![Example from 75c7ec](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev A · 75c7ec](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Friend Rev A · d13797](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_uart_handshake_adafruit_adaf_75c7ec`
+<!-- block-examples:end -->

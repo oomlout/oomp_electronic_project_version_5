@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0021 · Adafruit SIM808 Shield](../../../../../../parts/functional_block_configuration_strap/example/example_0021/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_10b229_b27](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_10b229_b27/README.md)
-
-[![Example from 10b229](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SIM808 Shield · 10b229](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/README.md) | [B27](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_10b229_b27`
+<!-- block-examples:end -->

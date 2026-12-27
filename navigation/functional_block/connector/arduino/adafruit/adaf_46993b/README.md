@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0008 · Adafruit PWM Servo Shield](../../../../../../parts/functional_block_connector_arduino/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_adafruit_adaf_46993b](../../../../../../parts/functional_block_connector_arduino_adafruit_adaf_46993b/README.md)
-
-[![Example from 46993b](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PWM Servo Shield · 46993b](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/README.md) | [B19](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_adafruit_adaf_46993b`
+<!-- block-examples:end -->

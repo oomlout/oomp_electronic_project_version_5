@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Microview
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [microview](README.md)
 
-[functional_block_connector_microview](../../../../parts/functional_block_connector_microview/README.md)
+[Part record](../../../../parts/functional_block_connector_microview/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 7ffbf1](../../../../parts/oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_connector_microview/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro View USB · 7ffbf1](../../../../parts/oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/README.md) | [B8](../../../../parts/oomp_project_github_sparkfun_micro_view_usb_programmer_spark_fun_micro_view_usb_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun Micro View · 6b229a](../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_microview/example/example_0001/README.md) · Spark Fun Micro View · B7
+- [example_0002](../../../../parts/functional_block_connector_microview/example/example_0002/README.md) · Spark Fun Micro View USB · B8
+<!-- block-examples:end -->

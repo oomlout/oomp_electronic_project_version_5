@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_1056 · Spark Fun BLEMate2](../../../../../../parts/functional_block_configuration_strap/example/example_1056/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_eceb99](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_eceb99/README.md)
-
-[![Example from eceb99](../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun BLEMate2 · eceb99](../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_eceb99`
+<!-- block-examples:end -->

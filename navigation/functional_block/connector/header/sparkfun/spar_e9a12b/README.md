@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Dual bridge breakout
+[example_2850 · Spark Fun Full Bridge Motor Driver Breakout L298 N](../../../../../../parts/functional_block_connector_header/example/example_2850/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_e9a12b](../../../../../../parts/functional_block_connector_header_sparkfun_spar_e9a12b/README.md)
-
-[![Example from e9a12b](../../../../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Full Bridge Motor Driver Breakout L298 N · e9a12b](../../../../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_full_bridge_motor_driver_breakout_l298_n_spark_fun_full_bridge_motor_driver_breakout_l298_n_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_e9a12b`
+<!-- block-examples:end -->

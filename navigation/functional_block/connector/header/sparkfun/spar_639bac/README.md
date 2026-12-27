@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SWD programming
+[example_1985 · Red Board Turbo](../../../../../../parts/functional_block_connector_header/example/example_1985/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_639bac](../../../../../../parts/functional_block_connector_header_sparkfun_spar_639bac/README.md)
-
-[![Example from 639bac](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board Turbo · 639bac](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_639bac`
+<!-- block-examples:end -->

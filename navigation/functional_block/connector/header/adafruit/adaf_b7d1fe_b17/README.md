@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Digital I/O
+[example_0950 · Adafruit RGB Matrix HAT](../../../../../../parts/functional_block_connector_header/example/example_0950/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_b7d1fe_b17](../../../../../../parts/functional_block_connector_header_adafruit_adaf_b7d1fe_b17/README.md)
-
-[![Example from b7d1fe](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix HAT · b7d1fe](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_b7d1fe_b17`
+<!-- block-examples:end -->

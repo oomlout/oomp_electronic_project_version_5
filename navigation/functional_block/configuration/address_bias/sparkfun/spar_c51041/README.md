@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0092 · LIS3DH Qwiic 1x1](../../../../../../parts/functional_block_configuration_address_bias/example/example_0092/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_c51041](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_c51041/README.md)
-
-[![Example from c51041](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LIS3DH Qwiic 1x1 · c51041](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_triple_axis_acclerometer_lis3_dh_lis3dh_qwiic_1x1_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_c51041`
+<!-- block-examples:end -->

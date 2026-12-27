@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration voltage select
 
+[Parent function](../../../../../../parts/functional_block_configuration_voltage_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_voltage_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Voltage selection
+[example_0002 · Adafruit USB Type C PD Switchable](../../../../../../parts/functional_block_configuration_voltage_select/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_voltage_select_adafruit_adaf_5be84f](../../../../../../parts/functional_block_configuration_voltage_select_adafruit_adaf_5be84f/README.md)
-
-[![Example from 5be84f](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Type C PD Switchable · 5be84f](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_voltage_select_adafruit_adaf_5be84f`
+<!-- block-examples:end -->

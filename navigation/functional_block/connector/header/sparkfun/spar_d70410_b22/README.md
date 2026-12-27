@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# EL channel E
+[example_2727 · Spark Fun EL Escudo Dos](../../../../../../parts/functional_block_connector_header/example/example_2727/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_d70410_b22](../../../../../../parts/functional_block_connector_header_sparkfun_spar_d70410_b22/README.md)
-
-[![Example from d70410](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun EL Escudo Dos · d70410](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B28](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_d70410_b22`
+<!-- block-examples:end -->

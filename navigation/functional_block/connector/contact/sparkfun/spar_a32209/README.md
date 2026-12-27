@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# PIC32 I/O
+[example_0360 · UBW32 MX460](../../../../../../parts/functional_block_connector_contact/example/example_0360/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_a32209](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_a32209/README.md)
-
-[![Example from a32209](../../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UBW32 MX460 · a32209](../../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/README.md) | [B24](../../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_a32209`
+<!-- block-examples:end -->

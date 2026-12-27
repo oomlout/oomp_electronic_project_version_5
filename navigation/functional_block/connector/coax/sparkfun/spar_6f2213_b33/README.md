@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector coax
 
+[Parent function](../../../../../../parts/functional_block_connector_coax/README.md) · [All examples](../../../../../../parts/functional_block_connector_coax/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coax
+[example_0014 · Qwiic GPS RTK2 ublox ZED-F9P](../../../../../../parts/functional_block_connector_coax/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_coax_sparkfun_spar_6f2213_b33](../../../../../../parts/functional_block_connector_coax_sparkfun_spar_6f2213_b33/README.md)
-
-[![Example from 6f2213](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS RTK2 ublox ZED-F9P · 6f2213](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_coax_sparkfun_spar_6f2213_b33`
+<!-- block-examples:end -->

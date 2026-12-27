@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atmega328p
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [atmega328p](README.md)
 
-[functional_block_controller_microcontroller_atmega328p](../../../../../parts/functional_block_controller_microcontroller_atmega328p/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_atmega328p/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 12f2a8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_controller_microcontroller_atmega328p/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [hanqaqa](hanqaqa/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papa Soundie · 12f2a8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [EL Sequencer · 5cf2a6](../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [ATmega328P Arduino Uno · c82784](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B5](../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_atmega328p/example/example_0001/README.md) · ATmega328P Arduino Uno · B5
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_atmega328p/example/example_0002/README.md) · Papa Soundie · B8
+- [example_0003](../../../../../parts/functional_block_controller_microcontroller_atmega328p/example/example_0003/README.md) · EL Sequencer · B12
+<!-- block-examples:end -->

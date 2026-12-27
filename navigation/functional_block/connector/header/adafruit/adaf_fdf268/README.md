@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Feather bus
+[example_1273 · Adafruit Latching Relay Feather Wing](../../../../../../parts/functional_block_connector_header/example/example_1273/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_fdf268](../../../../../../parts/functional_block_connector_header_adafruit_adaf_fdf268/README.md)
-
-[![Example from fdf268](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Latching Relay Feather Wing · fdf268](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_latching_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Relay Feather Wing · 695ff4](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_relay_feather_wing_pcbs_adafruit_relay_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_fdf268`
+<!-- block-examples:end -->

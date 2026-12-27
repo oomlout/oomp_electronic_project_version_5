@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration supply select
 
+[Parent function](../../../../../../parts/functional_block_configuration_supply_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_supply_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Supply select
+[example_0018 · Spark Fun SX1509 Breakout](../../../../../../parts/functional_block_configuration_supply_select/example/example_0018/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_supply_select_sparkfun_spar_4153c5_b11](../../../../../../parts/functional_block_configuration_supply_select_sparkfun_spar_4153c5_b11/README.md)
-
-[![Example from 4153c5](../../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun SX1509 Breakout · 4153c5](../../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_supply_select_sparkfun_spar_4153c5_b11`
+<!-- block-examples:end -->

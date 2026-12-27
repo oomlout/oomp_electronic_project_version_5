@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller avr
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_avr/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_avr/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# AVR-MEGA8-P-KEYED-14
+[example_0002 · Binary Blaster](../../../../../../../parts/functional_block_controller_microcontroller_avr/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_avr_sparkfun_spar_f95a45](../../../../../../../parts/functional_block_controller_microcontroller_avr_sparkfun_spar_f95a45/README.md)
-
-[![Example from f95a45](../../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Binary Blaster · f95a45](../../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_avr_sparkfun_spar_f95a45`
+<!-- block-examples:end -->

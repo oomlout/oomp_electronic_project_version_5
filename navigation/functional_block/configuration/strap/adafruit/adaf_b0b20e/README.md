@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0305 · Adafruit Fun House](../../../../../../parts/functional_block_configuration_strap/example/example_0305/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_b0b20e](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_b0b20e/README.md)
-
-[![Example from b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Fun House · b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B35](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_b0b20e`
+<!-- block-examples:end -->

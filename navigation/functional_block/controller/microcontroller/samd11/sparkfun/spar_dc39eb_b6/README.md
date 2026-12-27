@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller samd11
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_samd11/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_samd11/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SAMD11D14A-M
+[example_0001 · Lily Mini Protosnap](../../../../../../../parts/functional_block_controller_microcontroller_samd11/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_samd11_sparkfun_spar_dc39eb_b6](../../../../../../../parts/functional_block_controller_microcontroller_samd11_sparkfun_spar_dc39eb_b6/README.md)
-
-[![Example from dc39eb](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Mini Protosnap · dc39eb](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_samd11_sparkfun_spar_dc39eb_b6`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pico
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [pico](README.md)
 
-[functional_block_connector_header_pico](../../../../../parts/functional_block_connector_header_pico/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_pico/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b51eec](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_header_pico/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [XRP Controller Beta · b51eec](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/README.md) | [B48](../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_pico/example/example_0001/README.md) · XRP Controller Beta · B48
+<!-- block-examples:end -->

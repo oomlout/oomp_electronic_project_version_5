@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Power enable
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [power_enable](README.md)
 
-[functional_block_connector_header_power_enable](../../../../../parts/functional_block_connector_header_power_enable/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_power_enable/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 35ae98](../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_header_power_enable/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPS62827 3.3 V Buck Converter · 35ae98](../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_power_enable/example/example_0001/README.md) · Adafruit TPS62827 3.3 V Buck Converter · B1
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector sew tab
 
+[Parent function](../../../../../../parts/functional_block_connector_sew_tab/README.md) · [All examples](../../../../../../parts/functional_block_connector_sew_tab/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sew tabs
+[example_0020 · Adafruit Flora BLE Friend](../../../../../../parts/functional_block_connector_sew_tab/example/example_0020/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_sew_tab_adafruit_adaf_d4e9a3](../../../../../../parts/functional_block_connector_sew_tab_adafruit_adaf_d4e9a3/README.md)
-
-[![Example from d4e9a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora BLE Friend · d4e9a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_sew_tab_adafruit_adaf_d4e9a3`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_1183 · Spark Fun CAN Bus Shield](../../../../../../parts/functional_block_configuration_strap/example/example_1183/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_fbb75d_b11](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_fbb75d_b11/README.md)
-
-[![Example from fbb75d](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_fbb75d_b11`
+<!-- block-examples:end -->

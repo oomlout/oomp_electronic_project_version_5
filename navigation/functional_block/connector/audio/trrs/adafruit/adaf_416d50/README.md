@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio trrs
 
+[Parent function](../../../../../../../parts/functional_block_connector_audio_trrs/README.md) · [All examples](../../../../../../../parts/functional_block_connector_audio_trrs/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Trrs
+[example_0002 · Adafruit PCM5122 I2 S DAC](../../../../../../../parts/functional_block_connector_audio_trrs/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_trrs_adafruit_adaf_416d50](../../../../../../../parts/functional_block_connector_audio_trrs_adafruit_adaf_416d50/README.md)
-
-[![Example from 416d50](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCM5122 I2 S DAC · 416d50](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm5122_i2_s_dac_pcb_adafruit_pcm5122_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_trrs_adafruit_adaf_416d50`
+<!-- block-examples:end -->

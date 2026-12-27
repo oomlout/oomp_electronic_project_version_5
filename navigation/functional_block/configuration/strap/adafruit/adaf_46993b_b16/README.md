@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0106 · Adafruit PWM Servo Shield](../../../../../../parts/functional_block_configuration_strap/example/example_0106/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_46993b_b16](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_46993b_b16/README.md)
-
-[![Example from 46993b](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PWM Servo Shield · 46993b](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [PWMServo Featherwing · bdef94](../../../../../../parts/oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_pwm_servo_feather_wing_pcb_pwmservo_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_46993b_b16`
+<!-- block-examples:end -->

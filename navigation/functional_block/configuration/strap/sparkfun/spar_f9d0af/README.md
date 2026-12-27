@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_1164 · UDB5](../../../../../../parts/functional_block_configuration_strap/example/example_1164/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_f9d0af](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_f9d0af/README.md)
-
-[![Example from f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UDB5 · f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/README.md) | [B42](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_f9d0af`
+<!-- block-examples:end -->

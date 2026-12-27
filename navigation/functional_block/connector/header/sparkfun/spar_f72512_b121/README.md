@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shared SPI
+[example_2946 · Micro Mod Asset Tracker](../../../../../../parts/functional_block_connector_header/example/example_2946/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_f72512_b121](../../../../../../parts/functional_block_connector_header_sparkfun_spar_f72512_b121/README.md)
-
-[![Example from f72512](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Asset Tracker · f72512](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B121](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B121) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_f72512_b121`
+<!-- block-examples:end -->

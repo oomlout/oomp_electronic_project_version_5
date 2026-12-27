@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_1306 · Slider Potentiometer](../../../../../../parts/functional_block_connector_header/example/example_1306/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_soldered_electronics_sold_581604](../../../../../../parts/functional_block_connector_header_soldered_electronics_sold_581604/README.md)
-
-[![Example from 581604](../../../../../../parts/oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Slider Potentiometer · 581604](../../../../../../parts/oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/README.md) | [B3](../../../../../../parts/oomp_project_github_soldered_electronics_slider_potentiometer_breakout_hardware_design_input_slider_potentiometer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_soldered_electronics_sold_581604`
+<!-- block-examples:end -->

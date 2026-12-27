@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0061 · Adafruit Py Portal](../../../../../../parts/functional_block_connector_jst/example/example_0061/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_adafruit_adaf_b20408_b42](../../../../../../parts/functional_block_connector_jst_adafruit_adaf_b20408_b42/README.md)
-
-[![Example from b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal · b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B42](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_adafruit_adaf_b20408_b42`
+<!-- block-examples:end -->

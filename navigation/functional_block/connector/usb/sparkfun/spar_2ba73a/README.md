@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# USB configuration
+[example_0214 · Spark Fun Main Board Double](../../../../../../parts/functional_block_connector_usb/example/example_0214/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_2ba73a](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_2ba73a/README.md)
-
-[![Example from 2ba73a](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Main Board Double · 2ba73a](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Main Board Single · 6fc0aa](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_2ba73a`
+<!-- block-examples:end -->

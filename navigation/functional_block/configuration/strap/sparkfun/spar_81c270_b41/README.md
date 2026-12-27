@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0789 · Spark Fun Lo Ra Serial 868 MHz 1 W](../../../../../../parts/functional_block_configuration_strap/example/example_0789/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_81c270_b41](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_81c270_b41/README.md)
-
-[![Example from 81c270](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lo Ra Serial 868 MHz 1 W · 81c270](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/README.md) | [B41](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lo_ra_serial_spark_fun_lo_ra_serial_868_mhz_1_w_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_81c270_b41`
+<!-- block-examples:end -->

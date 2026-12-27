@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header swd
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_swd/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_swd/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Swd
+[example_0047 · Spark Fun XRP Controller](../../../../../../../parts/functional_block_connector_header_swd/example/example_0047/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_swd_sparkfun_spar_f97338](../../../../../../../parts/functional_block_connector_header_swd_sparkfun_spar_f97338/README.md)
-
-[![Example from f97338](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XRP Controller · f97338](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B92](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B92) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_swd_sparkfun_spar_f97338`
+<!-- block-examples:end -->

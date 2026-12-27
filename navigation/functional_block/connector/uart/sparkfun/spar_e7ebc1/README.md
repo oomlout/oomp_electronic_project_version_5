@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector uart
 
+[Parent function](../../../../../../parts/functional_block_connector_uart/README.md) · [All examples](../../../../../../parts/functional_block_connector_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+[example_0040 · Big Time](../../../../../../parts/functional_block_connector_uart/example/example_0040/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_uart_sparkfun_spar_e7ebc1](../../../../../../parts/functional_block_connector_uart_sparkfun_spar_e7ebc1/README.md)
-
-[![Example from e7ebc1](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Big Time · e7ebc1](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_uart_sparkfun_spar_e7ebc1`
+<!-- block-examples:end -->

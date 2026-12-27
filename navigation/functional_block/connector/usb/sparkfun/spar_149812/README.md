@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0198 · IOIO OTG](../../../../../../parts/functional_block_connector_usb/example/example_0198/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_149812](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_149812/README.md)
-
-[![Example from 149812](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IOIO OTG · 149812](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_149812`
+<!-- block-examples:end -->

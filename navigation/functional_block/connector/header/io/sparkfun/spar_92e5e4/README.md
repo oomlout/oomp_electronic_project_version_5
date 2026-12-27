@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header io
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_io/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_io/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Io
+[example_0023 · Digital Sandbox](../../../../../../../parts/functional_block_connector_header_io/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_io_sparkfun_spar_92e5e4](../../../../../../../parts/functional_block_connector_header_io_sparkfun_spar_92e5e4/README.md)
-
-[![Example from 92e5e4](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B45](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B45) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_io_sparkfun_spar_92e5e4`
+<!-- block-examples:end -->

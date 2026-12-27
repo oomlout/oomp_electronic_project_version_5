@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RTD SPI and data ready
+[example_1115 · Adafruit MAX31865](../../../../../../parts/functional_block_connector_header/example/example_1115/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_dda2cc](../../../../../../parts/functional_block_connector_header_adafruit_adaf_dda2cc/README.md)
-
-[![Example from dda2cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31865 · dda2cc](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31865_pcb_adafruit_max31865_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_dda2cc`
+<!-- block-examples:end -->

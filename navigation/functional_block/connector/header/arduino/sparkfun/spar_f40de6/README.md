@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header arduino
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_arduino/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0035 · MG2639 Cellular Shield](../../../../../../../parts/functional_block_connector_header_arduino/example/example_0035/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_arduino_sparkfun_spar_f40de6](../../../../../../../parts/functional_block_connector_header_arduino_sparkfun_spar_f40de6/README.md)
-
-[![Example from f40de6](../../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MG2639 Cellular Shield · f40de6](../../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) | [B40](../../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_arduino_sparkfun_spar_f40de6`
+<!-- block-examples:end -->

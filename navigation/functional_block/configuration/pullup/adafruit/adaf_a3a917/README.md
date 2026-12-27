@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pullup
+[example_0022 · Adafruit ESP8266 Feather](../../../../../../parts/functional_block_configuration_pullup/example/example_0022/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_pullup_adafruit_adaf_a3a917](../../../../../../parts/functional_block_configuration_pullup_adafruit_adaf_a3a917/README.md)
-
-[![Example from a3a917](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP8266 Feather · a3a917](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_esp8266_huzzah_pcb_adafruit_esp8266_feather_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_pullup_adafruit_adaf_a3a917`
+<!-- block-examples:end -->

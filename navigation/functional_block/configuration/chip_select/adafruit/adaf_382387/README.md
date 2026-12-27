@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration chip select
 
+[Parent function](../../../../../../parts/functional_block_configuration_chip_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_chip_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# CS bias
+[example_0008 · Adafruit BMP388](../../../../../../parts/functional_block_configuration_chip_select/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_chip_select_adafruit_adaf_382387](../../../../../../parts/functional_block_configuration_chip_select_adafruit_adaf_382387/README.md)
-
-[![Example from 382387](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP388 · 382387](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp3xx_pcb_adafruit_bmp388_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_chip_select_adafruit_adaf_382387`
+<!-- block-examples:end -->

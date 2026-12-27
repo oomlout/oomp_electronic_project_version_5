@@ -1,26 +1,7 @@
+<!-- block-examples:start -->
+# Configuration timing
 
+[Parent function](../../../../../parts/functional_block_configuration_timing/README.md) · [All examples](../../../../../parts/functional_block_configuration_timing/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**2 boards** · 3 examples · No ideal selected
-
-[functional_block_configuration_timing_sparkfun](../../../../../parts/functional_block_configuration_timing_sparkfun/README.md)
-
-[![Example from 9bd48c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_2b196a](spar_2b196a/README.md)
-- [spar_2b196a_b3](spar_2b196a_b3/README.md)
-- [spar_9bd48c](spar_9bd48c/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun TPL5110 Nano Power Switch · 9bd48c](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Easy Driver · 2b196a](../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_timing_sparkfun`
+<!-- block-examples:end -->

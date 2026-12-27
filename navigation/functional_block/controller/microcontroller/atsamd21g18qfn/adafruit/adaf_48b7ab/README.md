@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atsamd21g18qfn
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATSAMD21G18_QFN
+[example_0002 · Adafruit Feather M0 Wi Fi](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_48b7ab](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_48b7ab/README.md)
-
-[![Example from 48b7ab](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather M0 Wi Fi · 48b7ab](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_wi_fi_winc1500_pcb_adafruit_feather_m0_wi_fi_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_48b7ab`
+<!-- block-examples:end -->

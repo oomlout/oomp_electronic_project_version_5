@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0074 · Adafruit Cobbler](../../../../../../parts/functional_block_connector_contact/example/example_0074/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_adafruit_adaf_ed1169_b1](../../../../../../parts/functional_block_connector_contact_adafruit_adaf_ed1169_b1/README.md)
-
-[![Example from ed1169](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Cobbler · ed1169](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_cobbler_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_adafruit_adaf_ed1169_b1`
+<!-- block-examples:end -->

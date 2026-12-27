@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_2066 · FTDI Basic 3.3 V](../../../../../../parts/functional_block_connector_header/example/example_2066/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_701cca](../../../../../../parts/functional_block_connector_header_sparkfun_spar_701cca/README.md)
-
-[![Example from 701cca](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Basic 3.3 V · 701cca](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [FTDI Basic 5 V · 950e76](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_5_v_ftdi_basic_5_v_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_701cca`
+<!-- block-examples:end -->

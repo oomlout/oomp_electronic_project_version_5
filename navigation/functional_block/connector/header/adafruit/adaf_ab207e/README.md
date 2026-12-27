@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I²C access
+[example_0859 · Metro Mini](../../../../../../parts/functional_block_connector_header/example/example_0859/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_ab207e](../../../../../../parts/functional_block_connector_header_adafruit_adaf_ab207e/README.md)
-
-[![Example from ab207e](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro Mini · ab207e](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_ab207e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0042 · Papa Soundie](../../../../../../parts/functional_block_configuration_address_bias/example/example_0042/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_12f2a8_b32](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_12f2a8_b32/README.md)
-
-[![Example from 12f2a8](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papa Soundie · 12f2a8](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_12f2a8_b32`
+<!-- block-examples:end -->

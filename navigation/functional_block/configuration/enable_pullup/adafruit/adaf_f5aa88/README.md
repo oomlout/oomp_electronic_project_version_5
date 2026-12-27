@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration enable pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_enable_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_enable_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Enable pullup
+[example_0005 · Adafruit DC Power BFF](../../../../../../parts/functional_block_configuration_enable_pullup/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_enable_pullup_adafruit_adaf_f5aa88](../../../../../../parts/functional_block_configuration_enable_pullup_adafruit_adaf_f5aa88/README.md)
-
-[![Example from f5aa88](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DC Power BFF · f5aa88](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_enable_pullup_adafruit_adaf_f5aa88`
+<!-- block-examples:end -->

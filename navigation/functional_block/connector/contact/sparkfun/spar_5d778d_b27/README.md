@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0178 · gator bit](../../../../../../parts/functional_block_connector_contact/example/example_0178/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_5d778d_b27](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_5d778d_b27/README.md)
-
-[![Example from 5d778d](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [gator bit · 5d778d](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_5d778d_b27`
+<!-- block-examples:end -->

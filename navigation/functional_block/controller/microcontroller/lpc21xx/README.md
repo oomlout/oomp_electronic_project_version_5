@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lpc21xx
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [lpc21xx](README.md)
 
-[functional_block_controller_microcontroller_lpc21xx](../../../../../parts/functional_block_controller_microcontroller_lpc21xx/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_lpc21xx/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 510205](../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_lpc21xx/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Logomatic · 510205](../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_logomatic_logomatic_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_lpc21xx/example/example_0001/README.md) · Logomatic · B8
+<!-- block-examples:end -->

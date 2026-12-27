@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio
 
+[Parent function](../../../../../../parts/functional_block_connector_audio/README.md) · [All examples](../../../../../../parts/functional_block_connector_audio/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Audio
+[example_0007 · Adafruit Hallowing M0 Express](../../../../../../parts/functional_block_connector_audio/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_adafruit_adaf_4d8396](../../../../../../parts/functional_block_connector_audio_adafruit_adaf_4d8396/README.md)
-
-[![Example from 4d8396](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M0 Express · 4d8396](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/README.md) | [B34](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_adafruit_adaf_4d8396`
+<!-- block-examples:end -->

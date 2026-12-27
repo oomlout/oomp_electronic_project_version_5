@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector speaker
 
+[Parent function](../../../../../../parts/functional_block_connector_speaker/README.md) · [All examples](../../../../../../parts/functional_block_connector_speaker/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Speaker
+[example_0010 · Adafruit Voice Bonnet](../../../../../../parts/functional_block_connector_speaker/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_speaker_adafruit_adaf_e32465_b37](../../../../../../parts/functional_block_connector_speaker_adafruit_adaf_e32465_b37/README.md)
-
-[![Example from e32465](../../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Voice Bonnet · e32465](../../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/README.md) | [B37](../../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_speaker_adafruit_adaf_e32465_b37`
+<!-- block-examples:end -->

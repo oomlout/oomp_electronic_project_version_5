@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wiichuck
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [wiichuck](README.md)
 
-[functional_block_connector_wiichuck](../../../../parts/functional_block_connector_wiichuck/README.md)
+[Part record](../../../../parts/functional_block_connector_wiichuck/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 149ef8](../../../../parts/oomp_project_github_adafruit_adafruit_wii_nunchuck_breakout_adapter_pcb_adafruit_wii_nunchuck_breakout_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_wii_nunchuck_breakout_adapter_pcb_adafruit_wii_nunchuck_breakout_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_connector_wiichuck/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Wii Nunchuck Breakout Adapter · 149ef8](../../../../parts/oomp_project_github_adafruit_adafruit_wii_nunchuck_breakout_adapter_pcb_adafruit_wii_nunchuck_breakout_adapter_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_wii_nunchuck_breakout_adapter_pcb_adafruit_wii_nunchuck_breakout_adapter_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_wiichuck/example/example_0001/README.md) · Adafruit Wii Nunchuck Breakout Adapter · B6
+<!-- block-examples:end -->

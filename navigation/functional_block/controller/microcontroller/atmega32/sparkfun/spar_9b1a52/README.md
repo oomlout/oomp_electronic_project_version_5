@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega32
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega32/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega32/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA32U4
+[example_0008 · Spark Fun Pro Micro](../../../../../../../parts/functional_block_controller_microcontroller_atmega32/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega32_sparkfun_spar_9b1a52](../../../../../../../parts/functional_block_controller_microcontroller_atmega32_sparkfun_spar_9b1a52/README.md)
-
-[![Example from 9b1a52](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Micro · 9b1a52](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega32_sparkfun_spar_9b1a52`
+<!-- block-examples:end -->

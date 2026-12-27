@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pressure bus
+[example_0538 · MPL3115 A2](../../../../../../parts/functional_block_connector_header/example/example_0538/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_6d2494](../../../../../../parts/functional_block_connector_header_adafruit_adaf_6d2494/README.md)
-
-[![Example from 6d2494](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MPL3115 A2 · 6d2494](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpl3115_a2_pcb_mpl3115_a2_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_6d2494`
+<!-- block-examples:end -->

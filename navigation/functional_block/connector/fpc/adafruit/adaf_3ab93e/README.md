@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector fpc
 
+[Parent function](../../../../../../parts/functional_block_connector_fpc/README.md) · [All examples](../../../../../../parts/functional_block_connector_fpc/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fpc
+[example_0010 · Adafruit EYESPI Breakout Board](../../../../../../parts/functional_block_connector_fpc/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_fpc_adafruit_adaf_3ab93e](../../../../../../parts/functional_block_connector_fpc_adafruit_adaf_3ab93e/README.md)
-
-[![Example from 3ab93e](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EYESPI Breakout Board · 3ab93e](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pcb_adafruit_eyespi_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_fpc_adafruit_adaf_3ab93e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0152 · Adafruit Capacitive Touch HAT](../../../../../../parts/functional_block_configuration_strap/example/example_0152/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_5f9cc6](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_5f9cc6/README.md)
-
-[![Example from 5f9cc6](../../../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Capacitive Touch HAT · 5f9cc6](../../../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_capacitive_touch_hat_pcb_adafruit_capacitive_touch_hat_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_5f9cc6`
+<!-- block-examples:end -->

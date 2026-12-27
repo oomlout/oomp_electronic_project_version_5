@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Muscle sensor
+[example_1749 · Myo Ware LED Shield](../../../../../../parts/functional_block_connector_header/example/example_1749/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_444351_b10](../../../../../../parts/functional_block_connector_header_sparkfun_spar_444351_b10/README.md)
-
-[![Example from 444351](../../../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Myo Ware LED Shield · 444351](../../../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_444351_b10`
+<!-- block-examples:end -->

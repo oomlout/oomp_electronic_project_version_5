@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Photon D1
+[example_2299 · Spark Fun Photon Wearable Shield](../../../../../../parts/functional_block_connector_header/example/example_2299/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_8b4d23_b42](../../../../../../parts/functional_block_connector_header_sparkfun_spar_8b4d23_b42/README.md)
-
-[![Example from 8b4d23](../../../../../../parts/oomp_project_github_sparkfun_photon_wearable_shield_spark_fun_photon_wearable_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_photon_wearable_shield_spark_fun_photon_wearable_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Photon Wearable Shield · 8b4d23](../../../../../../parts/oomp_project_github_sparkfun_photon_wearable_shield_spark_fun_photon_wearable_shield_current/README.md) | [B42](../../../../../../parts/oomp_project_github_sparkfun_photon_wearable_shield_spark_fun_photon_wearable_shield_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_8b4d23_b42`
+<!-- block-examples:end -->

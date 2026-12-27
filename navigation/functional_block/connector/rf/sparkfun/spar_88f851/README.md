@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector rf
 
+[Parent function](../../../../../../parts/functional_block_connector_rf/README.md) · [All examples](../../../../../../parts/functional_block_connector_rf/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rf
+[example_0011 · Spark Fun Artemis Global Tracker](../../../../../../parts/functional_block_connector_rf/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_rf_sparkfun_spar_88f851](../../../../../../parts/functional_block_connector_rf_sparkfun_spar_88f851/README.md)
-
-[![Example from 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Global Tracker · 88f851](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/README.md) | [B90](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_global_tracker_spark_fun_artemis_global_tracker_current/oomp_normalized/presentation/functional_blocks.html#B90) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_rf_sparkfun_spar_88f851`
+<!-- block-examples:end -->

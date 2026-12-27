@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration mode
 
+[Parent function](../../../../../../parts/functional_block_configuration_mode/README.md) · [All examples](../../../../../../parts/functional_block_configuration_mode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mode
+[example_0059 · Photon Micro OLED Shield](../../../../../../parts/functional_block_configuration_mode/example/example_0059/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_mode_sparkfun_spar_bccd8e](../../../../../../parts/functional_block_configuration_mode_sparkfun_spar_bccd8e/README.md)
-
-[![Example from bccd8e](../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Micro OLED Shield · bccd8e](../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_mode_sparkfun_spar_bccd8e`
+<!-- block-examples:end -->

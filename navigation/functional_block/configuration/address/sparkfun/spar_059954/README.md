@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0139 · SparkFun CO2 Sensor - STC31 (Qwiic)](../../../../../../parts/functional_block_configuration_address/example/example_0139/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_059954](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_059954/README.md)
-
-[![Example from 059954](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun CO2 Sensor - STC31 (Qwiic) · 059954](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stc31_spark_fun_stc31_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_059954`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display panel
 
+[Parent function](../../../../../../parts/functional_block_display_panel/README.md) · [All examples](../../../../../../parts/functional_block_display_panel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# JD-T1800
+[example_0048 · 1.8 Inch TFT Breakout](../../../../../../parts/functional_block_display_panel/example/example_0048/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_panel_adafruit_adaf_f23141](../../../../../../parts/functional_block_display_panel_adafruit_adaf_f23141/README.md)
-
-[![Example from f23141](../../../../../../parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [1.8 Inch TFT Breakout · f23141](../../../../../../parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_panel_adafruit_adaf_f23141`
+<!-- block-examples:end -->

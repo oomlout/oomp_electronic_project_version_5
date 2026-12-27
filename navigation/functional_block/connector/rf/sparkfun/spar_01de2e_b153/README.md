@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector rf
 
+[Parent function](../../../../../../parts/functional_block_connector_rf/README.md) · [All examples](../../../../../../parts/functional_block_connector_rf/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rf
+[example_0003 · Spark Fun RTK EVK](../../../../../../parts/functional_block_connector_rf/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_rf_sparkfun_spar_01de2e_b153](../../../../../../parts/functional_block_connector_rf_sparkfun_spar_01de2e_b153/README.md)
-
-[![Example from 01de2e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK EVK · 01de2e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/README.md) | [B153](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.html#B153) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_rf_sparkfun_spar_01de2e_b153`
+<!-- block-examples:end -->

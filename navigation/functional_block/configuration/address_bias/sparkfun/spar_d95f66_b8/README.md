@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0095 · Qwiic Directional Pad](../../../../../../parts/functional_block_configuration_address_bias/example/example_0095/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_d95f66_b8](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_d95f66_b8/README.md)
-
-[![Example from d95f66](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Directional Pad · d95f66](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Qwiic Navigation Switch · a5b736](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_d95f66_b8`
+<!-- block-examples:end -->

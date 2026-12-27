@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stm8l051
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [stm8l051](README.md)
 
-[functional_block_controller_microcontroller_stm8l051](../../../../../parts/functional_block_controller_microcontroller_stm8l051/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_stm8l051/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 15a576](../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_stm8l051/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Zio Ultrasonic Distance Sensor · 15a576](../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_stm8l051/example/example_0001/README.md) · Zio Ultrasonic Distance Sensor · B1
+<!-- block-examples:end -->

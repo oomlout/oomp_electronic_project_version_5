@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0174 · Spark Fun Temperature Sensor STTS22 H](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0174/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_dacd7d](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_dacd7d/README.md)
-
-[![Example from dacd7d](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Temperature Sensor STTS22 H · dacd7d](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_dacd7d`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller attiny84
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_attiny84/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_attiny84/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATTINY84-ARDUINO
+[example_0001 · Qwiic Solid State Relay](../../../../../../../parts/functional_block_controller_microcontroller_attiny84/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_attiny84_sparkfun_spar_161b11](../../../../../../../parts/functional_block_controller_microcontroller_attiny84_sparkfun_spar_161b11/README.md)
-
-[![Example from 161b11](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Solid State Relay · 161b11](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/README.md) | [B10](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_dual_solid_state_relay_qwiic_solid_state_relay_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_attiny84_sparkfun_spar_161b11`
+<!-- block-examples:end -->

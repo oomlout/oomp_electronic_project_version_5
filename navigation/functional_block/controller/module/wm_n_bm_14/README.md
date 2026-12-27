@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wm n bm 14
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [module](../README.md) / [wm_n_bm_14](README.md)
 
-[functional_block_controller_module_wm_n_bm_14](../../../../../parts/functional_block_controller_module_wm_n_bm_14/README.md)
+[Part record](../../../../../parts/functional_block_controller_module_wm_n_bm_14/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from fe0019](../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_module_wm_n_bm_14/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun photon redboard · fe0019](../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_photon_red_board_sparkfun_photon_redboard_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_module_wm_n_bm_14/example/example_0001/README.md) · sparkfun photon redboard · B6
+<!-- block-examples:end -->

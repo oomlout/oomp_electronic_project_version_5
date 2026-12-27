@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0008 · AMG8833](../../../../../../parts/functional_block_configuration_address_bias/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_adafruit_adaf_3e8013](../../../../../../parts/functional_block_configuration_address_bias_adafruit_adaf_3e8013/README.md)
-
-[![Example from 3e8013](../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AMG8833 · 3e8013](../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_amg8833_breakout_pcb_amg8833_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_adafruit_adaf_3e8013`
+<!-- block-examples:end -->

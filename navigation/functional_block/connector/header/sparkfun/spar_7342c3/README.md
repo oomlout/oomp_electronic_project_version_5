@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_2081 · Spark Fun HMC6343 Breakout](../../../../../../parts/functional_block_connector_header/example/example_2081/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_7342c3](../../../../../../parts/functional_block_connector_header_sparkfun_spar_7342c3/README.md)
-
-[![Example from 7342c3](../../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun HMC6343 Breakout · 7342c3](../../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_hmc6343_breakout_spark_fun_hmc6343_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_7342c3`
+<!-- block-examples:end -->

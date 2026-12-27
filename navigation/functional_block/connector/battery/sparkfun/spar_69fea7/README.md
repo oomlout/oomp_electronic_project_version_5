@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0059 · Li Power Boost Converter](../../../../../../parts/functional_block_connector_battery/example/example_0059/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_69fea7](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_69fea7/README.md)
-
-[![Example from 69fea7](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Li Power Boost Converter · 69fea7](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_li_power_boost_converter_li_power_boost_converter_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_69fea7`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0291 · Spark Fun Tsunami Qwiic](../../../../../../parts/functional_block_connector_usb/example/example_0291/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_85914d](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_85914d/README.md)
-
-[![Example from 85914d](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B145](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B145) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_85914d`
+<!-- block-examples:end -->

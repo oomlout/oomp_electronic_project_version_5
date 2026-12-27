@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_1904 · ft231x breakout](../../../../../../parts/functional_block_connector_header/example/example_1904/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_597d60_b10](../../../../../../parts/functional_block_connector_header_sparkfun_spar_597d60_b10/README.md)
-
-[![Example from 597d60](../../../../../../parts/oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ft231x breakout · 597d60](../../../../../../parts/oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_ft231_x_breakout_ft231x_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_597d60_b10`
+<!-- block-examples:end -->

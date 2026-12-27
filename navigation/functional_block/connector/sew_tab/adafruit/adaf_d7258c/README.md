@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector sew tab
 
+[Parent function](../../../../../../parts/functional_block_connector_sew_tab/README.md) · [All examples](../../../../../../parts/functional_block_connector_sew_tab/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sew tabs
+[example_0021 · Adafruit Flora GPS](../../../../../../parts/functional_block_connector_sew_tab/example/example_0021/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_sew_tab_adafruit_adaf_d7258c](../../../../../../parts/functional_block_connector_sew_tab_adafruit_adaf_d7258c/README.md)
-
-[![Example from d7258c](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Flora GPS · d7258c](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_flora_ultimate_gps_adafruit_flora_gps_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Ultimate GPS Flora · f06207](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_flora_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_sew_tab_adafruit_adaf_d7258c`
+<!-- block-examples:end -->

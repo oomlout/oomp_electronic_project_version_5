@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Row address
+[example_0868 · Adafruit RGB Matrix Shield](../../../../../../parts/functional_block_connector_header/example/example_0868/README.md)
 
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_ab7069_b17](../../../../../../parts/functional_block_connector_header_adafruit_adaf_ab7069_b17/README.md)
-
-[![Example from ab7069](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix Shield · ab7069](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Adafruit MPR121 Capacitive Touch Shield · e347ff](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/README.md) | [B39](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_002 | proposed |
-| [Adafruit MPR121 Capacitive Touch Shield Original · 598fea](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/README.md) | [B36](../../../../../../parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_ab7069_b17`
+<!-- block-examples:end -->

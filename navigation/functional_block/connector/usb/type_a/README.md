@@ -1,16 +1,11 @@
+<!-- block-examples:start -->
 # Type a
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_connector_usb_type_a/README.md)
+[functional_block](../../../README.md) / [connector](../../README.md) / [usb](../README.md) / [type_a](README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[usb](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb)\_[type_a](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb/type_a)
+[Part record](../../../../../parts/functional_block_connector_usb_type_a/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer Dongle · USB-A · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/index.html#cd881f/B1)
+## [Examples · 1](../../../../../parts/functional_block_connector_usb_type_a/example/README.md)
 
-[<img src="../../../../../parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" width="520" alt="XBee Explorer Dongle · USB-A · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/index.html#cd881f/B1)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Physical · 1 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" alt="XBee Explorer Dongle">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_connector_usb_type_a/example/example_0001/README.md) · XBee Explorer Dongle · B1
+<!-- block-examples:end -->

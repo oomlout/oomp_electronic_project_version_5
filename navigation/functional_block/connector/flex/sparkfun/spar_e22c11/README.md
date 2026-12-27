@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector flex
 
+[Parent function](../../../../../../parts/functional_block_connector_flex/README.md) · [All examples](../../../../../../parts/functional_block_connector_flex/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Flex
+[example_0033 · SparkFun HSTX PTH Breakout](../../../../../../parts/functional_block_connector_flex/example/example_0033/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_flex_sparkfun_spar_e22c11](../../../../../../parts/functional_block_connector_flex_sparkfun_spar_e22c11/README.md)
-
-[![Example from e22c11](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun HSTX PTH Breakout · e22c11](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_hstx_pth_breakout_spark_fun_hstx_pth_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_flex_sparkfun_spar_e22c11`
+<!-- block-examples:end -->

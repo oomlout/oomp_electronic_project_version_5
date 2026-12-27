@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0058 · Xbee shield](../../../../../../parts/functional_block_connector_arduino/example/example_0058/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_sparkfun_spar_dcfccf](../../../../../../parts/functional_block_connector_arduino_sparkfun_spar_dcfccf/README.md)
-
-[![Example from dcfccf](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Xbee shield · dcfccf](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_sparkfun_spar_dcfccf`
+<!-- block-examples:end -->

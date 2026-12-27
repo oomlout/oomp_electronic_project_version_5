@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Dual six pin
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [dual_six_pin](README.md)
 
-[functional_block_connector_header_dual_six_pin](../../../../../parts/functional_block_connector_header_dual_six_pin/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_dual_six_pin/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3530cc](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_header_dual_six_pin/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [jedp](jedp/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Jed Parsons LIS3DH · 3530cc](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_dual_six_pin/example/example_0001/README.md) · Jed Parsons LIS3DH · B1
+<!-- block-examples:end -->

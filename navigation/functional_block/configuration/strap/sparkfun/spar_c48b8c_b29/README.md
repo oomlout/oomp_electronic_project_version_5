@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0941 · ESP8266 Thing Dev](../../../../../../parts/functional_block_configuration_strap/example/example_0941/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_c48b8c_b29](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_c48b8c_b29/README.md)
-
-[![Example from c48b8c](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP8266 Thing Dev · c48b8c](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/README.md) | [B29](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_c48b8c_b29`
+<!-- block-examples:end -->

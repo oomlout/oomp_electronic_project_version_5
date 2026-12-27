@@ -1,27 +1,7 @@
+<!-- block-examples:start -->
+# Connector microsd socket
 
+[Parent function](../../../../../parts/functional_block_connector_microsd_socket/README.md) · [All examples](../../../../../parts/functional_block_connector_microsd_socket/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_connector_microsd_socket_sparkfun](../../../../../parts/functional_block_connector_microsd_socket_sparkfun/README.md)
-
-[![Example from dc4543](../../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_27fb54](spar_27fb54/README.md)
-- [spar_d20234](spar_d20234/README.md)
-- [spar_dc4543](spar_dc4543/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Shifting micro SD · dc4543](../../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Spark Fun Micro SD Sniffer · d20234](../../../../../parts/oomp_project_github_sparkfun_micro_sd_sniffer_spark_fun_micro_sd_sniffer_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_micro_sd_sniffer_spark_fun_micro_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun micro SD Breakout · 27fb54](../../../../../parts/oomp_project_github_sparkfun_micro_sd_transflash_breakout_spark_fun_micro_sd_breakout_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_micro_sd_transflash_breakout_spark_fun_micro_sd_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_microsd_socket_sparkfun`
+<!-- block-examples:end -->

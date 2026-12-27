@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Redboard
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [redboard](README.md)
 
-[functional_block_connector_header_redboard](../../../../../parts/functional_block_connector_header_redboard/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_redboard/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 087d07](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_connector_header_redboard/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE) · 087d07](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md) | [B71](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.html#B71) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B78](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B78) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B61](../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B61) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_redboard/example/example_0001/README.md) · SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE) · B71
+- [example_0002](../../../../../parts/functional_block_connector_header_redboard/example/example_0002/README.md) · SparkFun IoT RedBoard - RP2350 · B61
+<!-- block-examples:end -->

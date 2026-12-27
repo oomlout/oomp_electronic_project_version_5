@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adc
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [data_conversion](../README.md) / [adc](README.md)
 
-[functional_block_data_conversion_adc](../../../../parts/functional_block_data_conversion_adc/README.md)
+[Part record](../../../../parts/functional_block_data_conversion_adc/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 89d6be](../../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [ads1015](ads1015/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADC Block · 89d6be](../../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_edison_adc_block_adc_block_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Ads1015](ads1015/README.md)
+<!-- block-examples:end -->

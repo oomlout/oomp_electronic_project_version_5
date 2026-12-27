@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0040 · Spark Fun Transparent Graphical OLED Breakout](../../../../../../parts/functional_block_configuration_address_bias/example/example_0040/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_0cb288](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_0cb288/README.md)
-
-[![Example from 0cb288](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Transparent Graphical OLED Breakout · 0cb288](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_0cb288`
+<!-- block-examples:end -->

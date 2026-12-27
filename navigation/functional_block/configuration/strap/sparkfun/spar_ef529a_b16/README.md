@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_1088 · SparkFun Serial MP3 Player Shield - MY1690X-16S](../../../../../../parts/functional_block_configuration_strap/example/example_1088/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_ef529a_b16](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_ef529a_b16/README.md)
-
-[![Example from ef529a](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_ef529a_b16`
+<!-- block-examples:end -->

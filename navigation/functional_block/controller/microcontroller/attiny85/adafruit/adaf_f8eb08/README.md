@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller attiny85
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_attiny85/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_attiny85/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATTINY85-20S
+[example_0006 · Adafruit Qualia Driver](../../../../../../../parts/functional_block_controller_microcontroller_attiny85/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_attiny85_adafruit_adaf_f8eb08](../../../../../../../parts/functional_block_controller_microcontroller_attiny85_adafruit_adaf_f8eb08/README.md)
-
-[![Example from f8eb08](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia Driver · f8eb08](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_attiny85_adafruit_adaf_f8eb08`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Attiny13
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [attiny13](README.md)
 
-[functional_block_controller_microcontroller_attiny13](../../../../../parts/functional_block_controller_microcontroller_attiny13/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_attiny13/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from afccff](../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_attiny13/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Christmas Kit · afccff](../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_attiny13/example/example_0001/README.md) · Christmas Kit · B4
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector socket
 
+[Parent function](../../../../../../parts/functional_block_connector_socket/README.md) · [All examples](../../../../../../parts/functional_block_connector_socket/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Socket
+[example_0002 · logic Blocks Battery](../../../../../../parts/functional_block_connector_socket/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_socket_sparkfun_spar_0fc64a](../../../../../../parts/functional_block_connector_socket_sparkfun_spar_0fc64a/README.md)
-
-[![Example from 0fc64a](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks Battery · 0fc64a](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_battery_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_socket_sparkfun_spar_0fc64a`
+<!-- block-examples:end -->

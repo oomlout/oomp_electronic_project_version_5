@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Control contacts
+[example_2398 · Spark Fun PWM Shield](../../../../../../parts/functional_block_connector_header/example/example_2398/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_97870e](../../../../../../parts/functional_block_connector_header_sparkfun_spar_97870e/README.md)
-
-[![Example from 97870e](../../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun PWM Shield · 97870e](../../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_97870e`
+<!-- block-examples:end -->

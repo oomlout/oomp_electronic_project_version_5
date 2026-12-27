@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector modular
 
+[Parent function](../../../../../../parts/functional_block_connector_modular/README.md) · [All examples](../../../../../../parts/functional_block_connector_modular/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Modular
+[example_0022 · Spark Fun Photon Weather Shield](../../../../../../parts/functional_block_connector_modular/example/example_0022/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_modular_sparkfun_spar_6d244f_b25](../../../../../../parts/functional_block_connector_modular_sparkfun_spar_6d244f_b25/README.md)
-
-[![Example from 6d244f](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Photon Weather Shield · 6d244f](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/README.md) | [B25](../../../../../../parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_modular_sparkfun_spar_6d244f_b25`
+<!-- block-examples:end -->

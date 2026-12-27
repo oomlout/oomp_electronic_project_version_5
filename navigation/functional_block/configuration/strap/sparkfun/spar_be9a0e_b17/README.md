@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0927 · Spark Fun 6 Do F LSM6 DSV16 X](../../../../../../parts/functional_block_configuration_strap/example/example_0927/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_be9a0e_b17](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_be9a0e_b17/README.md)
-
-[![Example from be9a0e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun 6 Do F LSM6 DSV16 X · be9a0e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_be9a0e_b17`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0103 · AK9753 Human Movement Sensor](../../../../../../parts/functional_block_configuration_address_bias/example/example_0103/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_f4dc2d_b4](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_f4dc2d_b4/README.md)
-
-[![Example from f4dc2d](../../../../../../parts/oomp_project_github_sparkfun_qwiic_human_presence_sensor_breakout_ak9753_ak9753_human_movement_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_human_presence_sensor_breakout_ak9753_ak9753_human_movement_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AK9753 Human Movement Sensor · f4dc2d](../../../../../../parts/oomp_project_github_sparkfun_qwiic_human_presence_sensor_breakout_ak9753_ak9753_human_movement_sensor_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_qwiic_human_presence_sensor_breakout_ak9753_ak9753_human_movement_sensor_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_f4dc2d_b4`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0008 · picodvi](../../../../../../parts/functional_block_connector_usb/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_0d6455](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_0d6455/README.md)
-
-[![Example from 0d6455](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · 0d6455](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_0d6455`
+<!-- block-examples:end -->

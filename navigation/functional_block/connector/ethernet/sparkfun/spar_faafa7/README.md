@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector ethernet
 
+[Parent function](../../../../../../parts/functional_block_connector_ethernet/README.md) · [All examples](../../../../../../parts/functional_block_connector_ethernet/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ethernet
+[example_0007 · SparkFun Ethernet Adapter for Teensy](../../../../../../parts/functional_block_connector_ethernet/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_ethernet_sparkfun_spar_faafa7](../../../../../../parts/functional_block_connector_ethernet_sparkfun_spar_faafa7/README.md)
-
-[![Example from faafa7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Ethernet Adapter for Teensy · faafa7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_ethernet_sparkfun_spar_faafa7`
+<!-- block-examples:end -->

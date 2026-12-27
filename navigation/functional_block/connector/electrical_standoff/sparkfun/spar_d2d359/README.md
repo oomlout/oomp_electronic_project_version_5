@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector electrical standoff
 
+[Parent function](../../../../../../parts/functional_block_connector_electrical_standoff/README.md) · [All examples](../../../../../../parts/functional_block_connector_electrical_standoff/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Electrical standoff
+[example_0024 · Spark Fun ACS712 Breakout](../../../../../../parts/functional_block_connector_electrical_standoff/example/example_0024/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_electrical_standoff_sparkfun_spar_d2d359](../../../../../../parts/functional_block_connector_electrical_standoff_sparkfun_spar_d2d359/README.md)
-
-[![Example from d2d359](../../../../../../parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ACS712 Breakout · d2d359](../../../../../../parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_electrical_standoff_sparkfun_spar_d2d359`
+<!-- block-examples:end -->

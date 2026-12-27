@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0080 · Adafruit Neo Pixel JST SH Breakout](../../../../../../parts/functional_block_connector_jst/example/example_0080/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_adafruit_adaf_fbeecc_b3](../../../../../../parts/functional_block_connector_jst_adafruit_adaf_fbeecc_b3/README.md)
-
-[![Example from fbeecc](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel JST SH Breakout · fbeecc](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_breakout_pcb_adafruit_neo_pixel_jst_sh_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_adafruit_adaf_fbeecc_b3`
+<!-- block-examples:end -->

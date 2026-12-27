@@ -1,29 +1,9 @@
+<!-- block-examples:start -->
+# Connector feather
 
+[Parent function](../../../../../../parts/functional_block_connector_feather/README.md) · [All examples](../../../../../../parts/functional_block_connector_feather/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Feather
+[example_0010 · Quad Wing](../../../../../../parts/functional_block_connector_feather/example/example_0010/README.md)
 
-**3 boards** · 11 examples · No ideal selected
-
-[functional_block_connector_feather_adafruit_adaf_7ba4da](../../../../../../parts/functional_block_connector_feather_adafruit_adaf_7ba4da/README.md)
-
-[![Example from 7ba4da](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Quad Wing · 7ba4da](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Quad Wing · 7ba4da](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Quad Wing · 7ba4da](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Quad Wing · 7ba4da](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Quad Wing 2x2 · 63ef65](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Quad Wing 2x2 · 63ef65](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Quad Wing 2x2 · 63ef65](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Quad Wing 2x2 · 63ef65](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_quad_wing_2x2_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Triple Wing · 1c2269](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Triple Wing · 1c2269](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Triple Wing · 1c2269](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_wing_proto_doubler_tripler_and_quad_triple_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_feather_adafruit_adaf_7ba4da`
+<!-- block-examples:end -->

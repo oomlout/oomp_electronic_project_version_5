@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0171 · Qwiic MLX90393 Magnetometer](../../../../../../parts/functional_block_configuration_address/example/example_0171/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_408fd1_b6](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_408fd1_b6/README.md)
-
-[![Example from 408fd1](../../../../../../parts/oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic MLX90393 Magnetometer · 408fd1](../../../../../../parts/oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_qwiic_magnetometer_mlx90393_qwiic_mlx90393_magnetometer_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_408fd1_b6`
+<!-- block-examples:end -->

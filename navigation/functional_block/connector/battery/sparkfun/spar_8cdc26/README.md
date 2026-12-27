@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0065 · Qduino Mini](../../../../../../parts/functional_block_connector_battery/example/example_0065/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_8cdc26](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_8cdc26/README.md)
-
-[![Example from 8cdc26](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qduino Mini · 8cdc26](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Qduino Mini · fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_8cdc26`
+<!-- block-examples:end -->

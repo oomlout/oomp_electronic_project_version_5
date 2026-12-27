@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pullup
+[example_0002 · Adafruit EMC2101](../../../../../../parts/functional_block_configuration_pullup/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_pullup_adafruit_adaf_03e6f7_b7](../../../../../../parts/functional_block_configuration_pullup_adafruit_adaf_03e6f7_b7/README.md)
-
-[![Example from 03e6f7](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EMC2101 · 03e6f7](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_pullup_adafruit_adaf_03e6f7_b7`
+<!-- block-examples:end -->

@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Connector barrel
 
+[Parent function](../../../../../../parts/functional_block_connector_barrel/README.md) · [All examples](../../../../../../parts/functional_block_connector_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0010 · Black Board Artemis](../../../../../../parts/functional_block_connector_barrel/example/example_0010/README.md)
 
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_connector_barrel_sparkfun_spar_9ea8de](../../../../../../parts/functional_block_connector_barrel_sparkfun_spar_9ea8de/README.md)
-
-[![Example from 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis · 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Black Board Artemis ATP · 4be990](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-| [Red Board Artemis ATP · f8ee81](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_barrel_sparkfun_spar_9ea8de`
+<!-- block-examples:end -->

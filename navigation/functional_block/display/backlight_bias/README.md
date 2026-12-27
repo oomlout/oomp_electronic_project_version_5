@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Backlight bias
 
-**1 boards** · 9 examples · No ideal selected
+[functional_block](../../README.md) / [display](../README.md) / [backlight_bias](README.md)
 
-[functional_block_display_backlight_bias](../../../../parts/functional_block_display_backlight_bias/README.md)
+[Part record](../../../../parts/functional_block_display_backlight_bias/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from cef1e7](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 9](../../../../parts/functional_block_display_backlight_bias/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B6](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_display_backlight_bias/example/example_0001/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B6
+- [example_0002](../../../../parts/functional_block_display_backlight_bias/example/example_0002/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B10
+- [example_0003](../../../../parts/functional_block_display_backlight_bias/example/example_0003/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B11
+- [example_0004](../../../../parts/functional_block_display_backlight_bias/example/example_0004/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B12
+- [example_0005](../../../../parts/functional_block_display_backlight_bias/example/example_0005/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B13
+- [example_0006](../../../../parts/functional_block_display_backlight_bias/example/example_0006/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B14
+<!-- block-examples:end -->

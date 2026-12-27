@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0029 · Qwiic Shield for Arduino](../../../../../../parts/functional_block_connector_arduino/example/example_0029/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_sparkfun_spar_0b0dff](../../../../../../parts/functional_block_connector_arduino_sparkfun_spar_0b0dff/README.md)
-
-[![Example from 0b0dff](../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Shield for Arduino · 0b0dff](../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_arduino_qwiic_shield_for_arduino_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_sparkfun_spar_0b0dff`
+<!-- block-examples:end -->

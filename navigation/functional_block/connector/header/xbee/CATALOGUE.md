@@ -1,28 +1,16 @@
+<!-- block-examples:start -->
+# Xbee
 
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [xbee](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_connector_header_xbee/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**6 boards** · 6 examples · No ideal selected
+## [Examples · 6](../../../../../parts/functional_block_connector_header_xbee/example/README.md)
 
-[functional_block_connector_header_xbee](../../../../../parts/functional_block_connector_header_xbee/README.md)
-
-[![Example from 6b5ee6](../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Bot · 6b5ee6](../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/README.md) | [B39](../../../../../parts/oomp_project_github_sparkfun_red_bot_with_optical_encoder_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-| [Red Bot · bef3a8](../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/README.md) | [B39](../../../../../parts/oomp_project_github_sparkfun_red_bot_red_bot_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-| [Wireless Motor Driver Shield · 2315f0](../../../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) | [B60](../../../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.html#B60) | layout_001 | proposed |
-| [Spark Fun Digi XBee Arduino Shield Qwiic · 1ac96f](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/README.md) | [B33](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-| [Spark Fun Digi XBee Development Board · 938029](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current/README.md) | [B35](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_development_board_spark_fun_digi_xbee_development_board_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | proposed |
-| [Spark Fun Digi XBee Explorer USB C · 565d7b](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/README.md) | [B16](../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_xbee/example/example_0001/README.md) · Spark Fun Digi XBee Arduino Shield Qwiic · B33
+- [example_0002](../../../../../parts/functional_block_connector_header_xbee/example/example_0002/README.md) · Wireless Motor Driver Shield · B60
+- [example_0003](../../../../../parts/functional_block_connector_header_xbee/example/example_0003/README.md) · Spark Fun Digi XBee Explorer USB C · B16
+- [example_0004](../../../../../parts/functional_block_connector_header_xbee/example/example_0004/README.md) · Red Bot · B39
+- [example_0005](../../../../../parts/functional_block_connector_header_xbee/example/example_0005/README.md) · Spark Fun Digi XBee Development Board · B35
+- [example_0006](../../../../../parts/functional_block_connector_header_xbee/example/example_0006/README.md) · XBee Explorer USB · B8
+<!-- block-examples:end -->

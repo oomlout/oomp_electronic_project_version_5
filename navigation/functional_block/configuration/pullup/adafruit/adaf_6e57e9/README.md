@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pullup
+[example_0019 · floppy featherwing](../../../../../../parts/functional_block_configuration_pullup/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_pullup_adafruit_adaf_6e57e9](../../../../../../parts/functional_block_configuration_pullup_adafruit_adaf_6e57e9/README.md)
-
-[![Example from 6e57e9](../../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [floppy featherwing · 6e57e9](../../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_pullup_adafruit_adaf_6e57e9`
+<!-- block-examples:end -->

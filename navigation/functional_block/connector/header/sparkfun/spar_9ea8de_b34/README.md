@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Paired digital row
+[example_2436 · Black Board Artemis](../../../../../../parts/functional_block_connector_header/example/example_2436/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_9ea8de_b34](../../../../../../parts/functional_block_connector_header_sparkfun_spar_9ea8de_b34/README.md)
-
-[![Example from 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis · 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_9ea8de_b34`
+<!-- block-examples:end -->

@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Clock select
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [configuration](../README.md) / [clock_select](README.md)
 
-[functional_block_configuration_clock_select](../../../../parts/functional_block_configuration_clock_select/README.md)
+[Part record](../../../../parts/functional_block_configuration_clock_select/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from ede1f3](../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_configuration_clock_select/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCF8591 · ede1f3](../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit OV5640 Breakout · 5b44ab](../../../../parts/oomp_project_github_adafruit_adafruit_ov5640_camera_breakout_pcb_adafruit_ov5640_breakout_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_ov5640_camera_breakout_pcb_adafruit_ov5640_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_configuration_clock_select/example/example_0001/README.md) · Adafruit OV5640 Breakout · B8
+- [example_0002](../../../../parts/functional_block_configuration_clock_select/example/example_0002/README.md) · Adafruit PCF8591 · B7
+<!-- block-examples:end -->

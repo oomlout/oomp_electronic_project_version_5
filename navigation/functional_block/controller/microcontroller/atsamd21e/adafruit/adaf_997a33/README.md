@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atsamd21e
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Atsamd21e
+[example_0008 · Adafruit Slider Trinkey](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_997a33](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_997a33/README.md)
-
-[![Example from 997a33](../../../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Slider Trinkey · 997a33](../../../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_997a33`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0183 · Adafruit 5in HDMI Backpack](../../../../../../parts/functional_block_configuration_strap/example/example_0183/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_84953d_b33](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_84953d_b33/README.md)
-
-[![Example from 84953d](../../../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 5in HDMI Backpack · 84953d](../../../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/README.md) | [B33](../../../../../../parts/oomp_project_github_adafruit_adafruit_5_hdmi_backpack_pcb_adafruit_5in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-| [Adafruit 7in HDMI Backpack · fb127e](../../../../../../parts/oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/README.md) | [B37](../../../../../../parts/oomp_project_github_adafruit_adafruit_7_hdmi_backpack_pcb_adafruit_7in_hdmi_backpack_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_84953d_b33`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector modular
 
+[Parent function](../../../../../../parts/functional_block_connector_modular/README.md) · [All examples](../../../../../../parts/functional_block_connector_modular/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Modular
+[example_0008 · sparkfun esp32 environment sensor shield](../../../../../../parts/functional_block_connector_modular/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_modular_sparkfun_spar_0322ac](../../../../../../parts/functional_block_connector_modular_sparkfun_spar_0322ac/README.md)
-
-[![Example from 0322ac](../../../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun esp32 environment sensor shield · 0322ac](../../../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_esp32_environment_sensor_shield_sparkfun_esp32_environment_sensor_shield_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_modular_sparkfun_spar_0322ac`
+<!-- block-examples:end -->

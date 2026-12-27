@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller esp32
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_esp32/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_esp32/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ESP32-C3FH4
+[example_0026 · Adafruit QT Py ESP32 C3](../../../../../../../parts/functional_block_controller_microcontroller_esp32/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_esp32_adafruit_adaf_bb6a49](../../../../../../../parts/functional_block_controller_microcontroller_esp32_adafruit_adaf_bb6a49/README.md)
-
-[![Example from bb6a49](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py ESP32 C3 · bb6a49](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_c3_pcb_adafruit_qt_py_esp32_c3_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_esp32_adafruit_adaf_bb6a49`
+<!-- block-examples:end -->

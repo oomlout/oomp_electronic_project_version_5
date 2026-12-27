@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0131 · Adafruit Neo Trellis M4](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0131/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_adafruit_adaf_726526](../../../../../../parts/functional_block_configuration_resistor_network_adafruit_adaf_726526/README.md)
-
-[![Example from 726526](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Trellis M4 · 726526](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/README.md) | [B33](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trellis_m4_pcb_and_enclosure_adafruit_neo_trellis_m4_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_adafruit_adaf_726526`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0079 · Adafruit Py Gamer](../../../../../../parts/functional_block_connector_usb/example/example_0079/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_6d7cd2](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_6d7cd2/README.md)
-
-[![Example from 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Gamer · 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/README.md) | [B54](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_6d7cd2`
+<!-- block-examples:end -->

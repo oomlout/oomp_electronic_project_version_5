@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0348 · Adafruit Pi TFT+ 3.2in](../../../../../../parts/functional_block_configuration_strap/example/example_0348/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_d9150f](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_d9150f/README.md)
-
-[![Example from d9150f](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi TFT+ 3.2in · d9150f](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_d9150f`
+<!-- block-examples:end -->

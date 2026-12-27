@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0105 · PCA9546 STEMMA QT](../../../../../../parts/functional_block_configuration_address/example/example_0105/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_address_adafruit_adaf_c20efe_b14](../../../../../../parts/functional_block_configuration_address_adafruit_adaf_c20efe_b14/README.md)
-
-[![Example from c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PCA9546 STEMMA QT · c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit GPIO Expander Bonnet · a60268](../../../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_gpio_expander_bonnet_pcbs_adafruit_gpio_expander_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_adafruit_adaf_c20efe_b14`
+<!-- block-examples:end -->

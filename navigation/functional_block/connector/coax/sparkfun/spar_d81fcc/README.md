@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector coax
 
+[Parent function](../../../../../../parts/functional_block_connector_coax/README.md) · [All examples](../../../../../../parts/functional_block_connector_coax/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coax
+[example_0030 · SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic)](../../../../../../parts/functional_block_connector_coax/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_coax_sparkfun_spar_d81fcc](../../../../../../parts/functional_block_connector_coax_sparkfun_spar_d81fcc/README.md)
-
-[![Example from d81fcc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · d81fcc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/README.md) | [B32](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_coax_sparkfun_spar_d81fcc`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0284 · Qwiic Spectral Sensor AS726x](../../../../../../parts/functional_block_connector_contact/example/example_0284/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_80ec79](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_80ec79/README.md)
-
-[![Example from 80ec79](../../../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Spectral Sensor AS726x · 80ec79](../../../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_80ec79`
+<!-- block-examples:end -->

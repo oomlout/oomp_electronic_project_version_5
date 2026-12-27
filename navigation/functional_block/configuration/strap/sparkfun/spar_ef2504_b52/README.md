@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_1073 · Spark Fun Proto Shield Kit](../../../../../../parts/functional_block_configuration_strap/example/example_1073/README.md)
 
-**1 boards** · 3 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_ef2504_b52](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_ef2504_b52/README.md)
-
-[![Example from ef2504](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Proto Shield Kit · ef2504](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B52](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-| [Spark Fun Proto Shield Kit · ef2504](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B53](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B53) | layout_001 | proposed |
-| [Spark Fun Proto Shield Kit · ef2504](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/README.md) | [B54](../../../../../../parts/oomp_project_github_sparkfun_arduino_proto_shield_bare_pcb_spark_fun_proto_shield_kit_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_ef2504_b52`
+<!-- block-examples:end -->

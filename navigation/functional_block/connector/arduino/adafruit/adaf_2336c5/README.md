@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0006 · Proto Screwshield](../../../../../../parts/functional_block_connector_arduino/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_adafruit_adaf_2336c5](../../../../../../parts/functional_block_connector_arduino_adafruit_adaf_2336c5/README.md)
-
-[![Example from 2336c5](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_screwshield_pcb_proto_screwshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_screwshield_pcb_proto_screwshield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Proto Screwshield · 2336c5](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_screwshield_pcb_proto_screwshield_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_screwshield_pcb_proto_screwshield_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_adafruit_adaf_2336c5`
+<!-- block-examples:end -->

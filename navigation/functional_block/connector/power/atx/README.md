@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atx
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [power](../README.md) / [atx](README.md)
 
-[functional_block_connector_power_atx](../../../../../parts/functional_block_connector_power_atx/README.md)
+[Part record](../../../../../parts/functional_block_connector_power_atx/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8a645f](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_power_atx/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Benchtop Power Supply · 8a645f](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_benchtop_power_board_kit_benchtop_power_supply_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_power_atx/example/example_0001/README.md) · Benchtop Power Supply · B10
+<!-- block-examples:end -->

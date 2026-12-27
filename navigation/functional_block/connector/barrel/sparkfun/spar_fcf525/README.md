@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector barrel
 
+[Parent function](../../../../../../parts/functional_block_connector_barrel/README.md) · [All examples](../../../../../../parts/functional_block_connector_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0015 · Spark Fun Stepoko](../../../../../../parts/functional_block_connector_barrel/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_barrel_sparkfun_spar_fcf525](../../../../../../parts/functional_block_connector_barrel_sparkfun_spar_fcf525/README.md)
-
-[![Example from fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B106](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B106) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_barrel_sparkfun_spar_fcf525`
+<!-- block-examples:end -->

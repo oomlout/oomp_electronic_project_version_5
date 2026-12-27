@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Second UART
+[example_2605 · Spark Fun GPS ZED F9 K](../../../../../../parts/functional_block_connector_header/example/example_2605/README.md)
 
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_bd1177](../../../../../../parts/functional_block_connector_header_sparkfun_spar_bd1177/README.md)
-
-[![Example from bd1177](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS ZED F9 K · bd1177](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/README.md) | [B36](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_dead_reckoning_zed_f9_k_spark_fun_gps_zed_f9_k_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-| [Spark Fun ZED F9 R · 47fe07](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [Spark Fun ZED F9 R u FL · 2b6580](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_bd1177`
+<!-- block-examples:end -->

@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Picowbell
 
-**4 boards** · 5 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [picowbell](README.md)
 
-[functional_block_connector_picowbell](../../../../parts/functional_block_connector_picowbell/README.md)
+[Part record](../../../../parts/functional_block_connector_picowbell/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 2174e1](../../../../parts/oomp_project_github_adafruit_adafruit_proto_pi_cowbell_pcb_adafruit_proto_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_proto_pi_cowbell_pcb_adafruit_proto_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../parts/functional_block_connector_picowbell/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Proto Pi Cowbell · 2174e1](../../../../parts/oomp_project_github_adafruit_adafruit_proto_pi_cowbell_pcb_adafruit_proto_pi_cowbell_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_proto_pi_cowbell_pcb_adafruit_proto_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Proto Under Plate Pi Cow Bell · 1e011a](../../../../parts/oomp_project_github_adafruit_adafruit_proto_under_plate_pi_cow_bell_pcb_adafruit_proto_under_plate_pi_cow_bell_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_proto_under_plate_pi_cow_bell_pcb_adafruit_proto_under_plate_pi_cow_bell_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Proto Doubler Pi Cowbell · 95be97](../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/README.md) | [B12](../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-| [Adafruit Terminal Pi Cowbell for Pico · 5d81ff](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_terminal_pi_cowbell_for_pico_adafruit_terminal_pi_cowbell_for_pico_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_picowbell/example/example_0001/README.md) · Adafruit Proto Under Plate Pi Cow Bell · B4
+- [example_0002](../../../../parts/functional_block_connector_picowbell/example/example_0002/README.md) · Adafruit Proto Pi Cowbell · B4
+- [example_0003](../../../../parts/functional_block_connector_picowbell/example/example_0003/README.md) · Adafruit Proto Doubler Pi Cowbell · B12
+- [example_0004](../../../../parts/functional_block_connector_picowbell/example/example_0004/README.md) · Adafruit Proto Doubler Pi Cowbell · B13
+<!-- block-examples:end -->

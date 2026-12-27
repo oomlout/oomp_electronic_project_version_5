@@ -1,23 +1,11 @@
+<!-- block-examples:start -->
+# Type c
 
+[functional_block](../../../README.md) / [connector](../../README.md) / [usb](../README.md) / [type_c](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_connector_usb_type_c/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**1 boards** · 1 examples · No ideal selected
+## More specific functions
 
-[functional_block_connector_usb_type_c](../../../../../parts/functional_block_connector_usb_type_c/README.md)
-
-[![Example from aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [dual_rd](dual_rd/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CP2102N Friend · aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Dual rd](dual_rd/README.md)
+<!-- block-examples:end -->

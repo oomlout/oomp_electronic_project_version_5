@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0206 · Adafruit RA8875 TFT Breakout](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0206/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_adafruit_adaf_a7745b_b8](../../../../../../parts/functional_block_configuration_resistor_network_adafruit_adaf_a7745b_b8/README.md)
-
-[![Example from a7745b](../../../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RA8875 TFT Breakout · a7745b](../../../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_adafruit_adaf_a7745b_b8`
+<!-- block-examples:end -->

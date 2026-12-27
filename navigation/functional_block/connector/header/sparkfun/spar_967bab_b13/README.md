@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_2389 · MPR121 Breakout](../../../../../../parts/functional_block_connector_header/example/example_2389/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_967bab_b13](../../../../../../parts/functional_block_connector_header_sparkfun_spar_967bab_b13/README.md)
-
-[![Example from 967bab](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MPR121 Breakout · 967bab](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_breakout_mpr121_breakout_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_967bab_b13`
+<!-- block-examples:end -->

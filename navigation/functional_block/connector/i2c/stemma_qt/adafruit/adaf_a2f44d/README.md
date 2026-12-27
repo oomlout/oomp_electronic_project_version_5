@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0129 · Adafruit AS7343 14 Channel Light Color Sensor Breakout](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0129/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_a2f44d](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_a2f44d/README.md)
-
-[![Example from a2f44d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_as7343_14_channel_light_color_sensor_pcb_adafruit_as7343_14_channel_light_color_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_as7343_14_channel_light_color_sensor_pcb_adafruit_as7343_14_channel_light_color_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AS7343 14 Channel Light Color Sensor Breakout · a2f44d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_as7343_14_channel_light_color_sensor_pcb_adafruit_as7343_14_channel_light_color_sensor_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_as7343_14_channel_light_color_sensor_pcb_adafruit_as7343_14_channel_light_color_sensor_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_a2f44d`
+<!-- block-examples:end -->

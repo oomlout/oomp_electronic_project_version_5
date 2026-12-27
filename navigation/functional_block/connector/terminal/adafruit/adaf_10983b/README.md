@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0006 · INA219 Feather Wing](../../../../../../parts/functional_block_connector_terminal/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_adafruit_adaf_10983b](../../../../../../parts/functional_block_connector_terminal_adafruit_adaf_10983b/README.md)
-
-[![Example from 10983b](../../../../../../parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [INA219 Feather Wing · 10983b](../../../../../../parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_ina219_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_adafruit_adaf_10983b`
+<!-- block-examples:end -->

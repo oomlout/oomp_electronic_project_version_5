@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega48
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega48/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega48/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA48-10PI
+[example_0001 · Conway Game of Life 1.3](../../../../../../../parts/functional_block_controller_microcontroller_atmega48/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega48_adafruit_adaf_27263e](../../../../../../../parts/functional_block_controller_microcontroller_atmega48_adafruit_adaf_27263e/README.md)
-
-[![Example from 27263e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Conway Game of Life 1.3 · 27263e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/README.md) | [B17](../../../../../../../parts/oomp_project_github_adafruit_adafruit_conway_game_of_life_kit_conway_game_of_life_1_3_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega48_adafruit_adaf_27263e`
+<!-- block-examples:end -->

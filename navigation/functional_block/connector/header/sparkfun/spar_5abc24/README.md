@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Control and status
+[example_1932 · Serial LCD Kit](../../../../../../parts/functional_block_connector_header/example/example_1932/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_5abc24](../../../../../../parts/functional_block_connector_header_sparkfun_spar_5abc24/README.md)
-
-[![Example from 5abc24](../../../../../../parts/oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Serial LCD Kit · 5abc24](../../../../../../parts/oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_serial_lcd_kit_serial_lcd_kit_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_5abc24`
+<!-- block-examples:end -->

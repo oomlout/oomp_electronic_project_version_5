@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector barrel
 
+[Parent function](../../../../../../parts/functional_block_connector_barrel/README.md) · [All examples](../../../../../../parts/functional_block_connector_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0012 · Spark Fun Free So C2](../../../../../../parts/functional_block_connector_barrel/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_barrel_sparkfun_spar_c8cbe4](../../../../../../parts/functional_block_connector_barrel_sparkfun_spar_c8cbe4/README.md)
-
-[![Example from c8cbe4](../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Free So C2 · c8cbe4](../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B56](../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_barrel_sparkfun_spar_c8cbe4`
+<!-- block-examples:end -->

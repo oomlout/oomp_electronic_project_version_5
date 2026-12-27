@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller ch552g
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_ch552g/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_ch552g/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# CH552G
+[example_0002 · CH552 type C Power Delivery](../../../../../../../parts/functional_block_controller_microcontroller_ch552g/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_ch552g_adafruit_adaf_52a5d4](../../../../../../../parts/functional_block_controller_microcontroller_ch552g_adafruit_adaf_52a5d4/README.md)
-
-[![Example from 52a5d4](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH552 type C Power Delivery · 52a5d4](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B7](../../../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_ch552g_adafruit_adaf_52a5d4`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bluepill USB and I/O
+[example_1292 · STM32F103 Bluepill](../../../../../../parts/functional_block_connector_header/example/example_1292/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_hanqaqa_hanq_d245e1](../../../../../../parts/functional_block_connector_header_hanqaqa_hanq_d245e1/README.md)
-
-[![Example from d245e1](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [STM32F103 Bluepill · d245e1](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md) | [B12](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_hanqaqa_hanq_d245e1`
+<!-- block-examples:end -->

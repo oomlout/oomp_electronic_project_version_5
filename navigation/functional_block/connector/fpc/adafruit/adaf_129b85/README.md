@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector fpc
 
+[Parent function](../../../../../../parts/functional_block_connector_fpc/README.md) · [All examples](../../../../../../parts/functional_block_connector_fpc/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fpc
+[example_0001 · Adafruit DPI Kippah](../../../../../../parts/functional_block_connector_fpc/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_fpc_adafruit_adaf_129b85](../../../../../../parts/functional_block_connector_fpc_adafruit_adaf_129b85/README.md)
-
-[![Example from 129b85](../../../../../../parts/oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DPI Kippah · 129b85](../../../../../../parts/oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/README.md) | [B23](../../../../../../parts/oomp_project_github_adafruit_adafruit_dpi_kippah_pcb_adafruit_dpi_kippah_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_fpc_adafruit_adaf_129b85`
+<!-- block-examples:end -->

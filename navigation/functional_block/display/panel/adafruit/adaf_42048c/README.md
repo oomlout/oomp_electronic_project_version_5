@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display panel
 
+[Parent function](../../../../../../parts/functional_block_display_panel/README.md) · [All examples](../../../../../../parts/functional_block_display_panel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LCD panel 240 x 320
+[example_0014 · Adafruit 2.4in TFT Breakout](../../../../../../parts/functional_block_display_panel/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_panel_adafruit_adaf_42048c](../../../../../../parts/functional_block_display_panel_adafruit_adaf_42048c/README.md)
-
-[![Example from 42048c](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_breakout_pcb_adafruit_2_4in_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_breakout_pcb_adafruit_2_4in_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 2.4in TFT Breakout · 42048c](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_breakout_pcb_adafruit_2_4in_tft_breakout_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_4_tft_breakout_pcb_adafruit_2_4in_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_panel_adafruit_adaf_42048c`
+<!-- block-examples:end -->

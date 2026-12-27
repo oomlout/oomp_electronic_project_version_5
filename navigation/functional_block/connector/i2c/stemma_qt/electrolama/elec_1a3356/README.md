@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Stemma qt
+[example_0207 · OSHCamp 2023 Badge](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0207/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_electrolama_elec_1a3356](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_electrolama_elec_1a3356/README.md)
-
-[![Example from 1a3356](../../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OSHCamp 2023 Badge · 1a3356](../../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/README.md) | [B32](../../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_electrolama_elec_1a3356`
+<!-- block-examples:end -->

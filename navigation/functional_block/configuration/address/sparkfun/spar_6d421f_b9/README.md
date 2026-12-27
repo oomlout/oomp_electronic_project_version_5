@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0197 · Spark Fun Color Sensor OPT4048](../../../../../../parts/functional_block_configuration_address/example/example_0197/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_6d421f_b9](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_6d421f_b9/README.md)
-
-[![Example from 6d421f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Color Sensor OPT4048 · 6d421f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Spark Fun Color Sensor OPT4048 Mini · b0346a](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_mini_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tristimulus_color_sensor_opt4048_spark_fun_color_sensor_opt4048_mini_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_6d421f_b9`
+<!-- block-examples:end -->

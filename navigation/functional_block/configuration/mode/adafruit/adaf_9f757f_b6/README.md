@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration mode
 
+[Parent function](../../../../../../parts/functional_block_configuration_mode/README.md) · [All examples](../../../../../../parts/functional_block_configuration_mode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus selection
+[example_0025 · Adafruit 2.8 inch TFT w Capacitive Touch](../../../../../../parts/functional_block_configuration_mode/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_mode_adafruit_adaf_9f757f_b6](../../../../../../parts/functional_block_configuration_mode_adafruit_adaf_9f757f_b6/README.md)
-
-[![Example from 9f757f](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_with_capacitive_touch_pcb_adafruit_2_8_inch_tft_w_capacitive_touch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_with_capacitive_touch_pcb_adafruit_2_8_inch_tft_w_capacitive_touch_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 2.8 inch TFT w Capacitive Touch · 9f757f](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_with_capacitive_touch_pcb_adafruit_2_8_inch_tft_w_capacitive_touch_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_with_capacitive_touch_pcb_adafruit_2_8_inch_tft_w_capacitive_touch_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_mode_adafruit_adaf_9f757f_b6`
+<!-- block-examples:end -->

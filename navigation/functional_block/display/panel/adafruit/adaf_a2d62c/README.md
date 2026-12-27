@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display panel
 
+[Parent function](../../../../../../parts/functional_block_display_panel/README.md) · [All examples](../../../../../../parts/functional_block_display_panel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LCD panel 240 x 135
+[example_0030 · Adafruit Feather ESP32 S2rse TFT](../../../../../../parts/functional_block_display_panel/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_panel_adafruit_adaf_a2d62c](../../../../../../parts/functional_block_display_panel_adafruit_adaf_a2d62c/README.md)
-
-[![Example from a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather ESP32 S2rse TFT · a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_panel_adafruit_adaf_a2d62c`
+<!-- block-examples:end -->

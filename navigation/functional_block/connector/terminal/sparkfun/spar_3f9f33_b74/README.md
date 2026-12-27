@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0182 · Ei Bot Board](../../../../../../parts/functional_block_connector_terminal/example/example_0182/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_sparkfun_spar_3f9f33_b74](../../../../../../parts/functional_block_connector_terminal_sparkfun_spar_3f9f33_b74/README.md)
-
-[![Example from 3f9f33](../../../../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ei Bot Board · 3f9f33](../../../../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/README.md) | [B74](../../../../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/oomp_normalized/presentation/functional_blocks.html#B74) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_sparkfun_spar_3f9f33_b74`
+<!-- block-examples:end -->

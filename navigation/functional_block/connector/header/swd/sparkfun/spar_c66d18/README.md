@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header swd
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_swd/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_swd/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Swd
+[example_0037 · F9 P Carrier Board](../../../../../../../parts/functional_block_connector_header_swd/example/example_0037/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_swd_sparkfun_spar_c66d18](../../../../../../../parts/functional_block_connector_header_swd_sparkfun_spar_c66d18/README.md)
-
-[![Example from c66d18](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [F9 P Carrier Board · c66d18](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/README.md) | [B41](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_swd_sparkfun_spar_c66d18`
+<!-- block-examples:end -->

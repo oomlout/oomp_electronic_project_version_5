@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0144 · Adafruit MONSTER M4 SK](../../../../../../parts/functional_block_connector_usb/example/example_0144/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_c32ede](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_c32ede/README.md)
-
-[![Example from c32ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MONSTER M4 SK · c32ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/README.md) | [B60](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.html#B60) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_c32ede`
+<!-- block-examples:end -->

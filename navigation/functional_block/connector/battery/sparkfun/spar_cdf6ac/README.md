@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0074 · Spark Fun Red Stick](../../../../../../parts/functional_block_connector_battery/example/example_0074/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_cdf6ac](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_cdf6ac/README.md)
-
-[![Example from cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Red Stick · cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_cdf6ac`
+<!-- block-examples:end -->

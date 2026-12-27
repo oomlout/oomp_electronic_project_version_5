@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0011 · Adafruit TSMP96000 Code Learning IR Breakout](../../../../../../parts/functional_block_connector_contact/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_adafruit_adaf_204662](../../../../../../parts/functional_block_connector_contact_adafruit_adaf_204662/README.md)
-
-[![Example from 204662](../../../../../../parts/oomp_project_github_adafruit_adafruit_tsmp96000_breakout_pcb_adafruit_tsmp96000_code_learning_ir_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tsmp96000_breakout_pcb_adafruit_tsmp96000_code_learning_ir_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TSMP96000 Code Learning IR Breakout · 204662](../../../../../../parts/oomp_project_github_adafruit_adafruit_tsmp96000_breakout_pcb_adafruit_tsmp96000_code_learning_ir_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_tsmp96000_breakout_pcb_adafruit_tsmp96000_code_learning_ir_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_adafruit_adaf_204662`
+<!-- block-examples:end -->

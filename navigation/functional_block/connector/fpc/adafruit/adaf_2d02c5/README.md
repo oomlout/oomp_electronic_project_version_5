@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector fpc
 
+[Parent function](../../../../../../parts/functional_block_connector_fpc/README.md) · [All examples](../../../../../../parts/functional_block_connector_fpc/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fpc
+[example_0009 · 0.5mm 4 pin](../../../../../../parts/functional_block_connector_fpc/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_fpc_adafruit_adaf_2d02c5](../../../../../../parts/functional_block_connector_fpc_adafruit_adaf_2d02c5/README.md)
-
-[![Example from 2d02c5](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [0.5mm 4 pin · 2d02c5](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_0_5mm_4_pin_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_fpc_adafruit_adaf_2d02c5`
+<!-- block-examples:end -->

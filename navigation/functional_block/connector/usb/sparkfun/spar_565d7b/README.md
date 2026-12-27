@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# USB configuration
+[example_0255 · Spark Fun Digi XBee Explorer USB C](../../../../../../parts/functional_block_connector_usb/example/example_0255/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_565d7b](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_565d7b/README.md)
-
-[![Example from 565d7b](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Digi XBee Explorer USB C · 565d7b](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_565d7b`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0951 · Spark Fun Qwiic CO2 Sensor XENSIV PAS](../../../../../../parts/functional_block_configuration_strap/example/example_0951/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_c686ca_b11](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_c686ca_b11/README.md)
-
-[![Example from c686ca](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic CO2 Sensor XENSIV PAS · c686ca](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_c686ca_b11`
+<!-- block-examples:end -->

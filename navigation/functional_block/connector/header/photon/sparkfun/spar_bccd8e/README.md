@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header photon
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_photon/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_photon/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Photon
+[example_0003 · Photon Micro OLED Shield](../../../../../../../parts/functional_block_connector_header_photon/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_photon_sparkfun_spar_bccd8e](../../../../../../../parts/functional_block_connector_header_photon_sparkfun_spar_bccd8e/README.md)
-
-[![Example from bccd8e](../../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Micro OLED Shield · bccd8e](../../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_photon_sparkfun_spar_bccd8e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector electrical standoff
 
+[Parent function](../../../../../../parts/functional_block_connector_electrical_standoff/README.md) · [All examples](../../../../../../parts/functional_block_connector_electrical_standoff/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Electrical standoff
+[example_0035 · Solderable Breadboard Large](../../../../../../parts/functional_block_connector_electrical_standoff/example/example_0035/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_electrical_standoff_sparkfun_spar_f65a9d_b12](../../../../../../parts/functional_block_connector_electrical_standoff_sparkfun_spar_f65a9d_b12/README.md)
-
-[![Example from 8d06c1](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Solderable Breadboard Large · 8d06c1](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_electrical_standoff_sparkfun_spar_f65a9d_b12`
+<!-- block-examples:end -->

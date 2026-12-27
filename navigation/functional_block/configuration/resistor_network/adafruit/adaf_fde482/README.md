@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0303 · Adafruit TMP119 Temperature Sensor](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0303/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_adafruit_adaf_fde482](../../../../../../parts/functional_block_configuration_resistor_network_adafruit_adaf_fde482/README.md)
-
-[![Example from fde482](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMP119 Temperature Sensor · fde482](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmp119_temperature_sensor_pcb_adafruit_tmp119_temperature_sensor_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_adafruit_adaf_fde482`
+<!-- block-examples:end -->

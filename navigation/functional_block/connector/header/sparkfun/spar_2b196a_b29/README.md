@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Winding outputs
+[example_1597 · Easy Driver](../../../../../../parts/functional_block_connector_header/example/example_1597/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_2b196a_b29](../../../../../../parts/functional_block_connector_header_sparkfun_spar_2b196a_b29/README.md)
-
-[![Example from 2b196a](../../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Easy Driver · 2b196a](../../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/README.md) | [B29](../../../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_2b196a_b29`
+<!-- block-examples:end -->

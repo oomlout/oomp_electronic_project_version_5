@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector castellated
 
+[Parent function](../../../../../../parts/functional_block_connector_castellated/README.md) · [All examples](../../../../../../parts/functional_block_connector_castellated/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Castellated
+[example_0023 · Io T Button with Neo Pixel BFF](../../../../../../parts/functional_block_connector_castellated/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_castellated_adafruit_adaf_eb3fd2](../../../../../../parts/functional_block_connector_castellated_adafruit_adaf_eb3fd2/README.md)
-
-[![Example from eb3fd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Io T Button with Neo Pixel BFF · eb3fd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_castellated_adafruit_adaf_eb3fd2`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Psoc5
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [psoc5](README.md)
 
-[functional_block_controller_microcontroller_psoc5](../../../../../parts/functional_block_controller_microcontroller_psoc5/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_psoc5/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c8cbe4](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_psoc5/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Free So C2 · c8cbe4](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_psoc5/example/example_0001/README.md) · Spark Fun Free So C2 · B5
+<!-- block-examples:end -->

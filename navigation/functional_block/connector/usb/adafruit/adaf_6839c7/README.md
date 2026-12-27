@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# USB C input
+[example_0073 · Adafruit bq25185 with 5 V Boost Breakout](../../../../../../parts/functional_block_connector_usb/example/example_0073/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_6839c7](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_6839c7/README.md)
-
-[![Example from 6839c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit bq25185 with 5 V Boost Breakout · 6839c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq25185_with_5_v_boost_pcb_adafruit_bq25185_with_5_v_boost_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_6839c7`
+<!-- block-examples:end -->

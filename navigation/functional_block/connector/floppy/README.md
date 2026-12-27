@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Floppy
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [floppy](README.md)
 
-[functional_block_connector_floppy](../../../../parts/functional_block_connector_floppy/README.md)
+[Part record](../../../../parts/functional_block_connector_floppy/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 69c5d7](../../../../parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_connector_floppy/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Floppy Feather Wing · 69c5d7](../../../../parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/README.md) | [B7](../../../../parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_floppy/example/example_0001/README.md) · Adafruit Floppy Feather Wing · B7
+<!-- block-examples:end -->

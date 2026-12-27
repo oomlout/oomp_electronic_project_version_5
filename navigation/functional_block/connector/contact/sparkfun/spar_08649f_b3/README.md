@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0117 · Lu Mini 8 X8](../../../../../../parts/functional_block_connector_contact/example/example_0117/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_08649f_b3](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_08649f_b3/README.md)
-
-[![Example from 08649f](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lu Mini 8 X8 · 08649f](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Lu Mini 8 X8 · 08649f](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_lumini_8x8_lu_mini_8_x8_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_08649f_b3`
+<!-- block-examples:end -->

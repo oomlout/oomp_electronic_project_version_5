@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0025 · Adafruit tfttouchshield](../../../../../../parts/functional_block_connector_arduino/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_adafruit_adaf_f142cf](../../../../../../parts/functional_block_connector_arduino_adafruit_adaf_f142cf/README.md)
-
-[![Example from f142cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit tfttouchshield · f142cf](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tfttouchshield_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_adafruit_adaf_f142cf`
+<!-- block-examples:end -->

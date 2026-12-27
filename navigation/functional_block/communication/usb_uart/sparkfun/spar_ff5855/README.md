@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart
 
+[Parent function](../../../../../../parts/functional_block_communication_usb_uart/README.md) · [All examples](../../../../../../parts/functional_block_communication_usb_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# USB serial bridge
+[example_0006 · Base Block](../../../../../../parts/functional_block_communication_usb_uart/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_sparkfun_spar_ff5855](../../../../../../parts/functional_block_communication_usb_uart_sparkfun_spar_ff5855/README.md)
-
-[![Example from ff5855](../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Base Block · ff5855](../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_sparkfun_spar_ff5855`
+<!-- block-examples:end -->

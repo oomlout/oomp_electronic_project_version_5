@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega328
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA328P
+[example_0043 · Qwiic Open Log](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/example_0043/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega328_sparkfun_spar_eb0a75](../../../../../../../parts/functional_block_controller_microcontroller_atmega328_sparkfun_spar_eb0a75/README.md)
-
-[![Example from eb0a75](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Open Log · eb0a75](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_open_log_qwiic_open_log_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega328_sparkfun_spar_eb0a75`
+<!-- block-examples:end -->

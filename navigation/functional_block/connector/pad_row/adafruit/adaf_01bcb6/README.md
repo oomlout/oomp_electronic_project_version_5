@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector pad row
 
+[Parent function](../../../../../../parts/functional_block_connector_pad_row/README.md) · [All examples](../../../../../../parts/functional_block_connector_pad_row/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pad row
+[example_0001 · Adafruit Neo Pixel 8 Stick](../../../../../../parts/functional_block_connector_pad_row/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_pad_row_adafruit_adaf_01bcb6](../../../../../../parts/functional_block_connector_pad_row_adafruit_adaf_01bcb6/README.md)
-
-[![Example from 01bcb6](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel 8 Stick · 01bcb6](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_neo_pixel_sticks_adafruit_neo_pixel_8_stick_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_pad_row_adafruit_adaf_01bcb6`
+<!-- block-examples:end -->

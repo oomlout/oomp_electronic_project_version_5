@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector modular
 
+[Parent function](../../../../../../parts/functional_block_connector_modular/README.md) · [All examples](../../../../../../parts/functional_block_connector_modular/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Modular
+[example_0010 · Spark Fun Load Sensor Combinator](../../../../../../parts/functional_block_connector_modular/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_modular_sparkfun_spar_06c65d](../../../../../../parts/functional_block_connector_modular_sparkfun_spar_06c65d/README.md)
-
-[![Example from 06c65d](../../../../../../parts/oomp_project_github_sparkfun_load_sensor_combinator_spark_fun_load_sensor_combinator_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_load_sensor_combinator_spark_fun_load_sensor_combinator_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Load Sensor Combinator · 06c65d](../../../../../../parts/oomp_project_github_sparkfun_load_sensor_combinator_spark_fun_load_sensor_combinator_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_load_sensor_combinator_spark_fun_load_sensor_combinator_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_modular_sparkfun_spar_06c65d`
+<!-- block-examples:end -->

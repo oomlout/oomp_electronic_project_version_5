@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0090 · Adafruit AD849x Thermo](../../../../../../parts/functional_block_connector_terminal/example/example_0090/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_adafruit_adaf_9e6547](../../../../../../parts/functional_block_connector_terminal_adafruit_adaf_9e6547/README.md)
-
-[![Example from 9e6547](../../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AD849x Thermo · 9e6547](../../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_adafruit_adaf_9e6547`
+<!-- block-examples:end -->

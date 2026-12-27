@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration output pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_output_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_output_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output pullup
+[example_0005 · Adafruit ADXL343 ADT7410 Featherwing](../../../../../../parts/functional_block_configuration_output_pullup/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_output_pullup_adafruit_adaf_abc215_b9](../../../../../../parts/functional_block_configuration_output_pullup_adafruit_adaf_abc215_b9/README.md)
-
-[![Example from abc215](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADXL343 ADT7410 Featherwing · abc215](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_adxl343_adt7410_featherwing_pcb_adafruit_adxl343_adt7410_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_output_pullup_adafruit_adaf_abc215_b9`
+<!-- block-examples:end -->

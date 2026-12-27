@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0144 · Spark Fun Qwiic Bus Endpoint](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0144/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_af47ff](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_af47ff/README.md)
-
-[![Example from af47ff](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Bus Endpoint · af47ff](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_af47ff`
+<!-- block-examples:end -->

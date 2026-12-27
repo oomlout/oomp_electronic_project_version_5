@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0359 · Spectacle LED Control Board](../../../../../../parts/functional_block_connector_usb/example/example_0359/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_d4099b](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_d4099b/README.md)
-
-[![Example from d4099b](../../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectacle LED Control Board · d4099b](../../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_d4099b`
+<!-- block-examples:end -->

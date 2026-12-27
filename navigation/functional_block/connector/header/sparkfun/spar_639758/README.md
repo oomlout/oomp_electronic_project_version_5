@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Selectable OLED bus
+[example_1983 · Spark Fun Micro OLED Breakout](../../../../../../parts/functional_block_connector_header/example/example_1983/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_639758](../../../../../../parts/functional_block_connector_header_sparkfun_spar_639758/README.md)
-
-[![Example from 639758](../../../../../../parts/oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro OLED Breakout · 639758](../../../../../../parts/oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_639758`
+<!-- block-examples:end -->

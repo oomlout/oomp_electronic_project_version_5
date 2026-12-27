@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector uart
 
+[Parent function](../../../../../../parts/functional_block_connector_uart/README.md) · [All examples](../../../../../../parts/functional_block_connector_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+[example_0005 · Adafruit USB Serial Char LCD](../../../../../../parts/functional_block_connector_uart/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_uart_adafruit_adaf_ae0438](../../../../../../parts/functional_block_connector_uart_adafruit_adaf_ae0438/README.md)
-
-[![Example from ae0438](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Serial Char LCD · ae0438](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_uart_adafruit_adaf_ae0438`
+<!-- block-examples:end -->

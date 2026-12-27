@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Boot
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [configuration](../README.md) / [boot](README.md)
 
-[functional_block_configuration_boot](../../../../parts/functional_block_configuration_boot/README.md)
+[Part record](../../../../parts/functional_block_configuration_boot/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from cef1e7](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_configuration_boot/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B19](../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_configuration_boot/example/example_0001/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B19
+<!-- block-examples:end -->

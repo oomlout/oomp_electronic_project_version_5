@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlc5940
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [display](../../README.md) / [led_driver](../README.md) / [tlc5940](README.md)
 
-[functional_block_display_led_driver_tlc5940](../../../../../parts/functional_block_display_led_driver_tlc5940/README.md)
+[Part record](../../../../../parts/functional_block_display_led_driver_tlc5940/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 97870e](../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_display_led_driver_tlc5940/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun PWM Shield · 97870e](../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_display_led_driver_tlc5940/example/example_0001/README.md) · Spark Fun PWM Shield · B2
+<!-- block-examples:end -->

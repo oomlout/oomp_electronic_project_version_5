@@ -1,29 +1,7 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega32u4
 
+[Parent function](../../../../../../parts/functional_block_controller_microcontroller_atmega32u4/README.md) · [All examples](../../../../../../parts/functional_block_controller_microcontroller_atmega32u4/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sparkfun
-
-**4 boards** · 4 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega32u4_sparkfun](../../../../../../parts/functional_block_controller_microcontroller_atmega32u4_sparkfun/README.md)
-
-[![Example from a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [spar_30d43c](spar_30d43c/README.md)
-- [spar_82f4ff](spar_82f4ff/README.md)
-- [spar_a8c1f3](spar_a8c1f3/README.md)
-- [spar_b245f0](spar_b245f0/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad USB Plus Standalone · a8c1f3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [makey makey · b245f0](../../../../../../parts/oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Arduino Fio · 82f4ff](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Lily Pad Proto Snap Plus · 30d43c](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega32u4_sparkfun`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0077 · Uh Oh Battery Indicator](../../../../../../parts/functional_block_connector_battery/example/example_0077/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_e8110e](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_e8110e/README.md)
-
-[![Example from e8110e](../../../../../../parts/oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Uh Oh Battery Indicator · e8110e](../../../../../../parts/oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_uh_oh_battery_indicator_uh_oh_battery_indicator_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_e8110e`
+<!-- block-examples:end -->

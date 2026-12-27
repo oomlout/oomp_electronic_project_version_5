@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0288 · Lumenati 4 pack](../../../../../../parts/functional_block_connector_contact/example/example_0288/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_830891_b7_revision_2](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_830891_b7_revision_2/README.md)
-
-[![Example from 830891](../../../../../../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lumenati 4 pack · 830891](../../../../../../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_830891_b7_revision_2`
+<!-- block-examples:end -->

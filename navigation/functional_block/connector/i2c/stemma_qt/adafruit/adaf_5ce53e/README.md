@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0072 · Adafruit TLV493 D](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0072/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_5ce53e](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_5ce53e/README.md)
-
-[![Example from 5ce53e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TLV493 D · 5ce53e](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_tlv493_d_pcb_adafruit_tlv493_d_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_5ce53e`
+<!-- block-examples:end -->

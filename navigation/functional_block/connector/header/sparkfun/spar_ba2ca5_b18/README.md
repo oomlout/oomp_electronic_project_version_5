@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Module contacts
+[example_2593 · electric imp shield](../../../../../../parts/functional_block_connector_header/example/example_2593/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_ba2ca5_b18](../../../../../../parts/functional_block_connector_header_sparkfun_spar_ba2ca5_b18/README.md)
-
-[![Example from ba2ca5](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [electric imp shield · ba2ca5](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_ba2ca5_b18`
+<!-- block-examples:end -->

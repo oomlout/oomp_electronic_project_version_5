@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0846 · WiFly Shield](../../../../../../parts/functional_block_configuration_strap/example/example_0846/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_9b7230_b14](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_9b7230_b14/README.md)
-
-[![Example from 9b7230](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [WiFly Shield · 9b7230](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_9b7230_b14`
+<!-- block-examples:end -->

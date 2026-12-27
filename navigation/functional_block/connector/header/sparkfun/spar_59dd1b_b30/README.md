@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Host BIN1
+[example_1924 · ludus Proto Shield](../../../../../../parts/functional_block_connector_header/example/example_1924/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_59dd1b_b30](../../../../../../parts/functional_block_connector_header_sparkfun_spar_59dd1b_b30/README.md)
-
-[![Example from 59dd1b](../../../../../../parts/oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ludus Proto Shield · 59dd1b](../../../../../../parts/oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Wireless Motor Driver Shield · 2315f0](../../../../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) | [B52](../../../../../../parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/presentation/functional_blocks.html#B52) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_59dd1b_b30`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ADC pair
+[example_1320 · arduino block](../../../../../../parts/functional_block_connector_header/example/example_1320/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_0020e4_b11](../../../../../../parts/functional_block_connector_header_sparkfun_spar_0020e4_b11/README.md)
-
-[![Example from 0020e4](../../../../../../parts/oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [arduino block · 0020e4](../../../../../../parts/oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_edison_arduino_block_arduino_block_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_0020e4_b11`
+<!-- block-examples:end -->

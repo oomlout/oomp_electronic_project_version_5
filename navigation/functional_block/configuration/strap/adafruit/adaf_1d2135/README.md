@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0043 · Adafruit DS2482 S 800 Breakout](../../../../../../parts/functional_block_configuration_strap/example/example_0043/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_adafruit_adaf_1d2135](../../../../../../parts/functional_block_configuration_strap_adafruit_adaf_1d2135/README.md)
-
-[![Example from 1d2135](../../../../../../parts/oomp_project_github_adafruit_adafruit_ds2482_s_800_breakout_pcb_adafruit_ds2482_s_800_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ds2482_s_800_breakout_pcb_adafruit_ds2482_s_800_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS2482 S 800 Breakout · 1d2135](../../../../../../parts/oomp_project_github_adafruit_adafruit_ds2482_s_800_breakout_pcb_adafruit_ds2482_s_800_breakout_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_ds2482_s_800_breakout_pcb_adafruit_ds2482_s_800_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_adafruit_adaf_1d2135`
+<!-- block-examples:end -->

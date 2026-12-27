@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector pico
 
+[Parent function](../../../../../../parts/functional_block_connector_pico/README.md) · [All examples](../../../../../../parts/functional_block_connector_pico/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pico
+[example_0001 · Adafruit RP2040 Tester Brains](../../../../../../parts/functional_block_connector_pico/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_pico_adafruit_adaf_2b4cf7](../../../../../../parts/functional_block_connector_pico_adafruit_adaf_2b4cf7/README.md)
-
-[![Example from 2b4cf7](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RP2040 Tester Brains · 2b4cf7](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_pico_adafruit_adaf_2b4cf7`
+<!-- block-examples:end -->

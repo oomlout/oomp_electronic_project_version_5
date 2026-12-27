@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# HX711 clock and data
+[example_1310 · HX711 Load Cell](../../../../../../parts/functional_block_connector_header/example/example_1310/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_soldered_electronics_sold_6af9ea](../../../../../../parts/functional_block_connector_header_soldered_electronics_sold_6af9ea/README.md)
-
-[![Example from 6af9ea](../../../../../../parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [HX711 Load Cell · 6af9ea](../../../../../../parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/README.md) | [B6](../../../../../../parts/oomp_project_github_soldered_electronics_load_cell_ampfilier_hx711_board_hardware_design_sensor_load_cell_hx711_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_soldered_electronics_sold_6af9ea`
+<!-- block-examples:end -->

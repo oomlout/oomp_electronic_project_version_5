@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address options
+[example_0019 · Adafruit IS31 FL3731 Breakout](../../../../../../parts/functional_block_configuration_address/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_adafruit_adaf_2bd9c4](../../../../../../parts/functional_block_configuration_address_adafruit_adaf_2bd9c4/README.md)
-
-[![Example from 2bd9c4](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit IS31 FL3731 Breakout · 2bd9c4](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_adafruit_adaf_2bd9c4`
+<!-- block-examples:end -->

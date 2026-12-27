@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I²C access + SPI access + UART serial
+[example_3019 · Qduino Mini](../../../../../../parts/functional_block_connector_header/example/example_3019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_fa74d4](../../../../../../parts/functional_block_connector_header_sparkfun_spar_fa74d4/README.md)
-
-[![Example from fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qduino Mini · fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B19](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_fa74d4`
+<!-- block-examples:end -->

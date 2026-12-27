@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Teensy
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [host](../README.md) / [teensy](README.md)
 
-[functional_block_connector_host_teensy](../../../../../parts/functional_block_connector_host_teensy/README.md)
+[Part record](../../../../../parts/functional_block_connector_host_teensy/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 499383](../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_host_teensy/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Teensy 3 1 XBee Adapter · 499383](../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) | [B15](../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_host_teensy/example/example_0001/README.md) · Teensy 3 1 XBee Adapter · B15
+<!-- block-examples:end -->

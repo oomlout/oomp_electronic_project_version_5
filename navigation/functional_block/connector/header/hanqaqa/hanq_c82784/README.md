@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# External input
+[example_1291 · ATmega328P Arduino Uno](../../../../../../parts/functional_block_connector_header/example/example_1291/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_hanqaqa_hanq_c82784](../../../../../../parts/functional_block_connector_header_hanqaqa_hanq_c82784/README.md)
-
-[![Example from c82784](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega328P Arduino Uno · c82784](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md) | [B18](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_hanqaqa_hanq_c82784`
+<!-- block-examples:end -->

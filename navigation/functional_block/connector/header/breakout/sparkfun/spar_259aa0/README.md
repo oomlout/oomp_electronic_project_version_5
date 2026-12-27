@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header breakout
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_breakout/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_breakout/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Breakout
+[example_0001 · A111 Pulsed Radar Breakout](../../../../../../../parts/functional_block_connector_header_breakout/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_breakout_sparkfun_spar_259aa0](../../../../../../../parts/functional_block_connector_header_breakout_sparkfun_spar_259aa0/README.md)
-
-[![Example from 259aa0](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [A111 Pulsed Radar Breakout · 259aa0](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_breakout_sparkfun_spar_259aa0`
+<!-- block-examples:end -->

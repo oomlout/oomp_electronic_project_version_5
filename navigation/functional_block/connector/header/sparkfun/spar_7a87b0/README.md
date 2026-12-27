@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RTC backup
+[example_2154 · cryptoshield](../../../../../../parts/functional_block_connector_header/example/example_2154/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_7a87b0](../../../../../../parts/functional_block_connector_header_sparkfun_spar_7a87b0/README.md)
-
-[![Example from 7a87b0](../../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptoshield · 7a87b0](../../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_7a87b0`
+<!-- block-examples:end -->

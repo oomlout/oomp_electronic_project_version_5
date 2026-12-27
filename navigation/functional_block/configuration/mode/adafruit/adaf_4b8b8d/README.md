@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration mode
 
+[Parent function](../../../../../../parts/functional_block_configuration_mode/README.md) · [All examples](../../../../../../parts/functional_block_configuration_mode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shared gain
+[example_0012 · Adafruit MAX98357 Breakout Stereo](../../../../../../parts/functional_block_configuration_mode/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_mode_adafruit_adaf_4b8b8d](../../../../../../parts/functional_block_configuration_mode_adafruit_adaf_4b8b8d/README.md)
-
-[![Example from 4b8b8d](../../../../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX98357 Breakout Stereo · 4b8b8d](../../../../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_mode_adafruit_adaf_4b8b8d`
+<!-- block-examples:end -->

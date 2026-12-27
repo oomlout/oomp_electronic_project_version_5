@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector host photon
 
+[Parent function](../../../../../../../parts/functional_block_connector_host_photon/README.md) · [All examples](../../../../../../../parts/functional_block_connector_host_photon/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Photon
+[example_0002 · Photon Battery Shield](../../../../../../../parts/functional_block_connector_host_photon/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_host_photon_sparkfun_spar_3523b4](../../../../../../../parts/functional_block_connector_host_photon_sparkfun_spar_3523b4/README.md)
-
-[![Example from 3523b4](../../../../../../../parts/oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Photon Battery Shield · 3523b4](../../../../../../../parts/oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_host_photon_sparkfun_spar_3523b4`
+<!-- block-examples:end -->

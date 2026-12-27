@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0732 · Spark Fun Ardumoto](../../../../../../parts/functional_block_configuration_strap/example/example_0732/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_6efdcc_b20](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_6efdcc_b20/README.md)
-
-[![Example from 6efdcc](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Ardumoto · 6efdcc](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_6efdcc_b20`
+<!-- block-examples:end -->

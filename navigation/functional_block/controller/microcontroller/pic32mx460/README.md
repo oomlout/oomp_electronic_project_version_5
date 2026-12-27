@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pic32mx460
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [pic32mx460](README.md)
 
-[functional_block_controller_microcontroller_pic32mx460](../../../../../parts/functional_block_controller_microcontroller_pic32mx460/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_pic32mx460/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 5877c0](../../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_controller_microcontroller_pic32mx460/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UBW32 MX460 · 5877c0](../../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [UBW32 MX460 · a32209](../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_pic32mx460/example/example_0001/README.md) · UBW32 MX460 · B8
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_pic32mx460/example/example_0002/README.md) · UBW32 MX460 · B8
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_address_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address bias
+[example_0047 · TMP006 Breakout](../../../../../../parts/functional_block_configuration_address_bias/example/example_0047/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_bias_sparkfun_spar_2f1276](../../../../../../parts/functional_block_configuration_address_bias_sparkfun_spar_2f1276/README.md)
-
-[![Example from 2f1276](../../../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TMP006 Breakout · 2f1276](../../../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_tmp006_temp_sensor_breakout_tmp006_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_bias_sparkfun_spar_2f1276`
+<!-- block-examples:end -->

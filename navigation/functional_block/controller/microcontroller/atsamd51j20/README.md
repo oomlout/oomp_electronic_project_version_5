@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd51j20
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [atsamd51j20](README.md)
 
-[functional_block_controller_microcontroller_atsamd51j20](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b20408](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal · b20408](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-| [Adafruit Py Portal Pynt · 9c8c5a](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-| [Adafruit Py Portal Titano · 48d350](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/example/example_0001/README.md) · Adafruit Py Portal Titano · B5
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/example/example_0002/README.md) · Adafruit Py Portal Pynt · B6
+- [example_0003](../../../../../parts/functional_block_controller_microcontroller_atsamd51j20/example/example_0003/README.md) · Adafruit Py Portal · B4
+<!-- block-examples:end -->

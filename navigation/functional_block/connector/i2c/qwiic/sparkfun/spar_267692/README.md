@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0040 · Artemis Thing Plus](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0040/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_267692](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_267692/README.md)
-
-[![Example from 267692](../../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Thing Plus · 267692](../../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_sparkfun_artemis_thing_plus_artemis_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_267692`
+<!-- block-examples:end -->

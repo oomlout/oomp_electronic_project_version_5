@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pullup
+[example_0011 · Adafruit RP2040 Tester Brains](../../../../../../parts/functional_block_configuration_pullup/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_pullup_adafruit_adaf_2b4cf7](../../../../../../parts/functional_block_configuration_pullup_adafruit_adaf_2b4cf7/README.md)
-
-[![Example from 2b4cf7](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RP2040 Tester Brains · 2b4cf7](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_pullup_adafruit_adaf_2b4cf7`
+<!-- block-examples:end -->

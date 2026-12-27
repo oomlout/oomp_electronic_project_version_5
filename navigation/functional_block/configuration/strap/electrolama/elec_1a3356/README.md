@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0405 · OSHCamp 2023 Badge](../../../../../../parts/functional_block_configuration_strap/example/example_0405/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_electrolama_elec_1a3356](../../../../../../parts/functional_block_configuration_strap_electrolama_elec_1a3356/README.md)
-
-[![Example from 1a3356](../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OSHCamp 2023 Badge · 1a3356](../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/README.md) | [B27](../../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_electrolama_elec_1a3356`
+<!-- block-examples:end -->

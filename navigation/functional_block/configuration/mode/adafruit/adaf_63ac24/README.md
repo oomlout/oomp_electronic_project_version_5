@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration mode
 
+[Parent function](../../../../../../parts/functional_block_configuration_mode/README.md) · [All examples](../../../../../../parts/functional_block_configuration_mode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rate select
+[example_0014 · Adafruit HX711 ADC Breakout](../../../../../../parts/functional_block_configuration_mode/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_mode_adafruit_adaf_63ac24](../../../../../../parts/functional_block_configuration_mode_adafruit_adaf_63ac24/README.md)
-
-[![Example from 63ac24](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit HX711 ADC Breakout · 63ac24](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_mode_adafruit_adaf_63ac24`
+<!-- block-examples:end -->

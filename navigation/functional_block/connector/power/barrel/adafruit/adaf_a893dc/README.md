@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector power barrel
 
+[Parent function](../../../../../../../parts/functional_block_connector_power_barrel/README.md) · [All examples](../../../../../../../parts/functional_block_connector_power_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0004 · Adafruit Sparkle Motion WLED Friend](../../../../../../../parts/functional_block_connector_power_barrel/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_power_barrel_adafruit_adaf_a893dc](../../../../../../../parts/functional_block_connector_power_barrel_adafruit_adaf_a893dc/README.md)
-
-[![Example from a893dc](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Sparkle Motion WLED Friend · a893dc](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/README.md) | [B29](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_power_barrel_adafruit_adaf_a893dc`
+<!-- block-examples:end -->

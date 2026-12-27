@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0352 · Micro Bit Breakout](../../../../../../parts/functional_block_connector_contact/example/example_0352/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_a07db4](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_a07db4/README.md)
-
-[![Example from a07db4](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_breakout_micro_bit_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_breakout_micro_bit_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Bit Breakout · a07db4](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_breakout_micro_bit_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_breakout_micro_bit_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_a07db4`
+<!-- block-examples:end -->

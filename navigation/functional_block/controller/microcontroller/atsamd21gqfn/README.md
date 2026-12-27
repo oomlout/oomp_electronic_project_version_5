@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd21gqfn
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [atsamd21gqfn](README.md)
 
-[functional_block_controller_microcontroller_atsamd21gqfn](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from af2ccb](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit for Circuit Playground · af2ccb](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Crickit Feather Wing · 398290](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Crickit for microbit · c74f2b](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/example/example_0001/README.md) · Adafruit Crickit Feather Wing · B6
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/example/example_0002/README.md) · Adafruit Crickit for Circuit Playground · B6
+- [example_0003](../../../../../parts/functional_block_controller_microcontroller_atsamd21gqfn/example/example_0003/README.md) · Adafruit Crickit for microbit · B6
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector pad row
 
+[Parent function](../../../../../../parts/functional_block_connector_pad_row/README.md) · [All examples](../../../../../../parts/functional_block_connector_pad_row/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pad row
+[example_0012 · 14 pin SOIC+TSSOP](../../../../../../parts/functional_block_connector_pad_row/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_pad_row_adafruit_adaf_8d04d2_b4](../../../../../../parts/functional_block_connector_pad_row_adafruit_adaf_8d04d2_b4/README.md)
-
-[![Example from 8d04d2](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [14 pin SOIC+TSSOP · 8d04d2](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_14_pin_soic_tssop_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_pad_row_adafruit_adaf_8d04d2_b4`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0173 · pt1](../../../../../../parts/functional_block_connector_usb/example/example_0173/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_electrolama_elec_fad230_b15](../../../../../../parts/functional_block_connector_usb_electrolama_elec_fad230_b15/README.md)
-
-[![Example from fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B15](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_electrolama_elec_fad230_b15`
+<!-- block-examples:end -->

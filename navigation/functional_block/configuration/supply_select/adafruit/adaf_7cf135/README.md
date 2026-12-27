@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration supply select
 
+[Parent function](../../../../../../parts/functional_block_configuration_supply_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_supply_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header supply
+[example_0004 · FTDI Friend Rev B](../../../../../../parts/functional_block_configuration_supply_select/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_supply_select_adafruit_adaf_7cf135](../../../../../../parts/functional_block_configuration_supply_select_adafruit_adaf_7cf135/README.md)
-
-[![Example from 7cf135](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev B · 7cf135](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_supply_select_adafruit_adaf_7cf135`
+<!-- block-examples:end -->

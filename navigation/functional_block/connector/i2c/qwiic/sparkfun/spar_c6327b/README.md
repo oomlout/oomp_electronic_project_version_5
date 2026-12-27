@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0158 · Qwiic Shield for Teensy](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0158/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_c6327b](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_c6327b/README.md)
-
-[![Example from c6327b](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Shield for Teensy · c6327b](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Shield for Teensy Extended · c601ee](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_c6327b`
+<!-- block-examples:end -->

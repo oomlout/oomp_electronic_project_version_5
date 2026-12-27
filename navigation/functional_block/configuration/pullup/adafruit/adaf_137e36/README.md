@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration pullup
 
+[Parent function](../../../../../../parts/functional_block_configuration_pullup/README.md) · [All examples](../../../../../../parts/functional_block_configuration_pullup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pullup
+[example_0006 · Adafruit Feather M0 Express](../../../../../../parts/functional_block_configuration_pullup/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_pullup_adafruit_adaf_137e36](../../../../../../parts/functional_block_configuration_pullup_adafruit_adaf_137e36/README.md)
-
-[![Example from 137e36](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather M0 Express · 137e36](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_pullup_adafruit_adaf_137e36`
+<!-- block-examples:end -->

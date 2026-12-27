@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0637 · Sparkfun TMP117 Qwiic](../../../../../../parts/functional_block_configuration_strap/example/example_0637/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_473c61](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_473c61/README.md)
-
-[![Example from 473c61](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sparkfun TMP117 Qwiic · 473c61](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_high_precision_temperature_sensor_tmp117_qwiic_sparkfun_tmp117_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_473c61`
+<!-- block-examples:end -->

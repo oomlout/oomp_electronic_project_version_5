@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ground access
+[example_2659 · Machine Learning MM Carrier](../../../../../../parts/functional_block_connector_header/example/example_2659/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_c7b93c_b27](../../../../../../parts/functional_block_connector_header_sparkfun_spar_c7b93c_b27/README.md)
-
-[![Example from c7b93c](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Machine Learning MM Carrier · c7b93c](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-| [Micro Mod Asset Tracker · f72512](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B116](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B116) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_c7b93c_b27`
+<!-- block-examples:end -->

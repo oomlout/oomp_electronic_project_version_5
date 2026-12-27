@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector power barrel
 
+[Parent function](../../../../../../../parts/functional_block_connector_power_barrel/README.md) · [All examples](../../../../../../../parts/functional_block_connector_power_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0009 · ATmega128 RFA1 Dev Board](../../../../../../../parts/functional_block_connector_power_barrel/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_power_barrel_sparkfun_spar_1832cb_b28](../../../../../../../parts/functional_block_connector_power_barrel_sparkfun_spar_1832cb_b28/README.md)
-
-[![Example from 1832cb](../../../../../../../parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ATmega128 RFA1 Dev Board · 1832cb](../../../../../../../parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/README.md) | [B28](../../../../../../../parts/oomp_project_github_sparkfun_atmega128_rfa1_dev_atmega128_rfa1_dev_board_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_power_barrel_sparkfun_spar_1832cb_b28`
+<!-- block-examples:end -->

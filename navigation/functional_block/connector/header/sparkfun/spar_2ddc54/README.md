@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_1604 · Spark Fun LS20126 Breakout](../../../../../../parts/functional_block_connector_header/example/example_1604/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_2ddc54](../../../../../../parts/functional_block_connector_header_sparkfun_spar_2ddc54/README.md)
-
-[![Example from 2ddc54](../../../../../../parts/oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun LS20126 Breakout · 2ddc54](../../../../../../parts/oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_ls20126_gps_breakout_spark_fun_ls20126_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_2ddc54`
+<!-- block-examples:end -->

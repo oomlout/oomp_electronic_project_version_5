@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0019 · Adafruit Pixel Trinkey](../../../../../../parts/functional_block_connector_contact/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_adafruit_adaf_400ede_b5](../../../../../../parts/functional_block_connector_contact_adafruit_adaf_400ede_b5/README.md)
-
-[![Example from 400ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pixel Trinkey · 400ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_adafruit_adaf_400ede_b5`
+<!-- block-examples:end -->

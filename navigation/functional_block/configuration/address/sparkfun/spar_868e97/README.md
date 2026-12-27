@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0205 · Qwiic EEPROM](../../../../../../parts/functional_block_configuration_address/example/example_0205/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_868e97](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_868e97/README.md)
-
-[![Example from 868e97](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic EEPROM · 868e97](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_868e97`
+<!-- block-examples:end -->

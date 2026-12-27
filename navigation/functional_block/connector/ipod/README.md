@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ipod
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [ipod](README.md)
 
-[functional_block_connector_ipod](../../../../parts/functional_block_connector_ipod/README.md)
+[Part record](../../../../parts/functional_block_connector_ipod/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from d7f939](../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_connector_ipod/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Serial USB Adapter i Pod Nike · d7f939](../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_serial_usb_adapter_nike_i_pod_spark_fun_serial_usb_adapter_i_pod_nike_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_ipod/example/example_0001/README.md) · Spark Fun Serial USB Adapter i Pod Nike · B7
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0143 · Qwiic RTC RV8803](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0143/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_ae8db1](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_ae8db1/README.md)
-
-[![Example from ae8db1](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic RTC RV8803 · ae8db1](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_real_time_clock_module_rv_8803_qwiic_rtc_rv8803_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_ae8db1`
+<!-- block-examples:end -->

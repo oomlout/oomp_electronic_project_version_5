@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio
 
+[Parent function](../../../../../../parts/functional_block_connector_audio/README.md) · [All examples](../../../../../../parts/functional_block_connector_audio/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Audio
+[example_0009 · Adafruit Py Gamer](../../../../../../parts/functional_block_connector_audio/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_adafruit_adaf_6d7cd2](../../../../../../parts/functional_block_connector_audio_adafruit_adaf_6d7cd2/README.md)
-
-[![Example from 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Gamer · 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/README.md) | [B46](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_adafruit_adaf_6d7cd2`
+<!-- block-examples:end -->

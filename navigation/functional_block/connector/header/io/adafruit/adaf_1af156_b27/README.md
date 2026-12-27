@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header io
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_io/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_io/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Io
+[example_0002 · Adafruit Motor Shield](../../../../../../../parts/functional_block_connector_header_io/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_io_adafruit_adaf_1af156_b27](../../../../../../../parts/functional_block_connector_header_io_adafruit_adaf_1af156_b27/README.md)
-
-[![Example from 1af156](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Motor Shield · 1af156](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/README.md) | [B27](../../../../../../../parts/oomp_project_github_adafruit_adafruit_motor_shield_v2_pcb_adafruit_motor_shield_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_io_adafruit_adaf_1af156_b27`
+<!-- block-examples:end -->

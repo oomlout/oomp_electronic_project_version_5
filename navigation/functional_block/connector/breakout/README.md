@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Breakout
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [breakout](README.md)
 
-[functional_block_connector_breakout](../../../../parts/functional_block_connector_breakout/README.md)
+[Part record](../../../../parts/functional_block_connector_breakout/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 61baf1](../../../../parts/oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_connector_breakout/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Beagle Bone Proto Board · 61baf1](../../../../parts/oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_beagle_bone_proto_board_pcb_adafruit_beagle_bone_proto_board_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_breakout/example/example_0001/README.md) · Adafruit Beagle Bone Proto Board · B2
+- [example_0002](../../../../parts/functional_block_connector_breakout/example/example_0002/README.md) · Adafruit Beagle Bone Proto Board · B3
+<!-- block-examples:end -->

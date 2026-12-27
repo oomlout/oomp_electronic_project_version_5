@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Beaglebone
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [beaglebone](README.md)
 
-[functional_block_connector_header_beaglebone](../../../../../parts/functional_block_connector_header_beaglebone/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_beaglebone/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 5ced6c](../../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_header_beaglebone/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [cryptocape · 5ced6c](../../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/README.md) | [B24](../../../../../parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_beaglebone/example/example_0001/README.md) · cryptocape · B24
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atsamd21g18qfn
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATSAMD21G18_QFN
+[example_0001 · Adafruit Feather M0 Express](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_137e36](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_137e36/README.md)
-
-[![Example from 137e36](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather M0 Express · 137e36](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m0_express_pcb_adafruit_feather_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atsamd21g18qfn_adafruit_adaf_137e36`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega328
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA328P
+[example_0026 · Spark Fun Micro View](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega328_sparkfun_spar_6b229a](../../../../../../../parts/functional_block_controller_microcontroller_atmega328_sparkfun_spar_6b229a/README.md)
-
-[![Example from 6b229a](../../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro View · 6b229a](../../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega328_sparkfun_spar_6b229a`
+<!-- block-examples:end -->

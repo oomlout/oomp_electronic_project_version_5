@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_2229 · Qwiic EEPROM](../../../../../../parts/functional_block_connector_header/example/example_2229/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_868e97](../../../../../../parts/functional_block_connector_header_sparkfun_spar_868e97/README.md)
-
-[![Example from 868e97](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic EEPROM · 868e97](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_eeprom_breakout_qwiic_eeprom_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_868e97`
+<!-- block-examples:end -->

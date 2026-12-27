@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0086 · Adafruit Proto Shield](../../../../../../parts/functional_block_connector_contact/example/example_0086/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_adafruit_adaf_fd2db5_b11](../../../../../../parts/functional_block_connector_contact_adafruit_adaf_fd2db5_b11/README.md)
-
-[![Example from fd2db5](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Proto Shield · fd2db5](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_adafruit_adaf_fd2db5_b11`
+<!-- block-examples:end -->

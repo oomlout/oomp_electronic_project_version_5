@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio
 
+[Parent function](../../../../../../parts/functional_block_connector_audio/README.md) · [All examples](../../../../../../parts/functional_block_connector_audio/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Filtered jack
+[example_0052 · Papilio Audio Wing](../../../../../../parts/functional_block_connector_audio/example/example_0052/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_sparkfun_spar_f00eb8](../../../../../../parts/functional_block_connector_audio_sparkfun_spar_f00eb8/README.md)
-
-[![Example from f00eb8](../../../../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papilio Audio Wing · f00eb8](../../../../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_papilio_audio_wing_papilio_audio_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_sparkfun_spar_f00eb8`
+<!-- block-examples:end -->

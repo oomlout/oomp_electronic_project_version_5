@@ -1,16 +1,12 @@
+<!-- block-examples:start -->
 # Mode
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_connector_header_mode/README.md)
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [mode](README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[header](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header)\_[mode](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/header/mode)
+[Part record](../../../../../parts/functional_block_connector_header_mode/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [ADXL345 STEMMA QT · Mode pins · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B6)
+## [Examples · 2](../../../../../parts/functional_block_connector_header_mode/example/README.md)
 
-[<img src="../../../../../parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Mode pins · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B6)
-
-## Explore
-
-| [Adafruit](adafruit/README.md) · Physical · 1 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_connector_header_mode_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](adafruit/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_connector_header_mode/example/example_0001/README.md) · Adafruit LIS3MDL + LSM6DS33 · B4
+- [example_0002](../../../../../parts/functional_block_connector_header_mode/example/example_0002/README.md) · ADXL345 STEMMA QT · B6
+<!-- block-examples:end -->

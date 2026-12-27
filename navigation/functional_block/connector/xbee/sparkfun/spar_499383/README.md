@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector xbee
 
+[Parent function](../../../../../../parts/functional_block_connector_xbee/README.md) · [All examples](../../../../../../parts/functional_block_connector_xbee/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Xbee
+[example_0002 · Teensy 3 1 XBee Adapter](../../../../../../parts/functional_block_connector_xbee/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_xbee_sparkfun_spar_499383](../../../../../../parts/functional_block_connector_xbee_sparkfun_spar_499383/README.md)
-
-[![Example from 499383](../../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Teensy 3 1 XBee Adapter · 499383](../../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_xbee_sparkfun_spar_499383`
+<!-- block-examples:end -->

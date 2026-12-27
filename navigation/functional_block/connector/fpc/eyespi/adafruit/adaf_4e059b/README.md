@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector fpc eyespi
 
+[Parent function](../../../../../../../parts/functional_block_connector_fpc_eyespi/README.md) · [All examples](../../../../../../../parts/functional_block_connector_fpc_eyespi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Eyespi
+[example_0004 · Adafruit EYESPI Pi Beret](../../../../../../../parts/functional_block_connector_fpc_eyespi/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_fpc_eyespi_adafruit_adaf_4e059b](../../../../../../../parts/functional_block_connector_fpc_eyespi_adafruit_adaf_4e059b/README.md)
-
-[![Example from 4e059b](../../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EYESPI Pi Beret · 4e059b](../../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_pi_beret_pcb_adafruit_eyespi_pi_beret_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_fpc_eyespi_adafruit_adaf_4e059b`
+<!-- block-examples:end -->

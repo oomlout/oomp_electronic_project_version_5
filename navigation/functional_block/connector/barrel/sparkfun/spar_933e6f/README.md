@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector barrel
 
+[Parent function](../../../../../../parts/functional_block_connector_barrel/README.md) · [All examples](../../../../../../parts/functional_block_connector_barrel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Barrel
+[example_0009 · SparkFun IoT RedBoard - RP2350](../../../../../../parts/functional_block_connector_barrel/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_barrel_sparkfun_spar_933e6f](../../../../../../parts/functional_block_connector_barrel_sparkfun_spar_933e6f/README.md)
-
-[![Example from 933e6f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B54](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_barrel_sparkfun_spar_933e6f`
+<!-- block-examples:end -->

@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Teensy
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [teensy](README.md)
 
-[functional_block_connector_header_teensy](../../../../../parts/functional_block_connector_header_teensy/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_teensy/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c6327b](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_connector_header_teensy/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Shield for Teensy · c6327b](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Qwiic Shield for Teensy Extended · c601ee](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Spark Fun Teensy Adapter · c7ef3d](../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/README.md) | [B12](../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_teensy/example/example_0001/README.md) · Qwiic Shield for Teensy Extended · B5
+- [example_0002](../../../../../parts/functional_block_connector_header_teensy/example/example_0002/README.md) · Qwiic Shield for Teensy · B5
+- [example_0003](../../../../../parts/functional_block_connector_header_teensy/example/example_0003/README.md) · Spark Fun Teensy Adapter · B12
+<!-- block-examples:end -->

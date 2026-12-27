@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0119 · Adafruit Terminal Feather Wing](../../../../../../parts/functional_block_connector_terminal/example/example_0119/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_adafruit_adaf_b3aa8c_b5](../../../../../../parts/functional_block_connector_terminal_adafruit_adaf_b3aa8c_b5/README.md)
-
-[![Example from b3aa8c](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Terminal Feather Wing · b3aa8c](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_terminal_block_feather_wing_pcb_adafruit_terminal_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_adafruit_adaf_b3aa8c_b5`
+<!-- block-examples:end -->

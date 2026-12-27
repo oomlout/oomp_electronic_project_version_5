@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Controller
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [display](../README.md) / [controller](README.md)
 
-[functional_block_display_controller](../../../../parts/functional_block_display_controller/README.md)
+[Part record](../../../../parts/functional_block_display_controller/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from a7745b](../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [ra8875](ra8875/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RA8875 TFT Breakout · a7745b](../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ra8875_breakout_board_pcb_adafruit_ra8875_tft_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Ra8875](ra8875/README.md)
+<!-- block-examples:end -->

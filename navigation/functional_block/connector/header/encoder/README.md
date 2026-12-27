@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Encoder
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [encoder](README.md)
 
-[functional_block_connector_header_encoder](../../../../../parts/functional_block_connector_header_encoder/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_encoder/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 906b14](../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_header_encoder/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Magician encoder · 906b14](../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_magician_encoder_magician_encoder_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_encoder/example/example_0001/README.md) · Magician encoder · B3
+<!-- block-examples:end -->

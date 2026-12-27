@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# USB configuration
+[example_0327 · Reference Station](../../../../../../parts/functional_block_connector_usb/example/example_0327/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_b441a6_b3](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_b441a6_b3/README.md)
-
-[![Example from b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Reference Station · b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_b441a6_b3`
+<!-- block-examples:end -->

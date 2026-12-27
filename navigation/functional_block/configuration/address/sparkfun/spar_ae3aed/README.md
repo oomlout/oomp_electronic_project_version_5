@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0227 · Spark Fun TMP102 Qwiic](../../../../../../parts/functional_block_configuration_address/example/example_0227/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_ae3aed](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_ae3aed/README.md)
-
-[![Example from ae3aed](../../../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun TMP102 Qwiic · ae3aed](../../../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_temperature_sensor_tmp102_qwiic_spark_fun_tmp102_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_ae3aed`
+<!-- block-examples:end -->

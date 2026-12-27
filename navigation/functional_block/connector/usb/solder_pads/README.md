@@ -1,25 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Solder pads
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [usb](../README.md) / [solder_pads](README.md)
 
-[functional_block_connector_usb_solder_pads](../../../../../parts/functional_block_connector_usb_solder_pads/README.md)
+[Part record](../../../../../parts/functional_block_connector_usb_solder_pads/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9ea8de](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_connector_usb_solder_pads/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis · 9ea8de](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B38](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [Black Board Artemis ATP · 4be990](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B43](../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-| [Red Board Artemis ATP · f8ee81](../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md) | [B48](../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B48) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_usb_solder_pads/example/example_0001/README.md) · Black Board Artemis · B38
+<!-- block-examples:end -->

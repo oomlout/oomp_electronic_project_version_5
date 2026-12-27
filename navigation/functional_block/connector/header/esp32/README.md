@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Esp32
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [esp32](README.md)
 
-[functional_block_connector_header_esp32](../../../../../parts/functional_block_connector_header_esp32/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_esp32/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 739098](../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_connector_header_esp32/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [hanqaqa](hanqaqa/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Power Control Shield · 739098](../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/README.md) | [B43](../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-| [ESP32S3 · b2b6b3](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/README.md) | [B21](../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_esp32/example/example_0001/README.md) · ESP32S3 · B21
+- [example_0002](../../../../../parts/functional_block_connector_header_esp32/example/example_0002/README.md) · Spark Fun ESP32 Power Control Shield · B43
+<!-- block-examples:end -->

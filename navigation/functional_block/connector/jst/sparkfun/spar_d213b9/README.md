@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# JST serial 3
+[example_0123 · SparkFun 9DoF IMU Breakout - IM19](../../../../../../parts/functional_block_connector_jst/example/example_0123/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_sparkfun_spar_d213b9](../../../../../../parts/functional_block_connector_jst_sparkfun_spar_d213b9/README.md)
-
-[![Example from d213b9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_sparkfun_spar_d213b9`
+<!-- block-examples:end -->

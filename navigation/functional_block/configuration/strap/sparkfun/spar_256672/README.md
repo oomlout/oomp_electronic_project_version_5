@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0548 · SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic)](../../../../../../parts/functional_block_configuration_strap/example/example_0548/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_256672](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_256672/README.md)
-
-[![Example from 256672](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic) · 256672](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_256672`
+<!-- block-examples:end -->

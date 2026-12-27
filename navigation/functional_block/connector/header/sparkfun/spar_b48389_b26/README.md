@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# GPIO access
+[example_2532 · Micro Mod ATP Carrier Board](../../../../../../parts/functional_block_connector_header/example/example_2532/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_b48389_b26](../../../../../../parts/functional_block_connector_header_sparkfun_spar_b48389_b26/README.md)
-
-[![Example from b48389](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod ATP Carrier Board · b48389](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-| [Micro Mod ATP Constellation · 847aee](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_promo_constellation_micro_mod_atp_constellation_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_promo_constellation_micro_mod_atp_constellation_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_b48389_b26`
+<!-- block-examples:end -->

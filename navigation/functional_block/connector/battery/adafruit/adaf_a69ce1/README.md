@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0024 · Adafruit Power Boost Shield](../../../../../../parts/functional_block_connector_battery/example/example_0024/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_adafruit_adaf_a69ce1](../../../../../../parts/functional_block_connector_battery_adafruit_adaf_a69ce1/README.md)
-
-[![Example from a69ce1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_shield_pcb_adafruit_power_boost_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_shield_pcb_adafruit_power_boost_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost Shield · a69ce1](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_shield_pcb_adafruit_power_boost_shield_current/README.md) | [B18](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_500_shield_pcb_adafruit_power_boost_shield_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_adafruit_adaf_a69ce1`
+<!-- block-examples:end -->

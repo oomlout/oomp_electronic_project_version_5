@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display panel
 
+[Parent function](../../../../../../parts/functional_block_display_panel/README.md) · [All examples](../../../../../../parts/functional_block_display_panel/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Right TFT
+[example_0038 · Adafruit MONSTER M4 SK](../../../../../../parts/functional_block_display_panel/example/example_0038/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_panel_adafruit_adaf_c32ede_b2](../../../../../../parts/functional_block_display_panel_adafruit_adaf_c32ede_b2/README.md)
-
-[![Example from c32ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MONSTER M4 SK · c32ede](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_monster_m4_sk_pcb_adafruit_monster_m4_sk_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_panel_adafruit_adaf_c32ede_b2`
+<!-- block-examples:end -->

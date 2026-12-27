@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0001 · Adafruit MAX17048 STEMMA](../../../../../../parts/functional_block_connector_battery/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_adafruit_adaf_06100a](../../../../../../parts/functional_block_connector_battery_adafruit_adaf_06100a/README.md)
-
-[![Example from 06100a](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX17048 STEMMA · 06100a](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_adafruit_adaf_06100a`
+<!-- block-examples:end -->

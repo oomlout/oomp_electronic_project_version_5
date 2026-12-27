@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio trrs
 
+[Parent function](../../../../../../../parts/functional_block_connector_audio_trrs/README.md) · [All examples](../../../../../../../parts/functional_block_connector_audio_trrs/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Trrs
+[example_0003 · Adafruit TRRS Jack Breakout](../../../../../../../parts/functional_block_connector_audio_trrs/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_trrs_adafruit_adaf_d8dc85](../../../../../../../parts/functional_block_connector_audio_trrs_adafruit_adaf_d8dc85/README.md)
-
-[![Example from d8dc85](../../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TRRS Jack Breakout · d8dc85](../../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_trrs_adafruit_adaf_d8dc85`
+<!-- block-examples:end -->

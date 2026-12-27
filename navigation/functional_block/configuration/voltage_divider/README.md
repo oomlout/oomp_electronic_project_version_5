@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Voltage divider
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [configuration](../README.md) / [voltage_divider](README.md)
 
-[functional_block_configuration_voltage_divider](../../../../parts/functional_block_configuration_voltage_divider/README.md)
+[Part record](../../../../parts/functional_block_configuration_voltage_divider/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 01de2e](../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_configuration_voltage_divider/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK EVK · 01de2e](../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_evk_spark_fun_rtk_evk_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_configuration_voltage_divider/example/example_0001/README.md) · Spark Fun RTK EVK · B1
+<!-- block-examples:end -->

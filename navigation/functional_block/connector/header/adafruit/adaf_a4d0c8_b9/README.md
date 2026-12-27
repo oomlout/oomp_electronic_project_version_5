@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# U1 ATTINY85 breakout
+[example_0804 · Adafruit Trinket 3 V micro USB](../../../../../../parts/functional_block_connector_header/example/example_0804/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_a4d0c8_b9](../../../../../../parts/functional_block_connector_header_adafruit_adaf_a4d0c8_b9/README.md)
-
-[![Example from a4d0c8](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trinket 3 V micro USB · a4d0c8](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_v_micro_usb_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Adafruit Trinket 3.3 V · ca1156](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_a4d0c8_b9`
+<!-- block-examples:end -->

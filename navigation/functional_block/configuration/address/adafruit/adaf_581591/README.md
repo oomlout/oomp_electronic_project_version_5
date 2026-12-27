@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0033 · TSL2561 5V Rev A](../../../../../../parts/functional_block_configuration_address/example/example_0033/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_adafruit_adaf_581591](../../../../../../parts/functional_block_configuration_address_adafruit_adaf_581591/README.md)
-
-[![Example from 581591](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TSL2561 5V Rev A · 581591](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_5v_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_adafruit_adaf_581591`
+<!-- block-examples:end -->

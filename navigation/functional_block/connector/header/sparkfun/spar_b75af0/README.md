@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C expansion
+[example_2559 · Spark Fun ESP8266 Thinga](../../../../../../parts/functional_block_connector_header/example/example_2559/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_b75af0](../../../../../../parts/functional_block_connector_header_sparkfun_spar_b75af0/README.md)
-
-[![Example from b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP8266 Thinga · b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B29](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_b75af0`
+<!-- block-examples:end -->

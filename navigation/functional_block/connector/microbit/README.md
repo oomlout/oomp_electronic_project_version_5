@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Microbit
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [microbit](README.md)
 
-[functional_block_connector_microbit](../../../../parts/functional_block_connector_microbit/README.md)
+[Part record](../../../../parts/functional_block_connector_microbit/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b3985d](../../../../parts/oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_connector_microbit/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Dragon Tail · b3985d](../../../../parts/oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/README.md) | [B4](../../../../parts/oomp_project_github_adafruit_adafruit_dragon_tail_for_micro_bit_pcb_adafruit_dragon_tail_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun Micro Bit Moto Bit · 45b3d3](../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/README.md) | [B22](../../../../parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_microbit/example/example_0001/README.md) · Adafruit Dragon Tail · B4
+- [example_0002](../../../../parts/functional_block_connector_microbit/example/example_0002/README.md) · Spark Fun Micro Bit Moto Bit · B22
+<!-- block-examples:end -->

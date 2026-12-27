@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration timing
 
+[Parent function](../../../../../../parts/functional_block_configuration_timing/README.md) · [All examples](../../../../../../parts/functional_block_configuration_timing/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Delay setting
+[example_0001 · Adafruit TPL5111 Reset Enable Timer](../../../../../../parts/functional_block_configuration_timing/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_timing_adafruit_adaf_594594](../../../../../../parts/functional_block_configuration_timing_adafruit_adaf_594594/README.md)
-
-[![Example from 594594](../../../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TPL5111 Reset Enable Timer · 594594](../../../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_timing_adafruit_adaf_594594`
+<!-- block-examples:end -->

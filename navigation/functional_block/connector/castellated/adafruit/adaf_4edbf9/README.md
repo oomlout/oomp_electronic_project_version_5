@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector castellated
 
+[Parent function](../../../../../../parts/functional_block_connector_castellated/README.md) · [All examples](../../../../../../parts/functional_block_connector_castellated/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Castellated
+[example_0008 · Adafruit QT Py ESP32 Pico](../../../../../../parts/functional_block_connector_castellated/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_castellated_adafruit_adaf_4edbf9](../../../../../../parts/functional_block_connector_castellated_adafruit_adaf_4edbf9/README.md)
-
-[![Example from 4edbf9](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py ESP32 Pico · 4edbf9](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_castellated_adafruit_adaf_4edbf9`
+<!-- block-examples:end -->

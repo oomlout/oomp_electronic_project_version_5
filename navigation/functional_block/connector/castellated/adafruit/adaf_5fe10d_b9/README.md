@@ -1,31 +1,9 @@
+<!-- block-examples:start -->
+# Connector castellated
 
+[Parent function](../../../../../../parts/functional_block_connector_castellated/README.md) · [All examples](../../../../../../parts/functional_block_connector_castellated/example/README.md)
 
-<!-- square:start -->
-## Browse this branch
+[example_0013 · Adafruit CH552 QT Py](../../../../../../parts/functional_block_connector_castellated/example/example_0013/README.md)
 
-[Browse by function](../../../../../../docs/functional_blocks/connector/README.md) · [functional_block](../../../../README.md) / [connector](../../../README.md) / [castellated](../../README.md) / [adafruit](../README.md) / [adaf_5fe10d_b9](README.md)
-
-[<img width="360" src="../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
-
-[Adafruit CH552 QT Py · 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B9 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B9)
-<!-- square:end -->
-
-
-
-<!-- catalogue-blocks:start -->
-# Castellated
-
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_castellated_adafruit_adaf_5fe10d_b9](../../../../../../parts/functional_block_connector_castellated_adafruit_adaf_5fe10d_b9/README.md)
-
-[![Example from 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CH552 QT Py · 5fe10d](../../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_castellated_adafruit_adaf_5fe10d_b9`
+<!-- block-examples:end -->

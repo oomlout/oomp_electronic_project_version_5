@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0044 · Adafruit Stemma QT 5 Port Hub](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0044/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_32affd](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_32affd/README.md)
-
-[![Example from 32affd](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Stemma QT 5 Port Hub · 32affd](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_32affd`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address links
+[example_0246 · Spark Fun Mini Moto](../../../../../../parts/functional_block_configuration_address/example/example_0246/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_d5fb5a](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_d5fb5a/README.md)
-
-[![Example from d5fb5a](../../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini Moto · d5fb5a](../../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_mini_moto_spark_fun_mini_moto_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_d5fb5a`
+<!-- block-examples:end -->

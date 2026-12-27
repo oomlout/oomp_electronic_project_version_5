@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atmega328
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [controller](../../../README.md) / [microcontroller](../../README.md) / [avr](../README.md) / [atmega328](README.md)
 
-[functional_block_controller_microcontroller_avr_atmega328](../../../../../../parts/functional_block_controller_microcontroller_avr_atmega328/README.md)
+[Part record](../../../../../../parts/functional_block_controller_microcontroller_avr_atmega328/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 59779d](../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_controller_microcontroller_avr_atmega328/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_controller_microcontroller_avr_atmega328/example/example_0001/README.md) · SparkFun Arduino Pro Mini 328 · B1
+<!-- block-examples:end -->

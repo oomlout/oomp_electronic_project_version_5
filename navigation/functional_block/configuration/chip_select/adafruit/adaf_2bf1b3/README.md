@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration chip select
 
+[Parent function](../../../../../../parts/functional_block_configuration_chip_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_chip_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Chip select
+[example_0004 · Adafruit EYESPI BFF PCB](../../../../../../parts/functional_block_configuration_chip_select/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_chip_select_adafruit_adaf_2bf1b3](../../../../../../parts/functional_block_configuration_chip_select_adafruit_adaf_2bf1b3/README.md)
-
-[![Example from 2bf1b3](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EYESPI BFF PCB · 2bf1b3](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_eyespi_bff_pcb_adafruit_eyespi_bff_pcb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_chip_select_adafruit_adaf_2bf1b3`
+<!-- block-examples:end -->

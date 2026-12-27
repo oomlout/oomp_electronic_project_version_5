@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration shield link
 
+[Parent function](../../../../../../parts/functional_block_configuration_shield_link/README.md) · [All examples](../../../../../../parts/functional_block_configuration_shield_link/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shield link
+[example_0002 · USB Type A Female Breakout](../../../../../../parts/functional_block_configuration_shield_link/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_shield_link_sparkfun_spar_6980f6](../../../../../../parts/functional_block_configuration_shield_link_sparkfun_spar_6980f6/README.md)
-
-[![Example from 6980f6](../../../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [USB Type A Female Breakout · 6980f6](../../../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_usb_type_a_female_breakout_usb_type_a_female_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_shield_link_sparkfun_spar_6980f6`
+<!-- block-examples:end -->

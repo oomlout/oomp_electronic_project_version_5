@@ -1,37 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd21e
 
-**15 boards** · 15 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [atsamd21e](README.md)
 
-[functional_block_controller_microcontroller_atsamd21e](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 94dc81](../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 14](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit p IRkeyboard · 94dc81](../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Neo Trinkey · b20c55](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trinkey_pcb_adafruit_neo_trinkey_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_trinkey_pcb_adafruit_neo_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Rotary Trinkey · 8499d8](../../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Slider Trinkey · 997a33](../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_slider_trinkey_pcb_adafruit_slider_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit TRRS Trinkey · 7db4f9](../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit SHT4x Trinkey · 31c2ca](../../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_sht4x_trinkey_pcb_adafruit_sht4x_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Neo Key Trinkey · fd40db](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Gemma M0 · e47843](../../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Pixel Trinkey · 400ede](../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_pixel_trinkey_pcb_adafruit_pixel_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Adafruit Py Ruler · 4ccab6](../../../../../parts/oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_py_ruler_pcb_adafruit_py_ruler_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Adafruit QT Py · 181d79](../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [BLM Badge · e2dc2f](../../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/README.md) | [B9](../../../../../parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Gemma M0 Py Con · ab3b8c](../../../../../parts/oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_circuit_python_badge_readme_gemma_m0_py_con_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Trinket M0 · c201c3](../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Proximity Trinkey · abd199](../../../../../parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_proximity_trinkey_pcb_adafruit_proximity_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0001/README.md) · Adafruit QT Py · B4
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0002/README.md) · Adafruit SHT4x Trinkey · B1
+- [example_0003](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0003/README.md) · Adafruit Pixel Trinkey · B3
+- [example_0004](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0004/README.md) · Adafruit Py Ruler · B8
+- [example_0005](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0005/README.md) · Adafruit TRRS Trinkey · B1
+- [example_0006](../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0006/README.md) · Adafruit Rotary Trinkey · B1
+<!-- block-examples:end -->

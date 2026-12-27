@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Display eink
 
+[Parent function](../../../../../../parts/functional_block_display_eink/README.md) · [All examples](../../../../../../parts/functional_block_display_eink/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Panel connector
+[example_0012 · Adafruit e Ink Feather Friend](../../../../../../parts/functional_block_display_eink/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_display_eink_adafruit_adaf_7ed2bc](../../../../../../parts/functional_block_display_eink_adafruit_adaf_7ed2bc/README.md)
-
-[![Example from 7ed2bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit e Ink Feather Friend · 7ed2bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_display_eink_adafruit_adaf_7ed2bc`
+<!-- block-examples:end -->

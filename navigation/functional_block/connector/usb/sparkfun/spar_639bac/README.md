@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0263 · Red Board Turbo](../../../../../../parts/functional_block_connector_usb/example/example_0263/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_639bac](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_639bac/README.md)
-
-[![Example from 639bac](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board Turbo · 639bac](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/README.md) | [B28](../../../../../../parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_639bac`
+<!-- block-examples:end -->

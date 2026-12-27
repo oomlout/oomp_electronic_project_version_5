@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Floppy
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [floppy](README.md)
 
-[functional_block_connector_header_floppy](../../../../../parts/functional_block_connector_header_floppy/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_floppy/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c5824e](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_connector_header_floppy/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [floppy IDC to SMT · c5824e](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [floppy featherwing · 6e57e9](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_featherwing_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_floppy/example/example_0001/README.md) · floppy featherwing · B5
+- [example_0002](../../../../../parts/functional_block_connector_header_floppy/example/example_0002/README.md) · floppy IDC to SMT · B6
+<!-- block-examples:end -->

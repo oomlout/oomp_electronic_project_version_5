@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller esp32
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_esp32/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_esp32/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ESP-WROOM-3232D-DFMP
+[example_0054 · Spark Fun RTK Facet L Band Main](../../../../../../../parts/functional_block_controller_microcontroller_esp32/example/example_0054/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_esp32_sparkfun_spar_d0f9d9](../../../../../../../parts/functional_block_controller_microcontroller_esp32_sparkfun_spar_d0f9d9/README.md)
-
-[![Example from d0f9d9](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK Facet L Band Main · d0f9d9](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/README.md) | [B7](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_esp32_sparkfun_spar_d0f9d9`
+<!-- block-examples:end -->

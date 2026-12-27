@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega32u4
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega32u4/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega32u4/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA32U4-MU
+[example_0004 · Adafruit Feather 32u4 Basic](../../../../../../../parts/functional_block_controller_microcontroller_atmega32u4/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega32u4_adafruit_adaf_69c69d](../../../../../../../parts/functional_block_controller_microcontroller_atmega32u4_adafruit_adaf_69c69d/README.md)
-
-[![Example from 69c69d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather 32u4 Basic · 69c69d](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_32u4_basic_proto_pcb_adafruit_feather_32u4_basic_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega32u4_adafruit_adaf_69c69d`
+<!-- block-examples:end -->

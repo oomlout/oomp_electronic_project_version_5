@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0162 · Adafruit Feather RP2350](../../../../../../parts/functional_block_connector_usb/example/example_0162/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_f46aa4](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_f46aa4/README.md)
-
-[![Example from f46aa4](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2350 · f46aa4](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/README.md) | [B32](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2350_pcb_adafruit_feather_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_f46aa4`
+<!-- block-examples:end -->

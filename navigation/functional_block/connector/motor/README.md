@@ -1,24 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Motor
 
-**2 boards** · 5 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [motor](README.md)
 
-[functional_block_connector_motor](../../../../parts/functional_block_connector_motor/README.md)
+[Part record](../../../../parts/functional_block_connector_motor/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 2ae693](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../parts/functional_block_connector_motor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 BLDC Motor Driver · 2ae693](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md) | [B50](../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-| [Spark Fun XRP Controller · f97338](../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B95](../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B95) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_motor/example/example_0001/README.md) · ESP32 BLDC Motor Driver · B50
+- [example_0002](../../../../parts/functional_block_connector_motor/example/example_0002/README.md) · Spark Fun XRP Controller · B95
+- [example_0003](../../../../parts/functional_block_connector_motor/example/example_0003/README.md) · Spark Fun XRP Controller · B96
+- [example_0004](../../../../parts/functional_block_connector_motor/example/example_0004/README.md) · Spark Fun XRP Controller · B97
+- [example_0005](../../../../parts/functional_block_connector_motor/example/example_0005/README.md) · Spark Fun XRP Controller · B98
+<!-- block-examples:end -->

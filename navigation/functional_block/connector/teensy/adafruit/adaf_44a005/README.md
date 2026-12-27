@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector teensy
 
+[Parent function](../../../../../../parts/functional_block_connector_teensy/README.md) · [All examples](../../../../../../parts/functional_block_connector_teensy/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Teensy
+[example_0001 · Adafruit Feather Teensy3 Adapter](../../../../../../parts/functional_block_connector_teensy/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_teensy_adafruit_adaf_44a005](../../../../../../parts/functional_block_connector_teensy_adafruit_adaf_44a005/README.md)
-
-[![Example from 44a005](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather Teensy3 Adapter · 44a005](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_teensy_adafruit_adaf_44a005`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration supply select
 
+[Parent function](../../../../../../parts/functional_block_configuration_supply_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_supply_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Supply select
+[example_0007 · Adafruit Neo Pixel Shield](../../../../../../parts/functional_block_configuration_supply_select/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_supply_select_adafruit_adaf_fbdae9](../../../../../../parts/functional_block_configuration_supply_select_adafruit_adaf_fbdae9/README.md)
-
-[![Example from fbdae9](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Neo Pixel Shield · fbdae9](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_neo_pixel_shield_pcb_adafruit_neo_pixel_shield_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_supply_select_adafruit_adaf_fbdae9`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header raspberry pi
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_raspberry_pi/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_raspberry_pi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Raspberry pi
+[example_0019 · Spark Fun Auto p HAT](../../../../../../../parts/functional_block_connector_header_raspberry_pi/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_raspberry_pi_sparkfun_spar_d9aa4c](../../../../../../../parts/functional_block_connector_header_raspberry_pi_sparkfun_spar_d9aa4c/README.md)
-
-[![Example from d9aa4c](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Auto p HAT · d9aa4c](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/README.md) | [B92](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B92) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_raspberry_pi_sparkfun_spar_d9aa4c`
+<!-- block-examples:end -->

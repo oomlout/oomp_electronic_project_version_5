@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector host raspberry pi
 
+[Parent function](../../../../../../../parts/functional_block_connector_host_raspberry_pi/README.md) · [All examples](../../../../../../../parts/functional_block_connector_host_raspberry_pi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Raspberry pi
+[example_0006 · adafruit rgblcdplate](../../../../../../../parts/functional_block_connector_host_raspberry_pi/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_host_raspberry_pi_adafruit_adaf_265590](../../../../../../../parts/functional_block_connector_host_raspberry_pi_adafruit_adaf_265590/README.md)
-
-[![Example from 265590](../../../../../../../parts/oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [adafruit rgblcdplate · 265590](../../../../../../../parts/oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/README.md) | [B7](../../../../../../../parts/oomp_project_github_adafruit_adafruit_16x2_lcd_pi_plate_adafruit_rgblcdplate_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_host_raspberry_pi_adafruit_adaf_265590`
+<!-- block-examples:end -->

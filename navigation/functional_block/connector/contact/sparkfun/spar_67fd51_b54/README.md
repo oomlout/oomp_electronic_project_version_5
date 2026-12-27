@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0234 · Spark Fun Artemis](../../../../../../parts/functional_block_connector_contact/example/example_0234/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_67fd51_b54](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_67fd51_b54/README.md)
-
-[![Example from 67fd51](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis · 67fd51](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/README.md) | [B54](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_67fd51_b54`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector arduino
 
+[Parent function](../../../../../../parts/functional_block_connector_arduino/README.md) · [All examples](../../../../../../parts/functional_block_connector_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0051 · WiFly Shield](../../../../../../parts/functional_block_connector_arduino/example/example_0051/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_arduino_sparkfun_spar_9b7230](../../../../../../parts/functional_block_connector_arduino_sparkfun_spar_9b7230/README.md)
-
-[![Example from 9b7230](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [WiFly Shield · 9b7230](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_arduino_sparkfun_spar_9b7230`
+<!-- block-examples:end -->

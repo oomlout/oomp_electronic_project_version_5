@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0103 · Adafruit PCT2075](../../../../../../parts/functional_block_configuration_address/example/example_0103/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_adafruit_adaf_bf92c7_b6](../../../../../../parts/functional_block_configuration_address_adafruit_adaf_bf92c7_b6/README.md)
-
-[![Example from bf92c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCT2075 · bf92c7](../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_adafruit_adaf_bf92c7_b6`
+<!-- block-examples:end -->

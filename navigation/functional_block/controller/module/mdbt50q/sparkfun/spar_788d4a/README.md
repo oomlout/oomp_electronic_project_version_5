@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller module mdbt50q
 
+[Parent function](../../../../../../../parts/functional_block_controller_module_mdbt50q/README.md) · [All examples](../../../../../../../parts/functional_block_controller_module_mdbt50q/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MDBT50Q
+[example_0001 · nrf52840 breakout mdbt50q](../../../../../../../parts/functional_block_controller_module_mdbt50q/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_module_mdbt50q_sparkfun_spar_788d4a](../../../../../../../parts/functional_block_controller_module_mdbt50q_sparkfun_spar_788d4a/README.md)
-
-[![Example from 788d4a](../../../../../../../parts/oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [nrf52840 breakout mdbt50q · 788d4a](../../../../../../../parts/oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/README.md) | [B10](../../../../../../../parts/oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_module_mdbt50q_sparkfun_spar_788d4a`
+<!-- block-examples:end -->

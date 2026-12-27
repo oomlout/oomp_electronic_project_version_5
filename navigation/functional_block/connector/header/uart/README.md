@@ -1,30 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Uart
 
-**8 boards** · 9 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [uart](README.md)
 
-[functional_block_connector_header_uart](../../../../../parts/functional_block_connector_header_uart/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_uart/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d7be83](../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 9](../../../../../parts/functional_block_connector_header_uart/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BC127 Breakout · d7be83](../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B21](../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Spark Fun ESP8266 Thinga · b75af0](../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B31](../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-| [The Flying Jalapeno · d8718e](../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md) | [B69](../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.html#B69) | layout_001 | proposed |
-| [Papa Soundie · 12f2a8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B51](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B51) | layout_001 | proposed |
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B143](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B143) | layout_001 | partial |
-| [tsunami · 66fd32](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B108](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B108) | layout_001 | proposed |
-| [Purpletooth Jamboree · 1ea811](../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B78](../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B78) | layout_001 | partial |
-| [OBD II UART · f478e0](../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B60](../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B60) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_uart/example/example_0001/README.md) · Papa Soundie · B51
+- [example_0002](../../../../../parts/functional_block_connector_header_uart/example/example_0002/README.md) · Purpletooth Jamboree · B78
+- [example_0003](../../../../../parts/functional_block_connector_header_uart/example/example_0003/README.md) · Purpletooth Jamboree · B79
+- [example_0004](../../../../../parts/functional_block_connector_header_uart/example/example_0004/README.md) · tsunami · B108
+- [example_0005](../../../../../parts/functional_block_connector_header_uart/example/example_0005/README.md) · Spark Fun Tsunami Qwiic · B143
+- [example_0006](../../../../../parts/functional_block_connector_header_uart/example/example_0006/README.md) · Spark Fun ESP8266 Thinga · B31
+<!-- block-examples:end -->

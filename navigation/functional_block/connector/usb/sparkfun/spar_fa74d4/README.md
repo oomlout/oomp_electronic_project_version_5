@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0386 · Qduino Mini](../../../../../../parts/functional_block_connector_usb/example/example_0386/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_fa74d4](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_fa74d4/README.md)
-
-[![Example from fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qduino Mini · fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_fa74d4`
+<!-- block-examples:end -->

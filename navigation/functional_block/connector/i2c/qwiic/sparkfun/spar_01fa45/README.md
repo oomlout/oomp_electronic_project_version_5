@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c qwiic
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Qwiic
+[example_0005 · Qwiic FM Transceiver Si4721](../../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0005/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_i2c_qwiic_sparkfun_spar_01fa45](../../../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_spar_01fa45/README.md)
-
-[![Example from 01fa45](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic FM Transceiver Si4721 · 01fa45](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B18](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-| [Qwiic FM Transceiver Si4721 · 01fa45](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B19](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_qwiic_sparkfun_spar_01fa45`
+<!-- block-examples:end -->

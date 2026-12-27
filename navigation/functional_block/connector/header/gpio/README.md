@@ -1,26 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Gpio
 
-**4 boards** · 11 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [gpio](README.md)
 
-[functional_block_connector_header_gpio](../../../../../parts/functional_block_connector_header_gpio/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_gpio/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4153c5](../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 11](../../../../../parts/functional_block_connector_header_gpio/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun SX1509 Breakout · 4153c5](../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/README.md) | [B16](../../../../../parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B140](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B140) | layout_001 | partial |
-| [tsunami · 66fd32](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B105](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B105) | layout_001 | proposed |
-| [Spark Fun Free So C2 · c8cbe4](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B63](../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B63) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_gpio/example/example_0001/README.md) · Spark Fun SX1509 Breakout · B16
+- [example_0002](../../../../../parts/functional_block_connector_header_gpio/example/example_0002/README.md) · Spark Fun SX1509 Breakout · B17
+- [example_0003](../../../../../parts/functional_block_connector_header_gpio/example/example_0003/README.md) · tsunami · B105
+- [example_0004](../../../../../parts/functional_block_connector_header_gpio/example/example_0004/README.md) · tsunami · B106
+- [example_0005](../../../../../parts/functional_block_connector_header_gpio/example/example_0005/README.md) · Spark Fun Tsunami Qwiic · B140
+- [example_0006](../../../../../parts/functional_block_connector_header_gpio/example/example_0006/README.md) · Spark Fun Tsunami Qwiic · B141
+<!-- block-examples:end -->

@@ -1,26 +1,16 @@
+<!-- block-examples:start -->
 # Stemma qt
 
-<!-- square:start -->
-[Browse by function](../../../../../docs/functional_blocks/connector/README.md) · [functional_block](../../../README.md) / [connector](../../README.md) / [i2c](../README.md) / [stemma_qt](README.md)
+[functional_block](../../../README.md) / [connector](../../README.md) / [i2c](../README.md) / [stemma_qt](README.md)
 
-[<img width="360" src="../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+[Part record](../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../../../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B4 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B4)
-<!-- square:end -->
+## [Examples · 207](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-
-
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md)
-
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[i2c](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c)\_[stemma_qt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/stemma_qt)
-
-**Example** · [ADXL345 STEMMA QT · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-[<img src="../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-## Explore
-
-| [Adafruit](adafruit/README.md) · Physical · 2 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](adafruit/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0001/README.md) · Adafruit Metro RP2350 · B2
+- [example_0002](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0002/README.md) · Adafruit LPS22 · B3
+- [example_0003](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0003/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B1
+- [example_0004](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0004/README.md) · Adafruit MCP3421 ADC · B2
+- [example_0005](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0005/README.md) · Adafruit EMC2101 · B2
+- [example_0006](../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0006/README.md) · Adafruit ADS1015 ADC STEMMA QT · B2
+<!-- block-examples:end -->

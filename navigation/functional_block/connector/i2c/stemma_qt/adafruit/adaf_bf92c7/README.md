@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0158 · Adafruit PCT2075](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0158/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_bf92c7](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_bf92c7/README.md)
-
-[![Example from bf92c7](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCT2075 · bf92c7](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pct2075_pcb_adafruit_pct2075_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_bf92c7`
+<!-- block-examples:end -->

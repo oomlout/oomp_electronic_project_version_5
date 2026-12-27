@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector host raspberry pi
 
+[Parent function](../../../../../../../parts/functional_block_connector_host_raspberry_pi/README.md) · [All examples](../../../../../../../parts/functional_block_connector_host_raspberry_pi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Raspberry pi
+[example_0013 · Adafruit Perma Proto Bonnet](../../../../../../../parts/functional_block_connector_host_raspberry_pi/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_host_raspberry_pi_adafruit_adaf_87c9c7](../../../../../../../parts/functional_block_connector_host_raspberry_pi_adafruit_adaf_87c9c7/README.md)
-
-[![Example from 87c9c7](../../../../../../../parts/oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Perma Proto Bonnet · 87c9c7](../../../../../../../parts/oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_host_raspberry_pi_adafruit_adaf_87c9c7`
+<!-- block-examples:end -->

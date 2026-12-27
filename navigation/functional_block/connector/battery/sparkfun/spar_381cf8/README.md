@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0047 · Spark Fun Li Po Charger Basic Mini USB](../../../../../../parts/functional_block_connector_battery/example/example_0047/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_381cf8](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_381cf8/README.md)
-
-[![Example from 381cf8](../../../../../../parts/oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Po Charger Basic Mini USB · 381cf8](../../../../../../parts/oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_lipo_charger_basic_mini_usb_spark_fun_li_po_charger_basic_mini_usb_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_381cf8`
+<!-- block-examples:end -->

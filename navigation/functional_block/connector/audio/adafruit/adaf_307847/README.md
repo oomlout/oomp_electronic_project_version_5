@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector audio
 
+[Parent function](../../../../../../parts/functional_block_connector_audio/README.md) · [All examples](../../../../../../parts/functional_block_connector_audio/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Audio
+[example_0005 · Adafruit Music Maker MP3 Shield](../../../../../../parts/functional_block_connector_audio/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_audio_adafruit_adaf_307847](../../../../../../parts/functional_block_connector_audio_adafruit_adaf_307847/README.md)
-
-[![Example from 307847](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Music Maker MP3 Shield · 307847](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/README.md) | [B39](../../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_audio_adafruit_adaf_307847`
+<!-- block-examples:end -->

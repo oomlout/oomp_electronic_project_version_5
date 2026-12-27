@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Uart handshake
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../README.md) / [configuration](../README.md) / [uart_handshake](README.md)
 
-[functional_block_configuration_uart_handshake](../../../../parts/functional_block_configuration_uart_handshake/README.md)
+[Part record](../../../../parts/functional_block_configuration_uart_handshake/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 75c7ec](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_configuration_uart_handshake/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev A · 75c7ec](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Friend Rev A · d13797](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [FTDI Friend Rev B · 7cf135](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_configuration_uart_handshake/example/example_0001/README.md) · FTDI Friend Rev A · B1
+- [example_0002](../../../../parts/functional_block_configuration_uart_handshake/example/example_0002/README.md) · FTDI Friend Rev B · B1
+<!-- block-examples:end -->

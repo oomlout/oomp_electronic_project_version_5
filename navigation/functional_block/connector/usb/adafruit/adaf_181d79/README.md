@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0016 · Adafruit QT Py](../../../../../../parts/functional_block_connector_usb/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_adafruit_adaf_181d79](../../../../../../parts/functional_block_connector_usb_adafruit_adaf_181d79/README.md)
-
-[![Example from 181d79](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QT Py · 181d79](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_qt_py_pcb_adafruit_qt_py_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_adafruit_adaf_181d79`
+<!-- block-examples:end -->

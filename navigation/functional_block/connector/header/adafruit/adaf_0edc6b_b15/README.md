@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_0081 · Adafruit BQ24074](../../../../../../parts/functional_block_connector_header/example/example_0081/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_0edc6b_b15](../../../../../../parts/functional_block_connector_header_adafruit_adaf_0edc6b_b15/README.md)
-
-[![Example from 0edc6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BQ24074 · 0edc6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/README.md) | [B15](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_0edc6b_b15`
+<!-- block-examples:end -->

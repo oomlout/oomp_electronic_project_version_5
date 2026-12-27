@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header arduino
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_arduino/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0030 · Spark Fun Free So C2](../../../../../../../parts/functional_block_connector_header_arduino/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_arduino_sparkfun_spar_c8cbe4](../../../../../../../parts/functional_block_connector_header_arduino_sparkfun_spar_c8cbe4/README.md)
-
-[![Example from c8cbe4](../../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Free So C2 · c8cbe4](../../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/README.md) | [B62](../../../../../../../parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/oomp_normalized/presentation/functional_blocks.html#B62) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_arduino_sparkfun_spar_c8cbe4`
+<!-- block-examples:end -->

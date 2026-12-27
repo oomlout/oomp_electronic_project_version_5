@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0098 · EL Sequencer](../../../../../../parts/functional_block_connector_jst/example/example_0098/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_sparkfun_spar_5cf2a6_b47](../../../../../../parts/functional_block_connector_jst_sparkfun_spar_5cf2a6_b47/README.md)
-
-[![Example from 5cf2a6](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [EL Sequencer · 5cf2a6](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B47](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_sparkfun_spar_5cf2a6_b47`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header arduino
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_arduino/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0019 · Red Board Plus](../../../../../../../parts/functional_block_connector_header_arduino/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_arduino_sparkfun_spar_789ec8_b37](../../../../../../../parts/functional_block_connector_header_arduino_sparkfun_spar_789ec8_b37/README.md)
-
-[![Example from 789ec8](../../../../../../../parts/oomp_project_github_sparkfun_red_board_plus_red_board_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_red_board_plus_red_board_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board Plus · 789ec8](../../../../../../../parts/oomp_project_github_sparkfun_red_board_plus_red_board_plus_current/README.md) | [B37](../../../../../../../parts/oomp_project_github_sparkfun_red_board_plus_red_board_plus_current/oomp_normalized/presentation/functional_blocks.html#B37) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_arduino_sparkfun_spar_789ec8_b37`
+<!-- block-examples:end -->

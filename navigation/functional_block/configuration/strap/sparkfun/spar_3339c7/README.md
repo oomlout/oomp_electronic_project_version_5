@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0569 · Micro Mod Teensy](../../../../../../parts/functional_block_configuration_strap/example/example_0569/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_3339c7](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_3339c7/README.md)
-
-[![Example from 3339c7](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Teensy · 3339c7](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Micro Mod Teensy Lockable · 521f34](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_3339c7`
+<!-- block-examples:end -->

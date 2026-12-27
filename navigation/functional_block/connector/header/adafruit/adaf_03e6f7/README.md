@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fan and diode
+[example_0022 · Adafruit EMC2101](../../../../../../parts/functional_block_connector_header/example/example_0022/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_03e6f7](../../../../../../parts/functional_block_connector_header_adafruit_adaf_03e6f7/README.md)
-
-[![Example from 03e6f7](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit EMC2101 · 03e6f7](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_03e6f7`
+<!-- block-examples:end -->

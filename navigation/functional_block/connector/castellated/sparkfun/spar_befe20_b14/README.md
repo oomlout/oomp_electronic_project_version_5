@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector castellated
 
+[Parent function](../../../../../../parts/functional_block_connector_castellated/README.md) · [All examples](../../../../../../parts/functional_block_connector_castellated/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Castellated
+[example_0028 · Spark Fun Large Digit Driver](../../../../../../parts/functional_block_connector_castellated/example/example_0028/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_castellated_sparkfun_spar_befe20_b14](../../../../../../parts/functional_block_connector_castellated_sparkfun_spar_befe20_b14/README.md)
-
-[![Example from befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Large Digit Driver · befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Spark Fun Large Digit Driver · befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/README.md) | [B15](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_castellated_sparkfun_spar_befe20_b14`
+<!-- block-examples:end -->

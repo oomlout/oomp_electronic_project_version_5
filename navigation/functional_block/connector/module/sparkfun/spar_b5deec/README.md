@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector module
 
+[Parent function](../../../../../../parts/functional_block_connector_module/README.md) · [All examples](../../../../../../parts/functional_block_connector_module/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Module
+[example_0001 · fabfm](../../../../../../parts/functional_block_connector_module/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_module_sparkfun_spar_b5deec](../../../../../../parts/functional_block_connector_module_sparkfun_spar_b5deec/README.md)
-
-[![Example from b5deec](../../../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [fabfm · b5deec](../../../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_module_sparkfun_spar_b5deec`
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
+<!-- block-examples:start -->
+# Uart six
 
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [uart_six](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_connector_header_uart_six/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## [Examples · 4](../../../../../parts/functional_block_connector_header_uart_six/example/README.md)
 
-[functional_block_connector_header_uart_six](../../../../../parts/functional_block_connector_header_uart_six/README.md)
-
-[![Example from 59779d](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit CP2102N Friend · aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_uart_six/example/example_0001/README.md) · Adafruit CP2102N Friend · B3
+- [example_0002](../../../../../parts/functional_block_connector_header_uart_six/example/example_0002/README.md) · Serial Basic CH340G · B3
+- [example_0003](../../../../../parts/functional_block_connector_header_uart_six/example/example_0003/README.md) · Serial Basic CH340C · B3
+- [example_0004](../../../../../parts/functional_block_connector_header_uart_six/example/example_0004/README.md) · SparkFun Arduino Pro Mini 328 · B3
+<!-- block-examples:end -->

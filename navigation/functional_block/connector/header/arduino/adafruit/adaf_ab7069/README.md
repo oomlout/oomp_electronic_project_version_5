@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header arduino
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_arduino/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_arduino/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Arduino
+[example_0006 · Adafruit RGB Matrix Shield](../../../../../../../parts/functional_block_connector_header_arduino/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_arduino_adafruit_adaf_ab7069](../../../../../../../parts/functional_block_connector_header_arduino_adafruit_adaf_ab7069/README.md)
-
-[![Example from ab7069](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix Shield · ab7069](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/README.md) | [B21](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_arduino_adafruit_adaf_ab7069`
+<!-- block-examples:end -->

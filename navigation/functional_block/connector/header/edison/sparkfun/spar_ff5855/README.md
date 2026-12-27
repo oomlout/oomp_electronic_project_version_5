@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header edison
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_edison/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_edison/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Edison
+[example_0002 · Base Block](../../../../../../../parts/functional_block_connector_header_edison/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_edison_sparkfun_spar_ff5855](../../../../../../../parts/functional_block_connector_header_edison_sparkfun_spar_ff5855/README.md)
-
-[![Example from ff5855](../../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Base Block · ff5855](../../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/README.md) | [B12](../../../../../../../parts/oomp_project_github_sparkfun_edison_base_block_base_block_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_edison_sparkfun_spar_ff5855`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c
 
+[Parent function](../../../../../../parts/functional_block_connector_i2c/README.md) · [All examples](../../../../../../parts/functional_block_connector_i2c/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+[example_0002 · Adafruit Py Portal Titano](../../../../../../parts/functional_block_connector_i2c/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_adafruit_adaf_48d350](../../../../../../parts/functional_block_connector_i2c_adafruit_adaf_48d350/README.md)
-
-[![Example from 48d350](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal Titano · 48d350](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md) | [B39](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_adafruit_adaf_48d350`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ring normal
+[example_2952 · THAT 1206 Breakout](../../../../../../parts/functional_block_connector_header/example/example_2952/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_f73558_b8](../../../../../../parts/functional_block_connector_header_sparkfun_spar_f73558_b8/README.md)
-
-[![Example from f73558](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [THAT 1206 Breakout · f73558](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_f73558_b8`
+<!-- block-examples:end -->

@@ -1,16 +1,11 @@
+<!-- block-examples:start -->
 # Micro b
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_connector_usb_micro_b/README.md)
+[functional_block](../../../README.md) / [connector](../../README.md) / [usb](../README.md) / [micro_b](README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[usb](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb)\_[micro_b](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/usb/micro_b)
+[Part record](../../../../../parts/functional_block_connector_usb_micro_b/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [Serial Basic CH340G · Micro-B · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/index.html#dac161/B1)
+## [Examples · 1](../../../../../parts/functional_block_connector_usb_micro_b/example/README.md)
 
-[<img src="../../../../../parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · Micro-B · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/index.html#dac161/B1)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Physical · 1 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_connector_usb_micro_b/example/example_0001/README.md) · Serial Basic CH340G · B1
+<!-- block-examples:end -->

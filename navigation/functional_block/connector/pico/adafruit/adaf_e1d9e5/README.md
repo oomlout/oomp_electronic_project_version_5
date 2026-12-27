@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector pico
 
+[Parent function](../../../../../../parts/functional_block_connector_pico/README.md) · [All examples](../../../../../../parts/functional_block_connector_pico/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Pico
+[example_0006 · Adafruit Pi Cowbell HSTX DVI](../../../../../../parts/functional_block_connector_pico/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_pico_adafruit_adaf_e1d9e5](../../../../../../parts/functional_block_connector_pico_adafruit_adaf_e1d9e5/README.md)
-
-[![Example from e1d9e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi Cowbell HSTX DVI · e1d9e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_pico_adafruit_adaf_e1d9e5`
+<!-- block-examples:end -->

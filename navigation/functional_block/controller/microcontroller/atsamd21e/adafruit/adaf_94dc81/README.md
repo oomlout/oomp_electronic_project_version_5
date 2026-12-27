@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atsamd21e
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Atsamd21e
+[example_0007 · Adafruit p IRkeyboard](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_94dc81](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_94dc81/README.md)
-
-[![Example from 94dc81](../../../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit p IRkeyboard · 94dc81](../../../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_p_irkey_pcb_adafruit_p_irkeyboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atsamd21e_adafruit_adaf_94dc81`
+<!-- block-examples:end -->

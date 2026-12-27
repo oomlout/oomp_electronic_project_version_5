@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_0971 · Adafruit TMF8801 Time of Flight Sensor](../../../../../../parts/functional_block_connector_header/example/example_0971/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_bd32da_b10](../../../../../../parts/functional_block_connector_header_adafruit_adaf_bd32da_b10/README.md)
-
-[![Example from bd32da](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMF8801 Time of Flight Sensor · bd32da](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8801_time_of_flight_distance_sensor_pcb_adafruit_tmf8801_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit TMF8806 Time of Flight Sensor · fd5ccb](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8806_time_of_flight_distance_sensor_pcb_adafruit_tmf8806_time_of_flight_sensor_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmf8806_time_of_flight_distance_sensor_pcb_adafruit_tmf8806_time_of_flight_sensor_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_bd32da_b10`
+<!-- block-examples:end -->

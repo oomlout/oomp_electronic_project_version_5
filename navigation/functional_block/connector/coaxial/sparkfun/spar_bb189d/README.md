@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector coaxial
 
+[Parent function](../../../../../../parts/functional_block_connector_coaxial/README.md) · [All examples](../../../../../../parts/functional_block_connector_coaxial/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coaxial
+[example_0013 · GNSS Chip Antenna Evaluation Board](../../../../../../parts/functional_block_connector_coaxial/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_coaxial_sparkfun_spar_bb189d](../../../../../../parts/functional_block_connector_coaxial_sparkfun_spar_bb189d/README.md)
-
-[![Example from bb189d](../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS Chip Antenna Evaluation Board · bb189d](../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_coaxial_sparkfun_spar_bb189d`
+<!-- block-examples:end -->

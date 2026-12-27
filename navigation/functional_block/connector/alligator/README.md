@@ -1,23 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Alligator
 
-**1 boards** · 7 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [alligator](README.md)
 
-[functional_block_connector_alligator](../../../../parts/functional_block_connector_alligator/README.md)
+[Part record](../../../../parts/functional_block_connector_alligator/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 30d43c](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../parts/functional_block_connector_alligator/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Proto Snap Plus · 30d43c](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/README.md) | [B31](../../../../parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_alligator/example/example_0001/README.md) · Lily Pad Proto Snap Plus · B31
+- [example_0002](../../../../parts/functional_block_connector_alligator/example/example_0002/README.md) · Lily Pad Proto Snap Plus · B33
+- [example_0003](../../../../parts/functional_block_connector_alligator/example/example_0003/README.md) · Lily Pad Proto Snap Plus · B34
+- [example_0004](../../../../parts/functional_block_connector_alligator/example/example_0004/README.md) · Lily Pad Proto Snap Plus · B35
+- [example_0005](../../../../parts/functional_block_connector_alligator/example/example_0005/README.md) · Lily Pad Proto Snap Plus · B36
+<!-- block-examples:end -->

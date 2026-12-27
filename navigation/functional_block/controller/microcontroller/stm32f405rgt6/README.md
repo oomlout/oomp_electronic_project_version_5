@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stm32f405rgt6
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [stm32f405rgt6](README.md)
 
-[functional_block_controller_microcontroller_stm32f405rgt6](../../../../../parts/functional_block_controller_microcontroller_stm32f405rgt6/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_stm32f405rgt6/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d861a8](../../../../../parts/oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_controller_microcontroller_stm32f405rgt6/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod STM32 Processor · d861a8](../../../../../parts/oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_micro_mod_stm32_processor_micro_mod_stm32_processor_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun STM32 Thing Plus · 6411bb](../../../../../parts/oomp_project_github_sparkfun_stm32_thing_plus_spark_fun_stm32_thing_plus_current/README.md) | [B9](../../../../../parts/oomp_project_github_sparkfun_stm32_thing_plus_spark_fun_stm32_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_stm32f405rgt6/example/example_0001/README.md) · Spark Fun STM32 Thing Plus · B9
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_stm32f405rgt6/example/example_0002/README.md) · Micro Mod STM32 Processor · B2
+<!-- block-examples:end -->

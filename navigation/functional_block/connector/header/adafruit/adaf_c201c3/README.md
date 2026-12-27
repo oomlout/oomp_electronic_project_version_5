@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# SPI access + UART serial
+[example_1001 · Trinket M0](../../../../../../parts/functional_block_connector_header/example/example_1001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_c201c3](../../../../../../parts/functional_block_connector_header_adafruit_adaf_c201c3/README.md)
-
-[![Example from c201c3](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Trinket M0 · c201c3](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_m0_pcb_trinket_m0_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_c201c3`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration mode
 
+[Parent function](../../../../../../parts/functional_block_configuration_mode/README.md) · [All examples](../../../../../../parts/functional_block_configuration_mode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mode
+[example_0017 · 0.96in 128x64 OLED STEMMA QT](../../../../../../parts/functional_block_configuration_mode/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_mode_adafruit_adaf_83989f](../../../../../../parts/functional_block_configuration_mode_adafruit_adaf_83989f/README.md)
-
-[![Example from 83989f](../../../../../../parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [0.96in 128x64 OLED STEMMA QT · 83989f](../../../../../../parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_mode_adafruit_adaf_83989f`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Encoder and RGB
+[example_1763 · LED Ring Coder](../../../../../../parts/functional_block_connector_header/example/example_1763/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_45de4d_b22](../../../../../../parts/functional_block_connector_header_sparkfun_spar_45de4d_b22/README.md)
-
-[![Example from 45de4d](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LED Ring Coder · 45de4d](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_45de4d_b22`
+<!-- block-examples:end -->

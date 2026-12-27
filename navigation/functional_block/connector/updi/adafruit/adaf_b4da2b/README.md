@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector updi
 
+[Parent function](../../../../../../parts/functional_block_connector_updi/README.md) · [All examples](../../../../../../parts/functional_block_connector_updi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Updi
+[example_0002 · Adafruit High Voltage UPDI Friend](../../../../../../parts/functional_block_connector_updi/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_updi_adafruit_adaf_b4da2b](../../../../../../parts/functional_block_connector_updi_adafruit_adaf_b4da2b/README.md)
-
-[![Example from b4da2b](../../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit High Voltage UPDI Friend · b4da2b](../../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_updi_adafruit_adaf_b4da2b`
+<!-- block-examples:end -->

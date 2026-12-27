@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Digit shift input
+[example_2610 · Spark Fun Large Digit Driver](../../../../../../parts/functional_block_connector_header/example/example_2610/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_befe20](../../../../../../parts/functional_block_connector_header_sparkfun_spar_befe20/README.md)
-
-[![Example from befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Large Digit Driver · befe20](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_large_digit_driver_spark_fun_large_digit_driver_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_befe20`
+<!-- block-examples:end -->

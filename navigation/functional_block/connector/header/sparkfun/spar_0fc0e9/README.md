@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Analog pair
+[example_1402 · Artemis Nano](../../../../../../parts/functional_block_connector_header/example/example_1402/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_0fc0e9](../../../../../../parts/functional_block_connector_header_sparkfun_spar_0fc0e9/README.md)
-
-[![Example from 0fc0e9](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Nano · 0fc0e9](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_nano_artemis_nano_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Red Board Artemis Nano · 3547f8](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_0fc0e9`
+<!-- block-examples:end -->

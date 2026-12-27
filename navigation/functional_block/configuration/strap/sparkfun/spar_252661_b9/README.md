@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0543 · Color LCD Shield](../../../../../../parts/functional_block_configuration_strap/example/example_0543/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_252661_b9](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_252661_b9/README.md)
-
-[![Example from 252661](../../../../../../parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Color LCD Shield · 252661](../../../../../../parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_252661_b9`
+<!-- block-examples:end -->

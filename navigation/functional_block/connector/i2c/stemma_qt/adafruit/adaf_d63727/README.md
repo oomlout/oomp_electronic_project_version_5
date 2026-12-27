@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0176 · Adafruit QMC5883 P Magnetometer](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0176/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_d63727](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_d63727/README.md)
-
-[![Example from d63727](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit QMC5883 P Magnetometer · d63727](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_qmc5883_p_triple_axis_magnetometer_pcb_adafruit_qmc5883_p_magnetometer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_d63727`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0080 · ADXL362 Wake On Shake](../../../../../../parts/functional_block_connector_battery/example/example_0080/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_sparkfun_spar_fd0a22](../../../../../../parts/functional_block_connector_battery_sparkfun_spar_fd0a22/README.md)
-
-[![Example from fd0a22](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ADXL362 Wake On Shake · fd0a22](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_sparkfun_spar_fd0a22`
+<!-- block-examples:end -->

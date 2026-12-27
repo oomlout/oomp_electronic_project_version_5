@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector can
 
+[Parent function](../../../../../../parts/functional_block_connector_can/README.md) · [All examples](../../../../../../parts/functional_block_connector_can/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Can
+[example_0002 · Adafruit CAN Bus Feather Wing](../../../../../../parts/functional_block_connector_can/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_can_adafruit_adaf_772258](../../../../../../parts/functional_block_connector_can_adafruit_adaf_772258/README.md)
-
-[![Example from 772258](../../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus Feather Wing · 772258](../../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/README.md) | [B13](../../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_can_adafruit_adaf_772258`
+<!-- block-examples:end -->

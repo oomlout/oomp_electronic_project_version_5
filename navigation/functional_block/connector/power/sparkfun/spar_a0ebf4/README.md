@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector power
 
+[Parent function](../../../../../../parts/functional_block_connector_power/README.md) · [All examples](../../../../../../parts/functional_block_connector_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Power
+[example_0026 · Spark Fun Buck Regulator AP63203](../../../../../../parts/functional_block_connector_power/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_power_sparkfun_spar_a0ebf4](../../../../../../parts/functional_block_connector_power_sparkfun_spar_a0ebf4/README.md)
-
-[![Example from a0ebf4](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Buck Regulator AP63203 · a0ebf4](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_buck_regulator_ap63203_spark_fun_buck_regulator_ap63203_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_power_sparkfun_spar_a0ebf4`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector battery
 
+[Parent function](../../../../../../parts/functional_block_connector_battery/README.md) · [All examples](../../../../../../parts/functional_block_connector_battery/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery
+[example_0007 · Adafruit SIM808 Breakout](../../../../../../parts/functional_block_connector_battery/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_battery_adafruit_adaf_2ed476](../../../../../../parts/functional_block_connector_battery_adafruit_adaf_2ed476/README.md)
-
-[![Example from 2ed476](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SIM808 Breakout · 2ed476](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_battery_adafruit_adaf_2ed476`
+<!-- block-examples:end -->

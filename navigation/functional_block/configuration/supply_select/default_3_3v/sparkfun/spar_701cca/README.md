@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration supply select default 3 3v
 
+[Parent function](../../../../../../../parts/functional_block_configuration_supply_select_default_3_3v/README.md) · [All examples](../../../../../../../parts/functional_block_configuration_supply_select_default_3_3v/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Default 3 3v
+[example_0001 · FTDI Basic 3.3 V](../../../../../../../parts/functional_block_configuration_supply_select_default_3_3v/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_supply_select_default_3_3v_sparkfun_spar_701cca](../../../../../../../parts/functional_block_configuration_supply_select_default_3_3v_sparkfun_spar_701cca/README.md)
-
-[![Example from 701cca](../../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Basic 3.3 V · 701cca](../../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_ftdi_basic_breakout_3_3_v_ftdi_basic_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_supply_select_default_3_3v_sparkfun_spar_701cca`
+<!-- block-examples:end -->

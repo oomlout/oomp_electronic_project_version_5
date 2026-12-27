@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Header
+[example_0099 · APDS 9960](../../../../../../parts/functional_block_connector_header/example/example_0099/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_10c146_b5](../../../../../../parts/functional_block_connector_header_adafruit_adaf_10c146_b5/README.md)
-
-[![Example from 10c146](../../../../../../parts/oomp_project_github_adafruit_adafruit_apds9960_breakout_pcb_apds_9960_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_apds9960_breakout_pcb_apds_9960_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [APDS 9960 · 10c146](../../../../../../parts/oomp_project_github_adafruit_adafruit_apds9960_breakout_pcb_apds_9960_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_apds9960_breakout_pcb_apds_9960_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_10c146_b5`
+<!-- block-examples:end -->

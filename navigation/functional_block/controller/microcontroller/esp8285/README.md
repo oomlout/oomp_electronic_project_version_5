@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Esp8285
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [esp8285](README.md)
 
-[functional_block_controller_microcontroller_esp8285](../../../../../parts/functional_block_controller_microcontroller_esp8285/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_esp8285/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 1a3356](../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_esp8285/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OSHCamp 2023 Badge · 1a3356](../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/README.md) | [B3](../../../../../parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_esp8285/example/example_0001/README.md) · OSHCamp 2023 Badge · B3
+<!-- block-examples:end -->

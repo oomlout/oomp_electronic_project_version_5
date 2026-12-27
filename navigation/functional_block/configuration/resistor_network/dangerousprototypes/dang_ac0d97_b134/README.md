@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor network
+[example_0337 · buspirate5_hardware](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0337/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_dangerousprototypes_dang_ac0d97_b134](../../../../../../parts/functional_block_configuration_resistor_network_dangerousprototypes_dang_ac0d97_b134/README.md)
-
-[![Example from ac0d97](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · ac0d97](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/README.md) | [B134](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/functional_blocks.html#B134) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_dangerousprototypes_dang_ac0d97_b134`
+<!-- block-examples:end -->

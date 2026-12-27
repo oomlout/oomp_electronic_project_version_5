@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector card edge micromod
 
+[Parent function](../../../../../../../parts/functional_block_connector_card_edge_micromod/README.md) · [All examples](../../../../../../../parts/functional_block_connector_card_edge_micromod/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Micromod
+[example_0006 · Micro Mod Teensy Lockable](../../../../../../../parts/functional_block_connector_card_edge_micromod/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_card_edge_micromod_sparkfun_spar_521f34](../../../../../../../parts/functional_block_connector_card_edge_micromod_sparkfun_spar_521f34/README.md)
-
-[![Example from 521f34](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Teensy Lockable · 521f34](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/README.md) | [B22](../../../../../../../parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_lockable_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_card_edge_micromod_sparkfun_spar_521f34`
+<!-- block-examples:end -->

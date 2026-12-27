@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector sew tab
 
+[Parent function](../../../../../../parts/functional_block_connector_sew_tab/README.md) · [All examples](../../../../../../parts/functional_block_connector_sew_tab/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Sew tabs
+[example_0054 · Lily Pad Li Power](../../../../../../parts/functional_block_connector_sew_tab/example/example_0054/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_sew_tab_sparkfun_spar_eefb8e](../../../../../../parts/functional_block_connector_sew_tab_sparkfun_spar_eefb8e/README.md)
-
-[![Example from eefb8e](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Li Power · eefb8e](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_li_power_lily_pad_li_power_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_sew_tab_sparkfun_spar_eefb8e`
+<!-- block-examples:end -->

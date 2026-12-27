@@ -1,26 +1,87 @@
+<!-- block-examples:start -->
 # Connector
 
-<!-- square:start -->
-[Browse by function](../../../docs/functional_blocks/connector/README.md) · [functional_block](../README.md) / [connector](README.md)
+[functional_block](../README.md) / [connector](README.md)
 
-[<img width="360" src="../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/oomp_normalized/presentation/module_square.svg" alt="5fe10d modules">](../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board)
+[Part record](../../../parts/functional_block_connector/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
-[Adafruit CH552 QT Py · 5fe10d](../../../parts/oomp_project_github_adafruit_adafruit_ch552_qt_py_pcb_adafruit_ch552_qt_py_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5fe10d&block=B1)
-<!-- square:end -->
+## More specific functions
 
-
-
-[Up one level](../README.md) · [Module record](../../../parts/functional_block_connector/README.md)
-
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)
-
-**Example** · [ADXL345 STEMMA QT · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-[<img src="../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
-
-## Explore
-
-| [Header](header/README.md) · Physical · 9 | [I2C](i2c/README.md) · Physical · 6 | [USB](usb/README.md) · Physical · 4 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../../../parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](header/README.md) | [<img width="245" src="../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](i2c/README.md) | [<img width="245" src="../../../parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](usb/README.md) |
-
+- [Alligator](alligator/README.md)
+- [Antenna](antenna/README.md)
+- [Arduino](arduino/README.md)
+- [Audio](audio/README.md)
+- [Barrel](barrel/README.md)
+- [Battery](battery/README.md)
+- [Beaglebone](beaglebone/README.md)
+- [Binding post](binding_post/README.md)
+- [Breakaway](breakaway/README.md)
+- [Breakout](breakout/README.md)
+- [Camera](camera/README.md)
+- [Can](can/README.md)
+- [Card edge](card_edge/README.md)
+- [Castellated](castellated/README.md)
+- [Coax](coax/README.md)
+- [Coaxial](coaxial/README.md)
+- [Contact](contact/README.md)
+- [D sub](d_sub/README.md)
+- [De9](de9/README.md)
+- [Display](display/README.md)
+- [Displayport](displayport/README.md)
+- [Electric imp](electric_imp/README.md)
+- [Electrical standoff](electrical_standoff/README.md)
+- [Ethernet](ethernet/README.md)
+- [Fan](fan/README.md)
+- [Feather](feather/README.md)
+- [Flex](flex/README.md)
+- [Floppy](floppy/README.md)
+- [Fpc](fpc/README.md)
+- [Hdmi](hdmi/README.md)
+- [Header](header/README.md)
+- [Host](host/README.md)
+- [I²C](i2c/README.md)
+- [Infrared](infrared/README.md)
+- [Ipod](ipod/README.md)
+- [Jst](jst/README.md)
+- [Microbit](microbit/README.md)
+- [Micromod](micromod/README.md)
+- [Microsd card edge](microsd_card_edge/README.md)
+- [Microsd socket](microsd_socket/README.md)
+- [Microview](microview/README.md)
+- [Mikrobus](mikrobus/README.md)
+- [Modular](modular/README.md)
+- [Module](module/README.md)
+- [Motor](motor/README.md)
+- [Package adapter](package_adapter/README.md)
+- [Package soic](package_soic/README.md)
+- [Pad row](pad_row/README.md)
+- [Pico](pico/README.md)
+- [Picowbell](picowbell/README.md)
+- [Power](power/README.md)
+- [Prototype strip](prototype_strip/README.md)
+- [Qwiic](qwiic/README.md)
+- [Raspberry pi](raspberry_pi/README.md)
+- [Rf](rf/README.md)
+- [Satellite](satellite/README.md)
+- [Sd card](sd_card/README.md)
+- [Sd card edge](sd_card_edge/README.md)
+- [Sd socket](sd_socket/README.md)
+- [Sensor](sensor/README.md)
+- [Serial](serial/README.md)
+- [Sew tab](sew_tab/README.md)
+- [Sim](sim/README.md)
+- [Socket](socket/README.md)
+- [Solder pad](solder_pad/README.md)
+- [Speaker](speaker/README.md)
+- [Teensy](teensy/README.md)
+- [Terminal](terminal/README.md)
+- [Test fixture](test_fixture/README.md)
+- [Touchscreen](touchscreen/README.md)
+- [Trrs](trrs/README.md)
+- [Uart](uart/README.md)
+- [Updi](updi/README.md)
+- [USB](usb/README.md)
+- [Wiichuck](wiichuck/README.md)
+- [Xbee](xbee/README.md)
+- [Xlr](xlr/README.md)
+<!-- block-examples:end -->

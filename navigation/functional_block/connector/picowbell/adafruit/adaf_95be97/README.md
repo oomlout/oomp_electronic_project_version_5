@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector picowbell
 
+[Parent function](../../../../../../parts/functional_block_connector_picowbell/README.md) · [All examples](../../../../../../parts/functional_block_connector_picowbell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Picowbell
+[example_0003 · Adafruit Proto Doubler Pi Cowbell](../../../../../../parts/functional_block_connector_picowbell/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_picowbell_adafruit_adaf_95be97](../../../../../../parts/functional_block_connector_picowbell_adafruit_adaf_95be97/README.md)
-
-[![Example from 95be97](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Proto Doubler Pi Cowbell · 95be97](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_proto_doubler_pi_cowbell_pcb_adafruit_proto_doubler_pi_cowbell_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_picowbell_adafruit_adaf_95be97`
+<!-- block-examples:end -->

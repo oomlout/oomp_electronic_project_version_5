@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0135 · Spark Fun RTK Express](../../../../../../parts/functional_block_connector_jst/example/example_0135/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_jst_sparkfun_spar_e8310f_b67](../../../../../../parts/functional_block_connector_jst_sparkfun_spar_e8310f_b67/README.md)
-
-[![Example from e8310f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK Express · e8310f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md) | [B67](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.html#B67) | layout_001 | proposed |
-| [Spark Fun RTK Express Plus · fd6c1b](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/README.md) | [B70](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current/oomp_normalized/presentation/functional_blocks.html#B70) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_sparkfun_spar_e8310f_b67`
+<!-- block-examples:end -->

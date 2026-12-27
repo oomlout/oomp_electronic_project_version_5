@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector socket
 
+[Parent function](../../../../../../parts/functional_block_connector_socket/README.md) · [All examples](../../../../../../parts/functional_block_connector_socket/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Socket
+[example_0003 · AVR ISP Shield](../../../../../../parts/functional_block_connector_socket/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_socket_sparkfun_spar_52b35e](../../../../../../parts/functional_block_connector_socket_sparkfun_spar_52b35e/README.md)
-
-[![Example from 52b35e](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AVR ISP Shield · 52b35e](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_socket_sparkfun_spar_52b35e`
+<!-- block-examples:end -->

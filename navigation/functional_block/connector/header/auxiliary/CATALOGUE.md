@@ -1,26 +1,16 @@
+<!-- block-examples:start -->
+# Auxiliary
 
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [auxiliary](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_connector_header_auxiliary/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**4 boards** · 4 examples · No ideal selected
+## [Examples · 8](../../../../../parts/functional_block_connector_header_auxiliary/example/README.md)
 
-[functional_block_connector_header_auxiliary](../../../../../parts/functional_block_connector_header_auxiliary/README.md)
-
-[![Example from a733a2](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Qwiic CCS811 and BME280 · a733a2](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [SparkFun Qwiic ADXL313 · fa6d88](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic) · 256672](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/README.md) | [B7](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [RFD77402 To F Sensor · 95e860](../../../../../parts/oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0001/README.md) · SparkFun Qwiic BME280 · B6
+- [example_0002](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0002/README.md) · SparkFun BME680 · B6
+- [example_0003](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0003/README.md) · SparkFun BMP384 · B6
+- [example_0004](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0004/README.md) · SparkFun Micro BMP384 · B6
+- [example_0005](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0005/README.md) · SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic) · B7
+- [example_0006](../../../../../parts/functional_block_connector_header_auxiliary/example/example_0006/README.md) · RFD77402 To F Sensor · B5
+<!-- block-examples:end -->

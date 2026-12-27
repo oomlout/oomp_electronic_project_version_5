@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector trrs
 
+[Parent function](../../../../../../parts/functional_block_connector_trrs/README.md) · [All examples](../../../../../../parts/functional_block_connector_trrs/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Trrs
+[example_0001 · Adafruit TRRS Trinkey](../../../../../../parts/functional_block_connector_trrs/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_trrs_adafruit_adaf_7db4f9](../../../../../../parts/functional_block_connector_trrs_adafruit_adaf_7db4f9/README.md)
-
-[![Example from 7db4f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TRRS Trinkey · 7db4f9](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_trrs_trinkey_pcb_adafruit_trrs_trinkey_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_trrs_adafruit_adaf_7db4f9`
+<!-- block-examples:end -->

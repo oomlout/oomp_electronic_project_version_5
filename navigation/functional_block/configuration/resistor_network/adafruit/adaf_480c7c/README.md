@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0092 · Adafruit Grayscale 1.5 inch 128x128 OLED](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0092/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_adafruit_adaf_480c7c](../../../../../../parts/functional_block_configuration_resistor_network_adafruit_adaf_480c7c/README.md)
-
-[![Example from 480c7c](../../../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Grayscale 1.5 inch 128x128 OLED · 480c7c](../../../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_adafruit_grayscale_1_5_inch_128x128_oled_pcb_adafruit_grayscale_1_5_inch_128x128_oled_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_adafruit_adaf_480c7c`
+<!-- block-examples:end -->

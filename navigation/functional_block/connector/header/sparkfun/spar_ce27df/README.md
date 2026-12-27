@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Digit signals
+[example_2693 · Large Digit Shield](../../../../../../parts/functional_block_connector_header/example/example_2693/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_ce27df](../../../../../../parts/functional_block_connector_header_sparkfun_spar_ce27df/README.md)
-
-[![Example from ce27df](../../../../../../parts/oomp_project_github_sparkfun_speed_trap_large_digit_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_speed_trap_large_digit_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Large Digit Shield · ce27df](../../../../../../parts/oomp_project_github_sparkfun_speed_trap_large_digit_shield_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_speed_trap_large_digit_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_ce27df`
+<!-- block-examples:end -->

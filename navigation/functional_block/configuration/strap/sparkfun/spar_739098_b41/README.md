@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0744 · Spark Fun ESP32 Power Control Shield](../../../../../../parts/functional_block_configuration_strap/example/example_0744/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_739098_b41](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_739098_b41/README.md)
-
-[![Example from 739098](../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Power Control Shield · 739098](../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/README.md) | [B41](../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_739098_b41`
+<!-- block-examples:end -->

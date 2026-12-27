@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0746 · Spark Fun APDS 9960 RGB and Gesture Sensor](../../../../../../parts/functional_block_configuration_strap/example/example_0746/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_748e43](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_748e43/README.md)
-
-[![Example from 748e43](../../../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun APDS 9960 RGB and Gesture Sensor · 748e43](../../../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_748e43`
+<!-- block-examples:end -->

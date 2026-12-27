@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header swd
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_swd/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_swd/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Swd
+[example_0008 · Adafruit Grand Central M4 Express](../../../../../../../parts/functional_block_connector_header_swd/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_swd_adafruit_adaf_f63960](../../../../../../../parts/functional_block_connector_header_swd_adafruit_adaf_f63960/README.md)
-
-[![Example from f63960](../../../../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Grand Central M4 Express · f63960](../../../../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/README.md) | [B27](../../../../../../../parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_swd_adafruit_adaf_f63960`
+<!-- block-examples:end -->

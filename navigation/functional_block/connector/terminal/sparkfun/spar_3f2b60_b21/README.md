@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0178 · L6470 Auto Driver](../../../../../../parts/functional_block_connector_terminal/example/example_0178/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_sparkfun_spar_3f2b60_b21](../../../../../../parts/functional_block_connector_terminal_sparkfun_spar_3f2b60_b21/README.md)
-
-[![Example from 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L6470 Auto Driver · 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_sparkfun_spar_3f2b60_b21`
+<!-- block-examples:end -->

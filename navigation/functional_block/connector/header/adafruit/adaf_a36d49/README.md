@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Motion bus
+[example_0793 · Adafruit LSM303 DLHC](../../../../../../parts/functional_block_connector_header/example/example_0793/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_a36d49](../../../../../../parts/functional_block_connector_header_adafruit_adaf_a36d49/README.md)
-
-[![Example from a36d49](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm303_pcb_adafruit_lsm303_dlhc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm303_pcb_adafruit_lsm303_dlhc_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LSM303 DLHC · a36d49](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm303_pcb_adafruit_lsm303_dlhc_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm303_pcb_adafruit_lsm303_dlhc_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_a36d49`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Control reset
 
+[Parent function](../../../../../../parts/functional_block_control_reset/README.md) · [All examples](../../../../../../parts/functional_block_control_reset/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# OLED reset
+[example_0003 · Adafruit 128x32 Pi OLED](../../../../../../parts/functional_block_control_reset/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_control_reset_adafruit_adaf_b5eb6b](../../../../../../parts/functional_block_control_reset_adafruit_adaf_b5eb6b/README.md)
-
-[![Example from b5eb6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit 128x32 Pi OLED · b5eb6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_oled_128x32_pcb_adafruit_128x32_pi_oled_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_control_reset_adafruit_adaf_b5eb6b`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector electrical standoff
 
+[Parent function](../../../../../../parts/functional_block_connector_electrical_standoff/README.md) · [All examples](../../../../../../parts/functional_block_connector_electrical_standoff/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Electrical standoff
+[example_0013 · Adafruit Newxie Nine Controller Board - No Displays Included](../../../../../../parts/functional_block_connector_electrical_standoff/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_electrical_standoff_adafruit_adaf_cef1e7_b31](../../../../../../parts/functional_block_connector_electrical_standoff_adafruit_adaf_cef1e7_b31/README.md)
-
-[![Example from cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B31](../../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_electrical_standoff_adafruit_adaf_cef1e7_b31`
+<!-- block-examples:end -->

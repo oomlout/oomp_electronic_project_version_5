@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Atsamd51j
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [atsamd51j](README.md)
 
-[functional_block_controller_microcontroller_atsamd51j](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 82375b](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather M4 Express · 82375b](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_express_pcb_adafruit_feather_m4_express_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit Feather M4 Express CAN · abf90f](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Metro M4 Express · 6e5c66](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/example/example_0001/README.md) · Adafruit Metro M4 Express · B3
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/example/example_0002/README.md) · Adafruit Feather M4 Express · B5
+- [example_0003](../../../../../parts/functional_block_controller_microcontroller_atsamd51j/example/example_0003/README.md) · Adafruit Feather M4 Express CAN · B6
+<!-- block-examples:end -->

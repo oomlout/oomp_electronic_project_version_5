@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector power
 
+[Parent function](../../../../../../parts/functional_block_connector_power/README.md) · [All examples](../../../../../../parts/functional_block_connector_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Power
+[example_0021 · Spark Fun Buck Regulator AP63357 DV 7 Buck5 V](../../../../../../parts/functional_block_connector_power/example/example_0021/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_power_sparkfun_spar_5d081c](../../../../../../parts/functional_block_connector_power_sparkfun_spar_5d081c/README.md)
-
-[![Example from 5d081c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Buck Regulator AP63357 DV 7 Buck5 V · 5d081c](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_buck5_v_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_power_sparkfun_spar_5d081c`
+<!-- block-examples:end -->

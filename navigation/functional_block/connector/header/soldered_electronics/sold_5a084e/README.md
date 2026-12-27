@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# External sensor input
+[example_1308 · Simple Fire Sensor](../../../../../../parts/functional_block_connector_header/example/example_1308/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_soldered_electronics_sold_5a084e](../../../../../../parts/functional_block_connector_header_soldered_electronics_sold_5a084e/README.md)
-
-[![Example from 5a084e](../../../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Simple Fire Sensor · 5a084e](../../../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/README.md) | [B4](../../../../../../parts/oomp_project_github_soldered_electronics_simple_fire_sensor_board_hardware_design_sensor_fire_simple_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Simple Light Sensor · 0924a4](../../../../../../parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/README.md) | [B4](../../../../../../parts/oomp_project_github_soldered_electronics_simple_light_sensor_board_hardware_design_sensor_light_simple_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_soldered_electronics_sold_5a084e`
+<!-- block-examples:end -->

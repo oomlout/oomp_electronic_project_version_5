@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Breakout
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [breakout](README.md)
 
-[functional_block_connector_header_breakout](../../../../../parts/functional_block_connector_header_breakout/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_breakout/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 59779d](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_connector_header_breakout/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [A111 Pulsed Radar Breakout · 259aa0](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_breakout/example/example_0001/README.md) · A111 Pulsed Radar Breakout · B6
+- [example_0002](../../../../../parts/functional_block_connector_header_breakout/example/example_0002/README.md) · SparkFun Arduino Pro Mini 328 · B2
+<!-- block-examples:end -->

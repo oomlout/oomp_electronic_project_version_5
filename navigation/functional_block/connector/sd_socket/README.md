@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sd socket
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [sd_socket](README.md)
 
-[functional_block_connector_sd_socket](../../../../parts/functional_block_connector_sd_socket/README.md)
+[Part record](../../../../parts/functional_block_connector_sd_socket/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b706f5](../../../../parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_connector_sd_socket/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SD Sniffer · b706f5](../../../../parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/README.md) | [B4](../../../../parts/oomp_project_github_sparkfun_sd_sniffer_sd_sniffer_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_sd_socket/example/example_0001/README.md) · SD Sniffer · B4
+<!-- block-examples:end -->

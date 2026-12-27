@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector power
 
+[Parent function](../../../../../../parts/functional_block_connector_power/README.md) · [All examples](../../../../../../parts/functional_block_connector_power/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Power
+[example_0028 · Christmas Kit](../../../../../../parts/functional_block_connector_power/example/example_0028/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_power_sparkfun_spar_afccff](../../../../../../parts/functional_block_connector_power_sparkfun_spar_afccff/README.md)
-
-[![Example from afccff](../../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Christmas Kit · afccff](../../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_power_sparkfun_spar_afccff`
+<!-- block-examples:end -->

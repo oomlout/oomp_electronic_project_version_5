@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Led bar
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [display](../README.md) / [led_bar](README.md)
 
-[functional_block_display_led_bar](../../../../parts/functional_block_display_led_bar/README.md)
+[Part record](../../../../parts/functional_block_display_led_bar/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 444351](../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_display_led_bar/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Myo Ware LED Shield · 444351](../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/README.md) | [B5](../../../../parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_display_led_bar/example/example_0001/README.md) · Myo Ware LED Shield · B5
+- [example_0002](../../../../parts/functional_block_display_led_bar/example/example_0002/README.md) · Myo Ware LED Shield · B6
+<!-- block-examples:end -->

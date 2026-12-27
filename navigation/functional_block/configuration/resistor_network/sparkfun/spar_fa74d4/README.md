@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0380 · Qduino Mini](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0380/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_sparkfun_spar_fa74d4](../../../../../../parts/functional_block_configuration_resistor_network_sparkfun_spar_fa74d4/README.md)
-
-[![Example from fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qduino Mini · fa74d4](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_sparkfun_spar_fa74d4`
+<!-- block-examples:end -->

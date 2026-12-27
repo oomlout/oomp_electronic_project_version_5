@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Matrix
 
-**2 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [matrix](README.md)
 
-[functional_block_connector_header_matrix](../../../../../parts/functional_block_connector_header_matrix/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_matrix/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a7e35e](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_connector_header_matrix/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Matrix Portal M4 · a7e35e](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/README.md) | [B24](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | partial |
-| [Adafruit Matrix Portal S3 · 0bf51b](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_s3_pcb_adafruit_matrix_portal_s3_current/README.md) | [B21](../../../../../parts/oomp_project_github_adafruit_adafruit_matrix_portal_s3_pcb_adafruit_matrix_portal_s3_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_matrix/example/example_0001/README.md) · Adafruit Matrix Portal S3 · B21
+- [example_0002](../../../../../parts/functional_block_connector_header_matrix/example/example_0002/README.md) · Adafruit Matrix Portal S3 · B22
+- [example_0003](../../../../../parts/functional_block_connector_header_matrix/example/example_0003/README.md) · Adafruit Matrix Portal M4 · B24
+<!-- block-examples:end -->

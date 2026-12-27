@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0320 · Solderable Breadboard Large](../../../../../../parts/functional_block_connector_contact/example/example_0320/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_8d06c1_b12](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_8d06c1_b12/README.md)
-
-[![Example from 8d06c1](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Solderable Breadboard Large · 8d06c1](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Solderable Breadboard Large · 8d06c1](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_solderable_breadboard_large_solderable_breadboard_large_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_8d06c1_b12`
+<!-- block-examples:end -->

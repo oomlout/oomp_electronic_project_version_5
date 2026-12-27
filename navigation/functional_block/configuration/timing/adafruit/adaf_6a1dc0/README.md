@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration timing
 
+[Parent function](../../../../../../parts/functional_block_configuration_timing/README.md) · [All examples](../../../../../../parts/functional_block_configuration_timing/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Off time
+[example_0002 · Adafruit STSPIN220 Stepper Motor Driver](../../../../../../parts/functional_block_configuration_timing/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_timing_adafruit_adaf_6a1dc0](../../../../../../parts/functional_block_configuration_timing_adafruit_adaf_6a1dc0/README.md)
-
-[![Example from 6a1dc0](../../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STSPIN220 Stepper Motor Driver · 6a1dc0](../../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_timing_adafruit_adaf_6a1dc0`
+<!-- block-examples:end -->

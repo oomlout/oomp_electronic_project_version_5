@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector terminal
 
+[Parent function](../../../../../../parts/functional_block_connector_terminal/README.md) · [All examples](../../../../../../parts/functional_block_connector_terminal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Terminal
+[example_0190 · Qwiic Scale](../../../../../../parts/functional_block_connector_terminal/example/example_0190/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_terminal_sparkfun_spar_53c111](../../../../../../parts/functional_block_connector_terminal_sparkfun_spar_53c111/README.md)
-
-[![Example from 53c111](../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Scale · 53c111](../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_terminal_sparkfun_spar_53c111`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header esp32
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_esp32/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_esp32/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Esp32
+[example_0002 · Spark Fun ESP32 Power Control Shield](../../../../../../../parts/functional_block_connector_header_esp32/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_esp32_sparkfun_spar_739098](../../../../../../../parts/functional_block_connector_header_esp32_sparkfun_spar_739098/README.md)
-
-[![Example from 739098](../../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Power Control Shield · 739098](../../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/README.md) | [B43](../../../../../../../parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_esp32_sparkfun_spar_739098`
+<!-- block-examples:end -->

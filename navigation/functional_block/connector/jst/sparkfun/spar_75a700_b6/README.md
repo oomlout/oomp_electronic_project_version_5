@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0103 · Spark Fun MOSFET Power Controller](../../../../../../parts/functional_block_connector_jst/example/example_0103/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_sparkfun_spar_75a700_b6](../../../../../../parts/functional_block_connector_jst_sparkfun_spar_75a700_b6/README.md)
-
-[![Example from 75a700](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MOSFET Power Controller · 75a700](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_controller_spark_fun_mosfet_power_controller_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_sparkfun_spar_75a700_b6`
+<!-- block-examples:end -->

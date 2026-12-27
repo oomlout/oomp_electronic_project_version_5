@@ -1,24 +1,12 @@
+<!-- block-examples:start -->
+# CH552g
 
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [ch552g](README.md)
 
-<!-- catalogue-blocks:start -->
-# Ch552g
+[Part record](../../../../../parts/functional_block_controller_microcontroller_ch552g/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**2 boards** · 2 examples · No ideal selected
+## [Examples · 2](../../../../../parts/functional_block_controller_microcontroller_ch552g/example/README.md)
 
-[functional_block_controller_microcontroller_ch552g](../../../../../parts/functional_block_controller_microcontroller_ch552g/README.md)
-
-[![Example from 1846ab](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ch552 3key keyboard · 1846ab](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [CH552 type C Power Delivery · 52a5d4](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_ch552g/example/example_0001/README.md) · ch552 3key keyboard · B2
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_ch552g/example/example_0002/README.md) · CH552 type C Power Delivery · B7
+<!-- block-examples:end -->

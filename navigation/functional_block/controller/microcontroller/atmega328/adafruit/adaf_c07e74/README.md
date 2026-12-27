@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atmega328
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATMEGA328P
+[example_0006 · Metro Mini 328 STEMMA QT](../../../../../../../parts/functional_block_controller_microcontroller_atmega328/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atmega328_adafruit_adaf_c07e74](../../../../../../../parts/functional_block_controller_microcontroller_atmega328_adafruit_adaf_c07e74/README.md)
-
-[![Example from c07e74](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro Mini 328 STEMMA QT · c07e74](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atmega328_adafruit_adaf_c07e74`
+<!-- block-examples:end -->

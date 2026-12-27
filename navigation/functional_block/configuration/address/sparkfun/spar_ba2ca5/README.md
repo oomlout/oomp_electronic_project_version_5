@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration address
 
+[Parent function](../../../../../../parts/functional_block_configuration_address/README.md) · [All examples](../../../../../../parts/functional_block_configuration_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Address
+[example_0237 · electric imp shield](../../../../../../parts/functional_block_configuration_address/example/example_0237/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_address_sparkfun_spar_ba2ca5](../../../../../../parts/functional_block_configuration_address_sparkfun_spar_ba2ca5/README.md)
-
-[![Example from ba2ca5](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [electric imp shield · ba2ca5](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_address_sparkfun_spar_ba2ca5`
+<!-- block-examples:end -->

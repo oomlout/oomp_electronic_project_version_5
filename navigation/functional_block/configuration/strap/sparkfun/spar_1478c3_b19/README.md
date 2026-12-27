@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration strap
 
+[Parent function](../../../../../../parts/functional_block_configuration_strap/README.md) · [All examples](../../../../../../parts/functional_block_configuration_strap/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Strap
+[example_0502 · Spark Fun NEO D9 S](../../../../../../parts/functional_block_configuration_strap/example/example_0502/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_strap_sparkfun_spar_1478c3_b19](../../../../../../parts/functional_block_configuration_strap_sparkfun_spar_1478c3_b19/README.md)
-
-[![Example from 1478c3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun NEO D9 S · 1478c3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/README.md) | [B19](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_strap_sparkfun_spar_1478c3_b19`
+<!-- block-examples:end -->

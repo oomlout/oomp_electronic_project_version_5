@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector uart
 
+[Parent function](../../../../../../parts/functional_block_connector_uart/README.md) · [All examples](../../../../../../parts/functional_block_connector_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+[example_0002 · Adafruit Pro Trinket 3v3](../../../../../../parts/functional_block_connector_uart/example/example_0002/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_uart_adafruit_adaf_80430a](../../../../../../parts/functional_block_connector_uart_adafruit_adaf_80430a/README.md)
-
-[![Example from 80430a](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pro Trinket 3v3 · 80430a](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_3v3_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit Pro Trinket 5v0 · 31f146](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_uart_adafruit_adaf_80430a`
+<!-- block-examples:end -->

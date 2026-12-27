@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sd card
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [sd_card](README.md)
 
-[functional_block_connector_sd_card](../../../../parts/functional_block_connector_sd_card/README.md)
+[Part record](../../../../parts/functional_block_connector_sd_card/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 056a18](../../../../parts/oomp_project_github_sparkfun_sd_mmc_breakout_sd_mmc_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_sd_mmc_breakout_sd_mmc_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_connector_sd_card/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SD MMC Breakout · 056a18](../../../../parts/oomp_project_github_sparkfun_sd_mmc_breakout_sd_mmc_breakout_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_sd_mmc_breakout_sd_mmc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_sd_card/example/example_0001/README.md) · SD MMC Breakout · B2
+<!-- block-examples:end -->

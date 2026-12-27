@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector raspberry pi
 
+[Parent function](../../../../../../parts/functional_block_connector_raspberry_pi/README.md) · [All examples](../../../../../../parts/functional_block_connector_raspberry_pi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Raspberry pi
+[example_0007 · Adafruit Pi UART USB Micro](../../../../../../parts/functional_block_connector_raspberry_pi/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_raspberry_pi_adafruit_adaf_8be6d6](../../../../../../parts/functional_block_connector_raspberry_pi_adafruit_adaf_8be6d6/README.md)
-
-[![Example from 8be6d6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi UART USB Micro · 8be6d6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_uart_pcb_adafruit_pi_uart_usb_micro_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_raspberry_pi_adafruit_adaf_8be6d6`
+<!-- block-examples:end -->

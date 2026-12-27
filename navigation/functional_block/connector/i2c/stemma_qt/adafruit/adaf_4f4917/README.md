@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c stemma qt
 
+[Parent function](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/README.md) · [All examples](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2C access
+[example_0068 · Adafruit LSM9 DS1](../../../../../../../parts/functional_block_connector_i2c_stemma_qt/example/example_0068/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_stemma_qt_adafruit_adaf_4f4917](../../../../../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_adaf_4f4917/README.md)
-
-[![Example from 4f4917](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm9_ds1_breakout_pcb_adafruit_lsm9_ds1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm9_ds1_breakout_pcb_adafruit_lsm9_ds1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LSM9 DS1 · 4f4917](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm9_ds1_breakout_pcb_adafruit_lsm9_ds1_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_lsm9_ds1_breakout_pcb_adafruit_lsm9_ds1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_stemma_qt_adafruit_adaf_4f4917`
+<!-- block-examples:end -->

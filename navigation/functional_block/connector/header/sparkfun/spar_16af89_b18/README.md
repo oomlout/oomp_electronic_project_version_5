@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Digital I/O
+[example_1490 · Lumi Drive](../../../../../../parts/functional_block_connector_header/example/example_1490/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_16af89_b18](../../../../../../parts/functional_block_connector_header_sparkfun_spar_16af89_b18/README.md)
-
-[![Example from 16af89](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lumi Drive · 16af89](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_16af89_b18`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0368 · Black Board](../../../../../../parts/functional_block_connector_usb/example/example_0368/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_e175ef](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_e175ef/README.md)
-
-[![Example from e175ef](../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board · e175ef](../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/README.md) | [B41](../../../../../../parts/oomp_project_github_sparkfun_black_board_black_board_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_e175ef`
+<!-- block-examples:end -->

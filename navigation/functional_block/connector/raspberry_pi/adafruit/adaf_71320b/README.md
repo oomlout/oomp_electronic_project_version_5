@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector raspberry pi
 
+[Parent function](../../../../../../parts/functional_block_connector_raspberry_pi/README.md) · [All examples](../../../../../../parts/functional_block_connector_raspberry_pi/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Raspberry pi
+[example_0006 · Itsy Bitsy Keybow 04](../../../../../../parts/functional_block_connector_raspberry_pi/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_raspberry_pi_adafruit_adaf_71320b](../../../../../../parts/functional_block_connector_raspberry_pi_adafruit_adaf_71320b/README.md)
-
-[![Example from 71320b](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Itsy Bitsy Keybow 04 · 71320b](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_itsy_bitsy_keybow_04_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_raspberry_pi_adafruit_adaf_71320b`
+<!-- block-examples:end -->

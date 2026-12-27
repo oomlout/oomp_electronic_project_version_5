@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration enable bias
 
+[Parent function](../../../../../../parts/functional_block_configuration_enable_bias/README.md) · [All examples](../../../../../../parts/functional_block_configuration_enable_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Enable bias
+[example_0004 · Itsy Bitsy 32u4 3 V](../../../../../../parts/functional_block_configuration_enable_bias/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_enable_bias_adafruit_adaf_e43d58](../../../../../../parts/functional_block_configuration_enable_bias_adafruit_adaf_e43d58/README.md)
-
-[![Example from e43d58](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Itsy Bitsy 32u4 3 V · e43d58](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/README.md) | [B11](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_enable_bias_adafruit_adaf_e43d58`
+<!-- block-examples:end -->

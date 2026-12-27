@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector i2c
 
+[Parent function](../../../../../../parts/functional_block_connector_i2c/README.md) · [All examples](../../../../../../parts/functional_block_connector_i2c/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c
+[example_0008 · TSL2561 STEMMA](../../../../../../parts/functional_block_connector_i2c/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_i2c_adafruit_adaf_a02a5f](../../../../../../parts/functional_block_connector_i2c_adafruit_adaf_a02a5f/README.md)
-
-[![Example from a02a5f](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TSL2561 STEMMA · a02a5f](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_i2c_adafruit_adaf_a02a5f`
+<!-- block-examples:end -->

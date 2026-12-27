@@ -1,23 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Breakaway
 
-**1 boards** · 25 examples · No ideal selected
+[functional_block](../../README.md) / [connector](../README.md) / [breakaway](README.md)
 
-[functional_block_connector_breakaway](../../../../parts/functional_block_connector_breakaway/README.md)
+[Part record](../../../../parts/functional_block_connector_breakaway/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from d5a61f](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 25](../../../../parts/functional_block_connector_breakaway/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Dev · d5a61f](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/README.md) | [B23](../../../../parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_connector_breakaway/example/example_0001/README.md) · Lily Pad Dev · B23
+- [example_0002](../../../../parts/functional_block_connector_breakaway/example/example_0002/README.md) · Lily Pad Dev · B24
+- [example_0003](../../../../parts/functional_block_connector_breakaway/example/example_0003/README.md) · Lily Pad Dev · B25
+- [example_0004](../../../../parts/functional_block_connector_breakaway/example/example_0004/README.md) · Lily Pad Dev · B26
+- [example_0005](../../../../parts/functional_block_connector_breakaway/example/example_0005/README.md) · Lily Pad Dev · B27
+- [example_0006](../../../../parts/functional_block_connector_breakaway/example/example_0006/README.md) · Lily Pad Dev · B28
+<!-- block-examples:end -->

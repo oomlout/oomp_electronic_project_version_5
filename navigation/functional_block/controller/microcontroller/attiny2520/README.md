@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Attiny2520
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [attiny2520](README.md)
 
-[functional_block_controller_microcontroller_attiny2520](../../../../../parts/functional_block_controller_microcontroller_attiny2520/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_attiny2520/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from bf542b](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_attiny2520/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Brain Machine · bf542b](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_attiny2520/example/example_0001/README.md) · Brain Machine · B2
+<!-- block-examples:end -->

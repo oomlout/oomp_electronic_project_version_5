@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector usb
 
+[Parent function](../../../../../../parts/functional_block_connector_usb/README.md) · [All examples](../../../../../../parts/functional_block_connector_usb/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb
+[example_0212 · Red Board](../../../../../../parts/functional_block_connector_usb/example/example_0212/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_usb_sparkfun_spar_28b546](../../../../../../parts/functional_block_connector_usb_sparkfun_spar_28b546/README.md)
-
-[![Example from 28b546](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board · 28b546](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/README.md) | [B34](../../../../../../parts/oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_usb_sparkfun_spar_28b546`
+<!-- block-examples:end -->

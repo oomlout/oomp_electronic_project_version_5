@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Configuration supply select
 
+[Parent function](../../../../../../parts/functional_block_configuration_supply_select/README.md) · [All examples](../../../../../../parts/functional_block_configuration_supply_select/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Supply select
+[example_0026 · Spark Fun Teensy Adapter](../../../../../../parts/functional_block_configuration_supply_select/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_configuration_supply_select_sparkfun_spar_c7ef3d](../../../../../../parts/functional_block_configuration_supply_select_sparkfun_spar_c7ef3d/README.md)
-
-[![Example from c7ef3d](../../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Teensy Adapter · c7ef3d](../../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_supply_select_sparkfun_spar_c7ef3d`
+<!-- block-examples:end -->

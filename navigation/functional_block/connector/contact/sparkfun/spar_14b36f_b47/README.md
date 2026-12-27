@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0125 · Spark Fun decade resistance box](../../../../../../parts/functional_block_connector_contact/example/example_0125/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_14b36f_b47](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_14b36f_b47/README.md)
-
-[![Example from 14b36f](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun decade resistance box · 14b36f](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md) | [B47](../../../../../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_14b36f_b47`
+<!-- block-examples:end -->

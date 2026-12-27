@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Configuration resistor network
 
+[Parent function](../../../../../../parts/functional_block_configuration_resistor_network/README.md) · [All examples](../../../../../../parts/functional_block_configuration_resistor_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor array
+[example_0196 · TSL2561 STEMMA](../../../../../../parts/functional_block_configuration_resistor_network/example/example_0196/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_configuration_resistor_network_adafruit_adaf_a02a5f](../../../../../../parts/functional_block_configuration_resistor_network_adafruit_adaf_a02a5f/README.md)
-
-[![Example from a02a5f](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TSL2561 STEMMA · a02a5f](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit STEMMA Soil Sensor · e56f1b](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_soil_sensor_pcb_adafruit_stemma_soil_sensor_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_soil_sensor_pcb_adafruit_stemma_soil_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_configuration_resistor_network_adafruit_adaf_a02a5f`
+<!-- block-examples:end -->

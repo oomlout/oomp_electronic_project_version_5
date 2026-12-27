@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Stepper SPI input
+[example_1699 · L6470 Auto Driver](../../../../../../parts/functional_block_connector_header/example/example_1699/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_sparkfun_spar_3f2b60_b17](../../../../../../parts/functional_block_connector_header_sparkfun_spar_3f2b60_b17/README.md)
-
-[![Example from 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L6470 Auto Driver · 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_sparkfun_spar_3f2b60_b17`
+<!-- block-examples:end -->

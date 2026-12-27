@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pic24
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [pic24](README.md)
 
-[functional_block_controller_microcontroller_pic24](../../../../../parts/functional_block_controller_microcontroller_pic24/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_pic24/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 149812](../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_controller_microcontroller_pic24/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IOIO OTG · 149812](../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Bus Piratea · 347e59](../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_pic24/example/example_0001/README.md) · IOIO OTG · B3
+- [example_0002](../../../../../parts/functional_block_controller_microcontroller_pic24/example/example_0002/README.md) · Bus Piratea · B4
+<!-- block-examples:end -->

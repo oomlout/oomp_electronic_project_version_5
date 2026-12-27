@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector uart
 
+[Parent function](../../../../../../parts/functional_block_connector_uart/README.md) · [All examples](../../../../../../parts/functional_block_connector_uart/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Uart
+[example_0025 · SparkFun Qwiic Pro Mini - ESP32](../../../../../../parts/functional_block_connector_uart/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_uart_sparkfun_spar_7c6de6](../../../../../../parts/functional_block_connector_uart_sparkfun_spar_7c6de6/README.md)
-
-[![Example from 7c6de6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Qwiic Pro Mini - ESP32 · 7c6de6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_qwiic_pro_mini_spark_fun_esp32_qwiic_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_uart_sparkfun_spar_7c6de6`
+<!-- block-examples:end -->

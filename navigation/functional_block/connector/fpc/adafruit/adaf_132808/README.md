@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector fpc
 
+[Parent function](../../../../../../parts/functional_block_connector_fpc/README.md) · [All examples](../../../../../../parts/functional_block_connector_fpc/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fpc
+[example_0002 · 50 pin 0.5mm FPC](../../../../../../parts/functional_block_connector_fpc/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_fpc_adafruit_adaf_132808](../../../../../../parts/functional_block_connector_fpc_adafruit_adaf_132808/README.md)
-
-[![Example from 132808](../../../../../../parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [50 pin 0.5mm FPC · 132808](../../../../../../parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_fpc_smt_adapter_pcbs_50_pin_0_5mm_fpc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_fpc_adafruit_adaf_132808`
+<!-- block-examples:end -->

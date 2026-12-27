@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ch549g
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [controller](../../README.md) / [microcontroller](../README.md) / [ch549g](README.md)
 
-[functional_block_controller_microcontroller_ch549g](../../../../../parts/functional_block_controller_microcontroller_ch549g/README.md)
+[Part record](../../../../../parts/functional_block_controller_microcontroller_ch549g/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from bd018a](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_controller_microcontroller_ch549g/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH549 type C Power Delivery · bd018a](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch549_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_controller_microcontroller_ch549g/example/example_0001/README.md) · CH549 type C Power Delivery · B4
+<!-- block-examples:end -->

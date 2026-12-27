@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector header isp
 
+[Parent function](../../../../../../../parts/functional_block_connector_header_isp/README.md) · [All examples](../../../../../../../parts/functional_block_connector_header_isp/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Isp
+[example_0012 · The Flying Jalapeno](../../../../../../../parts/functional_block_connector_header_isp/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_header_isp_sparkfun_spar_d8718e](../../../../../../../parts/functional_block_connector_header_isp_sparkfun_spar_d8718e/README.md)
-
-[![Example from d8718e](../../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [The Flying Jalapeno · d8718e](../../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md) | [B68](../../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.html#B68) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_isp_sparkfun_spar_d8718e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector jst
 
+[Parent function](../../../../../../parts/functional_block_connector_jst/README.md) · [All examples](../../../../../../parts/functional_block_connector_jst/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Jst
+[example_0050 · TMC2209 Camera Slider PCB](../../../../../../parts/functional_block_connector_jst/example/example_0050/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_jst_adafruit_adaf_a60d16_b10](../../../../../../parts/functional_block_connector_jst_adafruit_adaf_a60d16_b10/README.md)
-
-[![Example from a60d16](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TMC2209 Camera Slider PCB · a60d16](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_jst_adafruit_adaf_a60d16_b10`
+<!-- block-examples:end -->

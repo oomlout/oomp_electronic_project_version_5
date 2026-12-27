@@ -1,16 +1,16 @@
+<!-- block-examples:start -->
 # Qwiic
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_connector_i2c_qwiic/README.md)
+[functional_block](../../../README.md) / [connector](../../README.md) / [i2c](../README.md) / [qwiic](README.md)
 
-**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)\_[i2c](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c)\_[qwiic](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector/i2c/qwiic)
+[Part record](../../../../../parts/functional_block_connector_i2c_qwiic/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [SparkFun BME680 · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/index.html#a1aca7/B1)
+## [Examples · 203](../../../../../parts/functional_block_connector_i2c_qwiic/example/README.md)
 
-[<img src="../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" width="520" alt="SparkFun BME680 · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/index.html#a1aca7/B1)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Physical · 4 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0001/README.md) · SparkFun BME680 · B1
+- [example_0002](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0002/README.md) · SparkFun BMP384 · B1
+- [example_0003](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0003/README.md) · SparkFun Micro BMP384 · B1
+- [example_0004](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0004/README.md) · Spark Fun RTK EVK · B7
+- [example_0005](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0005/README.md) · Qwiic FM Transceiver Si4721 · B18
+- [example_0006](../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0006/README.md) · Spark Fun Watershed Monitor · B4
+<!-- block-examples:end -->

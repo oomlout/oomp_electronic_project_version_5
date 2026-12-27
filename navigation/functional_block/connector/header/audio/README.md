@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Audio
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [connector](../../README.md) / [header](../README.md) / [audio](README.md)
 
-[functional_block_connector_header_audio](../../../../../parts/functional_block_connector_header_audio/README.md)
+[Part record](../../../../../parts/functional_block_connector_header_audio/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 85914d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_connector_header_audio/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B139](../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B139) | layout_001 | partial |
-| [tsunami · 66fd32](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B104](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B104) | layout_001 | proposed |
-| [Purpletooth Jamboree · 1ea811](../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B75](../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B75) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_connector_header_audio/example/example_0001/README.md) · Purpletooth Jamboree · B75
+- [example_0002](../../../../../parts/functional_block_connector_header_audio/example/example_0002/README.md) · tsunami · B104
+- [example_0003](../../../../../parts/functional_block_connector_header_audio/example/example_0003/README.md) · Spark Fun Tsunami Qwiic · B139
+<!-- block-examples:end -->

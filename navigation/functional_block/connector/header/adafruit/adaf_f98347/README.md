@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Connector header
 
+[Parent function](../../../../../../parts/functional_block_connector_header/README.md) · [All examples](../../../../../../parts/functional_block_connector_header/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# UPDI programming
+[example_1248 · Adafruit ATtiny1616 Breakout](../../../../../../parts/functional_block_connector_header/example/example_1248/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_connector_header_adafruit_adaf_f98347](../../../../../../parts/functional_block_connector_header_adafruit_adaf_f98347/README.md)
-
-[![Example from f98347](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ATtiny1616 Breakout · f98347](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny1616_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit ATtiny816 Breakout · 0d9e63](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny816_breakout_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_attinyx16_breakouts_pcb_adafruit_attiny816_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_header_adafruit_adaf_f98347`
+<!-- block-examples:end -->

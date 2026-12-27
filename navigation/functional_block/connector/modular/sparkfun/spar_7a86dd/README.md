@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Connector modular
 
+[Parent function](../../../../../../parts/functional_block_connector_modular/README.md) · [All examples](../../../../../../parts/functional_block_connector_modular/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Modular
+[example_0023 · Spark Fun ICD ICD2](../../../../../../parts/functional_block_connector_modular/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_connector_modular_sparkfun_spar_7a86dd](../../../../../../parts/functional_block_connector_modular_sparkfun_spar_7a86dd/README.md)
-
-[![Example from 7a86dd](../../../../../../parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ICD ICD2 · 7a86dd](../../../../../../parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_modular_sparkfun_spar_7a86dd`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Controller microcontroller atsamd21g18
 
+[Parent function](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18/README.md) · [All examples](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# ATSAMD21G18
+[example_0001 · Adafruit Itsy Bitsy M0](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_controller_microcontroller_atsamd21g18_adafruit_adaf_f501be_b4](../../../../../../../parts/functional_block_controller_microcontroller_atsamd21g18_adafruit_adaf_f501be_b4/README.md)
-
-[![Example from f501be](../../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Itsy Bitsy M0 · f501be](../../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_controller_microcontroller_atsamd21g18_adafruit_adaf_f501be_b4`
+<!-- block-examples:end -->

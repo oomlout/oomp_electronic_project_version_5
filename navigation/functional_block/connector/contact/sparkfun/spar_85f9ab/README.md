@@ -1,40 +1,9 @@
+<!-- block-examples:start -->
+# Connector contact
 
+[Parent function](../../../../../../parts/functional_block_connector_contact/README.md) · [All examples](../../../../../../parts/functional_block_connector_contact/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Contact
+[example_0291 · Lily Pad Protoboard Large](../../../../../../parts/functional_block_connector_contact/example/example_0291/README.md)
 
-**1 boards** · 22 examples · No ideal selected
-
-[functional_block_connector_contact_sparkfun_spar_85f9ab](../../../../../../parts/functional_block_connector_contact_sparkfun_spar_85f9ab/README.md)
-
-[![Example from 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B15](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B19](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Lily Pad Protoboard Large · 85f9ab](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/README.md) | [B23](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_protoboard_large_lily_pad_protoboard_large_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_connector_contact_sparkfun_spar_85f9ab`
+<!-- block-examples:end -->
