@@ -1,0 +1,149 @@
+connector_overrides:
+  U$10:
+    include: true
+    pins:
+      P$1:
+        description: Pushbutton contact 3
+        name: S4.3
+      P$2:
+        description: Pushbutton contact 3
+        name: S4.3
+  U$11:
+    include: true
+    pins:
+      P$1:
+        description: Pushbutton contact 3
+        name: S1.3
+      P$2:
+        description: Pushbutton contact 3
+        name: S1.3
+  U$12:
+    include: true
+    pins:
+      P$1:
+        description: Reed switch contact 2
+        name: S2.2
+      P$2:
+        description: Reed switch contact 2
+        name: S2.2
+  U$14:
+    include: true
+    pins:
+      P$1:
+        description: Slide switch contact 3
+        name: S3.3
+      P$2:
+        description: Slide switch contact 3
+        name: S3.3
+  U$15:
+    include: true
+    pins:
+      P$1:
+        description: Slide switch contact 2
+        name: S3.2
+      P$2:
+        description: Slide switch contact 2
+        name: S3.2
+  U$16:
+    include: true
+    pins:
+      P$1:
+        description: Reed switch contact 1
+        name: S2.1
+      P$2:
+        description: Reed switch contact 1
+        name: S2.1
+  U$17:
+    include: true
+    pins:
+      P$1:
+        description: Pushbutton contact 1
+        name: S1.1
+      P$2:
+        description: Pushbutton contact 1
+        name: S1.1
+  U$19:
+    include: true
+    pins:
+      P$1:
+        description: Pushbutton contact 1
+        name: S4.1
+      P$2:
+        description: Pushbutton contact 1
+        name: S4.1
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+id: oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+manufacturers: []
+name: oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current
+name_proper: Project sparkfun/gator_control gator Bytes button board current
+name_readable: Project sparkfun/gator_control gator Bytes button board current
+name_short: Project sparkfun/gator_control gator Bytes button board current
+name_space: oomp project github sparkfun gator control gator bytes button board current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gator_bytes_button_board
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:GATOR
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$10
+  - U$11
+  - U$15
+  - U$16
+- common_net: true
+  footprint: working-import-fps:GATOR_1
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$12
+  - U$14
+  - U$17
+  - U$19
+project_board_name: gator Bytes button board
+project_board_url: https://github.com/sparkfun/gator_control/blob/master/Hardware/gatorBytes_button_board.brd
+project_file_basename: gatorBytes_button_board
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/gatorBytes_button_board
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/gator_control.git
+project_github_repository: gator_control
+project_github_url: https://github.com/sparkfun/gator_control
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Plated clip contacts are part of the PCB. The guide shows both holes where one clip
+  contact spans two pads.
+- The net names describe the intact panel. Verify the circuit on each piece after
+  separation.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gator_control
+taxonomy_6: gator_bytes_button_board
+taxonomy_7: current

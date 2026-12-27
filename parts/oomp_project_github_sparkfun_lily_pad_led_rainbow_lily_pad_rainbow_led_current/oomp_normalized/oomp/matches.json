@@ -1,0 +1,676 @@
+{
+  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
+  "analysis_sha256": "9a10439233005928c139390b78d68864e9163e26669112b7e33b63f514b1dc2b",
+  "pcb_sha256": "380dd33d490ac33dfea9d08ee9df3e8d42df4f3fcaae25c5eeb7a85600fb00c6",
+  "references": {
+    "FRAME1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "FRAME-LETTER",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LED1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_white",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_white",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "WHITE",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_led_1206_pink",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "PINK",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_1206",
+          "score": 0.4718,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206_tint",
+          "score": 0.4653,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206_green",
+          "score": 0.4444,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206_white",
+          "score": 0.4444,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206_red",
+          "score": 0.4423,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "LED3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_red",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_red",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "RED",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_yellow",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_yellow",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "YELLOW",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_green",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_green",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "GREEN",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED6": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_blue",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_blue",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "BLUE",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_1206_white",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_1206_white",
+      "inferred": {
+        "kind": "led",
+        "package_size": "1206",
+        "value": "WHITE",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED+1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+4": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+5": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+6": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED+7": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-4": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-5": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-6": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LED-7": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "SEWTAP6",
+        "mpn": null
+      },
+      "reasons": [
+        "Plated sewing contact formed in the board."
+      ],
+      "candidates": []
+    },
+    "LOGO29": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO30": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO31": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO32": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO33": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO34": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "LOGO35": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO-LPL",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R6": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "REVISION",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    }
+  }
+}

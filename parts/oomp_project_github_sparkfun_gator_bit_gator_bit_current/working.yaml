@@ -1,0 +1,237 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      P$1:
+        description: 5 V output
+        name: VOUT5.0
+      P$2:
+        description: 5 V output
+        name: VOUT5.0
+  J10:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P5+
+        name: P5+
+      P$2:
+        description: Clip contact on P5+
+        name: P5+
+  J11:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P8+
+        name: P8+
+      P$2:
+        description: Clip contact on P8+
+        name: P8+
+  J12:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P13
+        name: P13
+      P$2:
+        description: Clip contact on P13
+        name: P13
+  J13:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P14
+        name: P14
+      P$2:
+        description: Clip contact on P14
+        name: P14
+  J14:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P15
+        name: P15
+      P$2:
+        description: Clip contact on P15
+        name: P15
+  J15:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P16+
+        name: P16+
+      P$2:
+        description: Clip contact on P16+
+        name: P16+
+  J16:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P19
+        name: P19
+      P$2:
+        description: Clip contact on P19
+        name: P19
+  J17:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P20
+        name: P20
+      P$2:
+        description: Clip contact on P20
+        name: P20
+  J18:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P11+
+        name: P11+
+      P$2:
+        description: Clip contact on P11+
+        name: P11+
+  J2:
+    include: true
+    pins:
+      P$1:
+        description: Ground return
+        name: GND
+      P$2:
+        description: Ground return
+        name: GND
+  J3:
+    include: true
+    pins:
+      P$1:
+        description: Input supply contact
+        name: VIN_TAB
+      P$2:
+        description: Input supply contact
+        name: VIN_TAB
+  J4:
+    include: true
+    pins:
+      P$1:
+        description: Ground return
+        name: GND
+      P$2:
+        description: Ground return
+        name: GND
+  J6:
+    include: true
+    pins:
+      P$1:
+        description: 3.3 V output
+        name: VOUT3.3
+      P$2:
+        description: 3.3 V output
+        name: VOUT3.3
+  J7:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P0+
+        name: P0+
+      P$2:
+        description: Clip contact on P0+
+        name: P0+
+  J8:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P1+
+        name: P1+
+      P$2:
+        description: Clip contact on P1+
+        name: P1+
+  J9:
+    include: true
+    pins:
+      P$1:
+        description: Clip contact on P2+
+        name: P2+
+      P$2:
+        description: Clip contact on P2+
+        name: P2+
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_gator_bit_gator_bit_current
+id: oomp_project_github_sparkfun_gator_bit_gator_bit_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current
+manufacturers: []
+name: oomp_project_github_sparkfun_gator_bit_gator_bit_current
+name_proper: Project sparkfun/gator_bit gator bit current
+name_readable: Project sparkfun/gator_bit gator bit current
+name_short: Project sparkfun/gator_bit gator bit current
+name_space: oomp project github sparkfun gator bit gator bit current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gator_bit
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:GATOR
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - J6
+  - J12
+  - J13
+  - J14
+  - J16
+  - J17
+  - J2
+  - J3
+  - J4
+  - J1
+- common_net: true
+  footprint: working-import-fps:GATOR_1
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - J7
+  - J8
+  - J9
+  - J10
+  - J11
+  - J15
+  - J18
+project_board_name: gator bit
+project_board_url: https://github.com/sparkfun/gator_bit/blob/master/Hardware/gator-bit.brd
+project_file_basename: gator-bit
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/gator-bit
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/gator_bit.git
+project_github_repository: gator_bit
+project_github_url: https://github.com/sparkfun/gator_bit
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Plated clip contacts are part of the PCB. The guide shows both holes where one clip
+  contact spans two pads.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gator_bit
+taxonomy_6: gator_bit
+taxonomy_7: current

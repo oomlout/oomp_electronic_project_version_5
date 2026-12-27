@@ -1,0 +1,163 @@
+connector_overrides:
+  JP3:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Unused on this board
+        name: A0
+      A1:
+        description: Unused on this board
+        name: A1
+      A2:
+        description: Unused on this board
+        name: A2
+      A3:
+        description: Unused on this board
+        name: A3
+      A4:
+        description: Unused on this board
+        name: A4
+      A5:
+        description: Unused on this board
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: Unused on this board
+        name: D10
+      D11:
+        description: Unused on this board
+        name: D11
+      D12:
+        description: Unused on this board
+        name: D12
+      D13:
+        description: Unused on this board
+        name: D13
+      D2:
+        description: Unused on this board
+        name: D2
+      D3:
+        description: Unused on this board
+        name: D3
+      D4:
+        description: Unused on this board
+        name: D4
+      D5:
+        description: Unused on this board
+        name: D5
+      D6:
+        description: Unused on this board
+        name: D6
+      D7:
+        description: Unused on this board
+        name: D7
+      D8:
+        description: Board net ARD_SW_RX to S1.6
+        name: D8
+      D9:
+        description: Board net ARD_SW_TX to S1.3
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Unused on this board
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: Board net ARD_RST
+        name: RESET
+      RX:
+        description: Board net ARD_HW_RX to S1.4
+        name: RX
+      SCL:
+        description: Unused on this board
+        name: SCL
+      SDA:
+        description: Unused on this board
+        name: SDA
+      TX:
+        description: Board net ARD_HW_TX to S1.1
+        name: TX
+      VIN:
+        description: Unused on this board
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+id: oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current
+name_proper: Project sparkfun/ESP8266_WiFi_Shield Spark Fun ESP8266 Wi Fi Shield current
+name_readable: Project sparkfun/ESP8266_WiFi_Shield Spark Fun ESP8266 Wi Fi Shield
+  current
+name_short: Project sparkfun/ESP8266_WiFi_Shield Spark Fun ESP8266 Wi Fi Shield current
+name_space: oomp project github sparkfun esp8266 wi fi shield spark fun esp8266 wi
+  fi shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_esp8266_wi_fi_shield
+project_board_name: Spark Fun ESP8266 Wi Fi Shield
+project_board_url: https://github.com/sparkfun/ESP8266_WiFi_Shield/blob/master/Hardware/SparkFun-ESP8266-WiFi-Shield.brd
+project_file_basename: SparkFun-ESP8266-WiFi-Shield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun-ESP8266-WiFi-Shield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/ESP8266_WiFi_Shield.git
+project_github_repository: ESP8266_WiFi_Shield
+project_github_url: https://github.com/sparkfun/ESP8266_WiFi_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '13287'
+  product_url: https://www.sparkfun.com/products/13287
+  provider: sparkfun
+  title: SparkFun ESP8266 WiFi Shield
+project_review_notes:
+- JP3 is the Arduino R3 interface. 9 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: esp8266_wi_fi_shield
+taxonomy_6: spark_fun_esp8266_wi_fi_shield
+taxonomy_7: current

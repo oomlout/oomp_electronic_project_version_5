@@ -1,0 +1,152 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Arduino 3.3 V rail, unused by the shield
+        name: 3.3V
+      5V:
+        description: Supplies both joystick potentiometers
+        name: 5V
+      A0:
+        description: Vertical joystick wiper on U2
+        name: VERTICAL
+      A1:
+        description: Horizontal joystick wiper on U2
+        name: HORIZONTAL
+      A2:
+        description: Analog pin, unused by the shield
+        name: A2
+      A3:
+        description: Analog pin, unused by the shield
+        name: A3
+      A4:
+        description: Analog pin, unused by the shield
+        name: A4
+      A5:
+        description: Analog pin, unused by the shield
+        name: A5
+      AREF:
+        description: Analog reference, unused by the shield
+        name: AREF
+      D10:
+        description: Digital pin, unused by the shield
+        name: D10
+      D11:
+        description: Digital pin, unused by the shield
+        name: D11
+      D12:
+        description: Digital pin, unused by the shield
+        name: D12
+      D13:
+        description: Digital pin, unused by the shield
+        name: D13
+      D2:
+        description: Joystick press connects D2 to ground
+        name: SEL
+      D3:
+        description: S1 connects D3 to ground when pressed
+        name: D3
+      D4:
+        description: S2 connects D4 to ground when pressed
+        name: D4
+      D5:
+        description: S3 connects D5 to ground when pressed
+        name: D5
+      D6:
+        description: S4 connects D6 to ground when pressed
+        name: D6
+      D7:
+        description: Digital pin, unused by the shield
+        name: D7
+      D8:
+        description: Digital pin, unused by the shield
+        name: D8
+      D9:
+        description: Digital pin, unused by the shield
+        name: D9
+      GND@0:
+        description: Ground shared by joystick and switches
+        name: GND
+      GND@1:
+        description: Ground shared by joystick and switches
+        name: GND
+      GND@2:
+        description: Ground shared by joystick and switches
+        name: GND
+      RES:
+        description: S6 connects the reset line to ground
+        name: RESET
+      RX:
+        description: Serial receive, unused by the shield
+        name: RX
+      TX:
+        description: Serial transmit, unused by the shield
+        name: TX
+      VIN:
+        description: Arduino input rail, unused by the shield
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+id: oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+manufacturers: []
+name: oomp_project_github_sparkfun_joystick_shield_kit_spark_fun_joystick_shield_kit_current
+name_proper: Project sparkfun/Joystick_Shield_Kit Spark Fun Joystick Shield Kit current
+name_readable: Project sparkfun/Joystick_Shield_Kit Spark Fun Joystick Shield Kit
+  current
+name_short: Project sparkfun/Joystick_Shield_Kit Spark Fun Joystick Shield Kit current
+name_space: oomp project github sparkfun joystick shield kit spark fun joystick shield
+  kit current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_joystick_shield_kit
+project_board_name: Spark Fun Joystick Shield Kit
+project_board_url: https://github.com/sparkfun/Joystick_Shield_Kit/blob/master/Hardware/SparkFun_Joystick_Shield_Kit.brd
+project_file_basename: SparkFun_Joystick_Shield_Kit
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_Joystick_Shield_Kit
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Joystick_Shield_Kit.git
+project_github_repository: Joystick_Shield_Kit
+project_github_url: https://github.com/sparkfun/Joystick_Shield_Kit
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '9760'
+  product_url: https://www.sparkfun.com/products/9760
+  provider: sparkfun
+  title: SparkFun Joystick Shield Kit
+project_review_notes:
+- U1 is the Duemilanove shield interface. The vendor schematic maps A0 and A1 to the
+  joystick axes, D2 to select, D3 through D6 to S1 through S4 and RES to S6.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: joystick_shield_kit
+taxonomy_6: spark_fun_joystick_shield_kit
+taxonomy_7: current

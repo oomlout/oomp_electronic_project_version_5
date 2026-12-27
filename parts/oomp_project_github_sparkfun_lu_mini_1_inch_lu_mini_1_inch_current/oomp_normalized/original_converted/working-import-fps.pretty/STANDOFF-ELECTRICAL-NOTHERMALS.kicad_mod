@@ -1,0 +1,68 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "STANDOFF-ELECTRICAL-NOTHERMALS"
+		(layer "F.Cu")
+		(descr "Standoff (#4 Screw) - w/ Electrical Connection\n\nThis is the mechanical footprint for a #4 phillips button head screw.\n\nThe drill is surrounded by a copper ring, which can be connected to any net.\n\nDevices Using\n\n• STAND-OFF")
+		(property "Reference" "REF**"
+			(at 0 -3.302 0)
+			(layer "F.SilkS")
+			(uuid "fc4dfddd-fc2a-4b60-b03d-5574d9dfb39b")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "STANDOFF-ELECTRICAL-NOTHERMALS"
+			(at 0 3.302 0)
+			(layer "F.Fab")
+			(uuid "5f5b2962-942e-4e8d-9424-be7f11bbb7d6")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb634eb8-7f86-49a2-b9a0-1693d98043a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c42b876-4adf-49a5-aad7-d98482152727")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "P1" thru_hole circle
+			(at 0 0)
+			(size 6.35 6.35)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "768c725d-e7e0-4937-adc1-a9ff6bb40765")
+		)
+		(embedded_fonts no)
+	)
+)

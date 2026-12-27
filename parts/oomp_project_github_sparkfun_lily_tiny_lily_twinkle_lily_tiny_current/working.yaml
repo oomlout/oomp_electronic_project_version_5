@@ -1,0 +1,151 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: PB1 sends data to the programmer
+        name: MISO
+      '2':
+        description: Board supply rail at the programming pads
+        name: VCC
+      '3':
+        description: Programming clock to PB2
+        name: SCK
+      '4':
+        description: PB0 receives data from the programmer
+        name: MOSI
+      '5':
+        description: Pull PB5 low to reset the ATtiny85
+        name: RESET
+      '6':
+        description: Programmer ground reference
+        name: GND
+  U$2:
+    include: true
+    pins:
+      '1':
+        description: Ground return for the sewn circuit
+        name: '- GND'
+  U$3:
+    include: true
+    pins:
+      '1':
+        description: Sew pad 1, shared with MISO on J1
+        name: 1 / PB1
+  U$4:
+    include: true
+    pins:
+      '1':
+        description: Sew pad 2, shared with SCK on J1
+        name: 2 / PB2
+  U$5:
+    include: true
+    pins:
+      '1':
+        description: Positive supply for the sewn circuit
+        name: + VCC
+  U$6:
+    include: true
+    pins:
+      '1':
+        description: Sew pad 3, also the ADC3 analog input
+        name: 3 / PB3
+  U$7:
+    include: true
+    pins:
+      '1':
+        description: Sew pad 0, shared with MOSI on J1
+        name: 0 / PB0
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+id: oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+manufacturers: []
+name: oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current
+name_proper: Project sparkfun/LilyTiny_LilyTwinkle Lily Tiny current
+name_readable: Project sparkfun/LilyTiny_LilyTwinkle Lily Tiny current
+name_short: Project sparkfun/LilyTiny_LilyTwinkle Lily Tiny current
+name_space: oomp project github sparkfun lily tiny lily twinkle lily tiny current
+production_board_source: ''
+production_exclude_references:
+- U$2
+- U$3
+- U$4
+- U$5
+- U$6
+- U$7
+- J1
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lily_tiny
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:PETAL-SMALL-2SIDE
+  reason: Sewable copper contact with a 2.2 mm plated hole.
+  references:
+  - U$2
+  - U$3
+  - U$4
+  - U$5
+  - U$6
+- common_net: true
+  footprint: working-import-fps:PETAL-SMALL-2SIDE_1
+  reason: Sewable copper contact with a 2.2 mm plated hole.
+  references:
+  - U$7
+- footprint: working-import-fps:2X3_TEST_POINTS
+  reason: Six 0.508 mm programming contacts on the PCB.
+  references:
+  - J1
+project_board_name: Lily Tiny
+project_board_url: https://github.com/sparkfun/LilyTiny_LilyTwinkle/blob/master/Hardware/LilyTiny.brd
+project_file_basename: LilyTiny
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/LilyTiny
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LilyTiny_LilyTwinkle.git
+project_github_repository: LilyTiny_LilyTwinkle
+project_github_url: https://github.com/sparkfun/LilyTiny_LilyTwinkle
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '10899'
+  product_url: https://www.sparkfun.com/products/10899
+  provider: sparkfun
+  title: LilyTiny
+- product_id: '11364'
+  product_url: https://www.sparkfun.com/products/11364
+  provider: sparkfun
+  title: LilyTwinkle
+project_review_notes:
+- The six SEWTAP6 petals and J1 programming contacts are part of the board. Names
+  follow the top legend and the ATtiny85 schematic. U$6 on N$6 connects to PB3.
+- The vendor README identifies LilyTiny DEV-10899 and LilyTwinkle DEV-11364 as identical
+  hardware with separate firmware. Both shop listings refer to this layout.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_tiny_lily_twinkle
+taxonomy_6: lily_tiny
+taxonomy_7: current

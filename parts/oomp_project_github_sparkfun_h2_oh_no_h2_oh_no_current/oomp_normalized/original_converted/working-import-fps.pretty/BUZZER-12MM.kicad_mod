@@ -1,0 +1,99 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "BUZZER-12MM"
+		(layer "F.Cu")
+		(descr "BUZZER")
+		(property "Reference" "REF**"
+			(at -2.54 -2.54 0)
+			(layer "F.SilkS")
+			(uuid "fa5d231f-bf54-410a-97eb-b9147be215cb")
+			(effects
+				(font
+					(size 0.54864 0.54864)
+					(thickness 0.06096)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "BUZZER-12MM"
+			(at -3.175 3.048 0)
+			(layer "F.Fab")
+			(uuid "2509c98c-01ed-47b2-b60d-6645b4f81e75")
+			(effects
+				(font
+					(size 0.54864 0.54864)
+					(thickness 0.06096)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3d5331d-5d03-4403-b597-39e218f989ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acaa5e6f-859d-4800-ab86-520a16e1e070")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 5.9 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3c6f01a1-62bf-401d-b815-5db047ac1c97")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.27 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "cc8786a0-a3e1-4896-917f-b5ccace1c6d9")
+		)
+		(pad "+" thru_hole circle
+			(at 3.25 0)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "5f1ca87c-cc18-404b-a268-c6e3396f1d65")
+		)
+		(pad "-" thru_hole circle
+			(at -3.25 0)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "2193dcf7-3220-47a0-b773-8c824239546b")
+		)
+		(embedded_fonts no)
+	)
+)

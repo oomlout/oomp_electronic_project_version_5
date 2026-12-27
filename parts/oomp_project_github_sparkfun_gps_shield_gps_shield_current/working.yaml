@@ -1,0 +1,180 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      3.3V:
+        description: Board net 3.3VIN to JP3.5
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      5V_ICSP:
+        description: Unused on this board
+        name: 5V
+      A0:
+        description: To JP5.6 via N$14
+        name: A0
+      A1:
+        description: To JP5.5 via N$13
+        name: A1
+      A2:
+        description: To JP5.4 via N$12
+        name: A2
+      A3:
+        description: To JP5.3 via N$11
+        name: A3
+      A4:
+        description: To JP5.2 via N$4
+        name: A4
+      A5:
+        description: To JP5.1 via N$3
+        name: A5
+      AREF:
+        description: To JP14.8 via N$20
+        name: AREF
+      D10:
+        description: To JP14.3, SJ6.2
+        name: D10
+      D11:
+        description: To JP14.4, SJ10.3
+        name: D11
+      D12:
+        description: To JP14.5, SJ8.3
+        name: D12
+      D13:
+        description: To JP14.6, SJ7.3
+        name: D13
+      D2:
+        description: To JP13.3 via N$5
+        name: D2
+      D3:
+        description: To JP13.4 via N$6
+        name: D3
+      D4:
+        description: To JP13.5 via N$7
+        name: D4
+      D5:
+        description: To JP13.6 via N$8
+        name: D5
+      D6:
+        description: To JP13.7 via N$9
+        name: D6
+      D7:
+        description: To JP13.8 via N$10
+        name: D7
+      D8:
+        description: Board net D8_SW_RX
+        name: D8
+      D9:
+        description: Board net D9_SW_TX
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      GND_ICSP:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: To C3.1, JP3.7 and others
+        name: IOREF
+      MISO:
+        description: Board net ICSP_MISO to SJ8.1
+        name: MISO
+      MOSI:
+        description: Board net ICSP_MOSI to SJ10.1
+        name: MOSI
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: Board net !RESET!
+        name: RESET
+      RST_ICSP:
+        description: Board net !RESET!
+        name: ICSP RESET
+      RX:
+        description: Board net HW_RX
+        name: RX
+      SCK:
+        description: Board net ICSP_SCK to SJ7.1
+        name: SCK
+      SCL:
+        description: To JP14.10 via N$22
+        name: SCL
+      SDA:
+        description: To JP14.9 via N$21
+        name: SDA
+      TX:
+        description: Board net HW_TX
+        name: TX
+      VIN:
+        description: To JP3.1 via N$24
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_gps_shield_gps_shield_current
+id: oomp_project_github_sparkfun_gps_shield_gps_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_gps_shield_gps_shield_current
+name_proper: Project sparkfun/GPS_Shield GPS Shield current
+name_readable: Project sparkfun/GPS_Shield GPS Shield current
+name_short: Project sparkfun/GPS_Shield GPS Shield current
+name_space: oomp project github sparkfun gps shield gps shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gps_shield
+project_board_name: GPS Shield
+project_board_url: https://github.com/sparkfun/GPS_Shield/blob/master/Hardware/GPS_Shield.brd
+project_file_basename: GPS_Shield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/GPS_Shield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/GPS_Shield.git
+project_github_repository: GPS_Shield
+project_github_url: https://github.com/sparkfun/GPS_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '13750'
+  product_url: https://www.sparkfun.com/products/13750
+  provider: sparkfun
+  title: SparkFun GPS Logger Shield
+project_review_notes:
+- J1 is the Arduino R3 interface. 36 of its 38 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gps_shield
+taxonomy_6: gps_shield
+taxonomy_7: current

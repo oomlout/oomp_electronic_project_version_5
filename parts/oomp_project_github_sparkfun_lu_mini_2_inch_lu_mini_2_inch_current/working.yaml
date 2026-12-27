@@ -1,0 +1,97 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      P$1:
+        description: Ground return
+        name: GND
+      P$2:
+        description: 5 V supply
+        name: 5V
+  J2:
+    include: true
+    pins:
+      P$1:
+        description: Data input to D1
+        name: DI
+      P$2:
+        description: Clock input to D1
+        name: CI
+  J3:
+    include: true
+    pins:
+      P$1:
+        description: Data output from D40
+        name: DO
+      P$2:
+        description: Clock output from D40
+        name: CO
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+id: oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+manufacturers: []
+name: oomp_project_github_sparkfun_lu_mini_2_inch_lu_mini_2_inch_current
+name_proper: Project sparkfun/LuMini_2_Inch Lu Mini 2 Inch current
+name_readable: Project sparkfun/LuMini_2_Inch Lu Mini 2 Inch current
+name_short: Project sparkfun/LuMini_2_Inch Lu Mini 2 Inch current
+name_space: oomp project github sparkfun lu mini 2 inch lu mini 2 inch current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lu_mini_2_inch
+project_board_features:
+- footprint: working-import-fps:SOLDER_PAD_2
+  reason: Solder pads for direct wire connection.
+  references:
+  - J1
+  - J2
+  - J3
+project_board_name: Lu Mini 2 Inch
+project_board_url: https://github.com/sparkfun/LuMini_2_Inch/blob/master/Hardware/LuMini_2Inch.brd
+project_file_basename: LuMini_2Inch
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/LuMini_2Inch
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LuMini_2_Inch.git
+project_github_repository: LuMini_2_Inch
+project_github_url: https://github.com/sparkfun/LuMini_2_Inch
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '14966'
+  product_url: https://www.sparkfun.com/products/14966
+  provider: sparkfun
+  title: SparkFun LuMini 2 Inch Ring
+project_review_notes:
+- J1 supplies the ring. J2 feeds data and clock to D1. Both chains run in numerical
+  order to D40, which drives J3. All three pairs are solder pads on the PCB.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lu_mini_2_inch
+taxonomy_6: lu_mini_2_inch
+taxonomy_7: current

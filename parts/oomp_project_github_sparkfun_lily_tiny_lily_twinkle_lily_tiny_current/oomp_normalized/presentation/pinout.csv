@@ -1,0 +1,13 @@
+﻿reference,pin,name,description,net,side,x,y
+U$6,1,3 / PB3,"Sew pad 3, also the ADC3 analog input",N$6,front,10.0,2.507
+U$4,1,2 / PB2,"Sew pad 2, shared with SCK on J1",SCK,front,16.494,6.2465
+U$7,1,0 / PB0,"Sew pad 0, shared with MOSI on J1",MOSI,front,9.9966,17.502
+U$5,1,+ VCC,Positive supply for the sewn circuit,VCC,front,3.5025,6.2485
+U$2,1,- GND,Ground return for the sewn circuit,GND,front,3.5024,13.7514
+U$3,1,1 / PB1,"Sew pad 1, shared with MISO on J1",MISO,front,16.4962,13.7491
+J1,1,MISO,PB1 sends data to the programmer,MISO,back,11.27,7.46
+J1,2,VCC,Board supply rail at the programming pads,VCC,back,8.73,7.46
+J1,3,SCK,Programming clock to PB2,SCK,back,11.27,10.0
+J1,4,MOSI,PB0 receives data from the programmer,MOSI,back,8.73,10.0
+J1,5,RESET,Pull PB5 low to reset the ATtiny85,NRESET,back,11.27,12.54
+J1,6,GND,Programmer ground reference,GND,back,8.73,12.54

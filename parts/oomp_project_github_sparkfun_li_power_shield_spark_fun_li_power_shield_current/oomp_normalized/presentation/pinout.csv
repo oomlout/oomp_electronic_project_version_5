@@ -1,0 +1,76 @@
+﻿reference,pin,name,description,net,side,x,y
+JP1,1,GND,Ground reference,GND,front,1.27,44.45
+JP1,2,N$7,"PCB net, function unverified",N$7,front,1.27,41.91
+JP7,1,A0,"PCB net, function unverified",A0,front,41.91,44.45
+JP7,2,A1,"PCB net, function unverified",A1,front,44.45,44.45
+JP7,3,A2,"PCB net, function unverified",A2,front,46.99,44.45
+JP7,4,A3,"PCB net, function unverified",A3,front,49.53,44.45
+JP7,5,SDA-A4,I2C data (inferred),SDA-A4,front,52.07,44.45
+JP7,6,SCL-A5,I2C clock (inferred),SCL-A5,front,54.61,44.45
+JP4,1,VBUS,"Supply rail, verify voltage and direction",VBUS,front,5.9538,7.62
+JP4,2,GND,Ground reference,GND,front,3.4138,7.62
+JP8,1,D7,"PCB net, function unverified",D7,front,36.83,8.89
+JP8,2,D6,"PCB net, function unverified",D6,front,39.37,8.89
+JP8,3,D5,"PCB net, function unverified",D5,front,41.91,8.89
+JP8,4,D4,"PCB net, function unverified",D4,front,44.45,8.89
+JP8,5,D3,"PCB net, function unverified",D3,front,46.99,8.89
+JP8,6,D2,"PCB net, function unverified",D2,front,49.53,8.89
+JP8,7,TX,Serial transmit (inferred),TX,front,52.07,8.89
+JP8,8,RX,Serial receive (inferred),RX,front,54.61,8.89
+JP13,1,GND,Ground reference,GND,front,9.4175,44.1571
+JP13,2,N$7,"PCB net, function unverified",N$7,front,9.4175,42.1571
+JP2,1,RST,Reset (inferred),RST,front,24.13,44.45
+JP2,2,3.3-ARDUINO,"PCB net, function unverified",3.3-ARDUINO,front,26.67,44.45
+JP2,3,5V,"Supply rail, verify voltage and direction",5V,front,29.21,44.45
+JP2,4,GND,Ground reference,GND,front,31.75,44.45
+JP2,5,GND,Ground reference,GND,front,34.29,44.45
+JP2,6,VIN,"Supply rail, verify voltage and direction",VIN,front,36.83,44.45
+U4,3.3V,3.3V,Board net 3.3-ARDUINO to JP2.2,3.3-ARDUINO,front,26.67,50.8
+U4,5V,5V,Supply on 5V,5V,front,29.21,50.8
+U4,A0,A0,To JP7.1,A0,front,41.91,50.8
+U4,A1,A1,To JP7.2,A1,front,44.45,50.8
+U4,A2,A2,To JP7.3,A2,front,46.99,50.8
+U4,A3,A3,To JP7.4,A3,front,49.53,50.8
+U4,A4,A4,Board net SDA-A4,SDA-A4,front,52.07,50.8
+U4,A5,A5,Board net SCL-A5,SCL-A5,front,54.61,50.8
+U4,AREF,AREF,To JP3.1,AREF,front,15.24,2.54
+U4,D2,D2,"To JP8.6, SJ1.2",D2,front,49.53,2.54
+U4,D3,D3,To JP8.5,D3,front,46.99,2.54
+U4,D4,D4,To JP8.4,D4,front,44.45,2.54
+U4,D5,D5,To JP8.3,D5,front,41.91,2.54
+U4,D6,D6,To JP8.2,D6,front,39.37,2.54
+U4,D7,D7,To JP8.1,D7,front,36.83,2.54
+U4,D8,D8,To JP3.8,D8,front,33.02,2.54
+U4,D9,D9,To JP3.7,D9,front,30.48,2.54
+U4,D10,D10,To JP3.6,D10,front,27.94,2.54
+U4,D11,D11,To JP3.5,D11,front,25.4,2.54
+U4,D12,D12,To JP3.4,D12,front,22.86,2.54
+U4,D13,D13,To JP3.3,D13,front,20.32,2.54
+U4,GND@0,GND,Ground return,GND,front,31.75,50.8
+U4,GND@1,GND,Ground return,GND,front,34.29,50.8
+U4,GND@2,GND,Ground return,GND,front,17.78,2.54
+U4,IOREF,IOREF,Unused on this board,,front,21.59,50.8
+U4,NC,NC,"Reserved position, no symbol pin",,front,19.05,50.8
+U4,RES,RESET,Board net RST to JP2.1,RST,front,24.13,50.8
+U4,RX,RX,To JP8.8,RX,front,54.61,2.54
+U4,SCL,SCL,Board net SCL-R3 to SJ4.1,SCL-R3,front,10.16,2.54
+U4,SDA,SDA,Board net SDA-R3 to SJ3.1,SDA-R3,front,12.7,2.54
+U4,TX,TX,To JP8.7,TX,front,52.07,2.54
+U4,VIN,VIN,Supply on VIN,VIN,front,36.83,50.8
+JP3,1,AREF,"PCB net, function unverified",AREF,front,15.24,8.89
+JP3,2,GND,Ground reference,GND,front,17.78,8.89
+JP3,3,D13,"PCB net, function unverified",D13,front,20.32,8.89
+JP3,4,D12,"PCB net, function unverified",D12,front,22.86,8.89
+JP3,5,D11,"PCB net, function unverified",D11,front,25.4,8.89
+JP3,6,D10,"PCB net, function unverified",D10,front,27.94,8.89
+JP3,7,D9,"PCB net, function unverified",D9,front,30.48,8.89
+JP3,8,D8,"PCB net, function unverified",D8,front,33.02,8.89
+JP11,D+,—,No named connection in PCB,,front,7.58,15.24
+JP11,D-,—,No named connection in PCB,,front,7.58,14.44
+JP11,GND,GND,Ground reference,GND,front,7.58,16.84
+JP11,ID,—,No named connection in PCB,,front,7.58,16.04
+JP11,MTN1,—,No named connection in PCB,,front,2.08,10.74
+JP11,MTN2,—,No named connection in PCB,,front,7.58,10.74
+JP11,MTN3,—,No named connection in PCB,,front,2.08,19.74
+JP11,MTN4,—,No named connection in PCB,,front,7.58,19.74
+JP11,VBUS,VBUS,"Supply rail, verify voltage and direction",VBUS,front,7.58,13.64

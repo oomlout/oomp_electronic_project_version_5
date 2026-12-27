@@ -1,0 +1,189 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TRACE_ANTENNA_2.4GHZ_25.7MM"
+		(layer "F.Cu")
+		(descr "2.4GHz Inverted F PCB Trace Antenna\n\nPCB trace antenna with a 25.7 x 7.5 mm footprint.\n\nBased on layout from http://www.ti.com/lit/an/swru120b/swru120b.pdf TI design note DN0007.")
+		(property "Reference" "REF**"
+			(at 3.81 -4.445 0)
+			(layer "F.SilkS")
+			(uuid "4db6096b-bb22-4c95-a2ef-663fcac58e74")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "TRACE_ANTENNA_2.4GHZ_25.7MM"
+			(at 3.81 -3.81 0)
+			(layer "F.Fab")
+			(uuid "2333c2b9-2e6a-45da-82be-2c2c70669916")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f106735-46ac-42a8-943b-e4fe022e1ca5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5b321b0-e012-4c2e-b8a1-55e8a5dbf183")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.23 0) (xy -0.23 -2.28) (xy -0.73 -2.69) (xy -3.88 -2.69) (xy -3.88 -3.9) (xy -2.88 -3.9)
+				(xy -2.88 -4.7) (xy -8.68 -4.7) (xy -8.68 -2.03) (xy -0.68 -2.03) (xy -0.68 0) (xy -1.68 0) (xy -1.68 -0.7)
+				(xy -2.88 -0.7) (xy -2.88 0) (xy -3.88 0) (xy -3.88 -0.74) (xy -10.86 -0.74) (xy -10.86 -6.91) (xy 14.72 -6.91)
+				(xy 14.72 -5.7) (xy -1.68 -5.7) (xy -1.68 -3.9) (xy -0.68 -3.9) (xy -0.68 -3.29) (xy 0.23 -2.53)
+				(xy 0.23 0)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Cu")
+			(uuid "2cd5ed50-3f22-4b54-8090-4b0e5b50d095")
+		)
+		(fp_line
+			(start -11 -7.52)
+			(end 14.75 -7.52)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "60d94d31-ee27-4ba3-b7ca-18d03ce2a677")
+		)
+		(fp_line
+			(start -0.68 0)
+			(end -11 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e42e1906-0be3-496b-8cf7-d7d4013fca2d")
+		)
+		(fp_line
+			(start -0.68 2)
+			(end -0.68 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d267d87a-0728-4d96-a070-ac8020fc77e4")
+		)
+		(fp_line
+			(start 0.68 0)
+			(end 0.68 2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3ea72c05-5fb8-4222-a624-001090b574ca")
+		)
+		(fp_line
+			(start 0.68 0)
+			(end 14.75 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2c9181a9-bd9e-49b1-a668-ee150d647cd8")
+		)
+		(fp_text user "Ground Plane"
+			(at -11.049 1.397 0)
+			(layer "F.Fab")
+			(uuid "cd3e300e-68a3-4918-bd1e-c64143584221")
+			(effects
+				(font
+					(size 0.81788 0.81788)
+					(thickness 0.07112)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "Board edge"
+			(at -4.449 -7.703 0)
+			(layer "F.Fab")
+			(uuid "78eadd38-54d5-4df1-9d5f-2c61b504e31b")
+			(effects
+				(font
+					(size 0.81788 0.81788)
+					(thickness 0.07112)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "Ground Plane"
+			(at 2.921 1.397 0)
+			(layer "F.Fab")
+			(uuid "463a3f5a-a453-4875-ab98-60c3ee831f0b")
+			(effects
+				(font
+					(size 0.81788 0.81788)
+					(thickness 0.07112)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "ANT" smd rect
+			(at 0 -0.23)
+			(size 0.46 0.46)
+			(layers "F.Cu")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "579ac2a6-4c44-4dbd-83aa-1c1fbcc24bb0")
+		)
+		(pad "GND" smd rect
+			(at -1.18 -0.23)
+			(size 1 0.46)
+			(layers "F.Cu")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "52e15b9b-4b60-4609-a5ea-6dcc154be785")
+		)
+		(pad "GND2" smd rect
+			(at -3.38 -0.23)
+			(size 1 0.46)
+			(layers "F.Cu")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(zone_connect 2)
+			(thermal_bridge_angle 0)
+			(uuid "c67a40be-e699-4c5e-bb28-329a900c0e1c")
+		)
+		(embedded_fonts no)
+	)
+)

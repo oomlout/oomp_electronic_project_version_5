@@ -1,0 +1,165 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V sewing contact
+        name: 3.3V
+  J10:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D9
+        name: D9
+  J11:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V sewing contact
+        name: 3.3V
+  J12:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D10
+        name: D10
+  J13:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D11
+        name: D11
+  J14:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  J2:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D2
+        name: D2
+  J3:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D3
+        name: D3
+  J4:
+    include: true
+    pins:
+      '1':
+        description: Ground sewing contact
+        name: GND
+  J5:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D4
+        name: D4
+  J6:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D5
+        name: D5
+  J7:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D6
+        name: D6
+  J8:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D7
+        name: D7
+  J9:
+    include: true
+    pins:
+      '1':
+        description: Sewing contact on D8
+        name: D8
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+id: oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+manufacturers: []
+name: oomp_project_github_sparkfun_lily_pad_usb_plus_standalone_lily_pad_usb_plus_standalone_current
+name_proper: Project sparkfun/LilyPad_USB_Plus_Standalone Lily Pad USB Plus Standalone
+  current
+name_readable: Project sparkfun/LilyPad_USB_Plus_Standalone Lily Pad USB Plus Standalone
+  current
+name_short: Project sparkfun/LilyPad_USB_Plus_Standalone Lily Pad USB Plus Standalone
+  current
+name_space: oomp project github sparkfun lily pad usb plus standalone lily pad usb
+  plus standalone current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: lily_pad_usb_plus_standalone
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:PETAL-LONG-1-2SIDE
+  reason: Plated sewing contacts in the board.
+  references:
+  - J1
+  - J2
+  - J3
+  - J4
+  - J5
+  - J6
+  - J7
+  - J8
+  - J9
+  - J10
+  - J11
+  - J12
+  - J13
+  - J14
+project_board_name: Lily Pad USB Plus Standalone
+project_board_url: https://github.com/sparkfun/LilyPad_USB_Plus_Standalone/blob/master/Hardware/LilyPad_USB_Plus_Standalone.brd
+project_file_basename: LilyPad_USB_Plus_Standalone
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/LilyPad_USB_Plus_Standalone
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/LilyPad_USB_Plus_Standalone.git
+project_github_repository: LilyPad_USB_Plus_Standalone
+project_github_url: https://github.com/sparkfun/LilyPad_USB_Plus_Standalone
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets
+  and uses the converted references.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_usb_plus_standalone
+taxonomy_6: lily_pad_usb_plus_standalone
+taxonomy_7: current

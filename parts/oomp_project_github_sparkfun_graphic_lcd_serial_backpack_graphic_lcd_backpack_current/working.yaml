@@ -1,0 +1,78 @@
+connector_overrides:
+  TP1:
+    include: true
+    pins:
+      P$1:
+        description: Serial receive on U2 PD0
+        name: RXD
+  TP2:
+    include: true
+    pins:
+      P$1:
+        description: Serial transmit on U2 PD1
+        name: TXD
+  TP3:
+    include: true
+    pins:
+      P$1:
+        description: Input supply at U1 IN and EN
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+id: oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+manufacturers: []
+name: oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current
+name_proper: Project sparkfun/GraphicLCD_Serial_Backpack Graphic LCD Backpack current
+name_readable: Project sparkfun/GraphicLCD_Serial_Backpack Graphic LCD Backpack current
+name_short: Project sparkfun/GraphicLCD_Serial_Backpack Graphic LCD Backpack current
+name_space: oomp project github sparkfun graphic lcd serial backpack graphic lcd backpack
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: graphic_lcd_backpack
+project_board_name: Graphic LCD Backpack
+project_board_url: https://github.com/sparkfun/GraphicLCD_Serial_Backpack/blob/master/Hardware/Graphic%20LCD%20Backpack.brd
+project_file_basename: Graphic LCD Backpack
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/Graphic LCD Backpack
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/GraphicLCD_Serial_Backpack.git
+project_github_repository: GraphicLCD_Serial_Backpack
+project_github_url: https://github.com/sparkfun/GraphicLCD_Serial_Backpack
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- SJ1 uses the SJ_2S-NOTRACE footprint with two exposed copper lands on N$4 and MOSI.
+  Exclude it from purchased parts.
+- TP1 through TP3 expose the serial and supply nets on the back. The schematic identifies
+  them as test points.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: graphic_lcd_serial_backpack
+taxonomy_6: graphic_lcd_backpack
+taxonomy_7: current

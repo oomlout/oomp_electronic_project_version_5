@@ -1,0 +1,133 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "L1",
+      "fields": {
+        "reference": "L1",
+        "value": "2.2µH/±20%/1.5A",
+        "footprint": "INDUCTOR_2.2UHCOPY",
+        "library_id": "working-eagle-import:INDUCTORCOPY-VLF4012AT-2.2UH",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "2.2µH/±20%/1.5A",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/L1"
+    },
+    {
+      "reference": "R7",
+      "fields": {
+        "reference": "R7",
+        "value": "1.125M",
+        "footprint": "0603",
+        "library_id": "working-eagle-import:750OHM-0603-1/10W-1%",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_1125000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "1.125M",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_1200000_ohm",
+            "score": 0.7126,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000000_ohm",
+            "score": 0.6954,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_1500000_ohm",
+            "score": 0.6448,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_820000_ohm",
+            "score": 0.6343,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_750000_ohm",
+            "score": 0.6072,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R7"
+    },
+    {
+      "reference": "U$3",
+      "fields": {
+        "reference": "U$3",
+        "value": "SPARKFUN-POWERIC_PAM2401",
+        "footprint": "SPARKFUN-POWERIC_MSOP8",
+        "library_id": "working-eagle-import:SPARKFUN-POWERIC_PAM2401",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SPARKFUN-POWERIC_PAM2401",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U_3"
+    }
+  ]
+}

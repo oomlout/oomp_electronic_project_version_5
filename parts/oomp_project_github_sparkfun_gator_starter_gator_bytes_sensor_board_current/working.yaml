@@ -1,0 +1,176 @@
+connector_overrides:
+  U$10:
+    include: true
+    pins:
+      P$1:
+        description: Red LED via R8
+        name: RED
+      P$2:
+        description: Red LED via R8
+        name: RED
+  U$11:
+    include: true
+    pins:
+      P1:
+        description: 3.3 V contact
+        name: 3.3V
+  U$12:
+    include: true
+    pins:
+      P1:
+        description: Ground return
+        name: GND
+  U$14:
+    include: true
+    pins:
+      P$1:
+        description: Blue LED via R9
+        name: BLUE
+      P$2:
+        description: Blue LED via R9
+        name: BLUE
+  U$15:
+    include: true
+    pins:
+      P$1:
+        description: Green LED via R10
+        name: GREEN
+      P$2:
+        description: Green LED via R10
+        name: GREEN
+  U$19:
+    include: true
+    pins:
+      P1:
+        description: 3.3 V contact
+        name: 3.3V
+  U$22:
+    include: true
+    pins:
+      P1:
+        description: Ground return
+        name: GND
+  U$23:
+    include: true
+    pins:
+      P$1:
+        description: MCP9700 output on U3.2
+        name: TEMP
+      P$2:
+        description: MCP9700 output on U3.2
+        name: TEMP
+  U$24:
+    include: true
+    pins:
+      P$1:
+        description: U2 emitter and R11
+        name: LIGHT
+      P$2:
+        description: U2 emitter and R11
+        name: LIGHT
+  U$25:
+    include: true
+    pins:
+      P1:
+        description: Ground return
+        name: GND
+  U$26:
+    include: true
+    pins:
+      P1:
+        description: 3.3 V contact
+        name: 3.3V
+  U$35:
+    include: true
+    pins:
+      P1:
+        description: Ground return
+        name: GND
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+id: oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+manufacturers: []
+name: oomp_project_github_sparkfun_gator_starter_gator_bytes_sensor_board_current
+name_proper: Project sparkfun/gator_starter gator Bytes Sensor board current
+name_readable: Project sparkfun/gator_starter gator Bytes Sensor board current
+name_short: Project sparkfun/gator_starter gator Bytes Sensor board current
+name_space: oomp project github sparkfun gator starter gator bytes sensor board current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: gator_bytes_sensor_board
+project_board_features:
+- common_net: true
+  footprint: working-import-fps:GATOR
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$10
+  - U$14
+  - U$15
+- common_net: true
+  footprint: working-import-fps:TAB_GATOR_MINI
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$11
+  - U$22
+  - U$25
+  - U$26
+  - U$19
+  - U$35
+- common_net: true
+  footprint: working-import-fps:TAB_GATOR_MINI_1
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$12
+- common_net: true
+  footprint: working-import-fps:GATOR_1
+  reason: Plated alligator clip contact in the PCB.
+  references:
+  - U$23
+  - U$24
+project_board_name: gator Bytes Sensor board
+project_board_url: https://github.com/sparkfun/gator_starter/blob/master/Hardware/gatorBytes_Sensor_board.brd
+project_file_basename: gatorBytes_Sensor_board
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/gatorBytes_Sensor_board
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/gator_starter.git
+project_github_repository: gator_starter
+project_github_url: https://github.com/sparkfun/gator_starter
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- Plated clip contacts are part of the PCB. The guide shows both holes where one clip
+  contact spans two pads.
+- The net names describe the intact panel. Verify the circuit on each piece after
+  separation.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gator_starter
+taxonomy_6: gator_bytes_sensor_board
+taxonomy_7: current
