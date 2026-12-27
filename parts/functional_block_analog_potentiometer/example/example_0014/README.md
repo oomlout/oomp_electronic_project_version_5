@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Potentiometer · Example 14
+
+[functional_block_analog_potentiometer](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_75cf1d_b49
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [sparkpunk sequencer · 75cf1d](../../../oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md#inside-the-board) | [B49](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B49) | layout_001 | VR200 | proposed |
+
+## Components
+
+10K
+
+First listed board · [75cf1d analysis](../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_potentiometer_sparkfun_spar_75cf1d_b49`
+<!-- block-examples:end -->

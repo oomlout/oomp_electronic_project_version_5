@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ad5693r
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [converter](../functional_block_analog_converter/README.md) / [ad5693r](../functional_block_analog_converter_ad5693r/README.md)
 
-[functional_block_analog_converter_ad5693r](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 728496](../oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/converter/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit AD5693 R Breakout Board · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/converter/ad5693r/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AD5693 R Breakout Board · 728496](../oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

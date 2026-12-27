@@ -1,41 +1,24 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Potentiometer
 
-**16 boards** · 37 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [potentiometer](../functional_block_analog_potentiometer/README.md)
 
-[functional_block_analog_potentiometer](README.md)
+**35 designs** · 35 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from b41db7](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../../navigation/functional_block/analog/README.md)
+- [Ds1841](../functional_block_analog_potentiometer_ds1841/README.md)
+- [Ds3502](../functional_block_analog_potentiometer_ds3502/README.md)
 
-### Subcategories
+## Examples
 
-- [adafruit](../../navigation/functional_block/analog/potentiometer/adafruit/README.md)
-- [ds1841](../../navigation/functional_block/analog/potentiometer/ds1841/README.md)
-- [ds3502](../../navigation/functional_block/analog/potentiometer/ds3502/README.md)
-- [sparkfun](../../navigation/functional_block/analog/potentiometer/sparkfun/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Crickit Feather Wing · B20
+- [example_0002](example/example_0002/README.md) · Adafruit Hallowing M0 Express · B21
+- [example_0003](example/example_0003/README.md) · Adafruit Prop Maker Feather Wing · B13
+- [example_0004](example/example_0004/README.md) · Adafruit Crickit for Circuit Playground · B21
+- [example_0005](example/example_0005/README.md) · Adafruit MAX9744 · B16
 
-### Compare boards
+[All 35 examples](example/README.md)
 
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [teensy pedal · b41db7](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/README.md) | [B3](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [teensy pedal example · a16cb4](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/README.md) | [B3](../oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-| [Adafruit Mini POV4 Kit · eb4900](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [I2C SPI LCD Backpack · fa8031](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_backpack_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit DS3502 · c19253](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [DS1841 · 073f53](../oomp_project_github_adafruit_adafruit_ds1841_pcb_ds1841_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds1841_pcb_ds1841_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Free So C2 load · 414fb5](../oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/README.md) | [B2](../oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B5](../oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit Prop Maker Feather Wing · 80fea2](../oomp_project_github_adafruit_adafruit_prop_maker_feather_wing_pcb_adafruit_prop_maker_feather_wing_current/README.md) | [B13](../oomp_project_github_adafruit_adafruit_prop_maker_feather_wing_pcb_adafruit_prop_maker_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [Adafruit MAX9744 · b32588](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/README.md) | [B16](../oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [sparkpunk sequencer · 75cf1d](../oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B47](../oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B47) | layout_001 | proposed |
-| [Adafruit Hallowing M0 Express · 4d8396](../oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/README.md) | [B21](../oomp_project_github_adafruit_adafruit_hallowing_m0_pcb_adafruit_hallowing_m0_express_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | partial |
-| [Spark Fun Stepoko · fcf525](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B59](../oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B59) | layout_001 | proposed |
-| [Adafruit Crickit for Circuit Playground · af2ccb](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/README.md) | [B21](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_circuit_playground_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Adafruit Crickit Feather Wing · 398290](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/README.md) | [B20](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-| [Adafruit Crickit for microbit · c74f2b](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/README.md) | [B21](../oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_for_microbit_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Op amp
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [op_amp](../functional_block_analog_op_amp/README.md)
 
-[functional_block_analog_op_amp](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from f1f7d9](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit Cupcade · B3
+- [example_0002](example/example_0002/README.md) · Spark Fun Micro Mod GNSS Function Board ZED F9 P · B22
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/op_amp/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/analog/op_amp/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Cupcade · f1f7d9](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_cupcade_adapter_pcb_adafruit_cupcade_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun Micro Mod GNSS Function Board ZED F9 P · 199a35](../oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/README.md) | [B22](../oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

@@ -1,23 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ds3502
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [potentiometer](../functional_block_analog_potentiometer/README.md) / [ds3502](../functional_block_analog_potentiometer_ds3502/README.md)
 
-[functional_block_analog_potentiometer_ds3502](README.md)
+**1 designs** · 1 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from c19253](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/potentiometer/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit DS3502 · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/potentiometer/ds3502/adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS3502 · c19253](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_ds3502_pcb_adafruit_ds3502_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

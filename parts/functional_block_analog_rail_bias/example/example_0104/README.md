@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Rail bias · Example 104
+
+[functional_block_analog_rail_bias](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · adafruit / adaf_2221fd_b11
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [Adafruit Pi TFT+ 2.8in · 2221fd](../../../oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2221fd&block=B11) | layout_001 | R14 | proposed |
+
+## Components
+
+[electronic_resistor_0805_3900_ohm](https://oom.lt/electronic_resistor_0805_3900_ohm)
+
+First listed board · [2221fd analysis](../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_rail_bias_adafruit_adaf_2221fd_b11`
+<!-- block-examples:end -->

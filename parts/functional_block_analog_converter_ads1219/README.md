@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ads1219
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [converter](../functional_block_analog_converter/README.md) / [ads1219](../functional_block_analog_converter_ads1219/README.md)
 
-[functional_block_analog_converter_ads1219](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 214b07](../oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/converter/README.md)
+- [example_0001](example/example_0001/README.md) · Qwiic ADC ADS1219 · B6
+- [example_0002](example/example_0002/README.md) · SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · B6
 
-### Subcategories
-
-- [sparkfun](../../navigation/functional_block/analog/converter/ads1219/sparkfun/README.md)
-- [sparkfun_x](../../navigation/functional_block/analog/converter/ads1219/sparkfun_x/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic ADC ADS1219 · 214b07](../oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/README.md) | [B6](../oomp_project_github_sparkfun_spark_fun_qwiic_adc_ads1219_qwiic_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5](../oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/README.md) | [B6](../oomp_project_github_sparkfun_x_spark_x_adc_ads1219_spark_x_adc_ads1219_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->

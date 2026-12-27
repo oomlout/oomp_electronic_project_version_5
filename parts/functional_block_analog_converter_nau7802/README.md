@@ -1,25 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Nau7802
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [converter](../functional_block_analog_converter/README.md) / [nau7802](../functional_block_analog_converter_nau7802/README.md)
 
-[functional_block_analog_converter_nau7802](README.md)
+**2 designs** · 2 block occurrences · [Browse numbered examples](example/README.md)
 
-[![Example from 8afcd2](../oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## Examples
 
-[Parent category](../../navigation/functional_block/analog/converter/README.md)
+- [example_0001](example/example_0001/README.md) · Adafruit NAU7802 Breakout · B1
+- [example_0002](example/example_0002/README.md) · Qwiic Scale · B1
 
-### Subcategories
-
-- [adafruit](../../navigation/functional_block/analog/converter/nau7802/adafruit/README.md)
-- [sparkfun](../../navigation/functional_block/analog/converter/nau7802/sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit NAU7802 Breakout · 8afcd2](../oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Scale · 53c111](../oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/README.md) | [B1](../oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+[Record](working.yaml) · [AI notes](README_AI.md)
+<!-- block-examples:end -->
