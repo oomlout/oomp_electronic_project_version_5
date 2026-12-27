@@ -16,6 +16,36 @@ def cache_states():
     _states={}
 
 
+def warm(rows,groups=()):
+    # Fetch independent, immutable board files. Only the lead merges results.
+    from concurrent.futures import ThreadPoolExecutor
+    def board(row):
+        s=current(row)
+        if s.get('rendered') and s['status']!='blocked':
+            for group in groups:
+                indexed_file(row,group)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for _ in pool.map(board,rows):
+            pass
+
+
+def indexed_file(r,group):
+    file=D/group/(r['short']+'.json')
+    expected=current(r)['artifacts'].get(file.relative_to(ROOT).as_posix())
+    check(expected,'unverified '+str(file))
+    return _indexed_file(file,expected)
+
+
+from functools import lru_cache
+
+
+@lru_cache(maxsize=4096)
+def _indexed_file(file,sha):
+    data=file.read_bytes()
+    check(sha256(data).hexdigest()==sha,'shard changed '+str(file))
+    return json.loads(data)
+
+
 def utc():
     return datetime.now(timezone.utc).isoformat(timespec='milliseconds')
 
@@ -123,3 +153,7 @@ def lock():
     f.seek(0)
     msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
     return f
+
+def local_view(short):
+    """The STCC4 project's canonical path is 260 characters at the Windows checkout root."""
+    return 'blocks.html' if short=='758303' else 'functional_blocks.html'

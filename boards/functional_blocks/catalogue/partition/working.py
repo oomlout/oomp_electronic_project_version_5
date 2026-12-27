@@ -104,6 +104,8 @@ def automatic(row,parts):
 
 
 def pattern(row,d):
+    if row['short']=='489b92':
+        return ['board_pattern','host_shield','microbit','weather',row['owner'].lower()]
     if row['wave']=='R' and not d['evidence']['schematic_sha256']:
         return ['board_pattern','unclassified','pcb_only']
     paths={b['category_path'].split('/')[0] for b in d['blocks']}
@@ -138,16 +140,33 @@ def partition(row,seen,decision):
     path=packet(row)/'proposal.yaml'
     spec=read(path)[row['short']] if path.exists() else {}
     evidence,routing,issues=collect(row,seen,decision,spec)
+    from ..overlay.working import repair,TARGETS
+    from ..families.working import active,detail
+    if row['short'] in TARGETS or detail(row).get('overlay'):
+        evidence,routing,issues=repair(row,seen,decision,spec,evidence,issues)
     parts=evidence[4]
+    info={}
+    if row['wave']=='D':
+        from ..adapters.working import prepare,mappings
+        info=prepare(row,parts,issues)
+    if active(row):
+        from ..families.working import prepare as family_prepare
+        info=family_prepare(row,parts,issues)
     if not spec:
         spec=automatic(row,parts)
-        if row['wave'] not in ('B','R'):
+        if row['wave'] not in ('B','R') or active(row):
             from ..derive.working import derive,CONFLICTS
             spec=derive(row,parts,spec,role,RAIL,GND)
             from ..corrections.working import correct
             spec=correct(row,parts,spec,issues)
             if row['short'] in CONFLICTS:
                 issues.append('Device identity disagreement '+CONFLICTS[row['short']][1])
+    if evidence[-1].get('source_overlay'):
+        warning='Original Eagle schematic and PCB agree. Converted sheet connectivity differs. Use the recorded source overlay.'
+        if row['short']=='489b92':
+            warning='J10 DTR lands share package copper, no external DTR net. '+warning
+        spec['note']=warning
+        spec['check']=warning
     if 'identity' in decision:
         for node in spec['nodes']:
             if decision['reference'] in node[2].split():
@@ -158,6 +177,21 @@ def partition(row,seen,decision):
     d.update(schema=2,routing=routing,issues=issues,pattern_path=pattern(row,d),
         membership_method='proposal' if path.exists() else 'machine',outline=seen[1].get('outline',[]),
         holes=[h for h in seen[1].get('holes',[]) if h.get('plating')=='unplated'])
+    if row['wave']=='D':
+        d['connector_map']=mappings(d)
+        if 'pattern' in info and info['pattern']!=d['pattern_path'][1]:
+            d['pattern_path']=['board_pattern',info['pattern'],row['owner'].lower()]
+        if 'note' in info:
+            d['observations']=info['note']
+        if issues:
+            d['review_required']=' | '.join(issues)
+        if 'mechanical' in info:
+            check(not parts and not d['blocks'] and not issues,'mechanical evidence drift')
+            d.update(observations=info['mechanical'],review_required='Mechanical evidence only. No electrical assignment.',
+                     pattern_path=['board_pattern','non_electrical','mechanical'])
+    if active(row):
+        from ..families.working import update
+        update(d,info,row)
     d['board_pattern']='_'.join(d['pattern_path'])
     if not d['outline']:
         d['coordinates']='Absolute PCB coordinates, mm. No verified outline.'
@@ -190,5 +224,5 @@ def partition(row,seen,decision):
         block['signatures']['schematic']=key([parts[r]['placements'] for r in refs])
     check(assigned==expected,'leaf conservation')
     d['terminal_count']=sum(expected.values())
-    d['review_status']='proposed'
+    d['review_status']='non-electrical' if info.get('mechanical') else 'proposed'
     return d

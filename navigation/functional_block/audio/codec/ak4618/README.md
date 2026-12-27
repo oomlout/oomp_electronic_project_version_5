@@ -1,0 +1,24 @@
+
+
+<!-- catalogue-blocks:start -->
+# Ak4618
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_audio_codec_ak4618](../../../../../parts/functional_block_audio_codec_ak4618/README.md)
+
+[![Example from f1cf7e](../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [sparkfun](sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Tapestry · f1cf7e](../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_tsunami_tapestry_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [tsunami · 66fd32](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md) | [B92](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/oomp_normalized/presentation/functional_blocks.html#B92) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

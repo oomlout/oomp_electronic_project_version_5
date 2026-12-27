@@ -6,6 +6,14 @@ from ...categories.working import levels
 from ...analysis.working import check
 
 
+def concise_issues(d):
+    summaries={
+        'c3db2e':'Binary Eagle. Schematic and PCB disagree. Verify the battery contacts, JP1 and JP2, and display supply.',
+        '31474c':"Binary Eagle. Schematic and PCB disagree. Verify the battery contacts and regulator sites IC2 and IC2'0.",
+        '1a3356':'Eight parallel capacitors lack unique reference mappings. Check the annotated schematic before reusing the layout.'}
+    return summaries.get(d['short'],'Review the unresolved CAD evidence before reuse.')+f" See all {len(d['issues'])} diagnostics in the analysis."
+
+
 def rgb(s):
     return tuple(int(s[i:i+2],16)/255 for i in (1,3,5))
 
@@ -15,9 +23,15 @@ MUTE=rgb('#45606a')
 PAPER=rgb('#f6f6ef')
 
 
+def printable(value):
+    value=str(value).translate(str.maketrans({ord(c):'-' for c in '\u2212\u2010\u2011\u2012\u2013\u2014'}))
+    value=value.replace('\u2192','->').replace('\u2190','<-').replace('\u2264','<=').replace('\u2265','>=')
+    return value.replace('\u03a9','Ohm').replace('\u2126','Ohm').replace('\u03bc','\xb5').encode('cp1252','replace').decode('cp1252')
+
+
 def text(page,x,y,value,size=10,color=INK,maxw=500,bold=False):
     font='hebo' if bold else 'helv'
-    value=str(value).replace('Ω','Ohm').replace('Ω','Ohm').replace('μ','µ').encode('latin1','replace').decode('latin1')
+    value=printable(value)
     measure=page.fonts[font].text_length
     if measure(value,size)>maxw:
         low,high=0,len(value)
@@ -84,7 +98,8 @@ def render(d):
         page.draw_rect(page.rect,fill=PAPER,color=None)
         text(page,25,30,f"OOMP   /   {d['short']}   /   {len(blocks)} BLOCKS   /   {d['terminal_count']} TERMINALS   /   {d['review_status'].upper()}",10,MUTE,bold=True)
         text(page,765,30,f'{i+1} / {count}',10,MUTE)
-        text(page,25,62,d['title'],23,INK,790,True)
+        title_width=page.fonts['hebo'].text_length(printable(d['title']),1)
+        text(page,25,62,d['title'],min(23,max(14,789.8/max(1,title_width))),INK,790,True)
         trail(page,25,82,d['pattern_path'],780)
         plot(page,d,(20,101,274,302))
         text(page,25,417,'Front view  /  pad centres',11,MUTE)
@@ -99,29 +114,64 @@ def render(d):
                 text(page,132+26*col,459,b['id'],8,rgb(b['color']),25,True)
         for j,n in enumerate(signals):
             y=473+j*14
-            text(page,25,y,n,8.5,INK,101)
+            width=page.fonts['helv'].text_length(n,1)
+            fontsize=min(8.5,100/max(width,1))
+            signal=n
+            if fontsize<6.5:
+                # Preserve Rx/Tx, pin numbers and other distinguishing suffixes.
+                signal=n[:9]+'...'+n[-10:]
+                fontsize=min(8.5,100/page.fonts['helv'].text_length(signal,1))
+            text(page,25,y,signal,fontsize,INK,101)
             page.draw_line((129,y-3),(281,y-3),color=(.81,.84,.82),width=.5)
             for col,b in enumerate(local):
                 if n in b['ports']:
                     page.draw_circle((138+26*col,y-3),3.5,color=None,fill=rgb(b['color']))
         note=d['observations']
         if not signals:
-            page.insert_textbox((25,473,287,555),str(note)[:170],fontname='helv',fontsize=9.5,color=INK)
+            page.insert_textbox((25,473,287,555),printable(note)[:170],fontname='helv',fontsize=9.5,color=INK)
         for j,b in enumerate(blocks[i*6:i*6+6]):
             y=100+j*76
             color=rgb(b['color'])
             page.draw_rect((301,y,818,y+70),fill=(1,1,1),color=None)
             page.draw_rect((301,y,306,y+70),fill=color,color=None)
-            text(page,317,y+17,b['id']+'   '+b['label'],12,color,216,True)
+            heading=b['id']+'   '+b['label']
+            extent=page.fonts['hebo'].text_length(printable(heading),1)
+            pts=min(12,max(9,215.8/max(1,extent)))
+            text(page,317,y+17,heading,pts,color,216,True)
             text(page,542,y+17,'  '.join([b['primary'],*b['supporting']]),10,INK,264)
             trail(page,317,y+32,b['design_path'],488)
-            text(page,317,y+47,b['description'],9.5,INK,480)
+            description=printable(b['description'])
+            extent=page.fonts['helv'].text_length(description,1)
+            pts=min(9.5,max(7.5,479.8/max(1,extent)))
+            text(page,317,y+47,description,pts,INK,480)
             ports=['%s > %s'%(n,','.join(v)) for n,v in b['ports'].items()]
             text(page,317,y+61,'    '.join(ports) or ('No shared schematic net' if d['evidence']['schematic_sha256'] else 'No shared PCB net'),8.5,MUTE,482)
         if not blocks:
             text(page,320,144,'No supported electrical blocks',18)
         footer=' · '.join(d['issues']) if d['issues'] else d['review_required'] if not blocks else str(note)
-        text(page,25,576,'Design evidence only   /   '+footer,9,MUTE,790)
+        if d['short']=='92bf95' and any('Export merges D7 and D8' in i for i in d['issues']):
+            footer='Binary Eagle source. Export joins D7 and D8. Converted copper separates them. See analysis for JP4.8, U$1.D7 and N$101.'
+        if d['evidence'].get('source_overlay') and not note.startswith(('Original Eagle','J10 DTR')):
+            warning='Source overlay. Eagle schematic and PCB agree. Converted sheet differs.'
+            footer=warning+'   /   '+(' · '.join(d['issues']) if d['issues'] else note.split('Original Eagle')[0])
+        if d['short']=='b77209' and not d['issues']:
+            footer='SJ1-4 copper overlaps the centre and GND lands. Continuity and cuts unverified. Keep schematic assignments separate.'
+        if d['issues'] and d['evidence'].get('source_overlay'):
+            text(page,25,571,'Design evidence only   /   Source overlay. Eagle schematic and PCB agree. Converted sheet differs.',9,MUTE,790)
+            text(page,25,584,' · '.join(d['issues']),9,INK,790)
+        else:
+            if d['issues'] and page.fonts['helv'].text_length(printable(footer),9)>1410:
+                footer=concise_issues(d)
+            message='Design evidence only   /   '+footer
+            if page.fonts['helv'].text_length(printable(message),9)>790:
+                words=message.split()
+                line=words.pop(0)
+                while words and page.fonts['helv'].text_length(printable(line+' '+words[0]),9)<=790:
+                    line+=' '+words.pop(0)
+                text(page,25,571,line,9,MUTE,790)
+                text(page,25,584,' '.join(words),9,MUTE,790)
+            else:
+                text(page,25,576,message,9,MUTE,790)
         page.finish()
     data=pdf.tobytes(garbage=4,deflate=True,no_new_id=True)
     pdf.close()

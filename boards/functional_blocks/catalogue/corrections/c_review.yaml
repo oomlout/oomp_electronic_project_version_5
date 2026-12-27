@@ -1,0 +1,30 @@
+bc601f: U$21 compound source name MPU-9250_ICM20948. Q2/R2 span INT and SDO/ADR on two domains.
+'674634': LSM6DSOW value, LSM6DS3 symbol.
+6609c1: JP2 exposes the translated bus on pins 8 and 10. Sensor absent from schematic as standalone IC. IC1 5.0V and
+  flying capacitor.
+d63727: QMC5883P value, MMC5883MA symbol.
+87b53c: SGP40 value uses SGP30 symbol.
+72b0b1: SGP41 value uses SGP30 symbol.
+59069a: TCS3430 title differs from TCS34303 value.
+8cf001: LED1 LDR to VCC. X1 value TCS3448 uses AS7341 symbol.
+8bb123: VL53L5CX title and VL53LC5 value conflict.
+406e63: VL53L7CX value, VL53LC5 symbol.
+cc8a6e: L3GD20 value uses GYRO_L3G2400D symbol.
+dc82e3: L3GD20 value uses GYRO_L3G2400D symbol.
+f4dc2d: AK9753 value uses AK9750 symbol.
+f4b591: LSM6DS0 and LSM6DSO differ in final character.
+3f2db9: Review U2 LM3880 and sequencing pins.
+'381743': U2 separates HOST and SNSR buses. U1 is only on SNSR. U$2 has a 5V node.
+c686ca: Review U2 AP3012 and surrounding power network.
+65bfe5: U4/U5 switched by I2C_OUT_EN. Separate internal sensor bus. 13 U1 singleton copper nets disagree with NC, including
+  three routed stubs.
+1b639e: Resolve controller, optical receiver and drive stages.
+b1b4a6: Resolve controller, optical receiver and drive stages.
+489b92: J10 pins 1 and 1-2 DTR share a converted net but have no PCB net. Keep unresolved.
+35ee05: JP3 selects R2 15mR shunt from IN+ to IN-. R8 10k spans IN+ and IN-. J3 01x06 has five pins.
+62133e: U1 VOUT feeds IC3. IC2 VH rail has R1 and R2 sense network. Sensor identity must remain distinct. PCB title GM-102B
+  conflicts with schematic title and U1.
+5c6b54: U1 VOUT feeds IC3. IC2 VH rail has R1 and R2 sense network. Sensor identity must remain distinct. PCB title GM-102B
+  conflicts with schematic title and U1.
+deffe6: U1 VOUT feeds IC3. IC2 VH rail has R1 and R2 sense network. Sensor identity must remain distinct. U1 GM-602 omits
+  B suffix.

@@ -1,0 +1,856 @@
+056a18:
+  pattern: passive_adapter
+  refs:
+    U1: connector/sd_card
+05a6c4:
+  pattern: prototyping
+0c8ef1:
+  pattern: audio
+  refs:
+    B1: audio/buzzer
+0d20bd:
+  pattern: passive_adapter
+  refs:
+    CN1: connector/pad_row
+    CN2: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+0de47f:
+  refs:
+    LED1: indicator/addressable_led
+114d07:
+  pattern: interface
+'132808':
+  refs:
+    CONN2: connector/fpc
+'136941':
+  pattern: driver
+  refs:
+    U1: drive/haptic/drv2605l
+13a568:
+  refs:
+    C1: power_supply/bypass
+149ef8:
+  pattern: interface
+  refs:
+    U1: connector/wiichuck
+14b36f:
+  pattern: resistance_box
+  refs:
+    SW1: input/rotary_switch
+    SW2: input/rotary_switch
+    SW3: input/rotary_switch
+    SW4: input/rotary_switch
+    SW5: input/rotary_switch
+17a6a7:
+  pattern: input
+  refs:
+    JOY1: input/joystick
+1846ab:
+  pattern: keyboard
+  refs:
+    KEY1: input/illuminated_switch
+    KEY2: input/illuminated_switch
+    KEY3: input/illuminated_switch
+    U2: controller/microcontroller/ch552g
+1c57ab:
+  pattern: passive_adapter
+  refs:
+    CON1: connector/fpc
+    U$1: connector/fpc
+    U$2: connector/fpc
+    U$3: connector/fpc
+    U$4: connector/fpc
+1d2135:
+  pattern: interface
+  refs:
+    SJ3: configuration/address
+    X1: communication/one_wire/bridge
+1d317c:
+  refs:
+    J1: connector/terminal
+    RSHUNT0: sensor/current/shunt
+1d883e:
+  conflict:
+    U1: 74HC595 title versus 74LS595D
+  pattern: shift_register
+  refs:
+    U1: logic/shift_register
+1e011a:
+  pattern: prototyping
+  refs:
+    CB1: connector/picowbell
+'204662':
+  conflict:
+    O1: TSMP96000 versus TSMP9600TT receiver
+  pattern: sensor_breakout
+  refs:
+    O1: sensor/optical/infrared_receiver
+2174e1:
+  pattern: prototyping
+  refs:
+    CB1: connector/picowbell
+222e28:
+  pattern: interface
+  refs:
+    A2: configuration/address
+    U2: communication/i2c/multiplexer
+2260e2:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+2494f5:
+  pattern: analog_converter
+27abe3:
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/environmental/mpl3115a2
+2838d1:
+  pattern: lighting
+  refs:
+    D2: indicator/rgb_led
+287d72:
+  conflict:
+    U1: FRAM title versus generic flash symbols
+    U2: FRAM title versus generic flash symbols
+  pattern: memory
+  refs:
+    U1: memory/spi
+    U2: memory/spi
+29bd80:
+  mechanical: Ruler artwork, signal groups without electrical contacts
+2c8761:
+  pattern: interface
+  refs:
+    C6: power_supply/flying_capacitor
+    IC1: power_supply/charge_pump
+2d02c5:
+  pattern: passive_adapter
+  refs:
+    CN1: connector/fpc
+2db3b8:
+  conflict:
+    U1: HIH6130 versus HIH6131 sensor
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/environmental/hih613x
+2df3b9:
+  hold: Unassigned ALPHABET pad field
+2f9318:
+  pattern: interface
+  refs:
+    U1: communication/bluetooth/rn52
+31f777:
+  pattern: input
+  refs:
+    B1: input/switch
+    B2: input/switch
+    B3: input/switch
+    B4: input/switch
+32a0b8:
+  refs:
+    R2: communication/i2c_pullup
+32affd:
+  pattern: i2c_hub
+33eb21:
+  pattern: input
+  refs:
+    S1: input/illuminated_switch
+371e1d:
+  pattern: analog_multiplexer
+  refs:
+    C1: power_supply/bypass
+    U1: analog/multiplexer
+3ab93e:
+  refs:
+    X1: connector/fpc
+3c1b91:
+  pattern: passive_adapter
+  refs:
+    U1: connector/package_adapter
+409e78:
+  pattern: interface
+  refs:
+    C1: power_supply/flying_capacitor
+    C2: power_supply/flying_capacitor
+    U1: communication/rs232
+41275e:
+  refs:
+    SJ3: configuration/address
+41e253:
+  pattern: protection
+  refs:
+    J1: connector/terminal
+    J2: connector/power
+    J3: connector/terminal
+43306b:
+  pattern: prototyping
+'468122':
+  downgrade:
+    IC1: TJA versus TCAN transceiver
+  note: Board text and schematic value support TJA1051T/3. Library symbol differs.
+    Verify fitted identity.
+  pattern: interface
+  refs:
+    IC1: communication/can/transceiver
+    IC3: power_supply/charge_pump
+47af0e:
+  pattern: audio
+  refs:
+    U3: audio/adc
+    U4: clock/oscillator
+49c7e7:
+  conflict:
+    LED1: 3535 versus 2020 LED package
+  pattern: input
+  refs:
+    LED1: indicator/addressable_led
+    R1: input/potentiometer
+4a065c:
+  pattern: security_module
+  refs:
+    U1: security/secure_element/atecc508a
+4b48f0:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+4b88e4:
+  pattern: passive_adapter
+4ca6db:
+  pattern: touch_input
+  refs:
+    IC1: input/touch/tsc2046
+    U$7: connector/fpc
+50ee58:
+  pattern: interface
+52dd4b:
+  pattern: battery
+  refs:
+    B1: battery/coin_cell
+52f4eb:
+  mechanical: Trackball mounting holes and frame, no electrical contacts
+53b2a4:
+  downgrade:
+    U1: ADS1115 value versus ADS1015 symbol
+  note: Board text and schematic value support ADS1115. Library symbol differs. Verify
+    fitted identity.
+  pattern: data_converter
+'540383':
+  pattern: i2c_hub
+56f187:
+  pattern: passive_adapter
+  refs:
+    U1: connector/package_adapter
+    U2: connector/package_adapter
+    U3: connector/package_adapter
+    U4: connector/package_adapter
+572a01:
+  refs:
+    SJ1: configuration/address
+57b293:
+  pattern: analog_converter
+  refs:
+    R3: configuration/address_bias
+'581604':
+  pattern: input
+  refs:
+    R1: input/slider_potentiometer
+5f36bb:
+  conflict:
+    IC1: AP6302 title versus AP3602 IC
+  pattern: power_converter
+  refs:
+    C3: power_supply/flying_capacitor
+    IC1: power_supply/charge_pump
+60a096:
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/environmental/mpl115a2
+60bece:
+  conflict:
+    U1: HC versus LVC inverter
+  downgrade:
+    JP3: Terminal footprint, header match not confirmed
+  pattern: interface
+  refs:
+    JP3: connector/terminal
+    U1: logic/inverter
+61baf1:
+  pattern: prototyping
+  refs:
+    U$2: connector/beaglebone
+    U1: connector/breakout
+    U2: connector/breakout
+61f923:
+  pattern: prototyping
+6244e9:
+  refs:
+    SW1: input/rotary_encoder
+64fa9f:
+  refs:
+    JP1: connector/fpc
+    JP3: connector/fpc
+65a686:
+  conflict:
+    SW1: CHOC title versus MX socket
+  refs:
+    LED1: indicator/addressable_led
+66f9ca:
+  note: U1 PGOOD appears on the net named EN. Treat this as a status output.
+  pattern: power_converter
+  refs:
+    U1: power_supply/energy_harvester/ltc3588
+    U2: power_supply/inductor
+68a0ff:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/touchscreen
+68b190:
+  pattern: voltage_reference
+  refs:
+    D1: analog/shunt_reference/lm4040
+    D2: analog/shunt_reference/lm4040
+68d165:
+  pattern: passive_adapter
+  refs:
+    U$2: connector/package_adapter
+6e31f0:
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/optical/ga1a1s202wp
+6e46b0:
+  pattern: sensor_breakout
+  refs:
+    R3: analog/series_resistor
+    U1: sensor/motion/rpi1031
+6f33b2:
+  pattern: interface
+  refs:
+    IC1: communication/i2c/accelerator
+71f21b:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/package_adapter
+73382d:
+  refs:
+    U$10: connector/contact
+    U$11: connector/contact
+    U$12: connector/contact
+    U$14: connector/contact
+    U$15: connector/contact
+    U$16: connector/contact
+    U$17: connector/contact
+    U$19: connector/contact
+73f71d:
+  pattern: i2c_hub
+77f3f6:
+  pattern: passive_adapter
+  refs:
+    U$3: connector/package_adapter
+7a86dd:
+  pattern: passive_adapter
+  refs:
+    HEADERS0: connector/header
+    RJ11: connector/modular
+7b50df:
+  pattern: level_translation
+7c8188:
+  pattern: battery
+  refs:
+    B1: battery/coin_cell
+7e3bca:
+  pattern: i2c_hub
+7f2605:
+  pattern: interface
+  refs:
+    U1: communication/io_expander/ds2413
+805be8:
+  conflict:
+    D3: Schottky symbol versus 1N400x value
+  pattern: driver
+  refs:
+    D3: protection/flyback_diode
+    Q1: drive/low_side_mosfet
+    X1: connector/terminal
+83930e:
+  refs:
+    CN1: connector/fpc
+    JP2: connector/fpc
+85f9ab:
+  pattern: prototyping
+8684d9:
+  pattern: driver
+  refs:
+    U1: drive/haptic/drv2605l
+8697da:
+  pattern: driver
+  refs:
+    LED0: connector/contact
+    MS1: connector/feather
+    SOLENOID0: connector/contact
+8776b1:
+  downgrade:
+    JP3: Terminal footprint, header match not confirmed
+    X1: MAX4544 versus COS4561 switch
+  note: Board text and schematic value support MAX4544. Library symbol differs. Verify
+    fitted identity.
+  pattern: analog_switch
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    JP3: connector/terminal
+    X1: analog/switch/spdt
+88112e:
+  pattern: analog_multiplexer
+  refs:
+    U1: analog/multiplexer
+8aeb4f:
+  pattern: lighting
+  refs:
+    BT2: battery/coin_cell
+8d04d2:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    JP3: connector/pad_row
+    JP4: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+8d06c1:
+  pattern: prototyping
+  refs:
+    JG1: connector/header
+    JG2: connector/header
+    JG3: connector/header
+    JG4: connector/header
+    JG5: connector/header
+    JG6: connector/header
+    S1: connector/electrical_standoff
+    S2: connector/electrical_standoff
+    S3: connector/electrical_standoff
+    S4: connector/electrical_standoff
+    TIE+1: connector/contact
+    TIE+2: connector/contact
+    TIE-1: connector/contact
+    TIE-2: connector/contact
+8de0aa:
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/optical/interrupter
+8e0c24:
+  pattern: input
+  refs:
+    LED1: indicator/led_matrix
+    SW1: input/switch_matrix
+    U1: display/led_driver/ht16k33
+8e354e:
+  pattern: input
+  refs:
+    R1: programming/reset_bias
+    U1: controller/microcontroller/cy8c4146
+8fbeec:
+  pattern: memory
+  refs:
+    U1: memory/spi_flash
+904c9d:
+  pattern: sensor_breakout
+  refs:
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    U1: sensor/magnetic/mag3110
+9204de:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+94386e:
+  pattern: interface
+  refs:
+    U1: communication/wifi/rn131g
+'945249':
+  pattern: passive_adapter
+  refs:
+    U2: connector/sim
+94dbeb:
+  refs:
+    R2: configuration/address_bias
+967bab:
+  pattern: touch_input
+973ab4:
+  refs:
+    C1: power_supply/bypass
+986f04:
+  mechanical: MEMENTO mechanical backplate
+9aeeef:
+  pattern: logic
+  refs:
+    U1: logic/inverter
+9bd5a1:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    JP3: connector/pad_row
+    JP4: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+9cb623:
+  pattern: lighting
+  refs:
+    U1: indicator/addressable_led
+9d5c3b:
+  pattern: radio
+  refs:
+    U1: communication/gnss/gp2106
+9f54c2:
+  pattern: level_translation
+  refs:
+    R1: communication/i2c_pullup
+    R2: communication/i2c_pullup
+    R3: configuration/enable_bias
+    R4: communication/i2c_pullup
+    R5: communication/i2c_pullup
+9f963b:
+  pattern: oscillator
+  refs:
+    C1: power_supply/bypass
+    U$1: clock/oscillator/ds1077
+a2d020:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+a42882:
+  pattern: shift_register
+  refs:
+    U1: logic/shift_register/74hc165
+a4685d:
+  pattern: input
+  refs:
+    IC1: input/keypad_controller/tca8418
+a5277a:
+  downgrade:
+    JP2: Terminal footprint, header match not confirmed
+  pattern: interface
+  refs:
+    IC1: communication/one_wire/bridge
+a5d427:
+  refs:
+    S1: connector/electrical_standoff
+    S2: connector/electrical_standoff
+a6fd92:
+  pattern: data_converter
+  refs:
+    U1: analog/converter/ad5330
+a9ec2f:
+  refs:
+    JP1: connector/fpc
+    JP2: connector/fpc
+aa2d6b:
+  pattern: sensor_breakout
+  refs:
+    IC1: sensor/thermocouple/max6675
+    J1: connector/terminal
+ab1685:
+  pattern: prototyping
+adfaa1:
+  downgrade:
+    U2: TPL5110 versus TPL5111 timer
+  note: Board text and schematic value support TPL5110. Library symbol differs. Verify
+    fitted identity.
+  pattern: timer
+  refs:
+    U2: clock/timer
+    VR1: analog/trimmer
+b0cdff:
+  pattern: sensor_breakout
+  refs:
+    C1: power_supply/bypass
+    R1: analog/series_resistor
+    U1: sensor/optical/ir_receiver
+b16ac0:
+  pattern: memory
+  refs:
+    U1: memory/fram
+b37b1b:
+  mechanical: Fruit Jam mechanical front plate
+b3985d:
+  pattern: passive_adapter
+  refs:
+    MB1: connector/microbit
+b3ae2d:
+  pattern: passive_adapter
+b4dc42:
+  pattern: audio
+  refs:
+    B1: audio/buzzer
+b67540:
+  pattern: sensor_breakout
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    R1: analog/series_resistor
+    U1: sensor/optical/isl29125
+b69e0c:
+  refs:
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    R3: configuration/address_bias
+    SJ1: configuration/address
+b706f5:
+  pattern: passive_adapter
+  refs:
+    U1: connector/sd_socket
+    U2: connector/sd_card_edge
+b726e5:
+  refs:
+    R4: analog/series_resistor
+    S13: connector/electrical_standoff
+    S14: connector/electrical_standoff
+    S15: connector/electrical_standoff
+    S16: connector/electrical_standoff
+b73066:
+  pattern: passive_adapter
+b8aee8:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+    U$3: connector/pad_row
+    U$4: connector/pad_row
+b9cbac:
+  pattern: prototyping
+bb6998:
+  pattern: radio
+  refs:
+    L1: radio/rf_choke
+    U1: communication/gnss/copernicus
+bcaa47:
+  pattern: passive_adapter
+  refs:
+    U1: connector/package_adapter
+    U2: connector/package_adapter
+bfcb4b:
+  pattern: input
+  refs:
+    A0: input/switch
+    B0: input/switch
+    DOWN0: input/switch
+    HEADER0: connector/header
+    LEFT0: input/switch
+    RIGHT0: input/switch
+    SELECT0: input/switch
+    START0: input/switch
+    UP0: input/switch
+    X0: input/switch
+    Y0: input/switch
+c05c24:
+  mechanical: Sticker alignment jig, isolated fill
+c38e76:
+  pattern: interface
+  refs:
+    U1: communication/usb_fifo/ft245rl
+c5ecba:
+  mechanical: RTK Facet retention plate
+ca582c:
+  pattern: input
+  refs:
+    U1: input/joystick
+ca7233:
+  pattern: motor_driver
+  refs:
+    U$1: drive/motor/lmd1820x
+cc5ea6:
+  pattern: data_converter
+ce15bc:
+  pattern: input
+  refs:
+    X1: input/rotary_encoder
+cfc858:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    JP3: connector/pad_row
+    JP4: connector/pad_row
+    JP5: connector/pad_row
+    JP6: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+d278ad:
+  pattern: programming_adapter
+d2f3f0:
+  pattern: security_module
+  refs:
+    U1: security/secure_element/atecc608a
+d4c449:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/package_adapter
+d586fb:
+  pattern: prototyping
+d72ba7:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    JP2: connector/pad_row
+    JP3: connector/pad_row
+    JP4: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+d751e2:
+  pattern: driver
+  refs:
+    Q1: drive/mosfet
+d78236:
+  pattern: passive_adapter
+  refs:
+    JP1: connector/pad_row
+    U$1: connector/package_adapter
+    U$2: connector/package_adapter
+d80f43:
+  conflict:
+    U1: 5 V title, NCP1402 output suffix unspecified
+  pattern: power_converter
+  refs:
+    U1: power_supply/switching_converter/boost
+d8dc85:
+  pattern: passive_adapter
+  refs:
+    X1: connector/audio/trrs
+daddf8:
+  hold: Export joins header pins 2 and 3
+dc39eb:
+  pattern: mcu_breakout
+  refs:
+    BAT1: battery/coin_cell
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    D1: indicator/rgb_led
+    U1: controller/microcontroller/samd11
+    U3: sensor/optical/alspt19
+df9be8:
+  hold: Ground structure needs antenna review
+e05911:
+  pattern: passive_adapter
+  refs:
+    U$1: connector/package_adapter
+e05a59:
+  conflict:
+    R1: 33K symbol versus 33 value
+  pattern: driver
+  refs:
+    M1: drive/motor
+    R1: analog/series_resistor
+e2dc1f:
+  refs:
+    SW1: input/rotary_switch
+e4112f:
+  pattern: i2c_hub
+e77461:
+  pattern: input
+  refs:
+    SW1: input/illuminated_encoder
+    U1: input/illuminated_encoder
+e8843d:
+  pattern: lighting
+  refs:
+    D1: indicator/addressable_led
+e8b4db:
+  pattern: sensor_breakout
+  refs:
+    R1: analog/resistor
+    SJ1: configuration/address
+    SJ2: configuration/mode
+    U1: sensor/motion/l3g4200d
+ea3f5a:
+  refs:
+    LED2: indicator/addressable_led
+ebc133:
+  pattern: passive_adapter
+  refs:
+    ATX_POWER_CONNECTOR0: connector/power
+    J1: connector/terminal
+    J2: connector/terminal
+ebf53f:
+  hold: Export joins distinct RPI1.1 and 1-prime
+  pattern: interface
+  refs:
+    RPI1: connector/header
+ec6c5a:
+  pattern: passive_adapter
+ecd2e3:
+  pattern: interface
+  refs:
+    U1: isolation/optocoupler
+ed1169:
+  hold: Export missing six source pairs
+edd1bf:
+  pattern: analog_converter
+  refs:
+    R3: configuration/address_bias
+    VR1: input/trimmer
+ee3a4c:
+  pattern: data_converter
+ee71e1:
+  pattern: i2c_hub
+ef78d0:
+  conflict:
+    U1: 3.3 V title, NCP1402 output suffix unspecified
+  pattern: power_converter
+  refs:
+    U1: power_supply/switching_converter/boost
+f1c482:
+  pattern: passive_adapter
+  refs:
+    Q1: connector/package_adapter
+    Q2: connector/package_adapter
+    U$1: connector/package_adapter
+f1f7d9:
+  hold: Export joins JP1.1 and JP1.17
+  pattern: mixed
+  refs:
+    IC1: analog/comparator
+    IC2: analog/op_amp
+f5fe5b:
+  hold: Via array without schematic pin assignments
+f65a9d:
+  pattern: prototyping
+  refs:
+    S1: connector/electrical_standoff
+    S2: connector/electrical_standoff
+    S3: connector/electrical_standoff
+    S4: connector/electrical_standoff
+f6d889:
+  pattern: input
+  refs:
+    S1: input/switch/illuminated
+fa7c6e:
+  hold: Via array without schematic pin assignments
+fc11b7:
+  pattern: sensor_breakout
+  refs:
+    D1: protection/transient_suppression
+    U1: sensor/motion/pir
+fdb77b:
+  pattern: interface
+  refs:
+    X1: connector/contact
+fe2b06:
+  pattern: memory
+  refs:
+    U1: memory/fram
+ff3378:
+  pattern: passive_adapter
+  refs:
+    U1: connector/package_adapter

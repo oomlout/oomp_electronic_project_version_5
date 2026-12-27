@@ -58,6 +58,10 @@ def legacy(row,verify):
     for name,h in receipt['outputs'].items():
         verify(dest/name,h)
     verify(base(row)/'mcp_assets/features.json.gz',outcome['copper_sha256'])
+    from ..families.working import active
+    if active(row):
+        from .placed.working import checked
+        return checked(row,outcome,verify)
     xml=ET.parse(dest/'netlist.xml')
     pins=defaultdict(list)
     for n in xml.findall('./nets/net'):

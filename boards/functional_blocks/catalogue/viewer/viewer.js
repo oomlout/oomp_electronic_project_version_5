@@ -67,6 +67,36 @@ function include(file){
  });
  return scripts[file];
 }
+if(data.sheetIndex){
+ const dock=document.createElement('details');
+ dock.id='sheets';
+ dock.innerHTML='<summary>Full schematic · '+data.sheetIndex.length+' sheets</summary><div class="panel"><div role="group" aria-label="Schematic pages">'+data.sheetIndex.map(([n])=>'<button type="button" data-page="'+n+'" aria-pressed="false">Sheet '+n+'</button>').join(' ')+'</div><p aria-live="polite"></p><img style="display:block;max-width:100%;margin:auto" alt=""></div>';
+ $('.grid').before(dock);
+ const caption=dock.querySelector('p'),picture=dock.querySelector('img');
+ const buttons=dock.querySelectorAll('button');
+ let chosen;
+ async function openSheet(n){
+  chosen=n;
+  buttons.forEach(b=>{
+   const pressed=Number(b.dataset.page)===n;
+   b.setAttribute('aria-pressed',String(pressed));
+   b.style.backgroundColor=pressed?'#174b50':'white';
+   b.style.color=pressed?'white':'#174b50';
+  });
+  caption.textContent='Loading sheet '+n;
+  try{
+   if(!pictures[board])await include(board+'.sheet');
+   if(chosen!==n)return;
+   const [,source,wires]=data.sheetIndex.find(a=>Number(a[0])===n);
+   const blocks=data.blocks.filter(b=>b.items.some(i=>i.sheet.some(p=>Number(p[0])===n)));
+   caption.textContent=source+' · '+wires+' wires · '+(blocks.length?blocks.length+' blocks with placements':'No block placements on this sheet');
+   picture.alt='Sheet '+n+' of '+data.title;
+   picture.src='data:image/webp;base64,'+pictures[board][n][2];
+  }catch{picture.removeAttribute('src');caption.textContent='Could not load sheet '+n+'. Open the local board file.';}
+ }
+ buttons.forEach(b=>b.onclick=()=>openSheet(Number(b.dataset.page)));
+ dock.ontoggle=()=>{if(dock.open&&!chosen)buttons[0].click();};
+}
 function show(b){
  if(selected===b)return;
  selected=b;token++;

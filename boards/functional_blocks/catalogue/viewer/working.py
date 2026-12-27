@@ -43,6 +43,8 @@ def payload(d):
             color=b['color'],items=items,nets=nets,layout=b['layout'],signature=b['signatures']['circuit'],
             nested=b.get('children',b.get('nested',[]))))
     return dict(title=d['title'],short=d['short'],id=d['project_id'],pattern=d.get('pattern_path',[]),
+        **({'sheetIndex':[[p['page'],p['source'],p['wires']] for p in d['evidence']['sheets']]}
+            if len(d.get('evidence',{}).get('sheets',[]))>1 else {}),
         note=d['observations'],question=d['review_required'],issues=d.get('issues',[]),blocks=cells,
         outline=d.get('outline',[]),nav=NAV_URL,repo=PROJECT_URL.rstrip('/')+'/tree/main/parts/',
         **({'legacy':True} if d.get('evidence',{}).get('legacy') else {}),

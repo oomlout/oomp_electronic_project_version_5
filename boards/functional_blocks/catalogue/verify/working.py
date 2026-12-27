@@ -27,6 +27,8 @@ def inspect(row,page,shots=False):
         check(len(pdf)==max(1,(len(blocks)+5)//6),'pages')
         for i,b in enumerate(blocks):
             p=pdf[i//6]
+            if d['evidence'].get('source_overlay') and not d['observations'].startswith(('Original Eagle','J10 DTR')):
+                check('Converted sheet differs.' in p.get_text(),'clipped source notice')
             check(b['part_id'] in p.get_text(),'missing PDF ID '+b['id'])
             check({u for _,u in levels(b['design_path'])}<={l.get('uri') for l in p.get_links()},'PDF hierarchy')
     results=search(board=row['project_id'],limit=50)
@@ -39,16 +41,39 @@ def inspect(row,page,shots=False):
     def error(exc):
         errors.append(str(exc))
     page.on('pageerror',error)
-    page.goto((pres/'functional_blocks.html').as_uri())
+    from ..ledger.working import local_view
+    view=pres/local_view(k)
+    if view.name!='functional_blocks.html':
+        check(digest(view)==digest(pres/'functional_blocks.html'),'short offline page differs')
+    page.goto(view.as_uri())
     check(page.locator('article').count()==len(blocks),'interactive cards '+str(errors))
     check(page.evaluate('document.body.scrollWidth<=innerWidth'),'overflow')
     for i,b in enumerate(blocks):
-        el=page.locator('article').nth(i)
-        el.hover(timeout=4500)
-        check(el.get_attribute('class')=='active','hover '+b['id'])
-        check(page.locator('#detail .path').inner_text()==b['part_id'],'selected ID')
-        check(page.locator('#detail .pcb .on').get_attribute('data-block')==b['id'],'PCB highlight')
-        check(set(el.locator('a').evaluate_all('els=>els.map(e=>e.href)'))=={u for _,u in levels(b['design_path'])},'navigation URLs')
+        # Use a real pointer on every article. Snapshot the DOM in one round trip
+        # so a long comparison does not issue six browser protocol calls per block.
+        point=page.evaluate('''i=>{
+            const item=document.querySelectorAll("article")[i];
+            item.scrollIntoView({block:"nearest",behavior:"instant"});
+            const box=item.getBoundingClientRect();
+            return [box.left+box.width/2,box.top+box.height/2];
+        }''',i)
+        page.mouse.move(*point)
+        def snapshot():
+            return page.evaluate('''i=>{
+                const item=document.querySelectorAll("article")[i];
+                return [item.matches(":hover") && item.className==="active",
+                    document.querySelector("#detail .path")?.innerText,
+                    document.querySelector("#detail .pcb .on")?.dataset.block,
+                    Array.from(item.querySelectorAll("a"),a=>a.href)];
+            }''',i)
+        active,part,block,urls=snapshot()
+        if not active or part!=b['part_id'] or block!=b['id']:
+            page.locator('article').nth(i).hover(timeout=4500)
+            active,part,block,urls=snapshot()
+        check(active,'hover '+b['id'])
+        check(part==b['part_id'],'selected ID')
+        check(block==b['id'],'PCB highlight')
+        check(set(urls)=={u for _,u in levels(b['design_path'])},'navigation URLs')
     if blocks:
         page.mouse.move(5,5)
         page.locator('article').first.focus()
@@ -62,9 +87,21 @@ def inspect(row,page,shots=False):
             page.locator('#compare').scroll_into_view_if_needed()
             page.evaluate("document.querySelector('#compare').scrollIntoView()")
             page.screenshot(path=str(ROOT/f'data_not_in_git/blocks_review/{k}_comparison.png'))
+    extra={}
+    if row['wave']=='L':
+        from .sheets.working import exercise
+        extra['sheet_checks']=exercise(d,page)
     page.remove_listener('pageerror',error)
     check(not errors,str(errors))
-    return dict(short=k,artifacts=data['artifacts'],hover=len(blocks),search=len(hits),checked=utc())
+    return dict(short=k,artifacts=data['artifacts'],hover=len(blocks),search=len(hits),checked=utc(),**extra)
+
+
+def ready(batch,rows):
+    from ..ledger.working import hash_object
+    flag=D/'ready'/(batch+'.json')
+    if not flag.exists() or not (D/'contacts'/(batch+'.png')).exists():
+        return False
+    return load(flag)=={r['short']:hash_object(current(r)['artifacts']) for r in rows if r['batch']==batch}
 
 
 def main():
@@ -84,16 +121,16 @@ def main():
         page.set_default_timeout(8500)
         last=None
         for r in rows:
-            if r['batch'] not in args.batch and r['wave'] not in args.batch:
+            if not {r['batch'],r['wave'],r['short']}.intersection(args.batch):
                 continue
             try:
                 if args.follow and last!=r['batch']:
                     last=r['batch']
                     until=time.monotonic()+1200
-                    while not (D/'contacts'/(last+'.png')).exists() and time.monotonic()<until:
+                    while not ready(last,rows) and time.monotonic()<until:
                         time.sleep(5)
-                    if not (D/'contacts'/(last+'.png')).exists():
-                        raise TimeoutError('Batch '+last+' has no contact sheet')
+                    if not ready(last,rows):
+                        raise TimeoutError('Batch '+last+' has no matching index receipt')
                     time.sleep(1)
                 prior=D/'checks'/(r['short']+'.json')
                 if args.unchanged and prior.exists() and load(prior)['artifacts']==current(r)['artifacts']:

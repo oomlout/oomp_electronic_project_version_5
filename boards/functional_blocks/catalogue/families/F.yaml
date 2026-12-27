@@ -1,0 +1,2722 @@
+006fa0:
+  groups:
+  - - power_supply/switching_converter/buck/lm3671
+    - LM3671
+    - - U1
+      - L1
+      - C2
+      - C1
+    - C2 spans VIN to GND. C1 spans the output to GND.
+  note: U1 FB senses 3.3V directly after L1. JP1 exposes EN with R1 to VIN. The AP3429
+    example uses a divider.
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    R1: power_supply/enable
+    U1: power_supply/switching_converter/buck/lm3671
+00c071:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U2
+      - C9
+      - C10
+    - MCP73831 with input and battery support
+  - - indicator/status/charge
+    - Charge status
+    - - D4
+      - R9
+    - Resistor and LED on charger status output
+  - - power_supply/linear_regulator/adp160
+    - Module regulator
+    - - U1
+      - C2
+    - Input on 5V and output on 3.3V
+  - - programming/reset/dtr
+    - Reset coupling
+    - - C4
+      - R5
+      - R3
+      - S3
+    - DTR through R5 and C4 to RST with pull-up and switch
+  note: JP1.2 is V_BATT. D1 anode is V_BATT and cathode is 5V. S2 selects ADP160 EN.
+    U3 ISO_PAD is separate from ground. D4 reaches STAT and D2 reaches P0.13.
+  pattern: mcu_breakout/simblee
+  refs:
+    C10: power_supply/bypass
+    JP1: connector/battery
+    R2: battery/charge_program
+    R4: analog/series_resistor
+    S2: configuration/enable
+    U1: power_supply/linear_regulator/adp160
+    U2: battery/charger/mcp73831
+    U3: communication/radio/rfd77101
+'037203':
+  groups:
+  - - power_supply/linear_regulator/adjustable
+    - ADJUSTABLE
+    - - U1
+      - C1
+      - C2
+      - C3
+    - C1 bypasses RAW. C2 and C3 span VCC and GND.
+  - - power_supply/feedback/divider/selectable
+    - Feedback
+    - - R1
+      - R2
+      - R3
+      - S2
+    - ADJ returns through R2 to a junction with R3 and S2 to ground.
+  note: S1 takes VIN from J1 or JP5 through D1 and F1 to RAW. R1 links VCC to ADJ.
+    S2 can bypass R3 below R2. LED2 monitors VCC. U1 tab pad 4 lacks a net.
+  pattern: power_converter/linear
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    D1: analog/diode
+    J1: connector/power
+    S1: power_supply/load_switch
+    U1: power_supply/linear_regulator/adjustable
+06100a:
+  groups:
+  - - indicator/status/power
+    - LED link
+    - - D1
+      - SJ1
+    - SJ1 feeds D1 from VCC. R3 unit D provides the return.
+  hold: Verify the MAX17048 device mapping. X3 SDA and SCL labels oppose the connector
+    functions in both original files.
+  note: X3.7 SDA reaches SCL on CONN3/4.4 and JP1.3. X3.8 SCL reaches SDA on CONN3/4.3
+    and JP1.4. SJ2.2 feeds VDD. X1/X2 pad 2 is VBAT and pad 1 is GND. R3 A/B/C pull
+    SCL/SDA/INT to VCC. D returns D1 to GND through pad 4.
+  pattern: battery/fuel_gauge
+  refs:
+    R2: configuration/pulldown
+    SJ2: power_supply/rail_selector
+    X1: connector/battery
+    X2: connector/battery
+    X3: battery/fuel_gauge/max17048
+0706d6:
+  groups:
+  - - power_supply/switching_converter/buck/ap63203
+    - AP63203
+    - - U1
+      - L1
+      - C2
+      - C1
+      - C3
+      - C4
+    - C1 bypasses VIN. C3 and C4 bypass the output.
+  - - power_supply/enable/divider
+    - Enable bias
+    - - R1
+      - R2
+    - VIN to EN and EN to GND each use 100k.
+  note: FB directly senses 3.3V after L1. C2 connects BST to SW. R1 and R2 are equal
+    EN divider legs. J1 exposes the rails and EN.
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bootstrap
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    U1: power_supply/switching_converter/buck/ap63203
+0bcb93:
+  groups:
+  - - battery/charger/mcp73833
+    - Battery charger
+    - - U1
+      - C2
+      - C1
+    - Input and shared load/battery bypass
+  - - battery/temperature_sense
+    - Thermal input
+    - - RT1
+      - R7
+      - RT2
+    - RT1 to THERM with R7 and RT2 in parallel to ground
+  - - indicator/status/power_good
+    - Power good
+    - - LED3
+      - R3
+    - LED and resistor on power-good output
+  - - indicator/status/charge
+    - Charge status
+    - - LED1
+      - R1
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - LED2
+      - R2
+    - Resistor and LED on charger status output
+  note: Original schematic and PCB bytes match the other MCP73833 example. CN2 and
+    CN3 pads 2 both reach BATT and pads 1 ground. LED3 reports PG. R4 is labelled
+    PROG. The DFN GND land has no assigned net.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    CN3: connector/power
+    R4: battery/charge_program
+    RT1: analog/resistor
+    RT2: analog/resistor
+    U1: battery/charger/mcp73833
+0edc6b:
+  groups:
+  - - battery/charger/bq24074
+    - Battery charger
+    - - X4
+      - C1
+      - C9
+      - C5
+      - C6
+      - C2
+      - C3
+      - C4
+    - Capacitors on VBUS, VLIPO and OUT
+  - - power_supply/diode_or
+    - USB and jack
+    - - D2
+      - D4
+    - Separate anodes and shared VBUS cathodes
+  - - battery/charge_program
+    - Charge programming
+    - - R5
+      - UNK0.5A0
+      - R9
+      - UNK1A0
+      - R3
+      - UNK1.5A0
+    - Three selectable resistor returns at ISET
+  - - battery/temperature_sense
+    - Thermal input
+    - - R10
+      - THERM0
+    - Optional ground bias at THERM
+  - - configuration/mode
+    - EN selection
+    - - SJ2
+      - SJ1
+    - EN1 and EN2 each select between OUT and ground
+  - - indicator/status/power_good
+    - Power good
+    - - D1
+      - R11
+    - LED and resistor on power-good output
+  - - indicator/status/charge
+    - Charge status
+    - - D3
+      - R7
+    - Resistor and LED on charger status output
+  note: BATT0 pad 1 is VLIPO and SYSOUT0 pad 1 is OUT. D2 and D4 join at VBUS. R11
+    reaches PGOOD and R7 reaches CHG. Original current-link names map to UNK aliases.
+  pattern: battery/charger
+  refs:
+    BATT0: connector/battery
+    R1: battery/input_limit
+    R2: battery/termination
+    R4: communication/usb/cc_pulldown
+    R6: communication/usb/cc_pulldown
+    R8: configuration/enable_bias
+    SYSOUT0: connector/power
+    X3: connector/power
+    X4: battery/charger/bq24074
+0fc64a:
+  groups: []
+  note: GND0 names the battery. Its pad 1 feeds VCC to JP1.4 and pad 2 feeds GND to
+    JP1.6. The centre socket contact lacks a net.
+  pattern: battery/coin_cell
+  refs:
+    GND0: battery/coin_cell
+    JP1: connector/socket
+10fe82:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R3
+      - R4
+      - SJ1
+    - SJ1 switches the additional R4 path to GND.
+  note: SJ1 adds 2.2K beside 10K on PROG. JP4 exposes the USB data pair. CC1 and CC2
+    have separate 5.1K returns. CN2.2 is VBAT and .1 is GND. LED1 runs from input
+    to STAT and LED2 from STAT to GND.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    R5: communication/usb/cc_pulldown
+    R6: communication/usb/cc_pulldown
+    U1: battery/charger/mcp73831
+15c374:
+  groups:
+  - - power_supply/linear_regulator/adjustable
+    - Adjustable regulator
+    - - U1
+      - C1
+      - C2
+      - C3
+    - RAW input and VCC output bypass
+  - - power_supply/feedback/divider/switched
+    - Voltage selection
+    - - R1
+      - R2
+      - R3
+      - S2
+    - S2 spans the lower resistor
+  note: S1, D1 then F1 feed RAW. R1 spans VCC to ADJ. S2 can ground the R2/R3 tap.
+    Switch positions unknown. S1 has parallel sections. U1 pad 4 has no assigned signal.
+  pattern: power_converter/linear
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    D1: protection/series_diode
+    J1: connector/power
+    S1: power_supply/input_switch
+    S2: configuration/voltage_select
+    U1: power_supply/linear_regulator/adjustable
+1ca519:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U1
+      - C4
+      - C3
+    - MCP73831 with input and battery support
+  - - indicator/status/charge
+    - Charge status
+    - - D4
+      - R4
+    - Resistor and LED on charger status output
+  - - power_supply/diode_or
+    - Input paths
+    - - D3
+      - D5
+      - F2
+      - BYP0
+    - Diodes from battery and USB with fuse and optional shunt on the USB leg
+  - - power_supply/linear_regulator/ap7361c
+    - VIN regulator
+    - - U5
+      - C1
+      - C2
+      - C13
+      - C9
+      - C10
+      - C11
+    - VIN bypass and three capacitors on OUT before the measurement link
+  - - configuration/enable_bias
+    - Regulator enable
+    - - R5
+      - D1
+      - JP6
+    - VIN pull-up, zener to ground and link to 3.3V_EN
+  note: J3.2 feeds D3 toward VIN. J1 V_USB feeds D5 then F2 with BYP0 across F2. MEAS0
+    separates U5 OUT from 3.3V. J15.49 is unassigned.
+  overlay: true
+  pattern: carrier/micromod
+  refs:
+    D1: protection/zener
+    H5: connector/electrical_standoff
+    J15: connector/micromod
+    J3: connector/battery
+    MEAS0: power_supply/rail_isolation
+    R1: battery/charge_program
+    R2: communication/usb/cc_pulldown
+    R3: communication/usb/cc_pulldown
+    S2: programming/boot
+    U1: battery/charger/mcp73831
+    U5: power_supply/linear_regulator/ap7361c
+'268023':
+  groups:
+  - - battery/charger/mcp73833
+    - MCP73833
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R4
+      - R5
+    - R4 and an axial option return PROG to GND.
+  - - battery/temperature_sense
+    - THERM options
+    - - R6
+      - R7
+    - R6 and an axial option return THERM to GND.
+  note: J1.2 carries V_BATT and .1 GND. J3 reverses that order. Red D1 reports PG,
+    yellow D3 STAT1 and green D2 STAT2. J2 data pads have no assigned groups. Each
+    CC line has its own ground return.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    J1: connector/battery
+    R8: communication/usb/cc_pulldown
+    R9: communication/usb/cc_pulldown
+    U1: battery/charger/mcp73833
+2ba6f5:
+  groups:
+  - - power_supply/switching_converter/buck/mpm3610
+    - MPM3610
+    - - IC1
+      - C2
+      - C1
+    - C2 bypasses VIN and C1 spans 3.3V to GND.
+  - - power_supply/feedback/divider
+    - Feedback
+    - - R2
+      - R3
+    - 75K and 24K divide the output into FB.
+  note: IC1.7 through .9 join 3.3V. Pads 4 through 6 share SW. VCC is a singleton
+    power pin at IC1.2 without a signal wire. R1 biases EN from VIN.
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    IC1: power_supply/switching_converter/buck/mpm3610
+    R1: power_supply/enable
+2c11ac:
+  groups:
+  - - power_supply/linear_regulator/adjustable
+    - Adjustable regulator
+    - - U1
+      - C1
+      - C2
+      - C3
+    - RAW input and VCC output bypass
+  - - power_supply/feedback/divider/switched
+    - Voltage selection
+    - - R1
+      - R2
+      - R3
+      - S2
+    - S2 spans the lower resistor
+  note: S1, D1 then F1 feed RAW. R1 spans VCC to ADJ. S2 can ground the R2/R3 tap.
+    Switch positions unknown. JP1 and JP2 are unassigned.
+  pattern: power_converter/linear
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    D1: protection/series_diode
+    J1: connector/power
+    S1: power_supply/input_switch
+    S2: configuration/voltage_select
+    U1: power_supply/linear_regulator/adjustable
+2ed476:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U2
+      - C1
+    - MCP73831 with input and battery support
+  - - indicator/status/charge
+    - Charge status
+    - - CHRG0
+      - R1
+      - DONE0
+      - R2
+    - Opposed LED branches share the charger STAT node
+  - - drive/low_side_transistor
+    - Buzzer driver
+    - - Q1
+      - D3
+    - PWM1 drives Q1. D3 spans JP3 and returns to VBAT.
+  - - audio/filter
+    - Microphone filter
+    - - C14
+      - C15
+    - MIC1+ and MIC1- capacitor arrays
+  - - audio/filter
+    - Speaker filter
+    - - C16
+      - C17
+      - C11
+    - Speaker capacitor arrays and coupling to HP+
+  hold: Verify IC1 74VHCT125PW versus ABT technology and Q1 DTC143ZUAT106 versus MUN2211T1
+    before reuse.
+  note: CN2 pad 2 joins U2 VBAT and U3 pads P$4 to P$6. P$25 is a VBUS singleton independent
+    of +5V. X4 pad 1-GND carries MIC1+. U3 uses a SIM900_SMT land pattern.
+  pattern: communication/cellular
+  refs:
+    C9: battery/backup
+    CN2: connector/battery
+    D1: protection/zener
+    D2: protection/transient_suppression
+    D4: level_translation/diode
+    D5: level_translation/diode
+    D6: level_translation/diode
+    D7: level_translation/diode
+    IC1: communication/buffer
+    R3: battery/charge_program
+    U2: battery/charger/mcp73831
+    U3: communication/cellular/sim808
+    X1: connector/coaxial
+    X3: connector/coaxial
+    X4: connector/audio
+    X6: connector/sim
+2f085c:
+  groups: []
+  note: All four BAT1 positive pads join S1.2. S1.1 reaches BATT+0 and BATT+2. Negative
+    goes to both BATB tabs. S1.3 is unused and 4 through 6 lack assigned pins.
+  pattern: battery/coin_cell/switched
+  refs:
+    S1: power_supply/load_switch
+'301799':
+  groups: []
+  note: BAT1.1 goes to U$2 and U$4 on +. BAT1.2 joins U$1 and U$3 on -. BAT1.3, P$1
+    and P$2 lack assignments.
+  pattern: battery/coin_cell
+  refs: {}
+3246a5:
+  groups:
+  - - battery/charger/bq25185
+    - Charger and load
+    - - IC1
+      - C2
+      - C4
+      - C3
+    - Bypass on VBUS, VBAT and VSYS
+  - - power_supply/diode_or
+    - Input paths
+    - - D1
+      - D2
+    - JP1 and USB reach the common VBUS cathodes
+  - - battery/charge_program
+    - Charge programming
+    - - R9
+      - SJ3
+      - R10
+      - SJ4
+      - R11
+      - SJ5
+    - Three selectable returns on ISET
+  - - configuration/voltage_select
+    - VSET network
+    - - R8
+      - SJ2
+      - R12
+      - SJ6
+    - Two selectable returns on VSET
+  - - battery/temperature_sense
+    - Thermal input
+    - - R5
+      - SJ1
+    - TS/MR resistor return through SJ1
+  - - indicator/status/charge
+    - Charge status
+    - - CHG0
+      - R1
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - FAULT0
+      - R2
+    - Resistor and LED on charger status output
+  note: Schematic bytes match the sibling BQ25185 breakout. PCB bytes differ. VBAT0.2
+    and VSYS0.2 reach VBAT and the net labelled 5.0V respectively. Both pad 1 returns
+    are grounded. STAT2 reaches CHG0 and STAT1 FAULT0.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    IC1: battery/charger/bq25185
+    R4: communication/usb/cc_pulldown
+    R6: configuration/enable_bias
+    R7: communication/usb/cc_pulldown
+    VBAT0: connector/battery
+    VSYS0: connector/power
+336e10:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U1
+      - C4
+      - C3
+    - MCP73831 with input and battery support
+  - - indicator/status/charge
+    - Charge status
+    - - D4
+      - R4
+    - Resistor and LED on charger status output
+  - - power_supply/diode_or
+    - Input paths
+    - - D3
+      - D5
+      - F2
+      - BYP0
+    - Diodes from battery and USB with fuse and optional shunt on the USB leg
+  - - power_supply/linear_regulator/ap7361c
+    - VIN regulator
+    - - U5
+      - C1
+      - C2
+      - C13
+      - C9
+      - C10
+      - C11
+    - VIN bypass and three capacitors on OUT before the measurement link
+  - - configuration/enable_bias
+    - Regulator enable
+    - - R5
+      - D1
+      - JP6
+    - VIN pull-up, zener to ground and link to 3.3V_EN
+  note: J3.2 feeds D3 toward VIN. J1 V_USB feeds D5 then F2 with BYP0 across F2. MEAS0
+    separates U5 OUT from 3.3V. J15.49 is unassigned.
+  overlay: true
+  pattern: carrier/micromod
+  refs:
+    D1: protection/zener
+    H5: connector/electrical_standoff
+    J15: connector/micromod
+    J3: connector/battery
+    MEAS0: power_supply/rail_isolation
+    R1: battery/charge_program
+    R2: communication/usb/cc_pulldown
+    R3: communication/usb/cc_pulldown
+    S2: programming/boot
+    U1: battery/charger/mcp73831
+    U5: power_supply/linear_regulator/ap7361c
+35dcd4:
+  groups:
+  - - power_supply/switching_converter/buck_boost/tps63060
+    - Buck-boost stage
+    - - U1
+      - L1
+      - C1
+      - C2
+      - C3
+      - C5
+      - C6
+      - C7
+      - C8
+    - L1 spans the switches. Capacitors bypass VIN, VAUX and 5.0V.
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R1
+      - R2
+      - C4
+    - C4 parallels the lower resistor to ground
+  - - indicator/status/power_good
+    - Power good
+    - - Q1
+      - D1
+      - R4
+      - R3
+    - PG pull-up and NMOS-switched LED
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R11
+      - R12
+      - R9
+      - R10
+    - Upper and lower resistors on D+ and D-
+  hold: Verify L1 marked NRS5030T1R0NMGJ against TDK_VLC5045 before reuse.
+  note: L1 bridges U1 L1 and L2. C4 spans FB to ground. Q1 is a low-side LED switch
+    driven by PG. ENABLE and PS have opposite biases.
+  pattern: power_converter/buck_boost
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    C7: power_supply/bypass
+    C8: power_supply/bypass
+    Q1: analog/transistor
+    R5: power_supply/enable
+    R6: configuration/mode_bias
+    U1: power_supply/switching_converter/buck_boost/tps63060
+    X1: connector/terminal
+    X2: connector/terminal
+381cf8:
+  downgrade:
+    X1: USB-MINIB footprint and miniUSB sheet label conflict with Micro USB match.
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C3
+      - C4
+    - Separate input and battery capacitors share the charger return.
+  note: JP7.2 is VCC at U1 VBAT and .1 is GND. VIN feeds R3 and D11 to STAT. The title,
+    miniUSB sheet text and USB-MINIB lands oppose the Micro USB value. X1 data contacts
+    are unused.
+  pattern: battery/charger
+  refs:
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    JP7: connector/battery
+    R4: battery/charge_program
+    U1: battery/charger/mcp73831
+3f4570:
+  groups:
+  - - indicator/status/power
+    - LED link
+    - - D1
+      - SJ1
+    - SJ1 feeds D1 from VCC. R3 unit D provides the return.
+  - - battery/temperature_sense
+    - Thermal input
+    - - R1
+      - R4
+    - THERM joins TSW and TSENSE through separate resistors.
+  note: IC1 VDD takes VBAT. R1 links TSW to THERM and R4 links THERM to TSENSE. IC1.P$9
+    is unassigned. X1/X2 pad 2 is VBAT and pad 1 is GND. R3 A/B/C pull SCL/SDA/INT
+    to VCC. D returns D1 to GND through pad 4.
+  pattern: battery/fuel_gauge
+  refs:
+    IC1: battery/fuel_gauge/lc709203f
+    X1: connector/battery
+    X2: connector/battery
+3f79f5:
+  groups:
+  - - power_supply/switching_converter/boost/lt1302
+    - LT1302
+    - - IC1
+      - L1
+      - D1
+      - C1
+      - C3
+      - C4
+      - R5
+      - C2
+    - IC1 SW joins L1 and D1 anode. C4 spans +5V to ground.
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R2
+      - R1
+      - R4
+      - R3
+    - Separate upper and lower resistors set the D+ and D- bias.
+  note: C2 returns VC to GND. +0 feeds BATT+ and -0 is GND. R5 returns IT to GND.
+    SHDN is grounded. SNS joins +5V. X1.2 and .3 carry D- and D+.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/compensation
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    IC1: power_supply/switching_converter/boost/lt1302
+    X1: connector/usb
+'424502':
+  groups:
+  - - power_supply/switching_converter/buck/tps62172
+    - Buck supply
+    - - U2
+      - L1
+      - C1
+      - C2
+    - VIN and output bypass with L1 on SW
+  - - power_supply/source_selection
+    - Source selection
+    - - Q1
+      - JP5
+      - R3
+    - JP5 exposes USB and Q1 source beside VIN. R3 returns the gate to ground.
+  - - security/secure_element/atsha204
+    - ID device
+    - - U3
+      - R1
+    - ID line biased to 3.3V
+  note: U2 VOS senses the 3.3V end of L1 with EN tied to VIN. JP4 pad 2 joins VBAT.
+    JP5 exposes Q1 source, VIN and VUSB separately. U4 is an SD-style module socket.
+  pattern: interface/electric_imp
+  refs:
+    JP3: connector/battery
+    JP4: connector/battery
+    U2: power_supply/switching_converter/buck/tps62172
+    U3: security/secure_element/atsha204
+    U4: connector/electric_imp
+4d845a:
+  groups: []
+  note: All four BAT1 positive pads join S1.2. S1.1 reaches BATT+0 and BATT+2. Negative
+    goes to both BATB tabs. S1.3 is unused and 4 through 6 lack assigned pins.
+  pattern: battery/coin_cell/switched
+  refs:
+    S1: power_supply/load_switch
+4dc58d:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U1
+      - C9
+      - C10
+    - MCP73831 with input and battery support
+  - - power_supply/switching_converter/boost/pam2401
+    - Boost stage
+    - - U2
+      - L1
+      - C3
+      - C1
+      - C2
+    - L1 from VBATT to LX with separate input and VCC bypass
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R4
+      - R1
+    - Output to FB and FB to ground
+  - - indicator/status/charge
+    - Charge status
+    - - D4
+      - R9
+    - Resistor and LED on charger status output
+  - - protection/shunt_diode
+    - Output diodes
+    - - D1
+      - D2
+    - Parallel diodes between ground and VCC
+  note: J4.2 reaches S2 and J4.1 ground. J7 spans the switch. D1 and D2 each have
+    anodes at ground and cathodes at VCC. R3 on RSET is marked DNP. TP1 shares STAT.
+  pattern: battery/charger_boost
+  refs:
+    C10: power_supply/bypass
+    C3: power_supply/bypass
+    C9: power_supply/bypass
+    J1: connector/usb
+    J4: connector/battery
+    R2: power_supply/enable
+    R3: configuration/resistor_network
+    RPROG0: battery/charge_program
+    S2: power_supply/load_switch
+    U1: battery/charger/mcp73831
+    U2: power_supply/switching_converter/boost/pam2401
+52a5d4:
+  groups:
+  - - input/switch
+    - D+ control
+    - - S1
+      - R1
+    - Switched resistor from +5V to USB_D+
+  - - communication/usb/cc_bias
+    - CC1 network
+    - - D1
+      - R6
+      - D2
+      - D3
+      - D4
+    - P1.4 to P1.6 with a diode chain to P3.4
+  - - communication/usb/cc_bias
+    - CC2 network
+    - - D6
+      - R7
+      - D5
+      - D7
+      - D8
+    - P1.5 to P1.7 with a diode chain to P3.4
+  - - power_supply/voltage_divider
+    - P3.2 divider
+    - - R4
+      - R5
+    - P3.2 tap between +5V and ground
+  note: J3 CC1 and CC2 reach P1.4 and P1.5. S1 can bias D+ through R1. J4 and J5 expose
+    VUSB ahead of U1. P3.6 and P3.7 reach D+ and D-. LED2 reports P3.3. The two diode
+    chains meet at P3.4. Firmware and PD negotiation unknown.
+  overlay: true
+  pattern: mcu_breakout/usb_c
+  refs:
+    J3: connector/usb
+    U2: controller/microcontroller/ch552g
+5586cc:
+  downgrade:
+    JP1: Terminal block footprint. Header pitch alone cannot verify the matched part.
+    JP2: Terminal block footprint. Header pitch alone cannot verify the matched part.
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U3
+      - C1
+      - C20
+      - SJ2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R8
+      - R1
+      - SJ1
+    - R8 returns PROG to ground. R1 adds a branch through SJ1.
+  note: X2.2 is VBAT and X2.1 is GND. D2 runs from VBAT to +5V. SJ2 links +5V to U3
+    VDD. CHG0 and DONE0 oppose each other at STAT. Silkscreen and schematic programming
+    notes differ.
+  pattern: battery/charger/terminal_breakout
+  refs:
+    C1: power_supply/bypass
+    C20: power_supply/bypass
+    D2: power_supply/rail_isolation
+    SJ2: power_supply/rail_isolation
+    U3: battery/charger/mcp73831
+    X1: connector/socket
+    X2: connector/battery
+58af3b:
+  groups:
+  - - power_supply/switching_converter/module
+    - MODULE
+    - - U1
+      - C2
+      - C1
+      - C3
+      - R2
+    - C2 bypasses VIN. C1 and C3 bypass VOUT. R2 reaches PGOOD.
+  - - power_supply/enable
+    - ON/OFF control
+    - - Q1
+      - R1
+    - IN0 ON/OFF drives Q1 gate. Its drain shares U1 ON/OFF and R1 to VIN.
+  note: U1 SENSE joins VOUT. R2 biases PGOOD from VOUT. TRIM and SEQ reach separate
+    headers. The module variant and U1 pad 8 function remain unverified.
+  pattern: power_converter/module
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    U1: power_supply/switching_converter/module
+5c63b8:
+  groups:
+  - - power_supply/switching_converter/boost/tps61200
+    - Boost supply
+    - - U2
+      - L1
+      - C6
+      - C3
+      - C5
+    - VIN to L1 and U2, VAUX bypass and 5V output
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R5
+      - R6
+    - Output to FB and FB to ground
+  - - power_supply/linear_regulator/adjustable
+    - VCCA regulator
+    - - U3
+      - C7
+      - R3
+      - R1
+      - R2
+      - C4
+    - R3 and R1 span VCCA to pin 4. R2 and C4 return to ground.
+  - - indicator/status/power
+    - Supply LED
+    - - D1
+      - R4
+    - Rail indicator with series resistor
+  note: U1 OE is tied to VCCA. U2 makes the 5V rail for VCCB and U3 IN. The adjustable
+    U3 symbol calls pin 4 BP. R1 has no stated value.
+  pattern: interface/level_translation
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C5: power_supply/bypass
+    C7: power_supply/bypass
+    U2: power_supply/switching_converter/boost/tps61200
+    U3: power_supply/linear_regulator/adjustable
+5d081c:
+  groups:
+  - - power_supply/switching_converter/buck/ap63357
+    - Buck stage
+    - - U1
+      - L1
+      - C2
+      - C5
+      - C6
+      - C3
+      - C4
+    - L1 spans SW and 5V with bootstrap and input and output bypass
+  - - power_supply/feedback/divider/feedforward
+    - Feedback and feedforward
+    - - R1
+      - R2
+      - C1
+    - Upper resistor and capacitor span output to FB. Lower resistor returns to ground.
+  - - configuration/enable_bias
+    - Enable divider
+    - - R3
+      - R4
+    - EN tap between VIN and ground
+  note: U1 SW lands meet L1 and C2. C2 reaches BST while C1 spans 5V to FB. EN has
+    a separate VIN divider. J3 takes VIN and the D1 indicator uses PWR0.
+  pattern: power_converter/buck
+  refs:
+    C2: power_supply/bootstrap
+    J1: connector/terminal
+    J3: connector/power
+    U1: power_supply/switching_converter/buck/ap63357
+60a77e:
+  downgrade:
+    JP3: Source specifies screw terminals. Header pitch alone cannot verify the matched
+      part.
+    JP4: Source specifies screw terminals. Header pitch alone cannot verify the matched
+      part.
+  groups:
+  - - lighting/led_driver/buck/al8860
+    - AL8860 1
+    - - U1
+      - L1
+      - D1
+      - C1
+      - C2
+    - SET reaches the positive load terminal. L bridges SW to the other terminal.
+  - - analog/current_sense
+    - SET network 1
+    - - R1
+      - R4
+      - SJ1
+    - One 0.3R from VIN to SET with a second path via the link.
+  - - lighting/led_driver/buck/al8860
+    - AL8860 2
+    - - U2
+      - L2
+      - D2
+      - C3
+      - C4
+    - SET reaches the positive load terminal. L bridges SW to the other terminal.
+  - - analog/current_sense
+    - SET network 2
+    - - R2
+      - R5
+      - SJ2
+    - One 0.3R from VIN to SET with a second path via the link.
+  - - lighting/led_driver/buck/al8860
+    - AL8860 3
+    - - U3
+      - L3
+      - D3
+      - C5
+      - C6
+    - SET reaches the positive load terminal. L bridges SW to the other terminal.
+  - - analog/current_sense
+    - SET network 3
+    - - R3
+      - R6
+      - SJ3
+    - One 0.3R from VIN to SET with a second path via the link.
+  note: Three CTRL lines reach JP3 and JP4. Each channel has its own SET, SW, coil
+    and resistor link. The load capacitor spans SET to the coil return. Each diode
+    runs from SW to VIN.
+  pattern: power_converter/led_driver
+  refs:
+    C1: analog/capacitor
+    C2: power_supply/bypass
+    C3: analog/capacitor
+    C4: power_supply/bypass
+    C5: analog/capacitor
+    C6: power_supply/bypass
+    CH1: connector/terminal
+    CH2: connector/terminal
+    CH3: connector/terminal
+    JP2: connector/terminal
+    JP3: connector/terminal
+    JP4: connector/terminal
+    U1: lighting/led_driver/buck/al8860
+    U2: lighting/led_driver/buck/al8860
+    U3: lighting/led_driver/buck/al8860
+618f3d:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R3
+      - R4
+      - SJ1
+    - SJ1 switches the additional R4 path to GND.
+  note: Micro USB shell contacts return to GND. SJ1 adds 2.5K beside 10K on PROG.
+    CN2.2 is VBAT and .1 is GND. LED1 runs from input to STAT and LED2 from STAT to
+    GND.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    U1: battery/charger/mcp73831
+67f5ca:
+  groups:
+  - - battery/voltage_sense
+    - Cell filter
+    - - R1
+      - C1
+    - V_BATT reaches CELL through R1 with C1 to ground.
+  - - power_supply/rc_filter
+    - VDD filter
+    - - R2
+      - C2
+    - V_BATT reaches VDD through R2 with C2 to ground.
+  note: JP1.2 is V_BATT and .1 is GND. VCC biases ALT and the linked SDA and SCL returns.
+    R4 pulls QST to GND. U2 is labelled MAX1704X. Retain the unspecified suffix.
+  pattern: battery/fuel_gauge
+  refs:
+    JP1: connector/battery
+    U2: battery/fuel_gauge/max1704x
+69fea7:
+  groups:
+  - - power_supply/switching_converter/boost/tps61200
+    - TPS61200
+    - - U1
+      - L1
+      - C1
+      - C3
+      - C4
+    - L1 joins VIN to L. C4 bypasses VAUX. C3 bypasses VCC.
+  - - power_supply/feedback/divider/selectable
+    - Feedback
+    - - SJ1
+      - R5
+      - R7
+      - R6
+    - R5 and R7 connect VCC to the outer contacts. R6 returns FB to ground.
+  - - power_supply/undervoltage
+    - UVLO divider
+    - - R3
+      - R4
+      - C2
+    - C2 parallels R3 from VIN to UVLO. R4 returns UVLO to GND.
+  note: JP3.2 carries VIN and .1 is GND. EN and PS join VIN. SJ1.2 is FB. Nets marked
+    3.3V and 5V terminate at alternate resistor legs. VCC is the common output.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    JP3: connector/battery
+    U1: power_supply/switching_converter/boost/tps61200
+'713775':
+  downgrade:
+    JP9: Five numbered pads in USB-AB-MICRO-SMD_V03 versus a nine-pin match.
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C3
+      - C4
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R4
+      - R1
+    - Both footprints span PROG and GND.
+  note: JP1.2 is VCC at U1 VBAT and .1 is GND. VIN feeds R3 and D11 to STAT. JP9 has
+    five assigned or isolated contacts. R1 is a parallel axial option across R4. Its
+    value is unspecified.
+  pattern: battery/charger
+  refs:
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    JP1: connector/battery
+    U1: battery/charger/mcp73831
+72d352:
+  groups:
+  - - battery/charger/bq24075
+    - Battery charger
+    - - U1
+      - C1
+      - C2
+      - C3
+    - V_USB input, V_BATT and OUT bypass
+  - - battery/fuel_gauge/bq27441
+    - Battery gauge
+    - - U2
+      - R11
+      - C4
+      - C5
+    - Sense resistor with 1.8V and BATTERY_IN bypass
+  - - communication/i2c/pullups
+    - Bus pull-ups
+    - - R13
+      - R14
+    - SDA and SCL biased from V_PU
+  - - configuration/mode
+    - EN selection
+    - - S2
+      - R16
+      - R17
+    - Two switched returns and pull-ups to OUT
+  - - configuration/enable
+    - System control
+    - - S1
+      - R12
+    - SYSOFF selects ground or resistive battery bias
+  - - battery/temperature_sense
+    - Thermal input
+    - - R1
+      - R2
+      - SJ1
+    - TS shared with U2 BIN
+  - - battery/timer
+    - Timer setting
+    - - R3
+      - SJ2
+    - TMR shunt and resistor
+  - - battery/charge_program
+    - Charge programming
+    - - R4
+      - R5
+      - SJ3
+    - ISET resistor and jumper option
+  - - battery/input_limit
+    - Input limit
+    - - R6
+      - R7
+      - SJ4
+    - ILIM resistor and jumper option
+  - - indicator/status/charge
+    - Charge status
+    - - D1
+      - R9
+    - Resistor and LED on charger status output
+  - - indicator/status/power_good
+    - PGOOD option
+    - - D2
+      - R10
+      - SJ5
+    - SJ5 selects PGOOD or ground return for LED
+  note: JP6.2 is BATTERY_IN and JP6.1 ground. R11 separates U2 SRP on BATTERY_IN from
+    SRN on V_BATT. S1 selects SYSOFF and S2 controls EN1 and EN2. SJ5 selects PGOOD
+    or ground.
+  pattern: battery/charger_gauge
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    JP10: connector/i2c/header
+    JP3: connector/terminal
+    JP6: connector/battery
+    JP7: connector/terminal
+    JP9: connector/power
+    R11: battery/current_sense
+    R15: analog/rail_bias
+    R8: configuration/enable_bias
+    U1: battery/charger/bq24075
+    U2: battery/fuel_gauge/bq27441
+'745911':
+  groups:
+  - - power_supply/switch_latch
+    - Button latch
+    - - IC1
+      - S1
+      - R2
+      - R3
+      - C1
+    - R3 and C1 meet the other button contact. Two unused logic outputs are unassigned.
+  - - power_supply/shutdown
+    - Kill input
+    - - Q1
+      - R4
+    - KILL reaches the grounded emitter transistor base through R4.
+  note: IC1 feeds Q2 GATE and returns feedback through R2 to the S1 input. Q1 collector
+    shares the intermediate gate output. LED0 monitors OUT. Both headers carry KILL.
+  pattern: power_switch
+  refs:
+    IC1: logic/nand
+    Q2: power_supply/load_switch
+76efbe:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  note: JP1.2 shares VBAT with U1.3 and S1.5. S1.4 feeds JP2. JP1.1 and JP3 return
+    to GND. S1.1 through .3 share SINK1. JP4 shields lack signal assignments.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    JP1: connector/battery
+    R4: battery/charge_program
+    S1: power_supply/load_switch
+    U1: battery/charger/mcp73831
+778ebc:
+  groups:
+  - - power_supply/switching_converter/buck/ap63357
+    - Buck stage
+    - - U1
+      - L1
+      - C2
+      - C5
+      - C6
+      - C3
+      - C4
+    - L1 spans SW and 5V with bootstrap and input and output bypass
+  - - power_supply/feedback/divider/feedforward
+    - Feedback and feedforward
+    - - R1
+      - R2
+      - C1
+    - Upper resistor and capacitor span output to FB. Lower resistor returns to ground.
+  - - configuration/enable_bias
+    - Enable divider
+    - - R3
+      - R4
+    - EN tap between VIN and ground
+  note: U1 SW lands meet L1 and C2. C2 reaches BST while C1 spans 5V to FB. EN has
+    a separate VIN divider. J1.1 is EN. No indicator branch.
+  pattern: power_converter/buck
+  refs:
+    C2: power_supply/bootstrap
+    U1: power_supply/switching_converter/buck/ap63357
+7b93a2:
+  groups:
+  - - power_supply/switching_converter/buck_boost/tps63070
+    - TPS63070
+    - - U1
+      - L1
+      - C4
+      - R1
+      - R7
+    - C4 bypasses VAUX. EN and PS each have a 10k pull-up.
+  - - power_supply/feedback/divider/selectable
+    - Feedback
+    - - S1
+      - R3
+      - R4
+      - R5
+      - R2
+    - S1 routes VOUT to one of three FB legs including CUSTOM. R2 returns FB to ground.
+  - - power_supply/bypass/parallel
+    - Input bank
+    - - C1
+      - C2
+      - C3
+      - C9
+    - VIN to ground.
+  - - power_supply/bypass/parallel
+    - Output bank
+    - - C5
+      - C6
+      - C7
+      - C8
+    - VOUT to ground.
+  note: L1 bridges the two switch nodes. FB2 and VSEL are grounded. R1 and R7 bias
+    EN and PS from VIN. J3 exposes PG independently of the JP1 output indicator.
+  pattern: power_converter/buck_boost
+  refs:
+    C4: power_supply/bypass
+    J1: connector/terminal
+    J4: connector/terminal
+    U1: power_supply/switching_converter/buck_boost/tps63070
+7f8f78:
+  downgrade:
+    JP2: Terminal footprint requires fit check before accepting a header.
+  groups:
+  - - analog/converter/gp8403
+    - Dual DAC
+    - - U1
+      - C3
+    - V5V bypass and separate 12V supply
+  - - power_supply/switching_converter/boost/tps61040
+    - DAC supply
+    - - U3
+      - L1
+      - D2
+      - C1
+      - C2
+      - C6
+    - VCC to L1, SW and D2 to the 12V net
+  - - power_supply/feedback/divider/feedforward
+    - Feedback and feedforward
+    - - R6
+      - R7
+      - C8
+    - Upper resistor and capacitor span output to FB. Lower resistor returns to ground.
+  - - configuration/address_bias
+    - A0 selection
+    - - R3
+      - SJ1
+    - Pulldown and optional link to VCC
+  - - configuration/address_bias
+    - A1 selection
+    - - R4
+      - SJ2
+    - Pulldown and optional link to VCC
+  - - configuration/address_bias
+    - A2 selection
+    - - R5
+      - SJ3
+    - Pulldown and optional link to VCC
+  note: U3 SW joins L1 and D2. Its FB tap is distinct from U1 VOUT0 and VOUT1. A0,
+    A1 and A2 have separate low biases and VCC links.
+  pattern: analog_converter/dac/i2c
+  refs:
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    D3: protection/transient_suppression
+    D4: protection/transient_suppression
+    JP2: connector/terminal
+    SJ3: configuration/address
+    U1: analog/converter/gp8403
+    U3: power_supply/switching_converter/boost/tps61040
+88053a:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R3
+      - R4
+      - SJ1
+    - SJ1 switches the additional R4 path to GND.
+  note: CN1 is a USB edge plug. SJ1 adds a 2K branch to the 10K PROG return. CN2.2
+    is VBAT and .1 is GND. LED1 runs from input to STAT and LED2 from STAT to GND.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    U1: battery/charger/mcp73831
+89b582:
+  groups:
+  - - power_supply/diode_or/lm66200
+    - LM66200
+    - - X1
+      - R2
+    - Dual inputs share one output and an enable pull-down.
+  note: X1.3 and .6 take VIN1 and VIN2. X1.2 and .7 join VOUT. JP3.1 exposes STATUS.
+    R2 pulls active-low ON to GND.
+  pattern: power_switch/ideal_diode
+  refs:
+    X1: power_supply/diode_or/lm66200
+8a377d:
+  groups:
+  - - lighting/led_driver/buck/al8860
+    - AL8860 1
+    - - U1
+      - L1
+      - D1
+      - C1
+      - C2
+    - SET reaches the positive load terminal. L bridges SW to the other terminal.
+  - - analog/current_sense
+    - SET network 1
+    - - R2
+      - R1
+      - SJ2
+    - One 0.3R from VIN to SET with a second path via the link.
+  note: CTRL_CH1 reaches JP1. CH1 and JP2 share both output terminals. The load capacitor
+    spans SET to the coil return. Each diode runs from SW to VIN.
+  pattern: power_converter/led_driver
+  refs:
+    C1: analog/capacitor
+    C2: power_supply/bypass
+    CH1: connector/terminal
+    U1: lighting/led_driver/buck/al8860
+8a645f:
+  groups:
+  - - protection/fuse/output
+    - Fused 5V
+    - - F1
+      - S4
+    - 5V reaches the post through the fuse.
+  - - protection/fuse/output
+    - Fused 3.3V
+    - - F2
+      - S2
+    - 3.3V reaches the post through the fuse.
+  - - protection/fuse/output
+    - Fused 12V
+    - - F3
+      - S6
+    - 12V reaches the post through the fuse.
+  - - protection/fuse/output
+    - Fused -12V
+    - - F4
+      - S8
+    - -12V reaches the post through the fuse.
+  note: J1.16 reaches S9.2 and S9.3 is GND. LED1 monitors 5V before F1. F1 to F4 feed
+    S4, S2, S6 and S8. Odd posts are grounded. Fuse pads 2 and 4 lack signal assignments.
+  pattern: power_distribution/atx
+  refs:
+    J1: connector/power/atx
+    S1: connector/binding_post
+    S2: connector/binding_post
+    S3: connector/binding_post
+    S4: connector/binding_post
+    S5: connector/binding_post
+    S6: connector/binding_post
+    S7: connector/binding_post
+    S8: connector/binding_post
+    S9: power_supply/enable
+917c75:
+  groups:
+  - - battery/charger/bq25185
+    - Charger and load
+    - - IC1
+      - C2
+      - C4
+      - C3
+    - Bypass on VBUS, VBAT and VSYS
+  - - power_supply/diode_or
+    - Input paths
+    - - D1
+      - D2
+    - JP1 and USB reach the common VBUS cathodes
+  - - battery/charge_program
+    - Charge programming
+    - - R9
+      - SJ3
+      - R10
+      - SJ4
+      - R11
+      - SJ5
+    - Three selectable returns on ISET
+  - - configuration/voltage_select
+    - VSET network
+    - - R8
+      - SJ2
+      - R12
+      - SJ6
+    - Two selectable returns on VSET
+  - - battery/temperature_sense
+    - Thermal input
+    - - R5
+      - SJ1
+    - TS/MR resistor return through SJ1
+  - - indicator/status/charge
+    - Charge status
+    - - CHG0
+      - R1
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - FAULT0
+      - R2
+    - Resistor and LED on charger status output
+  note: Schematic bytes match the sibling BQ25185 breakout. PCB bytes differ. VBAT0.2
+    and VSYS0.2 reach VBAT and the net labelled 5.0V respectively. Both pad 1 returns
+    are grounded. STAT2 reaches CHG0 and STAT1 FAULT0.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    IC1: battery/charger/bq25185
+    R4: communication/usb/cc_pulldown
+    R6: configuration/enable_bias
+    R7: communication/usb/cc_pulldown
+    VBAT0: connector/battery
+    VSYS0: connector/power
+92a7c4:
+  groups: []
+  hold: Check 12.5mm board legend against 24.5mm title and BATTCON_245MM_PTH package.
+  note: BAT1.3 positive goes to J3.2. BAT1.2 returns to J3.1. BAT1.1 has no assigned
+    net. Outer land centres are 25.4 mm apart.
+  pattern: battery/coin_cell
+  refs:
+    BAT1: battery/coin_cell
+92f702:
+  groups:
+  - - power_supply/switching_converter/buck/ap3429
+    - AP3429
+    - - IC1
+      - L1
+      - C2
+      - C1
+      - C3
+    - C2 bypasses VIN. L1 connects SW to the output.
+  - - power_supply/feedback/divider
+    - Feedback
+    - - R2
+      - R3
+    - 450K above FB and 100K below.
+  hold: Verify L1 marked SDER041H-2R2MS against the NRH2412T package before reuse.
+  note: IC1 SW drives L1 to 3.3V with C1 and C3. R1 pulls EN to VIN. FB sits between
+    R2 and R3.
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    IC1: power_supply/switching_converter/buck/ap3429
+    R1: power_supply/enable
+959f58:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - power_supply/diode_or
+    - Input diodes
+    - - D1
+      - D2
+    - D1 and D2 cathodes join VIN.
+  - - battery/charge_program
+    - PROG network
+    - - SJ1
+      - R-PROG1
+      - R-PROG2
+      - PROG0
+    - SJ1 selects between grounded legs. PROG0 directly spans PROG and ground.
+  - - indicator/activity
+    - Charge status
+    - - LED2
+      - R1
+      - LED1
+    - The two LED footprints share a STAT resistor.
+  note: J2 and J3 both use .2 for U1 VBAT and .1 for GND. D1 and D2 feed VIN from
+    USB and jack. LED1 marked DNP parallels LED2. R1 reaches STAT.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    J1: connector/power
+    J2: connector/battery
+    J3: connector/battery
+    PROG0: analog/resistor
+    R-PROG1: analog/resistor
+    R-PROG2: analog/resistor
+    U1: battery/charger/mcp73831
+95be97:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U1
+      - C1
+    - MCP73831 with input and battery support
+  - - battery/charge_program
+    - Charge programming
+    - - R3
+      - R4
+      - SJ1
+    - PROG pulldown and second switched resistor
+  - - power_supply/load_switch
+    - Battery switch
+    - - Q3
+      - R5
+    - VBUS gate bias on the VBAT to VSYS branch
+  - - indicator/status/charge
+    - Charge status
+    - - LED1
+      - R1
+      - LED2
+      - R2
+    - Opposed LED branches share the charger STAT node
+  hold: Reconstruct PR1 through PR23, each with two wires and three vias but no schematic
+    contacts. Three additional single vias are separate.
+  note: X3.2 is VBAT. SJ2 separates U1 VBAT from X3. Q3 drain is VBAT, source VSYS
+    and gate VBUS. SW1 and ENA_SW0 have separate functions.
+  pattern: carrier/picowbell
+  refs:
+    CB1: connector/picowbell
+    CB2: connector/picowbell
+    ENA_SW0: configuration/enable
+    SJ2: power_supply/rail_isolation
+    SW1: programming/reset
+    U1: battery/charger/mcp73831
+    X3: connector/battery
+9b8a20:
+  downgrade:
+    JP2: Terminal footprint requires fit check before accepting a header.
+  groups:
+  - - battery/charger/bq25185
+    - Charger and load
+    - - IC2
+      - C6
+      - C8
+      - C7
+    - Charger VBUS, battery and system bypass
+  - - power_supply/diode_or
+    - Input paths
+    - - D1
+      - D2
+    - VIN and VBUS meet at the charger input
+  - - battery/charge_program
+    - Charge programming
+    - - R20
+      - R1
+      - SJ1
+    - Fixed and optional ISET pulldowns
+  - - power_supply/switching_converter/buck
+    - Buck stage
+    - - IC1
+      - L1
+      - C4
+      - C3
+      - C5
+    - SW to 3.3V through L1
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R8
+      - R9
+    - Output to FB and FB to ground
+  - - indicator/status/charge
+    - Charge status
+    - - CHG0
+      - R12
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - FAULT0
+      - R13
+    - Resistor and LED on charger status output
+  hold: Verify IC1 TLV62569 versus AP3429/A and L1 252012CDMCDDS-2R2MC versus NRH2412T.
+  note: VBAT0.2 is VBAT, pad 1 is ground. IC2 VSYS feeds IC1 VIN on the 5.0V net.
+    L1 goes from SW to 3.3V. CHG0 and FAULT0 use STAT2 and STAT1.
+  pattern: battery/charger_buck
+  refs:
+    C6: power_supply/bypass
+    C8: power_supply/bypass
+    IC1: power_supply/switching_converter/buck
+    IC2: battery/charger/bq25185
+    JP2: connector/terminal
+    R16: battery/temperature_sense
+    R19: configuration/voltage_select
+    R5: communication/usb/cc_pulldown
+    R6: communication/usb/cc_pulldown
+    R7: power_supply/enable
+    VBAT0: connector/battery
+9bd48c:
+  groups:
+  - - configuration/timing
+    - Timing selection
+    - - SW1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - R7
+      - R8
+    - Five fixed branches and a sixth with R7 and R8 in parallel
+  note: J1.2 is VDD and J1.1 ground. Q1 links VDD to VDD_OUT under DRV control. SW1
+    has six DELAY branches. S1 links DELAY to VDD. DONE is exposed separately.
+  pattern: power_switch/timer
+  refs:
+    J1: connector/power
+    Q1: power_supply/load_switch
+    R7: analog/resistor
+    R8: analog/resistor
+    U1: clock/timer/tpl5110
+9cde42:
+  groups:
+  - - power_supply/switching_converter/buck/ap3429
+    - AP3429
+    - - U1
+      - L1
+      - C1
+      - C3
+      - C4
+      - C5
+      - C6
+    - L1 carries LX to VOUT. C1 spans VIN and C3 through C6 bypass VOUT.
+  - - power_supply/feedback/divider/feedforward
+    - Feedback
+    - - R1
+      - R2
+      - C2
+    - C2 parallels R1 from VOUT to FB. R2 returns FB to GND.
+  note: R1/R2 are 453k over 100k and R3 is 1k. R4 pulls EN to VIN. The PWR0 link feeds
+    the output LED branch. J2 break contacts are unassigned in both original files.
+  overlay: true
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    J2: connector/power
+    R4: power_supply/enable
+    U1: power_supply/switching_converter/buck/ap3429
+9ee84d:
+  groups:
+  - - power_supply/switching_converter/boost/tps61030
+    - Boost stage
+    - - U1
+      - L1
+      - C1
+      - C4
+      - C2
+      - C3
+      - C6
+    - L1 spans VBAT and SW. Capacitors bypass the input and output.
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R3
+      - R4
+    - Output to FB and FB to ground
+  - - battery/voltage_sense
+    - LBI divider
+    - - R1
+      - R2
+    - LBI tap between VBAT and ground
+  - - indicator/status/low_battery
+    - Low battery
+    - - T1
+      - LED1
+      - R20
+    - LBO reaches the transistor base with emitter on VBAT
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R11
+      - R12
+      - R9
+      - R10
+    - Upper and lower resistors on D+ and D-
+  hold: Verify T1 marked MMUN2133LT1G against Eagle technology MUN2114T1 and check
+    R3 against sheet notes.
+  note: B1.2 reaches VBAT. LBI senses VBAT and FB senses 5.0V. R9 and R11 give different
+    upper data biases.
+  pattern: power_converter/boost
+  refs:
+    B1: connector/battery
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C6: power_supply/bypass
+    R13: power_supply/enable
+    T1: analog/transistor
+    U1: power_supply/switching_converter/boost/tps61030
+    X1: connector/terminal
+    X2: connector/terminal
+a03977:
+  groups:
+  - - power_supply/switching_converter/boost/pam2401
+    - PAM2401
+    - - U$3
+      - L1
+      - C3
+      - C1
+      - C2
+      - R3
+    - L1 joins VBATT to LX. C1 and C2 bridge VCC to GND.
+  - - power_supply/feedback/divider/selectable
+    - Feedback
+    - - R4
+      - R1
+      - R7
+      - JP4
+    - R4 and R1 tap VCC for FB. JP4 and R7 form a second upper leg.
+  hold: Verify R4 and R7 marked 750K and 1.125M against 750OHM symbols and the 1.125k
+    schematic note.
+  note: J3.1 and VBATT meet separate J7 pins. JP1 spans EN and VBATT. R3 on RSET is
+    marked DNP. U$3 LX joins L1. JP4 controls a parallel feedback branch.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    JP1: power_supply/enable
+    R3: configuration/current_limit
+    U$3: power_supply/switching_converter/boost/pam2401
+a0ebf4:
+  groups:
+  - - power_supply/switching_converter/buck/ap63203
+    - AP63203
+    - - U1
+      - L1
+      - C2
+      - C1
+      - C3
+      - C4
+    - C1 bypasses VIN. C3 and C4 bypass the output.
+  - - power_supply/enable/divider
+    - Enable bias
+    - - R1
+      - R2
+    - VIN to EN and EN to GND each use 100k.
+  note: FB directly senses 3.3V after L1. C2 connects BST to SW. R1 and R2 are equal
+    EN divider legs. The larger variant adds J1, J3 and the PWR0 indicator branch.
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bootstrap
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    J1: connector/terminal
+    J3: connector/power
+    U1: power_supply/switching_converter/buck/ap63203
+a74c23:
+  groups:
+  - - power_supply/switching_converter/buck/ap3429
+    - AP3429
+    - - U1
+      - L1
+      - C1
+      - C3
+      - C4
+      - C5
+      - C6
+    - L1 carries LX to VOUT. C1 spans VIN and C3 through C6 bypass VOUT.
+  - - power_supply/feedback/divider/feedforward
+    - Feedback
+    - - R1
+      - R2
+      - C2
+    - C2 parallels R1 from VOUT to FB. R2 returns FB to GND.
+  note: R1/R2 are 300k over 150k and R3 is 100 ohms. R4 pulls EN to VIN. The PWR0
+    link feeds the output LED branch. J2 break contacts are unassigned in both original
+    files.
+  overlay: true
+  pattern: power_converter/buck
+  refs:
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    J2: connector/power
+    R4: power_supply/enable
+    U1: power_supply/switching_converter/buck/ap3429
+a88429:
+  groups:
+  - - power_supply/switching_converter/boost/tps61090
+    - TPS61090
+    - - U1
+      - L1
+      - C1
+      - C4
+      - C2
+      - C5
+    - L1 runs from VBAT to SW. VOUT has C2 and C5.
+  - - power_supply/feedback/divider
+    - Feedback
+    - - R3
+      - R4
+    - R3 runs from the output to FB. R4 returns FB to GND.
+  - - battery/voltage_sense
+    - LBI divider
+    - - R1
+      - R2
+    - R1 and R2 tap VBAT for LBI.
+  - - indicator/status/low_battery
+    - Low battery
+    - - Q1
+      - LBO0
+      - R20
+    - Q1 emitter takes VBAT and collector feeds LBO0 through R20.
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R11
+      - R12
+      - R9
+      - R10
+    - Separate upper and lower resistors set the D+ and D- bias.
+  hold: Verify Q1 MMUN2133LT1G against MUN2114T1 and R3 marked 1.87M against the 1.85M
+    note.
+  note: B1.2 feeds VBAT and B1.1 is GND. R13 biases ENABLE. LBI and FB have separate
+    dividers. Q1 takes LBO at its base. The 5.0V net and 5.2V board text differ.
+  pattern: power_converter/boost
+  refs:
+    B1: connector/battery
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    R13: power_supply/enable
+    U1: power_supply/switching_converter/boost/tps61090
+    X1: connector/terminal
+ab4e62:
+  groups:
+  - - power_supply/switching_converter/boost/tps61090
+    - Boost stage
+    - - U1
+      - L1
+      - C1
+      - C4
+      - C2
+      - C5
+    - L1 spans VBAT and SW. Capacitors bypass the input and output.
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R3
+      - R4
+    - Output to FB and FB to ground
+  - - battery/voltage_sense
+    - LBI divider
+    - - R1
+      - R2
+    - LBI tap between VBAT and ground
+  - - indicator/status/low_battery
+    - Low battery
+    - - Q1
+      - LBO0
+      - R20
+    - LBO reaches the transistor base with emitter on VBAT
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R11
+      - R12
+      - R9
+      - R10
+    - Upper and lower resistors on D+ and D-
+  - - battery/charger/mcp73831
+    - Charger
+    - - U2
+      - C6
+    - VDD1 bypass, STAT at both charge indicators
+  - - indicator/status/charge
+    - Charge status
+    - - LED3
+      - R6
+      - LED4
+      - R7
+    - Opposed LED branches share the charger STAT node
+  hold: Verify Q1 marked MMUN2133LT1G against Eagle technology MUN2114T1 and check
+    R3 against sheet notes.
+  note: B1.2 shares VBAT with U2 and U1. LED3 and LED4 share STAT. LBO drives Q1 separately.
+    R3 is 1.87M versus 1.85M in a sheet note.
+  pattern: battery/charger_boost
+  refs:
+    B1: connector/battery
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    Q1: analog/transistor
+    R13: power_supply/enable
+    R8: battery/charge_program
+    U1: power_supply/switching_converter/boost/tps61090
+    U2: battery/charger/mcp73831
+    X1: connector/terminal
+b00aaf:
+  groups:
+  - - battery/charger/mcp73871
+    - Charger and load
+    - - IC1
+      - C3
+      - C4
+      - C2
+      - C1
+    - VCC input and distinct BATT and OUT bypass
+  - - battery/input_sense
+    - VPCC divider
+    - - R2
+      - R3
+    - VPCC tap between input and ground
+  - - battery/temperature_sense
+    - Thermal input
+    - - R5
+      - THERM0
+      - RT2
+    - Series R5 with parallel ground returns
+  - - indicator/status/power_good
+    - Power good
+    - - PWR0
+      - R10
+    - LED and resistor on power-good output
+  - - indicator/status/charge
+    - Charge status
+    - - CHRG/LBO0
+      - R8
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - DONE0
+      - R9
+    - Resistor and LED on charger status output
+  note: BATT0.1 reaches BATT while LOAD0.1 reaches OUT. Both pad 2 returns are ground.
+    CN4 ground reaches CN1 physical GNDBREAK, distinct from board GND. Jack state
+    unknown.
+  pattern: battery/charger
+  refs:
+    BATT0: connector/battery
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    CN1: connector/power
+    D1: protection/series_diode
+    IC1: battery/charger/mcp73871
+    LOAD0: connector/power
+    R1: power_supply/rail_isolation
+    R11: battery/charge_program
+    R12: battery/charge_program
+    RT2: analog/resistor
+    THERM0: analog/resistor
+b0afee:
+  groups:
+  - - power_supply/switching_converter/buck/tps62172
+    - Buck supply
+    - - U2
+      - L1
+      - C1
+      - C2
+    - VIN and output bypass with L1 on SW
+  - - power_supply/source_selection
+    - Source selection
+    - - Q1
+      - D1
+      - R1
+    - USB on gate and diode, VBAT on drain and VIN on source
+  - - indicator/activity/dual
+    - Two-colour LED
+    - - D2
+      - R2
+      - R3
+      - R7
+    - LED_R and LED_G drive distinct resistors. R7 biases LED_R.
+  - - input/optical
+    - Optical input
+    - - Q2
+      - R4
+    - Q2 emitter and pulldown share OPTO_IN
+  - - configuration/mode_bias
+    - PIN_A selection
+    - - SJ2
+      - R5
+      - R6
+    - Centre contact PIN_A selects separate VIN or ground resistors
+  - - power_supply/rail_isolation
+    - Analog rail
+    - - SJ1
+      - C7
+      - C8
+    - 3.3V link to VDDA. C8 is marked DNP.
+  note: U2 VOS senses the 3.3V end of L1 with EN tied to VIN. JP3 pad 2 reaches Q1
+    drain. USB VBUS reaches Q1 gate and D1 anode. POWER_EN is separate.
+  pattern: interface/electric_imp
+  refs:
+    C3: power_supply/bypass
+    C5: power_supply/bypass
+    C7: power_supply/bypass
+    C8: power_supply/bypass
+    JP3: connector/battery
+    U1: communication/wifi/imp002
+    U2: power_supply/switching_converter/buck/tps62172
+b2418a:
+  groups:
+  - - communication/usb_pd/stusb4500
+    - PD controller
+    - - U1
+      - C1
+      - C2
+      - C6
+      - D4
+    - VIN at VDD pin, VDD net at VSYS pin, D4 from 2.7V to VDD
+  - - power_supply/load_switch
+    - Sink switch
+    - - Q1
+      - R4
+      - R5
+      - R6
+      - C3
+    - EN_SNK via R4, VIN bias via R5 and series RC from VSNK
+  - - configuration/address_bias
+    - ADDR0
+    - - R1
+      - JP2
+    - Pull-up to VDD with jumper to ground
+  - - configuration/address_bias
+    - ADDR1
+    - - R2
+      - JP3
+    - Pull-up to VDD with jumper to ground
+  - - programming/reset
+    - Reset switch
+    - - S1
+      - R8
+    - VDD switch and RESET pulldown
+  note: Q1 sources are VIN and drains VSNK. R3 and R7 reach separate discharge pins.
+    S1 drives RESET to VDD. D3 reports PDO2 and D2 reports PDO3. SHIELD is separate.
+  pattern: power_converter/usb_pd
+  refs:
+    D5: protection/transient_suppression
+    D6: protection/transient_suppression
+    D7: protection/transient_suppression
+    D8: protection/transient_suppression
+    J5: connector/terminal
+    JP2: configuration/address
+    JP3: configuration/address
+    R3: power_supply/discharge
+    R7: power_supply/discharge
+    R8: programming/reset_bias
+    U1: communication/usb_pd/stusb4500
+b4da2b:
+  groups:
+  - - power_supply/switching_converter/boost/mt3608
+    - Programming supply
+    - - U3
+      - L1
+      - D3
+      - C2
+      - C5
+    - VBUS to inductor, SW through D3 to +12V
+  - - power_supply/feedback/divider/feedforward
+    - Feedback and feedforward
+    - - R6
+      - R7
+      - C7
+    - Upper resistor and capacitor span output to FB. Lower resistor returns to ground.
+  - - programming/updi/high_voltage
+    - UPDI switching
+    - - X3
+      - C8
+      - R5
+    - HVSIG has a VDDIO pull-up and RTS coupling
+  note: X3 COM is UPDI, NC is +12V and NO is RXD. C8 couples RTS to HVSIG. SW1 selects
+    VDDIO. Boost and serial supplies are separate.
+  pattern: programmer/updi
+  refs:
+    C6: power_supply/bypass
+    R3: communication/usb/cc_pulldown
+    R4: communication/usb/cc_pulldown
+    R8: programming/updi/series
+    SW1: power_supply/rail_selector
+    U3: power_supply/switching_converter/boost/mt3608
+    X1: connector/updi
+    X3: analog/switch/spdt
+b99ff2:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - R3
+      - R4
+      - SJ1
+    - SJ1 switches the additional R4 path to GND.
+  note: JP3 also exposes STAT. SJ1 adds 2.5K beside 10K on PROG. CN2.2 is VBAT and
+    .1 is GND. LED1 runs from input to STAT and LED2 from STAT to GND.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    U1: battery/charger/mcp73831
+bb025e:
+  groups:
+  - - battery/charger/mcp73833
+    - Battery charger
+    - - U1
+      - C2
+      - C1
+    - Input and shared load/battery bypass
+  - - battery/temperature_sense
+    - Thermal input
+    - - RT1
+      - R7
+      - RT2
+    - RT1 to THERM with R7 and RT2 in parallel to ground
+  - - indicator/status/power_good
+    - Power good
+    - - LED3
+      - R3
+    - LED and resistor on power-good output
+  - - indicator/status/charge
+    - Charge status
+    - - LED1
+      - R1
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - LED2
+      - R2
+    - Resistor and LED on charger status output
+  note: Original schematic and PCB bytes match the other MCP73833 example. CN2 and
+    CN3 pads 2 both reach BATT and pads 1 ground. LED3 reports PG. R4 is labelled
+    PROG. The DFN GND land has no assigned net.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    CN2: connector/battery
+    CN3: connector/power
+    R4: battery/charge_program
+    RT1: analog/resistor
+    RT2: analog/resistor
+    U1: battery/charger/mcp73833
+bd018a:
+  groups:
+  - - input/switch
+    - D+ control
+    - - S1
+      - R1
+    - Switched resistor from +5V to USB_D+
+  note: J3 CC1 and CC2 reach P1.4 and P1.5. S1 can bias D+ through R1. J4 and J5 expose
+    VUSB ahead of U1. P5.1 and P5.0 reach D+ and D-. LED2 reports P2.2. Firmware and
+    PD negotiation unknown.
+  overlay: true
+  pattern: mcu_breakout/usb_c
+  refs:
+    J3: connector/usb
+    U2: controller/microcontroller/ch549g
+bd5c0a:
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U1
+      - C1
+      - C2
+    - Separate input and battery capacitors share the charger return.
+  - - battery/charge_program
+    - PROG network
+    - - SW1
+      - R3
+      - R4
+    - SW1 links PROG to separate grounded resistors.
+  note: SW1 pole 2 selects 10K or 2K at PROG. Pole 1 is grounded throughout. X3.2
+    is VBAT and .1 is GND. LED1 runs from input to STAT and LED2 from STAT to GND.
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    U1: battery/charger/mcp73831
+    X3: connector/battery
+bdc24b:
+  groups:
+  - - battery/coulomb_counter/ltc4150
+    - LTC4150
+    - - U1
+      - R1
+      - R2
+      - C2
+      - C1
+    - R1 and R2 bridge the two sense pins. C1 bypasses OUT.
+  - - configuration/clear
+    - Clear network
+    - - SJ1
+      - R4
+      - R3
+      - SJ2
+    - SJ1 links INT and the CLR header. SJ2 bypasses R4 and R3 grounds the chip side
+      through 75K.
+  - - power_supply/shutdown
+    - Shutdown
+    - - R8
+      - R6
+      - R9
+      - SJ3
+    - R9 biases the header to VIO. R6 returns the chip side to GND. SJ3 spans R8.
+  - - configuration/pullup
+    - INT and POL
+    - - R5
+      - R7
+    - INT and POL each return to VIO through 3.3K.
+  note: JP1.2 is IN and JP1.1 is GND. SENSE- reads IN and SENSE+ reads OUT with VDD.
+    C2 spans CF+ to CF-. R2 parallels R1 and is marked DNP. JP4 exposes VIO and control
+    lines.
+  pattern: battery/coulomb_counter
+  refs:
+    C1: power_supply/bypass
+    C2: analog/filter
+    JP1: connector/battery
+    R1: analog/current_sense
+    R2: analog/current_sense
+    U1: battery/coulomb_counter/ltc4150
+c06ff6:
+  downgrade:
+    JP1: Fourteen castellated and through contacts for seven positions. Generic header
+      match is unverified.
+    JP3: Fourteen castellated and through contacts for seven positions. Generic header
+      match is unverified.
+  groups:
+  - - battery/charger/mcp73831
+    - MCP73831
+    - - U3
+      - C1
+      - C20
+    - Separate input and battery capacitors share the charger return.
+  - - power_supply/load_switch
+    - Battery switch
+    - - SW2
+      - D2
+    - Both switch poles share VBAT and the diode anode.
+  - - power_supply/voltage_divider
+    - A2 monitor
+    - - R1
+      - R3
+      - SJ1
+    - Equal 100K resistors span +5V and ground with the tap routed via SJ1.
+  note: X1.2 is VBAT and X1.1 returns to GND. SW2 puts VBAT on D2 anode. Its cathode
+    joins +5V. SJ1 takes the +5V divider tap to A2. Unassigned castellated pairs remain
+    separate.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    C1: power_supply/bypass
+    C20: power_supply/bypass
+    JP1: connector/castellated
+    JP3: connector/castellated
+    R8: battery/charge_program
+    U3: battery/charger/mcp73831
+    X1: connector/battery
+c4fbf5:
+  groups:
+  - - power_supply/switching_converter/boost/tps61090
+    - Boost stage
+    - - U1
+      - L1
+      - C1
+      - C4
+      - C2
+      - C6
+    - L1 spans VBAT and SW. Capacitors bypass the input and output.
+  - - power_supply/feedback/divider
+    - Feedback divider
+    - - R3
+      - R4
+    - Output to FB and FB to ground
+  - - battery/voltage_sense
+    - LBI divider
+    - - R1
+      - R2
+    - LBI tap between VBAT and ground
+  - - indicator/status/low_battery
+    - Low battery
+    - - T1
+      - LED1
+      - R20
+    - LBO reaches the transistor base with emitter on VBAT
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R11
+      - R12
+      - R9
+      - R10
+    - Upper and lower resistors on D+ and D-
+  - - battery/charger/mcp73871
+    - Charger and load
+    - - U2
+      - C8
+      - C7
+    - VBUS and VLIPO bypass. VOUT feeds the converter.
+  - - battery/input_sense
+    - VPCC divider
+    - - R6
+      - R7
+    - VPCC tap between input and ground
+  - - indicator/status/charge
+    - Charge status
+    - - CHRG/LBO0
+      - R8
+    - Resistor and LED on charger status output
+  - - indicator/status/charge
+    - Charge status
+    - - DONE0
+      - R14
+    - Resistor and LED on charger status output
+  hold: Verify T1 marked MMUN2133LT1G against Eagle technology MUN2114T1 and check
+    R3 against sheet notes.
+  note: B1.2 is VLIPO at U2 battery pins. U2 VOUT is VBAT to the boost stage. U2 STAT1/LBO
+    differs from U1 LBO.
+  pattern: battery/charger_boost
+  refs:
+    B1: connector/battery
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    C6: power_supply/bypass
+    C7: power_supply/bypass
+    C8: power_supply/bypass
+    R13: power_supply/enable
+    R16: battery/charge_program
+    R17: battery/charge_program
+    T1: analog/transistor
+    THERM0: battery/temperature_sense
+    U1: power_supply/switching_converter/boost/tps61090
+    U2: battery/charger/mcp73871
+    X1: connector/terminal
+ce0a69:
+  groups:
+  - - power_supply/switching_converter/boost/tps61023
+    - TPS61023
+    - - IC1
+      - L1
+      - C2
+      - C1
+      - C3
+    - Input storage on VIN and two output capacitors on VDD.
+  - - power_supply/feedback/divider
+    - Feedback
+    - - R2
+      - R3
+    - R2 and R3 connect FB between VDD and GND.
+  note: L1 runs from VIN to SW. VOUT reaches VDD and C1/C3. R1 pulls EN to VIN. JP1
+    exposes all three rails and EN.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    IC1: power_supply/switching_converter/boost/tps61023
+    R1: power_supply/enable
+d053c9:
+  groups:
+  - - power_supply/switching_converter/boost/tps61040
+    - TPS61040
+    - - U1
+      - L1
+      - D1
+      - C2
+      - C1
+    - L1 from VIN and D1 anode share SW.
+  - - power_supply/feedback/divider/feedforward
+    - Feedback
+    - - R2
+      - R3
+      - C3
+    - 22pF across the upper 875K leg. R3 joins FB and GND.
+  note: U1 value and PCB identify TPS61040 despite FAN5331 library name. R1 biases
+    SHDN on EN. D1 runs from SW to V+. C3 parallels R2.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    R1: power_supply/enable
+    U1: power_supply/switching_converter/boost/tps61040
+d98f4f:
+  groups:
+  - - battery/charger/mcp73831
+    - Battery charger
+    - - U1
+      - C1
+      - C3
+    - MCP73831 with input and battery support
+  - - battery/charge_program
+    - Charge selection
+    - - SW1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+    - Six switch sections return separate PROG branches to ground
+  - - indicator/status/charge
+    - Charge status
+    - - D1
+      - R8
+    - Resistor and LED on charger status output
+  note: J1.2 and BT1.3 reach V_BATT. J1.1 and BT1.2 are ground. BT1.1 lacks an assignment.
+    R4 and R5 share one selector position. D1 reaches STAT and D2 monitors VCC.
+  overlay: true
+  pattern: battery/charger
+  refs:
+    BT1: battery/coin_cell
+    C3: power_supply/bypass
+    J1: connector/battery
+    J3: connector/usb
+    R7: analog/resistor
+    U1: battery/charger/mcp73831
+e3d0a2:
+  groups:
+  - - power_supply/switching_converter/split_rail/tps65131
+    - Split converter
+    - - U1
+      - C2
+      - C6
+      - C7
+      - C8
+    - VDD bypass, CP and CN capacitors and VREF return
+  - - power_supply/switching_converter/boost
+    - Positive stage
+    - - L1
+      - Q1
+      - D1
+      - C1
+      - C4
+      - C40
+    - Switched input with D1 at INP and positive rail capacitors
+  - - power_supply/switching_converter/inverting
+    - Negative stage
+    - - L2
+      - D2
+      - C5
+      - C50
+    - OUTN to ground through L2 with D2 on the negative rail
+  - - power_supply/feedback/positive
+    - Positive feedback
+    - - R1
+      - R2
+      - VR1
+      - C9
+    - R1 and C9 to FBP. R2 and VR1 to ground.
+  - - power_supply/feedback/negative
+    - Negative feedback
+    - - R3
+      - R4
+      - VR2
+      - C10
+      - R6
+    - FBN between negative rail and VREF network. R6 and C10 form a series branch.
+  - - power_supply/rc_filter
+    - VIN filter
+    - - R7
+      - C3
+    - VDD feeds VIN through R7 with C3 to ground
+  hold: Check L1 and L2 YSMC0420V-4R7M against the NR401 land pattern before reuse.
+  note: Q1 on BSW feeds L1 toward INP. D1 cathode is +12V and D2 anode is -12V. ENP
+    and ENN share ENABLE. The A ends of both trimmers lack assignments.
+  pattern: power_converter/split_rail
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C40: power_supply/bypass
+    C5: power_supply/bypass
+    C50: power_supply/bypass
+    C6: power_supply/compensation
+    C7: power_supply/compensation
+    C8: power_supply/bypass
+    L1: power_supply/switching_converter/boost
+    L2: power_supply/switching_converter/inverting
+    R5: power_supply/enable
+    U1: power_supply/switching_converter/split_rail/tps65131
+    VR1: analog/trimmer
+    VR2: analog/trimmer
+e8110e:
+  groups:
+  - - analog/shunt_reference/tl431
+    - Threshold
+    - - U1
+      - RADJ0
+    - The wiper drives the TL431 reference between VCC and GND.
+  - - indicator/status
+    - Shunt LED
+    - - LED1
+      - R1
+    - R1 feeds VOUT from VCC. LED1 returns to ground.
+  note: JP1 and JP2 directly share VCC and GND. JP1.2 carries VCC. U1 cathode and
+    LED1 anode share VOUT. TP1 exposes VCUTOFF. No switched load path appears.
+  pattern: battery/indicator
+  refs:
+    JP1: connector/battery
+    JP2: connector/power
+    U1: analog/shunt_reference/tl431
+ee6433:
+  groups:
+  - - power_supply/ideal_diode/lm73100
+    - Ideal diode
+    - - U1
+      - C1
+      - C2
+    - VIN and VOUT bypass
+  - - power_supply/voltage_divider
+    - Window thresholds
+    - - R1
+      - R2
+      - R3
+    - VIN to EN to OVLO to ground
+  - - power_supply/slew_control
+    - DVDT branch
+    - - C3
+      - R7
+    - Series capacitor and resistor from DVDT to ground
+  note: U1 IN and OUT reach separate terminals. R1 to R3 tap EN and OVLO. D1 monitors
+    VOUT via SJ1. PG and PGTH go separately to JP1.
+  pattern: power_switch/ideal_diode
+  refs:
+    R8: power_supply/current_monitor
+    U1: power_supply/ideal_diode/lm73100
+    X1: connector/terminal
+    X2: connector/terminal
+f4f58b:
+  groups:
+  - - power_supply/switching_converter/boost/ncp1402
+    - NCP1402
+    - - U1
+      - L1
+      - D2
+      - C11
+      - C10
+      - C2
+    - L1 and D2 meet LX between RAW and 5V. C11 bypasses RAW.
+  note: BAT1 PWR@1 reaches S1 and TP1. GND@1 returns to ground. S1 feeds RAW. EN joins
+    OUT. F1 feeds U$1 after LED1. The v18 revision explicitly replaces NCP1400 and
+    22uH with NCP1402 and 47uH despite old markings.
+  pattern: power_converter/boost
+  refs:
+    BAT1: battery/holder
+    C10: power_supply/bypass
+    C11: power_supply/bypass
+    C2: power_supply/bypass
+    S1: power_supply/load_switch
+    U1: power_supply/switching_converter/boost/ncp1402
+f6e36e:
+  groups:
+  - - power_supply/switching_converter/boost/lt1302
+    - LT1302
+    - - IC1
+      - L1
+      - D1
+      - C1
+      - C3
+      - C4
+      - R5
+    - IC1 SW joins L1 and D1 anode. C4 spans +5V to ground.
+  - - communication/usb/data_bias
+    - USB data bias
+    - - R2
+      - R1
+      - R4
+      - R3
+    - Separate upper and lower resistors set the D+ and D- bias.
+  note: VC is unassigned. The v2 project also carries a v3 board legend. +0 feeds
+    BATT+ and -0 is GND. R5 returns IT to GND. SHDN is grounded. SNS joins +5V. X1.2
+    and .3 carry D- and D+.
+  pattern: power_converter/boost
+  refs:
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    IC1: power_supply/switching_converter/boost/lt1302
+    X1: connector/usb
+fa3245:
+  groups:
+  - - configuration/voltage_select
+    - Voltage selection
+    - - SJ1
+      - R1
+      - SJ2
+      - R2
+      - SJ3
+      - R6
+      - SJ4
+      - R7
+      - SJ5
+    - Direct and resistive returns from VSET
+  - - configuration/current_select
+    - Current selection
+    - - SJ6
+      - R8
+      - SJ7
+    - Direct and resistive returns from ISET
+  - - power_supply/load_switch
+    - Output switch
+    - - Q1
+      - R4
+      - R5
+    - GATE drives Q1 via R4 with pull-up R5
+  - - power_supply/rc_filter
+    - Controller supply
+    - - R3
+      - C1
+    - VBUS to X3 VIN with local bypass
+  note: X3 takes CC1 and CC2. VSET uses separate links in place of the DIP array on
+    5be84f. JP3 exposes SCL and SDA. JP4 exposes USB data.
+  pattern: power_converter/usb_pd
+  refs:
+    X3: communication/usb_pd/husb238
+    X4: connector/terminal

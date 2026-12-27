@@ -1,0 +1,23 @@
+
+
+<!-- catalogue-blocks:start -->
+# Uart
+
+**1 boards** · 1 examples · No ideal selected
+
+[board_pattern_sensor_adapter_uart](../../../../parts/board_pattern_sensor_adapter_uart/README.md)
+
+[![Example from 2e25e9](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../README.md)
+
+### Subcategories
+
+- [soldered_electronics](soldered_electronics/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [PMS7003 Adapter · 2e25e9](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/README.md) | [B1](../../../../parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

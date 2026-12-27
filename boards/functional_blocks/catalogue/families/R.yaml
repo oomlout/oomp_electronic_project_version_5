@@ -1,0 +1,348 @@
+6d3a76:
+  groups:
+  - - indicator/addressable_led
+    - APA102 U1
+    - - U1
+      - C1
+    - C1 across +5V and GND. Nearest to U1 at 3.56 mm.
+  - - indicator/addressable_led
+    - APA102 U2
+    - - U2
+      - C2
+    - C2 across +5V and GND. Nearest to U2 at 3.60 mm.
+  - - indicator/addressable_led
+    - APA102 U3
+    - - U3
+      - C3
+    - C3 across +5V and GND. Nearest to U3 at 3.61 mm.
+  - - indicator/addressable_led
+    - APA102 U4
+    - - U4
+      - C4
+    - C4 across +5V and GND. Nearest to U4 at 3.61 mm.
+  - - indicator/addressable_led
+    - APA102 U5
+    - - U5
+      - C5
+    - C5 across +5V and GND. Nearest to U5 at 3.59 mm.
+  - - indicator/addressable_led
+    - APA102 U6
+    - - U6
+      - C6
+    - C6 across +5V and GND. Nearest to U6 at 3.60 mm.
+  - - indicator/addressable_led
+    - APA102 U7
+    - - U7
+      - C7
+    - C7 across +5V and GND. Nearest to U7 at 4.74 mm.
+  - - indicator/addressable_led
+    - APA102 U8
+    - - U8
+      - C8
+    - C8 across +5V and GND. Nearest to U8 at 4.77 mm.
+  note: J1/J2 feed U1 clock/data. U8 drives J5/J6. M01PTH uses rear SMD lands. The
+    sheet says 0.1uF, the PCB says C.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    C7: power_supply/bypass
+    C8: power_supply/bypass
+    J1: connector/contact
+    J2: connector/contact
+    J3: connector/contact
+    J4: connector/contact
+    J5: connector/contact
+    J6: connector/contact
+    J7: connector/contact
+    J8: connector/contact
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led
+    U4: indicator/addressable_led
+    U5: indicator/addressable_led
+    U6: indicator/addressable_led
+    U7: indicator/addressable_led
+    U8: indicator/addressable_led
+'830891':
+  groups:
+  - - indicator/addressable_led
+    - APA102C U1
+    - - U1
+      - C1
+    - C1 across +5V and GND. Nearest to U1 at 3.56 mm.
+  - - indicator/addressable_led
+    - APA102C U2
+    - - U2
+      - C2
+    - C2 across +5V and GND. Nearest to U2 at 3.56 mm.
+  - - indicator/addressable_led
+    - APA102C U3
+    - - U3
+      - C3
+    - C3 across +5V and GND. Nearest to U3 at 3.56 mm.
+  - - indicator/addressable_led
+    - APA102C U4
+    - - U4
+      - C4
+    - C4 across +5V and GND. Nearest to U4 at 3.56 mm.
+  note: J2/J3 feed U1 clock/data. U4 drives J5/J6. Rear solder pads. The sheet specifies
+    0.1uF where the PCB says C.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    J1: connector/contact
+    J2: connector/contact
+    J3: connector/contact
+    J4: connector/contact
+    J5: connector/contact
+    J6: connector/contact
+    J7: connector/contact
+    J8: connector/contact
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led
+    U4: indicator/addressable_led
+95e860:
+  groups:
+  - - sensor/optical/rfd77402
+    - RFD77402
+    - - U1
+      - C1
+      - C2
+    - Both capacitors span +3V3 and GND near U1 pins 8 and 10.
+  - - communication/i2c/pullups
+    - I2C pull-ups
+    - - R1
+      - R2
+      - JP1
+    - JP1 centre on +3V3. Pad 3 feeds R1 to SCL and pad 1 feeds R2 to SDA if bridged.
+  note: JP1 has a paste opening across two copper gaps. Pull-up assembly is unknown.
+    U1 pads 2, 3, 4, 7 and 11 lack nets.
+  pattern: sensor_breakout/i2c
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    J1: connector/i2c/qwiic
+    J2: connector/i2c/qwiic
+    J3: connector/header/auxiliary
+    J4: connector/i2c/header
+    JP1: configuration/strap
+    R1: communication/i2c/pullups
+    R2: communication/i2c/pullups
+    U1: sensor/optical/rfd77402
+b7060d:
+  groups:
+  - - indicator/addressable_led
+    - APA102 U1
+    - - U1
+      - C1
+    - C1 across +5V and GND. Nearest to U1 at 3.60 mm.
+  - - indicator/addressable_led
+    - APA102 U2
+    - - U2
+      - C2
+    - C2 across +5V and GND. Nearest to U2 at 3.61 mm.
+  - - indicator/addressable_led
+    - APA102 U3
+    - - U3
+      - C3
+    - C3 across +5V and GND. Nearest to U3 at 3.60 mm.
+  note: U1 to U3 feed edge rows via JP1 clock and JP2 data. B.Cu bridges both links.
+    Cut state unknown.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    J1: connector/header
+    J2: connector/header
+    JP1: configuration/strap
+    JP2: configuration/strap
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led
+bd9b26:
+  downgrade:
+    J1: FCI Micro USB has five contacts and six shield lands. The nine-pad RocketScream
+      match is unverified.
+  groups:
+  - - connector/usb
+    - USB and probes
+    - - J1
+      - D+
+      - D-
+      - VUSB
+    - J1 pins 3, 2 and 1 have rear test pads. ID is isolated. Six shield lands share
+      GND.
+  - - power_supply/linear_regulator
+    - MIC5504
+    - - U2
+      - C1
+      - C2
+    - VIN and EN share +5V with C1. VOUT and pin 4 marked NC share +3V3 with C2.
+  - - controller/microcontroller/pic16
+    - PIC16F1455
+    - - U1
+      - C3
+      - C4
+    - C3 is near U1 Vdd on +3V3. C4 is on U1 pin 10 VUSB3V3, separate from the +5V
+      probe.
+  note: J2 shares five JTAG contacts across one SMD and three staggered through-hole
+    sites. Assembly unknown. U2 pin 4 marked NC joins VOUT on +3V3.
+  pattern: programmer/usb_jtag
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    D+: test/contact
+    D-: test/contact
+    J1: connector/usb
+    J2: programming/debug_port
+    J3: programming/debug_port
+    J4: connector/header
+    U1: controller/microcontroller/pic16
+    U2: power_supply/linear_regulator
+    VUSB: test/contact
+dd607c:
+  groups:
+  - - indicator/addressable_led
+    - APA102 U1
+    - - U1
+      - C1
+    - C1 across +5V and GND. Nearest to U1 at 3.48 mm.
+  - - indicator/addressable_led
+    - APA102 U2
+    - - U2
+      - C2
+    - C2 across +5V and GND. Nearest to U2 at 3.48 mm.
+  - - indicator/addressable_led
+    - APA102 U3
+    - - U3
+      - C3
+    - C3 across +5V and GND. Nearest to U3 at 3.48 mm.
+  - - indicator/addressable_led
+    - APA102 U5
+    - - U5
+      - C5
+    - C5 across +5V and GND. Nearest to U5 at 3.48 mm. U8 is nearly as close at 3.51
+      mm.
+  - - indicator/addressable_led
+    - APA102 U6
+    - - U6
+      - C6
+    - C6 across +5V and GND. Nearest to U6 at 3.48 mm. U7 is nearly as close at 3.51
+      mm.
+  - - indicator/addressable_led
+    - APA102 U9
+    - - U9
+      - C4
+    - C4 across +5V and GND. Nearest to U9 at 3.48 mm. U4 is nearly as close at 3.51
+      mm.
+  note: U1 to U9 form a serpentine chain. C4 to C6 sit between rows. Pairing uses
+    the nearest centre only.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    J1: connector/header
+    J2: connector/header
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led
+    U4: indicator/addressable_led
+    U5: indicator/addressable_led
+    U6: indicator/addressable_led
+    U7: indicator/addressable_led
+    U8: indicator/addressable_led
+    U9: indicator/addressable_led
+eb0c83:
+  groups:
+  - - indicator/addressable_led
+    - APA102 U2
+    - - U2
+      - C1
+    - C1 across +5V and GND. Nearest to U2 at 3.48 mm. U1 is nearly as close at 3.51
+      mm.
+  - - indicator/addressable_led
+    - APA102 U4
+    - - U4
+      - C2
+    - C2 across +5V and GND. Nearest to U4 at 3.48 mm. U3 is nearly as close at 3.51
+      mm.
+  - - indicator/addressable_led
+    - APA102 U5
+    - - U5
+      - C3
+    - C3 across +5V and GND. Nearest to U5 at 3.48 mm. U6 is nearly as close at 3.51
+      mm.
+  - - indicator/addressable_led
+    - APA102 U7
+    - - U7
+      - C4
+    - C4 across +5V and GND. Nearest to U7 at 3.48 mm. U8 is nearly as close at 3.51
+      mm.
+  note: U1 to U8 feed edge rows via JP1 clock and JP2 data. B.Cu bridges both links.
+    Cut state unknown. Each bypass lies between two LEDs. Pairing uses the nearest
+    centre.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    J1: connector/header
+    J2: connector/header
+    JP1: configuration/strap
+    JP2: configuration/strap
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led
+    U4: indicator/addressable_led
+    U5: indicator/addressable_led
+    U6: indicator/addressable_led
+    U7: indicator/addressable_led
+    U8: indicator/addressable_led
+fd6705:
+  groups:
+  - - indicator/addressable_led
+    - APA102 U1
+    - - U1
+      - C3
+    - C3 across +5V and GND. Nearest to U1 at 3.60 mm.
+  - - indicator/addressable_led
+    - APA102 U2
+    - - U2
+      - C2
+    - C2 across +5V and GND. Nearest to U2 at 4.88 mm.
+  - - indicator/addressable_led
+    - APA102 U3
+    - - U3
+      - C1
+    - C1 across +5V and GND. Nearest to U3 at 3.58 mm.
+  note: U1 to U3 feed edge rows via JP1 clock and JP2 data. B.Cu bridges both links.
+    Cut state unknown.
+  pattern: lighting/addressable_led
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    J1: connector/header
+    J2: connector/header
+    JP1: configuration/strap
+    JP2: configuration/strap
+    U1: indicator/addressable_led
+    U2: indicator/addressable_led
+    U3: indicator/addressable_led

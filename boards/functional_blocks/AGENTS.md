@@ -83,3 +83,63 @@ result = partition(row, source, decision)
 ## Publishing after the pilot
 
 Keep the five full board partitions separate from optional read-only excerpts. Resolve explicit board aliases in design_numbers.yaml. Keep reversed matched resistor terminals in the same design with distinct circuit evidence. Never publish a separate part for a placement change. Retain the full project ID and nested LED and connector roles. Select a descendant in representatives.yaml only when its circuit actually belongs to that branch. Never promote an example to ideal without explicit review. Test the Pages bundle, offline HTML and the links from the illustrated module tree before handoff. See README.md for the browser review command.
+
+## Source checks after the first sensor and adapter waves
+
+Read the [catalogue dashboard](../../report/functional_blocks/harvest/catalogue/dashboard.md) and preserve queue.csv. For a board with an apparent power or data pin conflict, expand the original Eagle device, gate and pad mappings and compare the resulting groups with both the original board and cached copper. Include singleton nets. Pin labels such as `P$1` and `1'` are distinct. When all three match exactly, request a scoped analysis overlay. Retain every old net name, changed pin and exporter diagnostic. Reviewers must independently reproduce it before passing a board. Never edit an exported sheet or infer a jumper state to make an error disappear.
+
+* Treat converter boards carrying package-shaped lands as possible passive adapters. Follow every contact and distinguish land patterns from fitted devices. Use measured adjacent numbered pad distances and the peer list in `connector_map`. A row turn or mirrored header can change the distance. It does not establish continuity.
+* Check actual bus branches, including SCX/SDX, SDY aliases and supply links. Distinguish split termination from generic resistors and flying capacitors from rail bypass. Preserve assembly uncertainty for conflicting names, footprints or voltage suffixes.
+* Require explicit original geometry and contact evidence for each mechanical or artwork-only exception. An empty export, via grid or isolated ground structure alone cannot justify a non-electrical decision. Check the browser, PDF and search result even if there are no electrical blocks.
+
+## Interface and clock checks from Wave E
+
+Start with the host, protocol and direction. Separate timekeeping from battery backup and verify XI and XO, crystal loading, bus pull-ups and supply links. A line called A0 may be an interrupt or standby strap. Record both endpoint functions. Use a connector shield, a serial transceiver and an optically isolated device as counterexamples to assuming a supply is shared. Compare the number and geometry of physical lands to the candidate package even on repeated BSS138 circuits.
+
+For Eagle gates without an explicit pin reference, record the original device, gate, direction and pin name. The reviewed HDMI cases have four request-gate power pins whose names reduce to GND and whose mapped pads are on GND. An equal label is insufficient if the gate, the copper or the complete set of terminals differs. See `catalogue/implicit/working.py`. Use only the individually evidenced cases. A footprint-local bridge is separate evidence from an external signal.
+
+Before integrating a role check all existing hierarchy prefixes. Splitting a token at an underscore can change a folder while retaining the same public ID. Reuse the existing spelling. Keep fixes in the per-wave profile, re-run the independent partition hash and rebuild only dependent records. Wait for the batch index receipt before exercising the compare button, then inspect the full overlay notice in the PDF.
+
+## Battery and supply checks from Wave F
+
+For each circuit start with physical battery and power connector polarity. Follow the protection elements, regulator, feedback branch, switching node, charging links, indication and returns. Record each net separately. Keep conflicting label and pin names visible. For example, on 06100a the original device and pad map disagree with the intended bus signal names. Preserve the evidence. Never relabel from a common pinout or merge connections across a jumper.
+
+Look for `power_evidence.named` and `power_evidence.copper_without_contacts` in Wave F normalized analyses. The table in both READMEs has straight-segment totals for entire nets. These totals do not establish path length between two components. Verify the underlying pin list and aliases, including implicit device supplies. Count routed prototype strips and unconnected copper separately. Check connector matching against case and pitch. A castellation, screw terminal or USB Mini footprint can have a wrong catalog match even when a pin count seems plausible.
+
+Use the MCP `search_functional_blocks` status filter, such as `status="complete"`, for CAD-reviewed designs. The `board_review` record distinguishes partial and non-electrical projects even if both return zero hits. Keep initial generated review labels separate from this ledger decision.
+
+## Controller and header checks from Wave G
+
+Check the primary function first, then the host and programming interfaces. Separate the reset supervisor, boot selection, regulator and decoupling roles. Review all header functions using [the electrical review checklist](catalogue/REVIEW.md). Distinguish shared bus access from half a serial pair. Classify an analog input by its destination and conditioning circuit. A0 alone might be an address input. Compare named nets and pin mappings, including optional jumpers and unmated contacts. A bypass marked 0.1uF can match 100n only where both 0603 IDs, symbol, footprint, pins and named nets agree. Preserve the original drawing value.
+
+Keep original Eagle and KiCad evidence untouched. Check implicit power pins against their pin directions, all mapped pad numbers and the physical rail. Keep a binary source partial unless independently checked. Distinguish fragments and off-board parts from castellation edges. Retain an invalid dimension as audit evidence and suppress the asserted size. A PIR lens with no electrical pins belongs in the mechanical BOM.
+
+Run `python -m boards.functional_blocks.catalogue.headers.index.working G` after the navigation checkpoint and before review, substituting the current wave. The index reconciles embedded labels, stores per-pin evidence, and preserves the ten pilot PDFs and pages. Recheck with `search_functional_blocks(header_type="i2c")`. Pilot fragment links use the short ID followed by a slash and the block ID. Later boards use just the block ID. Rerun endpoint and browser verification after a changed checkpoint, including every changed board from earlier batches.
+
+## Signal and reuse checks from Wave H
+
+Use `signal_connections` on the other sensor boards to trace a header contact through its direct peers, capacitor and resistor branches and whole-net routing. A switched path needs the switch state recorded. Do not classify the HX711 PD_SCK and DOUT pair as SPI or treat every two-wire interface as I²C. Preserve the distinction between current paths and voltage outputs. Exclude electrical standoffs from header results. Verify polarity and pin ranges in PDF text as well as the CAD. See the [cross-vendor axis comparison](../../report/functional_blocks/harvest/catalogue/reviews/H-axes.md).
+
+For exact source reuse, compare the source component symbols, values, footprints, each pin name and unit, net membership, ordered roles and ports. Keep editorial notes independent of the comparison. A matching template does not verify a fitted variant. Different parts can share a header and placement pattern. Check all changed IDs against the generated search, PDFs and comparison pages. Keep previous ID reservations and obsolete proposal history.
+
+## Output boards and raw exceptions from Wave I
+
+Run `python -m boards.functional_blocks.catalogue.source_check.working I` after intake, substituting the active wave. Read the advisory findings under `report/functional_blocks/harvest/catalogue/source_checks`. An identical set of contacts can still conceal a different circuit. Always compare entire net groups and all units. An implicit power pin needs a verified device, gate direction, pad mapping and matching copper. For 42048c the twelve supply symbols on +3V, IC4 VCC and both driver pads allow a scoped exception. No general rule equates VCC to +3V. Detect renamed Eagle identifiers individually. A board with multi-contact nets and no tracks or vias requires a geometry review. An Eagle layer 19 airwire does not establish connectivity.
+
+Validate display dimensions and suffixes against actual pin evidence. Do not parse a regulator family from the middle of an unrelated code or treat a display resolution as an IC suffix. If a display footprint disagrees with its symbol, keep both names and identify supported functional roles without committing to a physical size. Check castellation rows, gain shunts and standoffs separately from ordinary headers. Follow pixel outputs to the next data input. Verify the first series resistor, any branches and the final destination. Check 67295b for non-sequential reference numbering.
+
+Repeat `headers.index.working` and `headers.verify.working` with the current wave before acceptance. Recheck every revised PDF title and caution for legibility, every changed role ID and the independent assignment hashes.
+
+### Dense board review
+
+Read [the electrical review guide](catalogue/REVIEW.md) before the next harvest. For LED arrays, a C-prefixed reference can encode coordinates. Check the original symbol, footprint, anode, cathode and complete directed pair before assigning a capacitor or LED. Check all contact rows against their endpoints, including headers under a test or host label. Reject single-reference groups in preflight. Preserve every earlier unresolved conflict on a match-only correction. Use a roll-up warning only when the full diagnostics remain available in the board analysis.
+
+After completing the wave reviews use `python -m boards.functional_blocks.catalogue.restart.working --closed` to test the resume path and compare output hashes and timestamps. Use `python -m boards.functional_blocks.catalogue.reconcile.working` to compare full IDs, search results, reviews, evidence, terminals, matches, images, placements and routing summaries with the frozen inventory. Both commands operate locally. Only approved changes should refresh the earlier wave receipts.
+
+
+### Multisheet evidence
+
+Check header functions even when a header shares a block with another port. The JP2 rows on 9ea8de, 4be990 and f8ee81 carry analog and digital signals, SPI and I²C. Ten pairs of equal nets confirm the combined footprint. Keep all twenty locations. Inspect each signal separately before reusing the description on a similar board.
+
+See [the multisheet review procedure](catalogue/REVIEW.md#multisheet-placements). Run `python -m boards.functional_blocks.catalogue.verify.supplement.working` after building the scoped recoveries to test MCP images, source ground warnings and cache integrity. Rerun browser checks for any corrected board, including comparison markers and pages without component placements.
+

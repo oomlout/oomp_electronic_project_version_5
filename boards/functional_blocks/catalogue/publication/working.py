@@ -39,7 +39,7 @@ def generate(row,d,state):
     short=row['short']
     folder=base(row)
     pres=folder/'presentation'
-    if row['wave']=='R':
+    if row['wave']=='R' and not d['evidence'].get('placed_legacy'):
         diag=load(D/'repair/diagnostic.json')[short]
         d['observations']=diag['observation']
         d['review_required']=diag['next_action']
@@ -53,9 +53,64 @@ def generate(row,d,state):
                 and d['issues']==['missing schematic export'],'non-electrical review')
             d.update(issues=[],review_status='non-electrical',pattern_path=['board_pattern','non_electrical','artwork'])
             d['board_pattern']='_'.join(d['pattern_path'])
+    if short in {'7fafdc','b41db7','a16cb4'}:
+        warning=('Converted edge is a fragment outside the electrical pads.' if short=='7fafdc'
+                 else 'All five potentiometers lie beyond the original Eagle dimension rectangle.')
+        d['outline_warning']=dict(extent_mm=d['size_mm'],reason=warning)
+        d['size_mm']=[None,None]
+        d['issues'].append(warning)
+        d['observations']+=' '+warning
+        d['review_required']+=' Verify the enclosure outline before using these placements.'
     if d['issues']:
         d['review_status']='partial'
+    if d['evidence'].get('grounded_shields'):
+        d['observations']=d['evidence']['grounded_shields']['note']+' '+d['observations']
+    details=''
+    if row['wave']=='F':
+        from ..rails.working import trace,markdown
+        d['power_evidence']=trace(d)
+        details=markdown(d['power_evidence'])
     allocate(d)
+    if row['wave'] in 'GHIJKL' or d['evidence'].get('placed_legacy'):
+        from ..headers.working import annotate,summary
+        annotate(d)
+        details=summary(d)
+        if row['wave']=='H':
+            for b in d['blocks']:
+                if b['category_path']=='sensor/motion/adxl362' and b['label']=='ADXL362ADXL362-1:1':
+                    b['label']='ADXL362'
+            from ..signals.working import direct,markdown
+            d['signal_connections']=direct(d)
+            paths=markdown(d['signal_connections'])
+            if paths:
+                details+='\n\n'+paths
+        if row['wave'] in 'IJKL' or d['evidence'].get('placed_legacy'):
+            for b in d['blocks']:
+                label=b['label']
+                for start,title in [('DISP_SEGMENT_8X8_BICOLOR','Bicolour 8x8 matrix'),
+                        ('DISP_SEGMENT_8X8_ROWCATHODE','8x8 row cathode matrix'),
+                        ('DISP_SEGMENT_STARBURST_DUAL','Dual starburst display'),
+                        ('DISP_SEGMENT_4DIGIT','Four-digit display')]:
+                    if label.startswith(start):
+                        b.update(label=title,source_label=label)
+                if label=='ESP32_THING_WO_ANT_KEEPOUT':
+                    b.update(label='ESP32 Thing',source_label=label)
+                if label=='KWH018ST14-F01_4WSPI-BOTTOM':
+                    b.update(label='KWH018ST14-F01 LCD',source_label=label)
+                if label.startswith('DISP_LCD_'):
+                    resolution=re.search(r'(\d{2,3})X(\d{2,3})',label)
+                    title='LCD panel'+(' '+resolution[1]+' x '+resolution[2] if resolution else '')
+                    b.update(label=title,source_label=label)
+            from ..pixel_chain.working import trace,markdown
+            chains=trace(d)
+            if chains:
+                d['pixel_chains']=chains
+                details+=('\n\n' if details else '')+markdown(chains)
+    from ..component_check.working import REVISIT
+    if short in REVISIT:
+        corrections=[f"- {r} — {c['match_warning']}" for r,c in d['components'].items() if c.get('match_warning')]
+        check(corrections,'missing component warning')
+        details+=('\n\n' if details else '')+'### Component corrections\n\nThe original BOM is preserved. Use these corrections when selecting parts.\n\n'+'\n'.join(corrections)
     board,pic,offline,hosted=exports(d)
     pdf,png=render(d)
     files={WEB/(short+'.js'):board,WEB/(short+'.sheet.js'):pic,WEB/'loaders'/(row['project_id']+'.html'):hosted,
@@ -63,6 +118,9 @@ def generate(row,d,state):
         pres/'functional_blocks.pdf':pdf,pres/'functional_blocks.png':png,D/'search'/(short+'.json'):list(search_rows(d))}
     files[D/'backlog'/(short+'.json')]=[[p['value'] or p['symbol'],p['footprint'],p['candidate_id'] or '',r]
             for r,p in d['components'].items() if p['physical_bom'] and not p['oomp_id']]
+    for ref,mechanical in d['evidence'].get('mechanical_bom',{}).items():
+        files[D/'backlog'/(short+'.json')].append([mechanical['value'],mechanical['footprint'],'',ref])
+        details+='\n\n'+ref+' · '+mechanical['reason']
     url=PAGES_URL.rstrip('/')+'/parts/'+d['project_id']+'/functional_blocks.html'
     links=f'[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)'
     status=d['review_status']
@@ -77,7 +135,7 @@ def generate(row,d,state):
 
 {links}
 
-{d['review_required']}""")
+{d['review_required']}{chr(10)*2+details if details else ''}""")
     files[folder.parent/'README_AI.md']=marked(folder.parent/'README_AI.md',f"""## Functional evidence
 
 {links}
@@ -88,7 +146,20 @@ Use `components[ref].pins[].leaf` for membership and `routing.aliases` to resolv
 
 {d['review_required']}
 
-Planned Pages route after publication · {url}""")
+Planned Pages route after publication · {url}{chr(10)*2+details if details else ''}""")
+    from ..ledger.working import local_view
+    filename=local_view(short)
+    if filename!='functional_blocks.html':
+        alias=pres/filename
+        check(not alias.exists() or alias.read_bytes()==offline or
+              state.get('artifacts',{}).get(alias.relative_to(ROOT).as_posix())==digest(alias),
+              'preserve local viewer override')
+        files[alias]=offline
+        for page in (folder.parent/'README.md',folder.parent/'README_AI.md'):
+            before,section=files[page].split(BEGIN.encode(),1)
+            managed,after=section.split(END.encode(),1)
+            files[page]=before+BEGIN.encode()+managed.replace(b'presentation/functional_blocks.html',
+                ('presentation/'+filename).encode())+END.encode()+after
     artifacts={p.relative_to(ROOT).as_posix():put(p,data) for p,data in files.items()}
     state['review']['classification']=status
     event(state,'generated',artifacts=artifacts,bytes=sum(p.stat().st_size for p in files),
@@ -98,9 +169,9 @@ Planned Pages route after publication · {url}""")
 def index(rows):
     result=[]
     for r in rows:
-        f=D/'search'/(r['short']+'.json')
-        if f.exists() and current(r).get('rendered') and current(r)['status']!='blocked':
-            result.extend(load(f))
+        if current(r).get('rendered') and current(r)['status']!='blocked':
+            from ..ledger.working import indexed_file
+            result.extend(indexed_file(r,'search'))
     return result
 
 
@@ -120,8 +191,20 @@ def contact(rows,batch):
     put(D/'contacts'/(batch+'.png'),data.getvalue())
 
 
-def checkpoint(rows,batch):
+def checkpoint(rows,batch,refresh=()):
+    import time
+    start=time.monotonic()
+    stages={}
+    def tick(stage):
+        nonlocal start
+        stages[stage]=round(time.monotonic()-start,3)
+        start=time.monotonic()
+    from ..ledger.working import warm
+    warm(rows,('search','backlog'))
     items=index(rows)
+    from ..catalog.working import validate_paths,empty_patterns
+    validate_paths([*items,*empty_patterns(rows)])
+    tick('load_shards')
     put(WEB/'viewer.js',(TEMPLATE/'viewer.js').read_bytes())
     combined=items+load(D.parent.parent/'block_search.json')
     peers=defaultdict(list)
@@ -136,7 +219,18 @@ def checkpoint(rows,batch):
             put(WEB/(d['short']+'.js'),board)
             put(WEB/(d['short']+'.sheet.js'),pic)
     put(D/'search.json',items)
+    tick('peer_indexes')
     contact(rows,batch)
+    tick('contact_sheet')
     from ..catalog.working import build,missing
     build(items,rows,batch,marked)
+    tick('parts_and_navigation')
     missing(rows)
+    tick('backlog')
+    for item in sorted({r['batch'] for r in rows if r['wave']==batch[0]} | set(refresh)):
+        selected=[r for r in rows if r['batch']==item]
+        if not all(current(r).get('rendered') or current(r)['status']=='blocked' for r in selected):
+            continue
+        proof={r['short']:hash_object(current(r)['artifacts']) for r in selected}
+        put(D/'ready'/(item+'.json'),proof)
+    print(batch,'checkpoint_seconds',stages,flush=True)

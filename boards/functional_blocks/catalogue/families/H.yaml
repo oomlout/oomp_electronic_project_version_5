@@ -1,0 +1,1503 @@
+05aa0a:
+  groups:
+  - - input/touch/at42qt1070
+    - Touch channels
+    - - IC1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - C1
+    - R1–R5 run from JP3 pins 5–1 to G_IN and IN1–4. C1 bypasses VDD.
+  note: Standalone mode with IC1 MODE and reset tied to VDD. Each of five inputs has
+    its own 10 kΩ series resistor. GO and OUT1–4 each share a cathode with a separate
+    470 Ω LED branch.
+  pattern: input
+  refs:
+    IC1: input/touch/at42qt1070
+    R1: analog/series_resistor
+    R2: analog/series_resistor
+    R3: analog/series_resistor
+    R4: analog/series_resistor
+    R5: analog/series_resistor
+06c65d:
+  note: Passive load sensor bridge wiring with four interconnected corner headers.
+    JP5 pin 5 and JP6 pin 6 are open. JP6 also mirrors JP7 TEMP_DAT and rails. No
+    onboard sensor, amplifier or Ethernet electronics.
+  pattern: passive_adapter
+  refs: {}
+0924a4:
+  groups:
+  - - analog/comparator/adjustable/lm393
+    - LM393 threshold
+    - - U1
+      - R4
+      - R2
+      - C1
+      - C2
+    - R4 adjusts POT. R2 pulls D0 high. C1 shunts A0 and C2 bypasses 5V.
+  note: K1 and the 1 mm JST-SH K3 expose A0 and GND for an external element. R1 biases
+    A0. U1 compares A0 with the R4 wiper and drives D0. Fire and light editions share
+    the circuit. The external element is unspecified.
+  pattern: sensor_breakout/analog
+  refs:
+    C1: analog/capacitor
+    C2: power_supply/bypass
+    K3: connector/jst
+    R1: configuration/pullup
+    R2: configuration/output_pullup
+    R4: analog/trimmer
+    U1: analog/comparator/adjustable/lm393
+10c6e0:
+  groups:
+  - - sensor/environmental/mcp9700
+    - Temperature
+    - - U1
+      - C1
+    - C1 bypasses VCC. VO goes directly to the signal tab.
+  note: MCP9700 pin 2 reaches TEMPS0. TEMP+0 and TEMP-0 carry VCC and GND to pins
+    1 and 3. Aliases preserve all three original sew tabs.
+  pattern: sensor_breakout
+  refs:
+    C1: power_supply/bypass
+    U1: sensor/environmental/mcp9700
+12c54e:
+  downgrade:
+    K3: DSHP03TS-S has three separately wired sections from OUT to R4, R5 and R6.
+      A DPDT identity is unsupported.
+  groups:
+  - - sensor/current/acs712
+    - Hall current sensor
+    - - U1
+      - C2
+      - C1
+      - JP1
+      - C3
+    - C1 shunts FILTR. JP1 can add C3 in parallel. C2 shunts VCC.
+  - - analog/amplifier/opa344
+    - Current output
+    - - U2
+      - R2
+      - K3
+      - R4
+      - R5
+      - R6
+      - C5
+    - R2 feeds IN- from VIOUT. K3 selects 10k, 100k and 200k feedback paths. IN+ is
+      on VREF.
+  - - analog/reference_filter
+    - Buffered reference
+    - - U3
+      - R1
+      - R3
+      - C4
+      - C6
+    - R1 and R3 form a divider with C4. U3 OUT and IN- join VREF.
+  note: K1 pins 1 and 2 reach IP- and IP+ respectively, each on two lands. The sheet
+    notes reversed polarity at the inverting stage. K3 selects three feedback paths.
+    The generic ACS712 value does not verify the 30 A suffix.
+  pattern: sensor_breakout/analog
+  refs:
+    C2: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    K3: input/switch
+    U1: sensor/current/acs712
+    U2: analog/amplifier/opa344
+    U3: analog/amplifier/opa344
+15a576:
+  groups:
+  - - controller/microcontroller/stm8l051
+    - Ranging controller
+    - - U2
+      - C5
+      - R21
+    - C5 bypasses +3V3. R21 pulls TRIG to ground.
+  - - programming/reset
+    - Reset network
+    - - R19
+      - C4
+    - R19 biases NRST high. C4 shunts it to GND.
+  - - drive/ultrasonic
+    - Transmit driver
+    - - U5
+      - C7
+      - C8
+      - C9
+      - C17
+      - C10
+    - C7 and C8 span pump pairs. C9 joins V+ to +3V3 and C17 joins V- to GND. C10
+      bypasses VCC.
+  - - sensor/ultrasonic/receiver
+    - Receiver input
+    - - U4
+      - R17
+      - C14
+    - R17 and C14 couple U4 to LMV324 section D.
+  - - analog/amplifier/lmv324
+    - Receive amplifier
+    - - U1
+      - C2
+      - R16
+      - R15
+      - C11
+      - R14
+      - C13
+      - C12
+      - R13
+      - R1
+      - C1
+      - R2
+      - R3
+      - R4
+    - Sections D, B and C feed A. R4 returns INT to A IN+. C2 shunts the supply.
+  - - analog/reference_filter
+    - Receive reference
+    - - R12
+      - R18
+      - C15
+      - C16
+    - 10k divider and two capacitors bias the shared B, C and D noninverting inputs.
+  - - analog/rc_filter
+    - Threshold network
+    - - R10
+      - R7
+      - C3
+      - R9
+    - R10 feeds PB4 from U2. R7 and C3 shunt the node. R9 links the common reference.
+  - - drive/low_side_transistor
+    - Interrupt stage
+    - - Q1
+      - R6
+      - R5
+      - R8
+    - Section A reaches Q1 base through R6. R5 returns base to ground and R8 pulls
+      INT up.
+  note: STM8 PB3 and PB2 expose TRIG and ECHO separately from PC1 and PC0 on J2 and
+    J3. U5 drives U3 across DOUT2 and DOUT1. U4 feeds the LMV324 chain and Q1 returns
+    INT to PB6. ADDR_RST maps to ADDR_RST0 at PB5. J5 is a 3.08 mm SWIM test row.
+  overlay: true
+  pattern: sensor_breakout/i2c
+  refs:
+    ADDR_RST0: test/contact
+    C10: power_supply/bypass
+    C17: power_supply/charge_pump
+    C2: power_supply/bypass
+    C5: power_supply/bypass
+    C7: power_supply/flying_capacitor
+    C8: power_supply/flying_capacitor
+    C9: power_supply/charge_pump
+    J2: connector/i2c/jst_sh
+    J3: connector/i2c/jst_sh
+    Q1: analog/transistor
+    R10: analog/resistor
+    R12: analog/rail_bias
+    R19: programming/reset_bias
+    R21: configuration/pulldown
+    R8: configuration/pullup
+    U1: analog/amplifier/lmv324
+    U2: controller/microcontroller/stm8l051
+    U3: sensor/ultrasonic/transmitter
+    U4: sensor/ultrasonic/receiver
+    U5: drive/ultrasonic
+'161694':
+  groups:
+  - - sensor/gas/mq_series
+    - Gas branch
+    - - U2
+      - UNK1_R1
+    - A1 goes to JP8. A2 reaches HA via 10 kΩ. B1/B2 and HB share JP16 pin 4.
+  - - sensor/light/photoresistor
+    - Light divider
+    - - R7
+      - R5
+    - Photocell and R5 meet at JP6.
+  - - input/switch
+    - Push button
+    - - S1
+      - R1
+    - Switch and 10 kΩ resistor share the signal contact.
+  - - input/switch/reed
+    - Reed switch
+    - - S2
+      - R4
+    - Switch and 10 kΩ resistor share the signal contact.
+  note: Eight separate button, flex, force, reed, TMP36, light, knock and gas circuits.
+    Raw 1_R1 maps to UNK1_R1 at U2.A2 and U2.HA. Gas A1 is separate from A2. MQ-3
+    lands and METHANE_SENSOR name leave the fitted gas device uncertain.
+  pattern: sensor_breakout
+  refs:
+    R7: sensor/light/photoresistor
+    S2: input/switch/reed
+    U2: sensor/gas/mq_series
+    UNK1_R1: analog/resistor
+1ee3a8:
+  note: ADXL362 has separate SPI and interrupt headers. VDDIO and VS share 3.3V and
+    C1. Original P$2/3/5/10/15 pads have no signal assignment.
+  pattern: sensor_breakout
+  refs: {}
+'242986':
+  groups:
+  - - sensor/optical/reflective/qre1113
+    - Timed line sensor
+    - - U1
+      - R1
+      - R2
+      - C1
+    - R2 links OUT to the collector. C1 spans OUT1 and VCC.
+  note: QRE1113 collector OUT1 goes to VCC via C1 and to OUT through R2. R1 feeds
+    the LED. The digital project uses a timing node with no comparator. Compare the
+    5eaea7 pull-up.
+  pattern: sensor_breakout
+  refs:
+    R2: analog/series_resistor
+    U1: sensor/optical/reflective/qre1113
+2545f5:
+  note: MQ137 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open.
+  pattern: sensor_breakout
+  refs: {}
+25e881:
+  downgrade:
+    L1: 0603 ferrite bead. CAD does not establish 600 Ω or 500 mA rating.
+    U2: AD8495ARMZ and reused TP4056M-MSOP8 footprint. Manufacturer attribution in
+      component match unsupported.
+  groups:
+  - - sensor/thermocouple/ad8495
+    - Thermocouple
+    - - U2
+      - R2
+      - R3
+      - R1
+      - C1
+      - C3
+      - C2
+    - R2/R3 feed +IN/−IN, each shunted by 10 nF. C2 spans the inputs. R1 biases K1.1.
+  - - analog/shunt_reference/tl431
+    - Shunt reference
+    - - U1
+      - R4
+    - R4 feeds linked cathode and REF from VCC. This node reaches U2 REF.
+  - - power_supply/ferrite
+    - Supply filter
+    - - L1
+      - C4
+    - L1 joins K2 pin 3 to VCC. C4 connects VCC to GND.
+  note: AD8495ARMZ symbol and input, REF, SEN and OUT nets establish a thermocouple
+    amplifier. TP4056M-MSOP8 is the footprint name. U2 has eight lands with 0.65 mm
+    pitch. K1.1 feeds −IN and K1.2 feeds +IN. TL431 provides the reference.
+  pattern: sensor_breakout
+  refs:
+    R2: analog/series_resistor
+    R3: analog/series_resistor
+    U1: analog/shunt_reference/tl431
+    U2: sensor/thermocouple/ad8495
+2e25e9:
+  downgrade:
+    K2: Male BOM value conflicts with the female 5x2 SMD symbol and footprint. Pitch
+      is 1.27 mm. Verify intended mating part.
+  groups:
+  - - power_supply/switching_converter/tps613222
+    - Sensor boost rail
+    - - U1
+      - L1
+      - C3
+      - C1
+      - C2
+    - L1 spans VCC to SW. C3 bypasses VCC and C1 and C2 bypass 5V.
+  note: K1 VCC feeds L1 and U1 SW. U1 VOUT supplies K2 pins 1 and 10. TX, RX, SET
+    and RESET pass directly. K2 male value conflicts with the 1.27 mm female SMD footprint.
+    Pins 3 and 4 are unused.
+  pattern: sensor_adapter/uart
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    U1: power_supply/switching_converter/tps613222
+3062dd:
+  groups:
+  - - analog/amplifier/ad8232
+    - AD8232 front end
+    - - U1
+      - C5
+      - R3
+      - R4
+      - R5
+      - C2
+      - R15
+    - LA and RA use 180k each. R5 feeds RL, C2 spans RLD and RLDFB and R15 biases
+      SDN.
+  - - configuration/mode
+    - Input bias options
+    - - R17
+      - R1
+      - R2
+      - R18
+      - R19
+      - R20
+    - LA and RA bias can reach 3.3V or SW. R19 and R20 select AC/DC. DNP states are
+      nominal.
+  - - analog/reference_filter
+    - Reference divider
+    - - R10
+      - R14
+      - C7
+    - Two 10M arms and C7 meet REFIN.
+  - - analog/rc_filter
+    - High-pass network
+    - - C4
+      - R11
+      - R12
+      - R13
+      - C6
+    - C4 links HPDRIVE and HPSENSE. R11 to R13 join HPSENSE, SW and IAOUT. C6 links
+      SW to REFOUT.
+  - - analog/rc_filter
+    - Output filter
+    - - R6
+      - R7
+      - C1
+      - C3
+      - R8
+      - R9
+    - R6 and R7 feed OPAMP+. R9 returns SIGNAL_OUT to OPAMP-. C3 and R8 reference
+      REFOUT.
+  note: JP1 and the JP2 jack share LA, RA and RL. R3 and R4 reach the differential
+    input. R5 reaches RLD. R18 and R20 are marked DNP. R17 and R19 are marked zero.
+    SJ4 controls only the SIGNAL_OUT LED return. JP3 also exposes LO+, LO- and SDN.
+  pattern: sensor_breakout/analog
+  refs:
+    C4: analog/rc_filter
+    C5: power_supply/bypass
+    JP2: connector/audio
+    R10: analog/reference_filter
+    R15: configuration/enable_bias
+    R17: configuration/mode
+    R18: configuration/strap
+    R19: configuration/strap
+    R20: configuration/strap
+    R6: analog/rc_filter
+    U1: analog/amplifier/ad8232
+345eb1:
+  groups:
+  - - sensor/motion/adxl377
+    - Axis filters
+    - - U1
+      - C3
+      - C2
+      - C1
+    - 10 nF to ground on each of X, Y and Z in that order.
+  note: U1 pins 5/4/16 and 10 nF per axis match 3c068a. This version also grounds
+    reserved pins 1 and 3, exposes SELFTEST before Z/Y/X, and adds RT9193 from VIN
+    to 3.3V.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/motion/adxl377
+34ad5f:
+  groups:
+  - - sensor/optical/ultraviolet/ml8511
+    - UV sensor
+    - - U1
+      - C1
+      - C2
+      - R1
+    - C1 at TR, C2 at VDD and R1 at EN support U1.
+  note: ML8511 OUT is distinct from TR. C1 returns TR to GND. R1 pulls ENABLE to 3.3V.
+    Only pads 4/5/7/8/10 have nets.
+  pattern: sensor_breakout
+  refs:
+    R1: configuration/enable_pullup
+    U1: sensor/optical/ultraviolet/ml8511
+'359871':
+  groups:
+  - - sensor/motion/accelerometer/adxl33x
+    - Axis filters
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C4
+    - 10 nF to ground on each of X, Y and Z in that order.
+  note: ADXL337 uses the same X/Y/Z pads 5/4/16, 10 nF filters, ST and header order
+    as 3c068a. The center EXP pad and pads 1/3 have no signal assignment.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/motion/accelerometer/adxl33x
+3c068a:
+  groups:
+  - - sensor/motion/adxl377
+    - Axis filters
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C4
+    - 10 nF to ground on each of X, Y and Z in that order.
+  note: ADXL377 uses the same X/Y/Z pads 5/4/16, 10 nF filters, ST and header order
+    as 359871. The center EXP pad and pads 1/3 have no signal assignment. Unlike 345eb1
+    there is no regulator or reserved-pin ground connection.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/motion/adxl377
+3e5315:
+  note: MQ131 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open.
+  pattern: sensor_breakout
+  refs: {}
+40185a:
+  note: MQ2 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open.
+  pattern: sensor_breakout
+  refs: {}
+4ca406:
+  note: MQ138 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open. Compare the second MQ138 project
+    under 69bc0b.
+  pattern: sensor_breakout
+  refs: {}
+4e669e:
+  groups:
+  - - sensor/environmental/sht1
+    - SHT1x sensor
+    - - U1
+      - C1
+    - C1 bypasses VCC to ground. DATA and SCK go to JP1.
+  - - configuration/pullup
+    - Data pull-up
+    - - R1
+      - SJ1
+    - SJ1 can connect the 10 kΩ VCC pull-up to DATA.
+  note: Original sheet describes SHT_15 two-wire serial and explicitly excludes I²C.
+    U1 is marked SHT1X. SJ1 selects the DATA pull-up, with a cut trace described on
+    the sheet. Assembly unknown.
+  pattern: sensor_breakout
+  refs:
+    R1: configuration/pullup
+    U1: sensor/environmental/sht1
+4ed183:
+  groups:
+  - - sensor/heart_rate/rmcm01
+    - Heart rate receiver
+    - - U1
+      - R4
+      - R2
+    - HR and RESET have separate 1k paths to PIC RB0 and RA5.
+  - - clock/crystal
+    - Receiver crystal
+    - - Q1
+      - C1
+      - C2
+    - F32KIN and OSC each have a 9pF load to ground.
+  - - controller/microcontroller/pic16f913
+    - PIC and reset
+    - - U2
+      - R6
+      - C8
+    - MCLR/VPP has a 10k pull-up to 5V. C8 shunts the PIC supply.
+  - - communication/usb_uart/ft232
+    - USB serial bridge
+    - - U3
+      - C11
+      - C14
+      - SJ1
+    - VCC uses 5V and VCCIO shares 3V3OUT. SJ1 is on the FT232 TXD path.
+  - - configuration/mode
+    - PIC options
+    - - SJ2
+      - R7
+      - SJ3
+      - SJ4
+      - SJ5
+      - SJ6
+      - SJ7
+    - OP0 through OP5 each have a ground link. R7 pulls OP0 up to 5V.
+  - - configuration/strap
+    - Programming links
+    - - SJ8
+      - SJ9
+    - PGC and PGD each have a ground link. Check assembly before programming.
+  note: RMCM01 HR reaches PIC RB0 through R4. R2 joins PIC RST to receiver RESET.
+    PIC TX is RX at JP2 and the FT232. SJ1 separates PIC RX from USB-TX despite the
+    NC name. SJ8 and SJ9 can ground programming lines. R9 spans 3.3V and GND. Forty-four
+    via groups lack terminals.
+  pattern: sensor_breakout/uart
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    Q1: clock/crystal
+    R2: programming/reset_series
+    R4: analog/series_resistor
+    R6: programming/reset_bias
+    R7: configuration/pullup
+    R9: power_supply/discharge
+    SJ1: configuration/signal_link
+    SJ2: configuration/strap
+    SJ8: configuration/strap
+    U1: sensor/heart_rate/rmcm01
+    U10: connector/header
+    U2: controller/microcontroller/pic16f913
+    U3: communication/usb_uart/ft232
+'566391':
+  downgrade:
+    U1: SI7211 value and analog title, SI7201 symbol and three SOT-23 lands. Five-pin
+      match conflicts.
+  groups:
+  - - sensor/magnetic/si7211
+    - Hall sensor
+    - - U1
+      - C1
+    - C1 bypasses VCC at U1. OUT reaches K1 directly.
+  note: Analog Hall project. K1 pin 2 joins U1 OUT directly. C1 across VCC and GND.
+    SI7211-B-00-IV value conflicts with SI7201-B-06-IV symbol and five-pin candidate.
+    Confirm fitted device.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/magnetic/si7211
+5a084e:
+  groups:
+  - - analog/comparator/adjustable/lm393
+    - LM393 threshold
+    - - U1
+      - R4
+      - R2
+      - C1
+      - C2
+    - R4 adjusts POT. R2 pulls D0 high. C1 shunts A0 and C2 bypasses 5V.
+  note: K1 and the 1 mm JST-SH K3 expose A0 and GND for an external element. R1 biases
+    A0. U1 compares A0 with the R4 wiper and drives D0. Fire and light editions share
+    the circuit. The external element is unspecified.
+  pattern: sensor_breakout/analog
+  refs:
+    C1: analog/capacitor
+    C2: power_supply/bypass
+    K3: connector/jst
+    R1: configuration/pullup
+    R2: configuration/output_pullup
+    R4: analog/trimmer
+    U1: analog/comparator/adjustable/lm393
+5eaea7:
+  groups:
+  - - sensor/optical/reflective/qre1113
+    - Line sensor
+    - - U1
+      - R1
+      - R2
+    - R1 feeds the LED from 5V. R2 biases the collector output.
+  note: QRE1113 anode is fed via R1 and collector pulled up via R2. Emitter and cathode
+    return to GND. JP1 uses three surface pads 2.54 mm apart. Compare 242986 with
+    a timing capacitor.
+  pattern: sensor_breakout
+  refs:
+    JP1: connector/header
+    R2: configuration/output_pullup
+    U1: sensor/optical/reflective/qre1113
+5ed95c:
+  groups:
+  - - sensor/environmental/soil_moisture
+    - Soil readout
+    - - Q1
+      - R2
+      - R1
+    - R2 feeds one probe from VCC. The second reaches Q1 base. R1 loads SIG.
+  note: PROBE1 at Q1 base and PROBE2 at R2 each have two polygons and 21 vias. SIG
+    is the emitter with R1 to GND. Q1 value 2N3904 conflicts with MMBT2222A symbol.
+    JP1 is DNP and reverses SIG/VCC order relative to JP2. R1 is marked 10k despite
+    the 100OHM library name.
+  pattern: sensor_breakout
+  refs:
+    JP1: connector/header
+    JP2: connector/terminal
+    Q1: sensor/environmental/soil_moisture
+5ff92d:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+63c019:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+640a48:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+69b36d:
+  groups:
+  - - power_supply/linear_regulator/se5218
+    - PIR supply
+    - - U2
+      - C1
+      - C2
+      - JP1
+    - C1 bypasses VIN and EN after JP1. C2 shunts 3V3 at VOUT.
+  - - analog/transistor
+    - Trigger stage
+    - - Q1
+      - R2
+      - Q2
+      - R4
+    - TRIG joins Q1 drain, R2 and Q2 base. Q2 collector connects through R4 to the
+      timing node.
+  - - clock/timer/ne555
+    - Delay circuit
+    - - U3
+      - R1
+      - R3
+      - C5
+      - C4
+      - C3
+    - THRESH and DISCH share C5 and the R3 and R1 charging path. C4 bypasses CONT
+      and C3 bypasses 5V.
+  note: AM312 REL reaches Q1 gate. The NE555 OUT is separate. JP1 links 5V to U2 VIN
+    and EN. JP2 spans 5V and 3V3. Q2 is drawn as PNP with emitter grounded. Confirm
+    polarity, R1 value versus footprint and link states. K2 is a pinless PIR lens.
+  pattern: sensor_breakout
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    Q1: analog/transistor
+    R1: analog/trimmer
+    U1: sensor/motion/am312
+    U2: power_supply/linear_regulator/se5218
+    U3: clock/timer/ne555
+69bc0b:
+  note: MQ138 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open. Compare the second MQ138 project
+    under 4ca406.
+  pattern: sensor_breakout
+  refs: {}
+6af9ea:
+  groups:
+  - - analog/converter/hx711
+    - Load cell converter
+    - - U1
+      - C3
+      - C5
+      - C6
+    - VSUP and DVDD share VCC. C3 shunts VBG separately from C5 and C6.
+  - - power_supply/linear_regulator
+    - AVDD pass stage
+    - - Q1
+      - R3
+      - R4
+    - Q1 emitter is on VCC and collector on AVDD. R3 and R4 form the VFB tap.
+  - - power_supply/rc_filter
+    - Bridge excitation
+    - - R5
+      - C1
+      - C2
+    - R5 feeds K1 pin 5 from AVDD. Both capacitors shunt pin 5 to ground.
+  - - analog/rc_filter/differential
+    - Channel A filter
+    - - R1
+      - R2
+      - C4
+    - C4 spans INNA- and INPA+ on the converter side of R1 and R2.
+  note: K1 carries channel A through two 100 ohm resistors and excitation from AVDD
+    via R5. K2 feeds channel B directly. K3 carries PD_SCK and DOUT, with no SPI selection
+    established. BASE drives Q1 and the R3 and R4 divider returns to VFB.
+  pattern: sensor_breakout
+  refs:
+    C3: analog/reference_filter
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    Q1: analog/transistor
+    R1: analog/series_resistor
+    R2: analog/series_resistor
+    R5: power_supply/series_resistor
+    U1: analog/converter/hx711
+'761310':
+  groups:
+  - - sensor/optical/alspt19
+    - Ambient light
+    - - U1
+      - R1
+    - R1 loads the emitter with 10 kΩ to ground.
+  note: ALS-PT19 collector on VCC and emitter on OUT. R1 returns OUT to GND, like
+    the TEMT6000 topology on 78439c.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/optical/alspt19
+78439c:
+  groups:
+  - - sensor/optical/temt6000
+    - Ambient light
+    - - U1
+      - R1
+    - U1 emitter drives S with a 10 kΩ load to GND.
+  note: TEMT6000 collector on VCC, emitter on S with R1 to GND. Same 10 kΩ load as
+    be8523 with a different rail naming and header. BASE land is unassigned.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/optical/temt6000
+7e0ec4:
+  groups:
+  - - sensor/optical/infrared_receiver
+    - IR receiver
+    - - X1
+      - C1
+    - X1 pins 1 and 4 return to ground. C1 spans VIN and ground.
+  note: TSSP77038TR OUT is SIGNAL on both headers and X4. D1 links to SIGNAL via SJ2,
+    D2 to VIN via SJ1. VEML7700 land name alone cannot identify X1. Jumper states
+    unknown.
+  pattern: sensor_breakout
+  refs:
+    X1: sensor/optical/infrared_receiver
+    X4: connector/jst
+84104e:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+8af079:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+90b439:
+  groups:
+  - - sensor/thermocouple/max31856
+    - Thermocouple converter
+    - - U2
+      - C4
+      - C5
+    - AVDD and DVDD share 3.3V with two shunt capacitors.
+  - - analog/rc_filter/differential
+    - Thermocouple filter
+    - - R1
+      - R2
+      - C1
+      - C2
+      - C3
+    - 100 ohms per lead, C2 across T+ and T- and C1 and C3 to GND.
+  - - level_translation/diode
+    - SPI input networks
+    - - D1
+      - R5
+      - D2
+      - R4
+      - D3
+      - R3
+    - CS, SCK and SDI use separate diodes and 10k pull-ups to 3.3V.
+  note: THERM- reaches BIAS before R1. SDI uses D3 to reach the net called SDO_3V
+    at U2 SDI. SDO is direct. DRDY and FAULT reach JP1. Diode networks do not establish
+    voltage ratings.
+  pattern: sensor_breakout/spi
+  refs:
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    D1: level_translation/diode
+    D2: analog/diode
+    D3: analog/diode
+    R1: analog/rc_filter/differential
+    R2: analog/series_resistor
+    R3: configuration/pullup
+    R4: configuration/pullup
+    R5: configuration/pullup
+    U2: sensor/thermocouple/max31856
+    X1: connector/terminal
+9228d8:
+  groups:
+  - - sensor/current/acs723
+    - Current sensor
+    - - U1
+      - C2
+      - C1
+    - C2 at VIOUT and C1 on VCC both return to ground.
+  - - configuration/mode
+    - Bandwidth
+    - - JP1
+      - R1
+    - R1 pulls BW_SEL to VCC. JP1 links to ground if closed.
+  note: ACS723 IP+ pair reaches J2 and J3 pin 2. IP− goes to J4 and J3 pin 1. C2 loads
+    VIOUT, exported directly here and amplified on e9043f. JP1 state unknown.
+  pattern: sensor_breakout
+  refs:
+    J2: connector/electrical_standoff
+    J4: connector/electrical_standoff
+97405e:
+  groups:
+  - - sensor/motion/icm20948
+    - IMU and bypass
+    - - U2
+      - C2
+      - C1
+      - C3
+    - C1 and C2 shunt 1.8V. C3 shunts REGOUT separately.
+  - - connector/i2c/qwiic
+    - Qwiic ports
+    - - J1
+      - J2
+    - VIN, GND, SCL/SCLK and SDA/SDI repeat at both ports.
+  - - level_translation/mosfet/dual_channel
+    - Primary bus
+    - - Q6
+      - Q8
+      - R14
+      - R16
+    - Sources and gate bias use the 1.8V domain. Drains reach the VIN side.
+  - - level_translation/mosfet/dual_channel
+    - Auxiliary bus
+    - - Q10
+      - Q12
+      - R18
+      - R20
+    - Sources and gate bias use the 1.8V domain. Drains reach the VIN side.
+  - - level_translation/mosfet/dual_channel
+    - CS and AD0/SDO
+    - - Q2
+      - Q4
+      - R10
+      - R12
+      - R11
+      - R13
+    - Sources and gate bias use the 1.8V domain. Drains reach the VIN side.
+  - - level_translation/mosfet/dual_channel
+    - FSYNC and INT
+    - - Q14
+      - Q16
+      - R22
+      - R24
+      - R23
+      - R25
+    - Sources and gate bias use the 1.8V domain. Drains reach the VIN side.
+  - - communication/i2c/pullups
+    - Auxiliary pull-ups
+    - - R19
+      - R21
+      - JP3
+    - AUX_DA_VIN and AUX_CL_VIN have separate 2.2k paths via JP3 to VIN.
+  note: J3 combines the primary bus with CS and AD0/SDO for SPI. The sheet excludes
+    SPI with JP2 grounded. J4 carries the auxiliary I2C pair, FSYNC and INT. All eight
+    MOSFET gates share 1.8V. JP3 and JP4 control separate VIN pull-up pairs. J3 and
+    J4 are marked NO_POP.
+  pattern: sensor_breakout/i2c
+  refs:
+    C3: power_supply/bypass
+    J1: connector/i2c/qwiic
+    JP2: configuration/address
+    Q10: level_translation/mosfet
+    Q12: level_translation/mosfet
+    Q14: level_translation/mosfet
+    Q16: level_translation/mosfet
+    Q2: level_translation/mosfet
+    Q4: level_translation/mosfet
+    Q6: level_translation/mosfet
+    Q8: level_translation/mosfet
+    R10: configuration/pullup
+    R11: configuration/pullup
+    R12: configuration/pullup
+    R13: configuration/pullup
+    R14: configuration/pullup
+    R16: configuration/pullup
+    R18: configuration/pullup
+    R19: communication/i2c_pullup
+    R20: configuration/pullup
+    R21: communication/i2c_pullup
+    R22: configuration/pullup
+    R23: configuration/pullup
+    R24: configuration/pullup
+    R25: configuration/pullup
+    U2: sensor/motion/icm20948
+994c76:
+  groups:
+  - - sensor/motion/pir
+    - PIR element
+    - - U2
+      - R5
+      - C5
+      - C6
+    - R5 and C5 shunt S at OP1_P. C6 shunts VREF at D.
+  - - sensor/motion/ncs36000
+    - PIR signal processing
+    - - U1
+      - R1
+      - C1
+      - R2
+      - C2
+    - OP1_N has a series RC return. R2 and C2 span OP1_N and OP1_O.
+  - - analog/rc_filter
+    - Second stage
+    - - R4
+      - C4
+      - R3
+      - C3
+    - OP1_O couples via C3 and R3 to OP2_N, with R4 and C4 to A_OUT.
+  - - clock/oscillator/rc
+    - OSC timing
+    - - R7
+      - R6
+      - C7
+    - R7 and R6 run from VCC to OSC. C7 returns OSC to ground.
+  note: U2 S feeds OP1_P. U1 OP2_O and OUT reach both the 2 mm J2 and 2.54 mm J8.
+    S1 can ground MODE. Its SPDT symbol names an SPST footprint with the third signal
+    unassigned. SJ1 controls LED_EN. R7 adjusts the OSC network.
+  pattern: sensor_breakout/analog
+  refs:
+    C7: clock/capacitor
+    J2: connector/jst
+    R4: analog/trimmer
+    R7: analog/trimmer
+    SJ1: configuration/enable
+    U1: sensor/motion/ncs36000
+    U2: sensor/motion/pir
+995e57:
+  downgrade:
+    JP1: Single 2 mm drill versus 1.016 mm on JP4/5. No pitch or header identity established.
+    JP2: Single 2 mm drill versus 1.016 mm on JP4/5. No pitch or header identity established.
+  groups:
+  - - sensor/current/acs712
+    - Current sensor
+    - - U1
+      - C5
+      - C4
+    - C5 connects FILT to ground. C4 spans the supply beside U1.
+  - - analog/amplifier/opa344
+    - Gain and offset
+    - - U2
+      - R2
+      - R3
+      - R1
+      - C1
+      - R4
+      - C2
+      - C3
+    - R3 varies input resistance and R4 sets the reference. Feedback uses 47 kΩ and
+      100 pF.
+  note: JP1/JP4 share IP+ and JP2/JP5 share IP−. C5 at FILT differs from the VIOUT
+    load on e9043f. R2 and R3 feed U2 −IN. R4/C2 set +IN bias. R1/C1 return VO. C4
+    and C3 bypass near U1 and U2.
+  pattern: sensor_breakout
+  refs:
+    R3: analog/trimmer
+    R4: analog/trimmer
+    U2: analog/op_amp
+9cd6a6:
+  groups:
+  - - sensor/gas/mics5524
+    - Gas sensor
+    - - U1
+      - R1
+      - R2
+    - R1 returns HEATER to GND. R2 loads AOUT.
+  - - power_supply/load_switch
+    - Sensor supply
+    - - Q1
+      - R3
+    - ENABLE drives Q1 gate with R3 to ground. Source is on 5.0V.
+  note: MiCS-5524 F/G share Q1 drain, C goes through R1 to GND and D drives AOUT with
+    R2 to GND. Q1 gate ENABLE has R3 to GND. Original schematic, PCB and cache retain
+    U1.K alone on N$1.
+  overlay: true
+  pattern: sensor_breakout
+  refs:
+    Q1: power_supply/load_switch
+    R3: configuration/enable_pulldown
+    U1: sensor/gas/mics5524
+a26beb:
+  groups:
+  - - sensor/optical/temt6000
+    - Ambient light
+    - - U2
+      - R11
+    - R11 returns the emitter to GND. Collector is on 3.3V.
+  - - indicator/rgb_led
+    - RGB branches
+    - - D1
+      - R8
+      - R10
+      - R9
+    - Separate 200/100/100 Ω feeds for red, green and blue share one cathode at GND.
+  note: U$23 accesses MCP9700 VO and U$24 accesses the TEMT6000 emitter with R11 to
+    ground. U$10/15/14 reach red/green/blue via R8/10/9. Each full GATOR terminal
+    maps one pin to two pads.
+  pattern: sensor_breakout
+  refs:
+    D1: indicator/rgb_led
+    U$10: connector/contact
+    U$11: connector/contact
+    U$12: connector/contact
+    U$14: connector/contact
+    U$15: connector/contact
+    U$19: connector/contact
+    U$22: connector/contact
+    U$23: connector/contact
+    U$24: connector/contact
+    U$25: connector/contact
+    U$26: connector/contact
+    U$35: connector/contact
+    U2: sensor/optical/temt6000
+    U3: sensor/environmental/mcp9700
+abd0ec:
+  groups:
+  - - sensor/optical/tcrt5000
+    - Reflectance sensor
+    - - U1
+      - R1
+      - R3
+    - R1 feeds U1 A from 5V. R3 biases Coll on A0.
+  - - analog/comparator/adjustable/lm393
+    - LM393 threshold
+    - - U2
+      - R2
+      - R4
+      - C1
+      - C2
+    - R2 adjusts POT. R4 pulls D0 high. C1 shunts A0 and C2 bypasses 5V.
+  note: U1 collector and R3 meet A0. R1 feeds the emitter LED. Both U1 cathode and
+    E return to GND. LM393 pin 3 reads A0 and pin 2 reads the R2 wiper. D0 drives
+    a separate indicator branch.
+  pattern: sensor_breakout/analog
+  refs:
+    C1: analog/capacitor
+    C2: power_supply/bypass
+    R1: analog/series_resistor
+    R2: analog/trimmer
+    R3: configuration/pullup
+    R4: configuration/output_pullup
+    U1: sensor/optical/tcrt5000
+    U2: analog/comparator/adjustable/lm393
+ac9e2d:
+  groups:
+  - - sensor/magnetic/si7201
+    - Hall sensor
+    - - U1
+      - C1
+    - C1 bypasses VCC at U1. OUT reaches K1 directly.
+  note: Digital Hall project. K1 pin 2 joins U1 OUT directly. C1 across VCC and GND.
+    SI7201-B-06-IV value and symbol agree. Pin order matches 566391, whose U1 value
+    differs.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/magnetic/si7201
+b08476:
+  groups:
+  - - sensor/optical/reflective/tcrt1000
+    - Reflective sensor
+    - - OP1
+      - R2
+      - R5
+      - R4
+      - C1
+    - R2/R5 feed the emitter LED. R4 biases the detector. C1 spans VIN and GND.
+  note: OP1 collector SIGNAL has a 10 kΩ pull-up and optional D1 path via SJ2. R5
+    wiper takes VIN through the adjustable branch and R2 to LEDA. R5 pin 1 is open.
+    SJ1 controls the separate power LED.
+  pattern: sensor_breakout
+  refs:
+    OP1: sensor/optical/reflective/tcrt1000
+    R4: configuration/output_pullup
+    R5: analog/trimmer
+    X4: connector/jst
+b0906a:
+  groups:
+  - - sensor/environmental/tmp235
+    - Temperature
+    - - X1
+      - C1
+    - C1 across VIN and GND. X1 pin 3 drives SIGNAL.
+  note: TMP235 VOUT reaches JP1 pin 1 and X4 pin 3. SJ1 links the R3/D2 power branch.
+    X1 lands 1/5 and X4 NC lands have no assigned net.
+  pattern: sensor_breakout
+  refs:
+    X4: connector/jst
+b77209:
+  groups:
+  - - sensor/thermocouple/max31850
+    - Thermocouple
+    - - U1
+      - FB1
+      - FB2
+      - C3
+    - X1 pin 1 via FB1 to T+, pin 2 via FB2 to T−. C3 is differential.
+  - - configuration/address
+    - Address links
+    - - SJ1
+      - SJ2
+      - SJ3
+      - SJ4
+    - Centres A0–A3 can each select GND or DATA.
+  note: MAX31850 DQ reaches DATA. X1 feeds separate ferrites and C3 spans T+ and T−.
+    Each AD0–3 jumper centre lies between GND and DATA. Original layer 16 and cached
+    B.Cu strokes overlap centres and GND lands on SJ1–4, on A0 then N$3–5. Logical
+    assignments remain separate. Physical continuity and cuts are unverified.
+  pattern: sensor_breakout
+  refs:
+    FB1: analog/input_filter
+    FB2: analog/input_filter
+    SJ1: configuration/address
+    SJ2: configuration/address
+    SJ3: configuration/address
+    SJ4: configuration/address
+    U1: sensor/thermocouple/max31850
+    X1: connector/terminal
+b855dc:
+  groups:
+  - - sensor/environmental/soil_moisture
+    - Soil readout
+    - - Q1
+      - R2
+      - R1
+    - R2 feeds one probe from VCC. The second reaches Q1 base. R1 loads SIG.
+  note: PROBE1 at Q1 base and PROBE2 at R2 each have two polygons and 21 vias. SIG
+    is the emitter with R1 to GND. Q1 value 2N3904 conflicts with MMBT2222A symbol.
+    Three clip contacts replace the polar and screw options on 5ed95c. D2 cathode
+    is on VCC and anode on GND.
+  pattern: sensor_breakout
+  refs:
+    D2: protection/zener
+    J1: connector/contact
+    J2: connector/contact
+    J3: connector/contact
+    Q1: sensor/environmental/soil_moisture
+bd334a:
+  groups:
+  - - input/touch/at42qt1012
+    - Touch sensing
+    - - U1
+      - SW1
+      - R1
+      - C1
+      - C3
+      - R4
+      - R3
+    - Electrode, series resistance, sampling capacitor and VDD bypass.
+  - - indicator/activity
+    - Touch LED
+    - - LED1
+      - R2
+      - SJ1
+    - SJ1 links OUT to LEDA. LED1 cathode returns through R2.
+  note: AT42QT1012 uses SW1 as an electrode through R1 to SNSK. C1 spans both sense
+    nodes. R4 loads SNS, R3 pulls OUT down. SJ2 can ground TIME. Jumper states unverified.
+  pattern: input
+  refs:
+    SJ1: configuration/signal_link
+    SJ2: configuration/timing
+    SW1: input/touch
+    U1: input/touch/at42qt1012
+bd376e:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+be8523:
+  groups:
+  - - sensor/optical/temt6000
+    - Ambient light
+    - - U1
+      - R1
+    - U1 emitter drives LIGHTS0 with R1 to LIGHT-0.
+  note: TEMT6000 collector is on + and emitter on S with R1 to −. Same 10 kΩ load
+    as 78439c with sew tabs and different supply names. BASE is unassigned.
+  pattern: sensor_breakout
+  refs:
+    U1: sensor/optical/temt6000
+c9afe0:
+  groups:
+  - - sensor/thermocouple/max31855
+    - Thermocouple
+    - - U1
+      - L2
+      - L1
+      - C2
+      - C1
+      - R1
+    - C2 spans T+ and T−. C1 bypasses VCC and R1 pulls CS up.
+  note: MAX31855K exposes read-only SPI on a DNP header. JP2 + and − reach TP1 and
+    TP2 then L2 and L1 respectively. The inductors are marked 470OHM. Clip pads have
+    no nets.
+  pattern: sensor_breakout
+  refs:
+    JP2: connector/sensor
+    L1: analog/input_filter
+    L2: analog/input_filter
+    R1: configuration/pullup
+    U1: sensor/thermocouple/max31855
+cfe2b9:
+  groups:
+  - - sensor/motion/accelerometer/adxl33x
+    - Axis filters
+    - - U$4
+      - C4
+      - C3
+      - C1
+      - C2
+    - 100 nF to ground on each of X, Y and Z in that order.
+  note: ADXL335 pins 12/10/8 have 100 nF to ground as in ff6864. C2 bypasses VCC directly.
+    Six host contacts expose one rail and ST at pin 1.
+  pattern: sensor_breakout
+  refs:
+    C2: power_supply/bypass
+    U$4: sensor/motion/accelerometer/adxl33x
+d22f82:
+  groups:
+  - - input/touch/at42qt1010
+    - Touch sensing
+    - - U1
+      - SW1
+      - R1
+      - C1
+      - C3
+    - Electrode, series resistance, sampling capacitor and VDD bypass.
+  - - indicator/activity
+    - Touch LED
+    - - LED1
+      - R2
+      - SJ1
+    - SJ1 links OUT to LEDA. LED1 cathode returns through R2.
+  note: AT42QT1010 uses SW1 as an electrode through R1 to SNSK. C1 spans both sense
+    nodes. SJ2 pads 1 and 2 and U1 SYNC/MODE already share VDD. Pad 3 is GND. Do not
+    assume selectable mode.
+  pattern: input
+  refs:
+    SJ1: configuration/signal_link
+    SJ2: configuration/mode
+    SW1: input/touch
+    U1: input/touch/at42qt1010
+d27863:
+  groups:
+  - - sensor/environmental/soil_moisture
+    - Soil readout
+    - - Q1
+      - SOIL2
+      - R1
+      - SOIL1
+      - R2
+    - Q1 collector and R1 share V+. R2 loads the sensed emitter.
+  note: SOIL1 receives V+ via R1. Separate SOIL2 goes to Q1 base. SIGNAL is Q1 emitter
+    with R2 to GND, shared by CN1 and TP2. No conductive path assumed between probes.
+  pattern: sensor_breakout
+  refs:
+    CN1: connector/jst
+    Q1: sensor/environmental/soil_moisture
+    SOIL1: connector/contact
+    SOIL2: connector/contact
+    TP1: connector/contact
+    TP2: connector/contact
+    TP3: connector/contact
+d2d359:
+  note: ACS712 IP+ pair on JP1 and IP− pair on JP2 are separate from the supply and
+    output header. No onboard FILT capacitor appears, unlike 995e57.
+  pattern: sensor_breakout
+  refs:
+    JP1: connector/electrical_standoff
+    JP2: connector/electrical_standoff
+d6cbe3:
+  downgrade:
+    D1: Source specifies 1N4148 in SOD-323. Exact onsemi WS suffix unconfirmed.
+    D2: Source specifies 1N4148 in SOD-323. Exact onsemi WS suffix unconfirmed.
+    D3: Source specifies 1N4148 in SOD-323. Exact onsemi WS suffix unconfirmed.
+  groups:
+  - - level_translation/diode
+    - Clock diode
+    - - D2
+      - R1
+    - Diode cathode faces JP2. Sensor-side anode has 10 kΩ to +3V3.
+  - - level_translation/diode
+    - Data diode
+    - - D3
+      - R4
+    - Diode cathode faces JP2. Sensor-side anode has 10 kΩ to +3V3.
+  note: BMP183 SDO reaches JP2 directly. SCK and SDI have sensor-side pull-ups to
+    +3V3, CS has a diode only. U2 EN follows +5V. Generic 1N4148 markings do not establish
+    vendor or suffix.
+  pattern: sensor_breakout
+  refs:
+    D1: level_translation/diode
+    D2: level_translation/diode
+    D3: level_translation/diode
+    R1: configuration/pullup
+    R4: configuration/pullup
+dcf927:
+  groups: []
+  note: MQ-X matches the 8a0ace terminal groups. U1 heater pins 2 and 5 span 5V and
+    GND. Pins 4 and 6 feed the 10k load and LM393 input on AO. D0 shares R3 and the
+    LED. The project name alone does not identify the fitted gas sensor.
+  pattern: sensor_breakout
+  refs: {}
+dd98c7:
+  groups:
+  - - sensor/environmental/mpl115a1
+    - SPI pressure
+    - - U1
+      - C1
+      - C2
+    - Separate 1 µF capacitors return CAP and VDD to ground.
+  note: U1 MPL115A dual-labelled pins 5/6/7 route as CSN, DOUT and DIN with SCLK,
+    supporting the SPI A1 project. C1 is on CAP, C2 on VDD. Exact suffix remains project
+    evidence.
+  pattern: sensor_breakout
+  refs:
+    C2: power_supply/bypass
+    U1: sensor/environmental/mpl115a1
+dda2cc:
+  groups:
+  - - sensor/thermal/max31865
+    - RTD converter
+    - - U1
+      - R1
+      - C3
+      - C1
+    - R1 spans REFIN+ and REFIN-. C3 spans RTDIN+ and RTDIN-. C1 bypasses DVDD.
+  - - power_supply/filter
+    - Analog supply
+    - - FB1
+      - C2
+    - FB1 separates VDD and U1 pin 20. C2 shunts the pin 20 side to ground.
+  - - level_translation/diode
+    - SPI input networks
+    - - D3
+      - R7
+      - D2
+      - R8
+      - D1
+      - R6
+    - CS, SCLK and SDI use separate diodes and 10k pull-ups to VDD.
+  - - configuration/strap
+    - Positive RTD links
+    - - SJ1
+      - SJ3
+    - SJ1 selects FORCE2. SJ3 can join FORCE+ and RTDIN+.
+  note: SJ1 selects FORCE2 to GND or FORCE+. SJ3 and SJ4 link force and sense pairs.
+    The drawing mentions absent SJ2 and gives 400 ohms as an example while R1 reads
+    430 or 4300 ohms. Assembly and RTD variant remain open. R8 biases SPI clock.
+  pattern: sensor_breakout/spi
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    D1: analog/diode
+    D2: analog/diode
+    D3: level_translation/diode
+    FB1: power_supply/filter
+    R1: analog/resistor
+    R6: configuration/pullup
+    R7: configuration/pullup
+    R8: configuration/pullup
+    SJ1: configuration/strap
+    U1: sensor/thermal/max31865
+    X1: connector/terminal
+    X2: connector/terminal
+e0ccdb:
+  note: MQ136 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open.
+  pattern: sensor_breakout
+  refs: {}
+e9043f:
+  groups:
+  - - sensor/current/acs723
+    - Current sensor
+    - - U1
+      - C5
+      - C4
+      - C3
+    - C5 loads VIOUT. Both rail capacitors share VCC/GND near U1.
+  - - analog/amplifier/opa344
+    - Gain and offset
+    - - U2
+      - R2
+      - VR1
+      - R1
+      - C1
+      - VR2
+      - C2
+    - Adjustable input resistance and reference with 22 kΩ and 100 pF feedback.
+  - - configuration/mode
+    - Bandwidth
+    - - JP1
+      - R5
+    - R5 pulls BW_SEL to VCC. JP1 links to ground if closed.
+  note: J1 and J2 are current standoffs. VIOUT goes to R2/VR1 and C5. OPA344 feedback
+    R1/C1 returns VO to −IN. VR2/C2 set +IN bias. JP1 can ground BW_SEL against R5.
+    Both C3/C4 are by U1.
+  pattern: sensor_breakout
+  refs:
+    J1: connector/electrical_standoff
+    J2: connector/electrical_standoff
+    U2: analog/op_amp
+    VR1: analog/trimmer
+    VR2: analog/trimmer
+ef5a9d:
+  groups:
+  - - clock/timer/tlc555
+    - Sensor oscillator
+    - - U1
+      - R3
+      - R4
+      - C4
+      - C2
+      - C3
+    - R3 and R4 meet DISCH. TRIG and THRES share C4. C2 shunts CONT and C3 shunts
+      VCC.
+  - - sensor/capacitive/soil
+    - Probe and detector
+    - - PAD1
+      - PAD2
+      - R2
+      - D1
+      - R1
+      - C1
+    - PAD1 reaches D1 anode. R1 and C1 return VSEN to the PAD2 ground net.
+  - - analog/amplifier/sgm358
+    - Differential stage
+    - - U2
+      - R5
+      - R6
+      - R7
+      - R9
+      - R10
+      - R11
+      - C8
+    - R5 takes VSEN to IN+. R6 and R7 return IN+ to GND. R10 and R11 feed OUT back
+      to IN-.
+  - - analog/reference_filter
+    - Offset trimmer
+    - - R8
+      - C7
+    - C7 shunts the wiper feeding R9 on the IN- branch.
+  note: TLC555 drives PAD1 and D1 via R2. PAD2 is grounded. D1 feeds VSEN and R5 feeds
+    IN+. The SGM358 is an amplifier with the second section strapped as a grounded
+    follower. K1 taps OUTA. Sensor calibration is unknown.
+  pattern: sensor_breakout/analog
+  refs:
+    C3: power_supply/bypass
+    C8: power_supply/bypass
+    PAD1: connector/contact
+    PAD2: connector/contact
+    R8: analog/trimmer
+    U1: clock/timer/tlc555
+    U2: analog/amplifier/sgm358
+f15ec6:
+  note: MQ214 project with generic MQ-X value. All four circuit groups match 8a0ace.
+    R1 and C1 load AO. LM393 compares AO to POT, with R3 pulling D0 high and R4 feeding
+    D1 from D0. Second comparator pins 5–7 are open.
+  pattern: sensor_breakout
+  refs: {}
+ff6864:
+  note: ADXL335 project, generic ADXL33X symbol as in 43ba0d. X/Y/Z at pins 12/10/8
+    each have 100 nF as on cfe2b9. Here +5V feeds LP298XS and EN, +3V3 feeds VS. IC2
+    BYP is open.
+  pattern: sensor_breakout
+  refs: {}

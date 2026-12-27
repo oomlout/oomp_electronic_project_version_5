@@ -1,0 +1,6895 @@
+00503b:
+  groups:
+  - - display/panel/spi_tft/160x80
+    - TFT and light
+    - - U$2
+      - R1
+    - IC2 drives TFT reset and reaches LEDK through R1. LEDA takes 3.3V.
+  note: Panel value says 0.9 inch, footprint 0.96 inch. Both give 160x80. Confirm
+    fit. SJ1 to SJ6 select CS and DC. SJ8 and SJ9 strap IC2.
+  overlay: true
+  pattern: display_breakout/spi
+  refs:
+    MS1: connector/header/feather
+    R7: programming/debug_bias
+    SJ1: configuration/chip_select
+    SJ2: configuration/signal_link
+    SJ3: configuration/chip_select
+    SJ4: configuration/signal_link
+    SJ5: configuration/chip_select
+    SJ6: configuration/signal_link
+    SW1: programming/reset
+    U$2: display/panel/spi_tft/160x80
+00896c:
+  groups:
+  - - configuration/mode
+    - Select bias
+    - - D2
+      - R5
+    - R5 biases CS_3V. D2 links the host CS contact.
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: LPS22 shares the translated clock and data lines. D2 and R5 set the CS path.
+    Check SJ1 for SDO/ADR bias.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: configuration/mode
+    SJ1: configuration/address
+    U$2: sensor/environmental/lps22
+'021764':
+  groups: []
+  note: RXD_5V reaches the biased RXD branch through D1. SW1 drives PAIR_BTN via R5.
+    RTS and ACT_LED use separate LEDs.
+  pattern: radio/keyboard
+  refs:
+    U1: communication/radio/bluetooth
+02bdc7:
+  groups:
+  - - sensor/optical/tmf8820
+    - TMF8820
+    - - U$1
+      - C1
+      - C2
+      - C3
+    - Three supply pins share 3.3V and three 0.1 uF bypasses.
+  note: U$1 is TMF8820. PRODUCT_IDENT_NO_SILK has isolated artwork lands. J2 and J3
+    split the controls. Check I2C0 bias links.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R2: configuration/enable_pullup
+    U$1: sensor/optical/tmf8820
+0322ac:
+  groups: []
+  note: The light sensor reads APDS-9301 despite ADDR_TSL2561. JP1–3 set addresses.
+    Verify the NTC link.
+  pattern: sensor_shield/i2c
+  refs:
+    B1: connector/host/esp32
+    J1: connector/modular
+    J2: connector/modular
+    J7: connector/terminal
+    JP1: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+037c7e:
+  downgrade:
+    FB1: FERRITE gives no impedance or current rating for the suggested bead.
+  groups:
+  - - analog/converter/mcp3421
+    - Differential ADC
+    - - U$9
+      - C4
+    - C4 bypasses VDD on the ADC side of FB1.
+  note: FB1 separates VCC and ADC VDD. VIN+ and VIN- reach terminal X1 and JP1 in
+    the same order. R1 also serves D1.
+  pattern: analog/adc
+  refs:
+    U$9: analog/converter/mcp3421
+03d93b:
+  groups:
+  - - power_supply/charge_pump/ap3602
+    - AP3602 pump
+    - - IC3
+      - C2
+      - C1
+      - C3
+    - C2 bypasses VIN and C1 bypasses 5V. C3 spans C+ and C-.
+  - - communication/buffer/74hct245
+    - Pixel buffer
+    - - U1
+      - R1
+      - R2
+    - A1 to A8 take NEO_IN0 to 7. B outputs pass through the two packs.
+  note: U1 T/R is high and OE is grounded. R1 and R2 are 100 ohm series packs. CN2
+    takes channels 0 to 3 and CN1 takes 4 to 7.
+  pattern: lighting/level_shifter
+  refs:
+    IC3: power_supply/charge_pump/ap3602
+    U1: communication/buffer/74hct245
+03e6f7:
+  groups:
+  - - drive/fan/emc2101
+    - Fan controller
+    - - X1
+      - C1
+    - X1 takes regulated 3.3V. C1 shunts its rail. DP and DN reach JP2.
+  note: R3 spans four functions. SCL and SDA pull up to VCC. SJ1 and SJ2 can complete
+    FAN and ALERT/TACH bias paths. Verify link states.
+  pattern: drive/fan
+  refs:
+    SJ1: configuration/pullup
+    SJ2: configuration/pullup
+    X1: drive/fan/emc2101
+03f763:
+  groups:
+  - - sensor/motion/l3gd20
+    - Gyroscope
+    - - IC2
+      - C1
+      - C4
+    - C1 shunts CAP. C4 bypasses the sensor rail. SDO/SAO is direct.
+  - - level_translation/diode
+    - Select diode
+    - - D1
+      - R6
+    - R6 pulls CS_3.3V high. D1 links toward the external select.
+  note: IC2 value LGD20H with L3GD20H footprint. Confirm variant. D1 cathode goes
+    to CS_5.0V and R6 biases its anode. R7 biases SDO/SAO.
+  overlay: true
+  pattern: sensor_breakout/i2c_spi
+  refs:
+    IC1: power_supply/linear_regulator/mic5225
+    IC2: sensor/motion/l3gd20
+    R7: configuration/address_bias
+04b716:
+  downgrade:
+    FB3: FERRITE states neither impedance nor current rating for the suggested part.
+    FB4: FERRITE states neither impedance nor current rating for the suggested part.
+  groups:
+  - - analog/converter/ads1015
+    - Four-input ADC
+    - - U1
+      - C1
+      - C5
+      - FB3
+      - FB4
+    - C1 and C5 span AVDD and AGND after the ferrites. ALERT runs to JP2.
+  note: U1 is marked ADS1015IDGST. FB3 and FB4 separate both analog rails. SJ1 can
+    pull ADDR high.
+  pattern: analog/adc
+  refs:
+    U1: analog/converter/ads1015
+04c8a8:
+  groups: []
+  note: SJ7 and SJ8 can connect SPI clock and MOSI to the I²C lines. SJ1 and SJ4 select
+    the magnetometer and IMU.
+  overlay: true
+  pattern: sensor_shield/i2c
+  refs:
+    JP1: connector/host/photon
+05e55d:
+  groups:
+  - - input/touch/mpr121
+    - Touch controller
+    - - U1
+      - R5
+      - C4
+      - C7
+    - 75k between REXT and ground. C4 and the supply bypass are separate.
+  note: Electrodes use alligator tabs. R6 is 100k and the red LED branch uses 10k.
+    R5 sets REXT. C4 shunts VREG.
+  pattern: input/touch
+  refs:
+    R6: configuration/address_bias
+    U1: input/touch/mpr121
+07361c:
+  downgrade:
+    J1: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    J2: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    J3: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+  groups: []
+  note: Binary source. L293D value conflicts with L293E symbol. IC3 distributes direction
+    signals. Verify the 9V link.
+  pattern: motor_shield/parallel
+  refs:
+    IC3: logic/shift_register/74hc595
+    J1: connector/terminal
+    J2: connector/terminal
+    J3: connector/terminal
+    JP10: connector/arduino
+    JP5: connector/arduino
+    JP8: connector/arduino
+    PWRJMP0: configuration/strap
+    RN1: configuration/resistor_network
+    U$1: connector/arduino
+073f53:
+  groups:
+  - - analog/potentiometer/ds1841
+    - DS1841
+    - - IC1
+      - C1
+      - C2
+    - C1 and C2 bypass VCC. The DFN has several ground contacts.
+  note: JP1 exposes only RH and RW as pot signals. SJ1 and SJ2 can raise A0 and A1
+    against R5 bias.
+  pattern: analog/potentiometer
+  refs:
+    IC1: analog/potentiometer/ds1841
+08d4ed:
+  groups:
+  - - clock/realtime/ds3231
+    - RTC
+    - - IC1
+      - C1
+    - C1 bypasses 3.3V. IC1 takes backup power from B1.
+  note: CR1220 feeds IC1 VBAT and JP5 independently of host VBAT at JP3. SW1 resets
+    the host. RTC reset is on JP2.
+  pattern: clock/i2c
+  refs:
+    IC1: clock/realtime/ds3231
+    MS1: connector/header/feather
+    SW1: programming/reset
+090baa:
+  groups:
+  - - communication/i2c/buffer/pca9615
+    - PCA9615
+    - - U1
+      - C1
+      - C3
+      - C2
+      - C4
+    - C1 and C3 bypass VDD_A. C2 and C4 bypass VDD_B. EN reaches J5.
+  - - communication/i2c/termination
+    - DSCL termination
+    - - R2
+      - R1
+      - R3
+    - 100 ohms across DSCL with 390 ohms from plus to VDD_B and minus to GND.
+  - - communication/i2c/termination
+    - DSDA termination
+    - - R5
+      - R4
+      - R6
+    - 100 ohms across DSDA with 390 ohms from plus to VDD_B and minus to GND.
+  note: DSCL and DSDA run to RJ45 pairs 1/2 and 7/8. JP1 links rails. JP3 and JP4
+    can feed RJ45 pins 4 and 5.
+  pattern: interface/differential_i2c
+  refs:
+    JP1: configuration/supply_select
+    JP3: power_supply/rail_isolation
+    JP4: power_supply/rail_isolation
+    U1: communication/i2c/buffer/pca9615
+09231e:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R5
+      - R9
+      - R13
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R6
+    - Supervisor output and bias share the reset line.
+  - - drive/backlight
+    - Backlight switch
+    - - Q4
+      - R12
+      - SJ2
+      - D1
+    - Panel cathode path with control bias or series resistance. Check the fitted
+      load.
+  - - display/panel
+    - TFT and LED feeds
+    - - U$2
+      - R1
+      - R2
+      - R3
+      - R4
+    - Four resistors feed the panel lights from +5V. Check the separate switch on
+      the cathode side.
+  note: The TFT and STMPE610 share SPI with separate selects. Check the APX/AXP supervisor
+    marking. SJ2 links GPIO18 via D1.
+  pattern: display_shield/spi
+  refs:
+    IC5: programming/reset
+    Q4: drive/low_side_mosfet
+    R10: analog/series_resistor
+    R11: analog/series_resistor
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: memory/eeprom/cat24c32
+    U2: input/touch/stmpe610
+0ad2ba:
+  groups:
+  - - analog/converter/ads7830
+    - Eight-input ADC
+    - - IC1
+      - R2
+      - C1
+      - C3
+      - C4
+    - 5 ohms feeds AVDD. C1 shunts REF while C3 and C4 shunt AVDD.
+  note: A0 through A7 are analog channels. ADDR0 and ADDR1 are straps. Check SJ1 and
+    SJ4 before driving REF or COM.
+  pattern: analog/adc
+  refs:
+    IC1: analog/converter/ads7830
+    SJ1: configuration/signal_link
+    SJ4: configuration/signal_link
+0ae113:
+  note: Photon D0/D1 share SDA/SCL with JP2. Four Qwiic sockets share this pair. The
+    remaining prototype rows are unassigned.
+  pattern: passive_adapter/i2c
+  refs:
+    JP1: connector/header/photon
+0b0dff:
+  groups: []
+  note: IOREF biases SCL_R3 and SDA_R3 through R3 and R4. Q1/2 shift the Qwiic pair.
+  pattern: interface_shield/i2c
+  refs:
+    I2C0: configuration/strap
+    U1: connector/arduino
+0b5f7d:
+  note: Both coin cells share VCC and GND. Verify population before use. Two unassigned
+    copper groups do not establish a signal path.
+  pattern: battery/holder
+  refs:
+    BAT1: battery/coin_cell
+    BAT2: battery/coin_cell
+0b993b:
+  groups:
+  - - display/eink
+    - E-paper bias pins
+    - - EINK1
+      - C16
+      - C22
+      - C23
+      - C24
+      - C4
+      - C8
+    - VCOM, VSH and VSL have individual capacitors. VGL/NC remains distinct from VGL.
+  - - power_supply/display_bias
+    - Gate rail converter
+    - - Q5
+      - L1
+      - D1
+      - D2
+      - D3
+      - C5
+      - C6
+      - C7
+      - R1
+      - R6
+      - SW3
+    - The switching node couples to D1 and D2 through a capacitor. D3 feeds VGH. Check
+      RESE bias.
+  - - audio/amplifier
+    - I²S amplifier
+    - - U1
+      - R4
+      - GAIN0
+    - R4 biases SD_MODE. GAIN0 can connect GAIN to +5V.
+  note: R5 joins MOSI and MISO. SW3 selects the RESE branch. BCLK and LRCLK feed U1,
+    whose VO pair reaches SPKR0.
+  pattern: display_shield/spi
+  refs:
+    CONN1: connector/header
+    EINK1: display/eink
+    GAIN0: configuration/strap
+    Q5: power_supply/mosfet
+    RPI1: connector/host/raspberry_pi
+    SPKR0: connector/terminal
+    U1: audio/amplifier
+0da52a:
+  groups:
+  - - analog/voltage_divider
+    - Reference bias
+    - - R1
+      - R2
+      - C1
+      - C2
+    - The VCC to VNEG divider feeds VREF. Both capacitors return to VNEG.
+  - - analog/rc_filter
+    - Feedback pair
+    - - R7
+      - C4
+    - Parallel feedback returns the output to its inverting input.
+  - - analog/rc_filter
+    - Feedback pair
+    - - R9
+      - C5
+    - Parallel feedback returns the output to its inverting input.
+  note: Each TSH82 channel has input bypass links and a separate feedback pair. Check
+    VREF selection on both channels.
+  pattern: analog/amplifier
+  refs:
+    JP1: configuration/strap
+    JP10: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+    JP6: configuration/strap
+    JP7: configuration/strap
+    JP8: configuration/strap
+    JP9: configuration/strap
+    R1: analog/voltage_divider
+    R7: analog/rc_filter
+    R9: analog/rc_filter
+    U1: analog/amplifier/tsh82
+0e03b6:
+  groups:
+  - - power_supply/linear_regulator/ap2112k
+    - Matrix regulator
+    - - IC2
+      - C6
+      - C7
+      - R1
+    - C6 and C7 bypass +5V and +3V3. R1 biases EN high.
+  note: GPIO13 drives CLK. A5 through A2 drive ADDR_A through D. RX and TX become
+    LAT and OE. E contacts remain separate.
+  pattern: display_breakout/parallel
+  refs:
+    IC2: power_supply/linear_regulator/ap2112k
+    MS1: connector/header/feather
+    Q2: power_supply/mosfet
+    SW1: programming/reset
+    X1: connector/power
+    X2: connector/terminal
+10983b:
+  groups: []
+  note: R5 is the 0.1 ohm shunt between VIN+ and VIN−. A0 and A1 set the address against
+    R6 bias. SW1 grounds reset.
+  pattern: sensor_shield/i2c
+  refs:
+    A0: configuration/strap
+    A1: configuration/strap
+    J1: connector/terminal
+    MS1: connector/feather
+1193dd:
+  groups:
+  - - indicator/activity
+    - White LED
+    - - D1
+      - R1
+      - LED+1
+      - LED-1
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - White LED
+    - - D2
+      - R2
+      - LED+2
+      - LED-2
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - White LED
+    - - D3
+      - R3
+      - LED+3
+      - LED-3
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - White LED
+    - - D4
+      - R4
+      - LED+4
+      - LED-4
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - White LED
+    - - D5
+      - R5
+      - LED+5
+      - LED-5
+    - Two sew tabs terminate the local LED and resistor series path.
+  note: Five separate white LEDs. Short open outline strokes remain. Each positive
+    tab feeds its own anode. A 150 ohm cathode resistor returns to its negative tab.
+  pattern: lighting/sewable
+  refs: {}
+120f10:
+  groups:
+  - - communication/infrared/transmitter
+    - IR drive
+    - - Q1
+      - R2
+      - D3
+      - R4
+      - D4
+      - R5
+      - LED1
+      - R6
+    - Q1 sinks three separate 22 ohm VIN branches. R2 pulls the gate to ground.
+  note: D3 and side-facing D4 specify 940 nm. LED1 gives only a 5 mm package. SJ1
+    and SJ2 select power and activity branches.
+  pattern: interface/infrared
+  refs:
+    X4: connector/jst
+1273b3:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  note: SJ2 can connect 1PPS to GPIO4. B1 supplies backup. The identity EEPROM has
+    a separate clock and data pair.
+  pattern: gps_shield/uart
+  refs:
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U$20: connector/rf/u_fl
+    U1: memory/eeprom/cat24c32
+    U2: communication/gps
+127d1a:
+  groups:
+  - - sensor/motion/msa301
+    - Motion sensor
+    - - IC1
+      - C1
+    - C1 spans the shared VDD and VDDIO rail to ground.
+  hold: MSA311 project versus MSA301 device. Verify fitted variant against the source
+    BOM and exact device pinout.
+  note: MSA311 title conflicts with MSA301 CAD. Verify the fitted variant. IC1 uses
+    an LGA12 footprint. Q2 shifts both bus lines. INT bypasses Q2.
+  pattern: sensor_breakout/i2c
+  refs:
+    IC1: sensor/motion/msa301
+1452b7:
+  groups:
+  - - power_supply/linear_regulator/ap7361c
+    - Logic regulator
+    - - U2
+      - C9
+      - C10
+      - C11
+      - MEAS0
+    - The capacitors share OUT upstream of MEAS0.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U1
+      - R1
+    - PROG resistor to ground sets the charge program.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R2
+      - R3
+    - Separate CC1 and CC2 resistors to ground.
+  note: MEAS0 links the U2 output to 3.3V. Check BYP0 and JP6. U1 charges V_BATT.
+    J6 exposes mikroBUS SPI controls.
+  overlay: true
+  pattern: carrier/micromod
+  refs:
+    BYP0: configuration/strap
+    H5: connector/electrical_standoff
+    J15: connector/micromod
+    J7: connector/mikrobus
+    JP4: configuration/strap
+    JP6: configuration/strap
+    R2: communication/usb/cc_pulldown
+    SWDCK0: test/contact
+    SWDIO0: test/contact
+    U1: battery/charger/mcp73831
+    U2: power_supply/linear_regulator/ap7361c
+1462ab:
+  groups:
+  - - drive/haptic/da7280
+    - Haptic drive
+    - - U1
+      - M1
+      - C1
+      - C2
+      - R3
+    - OUTP and OUTN connect to M1 pins 1 and 2. R3 biases INT to VDD.
+  - - communication/i2c/pullups
+    - I²C pulls
+    - - R1
+      - R2
+      - JP3
+    - Each 4.7k resistor reaches QWIIC_BUS through a separate JP3 link.
+  note: JP2 and JP4 carry LED labels but link VDDIO to VDD and VDD to QWIIC_BUS respectively.
+    JP1 serves the actual LED.
+  pattern: drive/haptic
+  refs:
+    JP2: configuration/supply_select
+    JP4: configuration/supply_select
+    M1: drive/haptic/linear_resonant_actuator
+    U1: drive/haptic/da7280
+14ee5a:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C4
+      - C5
+    - Capacitive loading on both oscillator pins.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R7
+      - R9
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R12
+      - R13
+    - The transistor bridges separately biased sides of one signal.
+  note: S1 selects host serial pins. L1 and L2 are DNP. Check R10/R11 before assigning
+    the antenna path.
+  pattern: radio_shield/uart
+  refs:
+    E1: connector/antenna
+    JP2: connector/uart
+    JP3: connector/arduino
+    JP4: connector/rf/u_fl
+    Q1: level_translation/bus_channel
+    Q2: level_translation/bus_channel
+    U2: communication/radio/esp8266
+    Y1: clock/crystal
+160f09:
+  groups:
+  - - indicator/rgb
+    - RGB indicator
+    - - D3
+      - R2
+      - R3
+      - R4
+    - Three independent LED channels use the resistor array.
+  note: IC2 gates MISO. SJ2–4 select the ESP GPIO0 and serial links. ECC1 shares the
+    I²C bus.
+  pattern: radio_shield/spi
+  refs:
+    D3: indicator/rgb
+    ECC1: security/authentication/ateccx08
+    IC2: logic/buffer
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+16be4b:
+  note: U1 translates eight inbound signals. TXD, MISO and IRQ run directly. D1, D2
+    and D3 monitor GPIO15, GPIO16 and GPIO18.
+  pattern: interface/wifi
+  refs:
+    U$1: communication/radio/wifi/winc1500
+17a72f:
+  downgrade:
+    D2: PMEG4005EJ value conflicts with BAT54W match.
+  groups:
+  - - power_supply/switching_converter/boost
+    - 5V boost
+    - - U5
+      - L1
+      - D2
+      - R1
+      - R2
+      - R6
+    - R1 and R2 feed FB from 5V. R6 biases SHDN from 3.3V.
+  note: D2 reads PMEG4005EJ. Reject the BAT54W match. L1 feeds the switch. JP3 selects
+    VCC and Q1/2 translate the bus.
+  pattern: power_converter/boost
+  refs:
+    JP1: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    TP1: test/contact
+    TP2: test/contact
+    U5: power_supply/switching_converter/boost
+19b828:
+  groups:
+  - - analog/converter/ads1015
+    - Joystick ADC
+    - - U1
+      - C1
+      - R4
+    - C1 shunts VDD and R4 pulls ALERT to VDD.
+  note: SPI0 CE0 and SPI1 CE2 select separate display pairs. Each pair shares DC and
+    RST. U1 ALERT reaches GPIO13. ADDR is grounded.
+  overlay: true
+  pattern: display_breakout/spi
+  refs:
+    RPI1: connector/header/raspberry_pi
+    U1: analog/converter/ads1015
+1b296c:
+  groups:
+  - - clock/crystal
+    - Codec clock
+    - - Q1
+      - C3
+      - C8
+      - R1
+    - R1 separates the crystal from XTAL2. Both legs have load capacitors.
+  note: Verify VS1053 vs VS1033. GBUF is separate from ground. SJ2 and R13 can route
+    D3 to RX.
+  pattern: audio_shield/midi
+  refs:
+    Q1: clock/crystal
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U2: connector/arduino
+    U3: audio/codec/vs1053
+    U5: connector/audio
+1c2269:
+  groups: []
+  note: 3 Feather positions share corresponding host signals. Verify driven pins and
+    separate USB and VBAT contacts.
+  pattern: passive_adapter
+  refs:
+    MS1: connector/feather
+    MS2: connector/feather
+    MS3: connector/feather
+1d1e1d:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C1
+      - C2
+    - Capacitive loading on both oscillator pins.
+  - - clock/crystal
+    - Crystal and loads
+    - - Y2
+      - C13
+      - C14
+    - Capacitive loading on both oscillator pins.
+  - - communication/radio/matching
+    - Antenna matching
+    - - L1
+      - L2
+      - L3
+      - C5
+      - C6
+      - C15
+    - L1 spans ANT1 and ANT2. L3 and C5 feed the antenna with two shunt capacitors.
+  note: U3 buffers REQN, RESET, MOSI and SCK. RDYN returns directly. L4 and L5 are
+    in the DCC branch.
+  pattern: radio/spi
+  refs:
+    L1: communication/radio/matching
+    U$28: connector/antenna
+    U1: communication/radio/nrf8001
+    U2: power_supply/linear_regulator/mic5225
+    Y1: clock/crystal
+    Y2: clock/crystal
+1d5247:
+  groups: []
+  note: U2 drives IC1 on PWM8–13 and IC3 on PWM2–7. Q1 separates the external motor
+    input from +12V. Verify polarity and links.
+  pattern: motor_shield/i2c
+  refs:
+    A0: configuration/strap
+    A1: configuration/strap
+    A2: configuration/strap
+    A3: configuration/strap
+    A4: configuration/strap
+    MPOWER0: connector/terminal
+    Q1: power_supply/mosfet
+    RPI1: connector/host/raspberry_pi
+    U2: drive/pwm/pca9685
+    X1: connector/terminal
+    X2: connector/terminal
+    X3: connector/terminal
+    X4: connector/terminal
+1e7d3b:
+  groups:
+  - - indicator/activity
+    - White LED
+    - - LED1
+      - R1
+      - LED+1
+      - LED-1
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - Pink LED
+    - - LED2
+      - R2
+      - LED+2
+      - LED-2
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - Red LED
+    - - LED3
+      - R3
+      - LED+3
+      - LED-3
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - Yellow LED
+    - - LED4
+      - R4
+      - LED+4
+      - LED-4
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - Green LED
+    - - LED5
+      - R5
+      - LED+5
+      - LED-5
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - Blue LED
+    - - LED6
+      - R6
+      - LED+6
+      - LED-6
+    - Two sew tabs terminate the local LED and resistor series path.
+  - - indicator/activity
+    - White LED
+    - - LED7
+      - R7
+      - LED+7
+      - LED-7
+    - Two sew tabs terminate the local LED and resistor series path.
+  note: Seven separate LEDs including two white ones. Outline offsets reach 0.0254
+    mm. Each positive tab feeds its own anode. A 150 ohm cathode resistor returns
+    to its negative tab.
+  pattern: lighting/sewable
+  refs:
+    LED1: indicator/activity
+    LED2: indicator/activity
+    LED3: indicator/activity
+    LED4: indicator/activity
+    LED5: indicator/activity
+    LED6: indicator/activity
+    LED7: indicator/activity
+1ec6c2:
+  groups:
+  - - drive/piezo/pam8904
+    - Piezo driver
+    - - X1
+      - C1
+      - C2
+      - C4
+      - C7
+      - R1
+      - R2
+    - C1 and C2 span CP/CN pairs. C4 bypasses VOUT and C7 bypasses VIN.
+  note: SW1 can set EN1 and EN2 independently against pull-downs. X2 carries the two
+    driven outputs. VOUT is a separate charge-pump node.
+  pattern: drive/piezo
+  refs:
+    SW1: configuration/mode
+    X1: drive/piezo/pam8904
+    X2: connector/terminal
+    X4: connector/jst
+1f0a63:
+  groups:
+  - - sensor/motion/kx134
+    - KX134
+    - - U1
+      - C1
+      - C4
+    - Both supply contacts take 3.3V with 0.1 uF shunts.
+  note: KX134 value with KX13X family footprint. R2 pulls CS high. ADR0 selects ADR/SDO.
+    TRIG0 can ground TRIG.
+  pattern: sensor_breakout/i2c_spi
+  refs:
+    R2: configuration/chip_select
+    TRIG0: configuration/signal_link
+    U1: sensor/motion/kx134
+20dabe:
+  groups:
+  - - clock/realtime/pcf8523
+    - Clock and backup
+    - - IC1
+      - Y1
+      - B1
+    - The 32.768 kHz crystal spans both clock pins. The cell reaches the backup pin.
+  note: SJ7 selects VDDIO. SJ1/2 link A4/A5 and SJ3–6 link SPI. Check the 2.2k bus
+    bias.
+  pattern: data_logger/rtc
+  refs:
+    IC1: clock/realtime/pcf8523
+    M1: connector/arduino
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    U$2: memory/removable
+    U3: power_supply/linear_regulator/mic5225
+214b07:
+  groups:
+  - - indicator/status/power
+    - Power LED
+    - - D1
+      - R1
+      - JP2
+    - JP2 can complete the resistive LED supply branch.
+  note: JP4–7 and JP8–11 offer ground, supply, SDA or SCL for A0 and A1. JP1 links
+    VDDA. Check the supply and address links.
+  pattern: analog_converter/i2c
+  refs:
+    D1: indicator/status/power
+    JP1: configuration/strap
+    JP10: configuration/strap
+    JP11: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+    JP6: configuration/strap
+    JP7: configuration/strap
+    JP8: configuration/strap
+    JP9: configuration/strap
+2336c5:
+  downgrade:
+    J1: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    JP1: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    JP5: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    JP6: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+    JP7: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+  groups: []
+  note: J1 and JP1/5/6/7 use 3.5 mm pitch. W through Z map to CN1. JP9 reaches LED0.
+  pattern: prototype_shield
+  refs:
+    CN1: connector/terminal
+    J1: connector/terminal
+    JP1: connector/terminal
+    JP5: connector/terminal
+    JP6: connector/terminal
+    JP7: connector/terminal
+    RESET0: programming/reset
+    U$1: connector/arduino
+'252661':
+  groups:
+  - - power_supply/switching_converter/boost/mc34063
+    - VLED boost
+    - - U1
+      - L1
+      - D1
+      - R1
+      - R2
+      - R3
+      - R4
+      - C1
+      - C2
+      - C3
+    - R4 feeds SEN. SWC reaches VLED via D1. R1 and R2 return COMP feedback.
+  - - level_translation/divider
+    - CS divider
+    - - R6
+      - R5
+    - 1.8k from host and 3.3k to GND share the LCD input.
+  - - level_translation/divider
+    - LCD reset divider
+    - - R8
+      - R7
+    - 1.8k from host and 3.3k to GND share the LCD input.
+  - - level_translation/divider
+    - DIO divider
+    - - R10
+      - R9
+    - 1.8k from host and 3.3k to GND share the LCD input.
+  - - level_translation/divider
+    - SCK divider
+    - - R12
+      - R11
+    - 1.8k from host and 3.3k to GND share the LCD input.
+  note: Binary Eagle. Converted D8, D9, D11 and D13 reach four separate LCD dividers.
+    Three switch jumpers route to D3 through D5.
+  pattern: display_breakout/spi
+  refs:
+    U1: power_supply/switching_converter/boost/mc34063
+2528e1:
+  groups:
+  - - isolation/optocoupler
+    - MIDI input
+    - - U1
+      - R1
+      - D1
+      - R2
+    - R1 feeds input net 56. D1 opposes the LED. R2 pulls PORT-RX to VCC.
+  - - communication/buffer/74ahc1g125
+    - MIDI output
+    - - U2
+      - R4
+      - R3
+    - OE is grounded. R4 reaches J2 pin 5 and R3 feeds its source side from VCC.
+  note: SJ1 and SJ2 select hardware or software serial. S2 gates hardware RX. SJ3
+    selects OUT or THRU. SJ4 to SJ7 can add supply links to the jacks.
+  pattern: interface/midi
+  refs:
+    J1: connector/serial
+    J2: connector/serial
+    J3: connector/header/arduino
+    S2: communication/uart/switch
+    SJ1: communication/uart/selector
+    SJ2: communication/uart/selector
+    SJ3: communication/uart/selector
+    U1: isolation/optocoupler
+    U2: communication/buffer/74ahc1g125
+259aa0:
+  groups:
+  - - clock/crystal_network
+    - Radar clock
+    - - Y1
+      - C3
+      - C4
+    - 26 MHz crystal across XIN and XOUT with two 10 pF shunts.
+  note: J1 and J4 parallel the radar interface. BYP0 can join VIN and VCCIO. U4 translates
+    six signals to the 1.8V domain.
+  pattern: sensor_breakout/spi
+  refs:
+    BYP0: configuration/supply_select
+    J1: connector/header/breakout
+    J4: connector/header/raspberry_pi
+    U1: sensor/radar/a111
+    Y1: clock/crystal_network
+25b6d0:
+  groups:
+  - - input/touch/cap1203
+    - Touch sensor
+    - - U2
+      - C1
+      - C2
+    - C1 and C2 bypass the 3.3V rail. CS1 through CS3 run to J3.
+  note: CS1 to CS3 are touch electrodes. JP1 selects interrupt bias, JP2 selects the
+    interrupt indicator and JP3 the bus pulls.
+  pattern: input/touch
+  refs:
+    U2: input/touch/cap1203
+'261146':
+  groups:
+  - - power_supply/linear_regulator/adp160
+    - ADP160 supply
+    - - U1
+      - C3
+      - C2
+    - C3 bypasses VIN and C2 bypasses 3.3V.
+  - - programming/reset/dtr
+    - Serial reset
+    - - C4
+      - R1
+      - D1
+      - R3
+      - S1
+    - DTR couples through C4 to the pulled-up S1 node. R3 reaches RESET.
+  note: Original FACTORY links U2.9 to JP4.5. S2 grounds P0.03/AIN4 while D2 loads
+    P0.02/AIN3. RXI uses R2.
+  overlay: true
+  pattern: interface/bluetooth
+  refs:
+    R2: communication/uart/series_resistor
+    S1: programming/reset
+    U1: power_supply/linear_regulator/adp160
+    U2: communication/radio/rfd77101
+29d15f:
+  groups:
+  - - logic/shift_register/74ls595
+    - Register 1
+    - - IC1
+      - C1
+    - CLOCK, LATCH and CLEAR are shared. Output enable is grounded.
+  - - logic/shift_register/74ls595
+    - Register 2
+    - - IC2
+      - C2
+    - CLOCK, LATCH and CLEAR are shared. Output enable is grounded.
+  - - logic/shift_register/74ls595
+    - Register 3
+    - - IC3
+      - C3
+    - CLOCK, LATCH and CLEAR are shared. Output enable is grounded.
+  - - logic/shift_register/74ls595
+    - Register 4
+    - - IC4
+      - C4
+    - CLOCK, LATCH and CLEAR are shared. Output enable is grounded.
+  - - indicator/led_matrix
+    - Bar 1
+    - - D1
+      - R2
+      - R3
+    - Two packs return five cathodes each through 330 ohms to GND.
+  - - indicator/led_matrix
+    - Bar 2
+    - - D2
+      - R4
+      - R5
+    - Two packs return five cathodes each through 330 ohms to GND.
+  - - indicator/led_matrix
+    - Bar 3
+    - - D3
+      - R6
+      - R7
+    - Two packs return five cathodes each through 330 ohms to GND.
+  note: Four 74LS595N devices cascade QH* to SER. Thirty outputs feed three ten-segment
+    bars. IC4 QG and QH reach JP3. R1 pulls CLEAR high.
+  pattern: display_breakout/parallel
+  refs:
+    IC1: logic/shift_register/74ls595
+    IC2: logic/shift_register/74ls595
+    IC3: logic/shift_register/74ls595
+    IC4: logic/shift_register/74ls595
+    R1: configuration/pullup
+2a641e:
+  groups:
+  - - level_translation/diode
+    - MOSI interface
+    - - D1
+      - R5
+    - R5 biases the MOSI_3V side of D1 high.
+  note: MODE selects the bus. A0 doubles as MISO and SDA doubles as CS. D1 and R5
+    serve MOSI. GPIO2 and GPIO3 break out separately.
+  pattern: input/touch
+  refs:
+    R6: configuration/address_bias
+    U1: input/touch/stmpe610
+    U2: power_supply/linear_regulator/mic5225
+2ad0b3:
+  groups:
+  - - analog/comparator
+    - Joystick thresholds
+    - - IC2
+      - R1
+      - R2
+      - R3
+    - The resistor ladder feeds 1/3 and 2/3 references. Four comparisons generate
+      direction signals.
+  note: IC2 compares the joystick axes to two divider thresholds. IC1 handles buttons.
+    U1 uses digital audio.
+  pattern: input/shield/arcade
+  refs:
+    B0: connector/jst
+    B1: connector/jst
+    B2: connector/jst
+    B3: connector/jst
+    B4: connector/jst
+    B5: connector/jst
+    IC1: communication/io_expander/mcp23017
+    IC2: analog/comparator
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SPKR0: connector/terminal
+2b6715:
+  groups: []
+  note: S2 grounds A5. The D13 indicator and RST switch serve different host lines.
+  pattern: prototype_shield
+  refs:
+    JP1: connector/terminal
+    JP2: connector/terminal
+    JP3: connector/terminal
+    JP4: connector/terminal
+    JP5: connector/terminal
+    JP6: connector/terminal
+    U1: connector/arduino
+2bf1b3:
+  note: JP1 and JP3 are castellated rows. SPI and I²C reach X1. SJ1 to SJ6 map RX,
+    TX and A3 to A0 to control nets.
+  pattern: passive_adapter/display
+  refs:
+    JP1: connector/castellated
+    JP3: connector/castellated
+    SJ1: configuration/signal_link
+    SJ2: configuration/chip_select
+    SJ3: configuration/chip_select
+    SJ4: configuration/chip_select
+    SJ5: configuration/chip_select
+    SJ6: configuration/signal_link
+    X1: connector/fpc/eyespi
+2e68ee:
+  groups:
+  - - configuration/mode
+    - Select bias
+    - - D2
+      - R5
+    - R5 biases CS_3V. D2 links the host CS contact.
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: ENS160 shares the translated clock and data lines. D2 and R5 set the CS path.
+    Check SJ1 for SDO/ADR bias.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: configuration/mode
+    SJ1: configuration/address
+    X1: sensor/environmental/ens160
+2ec74b:
+  groups:
+  - - analog/converter/mcp4725
+    - Voltage DAC
+    - - U1
+      - C3
+      - C4
+    - VCC bypasses of 10 and 0.1 uF share the converter rail.
+  note: A0 is address selection. R1 biases A0, SDA, SCL and D1. SJ1 can tie A0 to
+    VCC. VOUT reaches X1 pin 2.
+  pattern: analog/dac
+  refs:
+    U1: analog/converter/mcp4725
+2f7a11:
+  groups: []
+  note: Binary source. IC3 distributes direction signals to IC1 and IC2. Check the
+    9V to V+ link. L293E labels and output capacitors.
+  pattern: motor_shield/parallel
+  refs:
+    EXT_PWR0: connector/power
+    IC3: logic/shift_register/74hc595
+    PWR0: configuration/strap
+    RN1: configuration/resistor_network
+'301115':
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R8
+      - D4
+    - Supervisor output and bias share the reset line.
+  - - display/eink
+    - E-paper bias pins
+    - - EINK1
+      - C16
+      - C22
+      - C23
+      - C24
+      - C2
+      - C6
+    - VCOM, VSH and VSL have individual capacitors. VGL/NC remains distinct from VGL.
+  - - power_supply/display_bias
+    - Gate rail converter
+    - - Q5
+      - L1
+      - D1
+      - D2
+      - D3
+      - C3
+      - C4
+      - C5
+      - R4
+    - The switching node couples to D1 and D2 through a capacitor. D3 feeds VGH. Check
+      RESE bias.
+  note: Q5 switches L1 under GDR control. RESE returns via R4. U4 23K256-I/SN and
+    the card have separate select links.
+  pattern: display_shield/spi
+  refs:
+    BUSY0: test/contact
+    EINK1: display/eink
+    IC5: programming/reset
+    MS1: connector/feather
+    Q5: power_supply/mosfet
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP1: test/contact
+    TP11: test/contact
+    TP12: test/contact
+    TP13: test/contact
+    TP2: test/contact
+    TP3: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    TP7: test/contact
+    TP8: test/contact
+    TP9: test/contact
+    U4: memory/sram/spi
+31485b:
+  groups:
+  - - indicator/led_matrix
+    - Bar graph
+    - - D1
+      - R4
+      - R5
+    - Ten independent anodes. Each cathode goes through one resistor array section
+      to ground.
+  note: A0 and A1 drive bargraph segments. The remaining analog pins reach individual
+    contacts. D9 feeds SG1. R4 and R5 return the ten cathodes.
+  pattern: input/shield
+  refs:
+    R1: drive/series_resistor
+    R2: drive/series_resistor
+    R3: drive/series_resistor
+    S1: programming/reset
+    SG1: audio/buzzer
+'322084':
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R8
+      - D4
+    - Supervisor output and bias share the reset line.
+  - - display/eink
+    - E-paper bias pins
+    - - EINK1
+      - C16
+      - C22
+      - C23
+      - C24
+      - C2
+      - C6
+    - VCOM, VSH and VSL have individual capacitors. VGL/NC remains distinct from VGL.
+  - - power_supply/display_bias
+    - Gate rail converter
+    - - Q5
+      - L1
+      - D1
+      - D2
+      - D3
+      - C3
+      - C4
+      - C5
+      - R4
+    - The switching node couples to D1 and D2 through a capacitor. D3 feeds VGH. Check
+      RESE bias.
+  note: Q5 switches L1 under GDR control. RESE returns via R4. U4 23K640-I/SN and
+    the card have separate select links.
+  pattern: display_shield/spi
+  refs:
+    BUSY0: test/contact
+    EINK1: display/eink
+    IC5: programming/reset
+    MS1: connector/feather
+    Q5: power_supply/mosfet
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP1: test/contact
+    TP11: test/contact
+    TP12: test/contact
+    TP13: test/contact
+    TP2: test/contact
+    TP3: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    TP7: test/contact
+    TP8: test/contact
+    TP9: test/contact
+    U4: memory/sram/spi
+32819d:
+  groups:
+  - - level_translation/diode
+    - CS bias
+    - - D2
+      - R1
+    - R1 pulls CS_3V up. D2 anode is CS_3V and cathode is CS.
+  note: Q1 shifts clock and data. R4 pulls SDO/ADR high. INT is direct. U2 value MIC5225-3.3
+    gives the rail separately from the part number.
+  pattern: sensor_breakout/i2c_spi
+  refs:
+    U$3: sensor/environmental/lps35hw
+    U2: power_supply/linear_regulator/mic5225
+34ff80:
+  groups: []
+  note: LTR390 uses AP2112K and a direct R1 indicator branch. R2 biases INT.
+  pattern: sensor_breakout/i2c
+  refs: {}
+3523b4:
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U2
+      - R3
+    - PROG resistor to ground sets the charge program.
+  - - power_supply/diode_or
+    - Input steering
+    - - D1
+      - D3
+    - Barrel input and VBAT reach VIN through diodes.
+  note: U2 charges the battery. R4 connects CELL to VBAT. SJ1 links the gauge alert
+    to D6. D1 and D3 feed VIN.
+  overlay: true
+  pattern: battery_shield/i2c
+  refs:
+    D1: power_supply/diode_or
+    JP3: connector/host/photon
+    U2: battery/charger/mcp73831
+362da6:
+  groups: []
+  note: SJ2 and SJ3 select ADDR bias. SJ1 links the AVDD branch toward DVDD. SJ5 controls
+    the LED path.
+  pattern: analog_converter/i2c
+  refs:
+    C5: power_supply/bypass
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ5: configuration/strap
+    U1: analog/converter/ads7128
+36cce0:
+  groups: []
+  note: The ADT7410 temperature flags and ADXL343 interrupts are separate. SJ1–3 change
+    address inputs.
+  pattern: sensor_shield/i2c
+  refs:
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+38c507:
+  groups:
+  - - communication/radio/matching
+    - RF selection
+    - - C6
+      - C7
+      - L1
+      - L2
+      - C8
+    - C6 and C7 reach AE1 via the L2 node. DNP C8 branches to J1.
+  note: U3 translates four outbound host lines. SJ1 selects WL_EN paths. L1 and C8
+    are DNP. Verify the radio feed before assembly.
+  pattern: interface/wifi
+  refs:
+    AE1: communication/radio/antenna
+    J1: connector/rf/u_fl
+    SJ1: configuration/mode
+    U5: communication/radio/wifi/cc3000
+39bdac:
+  groups:
+  - - programming/reset
+    - Serial reset
+    - - R1
+      - C2
+    - DTR couples to RESET through C2 against the R1 bias.
+  - - indicator/status
+    - LED polarity
+    - - LED0
+      - SJ1
+      - SJ2
+    - Both LED terminals have selectable signal and shared return contacts.
+  - - indicator/status
+    - LED polarity
+    - - LED1
+      - SJ3
+      - SJ4
+    - Both LED terminals have selectable signal and shared return contacts.
+  - - indicator/status
+    - LED polarity
+    - - LED2
+      - SJ5
+      - SJ6
+    - Both LED terminals have selectable signal and shared return contacts.
+  - - indicator/status
+    - LED polarity
+    - - LED3
+      - SJ7
+      - SJ8
+    - Both LED terminals have selectable signal and shared return contacts.
+  - - indicator/status
+    - LED polarity
+    - - LED4
+      - SJ9
+      - SJ10
+    - Both LED terminals have selectable signal and shared return contacts.
+  - - indicator/status
+    - LED polarity
+    - - LED5
+      - SJ11
+      - SJ12
+    - Both LED terminals have selectable signal and shared return contacts.
+  note: TILT-0 through TILT-2 have separate pull-ups. S2 links the buzzer to SCK.
+    Verify both links per LED.
+  pattern: controller/game
+  refs:
+    BAT1: battery/holder
+    BAT2: battery/holder
+    LED0: indicator/status
+    LED1: indicator/status
+    LED2: indicator/status
+    LED3: indicator/status
+    LED4: indicator/status
+    LED5: indicator/status
+    R1: programming/reset
+    SG1: audio/buzzer
+    SJ1: configuration/strap
+    SJ10: configuration/strap
+    SJ11: configuration/strap
+    SJ12: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    SJ8: configuration/strap
+    SJ9: configuration/strap
+    U$4: sensor/motion/tilt
+    U$5: sensor/motion/tilt
+    U$6: sensor/motion/tilt
+    U$7: controller/microcontroller/avr
+39d4fe:
+  groups:
+  - - display/panel/oled
+    - OLED and bias
+    - - LCD1
+      - R3
+      - C1
+      - C2
+      - C5
+      - C6
+    - OLED reference and local bias or pump capacitors follow the panel pins.
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R2
+      - SJ1
+    - Supervisor output and bias share the reset line.
+  note: Contours disagree on a 5.08 mm recess. Both clear the pads. SJ1 links OLED_RST
+    and RESET.
+  pattern: display_shield/i2c
+  refs:
+    IC5: programming/reset
+    LCD1: display/panel/oled
+    MS1: connector/feather
+    SJ1: configuration/strap
+3ac638:
+  groups:
+  - - audio/dac/uda1334
+    - UDA1334 DAC
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C5
+      - C14
+      - FB1
+      - FB2
+    - C2 and C14 bypass the DAC reference. FB1 filters supply and FB2 connects returns.
+  - - audio/output_filter
+    - Left output
+    - - C6
+      - R3
+      - R4
+      - C7
+    - 47 uF coupling, 220k to AGND and 100 ohms to the shunted output.
+  - - audio/output_filter
+    - Right output
+    - - C4
+      - R5
+      - R6
+      - C8
+    - 47 uF coupling, 220k to AGND and 100 ohms to the shunted output.
+  - - configuration/mode
+    - Mute control
+    - - Q1
+      - R1
+      - R2
+      - SJ2
+    - GPIO16 can reach Q1 gate via SJ2. R1 pulls MUTE low and R2 pulls the gate high.
+  note: SJ2 can route GPIO16 to the Q1 mute gate. FB2 separates AGND and GND. Both
+    outputs feed RCA and X2.
+  pattern: audio/dac
+  refs:
+    CONN2: connector/audio
+    RPI1: connector/header/raspberry_pi
+    U1: audio/dac/uda1334
+    X2: connector/audio
+3b55c3:
+  groups: []
+  note: SJ2 and SJ3 cross GPS TX/RX to the Feather. SJ1 links reset. Q1 switches the
+    receiver supply and B1 provides backup.
+  overlay: true
+  pattern: gps_shield/uart
+  refs:
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    TP1: test/contact
+    U1: communication/gps
+3c157b:
+  groups:
+  - - audio/amplifier/that1646
+    - Balanced driver
+    - - IC1
+      - C1
+      - C2
+      - C3
+      - C4
+    - C1 and C2 bypass VCC and VNEG. The two nonpolar capacitors span SNS and OUT
+      on each leg.
+  - - audio/output_filter
+    - Tip filter
+    - - L2
+      - D1
+      - C5
+    - BAV99 connects the driver side to both rails. The jack side has 100 pF to GND-ISO.
+  - - audio/output_filter
+    - Ring filter
+    - - L1
+      - D2
+      - C6
+    - BAV99 connects the driver side to both rails. The jack side has 100 pF to GND-ISO.
+  note: C3 and C4 couple sense to output. JP1 links GND-ISO and GND conditionally.
+    Jack normals are separate terminals.
+  pattern: audio
+  refs:
+    IC1: audio/amplifier/that1646
+    J6: connector/audio
+    JP1: configuration/shield_link
+3cfcf5:
+  groups:
+  - - programming/boot
+    - D+ selection
+    - - S1
+      - R1
+    - S1 can pull USB_D+ toward the logic supply through R1.
+  note: IC1/2 read CH443K against 741G3157 symbols. P3.3 selects the USB pair. T1
+    and T2 control separate target and peripheral rails.
+  overlay: true
+  pattern: programmer/usb
+  refs:
+    F1: protection/overcurrent
+    F2: protection/overcurrent
+    F3: protection/overcurrent
+    IC1: analog/switch
+    IC2: analog/switch
+    IC3: logic/and_gate
+    S1: programming/boot
+    T1: power_supply/load_switch
+    T2: power_supply/load_switch
+    T3: analog/transistor
+    U2: controller/microcontroller/ch552
+    USB3: connector/usb
+    USB5: connector/usb
+3e212d:
+  groups: []
+  note: U2 supplies the local 3.3V rail. J12 shares the Pi I²C signals with the Qwiic
+    ports.
+  overlay: true
+  pattern: interface_shield/i2c
+  refs:
+    U3: connector/host/raspberry_pi
+3e8013:
+  groups:
+  - - sensor/thermal/infrared_array/amg8833
+    - Thermal array
+    - - U1
+      - C2
+      - C3
+      - R2
+      - C6
+    - C2 returns AVDD-PC via 22 ohms. C3 returns DVDD-PC directly. C6 bypasses 3.3V.
+  note: JP2 is isolated. SDA and SCL use pins 4 and 5 with individual pulls. R1 pulls
+    INT high. Check SJ1 address setting.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R5: configuration/address_bias
+    SJ1: configuration/address
+    U1: sensor/thermal/infrared_array/amg8833
+40c0ec:
+  groups:
+  - - lighting/led_driver/lp55231
+    - LED controller
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C4
+    - C2 and C3 bridge pump pairs. C1 bypasses VCC and C4 bypasses VOUT.
+  note: JP4 to JP6 can ground the common cathodes of LED1 to LED3. J2 to J4 carry
+    parallel user LED outputs. Check link states.
+  pattern: lighting/led_driver
+  refs:
+    J2: connector/header/led
+    J3: connector/header/led
+    J4: connector/header/led
+    JP4: configuration/signal_link
+    JP5: configuration/signal_link
+    JP6: configuration/signal_link
+    LED1: indicator/rgb_led
+    LED2: indicator/rgb_led
+    LED3: indicator/rgb_led
+    U1: lighting/led_driver/lp55231
+40c8f9:
+  groups:
+  - - communication/i2c/pullups
+    - Channel 0 pulls
+    - - R6
+      - R7
+    - 4.7k from SDA0 and SCL0 to 3.3V on the branch reaching J1.
+  - - communication/i2c/pullups
+    - Channel 1 pulls
+    - - R1
+      - R8
+    - 4.7k from SDA1 and SCL1 to 3.3V on the branch reaching J8.
+  - - communication/i2c/pullups
+    - Channel 2 pulls
+    - - R9
+      - R10
+    - 4.7k from SDA2 and SCL2 to 3.3V on the branch reaching J9.
+  - - communication/i2c/pullups
+    - Channel 3 pulls
+    - - R11
+      - R12
+    - 4.7k from SDA3 and SCL3 to 3.3V on the branch reaching J10.
+  - - communication/i2c/pullups
+    - Channel 4 pulls
+    - - R2
+      - R3
+    - 4.7k from SDA4 and SCL4 to 3.3V on the branch reaching J23.
+  - - communication/i2c/pullups
+    - Channel 5 pulls
+    - - R13
+      - R14
+    - 4.7k from SDA5 and SCL5 to 3.3V on the branch reaching J24.
+  - - communication/i2c/pullups
+    - Channel 6 pulls
+    - - R15
+      - R16
+    - 4.7k from SDA6 and SCL6 to 3.3V on the branch reaching J25.
+  - - communication/i2c/pullups
+    - Channel 7 pulls
+    - - R17
+      - R18
+    - 4.7k from SDA7 and SCL7 to 3.3V on the branch reaching J26.
+  note: J2/J3 share MAIN_SDA and MAIN_SCL. JP4 gates the upstream pulls. JP1 to JP3
+    select ADR2 down to ADR0. J21 reaches reset.
+  pattern: interface/i2c
+  refs:
+    J2: connector/i2c/qwiic
+    J3: connector/i2c/qwiic
+    R22: programming/reset_bias
+    U2: communication/i2c/multiplexer/pca9548a
+414fb5:
+  groups:
+  - - analog/current_sink
+    - Load and sense
+    - - Q1
+      - R1
+      - R2
+      - R3
+      - R4
+    - A1 drives the gate. A2 taps the source shunt. R4 and R3 feed A0 from the drain
+      with R2 to GND.
+  note: HS1 has isolated heatsink lands. Verify attachment separately. SUPPLY2 names
+    GND and GND-ISO separately. A3 position is GND-ISO.
+  pattern: analog/load
+  refs:
+    J1: connector/terminal
+    JP11: connector/header
+    JP12: connector/header
+    JP8: connector/header
+    JP9: connector/header
+    SUPPLY2: power_supply/rail_isolation
+4153c5:
+  groups:
+  - - communication/io_expander/sx1509
+    - SX1509
+    - - U1
+      - C1
+      - C2
+      - C3
+    - C1 bypasses 3.3V. C2 and C3 bypass VCC1 and VCC2 independently.
+  note: Check SJ6/SJ7 and SJ8/SJ9 before use. Each pair can connect a header bus to
+    a bank supply or ground. SJ2 and SJ3 feed bank rails.
+  pattern: interface/i2c
+  refs:
+    JP3: connector/header/gpio
+    JP4: connector/header/gpio
+    SJ2: configuration/supply_select
+    SJ3: configuration/supply_select
+    SJ6: configuration/supply_select
+    SJ7: configuration/supply_select
+    SJ8: configuration/supply_select
+    SJ9: configuration/supply_select
+    U1: communication/io_expander/sx1509
+42e4be:
+  groups:
+  - - analog/rc_filter
+    - Control filter
+    - - C5
+      - R1
+      - C6
+    - The C5/R1 branch spans F1 and F2 in parallel with C6.
+  - - analog/rc_filter
+    - X axis filter
+    - - R9
+      - R5
+      - R6
+      - C7
+    - Zero ohms leads to a 33k path and 0.1 uF shunt. The reference branch is DNP.
+  - - analog/rc_filter
+    - Z axis filter
+    - - R10
+      - R8
+      - R7
+      - C8
+    - Zero ohms leads to a 33k path and 0.1 uF shunt. The reference branch is DNP.
+  note: LPY503AL project has LPY5XXX family value. Confirm exact variant. R5 and R8
+    are DNP. The 1X taps feed 4X inputs.
+  pattern: sensor_breakout/analog
+  refs:
+    R2: configuration/pulldown
+    R3: configuration/pulldown
+    R4: configuration/pulldown
+    U1: sensor/motion/lpy5xxx
+'444351':
+  groups:
+  - - display/led_driver/lm3914
+    - Level display
+    - - U2
+      - R1
+      - R2
+      - MODE0
+    - R1 and R2 bias REFADJ from REFOUT to ground.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U1
+      - R4
+    - PROG resistor to ground sets the charge program.
+  note: U2 drives two five-channel LED groups. MODE0 can connect MODE to SHLD_PWR.
+    Check RAW and SIG separately.
+  pattern: display_shield/analog
+  refs:
+    D3: display/led_bar
+    D4: display/led_bar
+    U1: battery/charger/mcp73831
+    U2: display/led_driver/lm3914
+446bc1:
+  groups:
+  - - security/secure_element/atecc608
+    - Secure element
+    - - ECC1
+      - C1
+      - C2
+    - VCC is bypassed by 0.1 and 10 uF. R4 and R5 pull up the bus.
+  note: SOIC8 value is ATECC608 without suffix. Pads 1, 2, 3 and 7 have no assigned
+    signal.
+  pattern: security/i2c
+  refs:
+    ECC1: security/secure_element/atecc608
+46993b:
+  downgrade:
+    J1: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+  groups: []
+  note: Q1 separates PWRIN from 5.0V. R7 biases OE. The servo rows use 220 ohm arrays
+    on sixteen outputs.
+  overlay: true
+  pattern: servo_shield/i2c
+  refs:
+    J1: connector/terminal
+    Q1: power_supply/mosfet
+    SJ1: configuration/strap
+    SJ_A0: configuration/strap
+    SJ_A1: configuration/strap
+    SJ_A2: configuration/strap
+    SJ_A3: configuration/strap
+    SJ_A4: configuration/strap
+    SJ_A5: configuration/strap
+    TP1: test/contact
+    TP2: test/contact
+    TP3: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    U$44: connector/arduino
+    U1: drive/pwm/pca9685
+46b6bf:
+  groups:
+  - - analog/amplifier
+    - Sensor conditioning
+    - - U2
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - R9
+      - R10
+      - R11
+      - R12
+    - Two biased amplifier paths return via R5 and R11 to the respective inverting
+      inputs.
+  - - programming/reset
+    - Reset
+    - - S3
+      - R20
+    - Reset line bias and local control.
+  note: U1 switches AUTOID, VRES and digital signals onto A5 and A4. U2 conditions
+    AS1_AN1 and AS2_AN1 for A1 and A3.
+  pattern: interface_shield/analog
+  refs:
+    JP1: connector/arduino
+    S3: programming/reset
+    U1: analog/multiplexer/74hc4052
+    U2: analog/amplifier
+480f35:
+  groups:
+  - - display/eink
+    - E-paper bias pins
+    - - EINK1
+      - C16
+      - C22
+      - C23
+      - C24
+      - C2
+      - C6
+    - VCOM, VSH and VSL have individual capacitors. VGL/NC remains distinct from VGL.
+  - - power_supply/display_bias
+    - Gate rail converter
+    - - Q5
+      - L1
+      - D1
+      - D2
+      - D3
+      - C3
+      - C4
+      - C5
+      - R4
+    - The switching node couples to D1 and D2 through a capacitor. D3 feeds VGH. Check
+      RESE bias.
+  note: Q5 switches L1 under GDR control. RESE returns via R4. CS is pulled high and
+    BUSY returns to the Pi.
+  pattern: display_shield/spi
+  refs:
+    EINK1: display/eink
+    Q5: power_supply/mosfet
+    RPI2: connector/host/raspberry_pi
+4955df:
+  groups:
+  - - sensor/motion/ism330dhcx
+    - ISM330DHCX
+    - - U1
+      - C3
+      - C4
+    - Both supply pins take 3.3V. C3 and C4 bypass the rail.
+  - - sensor/magnetic/mmc5983
+    - Magnetometer
+    - - U2
+      - C1
+      - C2
+    - C2 shunts CAP and C1 bypasses 3.3V. MAG_CS and MAG_INT reach JP3.
+  note: SCX0 and SDX0 may ground auxiliary pins. U2 says QFN16 on LGA lands. Verify
+    package. The two chip selects are separate.
+  pattern: sensor_breakout/i2c_spi
+  refs:
+    R3: configuration/chip_select
+    R7: configuration/chip_select
+    U1: sensor/motion/ism330dhcx
+    U2: sensor/magnetic/mmc5983
+4bd26a:
+  groups:
+  - - display/segment
+    - Four digits
+    - - U$1
+      - R2
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - R9
+    - DIG1–4 select the digits. Series resistors separate A–G and DP from their panel
+      pins.
+  - - programming/reset
+    - DTR reset
+    - - R1
+      - C3
+    - C3 couples the serial DTR contact to RESET with R1 returning to VCC.
+  note: U1 feeds the separate ATmega. JP3 and JP4 change RX and select routing. Seven
+    segments and DP have individual resistors.
+  pattern: display_shield/serial
+  refs:
+    C4: analog/reference_filter
+    J1: connector/header/isp
+    JP1: connector/arduino
+    R1: programming/reset
+    R10: analog/series_resistor
+    R11: analog/series_resistor
+    R12: analog/series_resistor
+    R13: analog/series_resistor
+    U$1: display/segment
+    U1: connector/arduino
+4cdfb9:
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R3
+      - R4
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R7
+      - R8
+    - The transistor bridges separately biased sides of one signal.
+  note: Q1 and Q2 shift TX and RTS. RX and CTS use series resistors. SJ1 links CTS
+    to RTS.
+  pattern: radio/uart
+  refs:
+    Q1: level_translation/bus_channel
+    Q2: level_translation/bus_channel
+    SJ1: configuration/strap
+    U1: communication/radio/rn41
+4d15a5:
+  note: Photon D0/D1 share SDA/SCL with JP2. No active device. The remaining prototype
+    rows are unassigned.
+  pattern: passive_adapter/i2c
+  refs:
+    JP1: connector/header/photon
+4e059b:
+  note: RPI2 combines paired surface and through-hole pads. CE0 selects TFT and CE1
+    selects touch. SD_CS and MEM_CS are unused. SJ1 biases BACKLITE.
+  overlay: true
+  pattern: passive_adapter/display
+  refs:
+    RPI2: connector/header/raspberry_pi
+    SJ1: configuration/pullup
+    X1: connector/fpc/eyespi
+4f0b62:
+  groups:
+  - - clock/realtime/pcf8523
+    - RTC and crystal
+    - - IC1
+      - R4
+      - C1
+      - Y1
+    - R4 feeds VDD with C1 to GND. Y1 bridges XI and XO.
+  note: PCF8523 backup takes CR1220 separately from VBAT. SJ1 links GPIO10 to SD_CS.
+    Card detect has no assigned signal.
+  pattern: memory/rtc
+  refs:
+    IC1: clock/realtime/pcf8523
+    MS1: connector/header/feather
+    R3: configuration/pullup
+    SJ1: configuration/chip_select
+    SW1: programming/reset
+    X4: memory/removable/microsd/spi
+4fa532:
+  groups:
+  - - analog/switch/adg729
+    - ADG729 matrix
+    - - X2
+      - C1
+      - C3
+    - Two VCC bypasses support the I²C switch. JP2 exposes S1A to S4A and S1B to S4B.
+  note: ADG729 uses DA and DB at JP3. R3 biases A0 and A1 low and the bus high. SJ2
+    and SJ3 can tie the address lines high.
+  pattern: analog_switch
+  refs:
+    X2: analog/switch/adg729
+500ef7:
+  downgrade:
+    J2: Single 1MM land does not confirm a 2.54 mm header.
+    J3: Single 1MM land does not confirm a 2.54 mm header.
+  note: R6 holds CS high. ADR0 selects bias from R5 and R3. TP1 and TP2 sample the
+    bus directly. Check single-contact fit.
+  pattern: sensor_breakout/i2c
+  refs:
+    R6: configuration/chip_select
+'505800':
+  groups:
+  - - analog/current_sense
+    - Charge sense
+    - - R1
+      - JP4
+    - JP4 spans the two terminals of R1.
+  - - power_supply/feedback
+    - Feedback divider
+    - - R2
+      - R3
+      - R6
+    - The divider sets the feedback node between output and return.
+  note: L1 links SW to SENSE. JP4 parallels R1. JP3 links the sensed node to V_BATT.
+    Check SET and the input links.
+  pattern: battery/charger
+  refs:
+    R1: analog/current_sense
+    R2: power_supply/feedback
+    U1: battery/charger/lt3652
+52b35e:
+  note: ZIF socket has shared PB and PC programming lines. PD2 goes to ground and
+    PC5 to VCC. S2 selects supply. Check target variant.
+  pattern: programming/isp
+  refs:
+    IC1: connector/socket
+    J1: connector/header/isp
+    Q1: clock/resonator/three_pad
+    R3: programming/reset_bias
+    R6: programming/reset_bias
+    S2: configuration/supply_select
+    U$9: connector/header/isp
+    U1: connector/header/arduino
+53c111:
+  downgrade:
+    J7: Spring terminal value and 1X04_SPRING_TERMINAL land conflict with a simple
+      pin header.
+  groups:
+  - - analog/converter/nau7802
+    - Bridge ADC
+    - - U1
+      - C9
+      - C10
+      - C12
+    - C10 shunts VBG. C9 and C12 bypass VDDA.
+  - - analog/rc_filter/differential
+    - A input
+    - - R9
+      - R10
+      - C8
+    - A- and A+ reach VIN1N and VIN1P via 47 ohms. C8 spans the ADC pair.
+  note: J1 controls the optional 330 pF bridge across B inputs. Only A uses two 47
+    ohm series resistors. J7 is a spring terminal.
+  pattern: analog/adc
+  refs:
+    J1: configuration/signal_link
+    U1: analog/converter/nau7802
+555b81:
+  groups: []
+  note: Male and female rows carry host nets between contact patterns. JP9 exposes
+    the two-wire bus alongside A0–3.
+  pattern: passive_adapter
+  refs: {}
+'578811':
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R6
+      - D1
+    - Supervisor output and bias share the reset line.
+  - - drive/backlight
+    - Backlight switch
+    - - Q4
+      - R9
+      - D5
+    - Panel cathode current passes through the transistor. Check the control bias
+      and fitted series resistors.
+  - - display/panel
+    - TFT and LED feeds
+    - - U$2
+      - R1
+      - R2
+      - R3
+      - R4
+    - Four resistors feed the panel lights from +5V. Check the separate switch on
+      the cathode side.
+  note: VCCIO is selectable. Q2 and Q3 shift the touch I²C lines. Check D5 and D7
+    links.
+  pattern: display_shield/spi
+  refs:
+    D5: configuration/strap
+    D7: configuration/strap
+    IC4: power_supply/linear_regulator/mic5225
+    IC5: programming/reset
+    ICSP_CLK0: configuration/strap
+    ICSP_SI0: configuration/strap
+    ICSP_SO0: configuration/strap
+    Q4: drive/backlight
+    SCL_A5: configuration/strap
+    SDA_A4: configuration/strap
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    U$17: connector/arduino
+'594594':
+  groups:
+  - - clock/timer/tpl5111
+    - Enable timer
+    - - U1
+      - C1
+      - R1
+    - DRVN goes to ENOUT. C1 bypasses VBAT. DONE has a 1M return.
+  - - configuration/timing
+    - Delay setting
+    - - VR1
+      - SJ2
+      - SW1
+    - SJ2 connects DELAY to the wiper. VR1 end E is grounded and A is unused.
+  note: EN and VDD share VBAT. SJ1 may indicate ENOUT. SW1 can drive DELAY to VBAT.
+    R1 pulls DONE down.
+  pattern: clock/timer
+  refs:
+    B1: connector/battery
+    U1: clock/timer/tpl5111
+595a03:
+  groups: []
+  note: SW2 selects serial routing. SJ1 selects RTS or DTR for the reset coupling.
+    PAIR_2 reaches the radio through R5.
+  overlay: true
+  pattern: radio_shield/uart
+  refs:
+    IC1: level_translation/integrated/74lvc2g34
+    IC2: logic/buffer
+    SJ1: configuration/strap
+    U$5: connector/arduino
+    U1: communication/radio/bluetooth
+    U2: power_supply/linear_regulator/mic5225
+598fea:
+  groups: []
+  note: Each electrode fans out to a clip and a contact. R6 biases ADDR and C4 filters
+    VREG. Check the host supply and address option.
+  overlay: true
+  pattern: touch_shield/i2c
+  refs:
+    AL1: connector/contact
+    AL10: connector/contact
+    AL11: connector/contact
+    AL12: connector/contact
+    AL2: connector/contact
+    AL3: connector/contact
+    AL4: connector/contact
+    AL5: connector/contact
+    AL6: connector/contact
+    AL7: connector/contact
+    AL8: connector/contact
+    AL9: connector/contact
+    U$41: connector/arduino
+    U2: input/touch/mpr121
+    U4: power_supply/linear_regulator/mic5225
+59aae8:
+  groups:
+  - - analog/voltage_divider
+    - Battery monitor
+    - - R8
+      - R7
+    - The VIN to ground divider feeds BATT_LVL.
+  - - protection/transient_suppression
+    - Weather input
+    - - D5
+      - D6
+      - R11
+    - The sensor line has a series resistor and paired clamps to 5V and return.
+  - - protection/transient_suppression
+    - Weather input
+    - - D7
+      - D8
+      - R13
+    - The sensor line has a series resistor and paired clamps to 5V and return.
+  - - protection/transient_suppression
+    - Weather input
+    - - D9
+      - D10
+      - R14
+    - The sensor line has a series resistor and paired clamps to 5V and return.
+  note: R8 and R7 divide VIN for BATT_LVL. Check the optional wind and rain sockets
+    and S2 GPS routing.
+  pattern: sensor_shield/i2c
+  refs:
+    D5: protection/transient_suppression
+    D7: protection/transient_suppression
+    D9: protection/transient_suppression
+    R8: analog/voltage_divider
+    U1: connector/arduino
+    U3: sensor/optical/alspt19
+    U4: sensor/environmental/mpl3115a2
+    U6: power_supply/linear_regulator/mic5205
+59dd1b:
+  groups: []
+  note: F1 and F2 separate fused rails. S1 and S2 select header power. Opposite LED
+    branches span each motor output pair.
+  pattern: motor_shield/parallel
+  refs:
+    U1: connector/arduino
+5aad05:
+  groups:
+  - - sensor/optical/tmf8821
+    - TMF8821
+    - - U$1
+      - C1
+      - C2
+      - C3
+    - Three supply pins share 3.3V and three 0.1 uF bypasses.
+  note: U$1 is TMF8821. PRODUCT_IDENT_NO_SILK has isolated artwork lands. J1 carries
+    all four controls. Check I2C0 bias links.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R2: configuration/enable_pullup
+    U$1: sensor/optical/tmf8821
+5b44ab:
+  groups:
+  - - clock/oscillator
+    - Camera clock
+    - - OSC1
+      - C1
+    - 24 MHz oscillator drives INT_XCLK for SJ1. C1 is a 3.3V bypass.
+  hold: PCB legend and project identify OV5640 but X1 uses CAMERA_OV2640 and OV2640FSL.
+    Confirm module and connector pinout against the intended variant.
+  note: OV5640 title conflicts with OV2640 symbol. Confirm module and pinout. SJ1
+    selects XCLK. JP2 exposes DATA2 to DATA9. SJ2 straps DATA1.
+  pattern: interface/camera
+  refs:
+    OSC1: clock/oscillator
+    R6: configuration/pulldown
+    SJ1: configuration/clock_select
+    SJ2: configuration/strap
+    U1: power_supply/linear_regulator/tlv743
+    U2: power_supply/linear_regulator/tlv743
+    X1: connector/camera
+5c3298:
+  groups:
+  - - programming/boot
+    - D+ selection
+    - - S1
+      - R1
+    - S1 can pull USB_D+ toward the logic supply through R1.
+  note: Both F1 terminals are on +5V. No series isolation is established. S1 couples
+    the rail through R1 to USB_D+.
+  overlay: true
+  pattern: controller/usb
+  refs:
+    F1: protection/overcurrent
+    S1: programming/boot
+    U2: controller/microcontroller/ch552
+5ce53e:
+  groups:
+  - - sensor/magnetic/tlv493d
+    - TLV493D
+    - - IC1
+      - C1
+    - C1 shunts the sensor rail to GND.
+  note: SCL/INT and SDA/ADDR each share one translated line. R3 biases both sides
+    of Q2 and the sensor takes regulated 3.3V.
+  pattern: sensor_breakout/i2c
+  refs:
+    IC1: sensor/magnetic/tlv493d
+5d81ff:
+  groups: []
+  note: CB1 exposes digital and analog Pico contacts with separate VBUS and VSYS.
+    SW1 pulls RESET to ground.
+  pattern: adapter/terminal
+  refs:
+    CB1: connector/picowbell
+5df600:
+  groups:
+  - - sensor/optical/ltr329
+    - Light sensor
+    - - X2
+      - C1
+    - C1 bypasses 3.3V shared by the alternative footprint.
+  note: DNP becomes DNP0. Its GUVX_UV lands share the translated bus and rail with
+    X2. The DNP value gives no fitted identity.
+  pattern: sensor_breakout/i2c
+  refs:
+    DNP0: sensor/optical
+    X2: sensor/optical/ltr329
+5e1955:
+  downgrade:
+    FB3: FERRITE states neither impedance nor current rating for the suggested part.
+    FB4: FERRITE states neither impedance nor current rating for the suggested part.
+  groups:
+  - - analog/converter/ads1015
+    - Four-input ADC
+    - - U1
+      - C1
+      - C5
+      - FB3
+      - FB4
+    - C1 and C5 span AVDD and AGND after the ferrites. ALERT runs to JP2.
+  hold: ADS1115 project versus ADS1015IDGST device. Verify fitted variant against
+    the source BOM and exact device pinout.
+  note: ADS1115 title conflicts with ADS1015IDGST CAD. Confirm fitted device. FB3
+    and FB4 separate both analog rails. SJ1 can pull ADDR high.
+  pattern: analog/adc
+  refs:
+    U1: analog/converter/ads1015
+5e9350:
+  groups:
+  - - audio/buzzer
+    - Buzzer drive
+    - - LS1
+      - Q1
+      - R7
+      - R8
+      - R9
+      - BUZZ0
+    - R7 and BUZZ0 feed LS1. Q1 sinks its return from the BUZZER control via R9.
+  - - analog/transistor
+    - Status buffer
+    - - Q2
+      - R10
+      - R11
+      - R1
+    - STATUS_LED reaches Q2 through R11. The emitter reaches STATUS_OUT via R1.
+  - - communication/usb/cc_pulldown
+    - CC bias
+    - - R2
+      - R3
+    - Each CC line has its own 5.1k return to ground.
+  note: USB_N and USB_P run from J2 to J3. Shield group is export only. PWR_LED0 connects
+    STATUS_OUT to D2 despite its name.
+  overlay: true
+  pattern: interface/scanner
+  refs:
+    LS1: audio/buzzer
+5f9cc6:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  note: Each electrode fans out to a clip and a contact. R6 biases ADDR and C4 filters
+    VREG. SJ2 can connect IRQ to GPIO26.
+  pattern: touch_shield/i2c
+  refs:
+    AL1: connector/contact
+    AL10: connector/contact
+    AL11: connector/contact
+    AL12: connector/contact
+    AL2: connector/contact
+    AL3: connector/contact
+    AL4: connector/contact
+    AL5: connector/contact
+    AL6: connector/contact
+    AL7: connector/contact
+    AL8: connector/contact
+    AL9: connector/contact
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: memory/eeprom/cat24c32
+    U2: input/touch/mpr121
+603e7e:
+  groups:
+  - - sensor/environmental/ms8607
+    - MS8607
+    - - X1
+      - C1
+    - C1 bypasses the sensor on the 3.3V side of the regulator.
+  note: AP2112K feeds the MS8607 and both gates of Q2. R3 biases both domains. D1
+    and R1 monitor the regulated rail.
+  pattern: sensor_breakout/i2c
+  refs:
+    X1: sensor/environmental/ms8607
+619d3d:
+  groups:
+  - - display/panel/oled
+    - OLED and bias
+    - - U$33
+      - R3
+      - C8
+    - OLED reference and local bias or pump capacitors follow the panel pins.
+  - - programming/reset
+    - Reset monitor
+    - - IC1
+      - R1
+    - Supervisor output and bias share the reset line.
+  - - power_supply/switching_converter/boost
+    - OLED boost
+    - - U1
+      - L1
+      - D4
+      - R7
+      - R8
+      - C9
+      - C4
+      - C5
+    - The switch feeds the 12V net through a diode. A capacitor parallels the upper
+      feedback resistor.
+  note: U1 boosts 3.3V to the panel rail. Check the DC/SA0 address link and OLED reset
+    before use.
+  overlay: true
+  pattern: display_shield/i2c
+  refs:
+    IC1: programming/reset
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    U$33: display/panel/oled
+    U1: power_supply/switching_converter/boost
+63ac24:
+  groups:
+  - - analog/converter/hx711
+    - Bridge ADC
+    - - X3
+      - Q1
+      - R6
+      - R7
+      - C1
+      - C2
+      - C3
+      - C8
+    - BASE drives Q1. AVDD feeds VFB through R7 and R6 returns it to GND. C8 shunts
+      VBG.
+  - - power_supply/filter
+    - Excitation
+    - - L1
+      - C4
+      - C5
+    - L1 feeds VPP from AVDD. C4 and C5 shunt the bridge supply to GND.
+  - - analog/rc_filter/differential
+    - A input
+    - - R1
+      - R2
+      - C7
+    - Two 100 ohm inputs and 0.1 uF across the differential pins.
+  - - analog/rc_filter/differential
+    - B input
+    - - R4
+      - R5
+      - C9
+    - Two 100 ohm inputs and 0.1 uF across the differential pins.
+  - - configuration/mode
+    - Rate select
+    - - SW1
+      - R8
+    - SW1 selects V+ or GND through 10k to RATE.
+  note: HX711 SCLK and DATAOUT are a dedicated interface. SW1 selects RATE. SJ1 may
+    join V+ and VDDIO. VPP is filtered excitation.
+  pattern: analog/adc
+  refs:
+    JP2: connector/terminal
+    SJ1: configuration/supply_select
+    X3: analog/converter/hx711
+63ef65:
+  groups: []
+  note: 4 Feather positions share corresponding host signals. Verify driven pins and
+    separate USB and VBAT contacts.
+  pattern: passive_adapter
+  refs:
+    MS1: connector/feather
+    MS2: connector/feather
+    MS3: connector/feather
+    MS4: connector/feather
+65c499:
+  groups:
+  - - sensor/motion/ism330dhcx
+    - ISM330DHCX
+    - - U1
+      - C3
+      - C4
+    - Both supply pins take 3.3V. C3 and C4 bypass the rail.
+  note: SCX0 and SDX0 may ground auxiliary pins. SDX maps to PICO_AUX. Check straps
+    before using the second interface.
+  pattern: sensor_breakout/i2c_spi
+  refs:
+    R3: configuration/chip_select
+    U1: sensor/motion/ism330dhcx
+'663666':
+  groups:
+  - - power_supply/rc_filter
+    - Receiver supply
+    - - R4
+      - C1
+    - 100 ohms feeds both VS pins. C1 shunts the shared supply.
+  note: O1 is H6XXT on OUTV and O2 is V5 on OUTH. Preserve the crossed naming. SW1
+    selects SIGNAL. SJ2 can add D1.
+  pattern: interface/infrared
+  refs:
+    O1: communication/infrared/receiver
+    O2: communication/infrared/receiver
+    SW1: analog/switch/spdt
+    X4: connector/jst
+669ace:
+  groups:
+  - - protection/clamp
+    - GPIO18 clamp
+    - - D1
+      - R7
+    - Diode cathode at GPIO18. A 1k series resistor reaches 18S.
+  - - protection/clamp
+    - GPIO13 clamp
+    - - D2
+      - R8
+    - Diode cathode at GPIO13. A 1k series resistor reaches 13S.
+  note: 3.3V and 3.3V@1 are distinct in CAD. SJ1 selects VCC for both three-pin ports.
+    QT stays on 3.3V. Small left outline gap.
+  pattern: passive_adapter/raspberry_pi
+  refs:
+    NEOPIX0: connector/jst
+    RPI1: connector/header/raspberry_pi
+    RPI2: connector/header/raspberry_pi
+    SENSE0: connector/jst
+    SJ1: configuration/supply_select
+695ff4:
+  groups:
+  - - drive/relay
+    - Relay drive
+    - - X1
+      - Q1
+      - R1
+      - R2
+      - D1
+    - Coil supply is 3.3V. Each NPN has a series base resistor, pull-down and flyback
+      diode.
+  note: One coil sink. SJ1 selects the indicator. Only pole 1 reaches X2.
+  pattern: drive/relay
+  refs:
+    MS1: connector/header/feather
+    SW1: programming/reset
+    X1: drive/relay
+    X2: connector/terminal
+6972ad:
+  groups:
+  - - sensor/environmental/scd30
+    - SCD30
+    - - X1
+      - C1
+    - C1 shunts the sensor rail to GND.
+  note: RDY goes to pin 6. PWM and SEL have no peer. R3 biases both sides of Q2 and
+    the sensor takes regulated 3.3V.
+  pattern: sensor_breakout/i2c
+  refs:
+    X1: sensor/environmental/scd30
+69c5d7:
+  groups:
+  - - power_supply/charge_pump
+    - Logic supply
+    - - IC1
+      - C5
+    - C5 bridges C+ and C−.
+  note: Check 74AHCT245 vs 74LCX245. IC1 supplies 5.0V. SW1 changes the WRGATE path.
+  pattern: storage_shield/floppy
+  refs:
+    FDD1: connector/floppy
+    IC1: power_supply/charge_pump
+    MS1: connector/feather
+    U1: logic/bus_transceiver
+    U2: logic/bus_transceiver
+    X1: connector/terminal
+6b40b5:
+  groups:
+  - - indicator/status/power
+    - Power LED
+    - - D1
+      - R1
+      - JP2
+    - JP2 can complete the resistive LED supply branch.
+  note: JP4–7 and JP8–11 offer ground, supply, SDA or SCL for A0 and A1. JP1 links
+    VDDA. Check the supply and address links.
+  pattern: analog_converter/i2c
+  refs:
+    D1: indicator/status/power
+    JP1: configuration/strap
+    JP10: configuration/strap
+    JP11: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+    JP6: configuration/strap
+    JP7: configuration/strap
+    JP8: configuration/strap
+    JP9: configuration/strap
+6ca02a:
+  note: Overlapping outline copies. JP13 to JP15 each join only pins 1 and 2. The
+    two shield pairs carry raw and processed paths separately.
+  pattern: passive_adapter/prototype
+  refs: {}
+6d244f:
+  groups:
+  - - protection/transient_suppression
+    - Weather input
+    - - D5
+      - D6
+      - R11
+    - The series resistor reaches two clamp branches to supply and return.
+  - - protection/transient_suppression
+    - Weather input
+    - - D7
+      - D8
+      - R13
+    - The series resistor reaches two clamp branches to supply and return.
+  - - protection/transient_suppression
+    - Weather input
+    - - D9
+      - D10
+      - R14
+    - The series resistor reaches two clamp branches to supply and return.
+  note: JP5-DNP0 and JP6-DNP0 are optional supplies. SJ2 selects input. RAIN, WDIR
+    and WSPEED each have paired clamps.
+  overlay: true
+  pattern: sensor_shield/i2c
+  refs:
+    D5: protection/transient_suppression
+    D7: protection/transient_suppression
+    D9: protection/transient_suppression
+    JP9: connector/host/photon
+    U2: sensor/environmental/htu21d
+    U3: sensor/environmental/mpl3115a2
+6d2494:
+  groups:
+  - - sensor/environmental/mpl3115a2
+    - MPL3115A2
+    - - IC1
+      - C1
+      - C2
+    - C1 shunts CAP. C2 bypasses the common VDD and VDDIO rail.
+  note: MIC5225-3.3 feeds both sensor supplies. Q1 translates clock and Q2 data. INT1
+    and INT2 run directly to JP2.
+  pattern: sensor_breakout/i2c
+  refs:
+    IC1: sensor/environmental/mpl3115a2
+    U2: power_supply/linear_regulator/mic5225
+6e57e9:
+  note: READY becomes CHANGE and MOTOR_ON becomes ENABLE. R1 biases READDATA to 3.3V.
+    X1 exposes USB and GND.
+  pattern: passive_adapter/floppy
+  refs:
+    FDD1: connector/header/floppy
+    MS1: connector/header/feather
+    R1: configuration/pullup
+    X1: connector/terminal
+6f5c5e:
+  groups:
+  - - audio/amplifier/max98357a
+    - LEFT driver
+    - - LEFT0
+      - FB3
+      - FB4
+      - C7
+      - C8
+    - Both speaker leads go through ferrites. Each has a DNP shunt to GND.
+  - - audio/amplifier/max98357a
+    - RIGHT driver
+    - - RIGHT0
+      - FB1
+      - FB2
+      - C4
+      - C5
+    - Both speaker leads go through ferrites. Each has a DNP shunt to GND.
+  note: R1 pulls SD_MODE to 5V without the later SD selector. All four output capacitors
+    are DNP. SJ1 selects gain.
+  pattern: audio/amplifier
+  refs:
+    RPI1: connector/header/raspberry_pi
+    SJ1: configuration/mode
+    X1: connector/terminal
+    X2: connector/terminal
+    X3: connector/jst
+6ffae7:
+  downgrade:
+    J3: Single 1MM land does not confirm a 2.54 mm header.
+    J4: Single 1MM land does not confirm a 2.54 mm header.
+  groups:
+  - - sensor/motion/ism330dhcx
+    - ISM330DHCX
+    - - U1
+      - C3
+      - C4
+    - Both supply pins take 3.3V. C3 and C4 bypass the rail.
+  note: CS pulled high. Only INT1 and GND have auxiliary single contacts.
+  pattern: sensor_breakout/i2c
+  refs:
+    R3: configuration/chip_select
+    U1: sensor/motion/ism330dhcx
+70cd5c:
+  groups:
+  - - analog/converter/mcp4728
+    - Quad DAC
+    - - IC1
+      - C1
+      - C2
+    - C1 and C2 bypass VCC. LDAC and RDY reach JP1.
+  note: R3 supplies bus and LDAC pull-ups plus the D1 branch. RDY is separate. Outputs
+    use four distinct nets.
+  pattern: analog/dac
+  refs:
+    IC1: analog/converter/mcp4728
+713a8d:
+  groups: []
+  note: GPS serial is on 16/17. U1 uses I²C and the microSD uses SPI.
+  pattern: sensor_shield/i2c
+  refs:
+    B1: connector/host/esp32
+    J2: memory/removable
+    J6: connector/jst
+7179e5:
+  groups:
+  - - communication/radio/matching
+    - RF options
+    - - C2
+      - C1
+      - L1
+      - L2
+      - C3
+    - C2 and C1 lead toward X1 with shunt inductors. C3 branches to U.FL from RF_ANT.
+  note: U3 shifts CLK, CS, MOSI and enable. IRQ and MISO stay direct. L1 says DNP
+    and C3 says DNC. Check antenna option.
+  pattern: interface/wifi
+  refs:
+    SJ1: configuration/mode
+    U$35: connector/rf/u_fl
+    U1: communication/radio/wifi/cc3000
+    U2: power_supply/linear_regulator
+    X1: communication/radio/antenna
+'728496':
+  groups:
+  - - analog/converter/ad5693r
+    - AD5693R DAC
+    - - IC2
+      - C3
+      - C4
+      - C1
+    - C1 bypasses VREF. C3 and C4 bypass VCC.
+  note: A0 selects the address. VREF is separate from VOUT. Verify reference configuration
+    before connecting JP3.
+  pattern: analog/dac
+  refs:
+    IC2: analog/converter/ad5693r
+733f16:
+  groups:
+  - - power_supply/switching_converter/boost/pam2401
+    - LED rail boost
+    - - U3
+      - L1
+      - R1
+      - R4
+      - C5
+      - C6
+      - C7
+    - L1 feeds LX from 3.3V. R1 and R4 return FB from 5V. C6 and C7 bypass the output.
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - Q6
+      - Q8
+      - R14
+      - R15
+      - R16
+      - R17
+      - JP4
+    - Local pulls use 1.8V. JP4 can feed external pulls from 3.3V.
+  note: MAX30101 VDD uses 1.8V while both LED supply contacts use boosted 5V. Q6 and
+    Q8 translate the bus. JP2 selects INT bias.
+  pattern: sensor_breakout/i2c
+  refs:
+    Q6: level_translation/mosfet/bus_channel
+    Q8: level_translation/mosfet/bus_channel
+    U3: power_supply/switching_converter/boost/pam2401
+7380fd:
+  groups:
+  - - security/secure_element/optiga
+    - Secure element
+    - - IC1
+      - C1
+      - C2
+    - Two VCC bypasses. The ground pin expands to seven physical pads.
+  hold: Trust M project versus OPTIGA_TRUST_X device. Verify fitted variant against
+    the source BOM and exact device pinout.
+  note: Trust M project with OPTIGA_TRUST_X symbol value and USON footprint. Confirm
+    variant before assembly. R1 pulls RESET high.
+  pattern: security/i2c
+  refs:
+    IC1: security/secure_element/optiga
+74750a:
+  note: Cable pin labels conflict with the nets. GND maps to VCC_C, CTS to GND_C and
+    VCC to RST_C. Verify orientation and supply.
+  pattern: passive_adapter/isp
+  refs: {}
+74b4f3:
+  groups:
+  - - clock/realtime/pcf8523
+    - Clock and backup
+    - - IC1
+      - Y1
+      - B1
+      - R8
+      - C1
+    - The 32.768 kHz crystal spans both clock pins. The cell reaches the backup pin.
+  note: SJ7 selects VDDIO. SJ1/2 link A4/A5 and SJ3–6 link SPI. R8 and C1 filter RTC
+    VDD.
+  pattern: data_logger/rtc
+  refs:
+    IC1: clock/realtime/pcf8523
+    M1: connector/arduino
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    U$2: memory/removable
+    U3: power_supply/linear_regulator/mic5225
+752be4:
+  groups:
+  - - sensor/magnetic/mmc56x3
+    - MMC56x3
+    - - X1
+      - C1
+      - C5
+    - Local capacitors shunt the sensor rail to GND.
+  note: Four WLP lands. No evidence for a narrower suffix. R3 biases both sides of
+    Q2 and the sensor takes regulated 3.3V.
+  pattern: sensor_breakout/i2c
+  refs:
+    X1: sensor/magnetic/mmc56x3
+75a700:
+  groups:
+  - - drive/low_side_mosfet
+    - Load return
+    - - Q1
+      - R1
+      - R2
+    - TRIG+ reaches the gate through 10k. R2 pulls it down to GND.
+  note: JP1 positive, JP4 positive and BH3 share V_BATT. Q1 switches OUT- only. Its
+    four drain pads share the return.
+  pattern: drive/load_switch
+  refs:
+    BH1: connector/sew_tab
+    BH2: connector/sew_tab
+    BH3: connector/sew_tab
+    BH4: connector/sew_tab
+    JP1: connector/jst
+    JP3: connector/jst
+    JP4: connector/jst
+7658cb:
+  groups:
+  - - battery/holder
+    - AA pair
+    - - BAT1
+      - BAT2
+    - Two AA holders in series run through S1. The 3.3V label is nominal.
+  - - audio/buzzer
+    - Buzzer switch
+    - - SG1
+      - S2
+    - S2 can complete the path from BUZZER1 through SG1 to BUZZER2.
+  - - programming/reset/dtr
+    - Serial reset
+    - - C2
+      - R1
+    - DTR couples through C2 and R1 pulls RESET high.
+  note: Binary Eagle. Converted MISO shares BUTTON_BLUE and SCK shares LED_BLUE. Eight
+    jumper positions could ground LED signals. Verify assembly.
+  pattern: input/game
+  refs:
+    BAT1: battery/holder
+    BAT2: battery/holder
+    IC1: controller/microcontroller/atmega8
+    JP3: programming/isp
+    P1-0: input/illuminated_switch
+    S1: power_supply/input_switch
+    SG1: audio/buzzer
+76a106:
+  groups:
+  - - analog/converter/ad9837
+    - DDS source
+    - - U3
+      - C14
+      - C15
+    - C14 couples COMP to VCC. C15 returns CAP/2.5V to DGND.
+  - - analog/amplifier
+    - Output stage
+    - - U4
+      - C4
+      - C9
+      - C10
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - R9
+      - R10
+    - C4 couples the DDS signal to the biased filter. R8 closes feedback.
+  note: U4 reads ADC8045. Its IN±, FB and OUT support an amplifier role. U1 drives
+    MCLK. Check the VIN to VCC link.
+  pattern: signal_generator/dds
+  refs:
+    SJ1: configuration/strap
+    U1: clock/oscillator
+    U2: power_supply/linear_regulator/mic5205
+    U3: analog/converter/ad9837
+    U4: analog/amplifier
+76b9e6:
+  note: Six parallel LED branches share 3.3V and GND in the CAD. D4 and D6 use 150
+    ohms. D9 returns through R7. Check separated tabs.
+  pattern: lighting/sewable
+  refs:
+    U$1: connector/contact
+    U$10: connector/contact
+    U$11: connector/contact
+    U$13: connector/contact
+    U$16: connector/contact
+    U$18: connector/contact
+    U$19: connector/contact
+    U$2: connector/contact
+    U$20: connector/contact
+    U$21: connector/contact
+    U$28: connector/contact
+    U$3: connector/contact
+    U$30: connector/contact
+    U$32: connector/contact
+    U$33: connector/contact
+    U$34: connector/contact
+    U$38: connector/contact
+    U$6: connector/contact
+    U$7: connector/contact
+    U$8: connector/contact
+7705ad:
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R3
+      - R4
+    - The transistor bridges separately biased sides of one signal.
+  note: Check MBT40 marking against the nRF51822 symbol. SPI links select ICSP or
+    D11–13. Q1 translates reset.
+  overlay: true
+  pattern: radio_shield/spi
+  refs:
+    CS_JMP0: configuration/strap
+    IC1: level_translation/integrated/74lvc2g34
+    IC4: power_supply/linear_regulator/mic5225
+    IRQ_JMP0: configuration/strap
+    M1: connector/arduino
+    Q1: level_translation/bus_channel
+    RST_JMP0: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    U1: communication/radio/nrf51822
+'772258':
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C7
+      - C8
+    - Capacitive loading on both oscillator pins.
+  - - power_supply/charge_pump
+    - CAN rail
+    - - U1
+      - C3
+    - C3 spans C+ and C−. U1 connects 3.3V and 5.0V.
+  - - communication/can_bus/termination
+    - Bus termination
+    - - R4
+      - SJ3
+    - SJ3 can place R4 between CAN_H and CAN_L.
+  note: Check TJA1051T/3 vs TCAN1051V. NEOPIX1 carries CAN. SJ3 selects termination.
+    Right corners differ by 0.127 mm.
+  pattern: interface_shield/can
+  refs:
+    IC1: communication/can_bus/tja1051
+    IC2: communication/can_bus/mcp2515
+    MS1: connector/feather
+    NEOPIX1: connector/terminal
+    R4: communication/can_bus/termination
+    SJ1: configuration/strap
+    SJ3: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    U1: power_supply/charge_pump
+    X2: connector/can
+    Y1: clock/crystal
+79e111:
+  groups:
+  - - sensor/motion/msa301
+    - Motion sensor
+    - - IC1
+      - C1
+    - C1 spans the shared VDD and VDDIO rail to ground.
+  note: MSA301 drawing and value. IC1 uses an LGA12 footprint. Q2 shifts both bus
+    lines. INT bypasses Q2.
+  pattern: sensor_breakout/i2c
+  refs:
+    IC1: sensor/motion/msa301
+79e3a5:
+  groups:
+  - - security/trusted_platform_module/lpc/slb9665
+    - LPC TPM
+    - - IC1
+      - C1
+      - C2
+      - C3
+      - C4
+      - C5
+      - C6
+      - R1
+      - R2
+    - VDD bypass bank includes 4.7 uF and five 100 nF parts. R1 and R2 bias controls.
+  note: Native LPC design. Four multiplexed LAD lines distinguish it from SPI TPMs.
+    FRAME and RESET have independent 10k pull-ups.
+  pattern: security/lpc
+  refs:
+    IC1: security/trusted_platform_module/lpc/slb9665
+7a1585:
+  groups:
+  - - configuration/address
+    - Address options
+    - - D1
+      - R4
+      - A0
+      - R3
+      - A1
+      - R5
+      - A2
+    - Each link returns to COM0/AD through an individual resistor and D1.
+  note: U2 shares A0–A2 with the LED rows. D1 returns to COM0. Confirm link state
+    before assigning the bus address.
+  pattern: display_shield/i2c
+  refs:
+    A0: configuration/strap
+    A1: configuration/strap
+    A2: configuration/address
+    D1: analog/diode
+    LED1: display/segment
+    LED2: display/segment
+    U2: display/led_driver/ht16k33
+7a87b0:
+  groups: []
+  note: U2 is a powered oscillator driving TPM_CLK. PP reaches S2. ANT1 and ANT2 reach
+    U3. Verify installed device variants.
+  pattern: security_shield/i2c
+  refs:
+    BAT1: battery/coin_cell
+    U1: logic/inverter
+    U2: clock/oscillator
+    U3: communication/rfid
+    U4: connector/arduino
+    U5: memory/eeprom/ataes132
+    U6: security/tpm/at97sc3204t
+    U8: security/authentication/atsha204
+    U9: security/authentication/atecc108
+7aa9d2:
+  note: J2 sends DI and CI to D1. D20 sends DO and CO to J4. J1 supplies 5V and GND.
+    C1 says DNP. Four standoffs are grounded.
+  pattern: lighting/addressable
+  refs:
+    H1: connector/electrical_standoff
+    H2: connector/electrical_standoff
+    H3: connector/electrical_standoff
+    H4: connector/electrical_standoff
+7ad396:
+  groups:
+  - - display/led_driver/ht16k33
+    - Digit driver
+    - - U2
+      - C1
+    - C1 bypasses VDD. COM0 through COM4 and ROW0 through ROW7 reach LED2.
+  - - configuration/address
+    - Row straps
+    - - D1
+      - R4
+      - A0
+      - R3
+      - A1
+      - R5
+      - A2
+    - COM0/AD feeds the common cathode node through D1. Three 47k branches reach selectable
+      rows.
+  note: ROW2, ROW1 and ROW0 double as A0, A1 and A2. LED2 has two lands on A1. USB
+    and VBAT export-only nets are absent in source.
+  overlay: true
+  pattern: display_breakout/i2c
+  refs:
+    LED2: display/seven_segment
+    MS1: connector/header/feather
+    U2: display/led_driver/ht16k33
+7b2ae1:
+  groups:
+  - - analog/converter/dac7578
+    - Eight-output DAC
+    - - X1
+      - C1
+      - C2
+      - C3
+      - C4
+    - C1 and C2 shunt VCC. C3 and C4 shunt VREFIN.
+  note: SJ1 can link VREFIN to filtered VCC. SJ2 selects D1. R1 pulls CLR high and
+    R3 includes LDAC bias.
+  pattern: analog/dac
+  refs:
+    SJ1: configuration/signal_link
+    SJ2: configuration/signal_link
+    X1: analog/converter/dac7578
+7ba4da:
+  groups: []
+  note: 4 Feather positions share corresponding host signals. Verify driven pins and
+    separate USB and VBAT contacts.
+  pattern: passive_adapter
+  refs:
+    MS1: connector/feather
+    MS2: connector/feather
+    MS3: connector/feather
+    MS4: connector/feather
+7ba5d9:
+  groups:
+  - - analog/rc_filter
+    - Voice filter
+    - - R11
+      - R12
+      - C4
+      - C7
+      - C5
+    - Two shunt capacitors filter V_OUT. C5 couples the result to IN1.
+  - - audio/amplifier
+    - Volume and drive
+    - - IC1
+      - C1
+      - C3
+      - C6
+      - C9
+      - C10
+      - C11
+      - R2
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - R9
+      - R10
+    - The wiper on OUT1 feeds the second stage via C6. C9 couples SPK+ to AUDIO.
+  note: JP2 selects TX or D-TX for U2 RX. V_OUT feeds an RC filter before two amplifier
+    stages. SPK is a status line.
+  pattern: audio_shield/speech
+  refs:
+    IC1: audio/amplifier
+    R11: analog/rc_filter
+    R8: analog/potentiometer
+    U1: connector/arduino
+    U2: audio/speech_synthesizer
+7bcdbe:
+  groups:
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R3
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  - - configuration/address
+    - Address selection
+    - - SJ2
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  hold: The PCB legend and title identify ISM330DHCX. U$35 is LSM6DSOX with no value
+    override. Confirm the fitted IMU and pinout.
+  note: ISM330DHCX legend conflicts with LSM6DSOX at U$35. Confirm fitted IMU. JP4
+    exposes auxiliary lines.
+  pattern: sensor_shield/i2c
+  refs:
+    MS1: connector/feather
+    SJ1: configuration/address
+    SJ2: configuration/address
+7d7007:
+  groups:
+  - - controller/microcontroller/pic12
+    - Pixel control
+    - - IC1
+      - R7
+      - C1
+      - R9
+    - R7 and R9 isolate both supply legs. C1 spans VDD and DGND.
+  - - drive/low_side_mosfet
+    - Red sink
+    - - Q1
+      - Q2
+      - R1
+      - R2
+    - 1.74 ohms returns the source. The NPN senses it and pulls down the gate after
+      47k.
+  - - drive/low_side_mosfet
+    - Green sink
+    - - Q3
+      - Q4
+      - R3
+      - R4
+    - 1.74 ohms returns the source. The NPN senses it and pulls down the gate after
+      47k.
+  - - drive/low_side_mosfet
+    - Blue sink
+    - - Q5
+      - Q6
+      - R5
+      - R6
+    - 1.74 ohms returns the source. The NPN senses it and pulls down the gate after
+      47k.
+  note: IC1 gives PIC12(L)F157X without exact variant. PGD and PGC share red and green
+    drive. R9 separates DGND and GND.
+  pattern: lighting/rgb
+  refs:
+    '!MCLR0': test/contact
+    IC1: controller/microcontroller/pic12
+    IN0: connector/header/pixel
+    LED1: indicator/rgb_led
+    OUT0: connector/header/pixel
+    PGC0: test/contact
+    PGD0: test/contact
+    R8: drive/series_resistor
+7f0f0e:
+  groups:
+  - - power_supply/diode_or
+    - Input steering
+    - - D2
+      - D3
+    - Two diode branches meet at VDD.
+  note: Check AR1100_SSOP against TSSOP20-5.3MMBODY. R2 couples WAKE to X−. D2 and
+    D3 feed VDD.
+  pattern: touch_controller/usb
+  refs:
+    D2: power_supply/diode_or
+    IC1: input/touch/ar1100
+7f454c:
+  groups:
+  - - analog/amplifier/lmv358
+    - Flex buffers
+    - - U4
+      - R6
+      - R4
+      - R7
+      - R3
+      - TP1
+      - TP2
+    - Each flex element feeds a 100k divider. TP1 and TP2 sample the unbuffered inputs.
+  note: R6 and R7 are flex elements. LMV358 sections feed A0 and A1 as followers.
+    JP2 and JP3 share the ADC ADDR pin. Check both before use.
+  pattern: sensor_breakout/i2c
+  refs:
+    JP2: configuration/address
+    JP3: configuration/address
+    R6: input/resistance
+    R7: input/resistance
+    U4: analog/amplifier/lmv358
+7fe888:
+  note: U2 has horizontal and vertical dividers across 5V and GND. SEL and the four
+    momentary switches return to ground.
+  pattern: input/joystick
+  refs:
+    U1: connector/header/arduino
+802a07:
+  groups:
+  - - audio/buzzer
+    - Speaker switch
+    - - SP1
+      - Q1
+      - R12
+      - D6
+    - P0 drives Q1 with R12 pull-down. D6 spans SP1 from drain to 3.3V.
+  - - drive/low_side_mosfet
+    - Load switch
+    - - Q2
+      - R1
+      - D1
+    - P2 drives Q2 with R1 pull-down. D1 spans the load between drain and 3.3V.
+  note: P0 and P2 separately drive low-side switches. P1 goes to TP2. D2/R2 monitors
+    the switched terminal across X1.
+  pattern: drive/mixed
+  refs:
+    MB2: connector/host/microbit
+    SP1: audio/buzzer
+    X1: connector/terminal
+'806170':
+  groups: []
+  note: SJ2 and SJ3 cross GPS TX/RX to the Feather. SJ1 links reset. Q1 switches the
+    receiver supply and B1 provides backup.
+  overlay: true
+  pattern: gps_shield/uart
+  refs:
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    TP1: test/contact
+    U1: communication/gps
+80cdc7:
+  groups:
+  - - sensor/current/shunt
+    - Shunt 1
+    - - R5
+      - J1
+    - J1 exposes both ends of R5 to VIN+1 and VIN-1.
+  - - sensor/current/shunt
+    - Shunt 2
+    - - R1
+      - J2
+    - J2 exposes both ends of R1 to VIN+2 and VIN-2.
+  - - sensor/current/shunt
+    - Shunt 3
+    - - R2
+      - J3
+    - J3 exposes both ends of R2 to VIN+3 and VIN-3.
+  note: Each 50 milliohm shunt bridges one VIN pair. R5 is channel 1, R1 channel 2
+    and R2 channel 3. R3 biases alert and timing nets.
+  pattern: sensor_breakout/current
+  refs:
+    J1: connector/terminal
+    J2: connector/terminal
+    J3: connector/terminal
+    R1: sensor/current/shunt
+    R2: sensor/current/shunt
+    R5: sensor/current/shunt
+80fea2:
+  groups:
+  - - power_supply/load_switch
+    - Peripheral power
+    - - Q3
+      - Q2
+      - D1
+      - D2
+      - R1
+      - R11
+    - Q2 drives ENABLE in response to POWER. D1 and D2 meet at Q3.
+  - - drive/low_side_mosfet
+    - RGB branch
+    - - Q4
+      - R4
+      - R9
+    - A biased gate controls one series resistor on JP5.
+  - - drive/low_side_mosfet
+    - RGB branch
+    - - Q5
+      - R5
+      - R8
+    - A biased gate controls one series resistor on JP5.
+  - - drive/low_side_mosfet
+    - RGB branch
+    - - Q6
+      - R6
+      - R7
+    - A biased gate controls one series resistor on JP5.
+  note: Q3 switches V+ from the diode-fed VBUS and VBAT node. A0 feeds the audio control.
+    IC2 buffers the pixel branch.
+  pattern: mixed_shield
+  refs:
+    IC2: logic/buffer
+    MS1: connector/feather
+    NEO0: connector/jst
+    Q3: power_supply/load_switch
+    Q4: drive/low_side_mosfet
+    Q5: drive/low_side_mosfet
+    Q6: drive/low_side_mosfet
+    U$1: connector/audio
+'815252':
+  note: D1 and D2 separate the reset and wake domains. SJ2 can ground WAKE. R2 also
+    biases ADDR and supplies D3.
+  pattern: sensor_breakout/i2c
+  refs:
+    D1: level_translation/diode
+    D2: level_translation/diode
+    SJ2: configuration/enable
+8277b4:
+  groups:
+  - - drive/backlight
+    - Backlight switch
+    - - Q3
+      - R2
+      - R5
+    - Panel cathode path with control bias or series resistance. Check the fitted
+      load.
+  - - programming/reset
+    - Reset monitor
+    - - IC1
+      - R1
+    - Supervisor output and bias share the reset line.
+  - - input/joystick
+    - Navigation keys
+    - - SW3
+      - R13
+      - R14
+      - R16
+      - R18
+      - R3
+    - Five biased GPIO lines share a common return.
+  note: SCLK and MOSI drive the ST7789. The QT branch carries SCL and SDA. SW3 uses
+    five GPIO pull-ups.
+  overlay: true
+  pattern: display_shield/spi
+  refs:
+    DISPLAY1: display/panel/st7789
+    IC1: programming/reset
+    Q3: drive/low_side_mosfet
+    RPI1: connector/host/raspberry_pi
+    SW3: input/joystick
+842db6:
+  groups: []
+  note: S1 selects GPS serial between RX/0 and TX/1 or contacts 4 and 5. U2 translates
+    the card and control signals.
+  overlay: true
+  pattern: gps_shield/uart
+  refs:
+    U1: communication/gps
+'855594':
+  groups:
+  - - communication/radio/matching
+    - RF network
+    - - C1
+      - C2
+      - C3
+      - L1
+      - L2
+    - RF_ANT branches through C2 and C3. Verify the fitted path including DNP L1.
+  note: U3 buffers SPI. IC1 gates the return path. L1 is DNP. Verify the selected
+    RF path and ICSP links.
+  overlay: true
+  pattern: radio_shield/spi
+  refs:
+    C1: communication/radio/matching
+    IC1: logic/buffer
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP1: test/contact
+    TP2: test/contact
+    U$35: connector/rf/u_fl
+    U$36: connector/arduino
+    U1: communication/radio/cc3000
+    U2: power_supply/linear_regulator/lt1117
+85c7ea:
+  groups:
+  - - isolation/optocoupler
+    - MIDI receiver
+    - - OK2
+      - D1
+      - R2
+      - R3
+    - R2 feeds the optocoupler. D1 opposes its LED. R3 pulls MIDI_RX to 3.3V.
+  - - communication/midi/transmitter
+    - MIDI output
+    - - MIDIOUT0
+      - X2
+      - R1
+      - R4
+    - R1 feeds OUT_SOURCE from 3.3V. R4 links MIDI_TX to OUT_SINK. Both jacks share
+      this pair.
+  note: MIDIIN and MIDIOUT become MIDIIN0 and MIDIOUT0. Only the output jack has a
+    common ground. D2 and D3 sink through RX and TX.
+  overlay: true
+  pattern: interface/midi
+  refs:
+    MIDIIN0: connector/serial
+    MIDIOUT0: connector/serial
+    MS1: connector/header/feather
+    OK2: isolation/optocoupler
+    X1: connector/serial
+    X2: connector/serial
+85d77b:
+  groups: []
+  note: U3 buffers CS, MOSI and SCK to the card. MISO returns directly. Check SJ1/2
+    routing for SDA and SCL.
+  pattern: storage_shield/spi
+  refs:
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: memory/removable
+    U2: connector/arduino
+    U3: level_translation/integrated
+866b8d:
+  groups:
+  - - clock/crystal
+    - Ethernet clock
+    - - Y1
+      - R2
+      - C1
+      - C2
+    - R2 spans XI and XO with separate load capacitors.
+  - - communication/ethernet
+    - Ethernet PHY port
+    - - X1
+      - R4
+      - R9
+      - R10
+      - R11
+      - R12
+      - C3
+      - C4
+      - C5
+      - C6
+    - The RX pair has series capacitors. Check the distinct RCT and TCT bias networks.
+  note: Verify RB1-125BAG1A vs J0026D21BNL. IC1 gates MISO under CS. SJ1–3 set PMODE.
+    SW1 resets the host.
+  pattern: interface_shield/ethernet
+  refs:
+    IC1: logic/buffer
+    MS1: connector/feather
+    R13: analog/series_resistor
+    R14: analog/series_resistor
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    X1: connector/modular
+    Y1: clock/crystal
+87c9c7:
+  groups: []
+  note: The Pi connector routes selected GPIO and bus lines to the 25-position row.
+    Keep contactless copper separate.
+  pattern: prototype_shield
+  refs:
+    RPI1: connector/host/raspberry_pi
+87cf11:
+  groups: []
+  note: U3 buffers radio inputs. Check SJ1–4 for select, shutdown, GPIO and interrupt
+    routing.
+  pattern: radio_shield/spi
+  refs:
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    U1: power_supply/linear_regulator/mic5202
+    U2: communication/radio/rfm22
+    U4: connector/arduino
+'892714':
+  groups:
+  - - sensor/optical/tmf8821
+    - TMF8821
+    - - U$1
+      - C1
+      - C2
+      - C3
+    - Three supply pins share 3.3V and three 0.1 uF bypasses.
+  note: U$1 is TMF8821. PRODUCT_IDENT_NO_SILK has isolated artwork lands. J2 and J3
+    split the controls. Check I2C0 bias links.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R2: configuration/enable_pullup
+    U$1: sensor/optical/tmf8821
+893dfb:
+  groups:
+  - - communication/i2c/buffer/pca9615
+    - PCA9615
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C4
+    - VDDB uses VCC_1 while VDDA takes 3.3V.
+  - - power_supply/switching_converter/buck/lmr33630
+    - 3.3V buck
+    - - U3
+      - L2
+      - R1
+      - R2
+      - R3
+      - C5
+      - C6
+      - C7
+      - C8
+      - C9
+      - C10
+      - C11
+      - C12
+      - C15
+    - C9 bridges BOOT and SW. L2 feeds 3.3V. R1/R2 set FB. R3 biases PGOOD from VCC.
+  note: U3 NC shares SW. Confirm assignment. J3 and J7 repeat both pairs. PSEL0 selects
+    VREG_IN. Check ground and bypass links.
+  pattern: interface/differential_i2c
+  refs:
+    BP0: power_supply/rail_isolation
+    PSEL0: configuration/supply_select
+    U1: communication/i2c/buffer/pca9615
+    U3: power_supply/switching_converter/buck/lmr33630
+897d5d:
+  groups:
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R6
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: IC1 uses separate VREG and REXT returns. SJ1 selects address bias and JP5
+    brings out the final three electrodes.
+  pattern: touch_shield/i2c
+  refs:
+    IC1: input/touch/mpr121
+    SJ1: configuration/address
+    U1: connector/arduino
+89dc16:
+  groups:
+  - - analog/voltage_divider
+    - Motor reference
+    - - VR1
+      - R6
+      - C4
+    - R6 feeds the adjustment from 3.3V. C4 filters VREF.
+  - - power_supply/linear_regulator
+    - Logic supply
+    - - U2
+      - R4
+      - R5
+    - R4 and R5 bias the ADJ node from 3.3V to return.
+  note: D1BP0 and PTCBP0 can bypass protection. R13 separates the fused node from
+    VM. VR1 sets VREF.
+  pattern: motor_driver/stepper
+  refs:
+    D1BP0: configuration/strap
+    JP4: configuration/strap
+    OSCMBP0: configuration/strap
+    PTCBP0: configuration/strap
+    U1: drive/motor/tc78h670
+    U2: power_supply/linear_regulator
+    VR1: analog/voltage_divider
+8a2c27:
+  groups:
+  - - analog/resistor
+    - RED sum
+    - - R3
+      - R6
+    - RED1 and RED2 converge on the DB15 colour pin.
+  - - analog/resistor
+    - GREEN sum
+    - - R4
+      - R7
+    - GREEN1 and GREEN2 converge on the DB15 colour pin.
+  - - analog/resistor
+    - BLUE sum
+    - - R5
+      - R8
+    - BLUE1 and BLUE2 converge on the DB15 colour pin.
+  note: Two equal 270 ohm legs per colour. Each sync line uses 82.5 ohms. JP1 3.3V
+    has no peer.
+  pattern: passive_adapter/video
+  refs:
+    JP3: connector/d_sub
+    R1: analog/series_resistor
+    R2: analog/series_resistor
+8a7ed4:
+  groups:
+  - - input/switch
+    - Key input
+    - - SW1
+      - R1
+      - SJ1
+    - The switch grounds its biased signal. A jumper selects the host path.
+  - - input/switch
+    - Key input
+    - - SW2
+      - R2
+      - SJ2
+    - The switch grounds its biased signal. A jumper selects the host path.
+  note: NEO_IN feeds LED2 before LED1. SJ1 and SJ2 select the keys. SJ3 connects J
+    to the pixel input.
+  pattern: input/shield/keyboard
+  refs:
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SW1: input/switch
+    SW2: input/switch
+8afcd2:
+  groups:
+  - - analog/converter/nau7802
+    - Bridge ADC
+    - - IC1
+      - C2
+      - C4
+      - C5
+      - C6
+    - C2 shunts VBG. C4 and C5 bypass the excitation rail. C6 is across channel 2.
+  - - analog/rc_filter/differential
+    - Input filter
+    - - R1
+      - R2
+      - C7
+    - Two 51 ohm inputs from X1 feed VIN1N and VIN1P. C7 spans the ADC inputs.
+  note: NAU7802 REFP and REFN share AVDD and GND with X2. X1 goes to channel 1 only.
+    C6 bridges the otherwise isolated second input pair.
+  pattern: analog/adc
+  refs:
+    IC1: analog/converter/nau7802
+    X1: connector/terminal
+    X2: connector/terminal
+8b4d23:
+  groups: []
+  note: The Photon rows fan out to individual pads. Keep separate TX and RX contacts
+    and distinguish VBAT from VIN.
+  pattern: passive_adapter
+  refs: {}
+8d5501:
+  note: Panel has open cut strokes and breakaway contacts. S1 switches coin power.
+    BUTTON-0 is VCC. S2 feeds LED1 and S3 feeds LED2/3.
+  pattern: lighting/sewable
+  refs:
+    MB+0: connector/contact
+    MB-0: connector/contact
+    MB1: connector/contact
+    MB10: connector/contact
+    MB2: connector/contact
+    MB3: connector/contact
+    MB4: connector/contact
+    MB5: connector/contact
+    MB6: connector/contact
+    MB7: connector/contact
+    MB8: connector/contact
+    MB9: connector/contact
+    S1: power_supply/input_switch
+8e6160:
+  groups:
+  - - configuration/mode
+    - Select bias
+    - - D2
+      - R5
+    - R5 biases CS_3V. D2 links the host CS contact.
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: LPS33W shares the translated clock and data lines. D2 and R5 set the CS path.
+    Check SJ1 for SDO/ADR bias.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: configuration/mode
+    SJ1: configuration/address
+    U$2: sensor/environmental/lps33w
+8efbda:
+  groups:
+  - - programming/boot
+    - D+ selection
+    - - S1
+      - R1
+    - S1 can pull USB_D+ toward the logic supply through R1.
+  note: Both F1 terminals are on +5V. No series isolation is established. S1 couples
+    the rail through R1 to USB_D+.
+  pattern: controller/usb
+  refs:
+    F1: protection/overcurrent
+    S1: programming/boot
+    U2: controller/microcontroller/ch552
+8f0e80:
+  groups:
+  - - clock/timer/s35710
+    - Wake timer
+    - - IC1
+      - Y1
+      - C1
+      - C3
+      - R4
+    - Y1 spans XIN and XOUT. R4 pulls INT high. C1 and C3 bypass VCC.
+  note: SW1 selects INT direct to OUT or to Q2 gate. R1 biases the gate low. OUT also
+    reaches the D2 cathode. Check SJ2 and SJ3 pull-ups.
+  pattern: clock/timer
+  refs:
+    IC1: clock/timer/s35710
+    Q2: drive/low_side_mosfet
+    SW1: configuration/mode
+8fa5ef:
+  groups:
+  - - sensor/optical/tmf8820
+    - TMF8820
+    - - U$1
+      - C1
+      - C2
+      - C3
+    - Three supply pins share 3.3V and three 0.1 uF bypasses.
+  note: U$1 is TMF8820. PRODUCT_IDENT_NO_SILK has isolated artwork lands. J1 carries
+    all four controls. Check I2C0 bias links.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R2: configuration/enable_pullup
+    U$1: sensor/optical/tmf8820
+906b14:
+  groups:
+  - - sensor/optical/reflective/qre1113
+    - Encoder A
+    - - U1
+      - Q1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - R6
+      - C1
+      - C2
+      - C3
+    - 100 ohms feeds the emitter LED. Detector RC and NPN emitter RC return to ground.
+  - - sensor/optical/reflective/qre1113
+    - Encoder B
+    - - U2
+      - Q2
+      - R7
+      - R8
+      - R9
+      - R10
+      - R11
+      - R12
+      - C4
+      - C5
+      - C6
+    - 100 ohms feeds the emitter LED. Detector RC and NPN emitter RC return to ground.
+  note: Two optical paths. C2 and C5 AC-couple the detector emitters to biased NPN
+    bases. Collectors have 4.7k pull-ups.
+  pattern: sensor_breakout/encoder
+  refs:
+    JP1: connector/header/encoder
+    U1: sensor/optical/reflective/qre1113
+    U2: sensor/optical/reflective/qre1113
+'922455':
+  groups:
+  - - power_supply/linear_regulator/ap2112k
+    - Matrix regulator
+    - - IC2
+      - C6
+      - C7
+      - R1
+    - C6 and C7 bypass +5V and +3V3. R1 biases EN high.
+  note: GPIO12 drives CLK. A5 and A4 drive G1 and G2. RX and TX become LAT and OE.
+    E contacts remain separate.
+  pattern: display_breakout/parallel
+  refs:
+    IC2: power_supply/linear_regulator/ap2112k
+    MS1: connector/header/feather
+    Q2: power_supply/mosfet
+    SW1: programming/reset
+    X1: connector/power
+    X2: connector/terminal
+92bf95:
+  groups:
+  - - clock/realtime/ds1307
+    - Clock and backup
+    - - IC2
+      - Q1
+      - BAT0
+    - The 32.768 kHz crystal spans both clock pins. The cell reaches the backup pin.
+  hold: Binary Eagle originals unavailable as XML. Export merges D7 and D8 while converted
+    copper separates them.
+  note: Binary source. Export joins D7 and D8 at JP4.8 and JP2.8. Converted PCB separates
+    them. Keep the discrepancy open.
+  pattern: data_logger/rtc
+  refs:
+    IC2: clock/realtime/ds1307
+    IC3: logic/buffer
+    U$1: connector/arduino
+    U$2: memory/removable
+939aad:
+  groups:
+  - - power_supply/switching_converter/boost
+    - Boost supply
+    - - U1
+      - UNK2.2UH0
+      - R1
+      - R3
+      - C1
+    - The inductor reaches U1. R1 and R3 set FB. C1 filters VAUX.
+  - - drive/low_side_mosfet
+    - Dual switch
+    - - Q1
+      - R10
+      - R11
+    - Independent gate resistors return to ground.
+  - - drive/low_side_mosfet
+    - Dual switch
+    - - Q2
+      - R12
+      - R13
+    - Independent gate resistors return to ground.
+  - - drive/low_side_mosfet
+    - Dual switch
+    - - Q3
+      - R14
+      - R15
+    - Independent gate resistors return to ground.
+  - - drive/low_side_mosfet
+    - Dual switch
+    - - Q4
+      - R16
+      - R2
+    - Independent gate resistors return to ground.
+  note: Q1–4 provide eight gate and drain paths. Gate resistors return to ground.
+    The 2.2UH reference is an inductor.
+  pattern: driver_shield/mosfet
+  refs:
+    Q1: drive/low_side_mosfet
+    Q2: drive/low_side_mosfet
+    Q3: drive/low_side_mosfet
+    Q4: drive/low_side_mosfet
+    U1: power_supply/switching_converter/boost
+    U2: connector/arduino
+    UNK2.2UH0: power_supply/inductor
+945ab4:
+  groups:
+  - - drive/backlight
+    - Backlight switch
+    - - Q1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+    - Panel cathode current passes through the transistor. Check the control bias
+      and fitted series resistors.
+  note: IC4 reads ADP122 against the library name. IC1 carries eight LCD data lines.
+    The card shares LCD_DATA4 and LCD_DATA6.
+  overlay: true
+  pattern: display_shield/parallel
+  refs:
+    CN2: display/panel/tft
+    IC1: logic/bus_transceiver
+    IC3: logic/bus_transceiver
+    IC4: power_supply/linear_regulator
+    IC5: programming/reset
+    PIN3: configuration/strap
+    Q1: drive/backlight
+    RD0: configuration/strap
+    U$2: connector/arduino
+    VCC0: configuration/strap
+94bd53:
+  groups:
+  - - sensor/motion/lsm303dlh
+    - Motion sensor
+    - - U1
+      - C3
+      - C4
+      - C1
+    - C3 bridges SET1 and SET2. C4 shunts the C1 pin. C1 bypasses 3.3V.
+  - - level_translation/mosfet/bus_channel
+    - SCL shift
+    - - Q1
+      - R1
+      - R3
+    - Local line pulls to 1.8V while the external line pulls to VCC.
+  - - level_translation/mosfet/bus_channel
+    - SDA shift
+    - - Q2
+      - R2
+      - R4
+    - Local line pulls to 1.8V while the external line pulls to VCC.
+  note: U1 says LSM303DLH. Q1 and Q2 use 1.8V gates. SJ1 can strap SA0 to ground or
+    3.3V. C7 and C8 return the regulator BP pins.
+  pattern: sensor_breakout/i2c
+  refs:
+    U1: sensor/motion/lsm303dlh
+'951184':
+  groups:
+  - - sensor/thermal/infrared_array
+    - Grid array
+    - - U2
+      - C1
+      - R1
+      - C2
+      - C4
+    - C1 returns AVDD through 20 ohms. C2 shunts DVDD directly.
+  note: U2 value GRIDEYE and AMG88 package support an array without an exact variant.
+    R2 biases ADDR high and SJ1 can ground it.
+  pattern: sensor_breakout/i2c
+  refs:
+    J2: connector/i2c/qwiic
+    J4: connector/i2c/qwiic
+    U2: sensor/thermal/infrared_array
+951afc:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  note: The identity EEPROM uses EECLK and EEDATA. The main SCL and SDA pair passes
+    to CONN1.
+  pattern: prototype_shield
+  refs:
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    U1: memory/eeprom/cat24c32
+97870e:
+  groups:
+  - - power_supply/linear_regulator
+    - Supply adjustment
+    - - U2
+      - R4
+      - R5
+    - The divider biases ADJ between 5V and ground.
+  note: J9 carries OUT9. JP9 carries SOUT and clocks. Check S1 before using VCC.
+  pattern: driver_shield/pwm
+  refs:
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: connector/arduino
+    U2: power_supply/linear_regulator
+    U3: display/led_driver/tlc5940
+9831a2:
+  groups:
+  - - display/seven_segment
+    - Seven segment
+    - - U6
+      - R9
+      - R10
+      - R11
+      - R12
+      - R13
+      - R14
+      - R15
+      - R16
+    - Both common contacts take VCC. Each segment and DP has a 330 ohm link.
+  - - sensor/light/photoresistor
+    - Light divider
+    - - R5
+      - R30
+    - CdS to VCC and 10k to ground meet at A3.
+  note: 74LS595N drives the display via R9 to R16. R4 links D2 to D9. A3 senses the
+    CdS divider and A4 takes TMP36 output.
+  pattern: input/shield
+  refs:
+    R6: input/slider_potentiometer
+    R7: input/slider_potentiometer
+    R8: input/slider_potentiometer
+    SG1: audio/buzzer
+    U1: connector/header/arduino
+    U2: logic/shift_register/74ls595
+    U6: display/seven_segment
+98872c:
+  groups: []
+  note: A0 uses R2 and SJ1. A1 uses R3 and SJ2. Verify both address links before selecting
+    IC1 by bus address.
+  pattern: interface/i2c
+  refs:
+    IC1: communication/io_expander/aw9523
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+'993167':
+  downgrade:
+    FB3: FERRITE and 0603 do not specify 600 ohms or 500 mA.
+    FB4: FERRITE and 0603 do not specify 600 ohms or 500 mA.
+  groups: []
+  note: FB3 and FB4 separate AVDD and AGND. Ferrite ratings unknown. IC1 has four
+    inputs and a separate reference pair.
+  pattern: analog_converter/i2c
+  refs:
+    IC1: analog/converter/ads122c04
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+9abf7d:
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R13
+      - R14
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R10
+      - R12
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q3
+      - R15
+      - R16
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q4
+      - R17
+      - R18
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q5
+      - R21
+      - R22
+    - The transistor bridges separately biased sides of one signal.
+  note: JP1, JP3 and JP5 select target bias. Check voltage and enable before connecting
+    the target. U2 gates translated signals.
+  pattern: programmer/isp
+  refs:
+    J1: connector/host/raspberry_pi
+    JP1: configuration/strap
+    JP3: configuration/strap
+    JP5: configuration/strap
+    Q1: level_translation/bus_channel
+    Q2: level_translation/bus_channel
+    Q3: level_translation/bus_channel
+    Q4: level_translation/bus_channel
+    Q5: level_translation/bus_channel
+9b7230:
+  groups:
+  - - clock/crystal
+    - Bridge clock
+    - - Q1
+      - C3
+      - C4
+      - R9
+    - The 14.7456 MHz crystal has two load branches. R9 leads to XTAL2.
+  note: Binary originals. The SC16IS750 bridges to the WiFly module. Check the four
+    sensor and PIO links before use.
+  pattern: radio_shield/uart
+  refs:
+    Q1: clock/crystal
+    U1: connector/arduino
+    U2: communication/radio/wifly
+    U3: communication/uart/sc16is750
+9c7a1f:
+  groups:
+  - - drive/led_data
+    - Pixel drivers
+    - - IC1
+      - R2
+    - Four buffered channels feed NEO outputs through 100 ohm array elements.
+  - - drive/led_data
+    - Pixel drivers
+    - - IC2
+      - R1
+    - Four buffered channels feed NEO outputs through 100 ohm array elements.
+  - - power_supply/charge_pump
+    - Buffer rail
+    - - IC3
+      - C3
+    - C3 connects C+ to C−.
+  note: M0 uses five TCC links. CN1 and CN2 carry pixel signals with returns. IC3
+    uses C3 across its pump pins.
+  overlay: true
+  pattern: lighting_shield/parallel
+  refs:
+    IC1: drive/led_data
+    IC2: drive/led_data
+    IC3: power_supply/charge_pump
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+9d4c8a:
+  groups:
+  - - logic/and
+    - AND gate
+    - - U1
+      - C1
+    - A and B are distinct inputs. C1 bypasses VCC.
+  - - analog/rc_filter
+    - Output filter
+    - - R2
+      - C2
+    - 499k and 1 uF form the output RC branch.
+  note: Single SOT353 gate. Y feeds LED1 before the 499k series resistor. JP9 takes
+    the filtered node. Verify the specific gate variant.
+  pattern: logic/and
+  refs:
+    JP1: connector/header/logic
+    JP2: connector/header/logic
+    JP9: connector/header/logic
+    U1: logic/and
+9e0caa:
+  groups:
+  - - audio/amplifier/max98357a
+    - LEFT driver
+    - - LEFT0
+      - FB3
+      - FB4
+      - C7
+      - C8
+    - Both speaker leads go through ferrites. Each has a DNP shunt to GND.
+  - - audio/amplifier/max98357a
+    - RIGHT driver
+    - - RIGHT0
+      - FB1
+      - FB2
+      - C4
+      - C5
+    - Both speaker leads go through ferrites. Each has a DNP shunt to GND.
+  note: SJ2 selects SD from GPIO4 or 3.3V. R1 links SD to SD_MODE. All four output
+    capacitors are DNP. SJ1 selects gain.
+  pattern: audio/amplifier
+  refs:
+    RPI1: connector/header/raspberry_pi
+    SJ1: configuration/mode
+    SJ2: configuration/mode
+    X1: connector/terminal
+    X2: connector/terminal
+    X3: connector/jst
+9e2667:
+  groups:
+  - - display/panel
+    - RGB character LCD
+    - - U$1
+      - TM1
+      - RED0
+      - GRN0
+      - BLUE0
+    - The trimmer feeds contrast. Individual LED resistors run to GPA6, GPA7 and GPB0.
+  - - communication/i2c/pullups
+    - I²C bias
+    - - R1
+      - R2
+      - SJ1
+    - SJ1 sets VDDIO for both pull-ups.
+  note: IC1 drives RGB through three resistors and reads five keys on GPA0–4. Check
+    SJ1 for VDDIO and SJ2/3 for the bus.
+  pattern: display_shield/i2c
+  refs:
+    BLUE0: analog/series_resistor
+    GRN0: analog/series_resistor
+    IC1: communication/io_expander/mcp23017
+    R1: communication/i2c/pullups
+    RED0: analog/series_resistor
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    TM1: analog/trimmer
+    U$1: display/panel
+    U1: connector/arduino
+9e6547:
+  downgrade:
+    U1: CAD gives AD8495ARMZ without support for the matched Texas Instruments attribution.
+  groups:
+  - - sensor/thermocouple/ad8495
+    - Thermocouple
+    - - U1
+      - R1
+      - R2
+      - R3
+      - C2
+      - C3
+      - C4
+      - C1
+    - R1 and R2 feed IN+ and IN-. C3 bridges them. C4 and C2 shunt them to ground.
+      C1 bypasses VCC.
+  - - analog/shunt_reference/tlvh431
+    - REF bias
+    - - D1
+      - R4
+    - R4 feeds D1 from VCC. Its cathode and reference tie to U1 REF.
+  note: AD8495ARMZ in MSOP8. OUT and SENSE share VOUT. R3 returns the negative terminal
+    to ground. Verify the matched vendor separately.
+  pattern: sensor_breakout/analog
+  refs:
+    U1: sensor/thermocouple/ad8495
+a2b68b:
+  groups:
+  - - power_supply/diode_or
+    - Pixel supply
+    - - D1
+      - D2
+    - VBAT and USB reach VDD through separate diodes.
+  note: SJ1–20 offer DIN sources. IC2 buffers the LED1 input. The chain detours through
+    LED25 and LED26 after LED6 and ends at LED32.
+  overlay: true
+  pattern: lighting_shield/addressable
+  refs:
+    D1: power_supply/diode_or
+    IC2: logic/buffer
+    LED1: indicator/addressable_led
+    LED10: indicator/addressable_led
+    LED11: indicator/addressable_led
+    LED12: indicator/addressable_led
+    LED13: indicator/addressable_led
+    LED14: indicator/addressable_led
+    LED15: indicator/addressable_led
+    LED16: indicator/addressable_led
+    LED17: indicator/addressable_led
+    LED18: indicator/addressable_led
+    LED19: indicator/addressable_led
+    LED2: indicator/addressable_led
+    LED20: indicator/addressable_led
+    LED21: indicator/addressable_led
+    LED22: indicator/addressable_led
+    LED23: indicator/addressable_led
+    LED24: indicator/addressable_led
+    LED25: indicator/addressable_led
+    LED26: indicator/addressable_led
+    LED27: indicator/addressable_led
+    LED28: indicator/addressable_led
+    LED29: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED30: indicator/addressable_led
+    LED31: indicator/addressable_led
+    LED32: indicator/addressable_led
+    LED4: indicator/addressable_led
+    LED5: indicator/addressable_led
+    LED6: indicator/addressable_led
+    LED7: indicator/addressable_led
+    LED8: indicator/addressable_led
+    LED9: indicator/addressable_led
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ10: configuration/strap
+    SJ11: configuration/strap
+    SJ12: configuration/strap
+    SJ13: configuration/strap
+    SJ14: configuration/strap
+    SJ15: configuration/strap
+    SJ16: configuration/strap
+    SJ17: configuration/strap
+    SJ18: configuration/strap
+    SJ19: configuration/strap
+    SJ2: configuration/strap
+    SJ20: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    SJ8: configuration/strap
+    SJ9: configuration/strap
+a304ef:
+  groups:
+  - - input/joystick
+    - Stick and ADC
+    - - JOY1
+      - U1
+    - JOYHORIZ and JOYVERT go to ADS1015 AIN0 and AIN1.
+  note: 1 and 2 become UNK1 and UNK2. They ground PLAYER2 and PLAYER1 respectively.
+    ADC ADDR, ALERT and AIN2/3 are unassigned.
+  pattern: input/joystick
+  refs:
+    JOY1: input/joystick
+    RPI1: connector/header/raspberry_pi
+    U1: analog/converter/ads1015
+a36d49:
+  groups:
+  - - sensor/motion/lsm303dlhc
+    - Motion sensor
+    - - U1
+      - C2
+      - C3
+      - C4
+    - C2 bypasses VDD. C3 runs from the C1 pin to ground. C4 spans SETP and SETC.
+  - - level_translation/mosfet/bus_channel
+    - Data channel
+    - - Q1
+      - R3
+      - R2
+    - Gate at VDD. Drain pulls to VIN and source pulls to VDD.
+  - - level_translation/mosfet/bus_channel
+    - Clock channel
+    - - Q2
+      - R4
+      - R1
+    - Gate at VDD. Drain pulls to VIN and source pulls to VDD.
+  note: Q1 carries SDA and Q2 SCL. R1 and R2 bias the local sides to VDD. R3 and R4
+    return to VIN despite the 5V labels.
+  pattern: sensor_breakout/i2c
+  refs:
+    U1: sensor/motion/lsm303dlhc
+a3bfae:
+  groups: []
+  note: J1 and J2 carry Pi contacts between mounting orientations. J3 taps SCL and
+    SDA.
+  pattern: interface_shield/i2c
+  refs:
+    J1: connector/host/raspberry_pi
+    J2: connector/host/raspberry_pi
+a5b736:
+  groups:
+  - - input/joystick
+    - Five-way input
+    - - SW2
+      - R8
+      - R9
+      - R10
+      - R11
+      - R12
+    - Each direction and centre line has its own pull-up.
+  - - indicator/rgb
+    - RGB output
+    - - D2
+      - R6
+      - R14
+      - R15
+      - JP5
+      - JP7
+      - JP8
+    - Each colour has a series resistor and a separate link to U4.
+  note: U4 reads five switch contacts. IO5–7 can drive blue, green and red via separate
+    links. Check ADR0–2.
+  pattern: input/i2c
+  refs:
+    D2: indicator/rgb
+    JP1: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+    JP6: configuration/strap
+    JP7: configuration/strap
+    JP8: configuration/strap
+    SW2: input/joystick
+    U4: communication/io_expander/pca9554
+a60268:
+  groups: []
+  note: Original JP7.1 connects GPB0 at IC1.1. The export joins GPA0. VIO_SELECT0
+    chooses VCCIO for the expanded side.
+  overlay: true
+  pattern: interface_shield/i2c
+  refs:
+    ADDR0: configuration/strap
+    ADDR1: configuration/strap
+    ADDR2: configuration/strap
+    IC1: communication/io_expander/mcp23017
+    RPI1: connector/host/raspberry_pi
+    VIO_SELECT0: configuration/strap
+a605ed:
+  groups: []
+  note: SW1 routes GPS serial. The 4050 buffers card signals. B1 provides backup and
+    the FIX LED follows U1.
+  overlay: true
+  pattern: data_logger/gps
+  refs:
+    U$20: connector/rf/u_fl
+    U1: communication/gps
+    U2: power_supply/linear_regulator/mic5225
+    U3: connector/arduino
+a62afa:
+  note: Jack pin labels do not establish an audio circuit. LEFT, RIGHT and SLEEVE
+    route to END, VREF and MID.
+  pattern: passive_adapter/sensor
+  refs:
+    JP3: connector/audio
+a65f63:
+  note: MS1 names the contacts. Both extra rows simply repeat host pins. No peripheral
+    or bus termination.
+  pattern: passive_adapter/prototype
+  refs:
+    MS1: connector/header/feather
+a67888:
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC4
+      - R6
+    - Supervisor output and bias share the reset line.
+  - - power_supply/diode_or
+    - Supply steering
+    - - D3
+      - D4
+    - Independent VBAT and USB diodes meet at +5V.
+  - - drive/backlight
+    - Backlight boost
+    - - U3
+      - L1
+      - D2
+      - R1
+      - C18
+      - C20
+      - D1
+    - D2 feeds +24V. LEDK returns to feedback. LCD_LITE gates the converter.
+  note: Check FAN5333BSX vs FAN5331 and STMPE811 vs STMPE610. RT_CS selects the SPI
+    touch path.
+  pattern: display_shield/spi
+  refs:
+    D3: power_supply/diode_or
+    IC4: programming/reset
+    MS2: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP1: test/contact
+    TP10: test/contact
+    TP11: test/contact
+    TP12: test/contact
+    TP13: test/contact
+    TP14: test/contact
+    TP15: test/contact
+    TP16: test/contact
+    TP17: test/contact
+    TP18: test/contact
+    TP19: test/contact
+    TP2: test/contact
+    TP20: test/contact
+    TP21: test/contact
+    TP22: test/contact
+    TP23: test/contact
+    TP24: test/contact
+    TP25: test/contact
+    TP26: test/contact
+    TP27: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    TP7: test/contact
+    TP8: test/contact
+    TP9: test/contact
+    U2: input/touch
+    U3: drive/backlight
+a69ce1:
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U3
+      - R4
+    - PROG resistor to ground sets the charge program.
+  - - power_supply/switching_converter/boost
+    - Battery boost
+    - - U4
+      - L1
+      - R9
+      - R10
+      - R11
+      - R14
+    - L1 feeds the switch from VBAT. Separate dividers set FB and LBI.
+  note: X1 support pads sit in board slots. R2 can route VBAT to any of A0–5. U4 output
+    reaches +5V through F1 and D1.
+  pattern: power_shield/boost
+  refs:
+    BATT_IN0: connector/battery
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    T1: analog/transistor
+    U2: connector/arduino
+    U3: battery/charger/mcp73831
+    U4: power_supply/switching_converter/boost
+a706c6:
+  groups:
+  - - analog/voltage_divider
+    - Line sensing
+    - - RSENSE0
+      - R6
+      - R7
+      - R8
+      - R9
+    - Two 1M pairs feed VINP and VINN across the 8.2k resistor.
+  note: U1 has banks of IP+ and IP− pads. HI can link to IP+. R6–R9 scale HI and LO
+    across RSENSE0. Check VINN0 separately.
+  pattern: power_meter/i2c
+  refs:
+    I2C0: configuration/strap
+    IP+0: configuration/strap
+    PWR0: configuration/strap
+    RSENSE0: analog/voltage_divider
+    U1: sensor/current/acs37800
+    VINN0: configuration/strap
+a7d846:
+  groups:
+  - - controller/microcontroller/attiny85
+    - ATtiny85
+    - - IC1
+      - C3
+      - C4
+    - C3 and C4 bypass VCC from the USB edge.
+  - - communication/usb/series
+    - D+ branch
+    - - R1
+      - LED1
+    - R1 spans D+ and USB-D+ at the LED anode.
+  - - communication/usb/series
+    - D- branch
+    - - R2
+      - LED2
+    - R2 spans D- and USB-D- at the LED anode.
+  note: LED1 and LED2 directly load USB-D+ and USB-D- to GND. R3 pulls up USB-D-.
+    Check the shared ISP signals before use.
+  pattern: mcu_breakout/usb
+  refs:
+    IC1: controller/microcontroller/attiny85
+    JP3: programming/isp
+    R3: communication/usb/data_bias
+a88a2d:
+  groups:
+  - - clock/crystal
+    - Codec clock
+    - - Y1
+      - C4
+      - C5
+      - R1
+    - R1 spans the two crystal pins with separate load capacitors.
+  - - audio/amplifier/tpa2012
+    - Speaker amplifier
+    - - U3
+      - C7
+      - C9
+      - C10
+      - C11
+      - R5
+      - R8
+      - G0
+      - G1
+    - Check the left/right input mapping. G0 and G1 select gain.
+  - - power_supply/diode_or
+    - Amplifier supply
+    - - D1
+      - D2
+    - USB and VBAT feed VDD via separate diodes.
+  note: Check channel order. IN_LEFT+ reaches U3 INR+ via C10. IN_RIGHT+ reaches INL+
+    via C9.
+  overlay: true
+  pattern: audio_shield/spi
+  refs:
+    D1: power_supply/diode_or
+    G0: configuration/strap
+    G1: configuration/strap
+    J1: connector/terminal
+    J2: connector/terminal
+    MIDI0: configuration/strap
+    MS1: connector/feather
+    RST0: configuration/strap
+    U1: audio/codec/vs1053
+    U3: audio/amplifier/tpa2012
+    Y1: clock/crystal
+a99137:
+  groups:
+  - - clock/timer/tlc555
+    - PWM timer
+    - - IC1
+      - C3
+      - SW1
+      - R2
+      - R4
+      - R5
+      - C2
+      - C4
+    - CV has a 10 nF shunt. THR has a 1M pull-up plus the adjustable timing path.
+  note: SW1 selects C2 or C4 on THR. R2 and R5 feed back Q. U1 is labelled 74HC1G04.
+    SJ2 selects the output LED.
+  pattern: clock/timer
+  refs:
+    IC1: clock/timer/tlc555
+    U1: logic/inverter/74hc1g04
+    U2: power_supply/linear_regulator/mic5225
+    X4: connector/jst
+ab2d9f:
+  groups: []
+  note: LTR_303 uses AP2127 and SJ1 in the power LED branch. R2 biases INT.
+  pattern: sensor_breakout/i2c
+  refs:
+    SJ1: configuration/strap
+ab7069:
+  note: Check 13 links from D2 to D10 and A0 to A3. U$41 RESERVED shares JP4 pin 8.
+    E contacts remain separate.
+  overlay: true
+  pattern: display_breakout/parallel
+  refs:
+    MATRIX_PWR0: connector/terminal
+    S4: programming/reset
+    U$41: connector/header/arduino
+abc215:
+  groups:
+  - - configuration/address
+    - A0 select
+    - - SJ1
+      - R5
+    - 10k pulls down and a bridge can tie the line to 3.3V.
+  - - configuration/address
+    - A1 select
+    - - SJ2
+      - R6
+    - 10k pulls down and a bridge can tie the line to 3.3V.
+  - - configuration/address
+    - SDO select
+    - - SJ3
+      - R8
+    - 10k pulls down and a bridge can tie the line to 3.3V.
+  note: ADT7410 has CT and INT. ADXL343 has INT1 and INT2. CS is high and SDO selects
+    address. Both devices use SCL and SDA.
+  pattern: sensor_breakout/i2c
+  refs:
+    MS1: connector/header/feather
+    R3: configuration/output_pullup
+    R4: configuration/output_pullup
+    R7: configuration/output_pullup
+    R9: configuration/output_pullup
+ac2a45:
+  groups: []
+  note: CS1–8 are touch channels. CS is separate. R1 and R2 feed eight LED branches.
+    Check ADDR and bus mode.
+  pattern: sensor_breakout/touch
+  refs:
+    U1: input/touch/cap1188
+    U2: power_supply/linear_regulator/mic5225
+acfd49:
+  groups:
+  - - drive/relay
+    - Relay drive
+    - - U$1
+      - Q1
+      - R1
+      - R2
+      - D1
+    - Coil supply is 3.3V. Each NPN has a series base resistor, pull-down and flyback
+      diode.
+  note: One coil sink. SJ1 selects the indicator. Eleven links may route RELAYSIGNAL.
+    Inspect cut states.
+  overlay: true
+  pattern: drive/relay
+  refs:
+    JP1: connector/terminal
+    MS2: connector/header/feather
+    SW1: programming/reset
+    U$1: drive/relay
+aef311:
+  groups: []
+  note: GPB0 at JP6.1 matches IC1.25 in the originals. The export merges this with
+    GPA0. A0–2 are address signals.
+  overlay: true
+  pattern: interface/i2c
+  refs:
+    ADDR0: configuration/strap
+    ADDR1: configuration/strap
+    ADDR2: configuration/strap
+    IC1: communication/io_expander/mcp23017
+    SJ1: configuration/strap
+af069c:
+  groups:
+  - - sensor/thermal/infrared_array/amg8833
+    - Thermal array
+    - - U1
+      - C2
+      - C3
+      - R2
+      - C6
+    - C2 returns AVDD-PC via 22 ohms. C3 returns DVDD-PC directly. C6 bypasses 3.3V.
+  note: JP2 is isolated. SCL and SDA use pins 4 and 5 with R8 bias. R1 pulls INT high.
+    Check SJ1 address setting.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: configuration/output_pullup
+    R5: configuration/address_bias
+    SJ1: configuration/address
+    U1: sensor/thermal/infrared_array/amg8833
+af47ff:
+  groups:
+  - - communication/i2c/buffer/pca9615
+    - PCA9615
+    - - U1
+      - C1
+      - C2
+      - C3
+      - C4
+    - VDDB uses VCC_1 while VDDA takes VCC.
+  - - communication/i2c/termination
+    - DSCL termination
+    - - R2
+      - R1
+      - R3
+    - 100 ohms across the pair and 390 ohm legs to VCC_1 and ground.
+  - - communication/i2c/termination
+    - DSDA termination
+    - - R5
+      - R4
+      - R6
+    - 100 ohms across the pair and 390 ohm legs to VCC_1 and ground.
+  note: 0-1 becomes UNK0-1 between VCC and VCC_1. GND0 and VCC1 can connect RJ45 pins
+    5 and 4. Green conductors stay separate.
+  pattern: interface/differential_i2c
+  refs:
+    GND0: power_supply/rail_isolation
+    U1: communication/i2c/buffer/pca9615
+    UNK0-1: power_supply/rail_isolation
+    VCC1: power_supply/rail_isolation
+af4803:
+  groups:
+  - - sensor/thermal/infrared_array/amg8833
+    - Thermal array
+    - - U1
+      - C3
+      - R1
+      - C4
+      - C6
+    - C3 returns via 22 ohms to ground. C4 goes directly to ground and C6 bypasses
+      VCC.
+  - - configuration/address
+    - Address
+    - - SJ1
+      - R5
+    - R5 biases ADSEL to VCC. SJ1 can pull it low.
+  note: SJ1 may ground ADSEL against R5. INT has R3 pull-up. AVDD-PC and DVDD-PC have
+    different returns.
+  pattern: sensor_breakout/i2c
+  refs:
+    MS1: connector/header/feather
+    R3: configuration/output_pullup
+    SW1: programming/reset
+    U1: sensor/thermal/infrared_array/amg8833
+b0c79b:
+  groups: []
+  note: J2 brings CI and DI into 60 pixels. CO and DO reach J3. The eight standoffs
+    share ground.
+  pattern: lighting/addressable
+  refs:
+    H1: connector/electrical_standoff
+    H2: connector/electrical_standoff
+    H3: connector/electrical_standoff
+    H4: connector/electrical_standoff
+    H5: connector/electrical_standoff
+    H6: connector/electrical_standoff
+    H7: connector/electrical_standoff
+    H8: connector/electrical_standoff
+b15875:
+  groups:
+  - - audio/player/isd1932
+    - Voice recorder
+    - - U1
+      - C7
+      - C1
+      - C2
+      - C3
+    - C7 shunts AGC. Three 0.1 uF capacitors bypass 5V.
+  - - audio/microphone
+    - Electret input
+    - - U2
+      - R2
+      - R3
+      - R4
+      - C8
+      - C9
+      - C10
+    - C8 and C9 couple the microphone. R2 and R3 supply bias with C10 at their junction.
+  note: R4 connects the microphone return to the LED net. Check the shared bias path.
+    SP+ and SP- reach both the jack and JP5.
+  pattern: audio/recorder
+  refs:
+    U1: audio/player/isd1932
+    U2: audio/microphone
+    U3: connector/audio
+b35e43:
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R2
+      - SJ1
+    - Supervisor output and bias share the reset line.
+  - - display/panel/sh1107
+    - OLED bias
+    - - OLED1
+      - R3
+      - C6
+    - R3 returns IREF and C6 filters VCOMH.
+  - - power_supply/switching_converter/boost
+    - OLED boost
+    - - U1
+      - L1
+      - D1
+      - R5
+      - R6
+      - C2
+      - C3
+      - C7
+    - The switch feeds the 12V net through a diode. A capacitor parallels the upper
+      feedback resistor.
+  note: U1 boosts 3.3V to the panel rail. Check the DC/SA0 address link and OLED reset
+    before use.
+  overlay: true
+  pattern: display_shield/i2c
+  refs:
+    ADDR0: configuration/strap
+    IC5: programming/reset
+    MS1: connector/feather
+    OLED1: display/panel/sh1107
+    SJ1: configuration/strap
+    U1: power_supply/switching_converter/boost
+b3aa8c:
+  groups: []
+  note: The Feather contacts fan out to twelve terminal groups. S2 can ground ENABLE.
+    Check the contact labelled NC.
+  pattern: adapter/terminal
+  refs:
+    MS1: connector/feather
+    X1: connector/terminal
+    X10: connector/terminal
+    X11: connector/terminal
+    X12: connector/terminal
+    X2: connector/terminal
+    X3: connector/terminal
+    X4: connector/terminal
+    X5: connector/terminal
+    X6: connector/terminal
+    X7: connector/terminal
+    X8: connector/terminal
+    X9: connector/terminal
+b7d1fe:
+  groups:
+  - - protection/power_input
+    - Matrix supply
+    - - IC3
+      - Q1
+      - Q2
+      - R13
+    - GATEN and GATEP drive separate devices at the shared input node.
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  - - clock/realtime/ds1307
+    - RTC and backup
+    - - U4
+      - Y1
+      - Y2
+      - B1
+    - The two crystal footprints share X1/X2. The cell feeds backup.
+  note: IC3 controls Q1 and Q2 between 5VIN and 5.0V. Y1 and Y2 both span X1/X2 on
+    U4. Verify the fitted crystal.
+  pattern: display_shield/matrix
+  refs:
+    IC3: protection/power_input
+    MATRIX_PWR0: connector/power
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: memory/eeprom/cat24c32
+    U3: logic/bus_transceiver
+    U4: clock/realtime/ds1307
+    U5: logic/bus_transceiver
+b7e900:
+  groups: []
+  note: S2 selects serial paths. SJ7/8/10 select SPI sources. Check SJ3 for IOREF
+    and SJ11 for battery coupling.
+  pattern: gps_shield/uart
+  refs:
+    BAT1: battery/coin_cell
+    J1: connector/arduino
+    J2: memory/removable
+    U2: communication/gps
+b9348e:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  note: SJ2 can connect 1PPS to GPIO4. B1 supplies backup. The identity EEPROM has
+    a separate clock and data pair.
+  pattern: gps_shield/uart
+  refs:
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U$20: connector/rf/u_fl
+    U1: memory/eeprom/cat24c32
+    U2: communication/gps
+b94c7d:
+  groups:
+  - - configuration/mode
+    - Select bias
+    - - D2
+      - R5
+    - R5 biases CS_3V. D2 links the host CS contact.
+  note: HTS221 shares the translated clock and data lines. D2 and R5 set the CS path.
+    DRDY goes to JP1.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: configuration/mode
+    X1: sensor/environmental/hts221
+ba2ca5:
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R2
+      - R3
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q3
+      - R6
+      - R10
+    - The transistor bridges separately biased sides of one signal.
+  note: Q2 and Q3 couple PIN5 and PIN7 to RX and TX. SJ1/2 select the host pair. SJ3
+    routes CD to A0.
+  pattern: radio_shield/uart
+  refs:
+    Q2: level_translation/bus_channel
+    Q3: level_translation/bus_channel
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    U1: connector/electric_imp
+    U2: connector/arduino
+    U3: power_supply/linear_regulator/mic5219
+    U4: security/authentication/atsha204
+bb13ba:
+  groups:
+  - - communication/io_expander/tca9534
+    - GPIO expander
+    - - U3
+      - C4
+    - C4 bypasses 3.3V. Port pairs reach J5, J8, J1 and J6 in that order.
+  - - configuration/output_pullup
+    - INT bias
+    - - R6
+      - INT0
+    - 10k biases INT if the link connects to 3.3V.
+  note: SCL_PU1 connects via R2 to SDA and SDA_PU1 via R4 to SCL. J5 carries INT instead
+    of 3.3V. Latching terminals are separate from headers.
+  pattern: interface/i2c
+  refs:
+    J1: connector/terminal
+    J5: connector/terminal
+    J6: connector/terminal
+    J8: connector/terminal
+    U3: communication/io_expander/tca9534
+bccd8e:
+  groups:
+  - - display/panel/oled
+    - OLED bias
+    - - OLED1
+      - R1
+      - C1
+      - C2
+      - C3
+      - C4
+      - C5
+      - C6
+    - C2/C3 span charge pump pairs. C1/C4/C5/C6 shunt VCC, VDD, VCOMH and VBAT. R1
+      sets IREF.
+  note: OLED1 is a panel. SJ1 and SJ2 select BS modes, SJ4 straps D6, SJ5 can join
+    D1 and D2. D2/MISO does not directly join host MISO.
+  overlay: true
+  pattern: display_breakout/oled
+  refs:
+    JP3: connector/header/photon
+    OLED1: display/panel/oled
+    R2: configuration/pullup
+    SJ1: configuration/mode
+    SJ10: configuration/signal_link
+    SJ2: configuration/mode
+    SJ3: configuration/supply_select
+    SJ4: configuration/mode
+    SJ5: configuration/signal_link
+    SJ8: configuration/signal_link
+bdef94:
+  groups: []
+  note: Q1 separates PWRIN from 5.0V. R7 biases OE. The servo rows use 220 ohm arrays
+    on PWM0–7 only.
+  pattern: servo_shield/i2c
+  refs:
+    J1: connector/terminal
+    MS1: connector/feather
+    Q1: power_supply/mosfet
+    SJ_A0: configuration/strap
+    SJ_A1: configuration/strap
+    SJ_A2: configuration/strap
+    SJ_A3: configuration/strap
+    SJ_A4: configuration/strap
+    SJ_A5: configuration/strap
+    U1: drive/pwm/pca9685
+bf6679:
+  groups: []
+  note: X1 reads on the 1.8V side of Q2. LDR reaches LED1 on VCC. R2 biases INT from
+    3.3V.
+  pattern: sensor_breakout/i2c
+  refs:
+    LED1: lighting/led
+bf92c7:
+  groups:
+  - - sensor/environmental/pct2075
+    - PCT2075
+    - - U$2
+      - C1
+      - C2
+    - VCC bypassed by C1 and C2. OS reaches INT.
+  note: Each address jumper offers GND and VCC. R3 pulls up both bus lines and INT
+    and supplies the indicator.
+  pattern: sensor_breakout/i2c
+  refs:
+    SJ6: configuration/address
+    U$2: sensor/environmental/pct2075
+c0379f:
+  groups:
+  - - level_translation/bus_channel
+    - Reset translation
+    - - Q1
+      - R3
+      - R4
+    - The two SWDIO/RST nets have separate pull-ups.
+  note: IC1 buffers MOSI and SCK. D3 couples select while Q1 translates SWDIO/RST.
+    Check DFU and IRQ separately.
+  pattern: radio/spi
+  refs:
+    IC1: level_translation/integrated/74lvc2g34
+    Q1: level_translation/bus_channel
+    TP1: test/contact
+    TP2: test/contact
+    TP3: test/contact
+    U1: communication/radio/nrf51822
+    U2: power_supply/linear_regulator/mic5225
+    VTREF0: test/contact
+c12fa0:
+  groups:
+  - - display/panel
+    - RGB character LCD
+    - - U$1
+      - TM1
+      - RED0
+      - GRN0
+      - BLUE0
+    - The trimmer feeds contrast. Individual LED resistors run to GPA6, GPA7 and GPB0.
+  - - communication/i2c/pullups
+    - I²C bias
+    - - R1
+      - R2
+      - SJ1
+    - SJ1 sets VDDIO for both pull-ups.
+  note: IC1 drives RGB through three resistors and reads five keys on GPA0–4. Check
+    SJ1 for VDDIO and SJ2/3 for the bus.
+  pattern: display_shield/i2c
+  refs:
+    BLUE0: analog/series_resistor
+    GRN0: analog/series_resistor
+    IC1: communication/io_expander/mcp23017
+    R1: communication/i2c/pullups
+    RED0: analog/series_resistor
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    TM1: analog/trimmer
+    U$1: display/panel
+    U1: connector/arduino
+c19253:
+  groups:
+  - - analog/potentiometer/ds3502
+    - Digital pot
+    - - U$1
+      - C1
+      - C2
+    - C1 bypasses VCC. C2 bypasses the separate VBIAS net V+.
+  note: SJ3 may tie RH to V+. R5 supplies address pull-downs and bus pull-ups. SJ1
+    and SJ2 can pull A0 and A1 high.
+  pattern: analog/potentiometer
+  refs:
+    SJ3: configuration/supply_select
+    U$1: analog/potentiometer/ds3502
+c20efe:
+  groups:
+  - - communication/i2c/multiplexer/pca9546
+    - Four-way switch
+    - - U3
+      - C1
+    - C1 bypasses VCCIO. The four downstream pairs stay separate.
+  note: SJ1 selects VCCIO. A0 to A2 select address. TP1 to TP8 expose SDA then SCL
+    on channels 0 to 3. R7 biases both upstream domains.
+  pattern: interface/i2c
+  refs:
+    A2: configuration/address
+    SJ1: configuration/logic_supply
+    U3: communication/i2c/multiplexer/pca9546
+c27bdb:
+  groups:
+  - - communication/rs485/termination
+    - Line bias
+    - - R1
+      - R2
+      - R3
+    - R1 spans A/B. R2 and R3 bias opposite legs from VCC-ISO and GND-ISO.
+  note: J3 and J4 share A/B and GND-ISO. Keep isolated supply and return separate
+    from the LED branch. Verify optocoupler routing.
+  pattern: interface_shield/rs485
+  refs:
+    J3: connector/xlr
+    J4: connector/xlr
+    R1: communication/rs485/termination
+    U1: communication/rs485/max3485
+    U3: communication/optocoupler
+    U4: communication/optocoupler
+    U5: communication/optocoupler
+    U6: power_supply/isolated_converter
+c3628b:
+  note: Thing Plus header exposes SCL, SDA, 3.3V and GND only in the connected groups.
+    I2C0 gates the 4.7k pull-ups.
+  pattern: passive_adapter/i2c
+  refs:
+    J5: connector/header/thing_plus
+c3a957:
+  groups:
+  - - drive/led_data
+    - Pixel drivers
+    - - IC1
+      - R2
+    - Four buffered channels feed NEO outputs through 100 ohm array elements.
+  - - drive/led_data
+    - Pixel drivers
+    - - IC2
+      - R1
+    - Four buffered channels feed NEO outputs through 100 ohm array elements.
+  - - power_supply/charge_pump
+    - Buffer rail
+    - - IC3
+      - C3
+    - C3 connects C+ to C−.
+  note: M4 uses four OPT links. CN1 and CN2 carry pixel signals with returns. IC3
+    uses C3 across its pump pins.
+  overlay: true
+  pattern: lighting_shield/parallel
+  refs:
+    IC1: drive/led_data
+    IC2: drive/led_data
+    IC3: power_supply/charge_pump
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+c4e37d:
+  groups:
+  - - drive/backlight
+    - Backlight switch
+    - - Q1
+      - R1
+      - R2
+      - R9
+    - Panel cathode current passes through the transistor. Check the control bias
+      and fitted series resistors.
+  - - input/joystick
+    - Navigation ladder
+    - - BTN1
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+    - Five switched branches with a common +3V3 pull-up feed NAV0.
+  note: RT9193 vs LP298XS needs confirmation. The card and panel share MOSI and SCK.
+    BTN1 feeds ANALOGS0.3.
+  pattern: display_shield/spi
+  refs:
+    BTN1: input/joystick
+    IC1: level_translation/integrated/4050
+    Q1: drive/backlight
+    U$1: display/panel/tft
+    U$2: connector/arduino
+c5824e:
+  groups:
+  - - communication/buffer/74lcx245
+    - Disk controls
+    - - U1
+      - R1
+      - R2
+      - C2
+    - Eight host controls pull up to VDDIO. U1 T/R is high and VCC takes 5V.
+  - - communication/buffer/74lcx245
+    - Disk returns
+    - - U2
+      - R3
+      - R4
+      - C1
+    - Five disk returns pull up to 5V. U2 T/R is low and VCC takes VDDIO.
+  note: U1 marked 74LCX245 takes 5.0V at VCC. Verify compatibility. U2 takes VDDIO.
+    FDD1 SELECT0 maps to FDD2 SELECT.
+  pattern: interface/floppy
+  refs:
+    FDD1: connector/header/floppy
+    FDD2: connector/fpc
+    U1: communication/buffer/74lcx245
+    U2: communication/buffer/74lcx245
+c601ee:
+  note: 3V3_ISO maps to UNK3V3_ISO0. D1_BP0 can bypass the diode. D+ and D- are standalone
+    pwr pins in the original symbol.
+  pattern: passive_adapter/i2c
+  refs:
+    D1: protection/series_diode
+    D1_BP0: configuration/signal_link
+    J1: connector/header/teensy
+    UNK3V3_ISO0: power_supply/rail_isolation
+c6327b:
+  note: 3V3_ISO maps to UNK3V3_ISO0. D1_BP0 can bypass the diode. 3.3V pin on NC differs
+    from the 3V feed.
+  pattern: passive_adapter/i2c
+  refs:
+    D1: protection/series_diode
+    D1_BP0: configuration/signal_link
+    J1: connector/header/teensy
+    UNK3V3_ISO0: power_supply/rail_isolation
+c66af0:
+  groups:
+  - - configuration/address
+    - XOR high
+    - - SW1
+      - R2
+      - R4
+      - R5
+      - R6
+    - SW1 can add ground paths from XORH through R5 and R6.
+  - - configuration/address
+    - XOR low
+    - - R1
+      - R7
+    - XORL sits between VCC and ground through R7 and R1.
+  note: Check LT4316_DD marking against the LTC4316 title. SCLI and SDAI are separate
+    from SCLO and SDAO.
+  pattern: interface/i2c
+  refs:
+    R1: configuration/address
+    SJ1: configuration/strap
+    SW1: configuration/address
+    X1: communication/i2c/address_translator
+c7ef3d:
+  groups:
+  - - power_supply/linear_regulator
+    - 5V regulator
+    - - U1
+      - C1
+    - VRAW and ground feed a TO-220 5V regulator. C1 bypasses VRAW.
+  note: SJ1 selects A4 or A6 for SDA. SJ2 selects A5 or A7 for SCL. JP4 may supply
+    the ISP port. Coin cell serves RTC_BATT.
+  pattern: passive_adapter/teensy
+  refs:
+    JP10: connector/header/arduino
+    JP11: connector/header/teensy
+    JP2: connector/power
+    JP3: connector/jst
+    JP4: configuration/supply_select
+    JP9: connector/header/isp
+    SJ1: configuration/signal_link
+    SJ2: configuration/signal_link
+    U1: power_supply/linear_regulator
+cdefc3:
+  groups:
+  - - protection/power_input
+    - Matrix supply
+    - - IC3
+      - Q1
+      - Q2
+      - R13
+    - GATEN and GATEP drive separate devices at the shared input node.
+  note: Check 74AHCT245 vs 74LCX245. IC3 drives Q1 and Q2. X1 pads align with slots.
+    SJ1 selects address E.
+  pattern: display_shield/matrix
+  refs:
+    IC3: protection/power_input
+    MATRIX_PWR0: connector/power
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    U3: logic/bus_transceiver
+    U5: logic/bus_transceiver
+ce1ace:
+  groups:
+  - - audio/spectrum_analyzer/msgeq7
+    - Spectrum channel
+    - - U2
+      - C1
+      - C2
+      - C6
+      - R2
+    - A coupling capacitor feeds AUDIO_IN. CKIN uses a dedicated RC branch. CG has
+      its own return capacitor.
+  - - audio/spectrum_analyzer/msgeq7
+    - Spectrum channel
+    - - U3
+      - C3
+      - C4
+      - C5
+      - R1
+    - A coupling capacitor feeds AUDIO_IN. CKIN uses a dedicated RC branch. CG has
+      its own return capacitor.
+  note: U2 and U3 share RESET and STROBE. DCOUT returns on ANALOG0 and ANALOG1 for
+    the left and right channels.
+  pattern: audio_shield/analyzer
+  refs:
+    U1: connector/arduino
+    U2: audio/spectrum_analyzer/msgeq7
+    U3: audio/spectrum_analyzer/msgeq7
+ce27df:
+  note: CLOCK, ENABLE and SER_OUT go directly from the Uno to JP2. J2 supplies a separate
+    12V contact. JP1 carries a parallel I²C branch.
+  pattern: passive_adapter/display
+  refs:
+    J1: connector/header/arduino
+    JP1: connector/jst
+cf12e6:
+  groups:
+  - - analog/switch/adg728
+    - ADG728 matrix
+    - - X1
+      - C1
+      - C3
+    - Two VCC bypasses support the I²C switch. JP2 exposes S1 to S8.
+  note: ADG728 uses D and reset at JP3. R3 biases A0 and A1 low and the bus high.
+    SJ2 and SJ3 can tie the address lines high.
+  pattern: analog_switch
+  refs:
+    X1: analog/switch/adg728
+cfd3a9:
+  groups:
+  - - programming/reset
+    - Reset
+    - - SW1
+      - R1
+    - Reset line bias and local control.
+  note: I2C_OUT_EN controls both outgoing bus switches. D1 and D4 protect signal pairs.
+    XRES is separate from BTN.
+  pattern: servo_controller
+  refs:
+    SW1: programming/reset
+    U1: controller/microcontroller/cy8c4146
+    U2: power_supply/linear_regulator/mic5205
+    U4: analog/switch/sn74lvc1g66
+    U5: analog/switch/sn74lvc1g66
+d163ec:
+  groups:
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R3
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  - - configuration/address
+    - Address selection
+    - - SJ2
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: SJ1 sets AD_M and SJ2 sets AD_AG. JP4 reaches auxiliary pins.
+  pattern: sensor_shield/i2c
+  refs:
+    MS1: connector/feather
+    SJ1: configuration/address
+    SJ2: configuration/address
+d39877:
+  groups: []
+  note: 2 Feather positions share corresponding host signals. Verify driven pins and
+    separate USB and VBAT contacts.
+  pattern: passive_adapter
+  refs:
+    MS1: connector/feather
+    MS2: connector/feather
+d4099b:
+  groups:
+  - - programming/reset
+    - Reset
+    - - SW1
+      - R1
+    - Reset line bias and local control.
+  note: I2C_OUT_EN controls both outgoing bus switches. D1 and D4 protect signal pairs.
+    XRES is separate from BTN.
+  pattern: lighting_controller
+  refs:
+    SW1: programming/reset
+    U1: controller/microcontroller/cy8c4245
+    U4: analog/switch/sn74lvc1g66
+    U5: analog/switch/sn74lvc1g66
+d4d705:
+  groups: []
+  note: The SAMD09 reads buttons and the stick. SJ1–7 offer host connections to PA04_A2.
+    SJ8/9 strap PA17 and PA16.
+  overlay: true
+  pattern: input/shield/joystick
+  refs:
+    IC1: controller/microcontroller/atsamd09
+    MS1: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    SJ8: configuration/strap
+    SJ9: configuration/strap
+    TP1: test/contact
+    TP2: test/contact
+d56100:
+  groups:
+  - - logic/inverter/74lvc3g14
+    - RGB sinks
+    - - IC2
+      - Q1
+      - Q2
+      - Q3
+    - Outputs 1 to 3 switch Q3 red, Q2 green and Q1 blue. All sources return to GND.
+  note: IC3 channel 1 buffers SIGNAL into DIN. Channel 2 is unused. DOUT goes to JP3.
+    R6 pulls up the RGB signals before inversion.
+  pattern: lighting/rgb
+  refs:
+    IC1: lighting/led_driver/ws2811
+    IC2: logic/inverter/74lvc3g14
+    IC3: level_translation/integrated/74hct2g34
+    Q1: drive/low_side_mosfet
+    Q2: drive/low_side_mosfet
+    Q3: drive/low_side_mosfet
+    U1: power_supply/linear_regulator/mic5225
+    X4: connector/jst
+d68dc2:
+  note: SJ1 selects RTS or DTR. IC1 buffers RXD and DSR. TXD stays direct. VBAT0 names
+    the JST connector.
+  pattern: interface/bluetooth
+  refs:
+    D2: power_supply/diode
+    IC1: level_translation/integrated/74lvc2g34
+    SJ1: communication/uart/selector
+    U1: communication/radio/bluetooth
+    U2: power_supply/linear_regulator/mic5225
+    VBAT0: connector/battery
+d6f34a:
+  downgrade:
+    MPOWER0: Measured 3.5 mm pitch disagrees with the 2.54 mm header match.
+  groups: []
+  note: U2 drives IC1 on PWM8–13 and IC3 on PWM2–7. Q1 separates the external motor
+    input from +12V. Verify polarity and links.
+  pattern: motor_shield/i2c
+  refs:
+    A0: configuration/strap
+    A1: configuration/strap
+    A2: configuration/strap
+    A3: configuration/strap
+    A4: configuration/strap
+    MPOWER0: connector/terminal
+    MS1: connector/feather
+    Q1: power_supply/mosfet
+    U2: drive/pwm/pca9685
+    X1: connector/terminal
+    X2: connector/terminal
+    X4: connector/terminal
+    X6: connector/terminal
+d7be83:
+  groups:
+  - - power_supply/diode_or
+    - Source selection
+    - - D4
+      - D5
+      - D6
+      - C3
+    - Three diode cathodes share VIN with C3.
+  - - level_translation/mosfet/uart
+    - TX translation
+    - - Q1
+      - R1
+      - R5
+    - TX side pulls to 3.3V. Host side pulls to VIN.
+  - - level_translation/mosfet/uart
+    - RTS translation
+    - - Q2
+      - R6
+      - R7
+    - RTS side pulls to 3.3V. Host side pulls to VIN.
+  note: R5 and R7 go to VIN despite the converted 5V split. D4 to D6 combine battery,
+    FTDI and USB sources. R11 links VBAT_SENSE to battery.
+  overlay: true
+  pattern: interface/bluetooth
+  refs:
+    JP1: connector/header/uart
+    Q3: battery/charger
+    R8: analog/series_resistor
+    R9: analog/series_resistor
+    U1: communication/radio/bluetooth/bc127
+d7dd06:
+  groups: []
+  note: Two LEDs and the RES switch have separate taps. ICSP0 exposes programming
+    contacts.
+  pattern: prototype_shield
+  refs: {}
+d87c7e:
+  groups:
+  - - input/touch/mpr121
+    - Touch controller
+    - - U1
+      - R5
+      - C4
+      - C3
+    - 75k between REXT and ground. C4 and the supply bypass are separate.
+  note: IRQ sinks the red LED. R6 is 100k to ground. R5 sets REXT. C4 shunts VREG.
+  pattern: input/touch
+  refs:
+    R6: configuration/address_bias
+    U1: input/touch/mpr121
+d95f66:
+  groups:
+  - - input/joystick
+    - Five-way input
+    - - SW2
+      - R8
+      - R9
+      - R10
+      - R11
+      - R12
+    - Each direction and centre line has its own pull-up.
+  - - indicator/rgb
+    - RGB output
+    - - D2
+      - R6
+      - R14
+      - R15
+      - JP5
+      - JP7
+      - JP8
+    - Each colour has a series resistor and a separate link to U4.
+  note: U4 reads five switch contacts. IO5–7 can drive blue, green and red via separate
+    links. Check ADR0–2.
+  pattern: input/i2c
+  refs:
+    D2: indicator/rgb
+    JP1: configuration/strap
+    JP2: configuration/strap
+    JP3: configuration/strap
+    JP4: configuration/strap
+    JP5: configuration/strap
+    JP6: configuration/strap
+    JP7: configuration/strap
+    JP8: configuration/strap
+    SW2: input/joystick
+    U4: communication/io_expander/pca9554
+d97155:
+  groups:
+  - - configuration/mode
+    - Select bias
+    - - D2
+      - R5
+    - R5 biases CS_3V. D2 links the host CS contact.
+  - - configuration/address
+    - Address selection
+    - - SJ1
+      - R4
+    - Individual links select address inputs against the resistor bias. Check each
+      bridge.
+  note: LPS25 shares the translated clock and data lines. D2 and R5 set the CS path.
+    Check SJ1 for SDO/ADR bias.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: configuration/mode
+    SJ1: configuration/address
+    U$2: sensor/environmental/lps25
+daa10f:
+  groups: []
+  note: SJ1 and SJ2 set address. SJ3 and SJ4 control indicator paths. The flex connector
+    parallels JP4 and JP5.
+  pattern: touch_controller/i2c
+  refs:
+    IC1: input/touch/tsc2007
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+dbeb55:
+  groups: []
+  note: Verify 74AHCT245 vs 74LCX245. SW1 selects ADDR_E routing. U2 uses SCL and
+    SDA as matrix signals.
+  pattern: display_shield/matrix
+  refs:
+    RPI1: connector/host/raspberry_pi
+    U1: logic/bus_transceiver
+    U2: logic/bus_transceiver
+    U3: logic/bus_transceiver
+    U5: logic/bus_transceiver
+dc5d6d:
+  groups:
+  - - memory/eeprom/cat24c32
+    - HAT identity
+    - - U1
+      - R1
+      - R2
+      - R3
+      - SJ1
+    - EECLK and EEDATA have separate pull-ups. The link changes the write protection
+      bias.
+  - - drive/backlight
+    - Backlight switch
+    - - Q1
+      - R4
+      - R5
+      - R7
+      - R8
+      - R9
+      - R10
+      - SJ2
+    - Panel cathode current passes through the transistor. Check the control bias
+      and fitted series resistors.
+  - - programming/reset
+    - Reset monitor
+    - - IC1
+      - R6
+    - Supervisor output and bias share the reset line.
+  note: SPI_CE0 selects the TFT. SJ2 can couple GPIO18 into the backlight switch.
+    Check SJ1 before writing U1.
+  pattern: display_shield/spi
+  refs:
+    IC1: programming/reset
+    Q1: drive/backlight
+    RPI1: connector/host/raspberry_pi
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    U1: memory/eeprom/cat24c32
+dcfccf:
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R5
+      - R6
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R7
+      - R8
+    - The transistor bridges separately biased sides of one signal.
+  note: S2 routes the shifted serial pair. SJ2 can couple DIO3 through C4 to RST.
+    Check SJ1 and SJ3.
+  pattern: radio_shield/uart
+  refs:
+    Q1: level_translation/bus_channel
+    Q2: level_translation/bus_channel
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    U1: connector/arduino
+    U2: connector/xbee
+dd6d01:
+  groups:
+  - - programming/boot
+    - D+ selection
+    - - S1
+      - R1
+    - S1 can pull USB_D+ toward the logic supply through R1.
+  note: Both F1 terminals are on +5V. No series isolation is established. S1 couples
+    the rail through R1 to USB_D+.
+  pattern: controller/usb
+  refs:
+    F1: protection/overcurrent
+    S1: programming/boot
+    U2: controller/microcontroller/ch552
+de6f60:
+  note: U2 value lists RT9080 and AP2112K. Verify fitted part. Both headers carry
+    both rails. R3 supplies separate pull-ups.
+  pattern: interface/i2c
+  refs:
+    U2: power_supply/linear_regulator
+df1d59:
+  groups:
+  - - audio/amplifier/tpa2016d2
+    - Stereo input
+    - - IC1
+      - C5
+      - C6
+      - C7
+      - C8
+    - Left and right input pairs use separate series coupling capacitors.
+  note: I2C_VCC supplies the bus pull-ups. FB1 and FB2 separate AVDD and AGND. Each
+    speaker uses a differential output pair.
+  pattern: audio/amplifier
+  refs:
+    IC1: audio/amplifier/tpa2016d2
+    J1: connector/terminal
+    J2: connector/terminal
+df79ad:
+  groups:
+  - - power_supply/charge_pump
+    - Bus supply
+    - - IC1
+      - C6
+      - C5
+      - C4
+      - C1
+    - C6 bridges C+ and C-. C5 shunts VCC and C4 and C1 shunt 5V.
+  note: Value lists AP3602 and RT9361. Confirm fitted pump. SJ2 selects VDDIO from
+    VCC or 5V. R3 supplies bus bias.
+  pattern: interface/i2c
+  refs:
+    IC1: power_supply/charge_pump
+    SJ2: configuration/logic_supply
+e05817:
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC1
+      - R3
+    - Supervisor output and bias share the reset line.
+  - - power_supply/diode_or
+    - Supply steering
+    - - D3
+      - D4
+    - Independent VBAT and USB diodes meet at +5V.
+  - - drive/backlight
+    - Backlight boost
+    - - U3
+      - L1
+      - D2
+      - R1
+      - C18
+      - C20
+    - D2 feeds +24V. LEDK returns to feedback. LCD_LITE gates the converter.
+  note: The panel exposes IRQ and I²C alongside display SPI. SD_CS and TFT_CS remain
+    separate.
+  pattern: display_shield/spi
+  refs:
+    D3: power_supply/diode_or
+    IC1: programming/reset
+    MS2: connector/feather
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP1: test/contact
+    TP10: test/contact
+    TP11: test/contact
+    TP12: test/contact
+    TP13: test/contact
+    TP14: test/contact
+    TP15: test/contact
+    TP16: test/contact
+    TP17: test/contact
+    TP18: test/contact
+    TP19: test/contact
+    TP2: test/contact
+    TP20: test/contact
+    TP21: test/contact
+    TP22: test/contact
+    TP23: test/contact
+    TP24: test/contact
+    TP25: test/contact
+    TP26: test/contact
+    TP27: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    TP7: test/contact
+    TP8: test/contact
+    TP9: test/contact
+    U3: drive/backlight
+e177d4:
+  groups:
+  - - analog/voltage_divider
+    - Battery sense
+    - - R10
+      - R11
+    - AUX lies between VBAT and ground through R10 and R11.
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R7
+      - D1
+    - Supervisor output and bias share the reset line.
+  - - drive/backlight
+    - Backlight switch
+    - - Q4
+      - R1
+      - R2
+      - R3
+      - R4
+      - R12
+    - Panel cathode path with control bias or series resistance. Check the fitted
+      load.
+  note: IC1 reads the resistive panel on I²C. AUX uses a VBAT divider. The TFT and
+    microSD use separate SPI selects.
+  overlay: true
+  pattern: display_shield/spi
+  refs:
+    IC1: input/touch/tsc2007
+    IC5: programming/reset
+    ICSP_CLK1: configuration/strap
+    ICSP_CLK2: configuration/strap
+    MS2: connector/feather
+    Q4: drive/low_side_mosfet
+    R10: analog/voltage_divider
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    TP10: test/contact
+    TP11: test/contact
+    TP12: test/contact
+    TP13: test/contact
+    TP14: test/contact
+    TP15: test/contact
+    TP16: test/contact
+    TP17: test/contact
+    TP18: test/contact
+    TP19: test/contact
+    TP2: test/contact
+    TP20: test/contact
+    TP21: test/contact
+    TP22: test/contact
+    TP23: test/contact
+    TP24: test/contact
+    TP25: test/contact
+    TP26: test/contact
+    TP27: test/contact
+    TP3: test/contact
+    TP4: test/contact
+    TP5: test/contact
+    TP6: test/contact
+    TP7: test/contact
+    TP8: test/contact
+    TP9: test/contact
+e253fa:
+  groups:
+  - - input/touch/mpr121
+    - Touch controller
+    - - U1
+      - R5
+      - C4
+      - C7
+    - 75k between REXT and ground. C4 and the supply bypass are separate.
+  note: INT has a 10k pull-up and a red LED branch. R6 is 10k. R5 sets REXT. C4 shunts
+    VREG.
+  pattern: input/touch
+  refs:
+    R6: configuration/address_bias
+    U1: input/touch/mpr121
+e3337b:
+  groups:
+  - - clock/realtime/ds1307
+    - Clock and backup
+    - - U4
+      - Y1
+      - B1
+    - The 32.768 kHz crystal spans both clock pins. The cell reaches the backup pin.
+  note: DS1307 with backup and 4050 card buffer. SD_CS reaches JP3.
+  pattern: data_logger/rtc
+  refs:
+    U$2: memory/removable
+    U1: connector/arduino
+    U4: clock/realtime/ds1307
+e347ff:
+  groups: []
+  note: Each electrode fans out to a clip and a contact. R6 biases ADDR and C4 filters
+    VREG. Check the host supply and address option.
+  overlay: true
+  pattern: touch_shield/i2c
+  refs:
+    AL1: connector/contact
+    AL10: connector/contact
+    AL11: connector/contact
+    AL12: connector/contact
+    AL2: connector/contact
+    AL3: connector/contact
+    AL4: connector/contact
+    AL5: connector/contact
+    AL6: connector/contact
+    AL7: connector/contact
+    AL8: connector/contact
+    AL9: connector/contact
+    SJ1: configuration/strap
+    U$41: connector/arduino
+    U2: input/touch/mpr121
+e63b88:
+  groups:
+  - - power_supply/linear_regulator
+    - Adjustable rail
+    - - U1
+      - R5
+      - R6
+    - R5 and R6 set the ADJ node from 5V to ground.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R1
+      - R2
+    - The transistor bridges separately biased sides of one signal.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q2
+      - R3
+      - R4
+    - The transistor bridges separately biased sides of one signal.
+  note: U1 uses a 5V feedback divider. U3 supplies VCC. Q1 shifts TX and Q2 shifts
+    DD. RX uses R7.
+  pattern: radio/uart
+  refs:
+    Q1: level_translation/bus_channel
+    Q2: level_translation/bus_channel
+    U1: power_supply/linear_regulator
+    U2: communication/radio/rn41
+e683d8:
+  groups:
+  - - drive/low_side_transistor
+    - RED driver
+    - - Q1
+      - R4
+      - LED1
+      - R1
+    - RED drives the 2N3904 base through 330 ohms. R1 feeds LED1 from 5V.
+  - - drive/low_side_transistor
+    - GRN driver
+    - - Q2
+      - R5
+      - LED2
+      - R2
+    - GRN drives the 2N3904 base through 330 ohms. R2 feeds LED2 from 5V.
+  - - drive/low_side_transistor
+    - BLU driver
+    - - Q3
+      - R6
+      - LED3
+      - R3
+    - BLU drives the 2N3904 base through 330 ohms. R3 feeds LED3 from 5V.
+  note: Three individual 10 mm LED footprints. Red uses 36 ohms. Green and blue each
+    use 22 ohms.
+  pattern: lighting/rgb
+  refs: {}
+e718e4:
+  groups:
+  - - configuration/address
+    - Address options
+    - - D1
+      - R4
+      - A0
+      - R3
+      - A1
+      - R5
+      - A2
+    - Each link returns to COM0/AD through an individual resistor and D1.
+  note: U2 shares A0–A2 with the LED rows. D1 returns to COM0. Confirm link state
+    before assigning the bus address.
+  overlay: true
+  pattern: display_shield/i2c
+  refs:
+    A0: configuration/strap
+    A1: configuration/strap
+    A2: configuration/address
+    D1: analog/diode
+    LED1: display/led_matrix
+    LED2: display/led_matrix
+    MS1: connector/feather
+    U2: display/led_driver/ht16k33
+e7b816:
+  groups:
+  - - logic/or
+    - OR gate
+    - - U1
+      - C1
+    - A and B are distinct inputs. C1 bypasses VCC.
+  - - analog/rc_filter
+    - Output filter
+    - - R2
+      - C2
+    - 499k and 1 uF form the output RC branch.
+  note: Single SOT353 gate. Y feeds LED1 before the 499k series resistor. JP9 takes
+    the filtered node. Verify the specific gate variant.
+  pattern: logic/or
+  refs:
+    JP1: connector/header/logic
+    JP2: connector/header/logic
+    JP9: connector/header/logic
+    U1: logic/or
+eceb99:
+  groups:
+  - - power_supply/linear_regulator/ap2202
+    - Adjustable supply
+    - - U2
+      - R6
+      - R7
+    - R6 and R7 bias ADJ from 3.3V to ground.
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R3
+      - R4
+    - The transistor bridges separately biased sides of one signal.
+  note: REG0 and INP0 select the BC118 rails. RXI uses R1. Q1 shifts TXO. Confirm
+    links before connecting VIN.
+  pattern: radio/uart
+  refs:
+    Q1: level_translation/bus_channel
+    U1: communication/radio/bc118
+    U2: power_supply/linear_regulator/ap2202
+ee108f:
+  groups: []
+  note: U1 uses the cape I²C pair. SJ3/4 change A1 and A0. SJ5 can raise WP against
+    R6.
+  pattern: prototype_shield
+  refs:
+    SJ1: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+    SJ5: configuration/strap
+    U$1: connector/beaglebone
+eefb8e:
+  groups:
+  - - power_supply/switching_converter/boost/ncp1400
+    - 5V boost
+    - - U1
+      - L1
+      - D2
+      - C11
+      - C2
+      - C10
+    - B feeds LX via L1. D2 rectifies to OUT and EN. C2 and C10 bypass this node.
+  note: D1 points from C to JP1 positive. S1 feeds B and L1. PTC 100MA becomes UNK100MA0
+    between boost output and +.
+  pattern: power_converter/boost
+  refs:
+    D1: protection/series_diode
+    JP1: connector/battery
+    S1: power_supply/input_switch
+    U1: power_supply/switching_converter/boost/ncp1400
+ef2504:
+  groups: []
+  note: Preserve the reserved JP8 NC pad and the separate 5V and VDD strips. JP3 and
+    JP4 are LED nets.
+  pattern: prototype_shield
+  refs:
+    JP13: configuration/strap
+    JP14: configuration/strap
+    JP15: configuration/strap
+    JP16: configuration/strap
+    JP17: configuration/strap
+    JP18: configuration/strap
+    JP19: configuration/strap
+    JP20: configuration/strap
+    JP21: configuration/strap
+    JP22: configuration/strap
+    JP23: configuration/strap
+    JP24: configuration/strap
+    JP25: configuration/strap
+    JP26: configuration/strap
+    JP27: configuration/strap
+    JP28: configuration/strap
+    JP29: configuration/strap
+    JP30: configuration/strap
+    JP31: configuration/strap
+    JP32: configuration/strap
+    JP33: configuration/strap
+    JP34: configuration/strap
+    JP35: configuration/strap
+    JP36: configuration/strap
+    JP37: configuration/strap
+    JP38: configuration/strap
+    JP39: configuration/strap
+    JP40: configuration/strap
+    JP41: configuration/strap
+    JP42: configuration/strap
+    JP43: configuration/strap
+    JP44: configuration/strap
+    JP45: configuration/strap
+    JP46: configuration/strap
+    JP47: configuration/strap
+    JP48: configuration/strap
+    JP49: configuration/strap
+    JP50: configuration/strap
+    JP51: configuration/strap
+    JP52: configuration/strap
+    JP53: configuration/strap
+    JP54: configuration/strap
+    JP55: configuration/strap
+    JP56: configuration/strap
+    JP57: configuration/strap
+    JP58: configuration/strap
+    JP59: configuration/strap
+    JP60: configuration/strap
+    JP61: configuration/strap
+    JP62: configuration/strap
+    JP63: configuration/strap
+    JP64: configuration/strap
+    JP65: configuration/strap
+    JP66: configuration/strap
+    JP67: configuration/strap
+    JP68: configuration/strap
+    JP69: configuration/strap
+    JP70: configuration/strap
+    JP71: configuration/strap
+    JP72: configuration/strap
+    JP73: configuration/strap
+    JP74: configuration/strap
+    JP75: configuration/strap
+    JP76: configuration/strap
+    JP77: configuration/strap
+    JP78: configuration/strap
+    JP79: configuration/strap
+    JP8: connector/arduino
+    JP80: configuration/strap
+    JP81: configuration/strap
+    JP82: configuration/strap
+    JP83: configuration/strap
+    JP84: configuration/strap
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    SJ4: configuration/strap
+ef529a:
+  downgrade:
+    D2: BAT60A value conflicts with BAT54W match.
+    D3: BAT60A value conflicts with BAT54W match.
+  groups:
+  - - level_translation/bus_channel
+    - Signal translation
+    - - Q1
+      - R1
+      - R4
+    - The transistor bridges separately biased sides of one signal.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R2
+      - R3
+    - Separate CC1 and CC2 resistors to ground.
+  note: D2 and D3 read BAT60A against BAT54W matches. J5 has no nets. C4 and C5 couple
+    DAC_R and DAC_L to J2.
+  pattern: audio_shield/serial
+  refs:
+    B1: connector/arduino
+    D5: protection/transient_suppression
+    JP1: configuration/strap
+    JP2: configuration/strap
+    JP7: configuration/strap
+    L1: power_supply/ferrite
+    Q1: level_translation/bus_channel
+    R2: communication/usb/cc_pulldown
+    U2: audio/player/my1690x
+efe402:
+  groups: []
+  note: RFM69/9x marking leaves the fitted radio open. R1 and R2 bias CS and RST.
+    DIO1–5 have separate contacts.
+  pattern: radio_shield/spi
+  refs:
+    MS1: connector/feather
+efe82f:
+  groups:
+  - - indicator/rgb
+    - RGB indicator
+    - - D7
+      - R1
+    - Three independent LED channels use the resistor array.
+  note: U5 drives RGB through R1 and returns SPI data via IC3. IC4 shares I²C. Check
+    SJ6–8 before serial use.
+  pattern: radio_shield/spi
+  refs:
+    D7: indicator/rgb
+    IC3: logic/buffer
+    IC4: security/authentication/ateccx08
+    SJ6: configuration/strap
+    SJ7: configuration/strap
+    SJ8: configuration/strap
+    U5: communication/radio/nina_w102
+f00edd:
+  groups:
+  - - display/panel/oled
+    - OLED and bias
+    - - LCD1
+      - R3
+      - C5
+      - C6
+      - C8
+      - C9
+    - OLED reference and local bias or pump capacitors follow the panel pins.
+  note: U4 is marked RFM69/9x. Check the fitted module and SPI links. The OLED uses
+    I²C and U1 supplies local 3.3V.
+  overlay: true
+  pattern: radio_shield/spi
+  refs:
+    CS0: configuration/strap
+    DIO0: configuration/strap
+    DIO1: configuration/strap
+    DIO2: configuration/strap
+    IC5: programming/reset
+    LCD1: display/panel/oled
+    MISO0: configuration/strap
+    MOSI0: configuration/strap
+    RPI1: connector/host/raspberry_pi
+    RST0: configuration/strap
+    SCK0: configuration/strap
+    X1: connector/antenna
+f0f01d:
+  note: R1 separates VCC and VDD. R5 serves bus pulls, address bias and the LED. SJ1
+    can raise ADDR. R2 pulls RESET high.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: power_supply/series_resistor
+f142cf:
+  groups:
+  - - programming/reset
+    - Reset monitor
+    - - IC5
+      - R6
+      - D1
+    - Supervisor output and bias share the reset line.
+  - - drive/backlight
+    - Backlight switch
+    - - Q1
+      - R5
+      - R9
+      - PIN3
+    - Panel cathode current passes through the transistor. Check the control bias
+      and fitted series resistors.
+  - - display/panel
+    - TFT and LED feeds
+    - - U$2
+      - R1
+      - R2
+      - R3
+      - R4
+    - Four resistors feed the panel lights from +5V. Check the separate switch on
+      the cathode side.
+  hold: The original display device says 1.28IN while its footprint says 2.83IN and
+    the board legend says 2.8 inches. Verify module and connector fit.
+  note: The 1.28IN symbol conflicts with 2.83IN lands and 2.8 in legend. U2 uses RT_CS_3V.
+    Check SPI links.
+  pattern: display_shield/spi
+  refs:
+    IC4: power_supply/linear_regulator/mic5225
+    IC5: programming/reset
+    ICSP_CLK0: configuration/strap
+    ICSP_SI0: configuration/strap
+    ICSP_SI1: configuration/strap
+    ICSP_SO0: configuration/strap
+    PIN3: configuration/strap
+    Q1: drive/backlight
+    SJ1: configuration/strap
+    SJ2: configuration/strap
+    SJ3: configuration/strap
+    U$17: connector/arduino
+    U2: input/touch/stmpe610
+f31d9d:
+  groups: []
+  note: J2 brings CI and DI into 40 pixels. CO and DO reach J3. The eight standoffs
+    share ground.
+  pattern: lighting/addressable
+  refs:
+    H1: connector/electrical_standoff
+    H2: connector/electrical_standoff
+    H3: connector/electrical_standoff
+    H4: connector/electrical_standoff
+    H5: connector/electrical_standoff
+    H6: connector/electrical_standoff
+    H7: connector/electrical_standoff
+    H8: connector/electrical_standoff
+f567c0:
+  groups: []
+  note: Q2 translates the common bus. R5 biases both select lines and supplies the
+    indicator. INTM_3V is separate from INT1A/2A.
+  pattern: sensor_breakout/i2c
+  refs: {}
+f5aa88:
+  groups:
+  - - power_supply/switching_converter/buck/mpm3610
+    - Power module
+    - - IC1
+      - C1
+      - C2
+      - C3
+      - C4
+      - C5
+    - C1/C2 bypass 12V. C3/C4/C5 bypass +5V. The SW pads stay on the module.
+  - - power_supply/feedback/divider
+    - Feedback
+    - - R2
+      - R3
+    - 100k and 18.7k run from +5V through FB to GND.
+  note: J1 and the barrel jack feed D1 before the 12V net. JP3 carries +5V output.
+    Host signal labels without peers do not establish buses.
+  pattern: power_converter/buck
+  refs:
+    D1: protection/series_diode
+    IC1: power_supply/switching_converter/buck/mpm3610
+    J1: connector/terminal
+    R1: configuration/enable_pullup
+    X1: connector/power
+f6776d:
+  groups:
+  - - clock/crystal
+    - Codec clock
+    - - Y1
+      - C4
+      - C5
+      - R1
+    - R1 spans the two crystal pins with separate load capacitors.
+  note: C1 and C2 couple the filtered stereo signals to R_OUT and L_OUT. SW1 returns
+    RESET to AGND.
+  pattern: audio_shield/spi
+  refs:
+    MIDI0: configuration/strap
+    MS1: connector/feather
+    RST0: configuration/strap
+    U1: audio/codec/vs1053
+    Y1: clock/crystal
+f718d0:
+  groups:
+  - - analog/amplifier/lmv358
+    - Two gain stages
+    - - IC1
+      - C2
+      - C5
+      - R2
+      - R1
+      - C1
+      - R3
+      - R8
+      - R7
+      - C6
+      - R5
+      - R4
+      - C3
+      - R6
+      - R9
+    - C5 couples IN. R1/C1 and R4/C3 return OUT1 and OUT to the two inverting inputs.
+  note: R3/R8 and R6/R9 bias the non-inverting inputs. R7 spans OUT1 and GND. Its
+    wiper feeds the second stage through C6.
+  pattern: analog/amplifier
+  refs:
+    IC1: analog/amplifier/lmv358
+f73558:
+  groups:
+  - - audio/amplifier/that1206
+    - Line receiver
+    - - IC1
+      - C4
+      - C5
+      - C6
+    - C4 spans CMIN and CMOUT. C5 and C6 bypass VCC and VNEG.
+  - - audio/input
+    - Input protection
+    - - R1
+      - R2
+      - R3
+      - C1
+      - C2
+      - C3
+      - D1
+      - D2
+      - D3
+      - D4
+    - 100 ohms per input. The 470 pF capacitors share a tap to CMIN via R3 and to
+      GND-ISO via C3.
+  note: R1 feeds IN- from ring. R2 feeds IN+ from tip. The BAV99 pair shares clamp
+    nodes toward both rails. JP1 may join the sleeve to ground.
+  pattern: audio
+  refs:
+    IC1: audio/amplifier/that1206
+    J1: connector/audio
+    JP1: configuration/shield_link
+f7795e:
+  groups:
+  - - input/switch
+    - Button and link
+    - - S1
+      - R1
+    - The switch completes the series button path to ground.
+  - - input/switch
+    - Button and link
+    - - S4
+      - R2
+    - The switch completes the series button path to ground.
+  - - input/switch
+    - Button and link
+    - - S3
+      - R3
+    - The switch completes the series button path to ground.
+  - - input/switch
+    - Button and link
+    - - S2
+      - R4
+    - The switch completes the series button path to ground.
+  - - input/switch
+    - Button and link
+    - - S5
+      - R5
+    - The switch completes the series button path to ground.
+  - - input/switch
+    - Button and link
+    - - S6
+      - R6
+    - The switch completes the series button path to ground.
+  note: Poke-home contacts and local switches share button lines through R1–8. BTN_A
+    and BTN_B route to J1 and J8.
+  pattern: input/shield/gamepad
+  refs:
+    S1: input/switch
+    S2: input/switch
+    S3: input/switch
+    S4: input/switch
+    S5: input/switch
+    S6: input/switch
+    U2: connector/host/microbit
+f8fdb2:
+  groups: []
+  note: The Feather bus reaches both connector formats with pull-ups. SW3 grounds
+    RESET.
+  pattern: adapter/i2c
+  refs:
+    MS1: connector/feather
+f8ff1a:
+  groups:
+  - - power_supply/charge_pump/ap3602
+    - AP3602 pump
+    - - IC1
+      - C2
+      - C1
+      - C3
+    - C2 bypasses VIN and C1 bypasses 5V. C3 spans C+ and C-.
+  - - level_translation/integrated/74hct2g34
+    - Pixel buffer
+    - - IC2
+      - R1
+      - R2
+    - R1 feeds CLK_5V and R2 feeds DAT_5V from the two buffers.
+  - - logic/inverter/74lvc1g04
+    - Inverted data
+    - - U1
+      - R3
+    - U1 receives pre-R2 data and sends the inverted output through R3.
+  note: IC2 is labelled 74HCT2G34. JP4 brings CLK and DAT in. JP1 has true and inverted
+    data. SJ1 powers LED1, whose DO has no peer.
+  pattern: lighting/level_shifter
+  refs:
+    IC1: power_supply/charge_pump/ap3602
+    IC2: level_translation/integrated/74hct2g34
+    JP1: connector/terminal
+    JP4: connector/terminal
+    LED1: indicator/addressable_led
+    SJ1: configuration/supply_select
+    U1: logic/inverter/74lvc1g04
+f94001:
+  groups:
+  - - protection/clamp
+    - GPIO18 clamp
+    - - D1
+      - R7
+    - Diode cathode at GPIO18. A 1k series resistor reaches 18S.
+  - - protection/clamp
+    - GPIO13 clamp
+    - - D2
+      - R8
+    - Diode cathode at GPIO13. A 1k series resistor reaches 13S.
+  note: 3.3V and 3.3V@1 are distinct in CAD. SJ1 selects VCC for both three-pin ports.
+    QT stays on 3.3V.
+  pattern: passive_adapter/raspberry_pi
+  refs:
+    NEOPIX0: connector/jst
+    RPI1: connector/header/raspberry_pi
+    RPI3: connector/header/raspberry_pi
+    SENSE0: connector/jst
+    SJ1: configuration/supply_select
+f95a45:
+  groups:
+  - - programming/reset
+    - Serial reset
+    - - R1
+      - C2
+    - DTR couples to RESET through C2 against the R1 bias.
+  note: C, D and E serve segments and ISP. JP9 has a ground stroke across two pads.
+    Check the illuminated switches and jumper states.
+  pattern: controller/game
+  refs:
+    BAT1: battery/holder
+    BAT2: battery/holder
+    R1: programming/reset
+    S3: input/illuminated_switch
+    S4: input/illuminated_switch
+    S5: input/illuminated_switch
+    S6: input/illuminated_switch
+    SG1: audio/buzzer
+    U$1: display/segment
+    U$6: display/segment
+    U$7: controller/microcontroller/avr
+f9ed87:
+  groups:
+  - - display/panel/oled
+    - OLED and bias
+    - - U1
+      - R3
+      - C3
+      - C4
+      - C5
+      - C8
+    - OLED reference and local bias or pump capacitors follow the panel pins.
+  - - programming/reset
+    - Reset monitor
+    - - IC1
+      - R1
+    - Supervisor output and bias share the reset line.
+  note: U1 has two flying capacitors, VCOMH and IREF bias. The buttons return GPIO5
+    and GPIO6 to ground.
+  overlay: true
+  pattern: display_shield/i2c
+  refs:
+    IC1: programming/reset
+    RPI1: connector/host/raspberry_pi
+    U1: display/panel/oled
+fb812e:
+  note: PWRREF0 chooses IOREF. R1 and R3 bias the high side. JP1 can complete both
+    low-side pull-ups. The RESET export group is absent on source copper.
+  overlay: true
+  pattern: passive_adapter/i2c
+  refs:
+    J5: connector/header/arduino
+    PWRREF0: configuration/logic_supply
+fd2db5:
+  groups: []
+  note: Twenty 3-STRIPs have no mapped pins or signal contacts. IC1 is an SMD-14 footprint
+    with 14 individual hole taps.
+  overlay: true
+  pattern: prototype_shield
+  refs:
+    GNDSTRIP1: connector/prototype_strip
+    GNDSTRIP2: connector/prototype_strip
+    IC1: connector/package_adapter
+    M1: connector/arduino
+    S1: input/switch
+    U$16: connector/contact
+    U$19: connector/contact
+    U$2: connector/contact
+    U$24: connector/prototype_strip
+    U$25: connector/contact
+    U$27: connector/contact
+    U$3: connector/prototype_strip
+    U$34: connector/contact
+    U$35: connector/contact
+    U$37: connector/contact
+    U$38: connector/contact
+    U$39: connector/contact
+    U$4: connector/contact
+    U$40: connector/contact
+    U$41: connector/contact
+    U$43: connector/prototype_strip
+    U$6: connector/contact
+    U$7: connector/contact
+    U$8: connector/contact
+    U$9: connector/contact
+    VCCSTRIP1: connector/prototype_strip
+    VCCSTRIP2: connector/prototype_strip
+fd5afe:
+  groups:
+  - - lighting/led_driver/tlc59711
+    - RGB driver
+    - - IC1
+      - R3
+      - C1
+      - C2
+      - C4
+    - 3.3k returns IREF to ground. C1 bypasses VCC and C2/C4 shunt +15V.
+  note: JP4 feeds serial clock and data. JP1 takes the cascade outputs. R3 sets IREF.
+    The +15V LED rail is separate from VCC.
+  pattern: lighting/led_driver
+  refs:
+    IC1: lighting/led_driver/tlc59711
+fdf268:
+  groups:
+  - - drive/relay
+    - Latching relay
+    - - X3
+      - Q1
+      - R1
+      - R2
+      - D1
+      - Q2
+      - R4
+      - R5
+      - D3
+    - Coil supply is 3.3V. Each NPN has a series base resistor, pull-down and flyback
+      diode.
+  note: Two independent coil sinks. SET0 and UNSET0 control Q1 and Q2. Only pole 1
+    reaches X2.
+  pattern: drive/relay
+  refs:
+    MS1: connector/header/feather
+    SW1: programming/reset
+    X2: connector/terminal
+    X3: drive/relay
+fef171:
+  groups:
+  - - power_supply/load_switch
+    - Supply switch
+    - - Q3
+      - R3
+      - D3
+    - R3 and D3 meet at the Q3 gate.
+  note: The MAX30102 uses 1.8V and 3.3V. Q1/2 translate SDA and SCL. Q3 separates
+    the supply contacts from 3.3V.
+  overlay: true
+  pattern: sensor_breakout/i2c
+  refs:
+    Q3: power_supply/load_switch
+    U2: sensor/optical/max30102
+ff3de6:
+  groups:
+  - - audio/input
+    - Input buffer
+    - - Q1
+      - C2
+      - R11
+      - R3
+      - C1
+    - C2 feeds the gate biased by R11. The source reaches R2 through C1.
+  - - audio/amplifier
+    - Gain and bias
+    - - IC1
+      - R1
+      - R2
+      - R4
+      - R5
+      - R6
+      - C10
+      - C3
+    - R6 feeds the C3 output coupling node. R1 and C10 return feedback.
+  - - audio/filter
+    - Gyrator filters
+    - - IC2
+      - RV1
+      - C4
+      - R7
+      - R8
+      - C5
+      - C6
+      - RV2
+      - C8
+      - C7
+      - R9
+      - R10
+      - C9
+    - RV1 feeds C4. RV2 feeds C8 and C7. R8 and R10 return to VREF.
+  note: IC1 section B buffers R4/R5 as VREF. RV1 and RV2 span the two IC1A inputs.
+    IC2 sections feed the respective RC branches.
+  pattern: audio/equalizer
+  refs:
+    IC1: audio/amplifier
+    IC2: audio/filter
+ff5647:
+  groups:
+  - - input/touch/at42qt1010
+    - Touch sensor
+    - - U1
+      - R1
+      - C2
+      - C1
+    - R1 feeds SNSK from PAD. C2 spans SNS and SNSK. C1 bypasses VCC.
+  - - indicator/activity
+    - LED sink
+    - - LED1
+      - R3
+      - Q1
+      - R2
+      - C3
+    - LED reaches Q1 base via R2. R3 feeds the anode and C3 shunts the collector.
+  note: JP7 can link OUT and LED. JP8 puts SYNC/MODE between GND and VCC choices.
+    JP5 and JP9 share PAD.
+  pattern: input/touch
+  refs:
+    JP7: configuration/signal_link
+    JP8: configuration/mode
+    LED1: indicator/activity
+    U1: input/touch/at42qt1010
+ff6def:
+  groups:
+  - - sensor/magnetic/hall
+    - UP sensor
+    - - U1
+      - C1
+      - R6
+    - UP has a 10k pull-up to VCC. The sensor shares the bypassed supply.
+  - - sensor/magnetic/hall
+    - DWN sensor
+    - - U2
+      - C2
+      - R7
+    - DWN has a 10k pull-up to VCC. The sensor shares the bypassed supply.
+  - - sensor/magnetic/hall
+    - LFT sensor
+    - - U3
+      - C3
+      - R8
+    - LFT has a 10k pull-up to VCC. The sensor shares the bypassed supply.
+  - - sensor/magnetic/hall
+    - RHT sensor
+    - - U4
+      - C4
+      - R9
+    - RHT has a 10k pull-up to VCC. The sensor shares the bypassed supply.
+  note: Four Hall sensors supply direction signals independently. R5 biases BTN. R1
+    through R4 feed white, green, red and blue respectively.
+  pattern: input/trackball
+  refs:
+    R5: configuration/pullup
+    U1: sensor/magnetic/hall
+    U2: sensor/magnetic/hall
+    U3: sensor/magnetic/hall
+    U4: sensor/magnetic/hall

@@ -1,0 +1,2598 @@
+00ebb6:
+  groups:
+  - - communication/dvi/series_network
+    - DVI pairs
+    - - X2
+      - R14
+      - R15
+    - Two series packs on three data pairs and clock
+  note: The SHELL gate maps four GND power pins to P$1 through P$4. JP2 and JP3 carry
+    clock and data pairs. DDC stops at X2.
+  overlay: true
+  pattern: interface/dvi
+  refs:
+    R14: communication/dvi/series_array
+    R15: communication/dvi/series_array
+    X2: connector/hdmi
+01cf49:
+  note: R1 and R2 bias clock, data, command, CS and CARDDET. JP1 exposes DI, DO, DAT1
+    and DAT2. One R2 section has no assignments.
+  pattern: memory/sdio
+  refs:
+    X1: connector/microsd_socket
+01fa45:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C1
+      - C2
+    - Crystal and its connected load or bias branches
+  - - communication/i2c/pullups
+    - Bus bias
+    - - R2
+      - R3
+      - JP1
+    - Selectable SCLK and SDIO pull-ups
+  - - audio/amplifier
+    - Stereo output
+    - - U3
+      - R4
+      - R5
+      - R6
+      - R7
+      - C7
+      - C8
+      - C9
+      - C10
+      - C11
+      - L2
+      - L3
+    - Feedback and AC coupled paths to J1
+  note: U1 receives FMI through C3 and drives TXO to J3. J2 feeds LIN and RIN. U3
+    drives J1. JP1 enables SDIO and SCLK bias.
+  pattern: radio/fm
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    J1: connector/audio
+    J2: connector/audio
+    L1: communication/radio/inductor
+    L4: communication/radio/inductor
+    U1: communication/radio/si4721
+    U3: audio/amplifier/tpa6111
+041ec4:
+  groups:
+  - - battery/backup
+    - Backup options
+    - - JP1
+      - BT1
+      - R5
+      - C1
+      - R6
+      - C3
+    - Selectable cell and supercapacitor branches
+  note: JP1 selects a backup branch via R6 to VBACKUP. C2 is on CAP_RC. J4 exposes
+    PSW, INT and RST. U2 pad 11 is a zero-area unassigned Eagle placeholder.
+  pattern: realtime_clock/i2c
+  refs:
+    BT1: battery/backup
+    C1: battery/supercapacitor
+    U2: clock/realtime/rv1805
+0582d0:
+  groups:
+  - - communication/rs232/transistor_pair
+    - RS232 interface
+    - - U2
+      - R1
+      - R2
+      - D1
+      - C4
+    - Two transistor sections and shared bias network
+  note: U2 B1 receives RS-IN and C1 reaches TX. B2 receives RX and C2 reaches RS-OUT.
+    D1 and R2 meet at C4 negative.
+  pattern: interface/rs232
+  refs:
+    JP1: connector/d_sub
+    U2: communication/rs232/transistor_pair
+088152:
+  groups:
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - Q2
+      - R3
+    - Dual MOSFET with pull-ups to both domains
+  note: U1 and U3 are EEPROM footprints with shared A0, A1, A2, WP, SDA and SCL. Verify
+    population and capacity.
+  pattern: memory/i2c
+  refs:
+    SJ1: configuration/address
+08dc25:
+  note: U1 uses the shared sewing bus. R2 and R3 bias SDA and SCL. C5 spans SETP and
+    SETC. C4 connects the C1 pin to ground.
+  pattern: sensor_breakout/i2c
+0d8397:
+  groups:
+  - - power_supply/load_switch
+    - Pi supply
+    - - T2
+      - ON/OFF0
+      - SJ1
+    - Switch controls gate with series supply link
+  note: U1 TXD reaches Pi RXD and conversely. T2 switches VBUS to VIN and SJ1 links
+    VIN to Pi supply. R1 also carries a CC return.
+  pattern: usb_uart/raspberry_pi
+  refs:
+    ON/OFF0: input/switch
+    T2: power_supply/mosfet
+    U$9: connector/raspberry_pi
+0fbea0:
+  note: Q1 spans IC3 X1 and X2. BAT0 feeds VBAT separately from VCC. R1 and R2 bias
+    SDA and SCL.
+  pattern: clock/realtime/i2c
+  refs:
+    Q1: clock/crystal
+120de7:
+  note: X1 D+ and D- reach U1. JP3 exposes TX and RX on the 3.3V header. JP4 includes
+    modem and suspend contacts. JP1 and JP2 have no assigned nets.
+  pattern: interface/usb_uart
+12e84b:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D2
+      - R5
+      - C3
+    - Cell node with diode and resistor feed
+  note: Y1 feeds U1 RF_IN. SPI0 pulls D_SEL low when closed. J1 carries multiplexed
+    serial signals. J3 USB passes via D3 and R9/R10.
+  pattern: gnss/usb
+  refs:
+    J1: connector/serial
+    R10: communication/usb/series
+    R9: communication/usb/series
+    U1: communication/gnss/neo_m9n
+    Y1: communication/radio/antenna
+15f983:
+  groups:
+  - - level_translation/mosfet/uart
+    - DIN translation
+    - - Q1
+      - R5
+      - R6
+    - Pull-ups on DIN and IN
+  - - level_translation/mosfet/uart
+    - DOUT translation
+    - - Q2
+      - R7
+      - R8
+    - Pull-ups on DOUT and OUT
+  note: Q1 links DIN to IN. Q2 links DOUT to OUT. SJ1 can couple DIO3 to RTS.
+  pattern: radio/xbee
+  refs: {}
+173bc5:
+  note: J2 and J12 carry external serial. J9 and J11 carry ZED serial with battery
+    feed via F1. J5 and J3 share USB data directly with D1 shunts.
+  pattern: interface/rtk_adapter
+  refs:
+    D1: protection/transient_suppression
+    F1: protection/overcurrent
+    F3: protection/overcurrent
+    J2: connector/uart
+    J9: connector/uart
+1a6b8b:
+  note: ANT1 spans RF1 AC1 and AC0. JP1 exposes GPO and VEH alongside the bus. Board
+    text identifies ST25DV16, RF1 uses the family symbol.
+  pattern: radio/nfc/i2c
+  refs:
+    ANT1: communication/radio/antenna
+    D1: indicator/status/power
+    RF1: communication/radio/nfc/st25dv
+1c4eea:
+  note: IC2 P00 and P08 reach separate banks JP2 and JP6. R1 biases A0 through A2
+    low. INTA is exposed on JP3.
+  overlay: true
+  pattern: io_expander/i2c
+  refs:
+    ADDR2: configuration/address
+    IC2: communication/io_expander/pcf8575
+1c50ce:
+  groups:
+  - - power_supply/diode_or
+    - Regulator feed
+    - - D1
+      - D2
+      - C6
+    - V_USB and VCC branches meet at U3 input
+  note: U2 TXO feeds U1 UART_RXD and RXI returns UART_TXD. J1 exposes U1RXI and U1TXO
+    separately. U4 uses the shared I2C lines. R1 value is unspecified.
+  pattern: radio/wifi
+  refs:
+    J1: connector/micromod
+    U1: communication/radio/da16200
+200d87:
+  note: J3 exposes VBUS, ground, data and both CC lines. SHLD remains distinct. R1
+    and R4 each provide 5.1K to GND.
+  pattern: passive_adapter/usb
+  refs:
+    R1: communication/usb/cc_pulldown
+    R4: communication/usb/cc_pulldown
+208fec:
+  groups:
+  - - communication/i2c/pullups
+    - Bus bias
+    - - R3
+      - R4
+      - I2C0
+      - BUS0
+    - Selectable supply and SCL/IO2 and SDA/IO3 bias
+  - - programming/reset
+    - Enable control
+    - - RST0
+      - R2
+      - C3
+    - EN to ground by switch with RC bias
+  note: U1 RF_TX connects directly to E1. Y1 spans XO_N and XO_P. BUS selects J3 supply
+    and I2C connects its pull-ups.
+  pattern: radio/beacon
+  refs:
+    BT1: battery/coin_cell
+    E1: communication/radio/antenna
+    U1: communication/radio/in100
+237f4c:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D5
+      - R7
+      - C9
+    - Cell node with diode and resistor feed
+  note: U4 TXD links via JP4 and R11 to U1 RXD. TXD returns via R12 and JP5. J7 exposes
+    RX and TX.
+  pattern: gnss/usb
+  refs:
+    BT1: battery/backup
+    U1: communication/gnss/sam_m8q
+2400cf:
+  groups:
+  - - communication/i2c/pullups
+    - Bus pull-ups
+    - - R1
+      - SJ2
+      - R2
+      - SJ1
+    - Separate SDA and SCL links to VCC
+  - - power_supply/rc_filter
+    - RTC supply
+    - - R3
+      - C1
+    - VCC to local VDD with C1 to ground
+  note: Q1 spans IC1 XI and XO. B1 feeds VBAT. R3 feeds VDD separately from the VCC
+    pull-ups.
+  pattern: clock/realtime/i2c
+  refs:
+    C1: power_supply/bypass
+    R3: power_supply/series_resistor
+'241808':
+  note: JP4 breaks out NSEL, SCLK, SDI, SDO and NIRQ. ANT reaches JP2. TX_ANT and
+    RX_ANT reach JP5 separately. SDN is grounded.
+  pattern: radio/spi
+  refs:
+    JP2: connector/antenna
+    RFM22-XXX-S2: communication/radio/rfm22
+'246972':
+  note: JP1 exposes DIN on MOSI, DOUT on MISO, SS and INT/SQW. Two U1 contacts share
+    SCLK. C1 reads 22pF across VCC and ground.
+  pattern: clock/realtime/spi
+  refs:
+    BAT1: battery/backup
+252cb3:
+  groups:
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - Q2
+      - R3
+    - Dual MOSFET with pull-ups to both domains
+  note: X1 RX is behind D2. TXO and 1PPS reach JP2 directly. Q2 translates the SCL
+    and SDA pair with R3 bias.
+  pattern: gnss/i2c_uart
+  refs:
+    X1: communication/gnss/pa1010d
+27a5af:
+  groups:
+  - - power_supply/diode_or
+    - Supply inputs
+    - - D3
+      - D8
+      - C3
+    - VIN and VBAT branches meet at regulator enable
+  - - level_translation/diode
+    - CTS input
+    - - D4
+      - R3
+    - Diode with pull-up on CTS_3V
+  - - level_translation/diode
+    - RXD input
+    - - D5
+      - R4
+    - Diode with pull-up on RXD_3V
+  note: D4 and D5 couple CTS and RXD domains. RTS_O and TX_O return directly. Y1 spans
+    XL1 and XL2.
+  pattern: radio/bluetooth_uart
+  refs:
+    U1: communication/radio/mdbt40
+27fb54:
+  note: JP1 exposes SCK, CS, DI, DO and CD1 with supply and return. U1 shield contacts
+    join ground. NC and RSV remain unassigned.
+  pattern: passive_adapter/sd
+  refs:
+    U1: connector/microsd_socket
+292f56:
+  groups:
+  - - communication/radio/antenna
+    - NFC tank
+    - - L1
+      - C2
+    - 4.7pF in parallel with the PCB coil
+  - - configuration/output_pullup
+    - GPO bias
+    - - R4
+      - JP2
+    - Selectable 10K to 3.3V
+  note: U1 connects AC0 and AC1 across the PCB coil and C2. J3 exposes VEH and GPO.
+    JP2 links the GPO pull-up.
+  pattern: radio/nfc/i2c
+  refs:
+    C2: communication/radio/tuning
+    L1: communication/radio/antenna
+    U1: communication/radio/nfc/st25dv
+29f99e:
+  groups:
+  - - communication/usb/vbus_detection
+    - VBUS detection
+    - - R6
+      - R5
+    - 24K and 47K divide VBUS at X1
+  note: X1 ETXD and ERXD use TX1 and RX1. Port 2 uses TX2 and RX2. JP1 exposes both
+    pairs. CP2102N text is on layer 172, while X1 is a dual CP2105 symbol.
+  pattern: interface/usb_uart
+  refs:
+    R3: communication/usb/cc_pulldown
+    R4: communication/usb/cc_pulldown
+    R7: programming/reset_bias
+2b8278:
+  groups:
+  - - level_translation/mosfet/bus_channel
+    - Channel 1
+    - - Q1
+      - R3
+      - R4
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 2
+    - - Q2
+      - R6
+      - R7
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 3
+    - - Q3
+      - R2
+      - R10
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 4
+    - - Q4
+      - R1
+      - R5
+    - Common gate with separate low and high pull-ups
+  note: Q1 through Q4 link LV and HV channels 1, 4, 2 and 3 respectively. Gates share
+    LV. Pull-ups return to separate rails.
+  pattern: interface/level_translation
+2bd33e:
+  groups:
+  - - indicator/status/power
+    - VBUS indicator
+    - - D1
+      - R3
+      - SJ1
+    - Jumper in series with green LED and 47K
+  note: VBUS, D+ and D- pass between X1 and X2. Only X1 has CC pull-downs. X2 CC1
+    has no assigned net.
+  pattern: interface/usb_cc
+  refs:
+    R1: communication/usb/cc_pulldown
+    R2: communication/usb/cc_pulldown
+2ca178:
+  groups:
+  - - communication/i2c/pullups
+    - Bus pull-ups
+    - - R1
+      - SJ2
+      - R2
+      - SJ1
+    - Separate SDA and SCL links to VCC
+  note: Q1 spans XI and XO. SJ2 and SJ1 link the 10K SDA and SCL branches to VCC.
+    Closure unknown.
+  pattern: clock/realtime/i2c
+2ddc54:
+  note: Library identifies U1 as an LS20126 GPS module. JP2 exposes RX, TX, EN, VCC
+    and VSTBY with ground. GPIO reaches JP1, BOOTSL is isolated.
+  pattern: radio/gps
+  refs:
+    U1: communication/radio/gps
+2f6968:
+  groups:
+  - - analog/switch/74lvc4066
+    - Signal switches
+    - - U2
+      - J_SCL0
+      - J_SCL1
+      - J_SCL2
+      - J_SDA0
+    - Two enable groups and four bypass links
+  hold: Confirm target identity and fixture connections. Schematic mentions NEO-M8P
+    but PCB text says Spectral Triad SEN-15050.
+  note: U2 switches SDA, SCL and cross-coupled UART lines. TARGET nets stop at U2
+    and jumpers. U1 RAW pads 4 and 34 have no original net.
+  overlay: true
+  pattern: test/fixture
+  refs:
+    BUTTON2: input/touch
+    U1: connector/test_fixture
+    U2: analog/switch/74lvc4066
+300ec9:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D2
+    - Cell coupled to VBACKUP by D2
+  note: U1 EX_ANT reaches U$20. U3 TXD feeds GPS_RX, RXD takes GPS_TX and RI receives
+    1PPS. U3 senses VBUS directly.
+  pattern: gnss/usb
+  refs:
+    U$20: connector/coaxial
+    U1: communication/gnss/fgpmmopa6h
+33555c:
+  groups:
+  - - power_supply/voltage_sense
+    - VBUS sense
+    - - R4
+      - R5
+    - Divider to IC1 VBUS input
+  note: JP1 carries SPI, UART and GP0 through GP3. R4 and R5 feed VBUS_SENSE. SW1
+    has distinct VCC and VUSB poles.
+  pattern: usb_bridge/mcp2222
+  refs:
+    D+0: test/contact
+    D-0: test/contact
+    IC1: communication/usb_bridge/mcp2222
+3b7028:
+  note: JP2 exposes all eight A lines, VCCA and OE. JP1 exposes B lines and VCCB.
+    R1 biases OE to VCCA.
+  pattern: interface/level_translation
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    R1: configuration/enable_pullup
+3b9910:
+  downgrade:
+    U3: CP2102N title versus CP2104 symbol and CP210x value on U3. Verify fitted device.
+  hold: CP2102N title versus CP2104 symbol and CP210x value on U3. Verify fitted device.
+  note: Bridge TXD and RTS reach RXD and CTS on the module side. Y1 is marked DNC.
+    The CP210x value and CP2104 symbol do not settle the CP2102N suffix.
+  pattern: radio/bluetooth_usb
+  refs:
+    U1: communication/radio/mdbt40
+    U3: communication/usb_uart/cp210x
+    Y1: clock/crystal_option
+3bc986:
+  downgrade:
+    IC1: IC1 value CH9102F conflicts with CP2102N-24 symbol and CP2014VREG label.
+  hold: IC1 value CH9102F conflicts with CP2102N-24 symbol and CP2014VREG label.
+  note: IC1 exposes TXD and RXD at JP1 and JP2. SJ1 selects VIO. Verify model before
+    reuse.
+  pattern: usb_uart
+  refs:
+    IC1: communication/usb_uart
+3ed2eb:
+  note: Q1 joins X1 and X2. SJ2 selects 5V bias for SCL and SDA. BAT1 only supplies
+    VBATT.
+  pattern: clock/realtime/i2c
+  refs:
+    BAT1: battery/backup
+3fe99a:
+  downgrade:
+    X1: IC2 EECLK and EECS reach IC1. R5 couples DO to DI. Q1 spans OSCIN and OSCOUT.
+      U$2 exposes D0 through D7. X1 value MiniB differs from USBMICRO symbol. Verify
+      mechanical variant.
+  groups:
+  - - memory/serial_eeprom
+    - Serial EEPROM
+    - - IC1
+      - R5
+    - DI and DO coupled by R5
+  - - power_supply/filter
+    - PHY supply
+    - - FB1
+      - C3
+    - Ferrite feed to VPHY
+  - - power_supply/filter
+    - PLL supply
+    - - FB2
+      - C4
+    - Ferrite feed to VPLL
+  note: IC2 EECLK and EECS reach IC1. R5 couples DO to DI. Q1 spans OSCIN and OSCOUT.
+    U$2 exposes D0 through D7. X1 value MiniB differs from USBMICRO symbol. Verify
+    mechanical variant.
+  pattern: usb_bridge/ft232h
+  refs:
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    IC1: memory/eeprom
+    IC2: communication/usb_bridge/ft232h
+    Q1: clock/resonator
+40cc16:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C1
+      - C2
+      - R1
+    - Crystal and its connected load or bias branches
+  - - communication/radio/matching
+    - Antenna network
+    - - L1
+      - L2
+      - L3
+      - C6
+      - C7
+      - C4
+      - C5
+    - ANT1 and ANT2 network with VDD_PA branch
+  note: U1 IRQ reaches IQR. L3 bridges ANT1 and ANT2. C7 couples the feed to Y1. Q1
+    spans XC1 and XC2.
+  pattern: radio/spi
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    L1: communication/radio/inductor
+    L2: communication/radio/inductor
+    L3: communication/radio/inductor
+    U$1: connector/contact
+    U$4: connector/contact
+    Y1: communication/radio/antenna
+40d394:
+  groups:
+  - - communication/uart/switch
+    - UART switching
+    - - U3
+      - R3
+      - R4
+    - SELECT and OE have separate ground bias
+  note: U3 switches CLIENT RX and TX between HOST and U1 UART paths. U3 does not switch
+    JP4 USB data here.
+  pattern: usb_uart/multiplexer
+  refs:
+    CLIENT0: connector/uart
+    HOST0: connector/uart
+    U3: communication/uart/switch
+'411239':
+  downgrade:
+    IC1: IC1 value TJA1051T/3 conflicts with TCAN1051V symbol. Check assembly record.
+  groups:
+  - - communication/can/termination
+    - CAN termination
+    - - R4
+      - TERM0
+    - Optional 120 ohm path between CAN_H and CAN_L
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C7
+      - C8
+    - Crystal and its connected load or bias branches
+  - - power_supply/charge_pump
+    - CAN supply
+    - - U1
+      - C3
+    - C3 spans C+ and C- on AP3602
+  - - protection/can
+    - CAN protection
+    - - D1
+      - C5
+      - C6
+    - Separate shunt capacitors and shared D1
+  hold: IC1 value TJA1051T/3 conflicts with TCAN1051V symbol. Check assembly record.
+  note: IC2 TXCAN feeds IC1 TXD. RXD returns to RXCAN. TERM links R4 across the bus.
+    Confirm IC1 fitted type given TJA1051 value and TCAN1051V symbol.
+  pattern: can_bus/spi
+  refs:
+    C3: power_supply/flying_capacitor
+    CAN0: connector/can
+    CB1: connector/pico
+    IC1: communication/can/transceiver
+    IC2: communication/can/mcp2515
+4261b2:
+  note: R8 couples TXD to RXD at 1K. X1 and JP1 expose RXD as the shared line. SW1
+    selects VDDIO.
+  pattern: programmer/updi
+  refs:
+    C6: power_supply/bypass
+    R8: programming/updi/series
+    X1: connector/updi
+426b34:
+  groups:
+  - - level_translation/mosfet/uart
+    - TX translation
+    - - Q1
+      - R3
+      - R4
+    - Pull-ups on TX and TX_5V
+  - - level_translation/mosfet/uart
+    - RTS translation
+    - - Q2
+      - R7
+      - R8
+    - Pull-ups on RTS and RTS_5V
+  note: Q1 and Q2 translate TX and RTS. RX and CTS have 10K series resistors. SJ1
+    can link CTS to RTS.
+  pattern: radio/bluetooth_uart
+  refs:
+    U1: communication/radio/rn41
+42ba34:
+  note: U1 is a six-contact JST footprint. JP1 pins 1 to 6 map to U1 pins 6 to 1.
+    No GPS device appears in this circuit.
+  pattern: passive_adapter/jst
+  refs:
+    U1: connector/jst
+'449334':
+  groups:
+  - - audio/buzzer
+    - Switched buzzer
+    - - SG1
+      - Q1
+      - R2
+      - BUZZ0
+    - Q1 sinks buzzer current with selectable VCC feed
+  note: U1 DATA drives U5 RXI via TX-O. U5 has no TX return on that path. U1 LED drives
+    Q1 via R2.
+  overlay: true
+  pattern: rfid/usb
+  refs:
+    SG1: audio/buzzer
+    U1: communication/rfid/id12_20
+44e0a0:
+  note: JP3 exposes TXD and RXD. S1 selects VCCIO between 3.3V and VCC. F1 sits between
+    JP7 and VCC.
+  pattern: usb_uart
+  refs: {}
+45a2c8:
+  groups:
+  - - clock/realtime/pcf8523
+    - Backup clock
+    - - IC1
+      - Q1
+      - R3
+      - C1
+    - XI and XO crystal with RC supply branch
+  note: X1 uses GPIO17 for CARD_CS and SJ1 can link detect to GPIO15. IC1 uses a separate
+    I2C bus and Q1 crystal.
+  pattern: host_shield/datalogger
+  refs:
+    CB1: connector/pico
+46bc39:
+  groups:
+  - - clock/crystal
+    - 24 MHz crystal
+    - - Q1
+      - C4
+      - C5
+    - OSC1 and OSC2 each loaded with 22pF
+  - - programming/reset
+    - Reset
+    - - S1
+      - R5
+    - VPP pull-up and switch
+  hold: Verify PIC18F2553 project identity against the PIC18F2455 value and symbol
+    at U2.
+  note: U2 RC4 and RC5 carry USB. JP3 exposes ICSP. S1 pulls MCLR/VPP to ground and
+    S2 pulls CS1 low.
+  pattern: controller/usb
+  refs:
+    C1: power_supply/bypass
+    U2: controller/microcontroller/pic18
+49d4d3:
+  note: U1 is an XBee module footprint. JP1 carries DIN, DOUT and reset. JP2 carries
+    RTS and CTS. Two RES contacts have separate breakout nets.
+  pattern: passive_adapter/xbee
+  refs:
+    U1: connector/module/xbee
+4c593d:
+  note: DB9 contacts run directly to JP1, including CTS, RTS, RX and TX. There is
+    no active line driver.
+  pattern: passive_adapter/serial
+  refs:
+    DB9: connector/d_sub
+4e1154:
+  groups:
+  - - communication/dvi/series_network
+    - DVI pairs
+    - - X1
+      - R2
+      - R5
+    - Two series packs on three data pairs and clock
+  note: The SHELL gate maps four GND power pins to P$1 through P$4. U2 uses SDA and
+    SCL with WP grounded. Verify EEPROM variant against library name.
+  overlay: true
+  pattern: interface/dvi
+  refs:
+    R2: communication/dvi/series_array
+    R5: communication/dvi/series_array
+    X1: connector/hdmi
+4f370a:
+  note: Both headers share the same eight signals. R1 pulls CC1 down and R2 pulls
+    CC2 down.
+  pattern: passive_adapter/usb
+  refs:
+    R1: communication/usb/cc_pulldown
+    R2: communication/usb/cc_pulldown
+4fd133:
+  groups:
+  - - communication/i2c/pullups
+    - Bus pull-ups
+    - - R3
+      - I2C0
+      - R4
+    - Shared switchable Qwiic supply
+  - - configuration/enable
+    - Enable circuit
+    - - R2
+      - C3
+      - RST0
+    - RC at EN and optional reset switch
+  note: RF_TX reaches E1 directly. Y1 spans XO_N and XO_P. RTC pins are isolated.
+    BUS0 selects the J3 rail from VCC or SW0. D1, R1 and RST0 read DNP.
+  pattern: radio/beacon
+  refs:
+    BT1: battery/coin_cell
+    BUS0: configuration/supply_select
+    E1: communication/radio/antenna
+    U1: communication/radio/beacon/in100
+51200b:
+  groups:
+  - - communication/rs232/transceiver
+    - RS232 transceiver
+    - - IC2
+      - C18
+      - C1
+      - C2
+      - C3
+    - Transmit and receive paths with charge pump
+  note: JP1 carries T inputs and R outputs. JP2 carries T outputs, R inputs and both
+    pump rails. C18 and C1 are flying capacitors.
+  pattern: interface/rs232
+  refs:
+    C1: power_supply/flying_capacitor
+    C18: power_supply/flying_capacitor
+    C2: power_supply/reservoir
+    C3: power_supply/reservoir
+    IC2: communication/rs232/max3232
+53b5b4:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D2
+    - Cell coupled to VBACKUP by D2
+  note: U1 EX_ANT reaches U$20. U3 TXD feeds GPS_RX, RXD takes GPS_TX and RI receives
+    1PPS. VBUS_DET uses R9 and R8.
+  pattern: gnss/usb
+  refs:
+    U$20: connector/coaxial
+    U1: communication/gnss/fgpmmopa6h
+    U3: communication/usb_uart/cp210x
+'542366':
+  downgrade:
+    R4: 220 value on a 22OHM symbol. Verify termination.
+  hold: Resolve R4 termination value 220 against the 22OHM symbol.
+  note: U2 DI connects RX-I and RO connects TX-O. RTS controls both DE and /RE. R4
+    spans A and B.
+  pattern: interface/rs485
+  refs:
+    JP2: connector/terminal
+    R4: communication/rs485/termination
+    U2: communication/rs485/transceiver
+55b93e:
+  groups:
+  - - level_translation/mosfet/gnss
+    - RX translation
+    - - Q1
+      - R1
+      - R2
+    - Separate pull-ups to VCC and 1.8V
+  - - level_translation/mosfet/gnss
+    - TX translation
+    - - Q2
+      - R3
+      - R4
+    - Separate pull-ups to VCC and 1.8V
+  - - level_translation/mosfet/gnss
+    - ONOFF translation
+    - - Q3
+      - R5
+      - R6
+    - Separate pull-ups to VCC and 1.8V
+  - - level_translation/mosfet/gnss
+    - 1PPS translation
+    - - Q4
+      - R7
+      - R8
+    - Separate pull-ups to VCC and 1.8V
+  note: Q1 through Q4 translate RX, TX, ONOFF and 1PPS with gates tied to 1.8V. S1
+    pulls ONOFF low.
+  pattern: gnss/uart
+  refs:
+    JP6: connector/uart
+    U1: communication/gnss/gp2106
+55f248:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C5
+      - C6
+    - Crystal and its connected load or bias branches
+  - - communication/i2c/pullups
+    - Control bias
+    - - R6
+      - R5
+    - Pull-ups on local SCLK and SDIO
+  - - audio/amplifier
+    - Stereo output
+    - - U3
+      - R9
+      - R10
+      - R11
+      - R12
+      - C3
+      - C4
+      - C8
+      - C9
+      - C10
+      - L2
+      - L3
+    - Feedback and AC coupled outputs via ferrites
+  note: Y1 supplies the reference between RCLK and GPIO3 or GPO3. SJ2 selects J4 or
+    the jack sleeve for FMI.
+  pattern: radio/receiver
+  refs:
+    C5: clock/load_capacitor
+    C6: clock/load_capacitor
+    D1: protection/transient_suppression
+    L1: communication/radio/inductor
+    U1: communication/radio/si4707
+    U2: connector/audio
+    U3: audio/amplifier/tpa6111
+'565307':
+  groups:
+  - - programming/reset_bias
+    - Reset bias
+    - - R1
+      - C3
+    - RSTN pull-up and ground capacitor
+  - - battery/backup
+    - VBAT feed
+    - - D1
+      - R3
+      - SJ3
+    - Selectable supply branch to VBAT
+  note: R7 links RFGND and GND. L1 feeds ANT. JP3 carries SPI. R6 couples JP1 RX01
+    to U1 RX0.
+  pattern: gnss/uart
+  refs:
+    JP5: connector/coaxial
+    L1: communication/radio/bias
+    U1: communication/gnss/venus638
+56f114:
+  note: U1 is a reader module footprint. JP5 exposes both antenna contacts. JP4 exposes
+    D0, D1, FORM, READ, TIR and supply.
+  pattern: passive_adapter/rfid
+  refs:
+    U1: connector/module/rfid
+597d60:
+  groups:
+  - - communication/usb_filter/single_rc
+    - USB minus
+    - - R1
+      - C4
+    - Series resistor and shunt capacitor to USBDM
+  - - communication/usb_filter/single_rc
+    - USB plus
+    - - R2
+      - C3
+    - Series resistor and shunt capacitor to USBDP
+  - - level_translation/mosfet/reset
+    - Reset interface
+    - - Q1
+      - R5
+      - R6
+    - Gate at 3.3V with pull-ups at source and drain
+  note: R1 and R2 are 27 ohm USB series elements. SJ1 chooses VOUT. Q1 links DTR to
+    RESET with separate pull-ups.
+  pattern: usb_uart
+  refs: {}
+5b8893:
+  note: U1 UD pair faces X3 and DD pair faces X2. SW1 selects SPU and SPD on separate
+    returns. U2 links VCC and AVCC domains. Isolation performance unknown.
+  pattern: usb_isolator
+  refs:
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    C7: power_supply/bypass
+    R1: communication/usb/series
+    R2: communication/usb/series
+    R3: communication/usb/series
+    R4: communication/usb/series
+    U1: communication/usb_isolator/adum4160
+    U2: power_supply/isolated_converter
+    X2: connector/usb
+5be84f:
+  groups:
+  - - configuration/voltage_select
+    - Voltage selection
+    - - DIP1
+      - R1
+      - R2
+      - R6
+      - R7
+    - Switchable resistor branches to VSET
+  - - power_supply/load_switch
+    - Output switch
+    - - Q1
+      - R4
+      - R5
+    - GATE drives Q1 via R4 with pull-up R5
+  note: X3 takes CC1 and CC2. Q1 switches VBUS to VOUT. JP2 exposes D+ and D-. SJ6
+    connects ISET to ground when closed.
+  pattern: power_converter/usb_pd
+  refs:
+    R8: communication/i2c_pullup
+    R9: communication/i2c_pullup
+    X3: communication/usb_pd/husb238
+    X4: connector/terminal
+5c0304:
+  groups:
+  - - power_supply/linear_regulator/adjustable
+    - Adjustable supply
+    - - U4
+      - R4
+      - R5
+    - ADJ taps divider between 3.3V and ground
+  note: U1 P28 and P29 reach U3 SCL and SDA. P30 and P31 carry TX and RX. Y1 spans
+    XI and XO.
+  pattern: mcu_breakout
+  refs:
+    JP9: connector/uart
+    U1: controller/microcontroller/p8x32a
+    U4: power_supply/linear_regulator
+5c502f:
+  groups:
+  - - communication/usb/cc_pulldown
+    - CC1 link
+    - - R2
+      - SJ1
+    - Selectable 5.1K return
+  note: SJ1 links CC1 to R2. Plug mount contacts have no assigned net in the original
+    files. SuperSpeed nets stop at X1.
+  overlay: true
+  pattern: passive_adapter/usb
+  refs:
+    R2: communication/usb/cc_pulldown
+5d777c:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C10
+      - C12
+    - Crystal and its connected load or bias branches
+  note: J7 and J8 carry CLKINB and CLKIN. J3 exposes four output pairs. R4 and FB1
+    each have both ends on 3.3V. No distinct filtered rail is established.
+  pattern: clock_generator/i2c
+  refs:
+    C10: clock/load_capacitor
+    C12: clock/load_capacitor
+    R4: analog/resistor
+    U1: clock/generator/5p49v60
+5e11f3:
+  note: U2 TXO reaches SARA_TXD_I via TXO0. SARA_RXD_O reaches RXI via RXI0. Six modem
+    controls have separate links.
+  pattern: programmer/usb_uart
+  refs:
+    J5: connector/micromod
+60dc98:
+  note: U$2 is the SD carrier contact pattern. CN1 receives CMD, CLK and all four
+    data lines. Its two card detect contacts have no assigned nets.
+  pattern: passive_adapter/sd
+  refs:
+    CN1: connector/microsd_socket
+    U$2: connector/sd_card_edge
+635d73:
+  groups:
+  - - indicator/port_status
+    - Port indicators
+    - - P1LED0
+      - P2LED0
+      - R5
+      - SJ1
+      - P3LED0
+      - P4LED0
+      - R4
+    - Opposed LED pairs share a switched return
+  note: X1 and JP5 share DPH and DMH. Four downstream pairs reach headers. PTC2 links
+    5.0V to VBUS. Y1 spans XIN and XOUT.
+  pattern: usb_hub
+  refs:
+    PTC2: protection/fuse
+    X2: communication/usb_hub/ch334f
+64b767:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C1
+      - C2
+      - R1
+    - Crystal and its connected load or bias branches
+  - - communication/radio/matching
+    - Antenna network
+    - - L1
+      - L2
+      - C6
+      - C7
+      - C4
+      - C5
+    - ANT1 to feed with ANT2 shunt and VDD_PA branch
+  note: JP1 carries CLK1, DATA and DR1. L1 bridges ANT1 and ANT2. C6 couples ANT1
+    to the ANT trace. Q1 spans XC1 and XC2.
+  pattern: radio/synchronous
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    L1: communication/radio/inductor
+    L2: communication/radio/inductor
+6640e3:
+  note: JP2 carries UART RX, TX, CTS and RTS with SPI CS and MISO. JP1 carries SPI
+    clock and MOSI. USB and PCM contacts have no assigned net.
+  pattern: radio/bluetooth
+  refs:
+    C1: power_supply/bypass
+    U1: communication/radio/bluetooth/rn41
+6980f6:
+  note: JP2 exposes VCC, ground and both data signals. R1 is a zero ohm link between
+    shield contacts and ground.
+  pattern: passive_adapter/usb
+  refs:
+    R1: configuration/shield_link
+6ac7f5:
+  note: R1 and R2 tie CC2 and CC1 separately to ground through 5.1K. JP1 also exposes
+    both SBU lines.
+  pattern: passive_adapter/usb
+  refs:
+    R1: communication/usb/cc_pulldown
+    R2: communication/usb/cc_pulldown
+6f4016:
+  groups:
+  - - communication/dvi/series_network
+    - DVI pairs
+    - - X1
+      - R2
+      - R5
+    - Two series packs on three data pairs and clock
+  note: The SHELL gate maps four GND power pins to P$1 through P$4. U2 uses SDA and
+    SCL with WP grounded. Verify EEPROM variant against library name.
+  overlay: true
+  pattern: interface/dvi
+  refs:
+    R2: communication/dvi/series_array
+    R5: communication/dvi/series_array
+    X1: connector/hdmi
+6ff8dd:
+  groups:
+  - - communication/rs232/max3243
+    - RS232 interface
+    - - IC1
+      - C18
+      - C1
+      - C2
+      - C3
+    - Two flying capacitors with V+ and V- reservoirs
+  note: T1 through T3 send DTR, TXD and RTS. R1 through R5 return CTS, RI, DSR, RXD
+    and DCD on IC1.
+  pattern: interface/rs232
+  refs:
+    C1: power_supply/flying_capacitor
+    C18: power_supply/flying_capacitor
+    IC1: communication/rs232/max3243
+    X2: connector/de9
+701cca:
+  note: SJ2 feeds JP1 POWER and VCCIO. Schematic default 3.3V. Assembly unknown. TXD
+    and RXD reach TXO and RXI.
+  pattern: interface/usb_uart
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    SJ2: configuration/supply_select/default_3_3v
+75c7ec:
+  groups:
+  - - configuration/uart_handshake
+    - Handshake select
+    - - SJ3
+      - SJ6
+      - R1
+    - RTS or DTR to header pin 6
+  - - configuration/supply_select
+    - Header supply
+    - - SJ1
+      - SJ4
+    - VCCOUT from +5V or +3V3
+  - - configuration/logic_supply
+    - Logic supply
+    - - SJ2
+      - SJ5
+    - VCCIO from +5V or +3V3
+  note: Rev A leaves DCD, DSR and RI unassigned. TXD passes through 10 ohm R5 to TX.
+    RXD reaches RX directly. Jumper settings unknown.
+  pattern: interface/usb_uart
+  refs:
+    R1: communication/uart/series_resistor
+    R5: communication/uart/series_resistor
+'764437':
+  downgrade:
+    SW2: Bridge TXD and RTS reach RXD and CTS on the module side. Y1 is marked DNC.
+      X2 exposes SWDIO and SWCLK. Verify SW2 part identity against its DPDT contacts.
+  note: Bridge TXD and RTS reach RXD and CTS on the module side. Y1 is marked DNC.
+    X2 exposes SWDIO and SWCLK. Verify SW2 part identity against its DPDT contacts.
+  pattern: radio/bluetooth_usb
+  refs:
+    U1: communication/radio/mdbt40
+    Y1: clock/crystal_option
+7b2916:
+  groups:
+  - - indicator/port_status
+    - Port indicators
+    - - P1LED0
+      - P2LED0
+      - R5
+      - SJ1
+    - Opposed LED pairs share a switched return
+  note: X1 and JP5 share DPH and DMH. Two downstream pairs reach headers. PTC2 links
+    5.0V to VBUS. Y1 spans XIN and XOUT.
+  pattern: usb_hub
+  refs:
+    PTC2: protection/fuse
+    X2: communication/usb_hub/ch334f
+7b2ba0:
+  note: U1 TX-O goes to U2 DI. RO returns to RX-I. TXDEN controls DE and active-low
+    RE together. R4 spans A and B at 220 ohms.
+  pattern: usb_bridge/rs485
+  refs:
+    JP2: connector/terminal
+    R4: communication/rs485/termination
+    U2: communication/rs485/transceiver
+7c4382:
+  note: U1 switches DMH and DPH to JP2 pair 1 or JP1 pair 2. R4 biases OE low and
+    R5 biases S high.
+  pattern: usb_switch
+  refs:
+    U1: communication/usb_switch/ts3usb30
+7ca0f4:
+  groups:
+  - - level_translation/mosfet/bus_channel
+    - Channel 1
+    - - Q1
+      - R1
+      - R2
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 2
+    - - Q2
+      - R4
+      - R3
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 3
+    - - Q3
+      - R5
+      - R6
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 4
+    - - Q4
+      - R8
+      - R7
+    - Common gate with separate low and high pull-ups
+  note: Each BSS138 has gate at +3V3. JP3 reaches sources and JP4 drains, with 10K
+    bias on each side.
+  pattern: interface/level_translation
+7cf135:
+  groups:
+  - - configuration/uart_handshake
+    - Handshake select
+    - - SJ3
+      - SJ6
+      - R1
+    - RTS or DTR to header pin 6
+  - - configuration/supply_select
+    - Header supply
+    - - SJ1
+      - SJ4
+    - VCCOUT from +5V or +3V3
+  - - configuration/logic_supply
+    - Logic supply
+    - - SJ2
+      - SJ5
+    - VCCIO from +5V or +3V3
+  note: Rev B grounds DCD, DSR and RI. TXD reaches TX via 22 ohm R5. RXD reaches RX
+    directly. Jumper settings unknown.
+  pattern: interface/usb_uart
+  refs:
+    R1: communication/uart/series_resistor
+    R5: communication/uart/series_resistor
+7e0f2f:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C3
+      - C4
+    - Crystal and its connected load or bias branches
+  - - communication/i2c/pullups
+    - Control bias
+    - - R3
+      - R8
+    - Pull-ups on local SCLK and SDIO
+  - - audio/amplifier
+    - Stereo output
+    - - U3
+      - R4
+      - R5
+      - R6
+      - R7
+      - C7
+      - C8
+      - C9
+      - C10
+      - C11
+      - L2
+      - L3
+    - Feedback and AC coupled outputs via ferrites
+  note: Y1 supplies the reference between RCLK and GPIO3 or GPO3. FMIP reaches the
+    jack sleeve through C5.
+  pattern: radio/receiver
+  refs:
+    C3: clock/load_capacitor
+    C4: clock/load_capacitor
+    L1: communication/radio/inductor
+    U1: communication/radio/si4703
+    U3: audio/amplifier/tpa6111
+    U4: connector/audio
+7ffbf1:
+  groups:
+  - - programming/reset
+    - Reset coupling
+    - - Q1
+      - R1
+      - R2
+      - C7
+    - DTR translation with AC coupling to reset
+  - - communication/usb_filter/single_rc
+    - USB minus
+    - - R6
+      - C2
+    - Series resistor with shunt capacitor
+  - - communication/usb_filter/single_rc
+    - USB plus
+    - - R7
+      - C3
+    - Series resistor with shunt capacitor
+  note: U1 DTR drives Q1 source. C7 couples drain to J1 reset. Separate USB branches
+    use 27 ohms and 47 pF.
+  pattern: programmer/usb_uart
+  refs:
+    J1: connector/microview
+814b21:
+  groups:
+  - - power_supply/switching_converter/ap63203
+    - 3.3V regulator
+    - - U2
+      - L1
+      - C3
+      - R3
+    - L1 connects SW to 3.3V and C3 spans SW and BST
+  note: J2 DOUT and DIN reach D13/TXO and D14/RXI. J4 takes D1/SCL and D11/SDA. U2
+    FB senses 3.3V.
+  pattern: radio/xbee
+  refs:
+    C3: power_supply/bootstrap
+    J2: connector/xbee
+    U2: power_supply/switching_converter/ap63203
+81b635:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C1
+      - C2
+      - R1
+    - Crystal and its connected load or bias branches
+  - - communication/radio/matching
+    - Antenna network
+    - - L1
+      - L2
+      - L3
+      - C6
+      - C7
+      - C4
+      - C5
+    - ANT1 and ANT2 network with VDD_PA branch
+  note: U1 IRQ reaches IQR. L3 bridges ANT1 and ANT2. C7 couples the feed to J$1.
+    Q1 spans XC1 and XC2.
+  pattern: radio/spi
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    J$1: connector/coaxial
+    L1: communication/radio/inductor
+    L2: communication/radio/inductor
+    L3: communication/radio/inductor
+82a7cf:
+  note: JP4 exposes A1 to A4, VLOW and OE. JP3 exposes the B side. R1 biases OE to
+    VLOW.
+  pattern: interface/level_translation
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    R1: configuration/enable_pullup
+85709a:
+  groups:
+  - - configuration/chip_select
+    - SD CS select
+    - - SJ1
+      - SJ2
+      - SJ3
+      - SJ4
+      - TP1
+    - Four possible host pins and a test pad
+  note: JP3 carries SCK, MOSI and MISO. SJ1 through SJ4 select RX, TX, A0 or A1 for
+    SD_CS. JP1 SCL and SDA do not reach X1.
+  pattern: memory/spi
+  refs:
+    SJ1: configuration/chip_select
+    SJ2: configuration/chip_select
+    SJ3: configuration/chip_select
+    SJ4: configuration/chip_select
+    X1: connector/microsd_socket
+868e97:
+  downgrade:
+    U1: U1 value CAT24C51 conflicts with RM24C512C symbol. Verify memory device.
+  groups:
+  - - configuration/write_protect
+    - Write protect
+    - - WP0
+      - R1
+    - WP pull-down with selectable 3.3V link
+  hold: U1 value CAT24C51 conflicts with RM24C512C symbol. Verify memory device.
+  note: E0 through E2 have individual selection links. R1 biases WP low. WP0 can raise
+    WP.
+  pattern: memory/i2c
+  refs:
+    E0: configuration/address
+    E1: configuration/address
+    E2: configuration/address
+    U1: memory/eeprom
+86e26b:
+  note: CC1 and CC2 each have 5.1K to GND. JP1 also exposes SBU1 and SBU2. Repeated
+    data contacts share polarity.
+  pattern: passive_adapter/usb
+  refs:
+    R1: communication/usb/cc_pulldown
+    R2: communication/usb/cc_pulldown
+8702d6:
+  note: U1 is labelled RFM69HCW. U2 buffers MOSI, SCK, CS and RST toward U1. MISO_3V
+    returns directly. X1 and JP2 share ANT.
+  pattern: radio/spi
+  refs:
+    U1: communication/radio/rfm69hcw
+    X1: connector/coaxial
+873d63:
+  note: SW1 switches both data lines, V and G between the two headers. CC pull-downs
+    return to G_F on the Type C side.
+  pattern: interface/usb_switch
+  refs:
+    R1: communication/usb/cc_pulldown
+    R2: communication/usb/cc_pulldown
+877a76:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D2
+      - R2
+      - C1
+    - Cell node with diode and resistor feed
+  note: R4 and R5 are 22 ohm bus links. R6 and R7 carry TXO and RXI at 470 ohms. J4
+    exposes the UART.
+  pattern: gnss/i2c_uart
+  refs:
+    BT1: battery/backup
+    U1: communication/gnss/sam_m8q
+87ed09:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D2
+      - R5
+      - C3
+    - Cell node with diode and resistor feed
+  - - communication/radio/bias
+    - Antenna feed
+    - - FB2
+      - C1
+      - R14
+    - VCC_RF to GPS_RF via R14 and FB2
+  note: J1 carries RXI and TXO despite the USB-to-Serial label. R19 is a series reset
+    link. E1 feeds RF_IN.
+  pattern: gnss/i2c_uart
+  refs:
+    E1: connector/coaxial
+    J1: connector/uart
+    R19: programming/reset_series
+    U1: communication/gnss/max_m10s
+87fa78:
+  note: IC1 splits input and output SCL and SDA with a common supply. JP3 also exposes
+    EN and READY. R1 includes D2 and EN, R2 includes READY.
+  pattern: interface/i2c_buffer
+  refs:
+    D2: indicator/status/power
+    IC1: communication/i2c/buffer/tca4307
+8acd85:
+  groups:
+  - - level_translation/mosfet/bus_channel
+    - Channel 1
+    - - Q1
+      - R3
+      - R4
+    - Common gate with separate low and high pull-ups
+  - - level_translation/mosfet/bus_channel
+    - Channel 2
+    - - Q2
+      - R6
+      - R7
+    - Common gate with separate low and high pull-ups
+  - - level_translation/divider
+    - RX divider
+    - - R1
+      - R5
+    - High side to low side tap
+  - - level_translation/divider
+    - RX divider
+    - - R8
+      - R9
+    - High side to low side tap
+  note: Two TX paths use BSS138 devices. Each RX path uses a 10K series resistor with
+    20K from the LV tap to ground.
+  pattern: interface/level_translation
+8bb00f:
+  note: J2 and J12 carry external serial. J9 and J11 carry ZED serial with battery
+    feed via F1. USB reaches J6 via D6.
+  pattern: interface/rtk_adapter
+  refs:
+    F1: protection/overcurrent
+    F3: protection/overcurrent
+    J2: connector/uart
+    J9: connector/uart
+8be6d6:
+  groups:
+  - - power_supply/load_switch
+    - Pi supply
+    - - T2
+      - ON/OFF0
+      - SJ1
+    - Switch controls gate with series supply link
+  note: U1 TXD reaches Pi RXD and conversely. T2 switches VBUS to VIN and SJ1 links
+    VIN to Pi supply. S2 is a singleton in the source.
+  overlay: true
+  pattern: usb_uart/raspberry_pi
+  refs:
+    ON/OFF0: input/switch
+    T2: power_supply/mosfet
+    U$9: connector/raspberry_pi
+8f77e9:
+  note: JP1 exposes the five debug signals. JP2 keeps the two ground contacts, KEY
+    and GNDDETECT on four distinct nets.
+  pattern: passive_adapter/debug
+901b1b:
+  note: CN2 has three singleton assignments L, M and R. Its JSTPH3 package also has
+    two PCB-only NC contacts.
+  pattern: passive_adapter/textile
+  refs:
+    CN2: connector/jst
+90b4c5:
+  note: JP3 carries RX and TX. JP4 includes modem and suspend signals. JP5 adds GPIO0
+    to GPIO3. VIO and VDD join 3.3V. JP1 and JP2 remain isolated.
+  pattern: interface/usb_uart
+950e76:
+  note: SJ2 feeds JP1 POWER and VCCIO. Schematic default 5V. Assembly unknown. TXD
+    and RXD reach TXO and RXI.
+  pattern: interface/usb_uart
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    SJ2: configuration/supply_select/default_5v
+9af218:
+  note: Q1 spans IC1 XI and XO. B1 feeds VBAT. R3 separates VCC from VDD. SQW is on
+    INT1/CLK.
+  pattern: realtime_clock/i2c
+  refs: {}
+a549fc:
+  note: SWDIO, SWDCLK, reset and SW0 pass through. X1 TDI uses N$5. KEY and GNDDETECT
+    share ground.
+  pattern: passive_adapter/debug
+a5d2cd:
+  groups:
+  - - programming/reset_bias
+    - Reset bias
+    - - R1
+      - C3
+    - RSTN pull-up and ground capacitor
+  note: U1 RFIN and J$1 SIG share the antenna side of U2, a 33 nH feed from 3.3V.
+    U4 shares CLK and CS with U1.
+  overlay: true
+  pattern: gnss/logger
+  refs:
+    J$1: connector/coaxial
+    U1: communication/gnss/venus634
+    U2: communication/radio/bias
+    U4: memory/spi_flash
+aa615d:
+  note: U1 VIO and VDD share 3.3V. JP1 and JP2 expose RXD and TXD. JP4 carries both
+    suspend signals.
+  pattern: usb_uart
+  refs: {}
+acfa90:
+  hold: Verify U2 marked FTS31XS-U against the FT231XS symbol.
+  note: U1 feeds the header 3.3V rail. U2 uses its own 3V3LC on VCCIO and reset. TXD
+    reaches TXO and RXD reaches RXI.
+  pattern: interface/usb_uart
+  refs:
+    C5: power_supply/bypass
+ae8db1:
+  groups:
+  - - power_supply/diode_or
+    - Backup selection
+    - - D1
+      - BT2
+      - C1
+    - Common cathode supply with local bypass
+  note: D1 common cathode feeds U1 VDD from 3.3V or BT2. S1 takes EVI low. R6 biases
+    CLKOE low.
+  pattern: realtime_clock/i2c
+  refs:
+    BT2: battery/backup
+    U1: clock/realtime/rv8803
+aedf2a:
+  note: IC1 exposes P0 through P7 on JP3. R1 biases A0 to A2 and INT. R3 includes
+    SDA, SCL and the SJ4 LED branch.
+  pattern: interface/io_expander/i2c
+  refs:
+    D1: indicator/status/power
+    IC1: communication/io_expander/pcf8574
+    SJ3: configuration/address
+b078c7:
+  groups:
+  - - level_translation/divider
+    - HPD divider
+    - - R16
+      - R17
+    - HPD to HPD_3V at the divider tap
+  - - level_translation/mosfet/dual_i2c
+    - DDC translation
+    - - Q2
+      - R1
+    - Dual MOSFET and two pairs of bus pull-ups
+  note: R14 and R15 carry three data pairs and clock. X2 shell power contacts map
+    to ground. Clock P and N reach GPIO12 and GPIO13.
+  overlay: true
+  pattern: host_shield/dvi
+  refs:
+    C19: power_supply/bypass
+    C21: power_supply/bypass
+    CB1: connector/pico
+    X2: connector/hdmi
+b260b6:
+  note: U1 exposes two groups of eight ports on JP3 and JP4. SJ1 through SJ3 set A0
+    through A2. Pull-up values unspecified.
+  pattern: interface/io_expander/i2c
+  refs:
+    SJ3: configuration/address
+    U1: communication/io_expander/pcf8575
+b26e97:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C3
+      - C4
+    - Crystal and its connected load or bias branches
+  - - communication/i2c/pullups
+    - Control bias
+    - - R3
+      - R8
+    - Pull-ups on local SCLK and SDIO
+  note: Y1 supplies the reference between RCLK and GPIO3 or GPO3. L1 connects ANT
+    to FMIP. C6 and C7 couple audio to JP1.
+  pattern: radio/receiver
+  refs:
+    C3: clock/load_capacitor
+    C4: clock/load_capacitor
+    L1: communication/radio/ferrite
+    U1: communication/radio/si4703
+b4374c:
+  note: JP5 exposes ID and both data lines. U$4 uses an AB connector symbol. Verify
+    connector form before selecting a mating part.
+  pattern: passive_adapter/usb
+b5d94d:
+  note: U3 buffers MOSI, SCK and SS toward U5. MISO_3.3V returns directly. U5 is marked
+    XTSD in an SMT SD package.
+  pattern: memory/spi
+  refs:
+    R1: configuration/chip_select
+    U5: memory/embedded_sd
+b60507:
+  groups:
+  - - memory/serial_eeprom
+    - Serial EEPROM
+    - - IC1
+      - R5
+    - DI and DO coupled by R5
+  - - power_supply/filter
+    - PHY supply
+    - - FB1
+      - C3
+    - Ferrite feed to VPHY
+  - - power_supply/filter
+    - PLL supply
+    - - FB2
+      - C4
+    - Ferrite feed to VPLL
+  note: IC2 EECLK and EECS reach IC1. R5 couples DO to DI. Q1 spans OSCIN and OSCOUT.
+    SW1 can link D1 and D2 for SDA. CC1 and CC2 have separate 5.1K returns.
+  pattern: usb_bridge/ft232h
+  refs:
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    D+0: test/contact
+    D-0: test/contact
+    IC1: memory/eeprom
+    IC2: communication/usb_bridge/ft232h
+    Q1: clock/resonator
+b685e6:
+  groups:
+  - - communication/infrared/transmitter
+    - IR transmitter
+    - - Q1
+      - D4
+      - R6
+      - D5
+      - R7
+      - R5
+    - Two IR branches with gate pull-down
+  - - communication/infrared/receiver
+    - IR receiver
+    - - O1
+      - R4
+      - C1
+    - Filtered VS and IRIN output
+  note: CONN1 carries IRIN from O1 OUT and IROUT to the Q1 gate. D4 and D5 share the
+    drain and have separate 22 ohm feeds.
+  pattern: interface/infrared
+  refs:
+    C1: power_supply/bypass
+    CONN1: connector/infrared
+    D4: communication/infrared/emitter
+    D5: communication/infrared/emitter
+    O1: communication/infrared/receiver
+    R4: power_supply/series_resistor
+ba2df0:
+  groups:
+  - - indicator/activity
+    - Radio status
+    - - D1
+      - R2
+      - D2
+      - R1
+      - SJ1
+    - RSSI and ON indicators with shared return link
+  note: JP1 TXO drives U1 DIN and JP1 RXI receives U1 DOUT. SJ1 links both LED returns
+    to ground. SJ2 links VREF to 3.3V on a RES pin.
+  pattern: radio/xbee
+  refs:
+    S1: programming/reset
+    U1: communication/radio/xbee
+bb189d:
+  groups:
+  - - communication/radio/antenna
+    - Chip feed
+    - - Y4
+      - R1
+    - Zero ohm R1 links FEED5 to Y4
+  note: J1 through J6 feed Y7, Y2, Y3, Y4, Y5 and Y6 respectively. Only J4 reaches
+    its antenna via R1.
+  pattern: antenna/evaluation
+  refs:
+    J1: connector/coaxial
+    J2: connector/coaxial
+    J3: connector/coaxial
+    J4: connector/coaxial
+    J5: connector/coaxial
+    J6: connector/coaxial
+    Y2: communication/radio/antenna
+    Y3: communication/radio/antenna
+    Y4: communication/radio/antenna
+    Y5: communication/radio/antenna
+    Y6: communication/radio/antenna
+    Y7: communication/radio/antenna
+bb6eef:
+  downgrade:
+    Q2: SC70 footprint conflicts with SOT-23 BSS138 match
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C19
+      - C20
+    - Crystal and its connected load or bias branches
+  - - power_supply/load_switch
+    - Host supply
+    - - Q1
+      - Q2
+      - R4
+      - R7
+      - SJ1
+      - SJ2
+    - Q2 inverts enable to Q1 gate
+  - - protection/usb
+    - USB protection
+    - - Z3
+      - Z4
+      - FB2
+    - Varistors on connector side with common ferrite return
+  note: U1 uses CS and IRQ. R1 and R3 are USB series elements. Z3 and Z4 return via
+    FB2 on a separate net from reset.
+  overlay: true
+  pattern: usb_host/spi
+  refs:
+    C19: clock/load_capacitor
+    C20: clock/load_capacitor
+    PTC1: protection/fuse
+    SJ2: configuration/strap
+    U1: communication/usb_host/max3421e
+    Z3: protection/varistor
+    Z4: protection/varistor
+be6574:
+  note: JP1 exposes 32KHZ, SQW, reset and VBAT. The eight NC contacts remain distinct
+    from the grounded Pi variant.
+  pattern: clock/realtime/i2c
+bec5fd:
+  note: X1 has separate SCL, SDA, VCC and GND domains. R1 feeds D2 and bus 1. R2 feeds
+    D1 and bus 2. ISO154X leaves variant open.
+  pattern: interface/isolation/i2c
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    D1: indicator/status/power
+    D2: indicator/status/power
+    X1: communication/i2c/isolator
+c0bf4b:
+  groups:
+  - - protection/clamp
+    - DTR clamps
+    - - D3
+      - D5
+      - C7
+      - C8
+    - Diodes and capacitors from DTR to both rails
+  note: JP1 selects VCCIO and JP2 can link VDD. U1 GPIO6 and GPIO7 share oscillator
+    functions at J5. NC1 is a source singleton.
+  pattern: usb_uart
+  refs:
+    J3: connector/uart
+    U1: communication/usb_uart/cy7c65213
+c0e8d2:
+  groups:
+  - - communication/radio/antenna
+    - Trace antenna
+    - - E1
+      - L1
+      - JP2
+      - C3
+    - Selectable ANT3 feed with C3 marked DNP
+  - - communication/radio/feed
+    - External antenna
+    - - SJ2
+      - C7
+      - C4
+    - Optional ANT3 path to J4 with C4 marked DNP
+  note: S1 chooses serial paths. U2 translates RXI and TXO for U4. JP2 and SJ2 provide
+    distinct ANT3 options. C7 value 0.0 needs assembly verification.
+  pattern: rfid/uart
+  refs:
+    B1: connector/arduino
+    E1: communication/radio/antenna
+    J4: connector/coaxial
+    L1: communication/radio/inductor
+    SG1: audio/buzzer
+    U4: communication/rfid/nano
+c6254f:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D3
+      - R14
+      - C1
+    - Cell node with diode and resistor feed
+  - - communication/radio/bias
+    - Antenna feed
+    - - FB1
+      - C3
+      - R15
+    - ANT_VCC bypassed by C3
+  note: JP4 links D_SEL to ground. J6 shares serial and SPI pins. VCC_RF feeds J7
+    through R15 and FB1. Confirm M8U variant given MEO spelling.
+  pattern: gnss/usb
+  refs:
+    BT1: battery/backup
+    J6: connector/serial
+    J7: connector/coaxial
+    R1: communication/usb/series
+    R2: communication/usb/series
+    U1: communication/gnss/m8u
+c93838:
+  groups:
+  - - communication/i2c/pullups
+    - Bus pull-ups
+    - - R1
+      - SJ2
+      - R2
+      - SJ1
+    - Separate SDA and SCL links to VCC
+  - - power_supply/rc_filter
+    - RTC supply
+    - - R3
+      - C1
+    - VCC to local VDD with C1 to ground
+  note: IC1 and IC2 share Q1, VBAT, SQW and bus pins. Population unknown. R3 feeds
+    VDD separately from the VCC pull-ups.
+  pattern: clock/realtime/i2c
+  refs:
+    C1: power_supply/bypass
+    R3: power_supply/series_resistor
+c9636b:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D5
+      - R7
+      - C9
+    - Cell node with diode and resistor feed
+  - - communication/radio/bias
+    - Antenna feed
+    - - L1
+      - R6
+      - C1
+      - C2
+    - VCC_RF through R6 and L1 with shunt capacitors
+  note: U4 TXD can reach U6 RXD via JP9 and R3. JP10 links U6 TXD to U4 RXD. J4 feeds
+    ANT_IN.
+  pattern: gnss/usb
+  refs:
+    BT1: battery/backup
+    F1: protection/overcurrent
+    J4: connector/coaxial
+    L1: communication/radio/bias
+    U1: protection/transient_suppression
+    U6: communication/gnss/dan_f10n
+caa9fc:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D5
+      - R7
+      - C9
+    - Cell node with diode and resistor feed
+  note: U4 TXD links via JP4 and R11 to U1 RXD. TXD returns via R12 and JP5. J7 exposes
+    RX and TX.
+  pattern: gnss/usb
+  refs:
+    BT1: battery/backup
+    U1: communication/gnss/sam_m8q
+ce29e4:
+  groups:
+  - - communication/i2c/pullups
+    - Input pull-ups
+    - - R1
+      - SDAPU0
+      - R2
+      - SCLPU0
+    - Separate links on input bus
+  note: JP3 carries the input and channels 0 and 1. JP1 carries channels 2 to 7. R3
+    to R5 bias A2 to A0 low. R6 biases RESET high.
+  pattern: interface/i2c_multiplexer
+  refs:
+    A2: configuration/address
+    U1: communication/i2c/multiplexer
+cf81ae:
+  note: IC1 buffers CLK, DI and CS toward X1. DO returns directly. ACT0 and R1 span
+    a second CLK output and buffered CS.
+  pattern: memory/spi
+  refs:
+    IC1: level_translation/integrated/4050
+    X1: connector/microsd_socket
+d0db7f:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - R5
+      - D2
+      - C3
+    - BACKUP links the cell and 3.3V via R5 and D2
+  note: J7 RX and TX use separate 470 ohm links. L1 feeds EXT_ANT from 3.3V. FB1 supplies
+    VCC_FILTERED.
+  pattern: gnss/i2c_uart
+  refs:
+    J1: connector/coaxial
+    L1: communication/radio/bias
+    U1: communication/gnss/titan_x1
+d13797:
+  groups:
+  - - configuration/uart_handshake
+    - Handshake select
+    - - SJ3
+      - SJ6
+      - R1
+    - RTS or DTR to header pin 6
+  - - configuration/supply_select
+    - Header supply
+    - - SJ1
+      - SJ4
+    - VCCOUT from +5V or +3V3
+  - - configuration/logic_supply
+    - Logic supply
+    - - SJ2
+      - SJ5
+    - VCCIO from +5V or +3V3
+  note: Rev A leaves DCD, DSR and RI unassigned. TXD passes through 10 ohm R5 to TX.
+    RXD reaches RX directly. Jumper settings unknown.
+  pattern: interface/usb_uart
+  refs:
+    R1: communication/uart/series_resistor
+    R5: communication/uart/series_resistor
+d20234:
+  note: U1 is a card contact pattern per library. U2 is the socket. JP1 taps all eight
+    lines. U2 NC and RSV labels map to DAT2 and DAT1.
+  pattern: passive_adapter/sd
+  refs:
+    U1: connector/microsd_card_edge
+    U2: connector/microsd_socket
+d4c7f6:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C1
+      - C2
+      - R1
+    - Crystal and its connected load or bias branches
+  - - communication/radio/matching
+    - Antenna network
+    - - L1
+      - L2
+      - C6
+      - C7
+      - C4
+      - C5
+    - ANT1 to feed with ANT2 shunt and VDD_PA branch
+  note: JP1 carries CLK1, DATA and DR1. L1 bridges ANT1 and ANT2. C6 couples ANT1
+    to Y1. Q1 spans XC1 and XC2.
+  pattern: radio/synchronous
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    L1: communication/radio/inductor
+    L2: communication/radio/inductor
+    Y1: communication/radio/antenna
+d4e9a3:
+  groups:
+  - - configuration/mode
+    - Mode selection
+    - - SW1
+      - R4
+    - Two linked switch sections feed MODE through R4
+  - - programming/boot
+    - DFU switch
+    - - DFU0
+      - R3
+    - DFU pull-up and button to ground
+  hold: Verify SW1 value EG1319 against the EG1390 footprint and U1 MBT40 against
+    the MDBT40 package.
+  note: RXI and TXO reach U1 P0.11 and P0.09. Y1 spans XL1 and XL2. Implicit power
+    pins DCC and DEC2 are singletons on pads 15 and 41.
+  pattern: radio/bluetooth
+  refs:
+    U1: communication/radio/bluetooth
+d66458:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y2
+      - C24
+      - C25
+    - Crystal and its connected load or bias branches
+  - - communication/can/termination
+    - CAN termination
+    - - R14
+      - SJ3
+    - Optional 120 ohm path between CAN_H and CAN_L
+  - - protection/can
+    - CAN protection
+    - - D1
+      - C22
+      - C23
+    - CAN_H and CAN_L share D1 with separate shunt capacitors
+  note: IC4 joins TXCAN to TXD and RXCAN to RXD. SJ3 gates the 120 ohm R14 path. SJ4
+    and SJ5 link standby and interrupt.
+  pattern: can_bus/spi
+  refs:
+    IC4: communication/can/mcp25625
+    NEO0: connector/can
+    SJ4: configuration/signal_link
+    SJ5: configuration/signal_link
+d7258c:
+  groups:
+  - - indicator/activity
+    - Fix indicator
+    - - LED1
+      - R1
+    - 3D-FIX via R1 with TP4 at the LED node
+  note: U1 RX and TX reach the sewing contacts. EX_ANT runs to U$20. FB1 feeds 3.3V.
+    TP1 exposes VBACKUP separately.
+  pattern: radio/gps
+  refs:
+    U$20: connector/rf/u_fl
+    U1: communication/radio/gps
+d7f939:
+  note: SJ1 couples USB-TX to TXD. USB-RX is shared directly. U$2 marks TX on TXD
+    and RX on USB-RX. Verify endpoint direction before use.
+  pattern: usb_uart
+  refs:
+    U$2: connector/ipod
+d99f8e:
+  note: RPI1 carries the bus. R1 feeds VDD from 3.3V. Q1 spans XI and XO. INT1/CLK
+    has no assigned net.
+  pattern: clock/realtime/i2c
+  refs:
+    R1: power_supply/series_resistor
+    RPI1: connector/host/raspberry_pi
+db5d71:
+  groups:
+  - - configuration/mode
+    - Input straps
+    - - SW2
+      - R5
+    - Four switch lines with resistor array to ground
+  note: X1 and JP1 feed IC2 RXD. No TX return is exposed there. SW2 and R5 set GP0
+    to GP3. SJ1 selects header VCC.
+  pattern: usb_bridge/hid
+  refs:
+    D+0: test/contact
+    D-0: test/contact
+    IC2: communication/usb_hid/ch9328
+    X1: connector/uart
+db9d54:
+  groups:
+  - - clock/source_select
+    - Camera clock
+    - - OSC1
+      - SJ2
+    - INT_XCLK or AD0 to XCLK
+  - - programming/reset_bias
+    - Camera reset
+    - - R5
+      - C5
+    - Pull-up and capacitor on CAM_RST
+  note: SJ2 selects XCLK from OSC1 or AD0. X2 sends PCLK and DATA2 through DATA9 to
+    CB1. X1 uses separate SPI and CARD_CS.
+  pattern: host_shield/camera
+  refs:
+    CB1: connector/pico
+    OSC1: clock/oscillator
+    SJ3: configuration/signal_link
+    X2: connector/camera
+dc4543:
+  note: U1 A1 to A4 serve CS, DI, SCK and DO. VCCA and OE join 3.3V. VCCB joins VCC.
+    CD bypasses U1.
+  pattern: memory/spi
+  refs:
+    JP2: connector/microsd_socket
+dc5b34:
+  hold: Twelve routed groups without schematic terminals. Reconstruct prototype strips
+    before reuse.
+  note: JP1 is the sole schematic contact set. Duplicated rail labels have separate
+    net names. Prototype strip connections require separate inspection.
+  pattern: host_adapter/raspberry_pi
+  refs:
+    JP1: connector/raspberry_pi
+dcd7eb:
+  downgrade:
+    Q1: Dual six-pad SOT-363 footprint conflicts with single SOT-23 BSS138 match
+  groups:
+  - - power_supply/charge_pump
+    - 5V supply
+    - - U1
+      - C2
+    - C2 spans C+ and C-
+  - - level_translation/divider
+    - Hotplug divider
+    - - R5
+      - R4
+    - HOTPLUG is the divider tap
+  - - level_translation/mosfet/dual_i2c
+    - DDC translation
+    - - Q1
+      - R1
+    - Dual MOSFET and pull-ups to both domains
+  note: R2 and R3 route three data pairs and clock. JP1 and JP2 optionally connect
+    CEC and HOTPLUG to J1.
+  pattern: interface/dvi
+  refs:
+    C2: power_supply/flying_capacitor
+    J2: connector/hdmi
+df1f47:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C3
+      - C4
+      - R1
+    - Crystal and its connected load or bias branches
+  - - communication/radio/matching
+    - Antenna network
+    - - L1
+      - L2
+      - L3
+      - C11
+      - C12
+      - C10
+    - ANT1 and ANT2 network with VDD_PA branch
+  note: R6 and R7 are USB series resistors. L2 bridges ANT1 and ANT2. Q1 spans XC1
+    and XC2.
+  pattern: radio/usb
+  refs:
+    C3: clock/load_capacitor
+    C4: clock/load_capacitor
+    J$1: connector/coaxial
+    L1: communication/radio/inductor
+    L2: communication/radio/inductor
+    L3: communication/radio/inductor
+    R6: communication/usb/series
+    R7: communication/usb/series
+e029f8:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C4
+      - C5
+      - R1
+    - Crystal and its connected load or bias branches
+  - - audio/output
+    - Right output
+    - - C1
+      - R6
+      - R4
+      - C22
+    - RIGHT to R_OUT with RC branch to AGND
+  - - audio/output
+    - Left output
+    - - C2
+      - R7
+      - R3
+      - C21
+    - LEFT to L_OUT with RC branch to AGND
+  note: U3 buffers six lines into the 3V domain. U1 and CN1 share MISO but use distinct
+    CS and SDCS. Y1 bridges XTALIN and XTALOUT.
+  pattern: audio/codec
+  refs:
+    U1: audio/codec/vs1053b
+e15d81:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y2
+      - C6
+      - C7
+    - Crystal and its connected load or bias branches
+  note: C2 and C3 couple audio to LIN and RIN. TXO reaches ANT with shunt L1. Y2 spans
+    RCLK and GPO3.
+  pattern: radio/fm_transmitter
+  refs:
+    C6: clock/load_capacitor
+    C7: clock/load_capacitor
+    L1: communication/radio/inductor
+    U1: communication/radio/si471x
+    X3: connector/audio
+e1d9e5:
+  groups:
+  - - level_translation/divider
+    - HPD divider
+    - - R16
+      - R17
+    - HPD to HPD_3V at the divider tap
+  - - level_translation/mosfet/dual_i2c
+    - DDC translation
+    - - Q2
+      - R1
+    - Dual MOSFET and two pairs of bus pull-ups
+  note: R14 and R15 carry three data pairs and clock. X2 shell power contacts map
+    to ground. Clock P and N reach GPIO14 and GPIO15.
+  overlay: true
+  pattern: host_shield/dvi
+  refs:
+    C19: power_supply/bypass
+    C21: power_supply/bypass
+    CB1: connector/pico
+    X2: connector/hdmi
+e20dae:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C1
+      - C2
+      - R2
+    - Crystal and its connected load or bias branches
+  - - communication/ethernet/rx
+    - Ethernet RX
+    - - R10
+      - R11
+      - C3
+      - C4
+      - C5
+    - AC coupled receive pair with 49.9 ohm branches to RCT
+  - - communication/ethernet/tx
+    - Ethernet TX
+    - - R4
+      - R9
+      - R12
+      - C6
+    - Transmit bias to AVDD and TCT branch
+  note: U1 drives MOSI, CS, SCK and RST to the 3V domain. IC1 returns MISO to MISO_MCU
+    under CS_3V. R10 and R11 meet at RCT.
+  pattern: ethernet/spi
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    IC1: communication/buffer/74ahc1g125
+    X1: connector/ethernet
+e2fd1b:
+  note: JP1 carries UART and GPIO. R1 has two CC returns and two I2C pull-ups. SJ1
+    selects VCC.
+  pattern: usb_bridge/mcp2221
+  refs:
+    D+0: test/contact
+    D-0: test/contact
+    IC1: communication/usb_bridge/mcp2221
+e57a8d:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D1
+      - R1
+    - Cell node with diode and resistor feed
+  - - communication/radio/bias
+    - Antenna feed
+    - - FB1
+      - C3
+      - R5
+    - 3.3V via R5 and FB1 to ANT
+  note: Y1 spans RTC_0 and RTC_1. L2 couples V_DCDC_OUT to V_CORE. JP1 can ground
+    D_SEL. J4 exposes ANT.
+  pattern: gnss/i2c_uart
+  refs:
+    B1: battery/backup
+    J4: connector/coaxial
+    U1: communication/gnss/zoe_m8q
+e73d07:
+  downgrade:
+    U3: U3 LM117 value conflicts with LM1117 symbol. Verify regulator variant and
+      unassigned OUT pad 4.
+  groups:
+  - - communication/rs232/max232
+    - RS232 interface
+    - - U1
+      - C3
+      - C4
+      - C5
+      - C6
+    - Two flying capacitors and V+ and V- reservoirs
+  - - level_translation/transistor
+    - DTR inversion
+    - - Q1
+      - R2
+      - R7
+    - RS232 DTR drives base through R7
+  - - power_supply/linear_regulator/adjustable
+    - Adjustable supply
+    - - U3
+      - R5
+      - R6
+    - ADJ taps divider to ground
+  hold: U3 LM117 value conflicts with LM1117 symbol. Verify regulator variant and
+    unassigned OUT pad 4.
+  note: U2 DOUT feeds U1 T1IN. R1OUT returns to DIN. SJ1 and SJ2 select RS232 line
+    order. Q1 inverts DTR.
+  pattern: radio/rs232
+  refs:
+    C3: power_supply/flying_capacitor
+    C5: power_supply/flying_capacitor
+    JP1: connector/de9
+    JP4: connector/power
+    U1: communication/rs232/max232
+e972c7:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - BT1
+      - D2
+      - R2
+      - C2
+    - Cell node with diode and resistor feed
+  note: R4 and R5 are 22 ohm bus links. R6 and R7 carry TXO and RXI at 470 ohms. J4
+    exposes the UART.
+  pattern: gnss/i2c_uart
+  refs:
+    BT1: battery/backup
+    U1: communication/gnss/sam_m10q
+eb1a4c:
+  groups:
+  - - power_supply/mosfet
+    - Supply switch
+    - - Q2
+      - D2
+      - R8
+    - J4 and J9 share Q2 drain with gate bias via R8
+  - - battery/backup
+    - RTC backup
+    - - BT1
+      - R7
+      - C2
+    - VBACKUP through 470 ohms with C2 to ground
+  note: S2 pulls EVI low. R7 couples BT1 to VBACKUP. D4 and D5 shunt SDA and SCL to
+    ground.
+  pattern: realtime_clock/i2c
+  refs:
+    BT1: battery/backup
+    D4: protection/clamp
+    D5: protection/clamp
+ede1f3:
+  note: JP3 exposes AIN0 to AIN3 and AOUT. R2 feeds VREF. R1 includes SCL, SDA and
+    EXT bias. JP2 exposes OSC.
+  pattern: analog_converter/i2c
+  refs:
+    D1: indicator/status/power
+    IC1: analog/converter/pcf8591
+    SJ3: configuration/address
+    SJ4: configuration/clock_select
+ede7ba:
+  note: JP1 breaks out MISO, reset and SCK. JP2 carries MOSI, VCC and ground.
+  pattern: passive_adapter/isp
+  refs:
+    ISP1: programming/isp
+ee0387:
+  note: J1 carries A1 to A8 and OE. J2 carries B1 to B8. R1 pulls OE down. C1 and
+    C3 bypass VCCA, C2 and C4 bypass VCCB.
+  pattern: interface/level_translation
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    R1: configuration/enable_pulldown
+ef25de:
+  groups:
+  - - communication/rs232/transistor_pair
+    - RS232 interface
+    - - U2
+      - R1
+      - R2
+      - D1
+      - C4
+    - Two transistor sections and shared bias network
+  note: U2 B1 receives RS-IN and C1 reaches TX. B2 receives RX and C2 reaches RS-OUT.
+    D1 and R2 meet at C4 negative.
+  pattern: interface/rs232
+  refs:
+    JP1: connector/d_sub
+    U2: communication/rs232/transistor_pair
+ef6f1a:
+  note: Y1 bridges XA and XB. CLK0 through CLK2 reach X1 through X3 and JP1. Q1 and
+    Q2 couple the two I2C domains.
+  pattern: clock_generator/i2c
+  refs:
+    U1: clock/generator/si5351
+    X1: connector/coaxial
+    X2: connector/coaxial
+    X3: connector/coaxial
+f05798:
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - B1
+      - D2
+    - Cell coupled to VBACKUP by D2
+  note: U1 EX_ANT reaches U$20. D1 couples RX into RX_3V. TX and 1PPS reach JP1.
+  pattern: gnss/uart
+  refs:
+    U$20: connector/coaxial
+    U1: communication/gnss/fgpmmopa6h
+f06207:
+  groups:
+  - - indicator/activity
+    - Fix indicator
+    - - LED1
+      - R1
+    - 3D-FIX via R1 with TP4 at the LED node
+  note: U1 RX and TX reach the sewing contacts. EX_ANT runs to U$20. FB1 feeds 3.3V.
+    TP1 exposes VBACKUP separately.
+  pattern: radio/gps
+  refs:
+    U$20: connector/rf/u_fl
+    U1: communication/radio/gps
+f350ea:
+  groups:
+  - - power_supply/load_switch
+    - 3.3V switch
+    - - Q2
+      - Q8
+      - R1
+    - Q8 drives Q2 gate from PWR_EN
+  - - power_supply/load_switch
+    - VCC switch
+    - - Q6
+      - Q9
+      - R3
+    - Q9 drives Q6 gate from PWR_EN
+  note: J11 SPI_COPI feeds U4 SDI. SDO returns on SPI_CIPO. RXEN and TXEN have separate
+    pull-downs. MEAS links VCC to 5V.
+  pattern: radio/spi
+  refs:
+    E1: connector/coaxial
+    J11: connector/micromod
+    U4: communication/radio/e19
+f450a1:
+  note: JP2 carries NSS, SCK, MOSI, MISO and reset. JP5 carries ANT between two grounds.
+    JP3 and JP4 split DIO0 from DIO1 through DIO5. Frequency unspecified.
+  pattern: radio/spi
+  refs:
+    JP5: connector/antenna
+    U1: communication/radio/rfm69hcw
+f4dbc1:
+  downgrade:
+    C1: Resistor symbol on C1 with a capacitor value. Check assembly.
+  groups:
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - Q3
+      - R8
+    - VIN and 3.3V pull-ups on both channels
+  - - configuration/mode
+    - Serial mode
+    - - UART0
+      - R2
+    - I2C_ENB pull-up and jumper
+  - - illumination/led
+    - Sensor lighting
+    - - D1
+      - LED0
+      - EXT_LED0
+    - Internal LED link and external load header
+  hold: Check C1. Its 10uF value and 3.3V bypass placement conflict with the resistor
+    symbol.
+  note: UART0 selects the shared RX/SCL and TX/SDA interface. Q3 translates both lines.
+    U2 CSN_EE selects U1 flash. LED0 links D1 to LED_DRV.
+  pattern: sensor_breakout/i2c_uart
+  refs:
+    C1: power_supply/bypass
+    D1: illumination/led
+    UART0: configuration/mode
+f7d9d3:
+  groups:
+  - - level_translation/mosfet/uart
+    - UART translation
+    - - U1
+      - R3
+      - R4
+      - R7
+      - R8
+    - Dual MOSFET with separate RX and TX pull-ups
+  - - programming/reset
+    - Reset driver
+    - - Q1
+      - R2
+      - R6
+    - Header RESET drives Q1 via R2
+  - - power_supply/diode_or
+    - Backup supply
+    - - K2
+      - D1
+      - D2
+    - Cell and 3V3 reach V_BCKP through separate diodes
+  note: U1 translates RX and TX. Q1 pulls module reset low. JP2 spans 3V3 and 5V so
+    verify supply configuration before use.
+  pattern: gnss/uart
+  refs:
+    K1: connector/coaxial
+    U1: level_translation/mosfet
+    U2: communication/gnss/l86
+fad230:
+  groups:
+  - - logic/enable
+    - Switch control
+    - - IC3
+      - R3
+      - C5
+      - R5
+    - Gate with RC input and pull-down on SW_EN
+  note: IC2 takes upstream data from CON1 and feeds CON2, CON3, J1 and IC1. IC1 DTR
+    reaches IC3. IC4 FLG returns to RI. XT1 spans XIN and XOUT.
+  pattern: usb_hub
+  refs:
+    D1: protection/transient_suppression
+    D2: protection/transient_suppression
+    IC2: communication/usb_hub/sl2_1a
+    IC3: logic/gate
+    IC4: power_supply/load_switch
+    L1: power_supply/ferrite
+fb5503:
+  note: JP1 breaks out both data lines, ID, GND and VCC. JP2 SHIELD has no assigned
+    net.
+  pattern: passive_adapter/usb
+fc2ba5:
+  note: RPI1 carries SCL and SDA. JP1 exposes 32KHZ and SQW. Original IC2 pads 5 through
+    12 join GND.
+  overlay: true
+  pattern: clock/realtime/i2c
+  refs:
+    RPI1: connector/host/raspberry_pi
+fcfd4b:
+  note: JP2 exposes D+ and D- with VBUS and ground. Both X1 mounting contacts join
+    the separate SHIELD net.
+  pattern: passive_adapter/usb

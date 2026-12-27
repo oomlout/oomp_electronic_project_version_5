@@ -1,0 +1,5544 @@
+03080f:
+  downgrade:
+    K5: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - power_supply/switching_converter/boost/tps613222a
+    - Sensor boost
+    - - U2
+      - L1
+      - C4
+      - C2
+      - C3
+    - L1 feeds SW from 3V3. C2 and C3 span the 5V rail.
+  note: K1 carries 5V, ground, ECHO and TRIG directly to the external sensor interface.
+    The 3V3 MCU has no level translator on these two lines. K2/K4 expose I2C and K3
+    takes UPDI. Signal tolerance is unverified.
+  pattern: sensor_interface/ultrasonic
+  refs:
+    K3: programming/updi
+    K5: configuration/address/switch
+    U1: controller/microcontroller/avr/attiny404
+    U2: power_supply/switching_converter/boost/tps613222a
+04eb2f:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ4 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+05fc76:
+  groups:
+  - - audio/amplifier
+    - Sound input
+    - - U8
+      - U9
+      - C8
+      - R5
+      - R6
+      - R7
+      - R8
+      - D1
+      - C9
+      - C10
+      - R9
+    - Biased microphone, AC coupling, two amplifier sections and diode to SOUND.
+  - - sensor/optical/temt6000
+    - Light input
+    - - U7
+      - R4
+      - C7
+      - C11
+    - The load and capacitors connect LIGHT to 5V.
+  - - input/resistance
+    - Resistance A
+    - - U3
+      - R10
+    - Jack contact pulled up to 5V.
+  - - input/resistance
+    - Resistance B
+    - - U4
+      - R11
+    - Jack contact pulled up to 5V.
+  - - input/resistance
+    - Resistance C
+    - - U5
+      - R12
+    - Jack contact pulled up to 5V.
+  - - input/resistance
+    - Resistance D
+    - - U6
+      - R13
+    - Jack contact pulled up to 5V.
+  note: J1 carries ISP and RES. USB uses a separate FT232RL bridge. RA through RD
+    are independent pulled-up jack inputs. The slider, light and microphone branches
+    terminate separately at U2.
+  pattern: sensor_interface/usb
+  refs:
+    C6: analog/reference_filter
+    J1: programming/isp
+    R3: programming/reset_bias
+    U10: input/slider_potentiometer
+    U3: input/resistance
+    U4: input/resistance
+    U5: input/resistance
+    U6: input/resistance
+    U7: sensor/optical/temt6000
+    U8: audio/amplifier
+    U9: audio/microphone
+    Y1: clock/resonator
+079796:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S3
+      - R3
+      - C4
+    - Reset line bias and local control.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U2
+      - R2
+    - PROG resistor to ground sets the charge program.
+  note: JP2 carries UART, FTDI_VCC and DTR reset. D11, D12 and D13 serve SPI programming.
+    S2 selects the battery or FTDI rail. JP3 to JP13 expose four analog and five digital
+    signals plus the supply pair.
+  pattern: mcu_breakout/wearable
+  refs:
+    BAT1: battery/holder
+    C9: power_supply/bypass
+    JP2: connector/uart
+    PP-GND0: test/contact
+    PP-MISO0: test/contact
+    PP-MOSI0: test/contact
+    PP-RST0: test/contact
+    PP-SCK0: test/contact
+    PP-VCC0: test/contact
+    S2: power_supply/rail_selector
+    S3: programming/reset
+    TP-DTR0: test/contact
+    TP-FTDI_VCC0: test/contact
+    TP-RX0: test/contact
+    TP-TX0: test/contact
+    U2: battery/charger/mcp73831
+    Y1: clock/resonator
+090878:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ137 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+0a443d:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R1
+      - C4
+    - Reset line bias and local control.
+  - - clock/crystal
+    - Crystal and loads
+    - - X1
+      - C5
+      - C6
+    - Capacitive loading on both oscillator pins.
+  note: JD1 takes serial and digital I/O, JD2 exposes SPI and JA1 the analog inputs.
+    JP3 provides ISP. FT232R DTR pulses RST via C4. SJ1 links +5V and VCC. The L1
+    value is PTC1206.
+  pattern: mcu_breakout/avr
+  refs:
+    JP3: programming/isp
+    L1: protection/overcurrent
+    R4: analog/series_resistor
+    S1: programming/reset
+    X1: clock/crystal
+0b3ba5:
+  downgrade:
+    K6: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - analog/converter/hx711
+    - Load cell ADC
+    - - U1
+      - Q1
+      - R3
+      - R4
+      - R7
+      - C1
+      - C2
+      - C3
+    - Q1 collector feeds AVDD and R7. The VFB divider and VBG capacitor are separate.
+  - - analog/rc_filter
+    - Channel A
+    - - R1
+      - R2
+      - C4
+    - C4 bridges INNA and INPA after two series resistors.
+  note: K1 takes the filtered A pair and excitation. K2 takes channel B directly.
+    K3 and K5 expose I2C, K4 carries UPDI and K6 controls ADD1 through ADD3. DOUT
+    and SCK link U1 to U2.
+  pattern: sensor_interface/load_cell
+  refs:
+    K4: programming/updi
+    K6: configuration/address/switch
+    R1: analog/rc_filter
+    U1: analog/converter/hx711
+    U2: controller/microcontroller/avr/attiny404
+0bd6e5:
+  groups: []
+  note: JP2 exposes UART pins, I2C and direct D5. The MIC5225 takes VBAT, D1 connects
+    VBUS to +5V and Y1 is 16 MHz. JP4 brings out SPI, analog inputs and reset. JP1
+    includes EN.
+  pattern: mcu_breakout/avr
+  refs:
+    C14: analog/reference_filter
+    R4: communication/usb/series_resistor
+    R5: communication/usb/series_resistor
+    R9: configuration/enable_bias
+    SW1: programming/reset
+    X1: connector/battery
+    Y1: clock/resonator
+0d9e63:
+  groups: []
+  note: JP2 carries UART, I2C and GPIO 0 to 5. JP4 adds UPDI, rails and GPIO 11 to
+    16. SJ1 selects VCC. The shared ATTINY8X6 symbol does not resolve the fitted variant.
+  pattern: mcu_breakout/avr
+  refs:
+    R1: programming/updi_bias
+    SJ1: power_supply/rail_selector
+0e6730:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ6 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+0eba21:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - U2
+      - R5
+      - R3
+      - R2
+      - R4
+      - JP2
+      - JP1
+    - JP2 connects the 3V3 pull-ups. JP1 connects the 5V pull-ups.
+  - - power_supply/switching_converter/boost/tps613222a
+    - Sensor boost
+    - - U3
+      - L1
+      - C3
+      - C1
+      - C2
+    - The 3V3 inductor reaches SW. C1 and C2 span 5V.
+  - - sensor/gas/mq_series
+    - Sensor divider
+    - - U1
+      - R1
+    - Both B pins reach A0, with R1 returning to ground.
+  - - indicator/status/output
+    - Output
+    - - D1
+      - R6
+    - D0 drives D1 through R6.
+  note: MQ2 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    D1: indicator/status/output
+    K2: programming/updi
+    K4: configuration/address/switch
+    U1: sensor/gas/mq_series
+    U2: level_translation/mosfet/dual_i2c
+    U3: power_supply/switching_converter/boost/tps613222a
+    U4: controller/microcontroller/avr/attiny404
+0f0c32:
+  groups:
+  - - power_supply/charge_pump
+    - Charge pump
+    - - IC1
+      - C10
+      - C9
+      - C8
+    - C10 flying capacitor and VCC and 5.0V returns
+  - - drive/low_side_transistor
+    - Low side transistor
+    - - Q1
+      - R6
+      - R5
+      - X8
+      - X6
+    - LED1 and LED2 sinks
+  - - drive/low_side_transistor
+    - Low side transistor
+    - - Q3
+      - R4
+      - R2
+      - X4
+      - X2
+    - LED3 and LED4 sinks
+  - - configuration/address
+    - Address
+    - - R9
+      - SJ2
+      - SJ3
+      - SJ5
+      - SJ1
+    - A0 through A3 ground options
+  note: JP1 and JP5 expose INT and UPDI. Odd X contacts return switch inputs to ground.
+    Even X contacts provide 5.0V and PWM-controlled LED returns.
+  pattern: input/arcade/i2c
+  refs:
+    Q1: analog/transistor
+    Q3: analog/transistor
+    R7: programming/updi_bias
+    SJ1: configuration/address
+    SJ5: configuration/address
+'125567':
+  groups:
+  - - battery/charger
+    - Charger
+    - - U1
+      - C1
+      - C2
+    - VBUS and VBAT reservoirs
+  - - battery/charge_program
+    - Charge program
+    - - R3
+      - SJ1
+      - R4
+    - Optional second PROG return
+  note: JP1 supplies VBUS and VBAT access with ground. Both JP2 pins are VBAT. SJ1
+    can add R4 to R3 at PROG. DONE0 and CHG0 use opposite STAT paths.
+  pattern: battery/charger
+  refs:
+    CN2: connector/battery
+1330e4:
+  groups: []
+  note: U$3, U$4 and U$7 share MISO, SCK and MOSI with J1. U$6 carries PB3. J1 also
+    brings out NRESET, biased by R1.
+  pattern: wearable/avr
+  refs:
+    C1: power_supply/bypass
+    J1: programming/debug_port
+137e36:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: U1 uses D2 through D4 and FLASH_CS, separate from JP1 SPI. D8_NEOPIX drives
+    LED1. TP1 and TP2 expose MCU SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    LED1: indicator/addressable_led
+    R1: power_supply/enable
+    R5: configuration/pullup
+    SW1: programming/reset
+    U1: memory/flash
+    X1: connector/battery
+13f1cb:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - input/rotary_encoder
+    - Encoder and push
+    - - U1
+      - R4
+      - R1
+      - C1
+      - R3
+      - R2
+      - C2
+      - R5
+      - R6
+      - C3
+    - U1 contacts reach A_RC, B_RC and SW_RC through three filters.
+  note: K1 and K3 take I2C and K2 takes UPDI. K4 returns ADD1 through ADD3 to ground
+    independently. A, B and switch each have pull-up, series and shunt elements.
+  pattern: input_controller/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U1: input/rotary_encoder
+    U2: controller/microcontroller/avr/attiny404
+14b339:
+  groups: []
+  note: JP3 exposes PA02 to PA11 and PA14 to PA15. JP1 adds the upper GPIO, SWCLK,
+    SWDIO and reset beside both supplies. R4 and R5 bias PA22 and PA23.
+  pattern: mcu_breakout/samd
+  refs:
+    R1: programming/debug_bias
+    SW1: programming/reset
+161b11:
+  downgrade:
+    J4: 6.35 mm screw terminal. Reject generic 2.54 mm header.
+    J5: 6.35 mm screw terminal. Reject generic 2.54 mm header.
+  groups:
+  - - drive/relay
+    - Relay control 1
+    - - K1
+      - Q1
+      - R2
+      - R3
+    - RELAY_CTRL1 reaches Q1 through a resistor. The collector path sinks K1 control
+      current.
+  - - drive/relay
+    - Relay control 2
+    - - K2
+      - Q2
+      - R5
+      - R6
+    - RELAY_CTRL2 reaches Q2 through a resistor. The collector path sinks K2 control
+      current.
+  note: J1 to J3 expose I2C. J9 adds MISO and reset for ISP. J6 repeats reset. K1
+    and K2 reach J4 and J5. Each control channel has two indicator branches.
+  pattern: relay_controller/i2c
+  refs:
+    J9: programming/isp
+    K1: drive/relay
+    K2: drive/relay
+'169557':
+  groups:
+  - - programming/boot
+    - Boot control
+    - - Q1
+      - R2
+      - R1
+    - BOOT has a 3.3V bias and BOOT0 a ground bias.
+  note: J1 exposes SWD, reset, two I2C pairs, serial, audio, USB and SPI. QSPI remains
+    on the flash. TP1 probes BOOT0 after the BOOT transistor. D3 sits between USB
+    pairs.
+  pattern: mcu_breakout/micromod
+  refs:
+    C1: programming/reset
+    J1: connector/micromod
+    Q1: programming/boot
+16af89:
+  groups:
+  - - power_supply/filter
+    - Analog supply
+    - - FB1
+      - C2
+    - 3.3V feeds VDDANA through the bead.
+  - - power_supply/source_selection
+    - VIN sources
+    - - Q1
+      - D1
+    - V_USB drives the gate and feeds VIN through D1.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U1
+      - R3
+    - PROG resistor to ground sets the charge program.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R10
+    - Reset line bias and local control.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R6
+      - R7
+    - Separate CC1 and CC2 resistors to ground.
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C15
+      - C16
+    - Capacitive loading on both oscillator pins.
+  note: J3 and J4 expose LED_MOSI and LED_SCK separately from the flash SPI bus. J5
+    takes A3, A4, D8 and D9. TP1, TP2 and TP3 expose SWD and reset. J6 feeds the charger.
+  pattern: lighting_controller/spi
+  refs:
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C5: power_supply/bypass
+    FB1: power_supply/filter
+    J6: connector/battery
+    Q1: power_supply/source_selection
+    R5: configuration/chip_select
+    R6: communication/usb/cc_pulldown
+    S1: programming/reset
+    U1: battery/charger/mcp73831
+    Y1: clock/crystal
+177d20:
+  groups: []
+  note: AM312 REL reaches PA5 while D0 at PA4 drives D1. K1 and K3 share SDA and SCL,
+    K2 exposes UPDI and K4 selects address bits. Check K5 separately against the board.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U2: sensor/motion/am312
+181d79:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP3: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - connector/usb
+    - Usb
+    - - X6
+      - R6
+      - R5
+    - Separate CC1 and CC2 returns
+  - - memory/flash
+    - Flash
+    - - U2
+      - R1
+    - FLASH_CS pull-up
+  note: JP1 shares SDA and SCL with CONN1. JP3 exposes SPI separately from U2 on MISO2,
+    MOSI2 and SCK2. SWC1 is reset while SWC0 is the debug clock.
+  pattern: mcu_breakout/samd
+  refs:
+    C3: power_supply/bypass
+    JP1: connector/castellated
+    JP3: connector/castellated
+    LED1: indicator/addressable_led
+    Q2: programming/reset
+    SWC0: test/contact
+    SWC1: test/contact
+    SWD0: test/contact
+    U2: memory/flash
+1f2a53:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D2
+    - VBAT and VBUS feed VHI
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C19
+      - C20
+      - R6
+    - 12 MHz crystal and two loads with series XOUT resistor
+  - - programming/boot
+    - Boot
+    - - SW3
+      - D3
+      - R11
+    - USBBOOT switch reaches QSPI_CS via diode and resistor
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R3
+      - R4
+    - 22 ohm data legs
+  hold: Verify IC1 74HCT1G125 against the AHC device before relying on logic compatibility.
+    The DBV value also differs from the DCK SC70-5 footprint.
+  note: JP1 carries SWD. JP2 carries buffered D5_5V. JP4 exposes SPI and D24 and D25
+    beside four analog pins. SW3 and TP1 share USBBOOT, separate from SW2 reset.
+  pattern: mcu_breakout/rp2040
+  refs:
+    C19: clock/load_capacitor
+    C20: clock/load_capacitor
+    C6: power_supply/bypass
+    IC1: communication/buffer
+    LED1: indicator/addressable_led
+    R1: power_supply/enable
+    R2: configuration/pullup
+    SW2: programming/reset
+    SW3: programming/boot
+    U1: memory/flash
+206ba1:
+  groups: []
+  note: SI7201 OUT reaches U2 PA4. K1 and K3 expose the controller bus with R1 and
+    R2 pull-ups. K2 is UPDI access and K4 grounds selected ADD lines.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/magnetic/si7201
+'209126':
+  groups:
+  - - indicator/addressable_led
+    - Addressable led
+    - - LED1
+      - LED2
+      - LED3
+      - LED4
+    - Four serial pixels starting at NEO_IN
+  - - configuration/address
+    - Address
+    - - A0
+      - R9
+    - ADDR0 return
+  - - configuration/address
+    - Address
+    - - A1
+      - R8
+    - ADDR1 return
+  - - configuration/address
+    - Address
+    - - A2
+      - R6
+    - ADDR2 return
+  note: JP1 and JP5 repeat UPDI and INT. ENC1 to ENC4 map to ROT0 through ROT3, each
+    with independent A, B and switch contacts. R2 biases NEO_IN.
+  pattern: input/encoder/i2c
+  refs:
+    ENC1: input/rotary_encoder
+    ENC2: input/rotary_encoder
+    ENC3: input/rotary_encoder
+    ENC4: input/rotary_encoder
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED4: indicator/addressable_led
+    R7: programming/updi_bias
+26d0b0:
+  groups: []
+  note: JP2 adds IRQ and UPDI. JOY2 has independent X and Y wipers. R1 serves UPDI
+    and address links. R6 serves SDA, SCL and the two LEDs.
+  pattern: input/gamepad/i2c
+  refs: {}
+27913e:
+  groups:
+  - - configuration/pullup
+    - Pullup
+    - - INT0
+      - R11
+    - Interrupt bias option
+  note: J7 shares SCL and SDA for programming. J5 brings out interrupt with optional
+    pull-up. S1 has separate SWITCH and LED terminals. ADR0 and ADR1 use oscillator-capable
+    pins.
+  pattern: input/button/i2c
+  refs:
+    J7: programming/debug_port
+    R3: programming/reset_bias
+    S1: input/switch
+'292920':
+  groups:
+  - - programming/reset
+    - Reset
+    - - S3
+      - R3
+      - C4
+    - Reset line bias and local control.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U2
+      - R2
+    - PROG resistor to ground sets the charge program.
+  note: JP2 carries UART, FTDI_VCC and DTR reset. D11, D12 and D13 serve SPI programming.
+    S2 selects the battery or FTDI rail. Sew tabs expose four analog and five digital
+    signals plus the supply pair.
+  pattern: mcu_breakout/wearable
+  refs:
+    C9: power_supply/bypass
+    JP1: connector/battery
+    JP2: connector/uart
+    PP-MISO0: test/contact
+    PP-RST0: test/contact
+    PP-SCK0: test/contact
+    S2: power_supply/rail_selector
+    S3: programming/reset
+    TP-DTR0: test/contact
+    TP-FTDI_VCC0: test/contact
+    TP-RX0: test/contact
+    TP-TX0: test/contact
+    TP-VBATT0: test/contact
+    U2: battery/charger/mcp73831
+    Y1: clock/resonator
+29a3fd:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+      - D1
+      - D3
+    - USB data resistors and D- pull-up
+  note: CN3 exposes reset, B3 and B4 sharing USB through R1 and R2. CN4 gives B0 to
+    B2 and the local supply. JP1 and JP2 give VBUS and VBAT. D1 and D3 shunt USB data
+    to ground.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    D1: protection/clamp
+    D3: protection/clamp
+    Q1: programming/reset
+29ad9a:
+  downgrade:
+    K6: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - analog/converter/hx711
+    - Load cell ADC
+    - - U1
+      - Q1
+      - R3
+      - R4
+      - R7
+      - C1
+      - C2
+      - C3
+    - Q1 collector feeds AVDD and R7. The VFB divider and VBG capacitor are separate.
+  - - analog/rc_filter
+    - Channel A
+    - - R1
+      - R2
+      - C4
+    - C4 bridges INNA and INPA after two series resistors.
+  note: K1 takes the filtered A pair and excitation. K2 takes channel B directly.
+    K3 and K5 expose I2C, K4 carries UPDI and K6 controls ADD1 through ADD3. DOUT
+    and SCK link U1 to U2.
+  pattern: sensor_interface/load_cell
+  refs:
+    K4: programming/updi
+    K6: configuration/address/switch
+    R1: analog/rc_filter
+    U1: analog/converter/hx711
+    U2: controller/microcontroller/avr/attiny404
+2b4cf7:
+  groups:
+  - - power_supply/load_switch
+    - Load switch
+    - - Q1
+      - Q3
+      - R3
+    - VUSB switch
+  - - power_supply/load_switch
+    - Load switch
+    - - Q2
+      - Q4
+      - R4
+    - VBAT switch
+  - - power_supply/voltage_divider
+    - Voltage divider
+    - - R1
+      - R2
+    - VMEAS to VMEAS_DIV2
+  - - drive/backlight
+    - Backlight
+    - - Q5
+      - R6
+      - R7
+      - R8
+      - R9
+    - Four cathode resistors to LEDK
+  - - connector/display
+    - Display
+    - - JP1
+      - VR1
+    - Contrast wiper to LCD header
+  note: CB1 is a carrier footprint. X3 exposes target SWD, UART, reset, two buses
+    and VMEAS. Q1 and Q2 switch separate VUSB and VBAT rails. JP1 shares the display
+    control and four data lines with TFT1.
+  overlay: true
+  pattern: programmer/test_fixture
+  refs:
+    CB1: connector/pico
+    IC1: drive/led
+    R5: configuration/pullup
+    SP1: audio/buzzer
+    SW1: programming/reset
+    X3: programming/debug_port
+2b7d51:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C19
+      - C20
+      - R6
+    - 12 MHz crystal and two loads with series XOUT resistor
+  - - programming/boot
+    - Boot
+    - - SW3
+      - D2
+      - R16
+    - USBBOOT to QSPI_CS via diode and resistor
+  - - communication/usb_filter
+    - Usb filter
+    - - X1
+      - R14
+      - R15
+    - Two USB data resistors
+  note: CONN1 provides the external bus. R1 biases both bus lines, reset and QSPI_CS.
+    SW2 and SW3 separately ground reset and USBBOOT.
+  pattern: interface/usb_i2c
+  refs:
+    C19: clock/load_capacitor
+    C20: clock/load_capacitor
+    LED1: indicator/addressable_led
+    SW2: programming/reset
+    SW3: programming/boot
+    U5: memory/flash
+2e3b1e:
+  groups:
+  - - programming/boot
+    - Boot input
+    - - S1
+      - R5
+      - D3
+    - IO0 has a pull-up and a diode path to DTR.
+  - - programming/reset
+    - Reset
+    - - S2
+      - R8
+      - C2
+      - JP1
+    - Reset line bias and local control.
+  - - drive/illumination
+    - IR driver
+    - - Q1
+      - D1
+      - R6
+      - R7
+    - IR_OUT reaches the base through R7 and R6 sets the emitter LED branch.
+  note: J1 carries UART and DTR. D3 reaches IO0 and C2 couples DTR into reset. JP1
+    links IO16 to reset. J2 takes ADC and GPIO. U2 demodulates IR_IN while Q1 drives
+    D1.
+  pattern: remote_control/infrared
+  refs:
+    Q1: drive/illumination
+    R1: configuration/mode_bias
+    R2: configuration/enable_bias
+    R4: configuration/mode_bias
+    S1: programming/boot
+    S2: programming/reset
+    U2: communication/infrared
+'310297':
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ136 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+31c2ca:
+  groups:
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2127
+    - Ap2127
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: X1 shares pulled-up SDA and SCL with IC3. PA03 drives LED1. SWC0 and SWD0
+    expose debug. CN1 and TP1 are marked DNP.
+  pattern: sensor_breakout/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    RESET0: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+31f146:
+  groups:
+  - - programming/reset
+    - Reset
+    - - Q1
+      - R6
+      - C3
+    - Manual and serial reset
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+      - D1
+      - D4
+    - Two series legs with D- bias
+  note: JP2 adds A6 and A7. FTDI0 exposes UART with DTR/RTS reset coupling. USB D-
+    and D+ reach D7 and D2. 16 MHz Y1, two data clamps and a VBUS diode to +5V.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    C3: programming/reset
+    D1: protection/clamp
+    D4: protection/clamp
+    FTDI0: connector/uart
+    Q1: programming/reset
+    Y1: clock/resonator
+32d0db:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S2
+      - R2
+      - C2
+      - SJ1
+    - Reset line bias and local control.
+  note: JP9 carries UART and DTR through SJ1 and C2. J1 exposes the MCU UART side.
+    J2 and J3 bring out analog and SPI. JP3 is ISP. S1 selects LIPO or RAW through
+    F1. B1 spans D4 and D5.
+  pattern: mcu_breakout/avr
+  refs:
+    B1: audio/buzzer
+    C1: analog/reference_filter
+    JP1: connector/battery
+    JP3: programming/isp
+    JP4: connector/power
+    JP9: connector/uart
+    Q1: clock/resonator
+    S1: power_supply/rail_selector
+    S2: programming/reset
+'341865':
+  groups:
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R6
+      - R5
+    - Separate CC1 and CC2 resistors to ground.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U3
+      - R10
+    - PROG resistor to ground sets the charge program.
+  - - indicator/activity
+    - Charge status
+    - - D4
+      - R9
+      - CHG0
+    - V_USB feeds CHG0 and D4 through R9 to STAT.
+  - - battery/voltage_sense
+    - Battery divider
+    - - R13
+      - R14
+    - IO1 senses V_BATT through the divider.
+  - - programming/boot
+    - Boot switch
+    - - BOOT0
+      - C6
+    - IO9 has a button and capacitor to ground.
+  - - programming/reset
+    - Reset
+    - - RESET0
+      - R11
+      - C5
+    - Reset line bias and local control.
+  - - power_supply/source_selection
+    - Regulator input
+    - - Q1
+      - D3
+    - V_USB gates Q1 and feeds the regulator through D3.
+  note: J2 and J3 expose GPIO, TX, RX and supply rails. J4 reaches IO6 and IO7. IO12
+    and IO13 carry USB. TP3 and TP4 expose boot and EN. IO8 has a separate pull-up.
+  pattern: mcu_breakout/wifi
+  refs:
+    BOOT0: programming/boot
+    C1: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    D4: indicator/activity
+    J5: connector/battery
+    Q1: power_supply/source_selection
+    R12: configuration/pullup
+    R13: battery/voltage_sense
+    R6: communication/usb/cc_pulldown
+    R8: configuration/enable_bias
+    RESET0: programming/reset
+    U3: battery/charger/mcp73831
+35afdc:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D3
+    - VHI supply paths
+  - - power_supply/voltage_sense
+    - Voltage sense
+    - - R5
+      - R3
+    - VBUS_DET divider
+  - - programming/boot
+    - Boot
+    - - Q5
+      - R6
+      - R7
+      - C14
+      - R4
+      - SW1
+    - Serial boot and reset branches
+  hold: Check IC4 CH9102F against CP2102N-24, Q5 dual NPN against dual MOSFET and
+    IC1 AHCT against AHC before reuse.
+  note: JP4 exposes SPI, EN and reset. Q5 connects RTS and DTR to GPIO0 and reset.
+    SW2 instead reaches SW_I35. IC4 is marked CH9102F on a CP2102N symbol.
+  pattern: mcu_breakout/esp32
+  refs:
+    C14: programming/reset
+    C7: power_supply/bypass
+    IC1: communication/buffer
+    IC4: communication/usb_uart
+    LED2: indicator/addressable_led
+    R1: power_supply/enable
+    SW1: programming/reset
+    X1: connector/battery
+3b730e:
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U1
+      - R2
+    - PROG resistor to ground sets the charge program.
+  - - programming/reset
+    - Reset
+    - - S2
+      - R3
+    - Reset line bias and local control.
+  note: D5 and D6 tabs connect to SDA and SCL while A2 to A5 reach port F. USB data
+    goes directly through resistors to U3. S1 controls the MIC5219 enable.
+  pattern: mcu_breakout/wearable
+  refs:
+    C1: power_supply/bypass
+    C8: power_supply/bypass
+    JP1: connector/battery
+    R4: communication/usb/series_resistor
+    R5: communication/usb/series_resistor
+    S1: power_supply/input_switch
+    S2: programming/reset
+    U1: battery/charger/mcp73831
+    Y1: clock/resonator
+3f0d33:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ214 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+400ede:
+  downgrade:
+    JP1: 4p 2.54mm TERM value requires terminal verification despite matching header
+      pitch.
+  groups:
+  - - level_translation/integrated/74hct2g34
+    - 74hct2g34
+    - - IC2
+      - R1
+      - R2
+    - 74HCT2G34 value on a 74LVC2 symbol
+  - - power_supply/voltage_sense
+    - Voltage sense
+    - - R3
+      - R4
+    - A0 voltage divider
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2127
+    - Ap2127
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  hold: Verify IC2 74HCT2G34 against the 74LVC2G34 symbol before relying on logic
+    compatibility.
+  note: JP1 carries CLK_5V and DAT_5V via 100 ohm branches from IC2. A0 taps VBUS
+    through R3 and R4. X1 accesses PA06 independently of SWD.
+  pattern: lighting/usb
+  refs:
+    C5: power_supply/bypass
+    IC2: level_translation/integrated/74hct2g34
+    JP1: connector/terminal
+    LED1: indicator/addressable_led
+    RESET0: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+41dd64:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D2
+      - D3
+    - VBUS and VBAT to IC2 input
+  - - communication/usb_filter
+    - Usb filter
+    - - X2
+      - R1
+      - R2
+      - R3
+    - Two series legs and one pull-up
+  note: B0 to B2 are sew contacts. VBAT0 reaches the joined diode outputs at IC2 EN.
+    TP1 shares reset with Q1. R3 biases one of the two USB data branches.
+  pattern: wearable/avr
+  refs:
+    C1: power_supply/bypass
+    CN1: connector/battery
+    Q1: programming/reset
+43bf0b:
+  downgrade:
+    JP11: Measured 1.5 mm JST. Reject 2.54 mm header.
+  groups:
+  - - communication/uart/multiplexer
+    - Serial selection
+    - - U3
+      - R4
+      - R5
+      - R8
+      - R9
+      - R10
+      - R11
+      - SJ5
+    - OE and SELECT have ground bias. Two resistor pairs terminate the switched UARTs.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R2
+      - C2
+    - Reset line bias and local control.
+  note: JP1 takes programming UART and DTR. JP11 takes MiP serial. JP7 exposes the
+    common UART and JP6 SPI. JP4 and JP5 carry only ground. SJ5 links D2 to SELECT.
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    JP1: connector/uart
+    JP11: connector/jst
+    Q1: clock/resonator
+    S1: programming/reset
+    U3: communication/uart/multiplexer
+44504f:
+  groups:
+  - - power_supply/source_selection
+    - Source selection
+    - - Q3
+      - D4
+      - C6
+    - VBUS diode and battery switch at regulator input
+  - - battery/charger
+    - Charger
+    - - U3
+      - R4
+      - C3
+    - PROG return and battery reservoir
+  - - programming/reset
+    - Reset
+    - - SW2
+      - R8
+      - C5
+    - Switch, bias and DTR
+  - - communication/usb_uart/cp2104
+    - Cp2104
+    - - IC1
+      - C7
+      - C11
+      - R1
+    - VPP and VDD capacitors and serial resistor
+  note: JP1 carries SPI, RX, TX and reset. JP3 carries I2C, EN and power. CP2104 DTR
+    couples through C5. R5 combines A6 battery sensing and EN bias. Y2 spans XTAL1
+    and XTAL2.
+  pattern: mcu_breakout/avr
+  refs:
+    C11: power_supply/bypass
+    C5: programming/reset
+    C6: power_supply/bypass
+    SW2: programming/reset
+    X1: connector/battery
+    Y2: clock/resonator
+44a005:
+  groups:
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - VBAT to A7 divider
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 exposes SPI, UART and RST/BOOT via SJ1 to PGM. JP3 exposes I2C, battery
+    and VBUS. U$1 VBAT maps to RTCBAT separately from the main battery.
+  pattern: host_adapter/teensy
+  refs:
+    SJ1: programming/boot
+    U$1: connector/teensy
+    X1: connector/battery
+47254b:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R4
+      - R5
+    - Two 22 ohm data branches
+  - - power_supply/diode_or
+    - Diode or
+    - - D3
+      - D4
+    - VBUS and VBAT paths to regulator
+  note: JP1 exposes SPI, DFU and AVR reset. JP3 exposes BLE IRQ and CS. TP2 shares
+    4_SWDIO/RST. TP3 is marked SWDIO but reaches FCTRYRST. Y1 is a three-terminal
+    resonator.
+  pattern: mcu_breakout/bluetooth
+  refs:
+    C6: power_supply/bypass
+    IC1: controller/microcontroller/atmega32u4
+    SW1: programming/reset
+    U1: communication/radio/bluetooth
+    X1: connector/battery
+    Y1: clock/resonator
+48b7ab:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 exposes WAKE and SPI. X4 uses D2 enable, D4 reset, D7 IRQ and D8 select.
+    TP1 and TP2 expose MCU SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    R1: power_supply/enable
+    R11: programming/debug_bias
+    R4: configuration/pulldown
+    R9: configuration/pulldown
+    SW1: programming/reset
+    X1: connector/battery
+    X4: communication/radio/wifi
+'499383':
+  groups:
+  - - communication/uart/selector
+    - Serial routing
+    - - S2
+      - SJ1
+      - SJ3
+    - IN and OUT switch between the UART and two analog pin links.
+  note: JP4, JP5 and JP7 repeat Teensy contacts. JP2 and JP3 repeat XBee contacts.
+    S2 selects UART or the A6/A7 link paths. SJ4 selects radio power and SJ5 connects
+    EXT_3.3V to VIN.
+  pattern: host_shield/teensy/xbee
+  refs:
+    JP1: connector/host/teensy
+    JP9: connector/xbee
+    S2: communication/uart/selector
+    SJ4: power_supply/rail_selector
+49ad4d:
+  groups:
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R3
+      - R4
+    - Separate CC1 and CC2 resistors to ground.
+  - - programming/boot
+    - Auto boot
+    - - Q2
+      - R17
+      - R18
+      - R2
+      - S1
+      - S2
+    - DTR and RTS cross-drive two sections controlling CHIP_PU and GPIO0.
+  - - power_supply/voltage_sense
+    - VBUS detect
+    - - R5
+      - R6
+    - USB connector VBUS reaches U4 through the divider.
+  note: J1 exposes 16/RX and 17/TX plus I2C and address lines to U1. The USB bridge
+    uses the other UART. S1 takes GPIO0 low, S2 takes CHIP_PU low. USB VBUS is sensed
+    separately from VCC.
+  pattern: mcu_breakout/micromod
+  refs:
+    J1: connector/micromod
+    Q2: programming/boot
+    R1: programming/reset_bias
+    R12: configuration/enable_bias
+    R3: communication/usb/cc_pulldown
+    R5: power_supply/voltage_sense
+    S1: programming/boot
+    S2: programming/reset
+    U2: controller/module/esp32
+4b4266:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP2: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C19
+      - C20
+      - R6
+    - 12 MHz crystal and two loads with series XOUT resistor
+  - - programming/boot
+    - Boot
+    - - SW3
+      - D3
+      - R11
+    - USBBOOT switch reaches QSPI_CS via diode and resistor
+  - - connector/usb
+    - Usb
+    - - X6
+      - R2
+      - R1
+      - R3
+      - R4
+    - CC returns and two 27 ohm data legs
+  - - power_supply/rail_isolation
+    - Rail isolation
+    - - R8
+      - D1
+      - SJ1
+    - Fuse marking and diode with bypass link
+  note: JP1 exposes D- and JP2 D+ before R3 and R4. SW3 reaches USBBOOT independently
+    of SW2 reset. SJ1 can link RAW to VBUS around R8 and D1.
+  pattern: mcu_breakout/rp2040
+  refs:
+    C19: clock/load_capacitor
+    C20: clock/load_capacitor
+    C6: power_supply/bypass
+    JP1: connector/castellated
+    JP2: connector/castellated
+    LED1: indicator/addressable_led
+    R5: configuration/pullup
+    R8: protection/fuse
+    SW2: programming/reset
+    SW3: programming/boot
+    U5: memory/flash
+4c8425:
+  groups: []
+  note: J8 carries seven keypad lines including MISO/6 shared with J6. J6 also uses
+    both bus lines. J1 and J5 expose interrupt and reset separately. JP4 grounds ADD1.
+  pattern: input/keypad/i2c
+  refs:
+    J6: programming/debug_port
+    JP4: configuration/address
+    R1: programming/reset_bias
+4ccab6:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D2
+      - D3
+    - VBUS and VBAT to VOUT
+  note: JP3 exposes reset, RX and TX. JP4 carries SDA and SCL. The SPI signals span
+    both rows. SWC0 and SWD0 reach PA30 and PA31. The 33 Reference Ruler package samples
+    have 155 unconnected pads. They are printed examples, excluded from the electrical
+    and purchasing lists.
+  pattern: mcu_breakout/samd
+  refs:
+    C3: power_supply/bypass
+    LED1: indicator/addressable_led
+    Q2: programming/reset
+    SWC0: test/contact
+    SWD0: test/contact
+4cec37:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ138 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+4da17b:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: X4 shares JP1 SPI with dedicated SD_CS and D7 detect. TP1 and TP2 expose MCU
+    SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    R1: power_supply/enable
+    SW1: programming/reset
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+4edbf9:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP3: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - connector/usb
+    - Usb
+    - - X6
+      - R6
+      - R5
+    - Separate CC1 and CC2 returns
+  - - communication/radio/matching
+    - Matching
+    - - X1
+      - C9
+      - L2
+      - C7
+    - LNA pi network
+  - - power_supply/voltage_sense
+    - Voltage sense
+    - - R7
+      - R4
+    - VBUS_DETECT divider
+  - - programming/boot
+    - Boot
+    - - Q5
+      - R2
+      - R3
+      - Q1
+      - Q2
+      - C3
+      - R1
+    - Automatic boot and manual controls
+  hold: Q5 value specifies dual NPN but the device and gate pins specify dual N-channel
+    MOSFET. Verify the boot circuit.
+  note: CONN1 uses SDA1 and SCL1 separately from JP1 SDA and SCL. IC1 drives RXD0
+    and receives TXD0, separate from header UART. Q5 links DTR and RTS to reset and
+    IO0.
+  pattern: mcu_breakout/esp32
+  refs:
+    C12: power_supply/bypass
+    C3: programming/reset
+    JP1: connector/castellated
+    JP3: connector/castellated
+    LED1: indicator/addressable_led
+    Q1: programming/boot
+    Q2: programming/reset
+    SWC1: test/contact
+    SWC2: test/contact
+    X1: connector/antenna
+4eefaa:
+  groups:
+  - - indicator/addressable_led
+    - Clocked pixels
+    - - D0
+      - D1
+      - D2
+      - D3
+      - D4
+      - D5
+      - D6
+      - D7
+      - D8
+      - D9
+    - D0 receives CLK and DO. Each APA102 forwards both lines to its successor.
+  note: J2, J4 and J7 expose I2C. J6 adds ADDR/CIPO and reset for ISP. J1 feeds VIN
+    and J5 carries the last pixel clock, data and VLED. VLED0 selects between VIN
+    and 3.3V.
+  pattern: lighting_controller/i2c
+  refs:
+    D0: indicator/addressable_led
+    J1: connector/power
+    J6: programming/isp
+    R1: programming/reset_bias
+    VLED0: power_supply/rail_selector
+4f26bd:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D2
+    - VBAT and VBUS feed VHI
+  - - memory/flash
+    - Flash
+    - - U1
+      - R2
+    - QSPI_CS pull-up
+  - - programming/reset
+    - Reset
+    - - SW1
+      - C1
+      - R4
+    - Grounding switch and RC
+  hold: Verify IC1 74HCT1G125 against the AHC device before relying on logic compatibility.
+  note: JP1 exposes SWD, D3, D4 and EN. JP4 exposes ordinary SPI while U1 uses QSPI.
+    JP2 brings out buffered D5_5V. SJ1 links AREF and +3V3.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: programming/reset
+    C6: power_supply/bypass
+    C9: power_supply/bypass
+    IC1: communication/buffer
+    L2: indicator/addressable_led
+    R1: power_supply/enable
+    R3: programming/debug_bias
+    SW1: programming/reset
+    U1: memory/flash
+4f49e0:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R4
+      - C10
+      - SJ1
+    - Reset line bias and local control.
+  note: JP3 and JP4 split ADC8 to 15 and ADC0 to 7. JP7 carries three UARTs and I2C.
+    JP19 takes PE0/1 with DTR reset via SJ1. J1 exposes PB1 to PB3 and reset.
+  pattern: mcu_breakout/avr
+  refs:
+    C2: analog/reference_filter
+    J1: programming/isp
+    JP19: connector/uart
+    S1: programming/reset
+    Y1: clock/resonator
+501c71:
+  groups:
+  - - power_supply/linear_regulator/mic521930
+    - Switched 3V
+    - - U6
+      - C9
+      - C7
+      - C6
+      - C5
+    - BP capacitor and three output capacitors. Enable follows PWRCTL.
+  - - power_supply/linear_regulator/mic521930
+    - Switched 3V
+    - - U7
+      - C16
+      - C15
+      - C14
+      - C13
+    - BP capacitor and three output capacitors. Enable follows PWRCTL.
+  - - power_supply/linear_regulator/ap7311
+    - GPS 1.8V
+    - - U2
+      - C10
+      - C12
+      - C8
+    - 3.3V supplies the dedicated GPS rail.
+  note: JP2 exposes four distinct rails. JP8 carries PWRCTL, serial and ON. U3 translates
+    ON and RX toward U4 while SPOT-TX-3V goes directly to the shield. PWRCTL is shared
+    by three regulators.
+  pattern: host_shield/arduino/satellite
+  refs:
+    R2: configuration/enable_pulldown
+    U2: power_supply/linear_regulator/ap7311
+    U4: communication/radio
+    U5: connector/arduino
+    U6: power_supply/linear_regulator/mic521930
+    U7: power_supply/linear_regulator/mic521930
+'510018':
+  groups:
+  - - programming/reset
+    - Reset
+    - - S2
+      - R11
+      - C3
+    - Reset line bias and local control.
+  - - power_supply/switching_converter/transformer
+    - Oscillator
+    - - U7
+      - Q1
+      - Q3
+      - Q4
+      - D1
+      - R1
+      - R2
+      - R3
+      - R4
+      - R5
+      - C1
+      - C2
+    - Q1 switches the transformer. Q3 and Q4 connect its drive to OSC2.
+  - - power_supply/charge_pump
+    - High voltage rail
+    - - D2
+      - D3
+      - D4
+      - C4
+      - C5
+      - C6
+      - R9
+      - U$6
+      - U$7
+    - OSC1 feeds the multiplier. R9 and the two Zeners return to the Q4 base.
+  - - sensor/radiation/geiger
+    - Pulse output
+    - - U$8
+      - R8
+      - R14
+      - R15
+      - Q2
+      - R16
+      - R17
+    - R8 feeds the tube from HV. Q2 couples its pulse branch to OUT.
+  note: JP2 exposes UART, pulse OUT and reset while U17 carries ISP. C3 couples DTR.
+    S1 switches the converter feed and HV branch. C7 pad 2 is isolated on N$13 in
+    both originals.
+  overlay: true
+  pattern: radiation_counter
+  refs:
+    C1: analog/capacitor
+    C5: power_supply/flying_capacitor
+    D2: power_supply/charge_pump
+    S2: programming/reset
+    U$6: protection/zener
+    U$7: protection/zener
+    U$8: sensor/radiation/geiger
+    U17: programming/isp
+    U7: power_supply/switching_converter/transformer
+'512806':
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R4
+      - R5
+    - Two 22 ohm data branches
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: X2 adds SD_CS and card detect on 7 to the JP1 SPI bus. Y1 clocks the AVR.
+    JP3 pin net 9 taps the battery divider.
+  pattern: mcu_breakout/avr
+  refs:
+    C6: power_supply/bypass
+    IC1: controller/microcontroller/atmega32u4
+    R9: power_supply/enable
+    SW1: programming/reset
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+    Y1: clock/resonator
+51fca1:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R2
+      - C2
+    - Reset line bias and local control.
+  note: JP2 provides RAW, UART and DTR for reset through C2. TP2 through TP5 expose
+    SPI and reset. The SD socket shares SCK with D3.
+  pattern: data_logger/serial
+  refs:
+    JP2: connector/uart
+    Q1: clock/resonator
+    R2: programming/reset
+530b6d:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R1
+    - Reset line bias and local control.
+  note: FT245RL D0 to D7 and handshake pins terminate on IC2. JP3 brings out SPI with
+    CS and JP1 exposes reset, I2C and the two supply labels.
+  pattern: usb_interface/spi
+  refs:
+    C1: power_supply/bypass
+    IC1: communication/usb_fifo/ft245
+    S1: programming/reset
+'551779':
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ7 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+573d45:
+  groups:
+  - - clock/realtime/ds1337
+    - Ds1337
+    - - IC1
+      - Q1
+    - 32.768 kHz time base
+  - - display/led_matrix
+    - Led matrix
+    - - LED1
+      - R1
+      - R5
+      - R2
+      - R4
+      - R3
+      - R7
+      - R6
+      - R8
+    - Eight anode resistors and direct cathodes
+  - - programming/reset
+    - Reset
+    - - R10
+      - C1
+    - Serial header to reset
+  note: Q1 clocks DS1337 via X1 and X2. The MCU crystal-capable pins instead feed
+    anode resistors. FTDI0 is marked DNP with RXD, TXD and C1 reset coupling.
+  pattern: realtime_clock/matrix
+  refs:
+    C1: programming/reset
+    FTDI0: connector/uart
+    LED1: display/led_matrix
+    PLUS0: input/switch
+    SET0: input/switch
+57dea1:
+  groups: []
+  note: SI7211 OUT reaches U2 PA4. K1 and K3 expose the controller bus with R1 and
+    R2 pull-ups. K2 is UPDI access and K4 grounds selected ADD lines.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/magnetic/si7211
+5a36e3:
+  groups: []
+  note: SI7201 OUT reaches U2 PA4. K1 and K3 expose the controller bus with R1 and
+    R2 pull-ups. K2 is UPDI access and K4 grounds selected ADD lines.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/magnetic/si7201
+5abc24:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C1
+      - C2
+    - Both oscillator legs have grounded loads
+  - - programming/reset
+    - Reset
+    - - R1
+      - C5
+    - DTR couples to pulled-up reset
+  - - display/panel
+    - Panel
+    - - U1
+      - R4
+      - Q1
+    - R4 sets VO and Q1 feeds BL-A
+  note: JP1 and JP6 expose RX with 5V. JP4 adds TX and capacitive DTR reset, J1 accesses
+    SPI programming. The panel uses DB4 to DB7 with DB0 to DB3 grounded.
+  pattern: display_breakout/uart
+  refs:
+    C5: programming/reset
+    J1: programming/debug_port
+    JP1: connector/uart
+    JP4: connector/uart
+    JP6: connector/uart
+    Q1: drive/backlight
+    R4: input/potentiometer
+5b04df:
+  groups:
+  - - sensor/optical/tcrt5000
+    - Tcrt5000
+    - - U1
+      - R1
+      - R2
+      - C1
+    - Emitter feed and filtered receiver
+  note: TCRT5000L has separate R1 illumination and R2 sense bias. C1 shunts A0 at
+    PA5. D0 drives D1 from PA4. K2 carries UPDI and K4 selects address bits.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/optical/tcrt5000
+5c9f01:
+  groups:
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - VBAT to A7 divider
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 exposes SPI, UART and RST/BOOT via SJ1 to PGM. JP3 exposes I2C, battery
+    and VBUS. U$1 VBAT shares the charger battery net.
+  pattern: host_adapter/teensy
+  refs:
+    SJ1: programming/boot
+    U$1: connector/teensy
+    X1: connector/battery
+5f6f15:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R2
+      - C2
+    - Reset line bias and local control.
+  - - power_supply/mosfet
+    - Input FET
+    - - Q3
+      - D5
+      - R3
+    - Gate resistor returns to ground and D5 spans gate and 3.3V.
+  note: J5, J8 and J9 take DTR, RXI and TXO with individual clamps. J2 exposes SPI
+    and reset, shared with the SD bus. J7 reaches Q3 ahead of the local supply.
+  pattern: data_logger/serial
+  refs:
+    D2: protection/zener
+    D4: protection/zener
+    D5: protection/zener
+    D6: protection/zener
+    J2: programming/isp
+    Q1: clock/resonator
+    Q3: power_supply/mosfet
+    R2: programming/reset
+5fa4ef:
+  groups: []
+  note: JP5 to JP8 expose analog inputs, digital inputs, analog outputs and digital
+    outputs respectively. JP5.2 to .4 are distinct. JP9 has I2C and XRES. JP4 repeats
+    the FT232 serial link.
+  overlay: true
+  pattern: mcu_breakout/psoc
+  refs:
+    JP4: connector/uart
+    U1: controller/microcontroller/cy8c29466
+5fe10d:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP3: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - connector/usb
+    - Usb
+    - - X6
+      - R6
+      - R5
+    - Separate CC1 and CC2 returns
+  - - programming/reset
+    - Reset
+    - - B1
+      - C4
+      - R1
+    - Active-high switch with pulldown
+  - - programming/boot
+    - Boot
+    - - B2
+      - R2
+    - D+ bias option
+  note: JP1 and JP3 duplicate MOSI/A2/P1.5. B1 pulls reset to 3.3V. B2 reaches D+
+    through R2 for boot. SWC1 and SWC2 reach reset and D+, respectively.
+  pattern: mcu_breakout/usb_c
+  refs:
+    B1: programming/reset
+    B2: programming/boot
+    C4: programming/reset
+    IC1: controller/microcontroller/ch552
+    JP1: connector/castellated
+    JP3: connector/castellated
+    LED1: indicator/addressable_led
+    SWC1: test/contact
+    SWC2: test/contact
+'605436':
+  groups:
+  - - power_supply/source_selection
+    - VCC sources
+    - - Q1
+      - D1
+    - The 3.3V rail gates Q1 and feeds VCC through D1.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R3
+      - C4
+    - Reset line bias and local control.
+  note: JP2 takes UART, DTR and reset. JP3 exposes SPI and analog inputs, JP5 adds
+    A6 and A7. JP6 repeats UART after R5/R6. The FT232 and 4 MHz AVR use different
+    supply connections.
+  pattern: mcu_breakout/avr
+  refs:
+    C5: analog/reference_filter
+    J1: connector/battery
+    Q1: power_supply/source_selection
+    S1: programming/reset
+    Y1: clock/resonator
+'640186':
+  groups:
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C2
+      - C3
+    - VCC and 3.3V reservoirs
+  note: JP2 adds INT and 3.3V to the external bus. TP1 to TP3 expose SWCLK, SWDIO
+    and reset. SW1 has separate A, B and switch nets.
+  pattern: input/encoder/i2c
+  refs:
+    LED1: indicator/addressable_led
+    R1: programming/debug_bias
+    SW1: input/rotary_encoder
+    TP1: test/contact
+    TP2: test/contact
+    TP3: test/contact
+65e460:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Q1
+      - C4
+      - C3
+    - Capacitive loading on both oscillator pins.
+  - - communication/buffer
+    - Target buffer
+    - - U2
+      - R7
+      - R8
+      - R10
+    - MOSI and SCK use series resistors. R10 connects CTL and target power.
+  note: JP2 exposes the local ISP bus. JP3 carries a separate target bus with CTL-controlled
+    buffer and switchable target power. LED1 and LED2 are on the USB lines.
+  pattern: programmer/avr
+  refs:
+    JP2: programming/isp
+    JP3: programming/isp
+    Q1: clock/crystal
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    R6: programming/reset_bias
+    S1: power_supply/input_switch
+    U2: communication/buffer
+'673278':
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+      - D1
+      - D3
+    - USB data resistors and D- pull-up
+  note: CN3 exposes reset, B3 and B4 sharing USB through R1 and R2. CN4 gives B0 to
+    B2 and the local supply. JP1 and JP2 give VBUS and VBAT. D1 and D3 shunt USB data
+    to ground.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    D1: protection/clamp
+    D3: protection/clamp
+    Q1: programming/reset
+67fd51:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C6
+      - C7
+    - Capacitive loading on both oscillator pins.
+  - - radio/antenna
+    - RF matching
+    - - A1
+      - L4
+      - L3
+      - C17
+      - C18
+    - L3 and L4 form a series path with two shunt capacitors.
+  hold: A1 value says 3.2 by 1.6 mm while the source footprint is 8 by 1 mm. Confirm
+    antenna fit.
+  note: J2 and J10 take SWD, J7 boot, J50 reset and J3/J9 UART. J34/J35 break out
+    XI/XO separately from the loaded 32 MHz crystal. RFIOP feeds A1 through L3 and
+    L4.
+  pattern: mcu_module/bluetooth
+  refs:
+    A1: radio/antenna
+    C1: analog/reference_filter
+    C2: power_supply/bypass
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C8: power_supply/bypass
+    U1: controller/microcontroller/apollo3
+    Y1: clock/crystal
+'683280':
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U1
+      - R5
+    - PROG resistor to ground sets the charge program.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R4
+      - C3
+      - SJ1
+    - Reset line bias and local control.
+  note: USB X1 only carries power. JP4 provides ISP and JP5 takes analog inputs, UART
+    and DTR. JP1 has the digital and SPI pins. SJ1 links XBee DIO3 to DTR. JP7 spans
+    the power switch.
+  pattern: mcu_breakout/xbee
+  refs:
+    C6: analog/reference_filter
+    C9: power_supply/bypass
+    JP2: connector/battery
+    JP3: connector/battery
+    JP4: programming/isp
+    R8: analog/series_resistor
+    S1: programming/reset
+    S2: power_supply/input_switch
+    U1: battery/charger/mcp73831
+    Y1: clock/resonator
+68dfdc:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP3: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Y1
+      - C19
+      - C20
+      - R6
+    - 12 MHz crystal and two loads with series XOUT resistor
+  - - programming/boot
+    - Boot
+    - - SW2
+      - D2
+      - R16
+    - USBBOOT to QSPI_CS via diode and resistor
+  - - connector/usb
+    - Usb
+    - - X2
+      - R13
+      - R12
+      - R14
+      - R15
+    - CC returns and data resistors
+  note: JP1 SDA and SCL are separate from CONN1 SDA1 and SCL1. SW1 and TP3 carry reset.
+    SW2 and TP4 carry USBBOOT to the QSPI select branch. JP2 spans VBUS and +5V.
+  pattern: mcu_breakout/rp2040
+  refs:
+    C19: clock/load_capacitor
+    C20: clock/load_capacitor
+    JP1: connector/castellated
+    JP3: connector/castellated
+    LED1: indicator/addressable_led
+    R3: configuration/pullup
+    SW1: programming/reset
+    SW2: programming/boot
+    U5: memory/flash
+69c69d:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R4
+      - R5
+    - Two 22 ohm data branches
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 carries SPI, analog and reset. JP3 exposes EN and battery access. Y1 clocks
+    the AVR. JP3 pin net 9 taps the battery divider.
+  pattern: mcu_breakout/avr
+  refs:
+    C6: power_supply/bypass
+    IC1: controller/microcontroller/atmega32u4
+    R9: power_supply/enable
+    SW1: programming/reset
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+    Y1: clock/resonator
+6a2490:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ5 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+6a95c0:
+  groups:
+  - - programming/boot
+    - Auto boot
+    - - Q5
+      - R5
+      - R7
+      - R3
+      - R6
+      - C4
+      - S1
+    - DTR and RTS feed separate sections connected to GPIO0 and RESET. Device technology
+      disputed.
+  - - communication/buffer
+    - LED outputs
+    - - IC5
+      - R13
+      - R14
+    - IO21 and IO22 reach S1 and S2 nets through buffers and resistors.
+  hold: Q5 value specifies dual NPN but device and gate pins specify dual N-channel
+    MOSFET. Verify fitted technology.
+  note: JP1 takes two buffered outputs and fused +5V. CH343P reaches UART0 and the
+    GPIO0/reset network. O1 supplies INFRARED while IC2 uses a separate digital audio
+    bus.
+  pattern: lighting_controller/wifi
+  refs:
+    IC5: communication/buffer
+    LED1: indicator/addressable_led
+    O1: communication/infrared
+    PTC1: protection/overcurrent
+    Q5: programming/boot
+    S1: programming/boot
+6b1106:
+  groups:
+  - - indicator/rgb_led
+    - RGB lamp
+    - - U$1
+      - R4
+      - R5
+      - R3
+    - Separate series resistors on the three cathodes.
+  - - programming/reset
+    - Reset
+    - - R1
+      - C1
+    - Reset line bias and local control.
+  note: JP1 brings out UART with DTR reset. JP2 exposes I2C and analog signals, JP3
+    has D3 to D8 and J1 has ISP. ALPHABET shares MOSI and the three LED channels.
+    S1 parallels the supply switch.
+  pattern: wearable/badge
+  refs:
+    C4: analog/reference_filter
+    J1: programming/isp
+    JP1: connector/uart
+    R1: programming/reset
+    S1: power_supply/input_switch
+    S2: power_supply/input_switch
+    SG1: audio/buzzer
+    U$1: indicator/rgb_led
+    U$3: input/contact_array
+6b229a:
+  groups:
+  - - display/panel/oled
+    - OLED support
+    - - OLED1
+      - C5
+      - C6
+      - C9
+      - C10
+      - R2
+      - R3
+      - R4
+    - C5 and C6 are flying capacitors. VCOMH, VCC and IREF return separately.
+  hold: U2 SPX3819M5-L-5-0 value differs from the MIC5219 symbol. Confirm variant.
+  note: J2 takes analog, serial, GPIO and MCU reset. TP1 to TP3 expose SPI. D7 is
+    OLED reset while D4 controls panel power. D11 and D13 have series resistors.
+  pattern: display_controller/oled
+  refs:
+    C5: power_supply/flying_capacitor
+    C6: power_supply/flying_capacitor
+    C8: analog/reference_filter
+    J2: connector/microview
+    OLED1: display/panel/oled
+    U2: power_supply/linear_regulator
+    Y2: clock/resonator
+6cb89c:
+  downgrade:
+    JP1: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+    JP3: Castellated and through-hole pad pairs. A simple header match does not describe
+      the full pattern.
+  groups:
+  - - connector/usb
+    - Usb
+    - - X6
+      - R6
+      - R5
+    - Separate CC1 and CC2 returns
+  - - programming/boot
+    - Boot
+    - - B2
+      - R2
+    - Pulldown with high switch
+  - - programming/reset
+    - Reset
+    - - B1
+      - R1
+    - Switch and pull-up
+  note: B2 pulls BOOT0 high and B1 grounds reset. SWCLK0 and SWDIO0 carry SWC and
+    SWD. JP1 includes the bus and JP3 the SPI lines. GND covers IC2 pad 16 and THERMAL.
+  overlay: true
+  pattern: mcu_breakout/ch32
+  refs:
+    B1: programming/reset
+    B2: programming/boot
+    BOOT0: test/contact
+    IC2: controller/microcontroller/ch32v203
+    JP1: connector/castellated
+    JP3: connector/castellated
+    LED1: indicator/addressable_led
+    RST0: test/contact
+    SWCLK0: programming/debug_port
+71320b:
+  groups: []
+  note: JP6 carries I2C and GPIO. JP7 carries SPI and more GPIO, including A0 through
+    A5. RPI1 maps GPIO lines to the A labels, with no ADC here. VHI maps to the 5.0V
+    contacts.
+  pattern: host_adapter/raspberry_pi
+  refs:
+    RPI1: connector/raspberry_pi
+72f6a9:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ9 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+'753580':
+  groups:
+  - - programming/reset
+    - Reset
+    - - R1
+      - C2
+    - DTR to pulled-up reset
+  note: JP1 exposes PC0 to PC5 and both rails. JP2 couples DTR to reset and crosses
+    TXO to RX. J2 provides SPI programming. Both XTAL pins are unassigned.
+  pattern: mcu_breakout/avr
+  refs:
+    C2: programming/reset
+    J1: connector/power
+    JP2: connector/uart
+761f00:
+  groups:
+  - - battery/voltage_sense
+    - Battery divider
+    - - R3
+      - R6
+      - SJ1
+    - 100K legs meet the selectable ADC1 tap.
+  - - memory/flash
+    - SPI3 flash
+    - - U4
+      - SJ2
+      - R1
+    - SSEL bias to 3V3 and a solder link to A4.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U3
+      - R8
+    - PROG resistor to ground sets the charge program.
+  note: JP1 carries ADC, UART and SPI1. JP3 exposes I2C, SPI3 and SWDIO while JP2
+    takes SWCLK. SJ2 selects flash access on A4 and SJ1 links battery sense to A1.
+  pattern: mcu_breakout/wifi
+  refs:
+    R3: battery/voltage_sense
+    SW1: programming/reset
+    U1: controller/module/wiced
+    U3: battery/charger/mcp73831
+    U4: memory/flash
+    X1: connector/battery
+    X2: connector/antenna
+'787475':
+  groups:
+  - - input/illuminated_encoder
+    - Encoder and switch
+    - - SW1
+      - R4
+      - R5
+      - C3
+      - R7
+      - R9
+      - C1
+      - R1
+      - R12
+      - R13
+      - R14
+      - R10
+    - Separate A and B RC legs. RGB returns have series resistors and BLUE_RAW also
+      reaches ground via R10.
+  - - configuration/output_pullup
+    - Interrupt bias
+    - - R11
+      - INT0
+    - Optional 3.3V pull-up on INT.
+  note: J2, J3 and J4 carry I2C. J7 adds BLUE and reset for ISP. J10 exposes reset,
+    J5 exposes INT. JP7 controls address and INT0 controls interrupt bias.
+  pattern: input_controller/i2c
+  refs:
+    J7: programming/isp
+    R11: configuration/output_pullup
+    R8: programming/reset_bias
+    SW1: input/illuminated_encoder
+788d4a:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C3
+      - C7
+    - Capacitive loading on both oscillator pins.
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U2
+      - R5
+    - PROG resistor to ground sets the charge program.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R4
+    - Reset line bias and local control.
+  - - power_supply/diode_or
+    - VIN sources
+    - - D3
+      - D4
+    - VBUS and battery branches meet at VIN.
+  - - programming/boot
+    - Boot button
+    - - S3
+      - R7
+    - P0.13 has a separate pull-up to 3.3V.
+  - - communication/i2c/pullups
+    - Qwiic bias
+    - - R8
+      - R9
+    - P0.08 and P0.11 each have a resistor to 3.3V.
+  note: J2 exposes ADC inputs and reset. J4 and J8 take SWD. J7 includes both NFC
+    signals. J3 takes P0.08 and P0.11 with separate pull-ups. S3 grounds P0.13 and
+    S2 controls regulator enable.
+  pattern: mcu_breakout/bluetooth
+  refs:
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    D3: power_supply/diode_or
+    J1: connector/battery
+    J4: programming/debug_port
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    R8: communication/i2c/pullups
+    S1: programming/reset
+    S2: power_supply/input_switch
+    S3: programming/boot
+    U1: controller/module/mdbt50q
+    U2: battery/charger/mcp73831
+    Y1: clock/crystal
+7c6de6:
+  groups:
+  - - programming/reset
+    - Reset
+    - - SW1
+      - R1
+      - C3
+    - Reset line bias and local control.
+  - - communication/i2c/pullups
+    - Qwiic bias
+    - - R3
+      - R4
+    - ESP_5 and ESP_15 both have pull-ups.
+  note: J1 takes TX and RX. J2 carries analog-capable GPIO and J3 repeats reset. J5
+    uses ESP_5 and ESP_15 with pull-ups. SW2 shares ESP_0/STAT with D1.
+  pattern: mcu_breakout/wifi
+  refs:
+    J1: connector/uart
+    R3: communication/i2c/pullups
+    SW1: programming/reset
+    SW2: programming/boot
+7c83a9:
+  groups:
+  - - programming/boot
+    - Auto boot
+    - - Q1
+      - R7
+      - R8
+      - R5
+      - R1
+      - C2
+      - S1
+      - S2
+    - DTR and RTS reach GPIO0 and RESET through the dual transistor.
+  note: J4 shares the radio SPI bus. J5 takes serial and I2C, shared with J6. J3 is
+    on ANT and JP1 links the U.FL port. RFM_RST has its own bias. CH340C drives DTR
+    and RTS.
+  pattern: radio_gateway/lora
+  refs:
+    J2: connector/antenna
+    Q1: programming/boot
+    R4: programming/reset_bias
+    S2: programming/boot
+    U2: controller/module/esp32
+    U4: communication/radio/rfm95w
+7db4f9:
+  groups:
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2127
+    - Ap2127
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: X1 TIP, switch contacts and three ring or sleeve nets reach distinct GPIO.
+    RING2 maps to RING1, RING1 to RING2 and RING to SLEEVE. Preserve that naming when
+    checking the jack. CONN1 adds I2C.
+  pattern: interface/trrs_usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    RESET0: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+    X1: connector/trrs
+7e6877:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ3 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+7eb748:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ7 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+7ed2bc:
+  downgrade:
+    IC5: Device and symbol disagree. Confirm the fitted component.
+    Q5: Device and symbol disagree. Confirm the fitted component.
+  groups:
+  - - programming/reset
+    - Display reset
+    - - IC5
+      - R8
+      - D4
+      - SJ5
+    - EINK_RESET has its own pull-up and diode link to host reset.
+  - - memory/sram
+    - SPI SRAM
+    - - U4
+      - SJ2
+      - R7
+    - SRAM_CS biased high and linked to GPIO6.
+  - - memory/removable
+    - SD socket
+    - - X1
+      - SJ3
+      - R6
+    - SD_CS biased high and linked to GPIO5.
+  - - power_supply/display_bias
+    - Panel bias
+    - - Q5
+      - L1
+      - R4
+      - D3
+      - C3
+      - C5
+      - D1
+      - D2
+      - C4
+    - GDR controls Q5 with RESE sense. D3 feeds VGH and the C5 pump reaches VGL.
+  - - display/eink
+    - Panel connector
+    - - EINK1
+      - C2
+      - C6
+      - C16
+      - C22
+      - C23
+      - C24
+      - SJ1
+      - R1
+      - SJ4
+    - VDD, VGL/NC, VSH2, VSH1, VSL and VCOM each have separate capacitors.
+  hold: Check IC5 AXP803 value against AXP083 symbol and Q5 IRLML0100 against IRLML2060
+    before reuse.
+  note: SPI host H, I and J select SD, SRAM and display through separate links. K
+    controls D/C. JP1 and JP2 repeat the Feather contacts. BUSY0 exposes display status.
+  pattern: host_shield/feather/eink
+  refs:
+    BUSY0: test/contact
+    EINK1: display/eink
+    IC5: programming/reset
+    MS1: connector/header
+    Q5: power_supply/display_bias
+    SW1: programming/reset
+    U4: memory/sram
+    X1: memory/removable
+7fafdc:
+  groups: []
+  note: Exported TPIDATA0 shares B0 with the LED branch. TPICLK0 accesses B1. RST0
+    and both supply contacts are separate. Original binary pin mappings remain unverified.
+  pattern: wearable/indicator
+  refs:
+    GND0: test/contact
+    PB2: test/contact
+    RST0: test/contact
+    TPICLK0: test/contact
+    TPIDATA0: test/contact
+    VCC0: test/contact
+80430a:
+  groups:
+  - - programming/reset
+    - Reset
+    - - Q1
+      - R6
+      - C3
+    - Manual and serial reset
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+    - Two series legs with D- bias
+  - - power_supply/diode_or
+    - Diode or
+    - - D2
+      - D3
+    - Diode feeds to IC2
+  note: JP2 adds A6 and A7. FTDI0 exposes UART with DTR/RTS reset coupling. USB D-
+    and D+ reach D7 and D2. 12 MHz Y1, diode paths from VBUS and VBAT.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    C3: programming/reset
+    FTDI0: connector/uart
+    Q1: programming/reset
+    Y1: clock/resonator
+84738c:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - level_translation/mosfet/dual_i2c
+    - Bus translation
+    - - U2
+      - R5
+      - R3
+      - R2
+      - R4
+      - JP2
+      - JP1
+    - JP2 connects the 3V3 pull-ups. JP1 connects the 5V pull-ups.
+  - - power_supply/switching_converter/boost/tps613222a
+    - Sensor boost
+    - - U3
+      - L1
+      - C3
+      - C1
+      - C2
+    - The 3V3 inductor reaches SW. C1 and C2 span 5V.
+  - - sensor/gas/mq_series
+    - Sensor divider
+    - - U1
+      - R1
+    - Both B pins reach A0, with R1 returning to ground.
+  - - indicator/status/output
+    - Output
+    - - D1
+      - R6
+    - D0 drives D1 through R6.
+  note: MQ2 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    D1: indicator/status/output
+    K2: programming/updi
+    K4: configuration/address/switch
+    U1: sensor/gas/mq_series
+    U2: level_translation/mosfet/dual_i2c
+    U3: power_supply/switching_converter/boost/tps613222a
+    U4: controller/microcontroller/avr/attiny404
+8499d8:
+  groups:
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: SW1 supplies ROT1, ROT2 and SWITCH. PA06 reaches TOUCH0. SWC0 and SWD0 expose
+    programming while Q2 shorts reset to ground.
+  pattern: input/encoder/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    Q2: programming/reset
+    RST0: test/contact
+    SW1: input/rotary_encoder
+    SWC0: test/contact
+    SWD0: test/contact
+8682bf:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S2
+      - R2
+      - C2
+    - Reset line bias and local control.
+  - - communication/i2c/pullups
+    - A4 and A5 bias
+    - - R1
+      - R3
+    - Separate VCC branches on the SDA and SCL capable pins.
+  note: JP1 takes UART and DTR. JP6 carries SPI, JP7 repeats UART and reset. JP2 reaches
+    A4 and A5 with VCC bias, JP3 and JP4 reach A6 and A7. Q1 lists multiple frequencies.
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    JP1: connector/uart
+    Q1: clock/resonator
+    R1: communication/i2c/pullups
+    S2: programming/reset
+8cdc26:
+  groups:
+  - - battery/charger/mcp73831
+    - Charge program
+    - - U2
+      - SJ1
+      - R5
+      - R7
+    - SJ1 selects separate PROG resistors.
+  - - power_supply/source_selection
+    - Input sources
+    - - Q1
+      - D1
+    - VBUS gates Q1 and feeds INMOSFET through D1.
+  note: JP4 takes serial, SPI, I2C and reset. JP3 brings out analog inputs. The gauge
+    shares I2C. S1 switches INMOSFET to VINPUT. R1 serves the UART and charge LED,
+    R2 serves GPIO and power indication.
+  pattern: mcu_breakout/avr
+  refs:
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    C6: analog/reference_filter
+    D2: indicator/rgb_led
+    D3: indicator/rgb_led
+    J1: connector/battery
+    Q1: power_supply/source_selection
+    R3: communication/usb/series_resistor
+    R4: communication/usb/series_resistor
+    R8: programming/reset_bias
+    S1: power_supply/input_switch
+    U2: battery/charger/mcp73831
+    Y1: clock/resonator
+8df2e0:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ137 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+90b2e4:
+  groups:
+  - - connector/sensor
+    - Sensor
+    - - K1
+      - K2
+      - R1
+      - C1
+    - Parallel biased A0 contacts
+  note: K1 and K2 are parallel external sensor contacts on A0 and ground. R1 and C1
+    condition A0 at PA5. PA4 drives the D0 LED. K4 is UPDI and K6 selects address
+    bits. The external sensor type remains unspecified by these connections.
+  pattern: sensor_breakout/i2c
+  refs:
+    K1: connector/sensor
+    K2: connector/sensor
+    K4: programming/updi
+    K6: configuration/address
+90c707:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C2
+      - C3
+    - Capacitive loading on both oscillator pins.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R1
+    - Reset line bias and local control.
+  note: JP1 brings out UART and I2C. JP2 exposes port F, JP3 port B and J1 ISP. SJ1
+    selects VCC between the two rails. UCAP and AREF have separate capacitors.
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    C4: power_supply/bypass
+    J1: programming/isp
+    R2: communication/usb/series_resistor
+    R3: communication/usb/series_resistor
+    S1: programming/reset
+    SJ1: power_supply/rail_selector
+    Y1: clock/crystal
+91c64b:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 adds DIO1 and JP5 adds DIO2, DIO3 and DIO5. D3_IRQ differs from the 32u4
+    board. TP1 and TP2 expose MCU SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    JP2: connector/antenna
+    R1: power_supply/enable
+    SW1: programming/reset
+    X1: connector/battery
+    X4: connector/antenna
+9483ed:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ5 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+94dc81:
+  groups:
+  - - sensor/optical/infrared
+    - Infrared
+    - - IC2
+      - R4
+    - IROUT via 2.2K
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: IC2 DATA crosses R4 to PA28. USB goes directly to PA24 and PA25. SWC0 and
+    SWD0 expose debug separately from reset.
+  pattern: input/infrared/usb
+  refs:
+    C5: power_supply/bypass
+    IC2: sensor/optical/infrared
+    LED2: indicator/addressable_led
+    Q2: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+97558d:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ131 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+99532e:
+  groups:
+  - - drive/illumination
+    - Four emitters
+    - - Q5
+      - R1
+      - R2
+      - Q1
+      - LED1
+      - Q2
+      - LED2
+      - Q3
+      - LED3
+      - Q4
+      - LED4
+    - Q5 drives four common-base control nodes. Each transistor has a separate LED
+      collector load.
+  hold: Binary Eagle. Verify HYPHEN0 and -0 ground references and original terminal
+    sets.
+  note: ICSP0 shares MOSI with Q5, SCK with LED5 and MISO with R3. S1 pulls RST low
+    and XTL1 spans both oscillator pins.
+  pattern: remote_control/infrared
+  refs:
+    ICSP0: programming/isp
+    Q5: drive/illumination
+    S1: programming/reset
+    XTL1: clock/resonator
+997a33:
+  groups:
+  - - indicator/addressable_led
+    - Addressable led
+    - - LED1
+      - LED2
+    - Data passes from LED1 DO to LED2 DI
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: POT1 wiper goes to PA02. PA07 reaches TOUCH0. USB data is separate from SWCLK
+    and SWDIO. LED1 forwards data to LED2.
+  pattern: input/potentiometer/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    POT1: input/potentiometer
+    Q2: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+999ce6:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ3 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+9b1a52:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C2
+      - C4
+    - Capacitive loading on both oscillator pins.
+  note: JP6 exposes analog inputs, SPI and reset while JP7 carries digital lines and
+    UART. F1 feeds D2 toward RAW. SJ1 links the fused input to VCC. D1 is driven by
+    D14.
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    R5: communication/usb/series_resistor
+    R7: communication/usb/series_resistor
+    Y1: clock/crystal
+9c2947:
+  groups: []
+  note: JP3 pairs D2 with ground. JP4 shares D2 and the two buzzer lines D0 and D1
+    for programming. U2 value names TINY85 in the ATTINY45 device family.
+  pattern: sensor_breakout/water
+  refs:
+    BAT1: battery/coin_cell
+    JP3: connector/sensor
+    JP4: programming/debug_port
+    S1: power_supply/input_switch
+    SG1: audio/buzzer
+    U2: controller/microcontroller/attiny85
+9c99c2:
+  groups:
+  - - configuration/mode
+    - Mode
+    - - SJ1
+      - R5
+    - MODESEL pull-up with ground link.
+  - - configuration/mode
+    - Polarity
+    - - SJ2
+      - R6
+    - POLSEL pull-up with ground link.
+  note: JP1 takes BTN, JP2 has PWM shared with ISP MOSI at JP9 and JP3/4 repeat VCC.
+    A, B and T wipers reach TP1 to TP3. SJ1 and SJ2 set mode and polarity separately.
+  pattern: servo_controller
+  refs:
+    JP9: programming/isp
+    R1: input/potentiometer
+    R2: input/potentiometer
+    R3: input/potentiometer
+    SJ1: configuration/mode
+    SJ2: configuration/mode
+    Y1: clock/resonator
+9dd640:
+  groups:
+  - - power_supply/charge_pump
+    - Charge pump
+    - - IC1
+      - C6
+      - C4
+      - C2
+    - Flying capacitor and separate VIN and 5.0V reservoirs
+  note: JP1 exposes UPDI and NEOPIX_OUT alongside the bus. R2 connects the controller
+    to NEOPIX_OUT at JP3 and X2. V+ at the output connectors is separate from the
+    5.0V pump rail.
+  pattern: lighting/i2c
+  refs:
+    A2: configuration/address
+    R2: drive/series_resistor
+    X2: connector/terminal
+    X3: connector/terminal
+9df1fd:
+  groups:
+  - - power_supply/charge_pump
+    - Charge pump
+    - - U4
+      - C21
+      - C16
+      - C19
+      - C26
+      - C28
+    - C21 flying capacitor and both supply returns
+  - - power_supply/voltage_divider
+    - Voltage divider
+    - - R3
+      - R4
+      - SJ1
+    - Hotplug divider and routing link
+  note: CN1 and X1 both use SCL and SDA. SCL_5V and SDA_5V reach only Q2 and R1. R2
+    and R5 carry eight HSTX lines. SJ1 and SJ2 select hotplug and CEC.
+  overlay: true
+  pattern: host_shield/dvi
+  refs:
+    X1: connector/hdmi
+9e331d:
+  groups:
+  - - drive/backlight
+    - Backlight
+    - - Q1
+      - R2
+    - BL_EN controls the panel anode
+  - - configuration/pulldown
+    - Pulldown
+    - - SJ1
+      - R4
+    - Optional MOSI return
+  note: JP1 and JP2 carry UART and VIN. JP3 and JP4 carry the panel bus with RESET
+    driven by PC3. MCU RST is separate at U$2. R3 sets contrast between 5V and VEE.
+  pattern: display_breakout/uart
+  refs:
+    C1: power_supply/bypass
+    C2: power_supply/bypass
+    JP1: connector/uart
+    JP2: connector/uart
+    JP3: connector/display
+    JP4: connector/display
+    R1: programming/reset_bias
+    R3: input/potentiometer
+    Y1: clock/resonator
+9e3c8c:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y2
+      - C2
+      - C4
+    - Capacitive loading on both oscillator pins.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R3
+      - R1
+    - Separate CC1 and CC2 resistors to ground.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R2
+    - Reset line bias and local control.
+  note: J4 takes analog inputs, SPI and reset. J3 includes UART and the Qwiic pair
+    on D2 and D3. JP14 exposes USB data before the resistors. JP4 selects VCC from
+    RAW or 3.3V.
+  overlay: true
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    JP4: power_supply/rail_selector
+    R3: communication/usb/cc_pulldown
+    R8: communication/usb/series_resistor
+    R9: communication/usb/series_resistor
+    S1: programming/reset
+    Y2: clock/crystal
+9f97d4:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D5
+      - D6
+    - Separate VIN and VBAT paths
+  - - programming/reset
+    - Reset
+    - - SW1
+      - C5
+      - R4
+      - D1
+    - EN switch and RC with external diode
+  note: JP1 has UART and VIN. JP2 carries RESET_5V through D1 to EN. JP5 adds GPIO0
+    and RXD_5V. SW2 grounds GPIO0 independently of SW1 reset.
+  pattern: mcu_breakout/esp32
+  refs:
+    C2: power_supply/bypass
+    D1: level_translation/diode
+    D2: level_translation/diode
+    JP1: connector/uart
+    SW1: programming/reset
+    SW2: programming/boot
+    X2: connector/battery
+a04f90:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ131 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+a16cb4:
+  groups:
+  - - audio/amplifier
+    - Amplifier
+    - - IC1
+      - R1
+      - R2
+      - C2
+      - J1
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - C4
+      - C5
+      - J2
+    - Input follower and output amplifier share one LM358
+  - - power_supply/linear_regulator/lm7805
+    - Lm7805
+    - - U1
+      - C1
+      - C3
+    - VCC and 5V reservoir capacitors
+  hold: Original layer 20 spans x 0 to 160 mm. RV1 to RV5 lie outside at negative
+    x. The Teensy placeholder is also outside. Verify intended placement before reuse.
+  note: J1 couples through C2 to the VREF-biased follower. IC1A receives AUDIO-OUT
+    and drives J2 through C5. U$1 maps wipers to A1, A7, A6, A3 and A2 and uses the
+    left line contacts.
+  pattern: audio/pedal
+  refs:
+    U$1: connector/teensy
+    U1: power_supply/linear_regulator/lm7805
+a3a917:
+  groups:
+  - - programming/boot
+    - Boot
+    - - Q1
+      - R4
+      - Q2
+      - R5
+    - Cross-coupled DTR and RTS branches
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - SJ1
+    - PROG resistor and battery link
+  - - communication/usb_uart/cp2104
+    - Cp2104
+    - - IC1
+      - R11
+    - Series resistor on USB_RX
+  note: JP1 carries UART, SPI and reset. JP3 repeats SPI and adds I2C and GPIO0. Q1
+    and Q2 link CP2104 DTR and RTS to reset and GPIO0. SJ1 separates the charger from
+    VBAT.
+  pattern: mcu_breakout/esp8266
+  refs:
+    R1: configuration/pullup
+    R6: configuration/pulldown
+    R7: power_supply/enable
+    R9: configuration/pullup
+    SW2: programming/reset
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+    X2: controller/microcontroller/esp8266
+a3d564:
+  groups: []
+  note: J6 shares the two bus signals and MISO with joystick SELECT. R8 pulls reset
+    high. S1 provides independent horizontal and vertical wipers.
+  pattern: input/joystick/i2c
+  refs:
+    J6: programming/debug_port
+    R8: programming/reset_bias
+    S1: input/joystick
+a40f06:
+  downgrade:
+    K1: Board ANT contact and ground lands cannot verify a cable assembly.
+    K8: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - battery/backup
+    - GNSS backup
+    - - K3
+      - D2
+      - D1
+    - The coin cell and 3V3 reach V_BCKP through separate diodes.
+  - - programming/reset
+    - GNSS reset
+    - - Q1
+      - R2
+      - R6
+    - RESET reaches the base via R2. R6 returns the base to ground.
+  note: K5 and K7 carry I2C. K6 takes UPDI, K8 controls ADD1 to ADD3 and K1 carries
+    ANT. PPS reaches U5 and D4 via JP4. UART signals pass through R1 and R3.
+  pattern: gnss_receiver/i2c
+  refs:
+    K1: connector/antenna
+    K3: battery/backup
+    K6: programming/updi
+    K8: configuration/address/switch
+    Q1: programming/reset
+    R5: configuration/pulldown
+    U2: communication/gnss/l86
+a43969:
+  groups:
+  - - input/potentiometer
+    - Potentiometer
+    - - R1
+      - C1
+      - C2
+    - Two filtered wipers
+  note: K1 and K3 share the pulled-up bus. K2 provides UPDI. K4 selects three address
+    lines. Slider outputs OUTA and OUTB reach PA4 and PA5 with individual capacitors.
+  pattern: input/potentiometer/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    R1: input/potentiometer
+a4d0c8:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+    - USB data resistors and D- pull-up
+  - - power_supply/diode_or
+    - Diode or
+    - - D2
+      - D3
+    - VBUS and VBAT to IC2
+  note: CN3 exposes reset, B3 and B4 sharing USB through R1 and R2. CN4 gives B0 to
+    B2 and the local supply. JP1 and JP2 give VBUS and VBAT. Both feed the regulator
+    via diodes.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    Q1: programming/reset
+a8a860:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R1
+      - C6
+    - Reset line bias and local control.
+  hold: Review the 107 copper-only groups in the prototype area before whole-board
+    reuse.
+  note: JP1 carries analog inputs, JP4 and JP5 bring out digital lines, JP3 takes
+    ISP and JP7 takes UART with RTS reset coupling. JP2 repeats reset and supply contacts.
+  overlay: true
+  pattern: mcu_breakout/avr
+  refs:
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    IC3: power_supply/linear_regulator/7805
+    J1: connector/power
+    JP3: programming/isp
+    JP7: connector/uart
+    PWR_SEL0: power_supply/rail_selector
+    S1: programming/reset
+    U$2: connector/arduino
+    X1: clock/resonator
+ab207e:
+  groups:
+  - - programming/reset
+    - Reset
+    - - RESET0
+      - R8
+      - C5
+    - Reset line bias and local control.
+  note: AD0 carries analog inputs including AD4/SDA and AD5/SCL. AD1 exposes SPI and
+    IOL0 has the UART. POWER1 exposes reset and supply rails. VSELECT0 sets VCCIO.
+    R2 serves the TX, RX, power and SCK LEDs. The USB bridge uses DTR to pulse reset.
+  pattern: mcu_breakout/avr
+  refs:
+    C10: power_supply/bypass
+    C4: analog/reference_filter
+    C6: power_supply/bypass
+    R11: analog/series_resistor
+    RESET0: programming/reset
+    VSELECT0: power_supply/rail_selector
+    Y2: clock/resonator
+ab3b8c:
+  groups:
+  - - power_supply/diode_or
+    - Battery or USB
+    - - D1
+      - D2
+    - VBAT and VBUS meet at VHIGH.
+  note: B0 and B2 expose SDA/TX and SCL/RX. B1 exposes D1/A0. PWR0 is on D13. SWD
+    pads and TP1 reset are separate. VBAT0 sees switched VOUT.
+  pattern: mcu_breakout/wearable
+  refs:
+    C3: power_supply/bypass
+    CN1: connector/battery
+    D1: power_supply/diode_or
+    LED1: indicator/addressable_led
+    SW1: power_supply/input_switch
+    SWC0: test/contact
+    SWD0: test/contact
+    TP1: test/contact
+abd199:
+  groups:
+  - - indicator/addressable_led
+    - Two pixels
+    - - LED2
+      - LED1
+    - NEOPIX enters LED2 first.
+  note: APDS-9960 shares SCL and SDA with IC3 and has a dedicated INT line. TP1 and
+    TP2 are touch inputs. SWC0, SWD0 and RST0 expose programming signals.
+  pattern: sensor_interface/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+    TP1: input/touch
+    TP2: input/touch
+abde34:
+  groups: []
+  note: SI7211 OUT reaches U2 PA4. K1 and K3 expose the controller bus with R1 and
+    R2 pull-ups. K2 is UPDI access and K4 grounds selected ADD lines.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/magnetic/si7211
+ac050a:
+  groups:
+  - - power_supply/load_switch
+    - Output enable
+    - - U1
+      - R1
+      - R2
+      - C6
+      - C7
+    - A3 controls enable while A4 monitors the flag.
+  - - analog/rc_filter
+    - FSK receive
+    - - C13
+      - C11
+      - D4
+      - D5
+      - R5
+      - R7
+    - A1 has dual-rail bias, clamps and AC coupling from the left tip.
+  - - power_supply/filter
+    - Analog supply
+    - - FB1
+      - C2
+    - The ferrite separates VDDANA from 3.3V.
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C15
+      - C16
+    - Capacitive loading on both oscillator pins.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R10
+    - Reset line bias and local control.
+  note: J2 is a TRRS connector carrying SCL, SDA and switched VOUT. J3 TIP-LEFT couples
+    into A1. TP1 to TP3 expose SWD and reset. TP7 and TP8 take serial. SPI is local
+    to the flash.
+  pattern: controller/audio
+  refs:
+    C1: power_supply/bypass
+    C13: analog/rc_filter
+    C3: power_supply/bypass
+    C5: power_supply/bypass
+    C8: power_supply/bypass
+    FB1: power_supply/filter
+    J2: connector/audio
+    J3: connector/audio
+    S1: programming/reset
+    U1: power_supply/load_switch
+    Y1: clock/crystal
+ad1466:
+  groups:
+  - - drive/low_side_transistor
+    - Tag indication
+    - - Q1
+      - R7
+      - D2
+      - R8
+      - LS1
+      - JP9
+    - LED_BUZZ reaches the base through R7. JP9 links the buzzer branch.
+  - - configuration/output_pullup
+    - Interrupt bias
+    - - R1
+      - JP8
+    - JP8 selects the INT pull-up.
+  note: J1 and J6 expose the antenna pair. J8 adds MISO and reset to the shared I2C
+    lines. J5 takes INT and J7 takes reset. DATA_UART and TAG_IN_RANGE run between
+    reader and MCU.
+  pattern: rfid_reader/i2c
+  refs:
+    J8: programming/isp
+    JP7: configuration/address
+    LS1: audio/buzzer
+    Q1: drive/low_side_transistor
+    R1: configuration/output_pullup
+    R2: programming/reset_bias
+    U2: communication/rfid
+ae0438:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X3
+      - C2
+      - C3
+    - 16 MHz with two 18pF loads
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - USB0
+      - R1
+      - R2
+    - Shared data pair with 22 ohm branches
+  - - drive/backlight
+    - Backlight
+    - - T1
+      - R7
+    - Red channel
+  - - drive/backlight
+    - Backlight
+    - - T2
+      - R6
+    - Green channel
+  - - drive/backlight
+    - Backlight
+    - - T3
+      - R5
+    - Blue channel
+  hold: Verify IC2 AT90USB162 against the ATMEGA32U2 device mapping.
+  note: JP1 DB0 to DB3 are singleton nets. CN3 exposes RX, ISP6 handles programming
+    and U$1 adds TX, reset and GPIO. IC2 is marked AT90USB162 on an ATMEGA32U2 symbol.
+  overlay: true
+  pattern: display_breakout/usb_uart
+  refs:
+    CN3: connector/uart
+    F1: protection/fuse
+    IC2: controller/microcontroller/at90usb162
+    ISP6: programming/debug_port
+    T1: analog/transistor
+    T2: analog/transistor
+    T3: analog/transistor
+    USB0: connector/usb
+afccff:
+  groups:
+  - - indicator/parallel
+    - Parallel
+    - - LED1
+      - LED9
+      - LED10
+    - Shared LED1 drive
+  - - indicator/parallel
+    - Parallel
+    - - LED2
+      - LED7
+      - LED8
+    - Shared LED2 drive
+  - - indicator/parallel
+    - Parallel
+    - - LED3
+      - LED4
+      - LED5
+    - Shared LED3 drive
+  note: U4 shares MOSI, MISO and SCK with LED1, LED2 and yellow LED6 branches. JP1
+    carries supply and ground only.
+  pattern: lighting/avr
+  refs:
+    JP1: connector/power
+b20c55:
+  groups:
+  - - indicator/addressable_led
+    - Addressable led
+    - - LED1
+      - LED2
+      - LED3
+      - LED4
+    - NEOPIX serial chain
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: USB reaches IC3 directly. PA05 starts the four-pixel chain. PA03 and PA07
+    carry TOUCH1 and TOUCH2 independently of the SWD contacts.
+  pattern: lighting/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED4: indicator/addressable_led
+    Q2: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+b247a9:
+  groups:
+  - - connector/sensor
+    - Sensor
+    - - K1
+      - K2
+      - R1
+      - C1
+    - Parallel biased A0 contacts
+  note: K1 and K2 are parallel external sensor contacts on A0 and ground. R1 and C1
+    condition A0 at PA5. PA4 drives the D0 LED. K4 is UPDI and K6 selects address
+    bits. The external sensor type remains unspecified by these connections.
+  pattern: sensor_breakout/i2c
+  refs:
+    K1: connector/sensor
+    K2: connector/sensor
+    K4: programming/updi
+    K6: configuration/address
+b2ad74:
+  groups:
+  - - programming/reset
+    - Reset
+    - - IC4
+      - R4
+    - Panel reset supervisor and pull-up
+  - - drive/backlight
+    - Backlight
+    - - Q1
+      - R1
+    - LEDK return
+  - - audio/amplifier
+    - Amplifier
+    - - U5
+      - VR2
+      - C13
+      - R13
+      - C9
+      - R12
+    - Trimmer and two AC input legs
+  - - protection/clamp
+    - Clamp
+    - - D1
+      - R5
+    - A2 series and shunt branch
+  - - protection/clamp
+    - Clamp
+    - - D2
+      - R2
+    - A1 series and shunt branch
+  hold: Verify IC4 APX803-SAG value against the AXP083-SAG reset supervisor symbol.
+  note: TP10 through TP13 carry SCK, MOSI, CS and D/C. TP6 controls LEDK. TP9 feeds
+    the trimmer and PAM8302. U$1 presents both speaker outputs.
+  pattern: host_shield/display
+  refs:
+    C1: power_supply/bypass
+    C15: power_supply/bypass
+    D1: protection/clamp
+    D2: protection/clamp
+    IC4: programming/reset/supervisor
+    LEFT0: connector/contact
+    RIGHT0: connector/contact
+    TFT2: display/panel
+    U$1: connector/audio
+b2ff23:
+  groups:
+  - - display/segment
+    - Segment
+    - - LED1
+      - R3
+      - R4
+      - R2
+      - R6
+      - R7
+      - R8
+      - R9
+      - R10
+    - Eight resistors including the decimal point
+  - - programming/reset
+    - Reset
+    - - R1
+      - C3
+    - Reset from JP11
+  note: JP2 and JP7 repeat SDA and SCL. JP11 couples reset via C3 beside UART. JP12
+    provides SPI, reset and ADC6/7. R2 and R8 also serve colon and apostrophe cathodes.
+  pattern: display_breakout/serial
+  refs:
+    C3: programming/reset
+    JP11: connector/uart
+    LED1: display/segment
+b41db7:
+  groups:
+  - - audio/amplifier
+    - Amplifier
+    - - IC1
+      - R1
+      - R2
+      - C2
+      - J1
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - C4
+      - C5
+      - J2
+    - Input follower and output amplifier share one LM358
+  - - power_supply/linear_regulator/lm7805
+    - Lm7805
+    - - U1
+      - C1
+      - C3
+    - VCC and 5V reservoir capacitors
+  hold: Original layer 20 spans x 0 to 160 mm. RV1 to RV5 lie outside at negative
+    x. Verify intended placement before reuse.
+  note: J1 couples through C2 to the VREF-biased follower. IC1A receives AUDIO-OUT
+    and drives J2 through C5. Wipers N$22 to N$26 have no host endpoints.
+  pattern: audio/pedal
+  refs:
+    U1: power_supply/linear_regulator/lm7805
+b4b4d2:
+  groups:
+  - - configuration/address
+    - Address
+    - - R5
+      - SJ2
+      - SJ3
+      - SJ4
+      - SJ5
+    - Four selectable ground returns
+  note: JP1 adds INT and UPDI. X1 carries A and B plus five separate switch lines.
+    R5 provides four address returns via SJ2 through SJ5.
+  pattern: input/encoder/i2c
+  refs:
+    R3: programming/updi_bias
+    X1: input/rotary_encoder
+b5d738:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D5
+      - D6
+    - Separate VIN and VBAT paths
+  - - programming/reset
+    - Reset
+    - - SW1
+      - R4
+      - D1
+    - Reset switch and diode input
+  note: JP1 exposes UART. JP4 carries RESET_5V via D1, ADC and CH_PD. JP5 carries
+    LDO_EN and GPIO0. SW2 grounds GPIO0 independently of reset.
+  pattern: mcu_breakout/esp8266
+  refs:
+    C2: power_supply/bypass
+    D1: level_translation/diode
+    D2: level_translation/diode
+    JP1: connector/uart
+    R1: configuration/pullup
+    R3: power_supply/enable
+    R6: configuration/pulldown
+    R7: configuration/pullup
+    SW1: programming/reset
+    SW2: programming/boot
+    U1: power_supply/linear_regulator/spx3819
+    X1: controller/microcontroller/esp8266
+b5deec:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R1
+      - C1
+    - Serial reset coupling
+  - - audio/amplifier/lm386
+    - Lm386
+    - - U1
+      - C12
+      - R2
+      - C7
+      - C9
+      - C10
+      - R5
+      - C11
+      - JP4
+      - C8
+      - U3
+      - R3
+    - Gain network, input wiper and AC-coupled output
+  note: JP2 exposes SDA, SCL, RST and AOUT for a module. JP12 carries A0 to A3 and
+    D9 to D10. JP1 DTR acts on MCU RESET independently of JP2 RST. U3 also switches
+    RAW to VIN.
+  pattern: radio/fm
+  refs:
+    C1: programming/reset
+    J1: connector/power
+    JP1: connector/uart
+    JP2: connector/module
+    JP3: connector/power
+    JP4: connector/audio
+    U1: audio/amplifier/lm386
+    U2: input/rotary_encoder
+    U3: input/potentiometer
+    U5: power_supply/linear_regulator
+b6d224:
+  groups:
+  - - communication/usb
+    - USB data network
+    - - X1
+      - D1
+      - D2
+      - R1
+      - R2
+      - R3
+    - Two clamped series paths, one pull-up to 5.0V.
+  note: X2 exposes the target VDDIO and LV programming lines. U2 separates HV and
+    LV sides while R6 connects MISO-HV to PB2. PB3 and PB4 reach the USB clamps.
+  overlay: true
+  pattern: programmer/avr
+  refs:
+    D1: protection/zener
+    D2: protection/zener
+    R5: programming/reset_bias
+    U2: communication/buffer
+    X1: communication/usb
+    X2: programming/isp
+b8852d:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - Q1
+      - C2
+      - C4
+    - Two 18pF loads
+  - - communication/usb_filter
+    - Usb filter
+    - - X1
+      - R1
+      - R2
+      - D1
+      - D2
+      - R3
+    - Series resistors, clamps and pull-up
+  hold: Check reversed X1 symbol functions against USB-A-H physical pad orientation
+    before reuse.
+  note: JP9 and JP12 carry target RST. SJ2 separates target power and SJ1 links RESET
+    to RST. X1 maps symbol VBUS to GND pad, GND to VBUS pad and exchanges data signs.
+  pattern: programmer/avr
+  refs:
+    C2: clock/load_capacitor
+    D1: protection/zener
+    D2: protection/zener
+    JP12: programming/debug_port
+bda88a:
+  downgrade:
+    IC1: NCP1402 value on an NCP1400 symbol.
+  groups:
+  - - power_supply/switching_converter/boost/ncp1402
+    - Input boost
+    - - IC1
+      - L1
+      - D1
+    - LX joins L1 from VIN and D1 to VCC.
+  - - programming/reset
+    - Reset
+    - - R2
+      - C2
+    - Reset line bias and local control.
+  - - indicator/activity
+    - LED and links
+    - - LED2
+      - R1
+      - JP6
+      - JP7
+    - Two links span the LED. Fitted state unknown.
+  - - indicator/activity
+    - LED and links
+    - - LED3
+      - R3
+      - JP8
+      - JP10
+    - Two links span the LED. Fitted state unknown.
+  hold: Confirm IC1 NCP1402 value against NCP1400 library device before reuse.
+  note: JP9 takes serial and DTR reset. SPI pins serve the LCD alongside D4, D7 and
+    D8. R4 controls contrast. A1 reaches TMP36 while A0 senses the divider. U1 pads
+    19 and 22 are singletons.
+  overlay: true
+  pattern: display_controller/lcd
+  refs:
+    C1: analog/reference_filter
+    IC1: power_supply/switching_converter/boost/ncp1402
+    JP9: connector/uart
+    LED2: indicator/activity
+    LED3: indicator/activity
+    Q1: drive/backlight
+    R2: programming/reset
+    R4: input/potentiometer
+    SG1: audio/buzzer
+    Y1: clock/resonator
+bf542b:
+  groups:
+  - - audio/filter
+    - Stereo RC
+    - - R1
+      - C1
+      - R2
+      - C2
+      - X1
+    - MOSI and MISO feed independent RC branches into the audio jack.
+  hold: Binary Eagle. Confirm the HYPHEN0 and -0 ground aliases and source topology.
+  note: ISP0 exposes programming signals also used by X1 audio and the right eye drive.
+    ON/OFF0 pulls RST to ground.
+  pattern: wearable/audio
+  refs:
+    ISP0: programming/isp
+    ON/OFF0: programming/reset
+    R1: audio/filter
+    X1: connector/audio
+c07e74:
+  groups:
+  - - programming/reset
+    - Reset
+    - - RESET0
+      - R8
+      - C5
+    - Reset line bias and local control.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R1
+      - R5
+    - Separate CC1 and CC2 resistors to ground.
+  - - power_supply/voltage_sense
+    - VBUS detect
+    - - R6
+      - R3
+    - VBUS_DETECT tap for U3.
+  note: AD0 carries analog inputs including AD4/SDA and AD5/SCL. AD1 exposes SPI and
+    IOL0 has the UART. POWER1 exposes reset and supply rails. VSELECT0 sets VCCIO.
+    R2 serves the TX, RX, power and SCK LEDs. CONN1 shares the I2C pair. USB-C adds
+    CC bias and VBUS detection.
+  pattern: mcu_breakout/avr
+  refs:
+    C10: power_supply/bypass
+    C4: analog/reference_filter
+    C6: power_supply/bypass
+    R1: communication/usb/cc_pulldown
+    R11: analog/series_resistor
+    R6: power_supply/voltage_sense
+    RESET0: programming/reset
+    VSELECT0: power_supply/rail_selector
+    Y2: clock/resonator
+c112c8:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ6 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+c12373:
+  groups:
+  - - indicator/addressable_led
+    - Addressable led
+    - - LED1
+      - LED2
+      - LED3
+      - LED4
+    - Four serial pixels starting at NEO_IN
+  - - configuration/address
+    - Address
+    - - R5
+      - SJ2
+      - SJ3
+      - SJ5
+      - SJ1
+    - Four address options
+  note: JP1 and JP5 expose INT and UPDI. POT1 drives AIN. R5 gives four optional address
+    returns, and R2 biases the pixel chain.
+  pattern: input/potentiometer/i2c
+  refs:
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED4: indicator/addressable_led
+    POT1: input/potentiometer
+    R7: programming/updi_bias
+    SJ1: configuration/address
+    SJ5: configuration/address
+c201c3:
+  groups:
+  - - power_supply/diode_or
+    - VOUT
+    - - D2
+      - D3
+    - VBUS and VBAT meet at VOUT.
+  note: JP3 exposes RX/SCK, TX/MOSI, battery and reset. JP4 carries SDA, SCL/MISO
+    and analog inputs. SWC0 and SWD0 connect to PA30 and PA31.
+  pattern: mcu_breakout/samd
+  refs:
+    BAT0: connector/battery
+    C3: power_supply/bypass
+    D2: power_supply/diode_or
+    LED1: indicator/addressable_led
+    SWC0: test/contact
+    SWD0: test/contact
+c29c2f:
+  groups:
+  - - sensor/current/ina169
+    - Ina169
+    - - U2
+      - RSHUNT0
+      - R2
+    - Shunt across sense inputs and OUT load to ground
+  - - indicator/charlieplex
+    - Charlieplex
+    - - L1
+      - L2
+      - L3
+      - L4
+      - L5
+      - L6
+      - R1
+      - R3
+      - R6
+    - Six LEDs across three controller branches
+  note: X2 and X3 share D+ and D-. The shunt separates VBUS from VIN-. OUT reaches
+    JP1 and IC3 PB3. JP2 exposes TX, MOSI, SCK and reset for access to the controller.
+  pattern: sensor_breakout/current
+  refs:
+    C8: power_supply/bypass
+    X3: connector/usb
+c3475d:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - X3
+      - C2
+      - C3
+    - Capacitive loading on both oscillator pins.
+  - - power_supply/voltage_sense
+    - VCC monitor
+    - - R8
+      - R9
+    - A5 senses a fraction of VCC.
+  - - power_supply/input_switch
+    - Battery switch
+    - - T1
+      - R7
+      - D2
+      - ON/OFF0
+    - R7 biases the gate to the source. The switch grounds the gate.
+  note: JP1 provides SPI and reset. BOOT0 grounds RST. The tabs expose PD0/PD1 and
+    UART. A5 senses VCC. X3 has two loads and CN1 is Mini-B.
+  pattern: mcu_breakout/wearable
+  refs:
+    BATT0: connector/battery
+    BOOT0: programming/reset
+    JP1: programming/isp
+    L1: protection/overcurrent
+    ON/OFF0: power_supply/input_switch
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    R8: power_supply/voltage_sense
+    T1: power_supply/input_switch
+    X3: clock/crystal
+c34e50:
+  groups: []
+  note: AM312 REL reaches PA5 while D0 at PA4 drives D1. K1 and K3 share SDA and SCL,
+    K2 exposes UPDI and K4 selects address bits. Check K5 separately against the board.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U2: sensor/motion/am312
+c39d42:
+  groups:
+  - - power_supply/charge_pump
+    - Charge pump
+    - - IC1
+      - C6
+      - C4
+      - C2
+    - C6 spans C+ and C-, VIN and 5.0V have separate reservoirs
+  - - input/joystick
+    - Joystick
+    - - X2
+      - R2
+      - R5
+      - R3
+      - R4
+    - Four axis returns to ground
+  note: JP1 adds IRQ and UPDI to the bus. X2 returns four buttons and four axes to
+    X1. R6 spans bus bias, UPDI and the IRQ LED, across VIN and 5.0V.
+  pattern: input/joystick/i2c
+  refs:
+    X2: connector/gameport
+c5c9af:
+  groups:
+  - - input/touch
+    - Key resistors
+    - - R1
+      - R3
+      - R4
+      - R5
+      - R6
+      - R7
+      - R8
+      - R9
+      - R17
+      - R18
+      - R19
+      - R20
+      - R21
+    - The shared D2 line couples separately to each input.
+  - - battery/holder
+    - Cell pair
+    - - BAT1
+      - BAT2
+    - BAT1 negative feeds BAT2 positive.
+  - - programming/reset
+    - Reset
+    - - R2
+      - C2
+    - Reset line bias and local control.
+  note: D2 fans out through thirteen resistors including the ISP signals on J1. JP9
+    takes serial and DTR while JP1 links its supply. R11 sets A3. The XTAL2 pad is
+    a singleton.
+  overlay: true
+  pattern: audio/piano
+  refs:
+    BAT1: battery/holder
+    BAT2: battery/holder
+    C1: analog/reference_filter
+    J1: programming/isp
+    JP9: connector/uart
+    R1: input/touch
+    R11: input/potentiometer
+    R2: programming/reset
+    S1: power_supply/input_switch
+    SP1: audio/output
+c6a3c4:
+  groups: []
+  note: S1 switches BAT1 positive to VCC. Four sew-tab pairs carry LED drive and ground.
+    LED2+ reaches 5_LED+ and LED3+ reaches 3_LED+ despite the different numbering.
+  pattern: wearable/indicator
+  refs:
+    BAT1: battery/coin_cell
+    S1: power_supply/input_switch
+c822b8:
+  downgrade:
+    J4: Measured 1.27 mm debug header. Reject 2.54 mm match.
+  groups:
+  - - programming/reset
+    - Reset
+    - - S2
+      - R4
+    - Reset line bias and local control.
+  - - power_supply/source_selection
+    - VIN1 input
+    - - Q1
+      - D1
+    - V_USB gates Q1 and feeds VIN1 through D1.
+  note: J4 exposes SWD and reset. J7 takes UART, J3 carries DAC, SPI and GPIO, J1/J2
+    expose I2C. FLASH_CS and the flash data pins are separate from J3. S1 gates VIN.
+  pattern: mcu_breakout/samd
+  refs:
+    C4: power_supply/bypass
+    J4: programming/debug_port
+    J6: connector/battery
+    J7: connector/uart
+    Q1: power_supply/source_selection
+    R2: configuration/chip_select
+    S1: power_supply/input_switch
+    S2: programming/reset
+c89b5c:
+  groups: []
+  note: J1 shares SCL/SCK and SDA/MOSI with ICSP1. ICSP1 adds RST and MISO. R7 biases
+    ADC and R8 biases reset.
+  pattern: sensor_breakout/i2c
+  refs:
+    ICSP1: programming/debug_port
+    J1: connector/i2c/qwiic
+    R8: programming/reset_bias
+ca1156:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - CN1
+      - R1
+      - R2
+      - R3
+    - USB data resistors and D- pull-up
+  - - power_supply/diode_or
+    - Diode or
+    - - D2
+      - D3
+    - VBUS and VBAT to IC2
+  note: CN3 exposes reset, B3 and B4 sharing USB through R1 and R2. CN4 gives B0 to
+    B2 and the local supply. JP1 and JP2 give VBUS and VBAT. Both feed the regulator
+    via diodes.
+  pattern: mcu_breakout/avr
+  refs:
+    BAT0: connector/battery
+    C1: power_supply/bypass
+    Q1: programming/reset
+ca26dd:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R3
+      - C12
+    - Reset line bias and local control.
+  hold: Binary Eagle. Recheck the original schematic and board terminal groups.
+  note: U4 exposes the SD SPI bus and reset. ADXL345 has separate SPI and two interrupts.
+    JP2 takes serial, JP1 exposes PB and PC lines. C12 couples DTR to reset.
+  pattern: sensor_evaluation/accelerometer
+  refs:
+    BAT1: battery/holder
+    BAT2: battery/holder
+    S1: programming/reset
+    S3: power_supply/input_switch
+    U3: memory/removable
+    U4: programming/isp
+caf987:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C12
+      - C10
+    - Capacitive loading on both oscillator pins.
+  - - programming/reset
+    - Reset
+    - - SW1
+      - R1
+    - Reset line bias and local control.
+  - - programming/boot
+    - Flash select
+    - - SW2
+      - R2
+      - R3
+    - The pulled-up user button has a resistive connection to FLASH_CS.
+  - - communication/dvi
+    - DVI output
+    - - J5
+      - R12
+      - R16
+      - R13
+      - R17
+      - R14
+      - R18
+      - R15
+      - R19
+    - D2, D1, D0 and clock each have two series resistors.
+  hold: J1 pin 5 is grounded in the schematic but has no numbered board pad. Verify
+    the USB footprint.
+  note: J5 takes four differential pairs through eight series resistors. SW2 connects
+    to FLASH_CS via R3. SW1 controls RUN_RST. TP1 reaches SPARE_IO.
+  pattern: display_controller/dvi
+  refs:
+    J5: communication/dvi
+    R4: communication/usb/series_resistor
+    R5: communication/usb/series_resistor
+    SW1: programming/reset
+    SW2: programming/boot
+    U2: power_supply/linear_regulator/ncp115
+    Y1: clock/crystal
+ccb118:
+  groups:
+  - - sensor/optical/tcrt5000
+    - Tcrt5000
+    - - U1
+      - R1
+      - R2
+      - C1
+    - Emitter feed and filtered receiver
+  note: TCRT5000L has separate R1 illumination and R2 sense bias. C1 shunts A0 at
+    PA5. D0 drives D1 from PA4. K2 carries UPDI and K4 selects address bits.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address
+    U1: sensor/optical/tcrt5000
+cdf22b:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ4 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+cdf6ac:
+  groups:
+  - - power_supply/switching_converter/boost/ncp1400
+    - VCC boost
+    - - U3
+      - L1
+      - D4
+    - L1 from VCC_1 and D4 to VCC meet at the switch node.
+  - - power_supply/source_selection
+    - Boost input
+    - - Q1
+      - D1
+    - V_USB gates Q1 and feeds VCC_1 through D1.
+  - - level_translation/mosfet
+    - DTR translation
+    - - Q2
+      - R7
+      - R8
+    - DTR branch biases to VCC and the bridge side to 3.3V.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R3
+      - C4
+    - Reset line bias and local control.
+  hold: Check FTS31XS-U value against FT231XS library device.
+  note: JP2 carries UART and reset, JP3 takes SPI and analog, JP5 adds A6 and A7.
+    JP8 repeats UART. Q2 translates DTR before C4. Q1 and D1 select the boost input.
+  pattern: mcu_breakout/avr
+  refs:
+    C5: analog/reference_filter
+    JP7: connector/battery
+    Q1: power_supply/source_selection
+    Q2: level_translation/mosfet
+    S1: programming/reset
+    U3: power_supply/switching_converter/boost/ncp1400
+    Y1: clock/resonator
+cfb632:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R4
+      - R5
+    - Two 22 ohm data branches
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 adds DFU and SPI. TP2 carries BLE SWDIO while TP3 marked SWDIO reaches
+    FCTRYRST. Y1 clocks the AVR. JP3 pin net 9 taps the battery divider.
+  pattern: mcu_breakout/avr
+  refs:
+    C6: power_supply/bypass
+    IC1: controller/microcontroller/atmega32u4
+    R9: power_supply/enable
+    SW1: programming/reset
+    U1: communication/radio/bluetooth
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+    Y1: clock/resonator
+d2c3a7:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - X3
+      - R4
+      - R5
+    - Two 22 ohm data branches
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 adds DIO1, JP4 adds DIO2 and DIO3. D7_IRQ and D8_CS service U4. Y1 clocks
+    the AVR. JP3 pin net 9 taps the battery divider.
+  pattern: mcu_breakout/avr
+  refs:
+    ANT0: connector/antenna
+    C6: power_supply/bypass
+    IC1: controller/microcontroller/atmega32u4
+    R1: configuration/pullup
+    R9: power_supply/enable
+    SW1: programming/reset
+    X1: connector/battery
+    X2: connector/antenna
+    Y1: clock/resonator
+d48ffd:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R1
+      - C5
+    - Reset line bias and local control.
+  note: JP2 repeats MLX90614 SCL and SDA with four port C lines. JP1 takes UART and
+    DTR reset. J1 has the separate ISP bus.
+  pattern: sensor_evaluation/infrared
+  refs:
+    J1: programming/isp
+    JP1: connector/uart
+    S1: programming/reset
+d66e53:
+  groups: []
+  note: JP1 carries all four differential pairs plus CK, camera bus, two control lines
+    and CAM_3V3 from CN1. Seven ground contacts converge on two header returns.
+  pattern: passive_adapter/flex
+  refs: {}
+d70410:
+  groups:
+  - - drive/triac
+    - EL A
+    - - U2
+      - U1
+      - R1
+      - R2
+      - R3
+    - EL_A controls U1. U2 switches the branch to JP1.
+  - - drive/triac
+    - EL B
+    - - U4
+      - U3
+      - R4
+      - R5
+      - R6
+    - EL_B controls U3. U4 switches the branch to JP2.
+  - - drive/triac
+    - EL C
+    - - U6
+      - U5
+      - R7
+      - R8
+      - R9
+    - EL_C controls U5. U6 switches the branch to JP3.
+  - - drive/triac
+    - EL D
+    - - U8
+      - U7
+      - R10
+      - R11
+      - R12
+    - EL_D controls U7. U8 switches the branch to JP4.
+  - - drive/triac
+    - EL E
+    - - U10
+      - U9
+      - R13
+      - R14
+      - R15
+    - EL_E controls U9. U10 switches the branch to JP5.
+  - - drive/triac
+    - EL F
+    - - U12
+      - U11
+      - R16
+      - R17
+      - R18
+    - EL_F controls U11. U12 switches the branch to JP6.
+  - - drive/triac
+    - EL G
+    - - U14
+      - U13
+      - R19
+      - R20
+      - R21
+    - EL_G controls U13. U14 switches the branch to JP7.
+  - - drive/triac
+    - EL H
+    - - U16
+      - U15
+      - R22
+      - R23
+      - R24
+    - EL_H controls U15. U16 switches the branch to JP8.
+  - - power_supply/linear_regulator/lm317
+    - INV supply
+    - - U17
+      - R26
+      - R27
+      - R28
+      - R29
+      - C2
+    - Parallel resistor pairs set the INV divider.
+  note: JP10 repeats EL_A to EL_H. Each optocoupler drives a TRIAC and each output
+    has two connector options. HV and HVGND are separate from logic return. SJ1 links
+    RAW and INV.
+  pattern: host_shield/arduino/el
+  refs:
+    C2: power_supply/bypass
+    CHAN_A0: connector/jst
+    CHAN_B0: connector/jst
+    CHAN_C0: connector/jst
+    CHAN_D0: connector/jst
+    CHAN_E0: connector/jst
+    CHAN_F0: connector/jst
+    CHAN_G0: connector/jst
+    CHAN_H0: connector/jst
+    U1: isolation/optocoupler
+    U10: drive/triac
+    U11: isolation/optocoupler
+    U12: drive/triac
+    U13: isolation/optocoupler
+    U14: drive/triac
+    U15: isolation/optocoupler
+    U16: drive/triac
+    U17: power_supply/linear_regulator/lm317
+    U18: connector/arduino
+    U2: drive/triac
+    U3: isolation/optocoupler
+    U4: drive/triac
+    U5: isolation/optocoupler
+    U6: drive/triac
+    U7: isolation/optocoupler
+    U8: drive/triac
+    U9: isolation/optocoupler
+dd3878:
+  groups:
+  - - indicator/addressable_led
+    - Addressable led
+    - - LED1
+      - LED2
+      - LED3
+      - LED4
+    - Four serial pixels starting at NEO_IN
+  - - communication/buffer
+    - Buffer
+    - - IC3
+      - R2
+    - Grounded OE and LED_3V pulldown
+  note: JP1 and JP5 expose INT and both supply domains. TP5 to TP7 carry SWD and reset.
+    SW1 through SW4 map to D through A. IC3 buffers LED_3V to NEO_IN.
+  pattern: input/keypad/i2c
+  refs:
+    IC3: communication/buffer
+    LED1: indicator/addressable_led
+    LED2: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED4: indicator/addressable_led
+    R7: programming/debug_bias
+dd9bc6:
+  groups:
+  - - connector/sensor
+    - Sensor
+    - - K1
+      - K2
+      - R1
+      - C1
+    - Parallel biased A0 contacts
+  note: K1 and K2 are parallel external sensor contacts on A0 and ground. R1 and C1
+    condition A0 at PA5. PA4 drives the D0 LED. K4 is UPDI and K6 selects address
+    bits. The external sensor type remains unspecified by these connections.
+  pattern: sensor_breakout/i2c
+  refs:
+    K1: connector/sensor
+    K2: connector/sensor
+    K4: programming/updi
+    K6: configuration/address
+df672c:
+  groups:
+  - - display/panel
+    - Panel
+    - - OLED1
+      - R1
+      - C4
+      - C3
+      - C5
+      - C6
+    - IREF bias, two pump capacitors and VCC and VCOMH returns
+  note: JP1 to JP5 select CS, SDIN, SCLK, reset and D/C from J1 and J2. Both headers
+    are marked DNP. C3 and C4 are flying capacitors.
+  pattern: host_shield/display
+  refs:
+    J1: connector/header
+    J2: connector/header
+    OLED1: display/panel
+    R4: configuration/pullup
+df88bd:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 adds DFU to SPI. TP3 and TP4 carry BLE SWD, while TP5 labelled SWDIO reaches
+    FCTRYRST. TP1 and TP2 expose MCU SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    R1: power_supply/enable
+    SW1: programming/reset
+    U1: communication/radio/bluetooth
+    X1: connector/battery
+e11881:
+  downgrade:
+    Q5: Value and symbol differ.
+  groups:
+  - - power_supply/display_bias
+    - Panel bias
+    - - Q5
+      - L1
+      - R6
+      - D5
+      - C6
+      - C8
+      - D3
+      - D4
+      - C7
+    - GDR controls Q5 with RESE sense. D5 feeds VGH and C8 pumps VGL.
+  - - display/eink
+    - Panel connector
+    - - EINK2
+      - C5
+      - C10
+      - C16
+      - C22
+      - C23
+      - C24
+      - R7
+    - Separate panel bias capacitors and A6 chip select pull-up.
+  - - audio/amplifier
+    - Speaker amplifier
+    - - U5
+      - VR2
+      - C13
+      - R13
+      - C9
+      - R12
+    - A0 feeds the trim and AC coupling. IN_N has a separate RC leg.
+  hold: Check Q5 IRLML0100 value against IRLML2060 symbol before reuse.
+  note: The SCL and SDA tabs carry SCK and MOSI. A3, A6 and A7 provide reset, select
+    and D/C. A0 supplies speaker audio. A1 and A2 reach separate protected JST ports.
+  pattern: host_shield/circuit_playground/eink
+  refs:
+    BUSY0: test/contact
+    C1: power_supply/bypass
+    C15: power_supply/bypass
+    D1: protection/zener
+    D2: protection/zener
+    EINK2: display/eink
+    LEFT0: connector/jst
+    Q5: power_supply/display_bias
+    RIGHT0: connector/jst
+    TP1: test/contact
+    TP14: test/contact
+    TP15: test/contact
+    TP16: test/contact
+    TP17: test/contact
+    TP18: test/contact
+    U$1: connector/audio
+    U5: audio/amplifier
+e2d1f7:
+  groups:
+  - - power_supply/source_selection
+    - Source selection
+    - - Q3
+      - D4
+      - C6
+    - VBUS diode and battery switch at regulator input
+  - - battery/charger
+    - Charger
+    - - U3
+      - R4
+      - C3
+    - PROG return and battery reservoir
+  - - programming/boot
+    - Boot
+    - - Q1
+      - Q2
+      - R13
+      - C4
+      - SW2
+    - DTR and RTS to reset and GPIO0
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R1
+      - R3
+    - VBAT to A13_I35
+  note: JP1 exposes SPI and reset. JP3 adds SDA, SCL and EN. Q1 and Q2 steer CP2104
+    control into reset and GPIO0. A13_I35 taps the battery divider.
+  pattern: mcu_breakout/esp32
+  refs:
+    C4: programming/reset
+    C6: power_supply/bypass
+    R7: power_supply/enable
+    SW2: programming/reset
+    X1: connector/battery
+e2d77b:
+  groups:
+  - - clock/crystal_network
+    - Crystal network
+    - - X2
+      - C2
+      - C4
+    - PA00 and PA01 with two grounded loads
+  - - battery/voltage_sense
+    - Voltage sense
+    - - R3
+      - R6
+    - Battery divider to header
+  - - battery/charger
+    - Charger
+    - - U3
+      - R8
+      - C3
+    - PROG return and battery reservoir
+  note: JP1 has SPI, analog pins and reset. JP3 adds SDA, SCL and enable. TP1 and
+    TP2 expose MCU SWD. JP3 D9 taps the battery divider.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    R1: power_supply/enable
+    SW1: programming/reset
+    U2: power_supply/linear_regulator/spx3819
+    X1: connector/battery
+e2dc2f:
+  groups:
+  - - sensor/light/phototransistor
+    - Light input
+    - - U2
+      - R2
+    - The sensor and resistor divide at LIGHT.
+  - - power_supply/switching_converter/boost/tps61023
+    - Battery boost
+    - - IC1
+      - L1
+      - R3
+      - R7
+    - L1 connects VBAT to SW. FB senses the divided 3.3V rail.
+  - - indicator/addressable_led
+    - Pixel chain
+    - - LED2
+      - LED3
+      - LED4
+      - LED5
+      - LED6
+      - LED7
+    - NEOPIXEL enters LED2 and each output feeds the next input.
+  - - communication/usb/cc_pulldown
+    - USB-C CC bias
+    - - R6
+      - R5
+    - Separate CC1 and CC2 resistors to ground.
+  note: SW1 switches AP_EN and TPS_EN separately. R9 spans I2C, SWC and the LED. CT1
+    to CT4 reach the tabs and CONN1 exposes SCL and SDA. SWC0, SWD0 and RST0 provide
+    debug access.
+  pattern: wearable/badge
+  refs:
+    BATT1: connector/battery
+    C3: power_supply/bypass
+    IC1: power_supply/switching_converter/boost/tps61023
+    IC2: audio/microphone
+    LED2: indicator/addressable_led
+    LED3: indicator/addressable_led
+    LED4: indicator/addressable_led
+    LED5: indicator/addressable_led
+    LED6: indicator/addressable_led
+    LED7: indicator/addressable_led
+    R6: communication/usb/cc_pulldown
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+    U2: sensor/light/phototransistor
+e43785:
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U3
+      - R4
+    - PROG resistor to ground sets the charge program.
+  - - clock/crystal
+    - Crystal and loads
+    - - Y2
+      - C1
+      - C2
+    - Capacitive loading on both oscillator pins.
+  - - power_supply/source_selection
+    - VHI input
+    - - Q3
+      - D1
+    - VBUS reaches VHI through D1 and drives the battery FET gate.
+  note: MS1 exposes ADC, UART, SPI and I2C. NC is on D2. X2 takes SWD and reset. The
+    flash uses separate QSPI lines. R12 spans supply sensing and enable. DCCH inductor
+    L1 is marked DNP.
+  pattern: mcu_breakout/bluetooth
+  refs:
+    C10: analog/reference_filter
+    C7: power_supply/bypass
+    D+0: test/contact
+    D-0: test/contact
+    LED1: indicator/addressable_led
+    MDBT1: controller/module/mdbt50
+    MS1: connector/header
+    Q3: power_supply/source_selection
+    R10: communication/usb/series_resistor
+    R11: communication/usb/series_resistor
+    SW1: programming/reset
+    SWC0: test/contact
+    SWD0: test/contact
+    TP1: test/contact
+    U3: battery/charger/mcp73831
+    X3: connector/battery
+    Y2: clock/crystal
+e43d58:
+  downgrade:
+    IC2: Confirm 74HCT1G125 versus AHC library technology.
+  groups:
+  - - power_supply/diode_or
+    - VMAX
+    - - D1
+      - D4
+    - VBAT and VBUS feed VMAX through separate diodes.
+  hold: Verify IC2 74HCT1G125 against AHC symbol before relying on logic compatibility.
+  note: JP2 exposes UART pins, I2C and buffered D5_OUT at VMAX. The AP2112K takes
+    VMAX from D1 and D4. Y1 is 8 MHz. JP4 brings out SPI, analog inputs and reset.
+    JP1 includes EN.
+  pattern: mcu_breakout/avr
+  refs:
+    C14: analog/reference_filter
+    D1: power_supply/diode_or
+    IC2: communication/buffer
+    R4: communication/usb/series_resistor
+    R5: communication/usb/series_resistor
+    R9: configuration/enable_bias
+    SW1: programming/reset
+    Y1: clock/resonator
+e4681c:
+  groups:
+  - - battery/charger/mcp73831
+    - LiPo charger
+    - - U2
+      - R6
+    - PROG resistor to ground sets the charge program.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R5
+    - Reset line bias and local control.
+  - - power_supply/source_selection
+    - Input supply
+    - - Q1
+      - D2
+    - USB gates the battery FET and feeds U3 through D2.
+  note: J1 takes EN, battery, USB supply and digital lines. J2 takes reset, SPI and
+    analog inputs. J3 pin 3 reaches D11 and pin 4 reaches D1. The serial bridge shares
+    D6, D8, D13 and D14.
+  pattern: mcu_breakout/xbee
+  refs:
+    C19: power_supply/bypass
+    C6: power_supply/bypass
+    C7: power_supply/bypass
+    J4: connector/battery
+    Q1: power_supply/source_selection
+    R1: programming/reset_bias
+    S1: programming/reset
+    U2: battery/charger/mcp73831
+e47843:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D2
+    - VBUS and VBAT to VHIGH
+  note: B0 and B2 expose SDA/TX and SCL/RX. VBAT0 is switched VOUT. TP1 carries reset,
+    SWC0 and SWD0 carry debug. PWR0 is driven by D13.
+  pattern: wearable/samd
+  refs:
+    C3: power_supply/bypass
+    CN1: connector/battery
+    LED1: indicator/addressable_led
+    Q1: programming/reset
+    SW1: power_supply/input_switch
+    SWC0: test/contact
+    SWD0: test/contact
+    TP1: test/contact
+e4f940:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R1
+      - C3
+    - Reset line bias and local control.
+  - - display/seven_segment
+    - Four-digit display
+    - - U3
+      - Q1
+      - R2
+      - Q2
+      - R3
+      - Q3
+      - R4
+      - Q4
+      - R5
+      - Q5
+      - R6
+      - Q6
+      - R7
+      - Q7
+      - R8
+      - Q8
+      - R9
+      - Q9
+      - Q10
+      - Q11
+      - Q12
+    - Eight high-side segments with series resistors and four NPN digit returns.
+  note: JP2 exposes UART, I2C and SPI. JP1 includes the capacitive reset input, JP8
+    takes RST directly and JP13 repeats I2C. SJ1 and SJ2 ground COUNTER and ANALOG
+    independently.
+  pattern: display_controller/seven_segment
+  refs:
+    C1: analog/reference_filter
+    JP1: connector/uart
+    R1: programming/reset
+    U3: display/seven_segment
+e56f1b:
+  groups: []
+  note: X1 clock and data reach the 3.3V side through Q3. R6 biases both domains.
+    TP1, TP2 and TP4 expose SWCLK, SWDIO and reset. TP3 reaches SENSOR.
+  pattern: sensor_breakout/i2c
+  refs:
+    R1: programming/debug_bias
+    TP1: test/contact
+    TP2: test/contact
+    TP3: test/contact
+    TP4: test/contact
+e5aa26:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D3
+    - VHI supply paths
+  - - clock/crystal_network
+    - Crystal network
+    - - Y2
+      - C1
+      - C2
+    - XL1 and XL2 loads
+  - - communication/usb_filter
+    - Usb filter
+    - - X1
+      - R10
+      - R11
+    - Two USB series resistors
+  hold: Verify IC1 74HCT1G125 against the AHC device before relying on logic compatibility.
+  note: JP2 exposes UART, I2C and buffered D5_5V. JP4 exposes SPI, EN and reset. SWC0
+    and SWD0 reach the module. SW2 uses SWITCH independently of reset.
+  pattern: mcu_breakout/bluetooth
+  refs:
+    C1: clock/load_capacitor
+    C2: clock/load_capacitor
+    D+0: test/contact
+    D-0: test/contact
+    IC1: communication/buffer
+    L2: indicator/addressable_led
+    MDBT1: controller/microcontroller/nrf52840
+    R1: power_supply/enable
+    SW1: programming/reset
+    SWC0: test/contact
+    SWD0: test/contact
+e6b25d:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ8 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+e75939:
+  groups:
+  - - connector/sensor
+    - Sensor
+    - - K1
+      - K2
+      - R1
+      - C1
+    - Parallel biased A0 contacts
+  note: K1 and K2 are parallel external sensor contacts on A0 and ground. R1 and C1
+    condition A0 at PA5. PA4 drives the D0 LED. K4 is UPDI and K6 selects address
+    bits. The external sensor type remains unspecified by these connections.
+  pattern: sensor_breakout/i2c
+  refs:
+    K1: connector/sensor
+    K2: connector/sensor
+    K4: programming/updi
+    K6: configuration/address
+e7ebc1:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R1
+      - C1
+    - 100k pull-up and serial coupling
+  note: Y1 spans both MCU oscillator pins. JP1 carries RXI, TXO and a capacitively
+    coupled RST path. Four digit selects and independent COL and AMPM lines drive
+    LED1.
+  pattern: realtime_clock/segment
+  refs:
+    BAT0: battery/coin_cell
+    C1: programming/reset
+    JP1: connector/uart
+    LED1: display/segment
+    R1: programming/reset_bias
+eb0a75:
+  groups:
+  - - programming/reset
+    - Reset
+    - - R2
+      - C2
+    - Reset line bias and local control.
+  note: J2, J3 and J4 expose I2C. J6 takes serial and DTR. J5 exposes ISP signals
+    shared with the SD socket. R3 biases card select. ADR0 grounds ADDR when closed.
+  pattern: data_logger/i2c
+  refs:
+    J1: memory/removable
+    J5: programming/isp
+    J6: connector/uart
+    Q1: clock/resonator
+    R2: programming/reset
+    R3: configuration/chip_select
+eb4900:
+  groups:
+  - - communication/usb_filter
+    - Usb filter
+    - - USB0
+      - R1
+      - R2
+      - R3
+      - D3
+      - D4
+    - Series legs, bias and shunt clamps
+  - - drive/low_side_transistor
+    - Low side transistor
+    - - Q2
+      - R14
+    - B cathodes
+  - - drive/low_side_transistor
+    - Low side transistor
+    - - Q3
+      - R15
+    - G cathodes
+  - - drive/low_side_transistor
+    - Low side transistor
+    - - Q4
+      - R16
+    - R cathodes
+  note: JP2 exposes UART, I2C, reset and SENSOR. ISP0 shares the color drives. Q2,
+    Q3 and Q4 map RED, BLUE and GREEN control names to B, G and R LED pins respectively.
+  pattern: lighting/avr
+  refs:
+    D3: protection/zener
+    D4: protection/zener
+    IC1: controller/microcontroller/atmega
+    ISP0: programming/debug_port
+    Q1: clock/resonator
+ee2afd:
+  groups: []
+  note: JP3 carries UART, I2C and GPIO including 20. JP1 carries UPDI, rails and GPIO
+    12 to 19. R6 serves both bus lines and LEDs. SJ1 selects VCC.
+  pattern: mcu_breakout/avr
+  refs:
+    R1: programming/updi_bias
+    SJ1: power_supply/rail_selector
+ef4e7d:
+  groups:
+  - - power_supply/linear_regulator/lm1117
+    - Adjustable rail
+    - - IC3
+      - R14
+      - R15
+    - ADJ senses the divider from 5V.
+  - - level_translation/mosfet
+    - DTR translation
+    - - Q2
+      - R11
+      - R13
+    - FTDI_DTR has a 3.3V_F pull-up and DTR a 5V pull-up.
+  - - communication/usb_filter
+    - Data filtering
+    - - JP12
+      - R10
+      - R5
+      - C9
+      - C13
+    - Series resistors and separate capacitors on D+ and D-.
+  - - programming/reset
+    - Reset
+    - - S1
+      - R3
+      - C8
+    - Reset line bias and local control.
+  note: JP13 and JP2 share I2C. JP2 includes SPI, JP11 has UART and J2 exposes ISP.
+    J3 INSERT controls Q1 USB supply selection. The VP lands are tied to power or
+    ground.
+  overlay: true
+  pattern: mcu_breakout/avr
+  refs:
+    C1: analog/reference_filter
+    C12: power_supply/bypass
+    C15: power_supply/bypass
+    IC3: power_supply/linear_regulator/lm1117
+    J2: programming/isp
+    J3: connector/power
+    JP12: communication/usb_filter
+    JP2: connector/header
+    Q2: level_translation/mosfet
+    S1: programming/reset
+    VP_0: test/contact
+    VP_1: test/contact
+    VP_10: test/contact
+    VP_11: test/contact
+    VP_12: test/contact
+    VP_13: test/contact
+    VP_14: test/contact
+    VP_15: test/contact
+    VP_16: test/contact
+    VP_17: test/contact
+    VP_18: test/contact
+    VP_19: test/contact
+    VP_2: test/contact
+    VP_20: test/contact
+    VP_21: test/contact
+    VP_22: test/contact
+    VP_3: test/contact
+    VP_4: test/contact
+    VP_5: test/contact
+    VP_6: test/contact
+    VP_7: test/contact
+    VP_8: test/contact
+    VP_9: test/contact
+    Y1: clock/resonator
+f05299:
+  groups:
+  - - indicator/addressable_led
+    - Pixel supply
+    - - LED1
+      - R10
+    - R10 is on LED1 VDD, separate from the NEOPIX data line.
+  - - power_supply/voltage_sense
+    - VCC monitor
+    - - R8
+      - R9
+    - A5 senses a fraction of VCC.
+  - - power_supply/input_switch
+    - Battery switch
+    - - T1
+      - R7
+      - D2
+      - ON/OFF0
+    - R7 biases the gate to the source. The switch grounds the gate.
+  hold: CN1 MiniB value differs from the Micro USB 20329 symbol and package. Verify
+    the connector.
+  note: JP1 provides SPI and reset. BOOT0 grounds RST. The tabs expose PD0/PD1 and
+    UART. A5 senses VCC. Y1 has a grounded centre. LED1 adds a NEOPIX branch.
+  overlay: true
+  pattern: mcu_breakout/wearable
+  refs:
+    BATT0: connector/battery
+    BOOT0: programming/reset
+    JP1: programming/isp
+    L1: protection/overcurrent
+    LED1: indicator/addressable_led
+    ON/OFF0: power_supply/input_switch
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    R8: power_supply/voltage_sense
+    T1: power_supply/input_switch
+    Y1: clock/resonator
+f3be7c:
+  groups:
+  - - drive/illumination
+    - IR output
+    - - Q1
+      - D6
+      - R6
+      - R7
+      - JP3
+    - Pin 5 drives the transistor via JP3 and R7.
+  - - battery/holder
+    - Three cells
+    - - BT1
+      - BT2
+      - BT3
+    - Series string from ground to V_BATT.
+  - - programming/reset
+    - Reset
+    - - S3
+      - R8
+    - Reset line bias and local control.
+  note: J3 and J5 repeat joystick, IR and LED control lines plus reset. J1 spans the
+    IR resistor. JP3 controls the emitter path while JP4 links the receiver to pin
+    3.
+  pattern: game_controller/infrared
+  refs:
+    BT1: battery/holder
+    BT2: battery/holder
+    BT3: battery/holder
+    D3: indicator/bicolor_led
+    Q1: drive/illumination
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    S1: input/joystick
+    S2: power_supply/input_switch
+    S3: programming/reset
+    U1: communication/infrared
+f3fad8:
+  groups:
+  - - sensor/motion/pir
+    - PIR input
+    - - U1
+      - R5
+    - PIR_OUT has a resistor to ground.
+  - - configuration/output_pullup
+    - Interrupt bias
+    - - R11
+      - INT0
+    - Optional 3.3V pull-up on INT.
+  note: J1, J2 and J3 carry I2C. J7 adds SDO and reset for programming. J5 exposes
+    INT. INT0 selects a pull-up while ADR0 controls address. R5 returns PIR_OUT to
+    ground.
+  pattern: sensor_breakout/i2c
+  refs:
+    D2: protection/transient_suppression
+    J7: programming/isp
+    R11: configuration/output_pullup
+    R3: programming/reset_bias
+    U1: sensor/motion/pir
+f501be:
+  groups:
+  - - power_supply/diode_or
+    - Diode or
+    - - D1
+      - D2
+    - VBAT and VBUS feed VHI
+  - - memory/flash
+    - Flash
+    - - U1
+      - R2
+    - FLASH_CS pull-up
+  hold: Verify IC1 74HCT1G125 against the AHC device before relying on logic compatibility.
+  note: JP1 exposes SWD and EN. JP2 brings out buffered D5_5V. JP4 carries SPI independently
+    of U1 flash. SW1 grounds reset.
+  pattern: mcu_breakout/samd
+  refs:
+    C1: power_supply/bypass
+    C6: power_supply/bypass
+    IC1: communication/buffer
+    L2: indicator/addressable_led
+    R1: power_supply/enable
+    SW1: programming/reset
+    U1: memory/flash
+    X1: connector/battery
+f552a2:
+  groups:
+  - - clock/crystal
+    - Crystal and loads
+    - - Y1
+      - C9
+      - C10
+    - Capacitive loading on both oscillator pins.
+  - - clock/crystal_option
+    - Low frequency
+    - - Y2
+      - C13
+      - C14
+      - JP4
+      - JP5
+    - Independent links to P00 and P01.
+  - - radio/antenna
+    - RF matching
+    - - E1
+      - C12
+      - L1
+      - C11
+    - Antenna and ANT each have a shunt capacitor separated by L1.
+  note: J5 takes SWD, P18 and reset. J3 and J4 expose GPIO. JP2/3 select NFC on P09/P10
+    and JP4/5 link the 32.768 kHz crystal to P00/P01. J1 carries P26/P27 with selectable
+    supply.
+  pattern: mcu_breakout/bluetooth
+  refs:
+    C3: power_supply/bypass
+    C4: power_supply/bypass
+    C5: power_supply/bypass
+    C6: power_supply/bypass
+    E1: radio/antenna
+    SW1: programming/reset
+    U2: controller/microcontroller/nrf52832
+    Y1: clock/crystal
+    Y2: clock/crystal_option
+f5e937:
+  groups:
+  - - drive/relay
+    - Relay control 1
+    - - K2
+      - Q1
+      - R2
+      - R3
+    - RELAY_CTRL1 reaches Q1 through a resistor. The collector path sinks K2 control
+      current.
+  - - drive/relay
+    - Relay control 2
+    - - K1
+      - Q2
+      - R5
+      - R6
+    - RELAY_CTRL2 reaches Q2 through a resistor. The collector path sinks K1 control
+      current.
+  - - drive/relay
+    - Relay control 3
+    - - K3
+      - Q3
+      - R8
+      - R9
+    - RELAY_CTRL3 reaches Q3 through a resistor. The collector path sinks K3 control
+      current.
+  - - drive/relay
+    - Relay control 4
+    - - K4
+      - Q4
+      - R12
+      - R13
+    - RELAY_CTRL4 reaches Q4 through a resistor. The collector path sinks K4 control
+      current.
+  note: J1 to J3 expose I2C. J9 adds MISO and reset for ISP. J4 repeats reset. Q1
+    drives K2 and Q2 drives K1. K3 and K4 follow numbering. Only control terminals
+    are represented.
+  pattern: relay_controller/i2c
+  refs:
+    J9: programming/isp
+    K1: drive/relay
+    K2: drive/relay
+    K3: drive/relay
+    K4: drive/relay
+f76a6c:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ8 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+f8cbcd:
+  downgrade:
+    K4: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups: []
+  note: MQ9 is the project designation. U1 is generic MQ-X with A0 load R1. K1 and
+    K3 are on the 3V3 side, K2 takes 5V UPDI and K4 sets the address. D0 drives the
+    LED.
+  pattern: sensor_breakout/i2c
+  refs:
+    K2: programming/updi
+    K4: configuration/address/switch
+    U4: controller/microcontroller/avr/attiny404
+f923a1:
+  groups:
+  - - indicator/rgb
+    - Rgb
+    - - D1
+      - D2
+      - D3
+      - R6
+    - Three LED channels with resistor array returns
+  note: JP1 carries SPI, UART, reset, GPIO0 and ESP_BUSY. U2 buffers five host inputs
+    while IC1 gates ESP_MISO with CS_3V. Q3 spans GPIO0 and GPIO0_3V.
+  pattern: radio/spi
+  refs:
+    IC1: communication/buffer
+    Q3: level_translation/transistor
+    U2: level_translation/integrated/74ahc4050
+f98347:
+  groups: []
+  note: JP2 carries UART, I2C and GPIO 0 to 5. JP4 adds UPDI, rails and GPIO 11 to
+    16. SJ1 selects VCC. The shared ATTINY8X6 symbol does not resolve the fitted variant.
+  pattern: mcu_breakout/avr
+  refs:
+    R1: programming/updi_bias
+    SJ1: power_supply/rail_selector
+fa74d4:
+  groups:
+  - - battery/charger/mcp73831
+    - Charge program
+    - - U2
+      - SJ1
+      - R5
+      - R7
+    - SJ1 selects separate PROG resistors.
+  - - power_supply/source_selection
+    - Input sources
+    - - Q1
+      - D1
+    - VBUS gates Q1 and feeds INMOSFET through D1.
+  note: JP4 takes serial, SPI, I2C and reset. JP3 brings out analog inputs. The gauge
+    shares I2C. S1 switches INMOSFET to VINPUT. R1 serves the UART and charge LED,
+    R2 serves GPIO and power indication.
+  overlay: true
+  pattern: mcu_breakout/avr
+  refs:
+    C2: power_supply/bypass
+    C4: power_supply/bypass
+    C6: analog/reference_filter
+    D2: indicator/rgb_led
+    D3: indicator/rgb_led
+    J1: connector/battery
+    Q1: power_supply/source_selection
+    R3: communication/usb/series_resistor
+    R4: communication/usb/series_resistor
+    R8: programming/reset_bias
+    S1: power_supply/input_switch
+    U2: battery/charger/mcp73831
+    Y1: clock/resonator
+faafa7:
+  groups:
+  - - communication/ethernet/magnetics
+    - Magnetics
+    - - U1
+      - C2
+      - C4
+    - TCT and RCT bypass
+  - - communication/ethernet/termination
+    - Termination
+    - - R5
+      - R6
+      - R7
+      - R8
+      - C1
+    - 75 ohm legs from spare pairs and centre taps
+  note: J1 carries TD and RD pairs, LED and return. U1 separates those pairs from
+    J2 TX and RX. R5 to R8 share the C1 return.
+  pattern: host_adapter/ethernet
+  refs:
+    J2: connector/ethernet
+    U1: communication/ethernet/magnetics
+fd0a22:
+  groups:
+  - - power_supply/load_switch
+    - Motion switch
+    - - Q1
+      - R1
+      - R2
+      - D1
+      - D2
+    - The two diodes meet at the first gate. The second gate has battery bias.
+  note: J1 exposes SPI shared with ADXL362 plus reset. JP1 takes UART, JP7 GPIO and
+    JP3 VOUT and OVERRIDE. ACTIVE and OVERRIDE reach Q1 independently.
+  pattern: motion_switch
+  refs:
+    C2: power_supply/bypass
+    J1: programming/isp
+    JP1: connector/uart
+    JP2: connector/battery
+    Q1: power_supply/load_switch
+    U3: power_supply/linear_regulator/adp160
+fd40db:
+  groups:
+  - - controller/microcontroller/atsamd21e
+    - Atsamd21e
+    - - IC3
+      - C4
+      - C5
+    - 3.3V bypass and separate core capacitor
+  - - power_supply/linear_regulator/ap2112k
+    - Ap2112k
+    - - U1
+      - C3
+      - C8
+    - VBUS and 3.3V rail capacitors
+  note: SW1 connects PA28 to 3.3V. RESET0 instead grounds reset. SWC0 and SWD0 expose
+    SWD separately from USB. PA15 feeds LED1.
+  pattern: input/keypad/usb
+  refs:
+    C5: power_supply/bypass
+    LED1: indicator/addressable_led
+    RESET0: programming/reset
+    RST0: test/contact
+    SWC0: test/contact
+    SWD0: test/contact
+fe0019:
+  groups:
+  - - programming/reset
+    - Reset
+    - - S1
+      - R6
+      - C2
+    - Reset line bias and local control.
+  - - power_supply/linear_regulator/lm1117
+    - 3.3V supply
+    - - U2
+      - R7
+      - R4
+    - ADJ senses the output divider.
+  - - indicator/rgb_led
+    - Status LED
+    - - LED3
+      - R9
+      - R8
+      - R10
+    - Three resistors connect separate RGB controls.
+  note: JP5 carries SPI on A3 to A5 and I2C on D0/D1. JP6 repeats JTAG and reset.
+    JP3 takes spare pins. The wireless JTAG test contacts are separate. S2 grounds
+    MODE.
+  pattern: mcu_breakout/wifi
+  refs:
+    JP2: connector/power
+    JP6: programming/debug_port
+    LED3: indicator/rgb_led
+    R1: communication/usb/series_resistor
+    R2: communication/usb/series_resistor
+    S1: programming/reset
+    S2: programming/boot
+    U1: controller/module/wm_n_bm_14
+    U2: power_supply/linear_regulator/lm1117
+ff2e08:
+  downgrade:
+    K5: Three ADD contacts switch independently to ground. The DPDT description conflicts
+      with this pin map.
+  groups:
+  - - power_supply/switching_converter/boost/tps613222a
+    - Sensor boost
+    - - U2
+      - L1
+      - C4
+      - C2
+      - C3
+    - L1 feeds SW from 3V3. C2 and C3 span the 5V rail.
+  note: K1 carries 5V, ground, ECHO and TRIG directly to the external sensor interface.
+    The 3V3 MCU has no level translator on these two lines. K2/K4 expose I2C and K3
+    takes UPDI. Signal tolerance is unverified.
+  pattern: sensor_interface/ultrasonic
+  refs:
+    K3: programming/updi
+    K5: configuration/address/switch
+    U1: controller/microcontroller/avr/attiny404
+    U2: power_supply/switching_converter/boost/tps613222a

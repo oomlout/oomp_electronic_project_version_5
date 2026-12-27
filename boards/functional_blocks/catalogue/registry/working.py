@@ -40,7 +40,54 @@ def registry():
     return table
 
 
+@lru_cache(maxsize=1)
+def expanded():
+    import csv
+    with (D/'queue.csv').open(encoding='utf-8-sig') as stream:
+        return {r['short'] for r in csv.DictReader(stream) if r['wave'] in 'EFGHIJKL'}
+
+
+def peers(d):
+    # Anonymous labels identify local joins only. Distinguish their actual far ends.
+    endpoints=defaultdict(list)
+    roles={b['id']:b['category_path'] for b in d['blocks']}
+    for c in d['components'].values():
+        for p in c['pins']:
+            if (p['net'] or '').startswith(('Net-(','N$')):
+                parent=p['leaf'].split('/')[0]
+                endpoints[p['net']].append((parent,[roles[parent],c['symbol'].split(':')[-1],
+                    c['value'],p['pin'],p['name']]))
+    return endpoints
+
+
+def identical_reference(d):
+    from ..derive.working import similar
+    if d['issues'] or d['membership_method']!='machine':
+        return None
+    ref,_=similar(d['components'],allow_equivalent=d['short'] in {'84738c','0eba21'})
+    if not ref or ref.get('issues') or len(ref['blocks'])!=len(d['blocks']):
+        return None
+    for a,b in zip(d['blocks'],ref['blocks']):
+        if any(a[k]!=b[k] for k in ['primary','supporting','category_path','terminals','ports','units']):
+            return None
+        if a['signatures']['circuit']!=b['signatures']['circuit']:
+            return None
+    for r,c in d['components'].items():
+        def names(part):
+            return sorted([(p['pin'],p.get('unit'),p['name'],p['net']) for p in part['pins']],key=str)
+        if names(c)!=names(ref['components'][r]):
+            return None
+    return ref['short']
+
+
 def allocate(d):
+    endpoints=peers(d) if d['evidence'].get('placed_legacy') or d['short'] in expanded()|{'892843','9bd5a1','cfc858','f65a9d'} else {}
+    from ..catalog.working import validate_paths
+    validate_paths([dict(board=d['short'],taxonomy=['functional_block',*b['category_path'].split('/')],
+                         pattern_path=d['pattern_path']) for b in d['blocks']])
+    exact=identical_reference(d)
+    if exact:
+        d['reference_board']=exact
     table=registry()
     used={v['part'] for v in table.values()}
     for b in d['blocks']:
@@ -52,7 +99,7 @@ def allocate(d):
         except ValueError:
             pass
         k=binding(b)
-        if d['membership_method']=='machine' and not d['issues'] and not d['observations'].startswith('Complete role values and named terminal bindings agree'):
+        if d['membership_method']=='machine' and not d['issues'] and not exact:
             boundary=[]
             for r in [b['primary'],*b['supporting']]:
                 c=d['components'][r]
@@ -65,11 +112,16 @@ def allocate(d):
                         name='NC'
                     elif name.startswith('Net-('):
                         name='internal' if name not in b['ports'] else name
-                    pins.append([p['pin'],p['name'],name,name in b['ports']])
+                    function=[p['pin'],p['name'],name,name in b['ports']]
+                    if name in endpoints and name in b['ports']:
+                        function.append(sorted([v for block,v in endpoints[name] if block!=b['id']],key=str))
+                    pins.append(function)
                 boundary.append([c['symbol'].split(':')[-1],sorted(pins,key=str)])
             b['signatures']['boundary']=key(boundary)
             k+=':ports:'+b['signatures']['boundary']
             b['reuse_basis']='Same role path, terminal groups, values and ordered boundary functions'
+        if exact:
+            b['reuse_basis']='Verified device selections, named pins, units, terminal groups and ports against '+exact
         agreed={('4c5606','B3'):('0c4fe4','B4'),('fa6d88','B5'):('a1aca7','B5')}
         if (d['short'],b['id']) in agreed:
             source,block=agreed[d['short'],b['id']]
