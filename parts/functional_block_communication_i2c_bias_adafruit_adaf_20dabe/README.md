@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# I2c bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_communication_i2c_bias_adafruit_adaf_20dabe](README.md)
+
+[![Example from 20dabe](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/communication/i2c_bias/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [SMT Datalogger Shield Rev B · 20dabe](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/README.md) | [B8](../oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,24 @@
+
+
+<!-- catalogue-blocks:start -->
+# L86
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_communication_gnss_l86](README.md)
+
+[![Example from f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/communication/gnss/README.md)
+
+### Subcategories
+
+- [soldered_electronics](../../navigation/functional_block/communication/gnss/l86/soldered_electronics/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [L86-M33 GNSS · f7d9d3](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B10](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+| [L86-M33 GNSS easyC · a40f06](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/README.md) | [B10](../oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

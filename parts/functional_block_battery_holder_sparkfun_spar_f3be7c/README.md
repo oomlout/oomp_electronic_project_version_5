@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Three cells
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_battery_holder_sparkfun_spar_f3be7c](README.md)
+
+[![Example from f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/battery/holder/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun Roshamglo · f3be7c](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/README.md) | [B2](../oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

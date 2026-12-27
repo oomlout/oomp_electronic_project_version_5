@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Crystal load
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_clock_crystal_sparkfun_spar_b245f0](README.md)
+
+[![Example from b245f0](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/clock/crystal/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [makey makey · b245f0](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/README.md) | [B1](../oomp_project_github_sparkfun_ma_key_ma_key_makey_makey_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

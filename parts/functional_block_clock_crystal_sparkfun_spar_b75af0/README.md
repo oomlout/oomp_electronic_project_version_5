@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Crystal load
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_clock_crystal_sparkfun_spar_b75af0](README.md)
+
+[![Example from b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/clock/crystal/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun ESP8266 Thinga · b75af0](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B2](../oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

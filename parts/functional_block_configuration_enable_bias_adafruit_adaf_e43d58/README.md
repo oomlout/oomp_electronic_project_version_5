@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Enable bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_enable_bias_adafruit_adaf_e43d58](README.md)
+
+[![Example from e43d58](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/enable_bias/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Itsy Bitsy 32u4 3 V · e43d58](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/README.md) | [B11](../oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_3_v_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,50 @@
+
+
+<!-- catalogue-blocks:start -->
+# Cc pulldown
+
+**27 boards** · 44 examples · No ideal selected
+
+[functional_block_communication_usb_cc_pulldown](README.md)
+
+[![Example from 86e26b](../oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/communication/usb/README.md)
+
+### Subcategories
+
+- [adafruit](../../navigation/functional_block/communication/usb/cc_pulldown/adafruit/README.md)
+- [sparkfun](../../navigation/functional_block/communication/usb/cc_pulldown/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Sunken USB Type C Breakout · 86e26b](../oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_sunken_usb_type_c_breakout_pcb_adafruit_sunken_usb_type_c_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit Switchable USB Type A to C Breakout Board · 873d63](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_switchable_usb_type_a_to_c_breakout_board_pcb_adafruit_switchable_usb_type_a_to_c_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit USB Type C CC Resistor Fixer · 2bd33e](../oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_usb_type_c_cc_resistor_fixer_pcb_adafruit_usb_type_c_cc_resistor_fixer_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_002 | proposed |
+| [Adafruit USB Type C Downstream Breakout · 6ac7f5](../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_c_downstream_breakout_adafruit_usb_type_c_downstream_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit USB Type C Plug Breakout · 5c502f](../oomp_project_github_adafruit_adafruit_usb_type_c_plug_breakout_pcb_adafruit_usb_type_c_plug_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_plug_breakout_pcb_adafruit_usb_type_c_plug_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit USB Type C Vertical Breakout · 4f370a](../oomp_project_github_adafruit_adafruit_usb_type_c_vertical_breakout_pcb_adafruit_usb_type_c_vertical_breakout_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_usb_type_c_vertical_breakout_pcb_adafruit_usb_type_c_vertical_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [USB C Breakout · 200d87](../oomp_project_github_sparkfun_usb_c_breakout_usb_c_breakout_current/README.md) | [B1](../oomp_project_github_sparkfun_usb_c_breakout_usb_c_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Adafruit CP2105 Friend · 29f99e](../oomp_project_github_adafruit_adafruit_cp2105_friend_pcb_adafruit_cp2105_friend_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_cp2105_friend_pcb_adafruit_cp2105_friend_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+| [Adafruit USB C microlipo charger · 10fe82](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_usb_c_microlipo_charger_current/README.md) | [B5](../oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_usb_c_microlipo_charger_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
+| [Spark Fun Li Po Charger Plus · 268023](../oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/README.md) | [B7](../oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
+| [MM Qwiic Carrier Double · 336e10](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/README.md) | [B9](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [MM Qwiic Carrier Single · 1ca519](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md) | [B9](../oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [Adafruit BQ24074 · 0edc6b](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_002 | proposed |
+| [Adafruit High Voltage UPDI Friend · b4da2b](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) | [B7](../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_003 | proposed |
+| [Adafruit bq25185 Breakout · 3246a5](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [Adafruit bq25185 Breakout1 · 917c75](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/README.md) | [B9](../oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
+| [Adafruit bq25185 with 3.3 V Output · 9b8a20](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_bq25185_with_3_3_v_buck_pcb_adafruit_bq25185_with_3_3_v_output_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
+| [BLM Badge · e2dc2f](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/README.md) | [B4](../oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
+| [Metro Mini 328 STEMMA QT · c07e74](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+| [ESP32 Function · 49ad4d](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Lumi Drive · 16af89](../oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/README.md) | [B5](../oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
+| [Qwiic Pocket Dev ESP32 C6 · 341865](../oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/README.md) | [B1](../oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+| [Spark Fun Pro Micro · 9e3c8c](../oomp_project_github_sparkfun_pro_micro_v20_spark_fun_pro_micro_current/README.md) | [B2](../oomp_project_github_sparkfun_pro_micro_v20_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+| [Audio Player Breakout MY1690X-16S · 382cdb](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/README.md) | [B11](../oomp_project_github_sparkfun_spark_fun_audio_player_breakout_my1690_x_16_s_audio_player_breakout_my1690x_16s_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
+| [2 DBarcode Scanner · 5e9350](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/README.md) | [B3](../oomp_project_github_sparkfun_2_d_barcode_scanner_breakout_2_dbarcode_scanner_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+| [MM Mikro BUS Carrier · 1452b7](../oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/README.md) | [B3](../oomp_project_github_sparkfun_micro_mod_mikro_bus_carrier_board_mm_mikro_bus_carrier_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+| [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md) | [B2](../oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

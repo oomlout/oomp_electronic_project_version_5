@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Buffer
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_communication_buffer_adafruit_adaf_e5aa26](README.md)
+
+[![Example from e5aa26](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/communication/buffer/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Itsy Bitsy n RF52840 Express · e5aa26](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/README.md) | [B8](../oomp_project_github_adafruit_adafruit_itsy_bitsy_n_rf52840_express_pcb_adafruit_itsy_bitsy_n_rf52840_express_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

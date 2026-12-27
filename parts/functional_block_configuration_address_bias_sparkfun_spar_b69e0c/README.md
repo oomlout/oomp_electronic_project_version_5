@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Address bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_configuration_address_bias_sparkfun_spar_b69e0c](README.md)
+
+[![Example from b69e0c](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/address_bias/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Triple axis digital output gyro ITG 3200 Breakout · b69e0c](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/README.md) | [B6](../oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

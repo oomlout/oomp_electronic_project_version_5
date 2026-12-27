@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# I2c bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_communication_i2c_bias_sparkfun_spar_bcf978](README.md)
+
+[![Example from bcf978](../oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/communication/i2c_bias/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun MPU 9250 Breakout · bcf978](../oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/README.md) | [B3](../oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

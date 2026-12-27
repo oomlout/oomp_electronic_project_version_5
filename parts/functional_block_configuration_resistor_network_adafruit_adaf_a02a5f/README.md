@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Resistor array
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_configuration_resistor_network_adafruit_adaf_a02a5f](README.md)
+
+[![Example from a02a5f](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/configuration/resistor_network/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [TSL2561 STEMMA · a02a5f](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/README.md) | [B2](../oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+| [Adafruit STEMMA Soil Sensor · e56f1b](../oomp_project_github_adafruit_adafruit_stemma_soil_sensor_pcb_adafruit_stemma_soil_sensor_current/README.md) | [B1](../oomp_project_github_adafruit_adafruit_stemma_soil_sensor_pcb_adafruit_stemma_soil_sensor_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
+<!-- catalogue-blocks:end -->

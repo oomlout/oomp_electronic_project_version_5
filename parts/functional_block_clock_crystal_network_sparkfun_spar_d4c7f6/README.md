@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Crystal network
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_clock_crystal_network_sparkfun_spar_d4c7f6](README.md)
+
+[![Example from d4c7f6](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/clock/crystal_network/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [n RF2401 A Chip · d4c7f6](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/README.md) | [B1](../oomp_project_github_sparkfun_n_rf2401_a_transceiver_chip_antenna_n_rf2401_a_chip_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
