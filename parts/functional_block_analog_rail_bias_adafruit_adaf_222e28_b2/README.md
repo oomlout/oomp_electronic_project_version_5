@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Rail bias
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_rail_bias_adafruit_adaf_222e28_b2](README.md)
+
+[![Example from 222e28](../oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/rail_bias/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [PCA9546 Breakout · 222e28](../oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_breakout_current/README.md) | [B2](../oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

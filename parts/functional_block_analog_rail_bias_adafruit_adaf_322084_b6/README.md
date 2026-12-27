@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Rail bias
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_analog_rail_bias_adafruit_adaf_322084_b6](README.md)
+
+[![Example from 322084](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/rail_bias/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit 2.13in Tri Color e Ink Feather Wing · 322084](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_13in_tri_color_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+| [Adafruit 2.9in e Ink Feather Wing · 301115](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_2_9in_e_ink_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Rail bias
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_analog_rail_bias_adafruit_adaf_2221fd_b12](README.md)
+
+[![Example from 2221fd](../oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/rail_bias/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Pi TFT+ 2.8in · 2221fd](../oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/README.md) | [B12](../oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
+| [Adafruit Pi TFT 2.4in HAT · 09231e](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/README.md) | [B6](../oomp_project_github_adafruit_adafruit_pi_tft_2_4_inch_hat_pcb_adafruit_pi_tft_2_4in_hat_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

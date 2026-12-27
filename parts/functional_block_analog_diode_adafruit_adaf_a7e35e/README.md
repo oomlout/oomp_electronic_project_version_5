@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Diode
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_diode_adafruit_adaf_a7e35e](README.md)
+
+[![Example from a7e35e](../oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/diode/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Matrix Portal M4 · a7e35e](../oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/README.md) | [B14](../oomp_project_github_adafruit_adafruit_matrix_portal_m4_pcb_adafruit_matrix_portal_m4_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

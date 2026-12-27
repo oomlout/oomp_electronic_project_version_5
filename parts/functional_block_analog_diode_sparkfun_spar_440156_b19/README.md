@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Diode
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_analog_diode_sparkfun_spar_440156_b19](README.md)
+
+[![Example from 440156](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/analog/diode/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [GNSS Flex Breakout · 440156](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md) | [B19](../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
