@@ -1,0 +1,1434 @@
+{
+  "wave": "B",
+  "reviewer": "electrical_review_b",
+  "review_type": "independent_agent",
+  "started_utc": "2026-12-26T20:54:45.293617+00:00",
+  "finished_utc": "2026-12-26T21:01:33.088957+00:00",
+  "duration_s": 407.8,
+  "timing_basis": "Measured interval from first recorded UTC checkpoint after guide reading through final electrical checks.",
+  "method": "Reviewed all 20 frozen Wave B proposals against the 10 baseline designs and earlier B occurrences in queue order. Checked source manifests and saved evidence hashes, MCP input fingerprints and single-page sheet exports. Compared numbered endpoint sets for every multi-terminal group against original PCB contacts and exported pads. Expanded Eagle gate connections to all pads. For native KiCad, compared original and converted schematic text, checked source references and used the KiCad export for wire interpretation. Recomputed leaf ownership by reference, unit and pin, all ports and displayed edge endpoints. Compared role values, pin order, external loads and exceptions before accepting reuse.",
+  "limits": "Independent agent review of electrical evidence. No hardware tests, assembly approval, continuity, ratings, firmware behaviour or visual sign-off. Multi-terminal counts exclude isolated pins and empty nets. New and reuse counts are occurrences. Reuse applies only inside the stated circuit boundary.",
+  "corrections": "The first pure Python YAML read failed on an unquoted question mark in abac98. The C loader read the original. After the lead corrected the label the first analysis digest was stale. The regenerated proposal hash and owner decision now agree. The MQ display repeated D1 and R6. Rechecked one authored LED child on each board after the fix. The initial digest check also used a file hash in place of the MCP input fingerprint. The corrected check used the exporter fingerprint on all 20 boards.",
+  "queue_sha256": "dd7dcf8bd4afedda27a2ccf0afc526c17fdf5bc9a066db273496cc15509a7037",
+  "totals": {
+    "blocks": 111,
+    "pins": 1097,
+    "shared_groups": 259,
+    "explicit_children": 88,
+    "diagram_links": 109,
+    "artifact_hashes_checked": 398,
+    "new": 83,
+    "reuse": 28
+  },
+  "boards": [
+    {
+      "short": "abac98",
+      "project_id": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current",
+      "batch": "B01",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "b97c6157f98f32fea3aef073a0c36879e9be54c87d4a2cf03089c0b6ed3e6882",
+        "working.sch": "6e0f82d03ac8dc499d4952d0fe6f6c4b0789f0d494369d430277944b9f042082"
+      },
+      "proposal_sha256": "1e49b2bf9dd482b3c1e8ed723d8faa19f81c30bb6c245e27fdb08ec5c6a46fb6",
+      "analysis_sha256": "965e1cfe6abb9706b0fd67b0903e7eafa76afb0709b84f7ad951beab88552e86",
+      "netlist_sha256": "b933b4fbb3860941bf7f09613c287a91ce3032eadc9c3483e0c5bf203bb78e91",
+      "export_schematic_sha256": "d76ec1fe90ebd75904152d9305f64fbfce01b6467c71d281061dbd401072bb10",
+      "pcb_sha256": "638b735538ef3f954576941f44cca5d7d2c3c1cdfcd501948d56308c42d53736",
+      "artifact_hashes_checked": 18,
+      "blocks": 5,
+      "explicit_children": 4,
+      "pins": 42,
+      "shared_groups": 10,
+      "reference_aliases": {},
+      "net_aliases": {},
+      "diagram_links": 6,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "JP2.4 and .6 reach U1.4 and .3 through Q3 and Q4. D2 anode reaches U1.2, cathode JP2.7. R4 biases the direct SDO contact. U2 IN and EN share 5.0V.",
+      "limits": "Owner confirms BME280 and a footprint ID error. Preserve original BMP280 title and silk. CSB bias and fitted package remain unverified.",
+      "reuse_basis": "Separate discrete translators and the diode without a CS pull-up from the QT versions. B4 is the reference for 4cad27.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_i2c_spi_seven_adafruit_adaf_abac98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_adafruit_adaf_abac98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_sensor_environmental_bme280_adafruit_adaf_abac98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_mic5225_adafruit_adaf_abac98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_communication_handshake_cs_address_adafruit_adaf_abac98",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "18cbbd",
+      "project_id": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current",
+      "batch": "B01",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "25b20eb0bb49bdd51f6b6c593142c8a00e1ef3b60b753e98c45950126e3a88b4",
+        "working.sch": "e24b3b71fc36a1574acd3b568dada4102cb9f2b7e8c56b3258f22e521d134623"
+      },
+      "proposal_sha256": "308a83f4ae2cdd07e8e0a3cb0c0e11c701e4957457f1fd2283c17c29a29ea4ed",
+      "analysis_sha256": "87f27a0460e001e34cf3e70889b015a73b66b9f811a2305dd04bd2e3034fb847",
+      "netlist_sha256": "61033052a1cb604d0dd13578a06af5003b93c6b8b57563c17b8e8573d1277487",
+      "export_schematic_sha256": "8a2a8f96cb1680a9c7ce6b2607427c04c87daf801287160903643fcf0ee2c5c8",
+      "pcb_sha256": "f858311b76aad371e830dd448af43a0a038665559668c8106802ec13d267fa26",
+      "artifact_hashes_checked": 18,
+      "blocks": 6,
+      "explicit_children": 2,
+      "pins": 64,
+      "shared_groups": 11,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-PadA)": "N$1"
+      },
+      "diagram_links": 6,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [
+        "CONN3.MT1",
+        "CONN3.MT2",
+        "CONN4.MT1",
+        "CONN4.MT2"
+      ],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "Q2 drains 6 and 3 face VCC-side contacts. Sources 1 and 4 reach U1.4 and .3. R3 provides four 10 kΩ branches. D2 and R5 bias CS separately from SJ1 and R4 on SDO.",
+      "limits": "U1 selection and SJ1 state remain open. C1 placement supports bypass. Four QT mounting terminals have no net.",
+      "reuse_basis": "B3 uses the BMP280_COMBO and C1.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680",
+          "disposition": "reuse",
+          "prior": "d42e21.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231",
+          "disposition": "reuse",
+          "prior": "d42e21.B2"
+        },
+        "B3": {
+          "part_id": "functional_block_sensor_environmental_bmp280_adafruit_adaf_18cbbd",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231",
+          "disposition": "reuse",
+          "prior": "d42e21.B4"
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_status_power_adafruit_stemma_qt_adaf_bme680",
+          "disposition": "reuse",
+          "prior": "d42e21.B5"
+        },
+        "B6": {
+          "part_id": "functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680",
+          "disposition": "reuse",
+          "prior": "d42e21.B6"
+        }
+      }
+    },
+    {
+      "short": "a733a2",
+      "project_id": "oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current",
+      "batch": "B01",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "e0026f38f725209ac15d654b9e451ffd1fd1e886b71f6e07106e9b9cb09b7823",
+        "working.sch": "ecd1245bade582313056e5ed3075763ada7acc25b8f57c0be85e95bf76d57ca9",
+        "LICENSE.md": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+        "README.upstream.md": "91bd2b0c0fb768479b36d5a0dde2c9a8ee755214ccdd3384edf7b1f955442617"
+      },
+      "proposal_sha256": "aaaf0f32a5527b4d85bf13121b6fafe4d091b0c9f4fc7666be2ba120d17bfc1e",
+      "analysis_sha256": "5a333f37c17a8fb5ba19249b774fe3fb7a150fff9620a2da839fdc059e24884d",
+      "netlist_sha256": "a34a9256c4e7a39f63eda6d83c0eaffdb656c51ae2a761e4609711d22d655e58",
+      "export_schematic_sha256": "52d7b651102bf7a9033a29872284c45aa328abc2f57bbe0fc5eb6d70ff36f114",
+      "pcb_sha256": "e4a102eff9924f76cfff72741cab3cf6eccadac40beb71654e1388c1415d4327",
+      "artifact_hashes_checked": 28,
+      "blocks": 7,
+      "explicit_children": 8,
+      "pins": 57,
+      "shared_groups": 12,
+      "reference_aliases": {},
+      "net_aliases": {
+        "~{INT}": "!INT",
+        "~{RST}": "!RST",
+        "~{WAKE}": "!WAKE",
+        "Net-(JP1-Pad1)": "N$5",
+        "Net-(JP1-Pad3)": "N$4"
+      },
+      "diagram_links": 6,
+      "pcb_only_numbered_pads": [
+        "J1.NC1",
+        "J1.NC2",
+        "J3.NC1",
+        "J3.NC2"
+      ],
+      "unassigned": [],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U3.2 is tied high. U2.2 and .7 have opposite reset and wake bias. J2 exposes both and interrupt. JP1.3 and .1 feed R13 SDA and R14 SCL.",
+      "limits": "Treat both address links and JP1 as nominal options. Preserve AUX isolation and unmatched sensors.",
+      "reuse_basis": "B1 and B4 match a1aca7. B3 and B6 share a 100 kΩ pull-up and ground strap with different loads. Keep the two sensor circuits and J2 distinct.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466",
+          "disposition": "reuse",
+          "prior": "a1aca7.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_environmental_bme280_sparkfun_spar_a733a2",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_communication_handshake_cs_address_sparkfun_spar_a733a2",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466",
+          "disposition": "reuse",
+          "prior": "a1aca7.B4"
+        },
+        "B5": {
+          "part_id": "functional_block_sensor_environmental_ccs811_sparkfun_spar_a733a2",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_communication_handshake_cs_address_sparkfun_spar_a733a2",
+          "disposition": "reuse",
+          "prior": "a733a2.B3"
+        },
+        "B7": {
+          "part_id": "functional_block_connector_header_auxiliary_sparkfun_spar_a733a2",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "1c73f5",
+      "project_id": "oomp_project_github_adafruit_adafruit_mlx90640_pcb_adafruit_mlx90640_ir_thermal_camera_current",
+      "batch": "B01",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "22c75eeedbe877e3bc47ab8a6f33717877881b2620a76c550a1eb6fb51f59d14",
+        "working.sch": "7c31d7a23a8bec57bb18213c13d669b3d02b0e64458007944aa4157e320bb852"
+      },
+      "proposal_sha256": "073efa957ede710e079a83fb051ee1ffda7f54f13d34e06fa7c843e4b5d2d51e",
+      "analysis_sha256": "9a3a09b564a923d74c1a65fdd58ec61cc0177dd9a01a246758c70bcd5251cc2f",
+      "netlist_sha256": "d1e2491df65a18ca2b7edf98a5c31f0f0680443efb638b934cc2c86966e3021c",
+      "export_schematic_sha256": "9cac811ee8eabf5e1be1a9395b853e9cd866648663b854361cc695afa240d965",
+      "pcb_sha256": "b456fc8000bf745bf607d487152688b5cccf84837a46667cea166001026576fb",
+      "artifact_hashes_checked": 18,
+      "blocks": 5,
+      "explicit_children": 2,
+      "pins": 50,
+      "shared_groups": 8,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-PadA)": "N$1"
+      },
+      "diagram_links": 5,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [
+        "CONN3.MT1",
+        "CONN3.MT2",
+        "CONN4.MT1",
+        "CONN4.MT2"
+      ],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "Q2A and Q2B separate the two host lines from IC1. R3A through D provide 4.7 kΩ pulls. C1 spans the sensor supply, while D1 takes current via R1 from 3.3V.",
+      "limits": "Check IC1 fit and printed address. Four mounting pins have null nets. Local decoupling is inferred.",
+      "reuse_basis": "The five-pin header, 4.7 kΩ array and single sensor capacitor distinguish B1 through B3.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_stemma_qt_adafruit_adaf_1c73f5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_adafruit_adaf_1c73f5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_sensor_thermal_infrared_array_mlx90640_adafruit_adaf_1c73f5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231",
+          "disposition": "reuse",
+          "prior": "d42e21.B4"
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_status_power_adafruit_stemma_qt_adaf_bme680",
+          "disposition": "reuse",
+          "prior": "d42e21.B5"
+        }
+      }
+    },
+    {
+      "short": "4c5606",
+      "project_id": "oomp_project_github_sparkfun_qwiic_ir_array_mlx90640_sparkfun_mlx90640_qwiic_breakout_current",
+      "batch": "B01",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "8bf69aac447dcdfcac6f4783ee486dfdeea7e322d7f13a2a6482d34ae81e7f8a",
+        "working.sch": "301637ab8a6ce57a1fb416c1c979418e1f814450414eff80efb431726bfae10e"
+      },
+      "proposal_sha256": "0e99f4c46fe2c9957eb52e99ab5161874e6ddec70af25d6ad9dc9b937b91507c",
+      "analysis_sha256": "913f13d28ce98811f644ac9d4373a62bb03adb7111fe66e0af54683d9157833c",
+      "netlist_sha256": "8615170092208807e51c17a83c15ec9f2b491ffaa7cb80b04fb08012a8997365",
+      "export_schematic_sha256": "d7f6260b5405d4273e383e61357d0061a604fbcac31bc5d29642593b5ec4cc3d",
+      "pcb_sha256": "0195eaedfbdeffd49880f0e6864d71d9c025eeb778f644f31de6680d9cc7bfa3",
+      "artifact_hashes_checked": 18,
+      "blocks": 4,
+      "explicit_children": 3,
+      "pins": 31,
+      "shared_groups": 7,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-PadA)": "N$3",
+        "Net-(JP1-Pad1)": "N$2",
+        "Net-(JP1-Pad3)": "N$1"
+      },
+      "diagram_links": 3,
+      "pcb_only_numbered_pads": [
+        "J2.NC1",
+        "J2.NC2",
+        "J4.NC1",
+        "J4.NC2"
+      ],
+      "unassigned": [],
+      "generated_nc": 0,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "J2, J4 and J3 connect directly to U1. JP1.2 takes 3.3V with SDA via R1 on pad 3 and SCL via R2 on pad 1. C1 and C2 are parallel.",
+      "limits": "Sheet and board revisions differ. Check 110DEG part and link copper. NC mounting pads are outside the symbol.",
+      "reuse_basis": "Reuse Qwiic B1 and the BMP384 2.2 kΩ pull-up pair after allowing only the matched R2 reversal. B2 has two capacitors and B4 has no LED link.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466",
+          "disposition": "reuse",
+          "prior": "a1aca7.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_thermal_infrared_array_mlx90640_sparkfun_spar_4c5606",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_19662",
+          "disposition": "reuse",
+          "prior": "fc6419.B4"
+        },
+        "B4": {
+          "part_id": "functional_block_indicator_status_power_sparkfun_spar_4c5606",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "12d373",
+      "project_id": "oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current",
+      "batch": "B02",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "7c38ae3340107fc2d1c2b26d0dc028ce1cc9aed3af3307dd81974b4e0357c812",
+        "working.sch": "892ef977f46778b6484fd3163b13872242aa46da6d167c0a459daf7b3fdedd15",
+        "README.upstream.md": "7152aadee2eb2dc1d05f5f42ceda7797b5a53737277ffd5590c5cd66ce3ef7ac",
+        "license.txt": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74"
+      },
+      "proposal_sha256": "8923e79cfed077f062629c0f17b20a1523d83c5617b51361268da55f8979de5e",
+      "analysis_sha256": "9950f0631057c67e3c7fc49e9adecf4b19a66926dc9ae9743c568f4e3576198e",
+      "netlist_sha256": "8afa06ed60c0d1fa884c016b9e4b4f09724573922d38361e671547b6b954466e",
+      "export_schematic_sha256": "a72cab6a5ee6e10dfd2010fd167b6e34b5f6db474ef3705610fb5b38eac50d44",
+      "pcb_sha256": "1aa6805b60203f17597f5820f83b8a79b0e775b4277e1e47249edc82be6ec475",
+      "artifact_hashes_checked": 28,
+      "blocks": 8,
+      "explicit_children": 7,
+      "pins": 92,
+      "shared_groups": 14,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(R1A-2)": "N$1"
+      },
+      "diagram_links": 9,
+      "pcb_only_numbered_pads": [
+        "IC2.14"
+      ],
+      "unassigned": [
+        "R1.4",
+        "R1.5"
+      ],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "Both sensors take translated clock and data. R1A feeds D1, R1B biases ADAG, R1C biases ADM and R1D pins 4 and 5 float. C4 is on CAP. INT2 is a singleton.",
+      "limits": "C1 output and C5 local roles follow placement. Check ICs, R1 and straps. IC2 pad 14 has no symbol pin.",
+      "reuse_basis": "B1 matches 6afc22 with interrupt on pin 6. B2 also reuses the 10 kΩ translator. B6 adds C1, and the array LED uses pins 1 and 8.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231",
+          "disposition": "reuse",
+          "prior": "6afc22.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231",
+          "disposition": "reuse",
+          "prior": "d42e21.B2"
+        },
+        "B3": {
+          "part_id": "functional_block_sensor_motion_magnetometer_lis3mdl_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_connector_header_mode_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_status_power_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        },
+        "B7": {
+          "part_id": "functional_block_sensor_motion_imu_lsm6ds33_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        },
+        "B8": {
+          "part_id": "functional_block_communication_handshake_dual_address_adafruit_adaf_12d373",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "43ba0d",
+      "project_id": "oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current",
+      "batch": "B02",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "0d3c8c96964ef30dfed0354b007f44cf6de3bd82b3946229a11655e4910cd13a",
+        "working.sch": "a17626ff389515e2a499bcf3c9a86728c98ff0e684ab6c671d733c6d6152455b"
+      },
+      "proposal_sha256": "e2582db73d107e0b079400e668a0004adb00af5fdd8085c1bb7d8f24a1743e91",
+      "analysis_sha256": "78d53bab1619b237836c6746e3b3e7c4ef44b726dece2ff0a45369f2933c8c3c",
+      "netlist_sha256": "06668dd45958e0224d50cfce03d79e73b6642ef1300435a46778e3a2c0bf9bdd",
+      "export_schematic_sha256": "29c9929b52d74b512ed1f8b5caba60e3d5434d21281a348923bc2f1178678786",
+      "pcb_sha256": "0d0a1712331767acf771618ba7c8b4e3f2549c39b3e4c1db39616a19f6176d95",
+      "artifact_hashes_checked": 18,
+      "blocks": 3,
+      "explicit_children": 4,
+      "pins": 32,
+      "shared_groups": 7,
+      "reference_aliases": {},
+      "net_aliases": {},
+      "diagram_links": 3,
+      "pcb_only_numbered_pads": [
+        "IC1.1",
+        "IC1.4",
+        "IC1.9",
+        "IC1.11",
+        "IC1.13",
+        "IC1.16"
+      ],
+      "unassigned": [],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "IC1 pins 12, 10 and 8 reach JP2.6, .5 and .4 with C4, C3 and C2 to ground. ST reaches pin 7. IC2 EN shares VIN.",
+      "limits": "ADXL33X and LP298XS do not resolve exact variants. Six pads have no schematic pins.",
+      "reuse_basis": "The XYZ and ST header has different signal roles from the seven-position serial sensor header.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_adafruit_adaf_43ba0d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_motion_accelerometer_adxl33x_adafruit_adaf_43ba0d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_lp298x_adafruit_adaf_43ba0d",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "8309b6",
+      "project_id": "oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current",
+      "batch": "B02",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "a2ab82e374cb3e46153397d900db768e9ffef163f292a32eebaa91c02800d7e1",
+        "working.sch": "2de97e5b217e5e3c028994f552cf85766d44e2d0e2296c13a5578e0f3c0c82b0"
+      },
+      "proposal_sha256": "1da4088fb17a5f8f0cf843315ad9f1d0c6a1e460f94a9dca1bd28b17ed88cda2",
+      "analysis_sha256": "599f602e40401424f768ca5776d951c88266f163d9aa2f566cae057030f2a210",
+      "netlist_sha256": "edec940db06b6f62f52ed99933e5d3d75f4e0f6772bf21c935fd2f95dc18f3b4",
+      "export_schematic_sha256": "b9312f24a0e63a2614a4fbeaa1fe797e39813cfa5c9c1646500fa01e25610d74",
+      "pcb_sha256": "b584da2ff1a77f1bedc14004c82176a2fe9bedde2133c0a2172ad9e8657931bc",
+      "artifact_hashes_checked": 18,
+      "blocks": 2,
+      "explicit_children": 3,
+      "pins": 11,
+      "shared_groups": 4,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(U1-A)": "N$1"
+      },
+      "diagram_links": 1,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 0,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "R1 feeds U1.1 from VCC through 100 Ω. U1.2 and .4 return to ground. R2 pulls U1.3 and JP1.2 up through 10 kΩ.",
+      "limits": "Sensor suffix, supply and analog range require confirmation.",
+      "reuse_basis": "B1 establishes the three-contact analog binding also used on aa77f9. B2 is a separate emitter and collector network.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_sparkfun_spar_8309b6",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_optical_reflective_qre1113_sparkfun_spar_8309b6",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "fa6d88",
+      "project_id": "oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current",
+      "batch": "B02",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "8408bde2e6d113e480b416dcc07043a31ed0537ab93daa7379c7b2c2f27035b5",
+        "working.sch": "cf96cf48141002f5b7a2421afe1ceaaa0163b3cfa0a4736f792d4453ad60a9ea",
+        "LICENSE.md": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+        "README.upstream.md": "beff95b2f206c06e3db8f04826937e49990f146b9303c2439ca11396171e6cde"
+      },
+      "proposal_sha256": "79e5170fa5388db118ac15a0833e61f3a9fc50055947252a0c52b77e07570e08",
+      "analysis_sha256": "c3fc5e0365c1d5b115b7417ac9de35efe33dc5086fd1061f02fc148ae8d55df6",
+      "netlist_sha256": "fc2bccc1630dfc06e6fe3a8321046853577cb08486bd225f632ae9f8850447ba",
+      "export_schematic_sha256": "522efa86f6db21de047805bd1c1d9156efdaffdc125e22ae25882de58ad2bde9",
+      "pcb_sha256": "24a3a688681a120ac9642703eb677863248e4dea5fc4c65aa376dc9bb79ed24d",
+      "artifact_hashes_checked": 28,
+      "blocks": 6,
+      "explicit_children": 7,
+      "pins": 74,
+      "shared_groups": 13,
+      "reference_aliases": {
+        "ADR": "ADR0",
+        "I2C": "I2C0"
+      },
+      "net_aliases": {
+        "Net-(C2-+)": "N$3",
+        "Net-(D2-PadA)": "N$6",
+        "Net-(I2C0-Pad1)": "N$1",
+        "Net-(I2C0-Pad3)": "N$2",
+        "~{CS}": "!CS",
+        "Net-(JP1-Pad1)": "N$8"
+      },
+      "diagram_links": 6,
+      "pcb_only_numbered_pads": [
+        "J2.NC1",
+        "J2.NC2",
+        "J4.NC1",
+        "J4.NC2"
+      ],
+      "unassigned": [],
+      "generated_nc": 21,
+      "candidates": {
+        "C2": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt"
+      },
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "ADR and I2C map to ADR0 and I2C0. R6 feeds pins 5 and 31 with C2 and C4. J7 carries CS and SDO. J1 takes interrupts. SDA uses I2C0.1.",
+      "limits": "Leave 21 generated unconnected pins separate. C2 remains a candidate. Converted link gaps preclude assuming continuity.",
+      "reuse_basis": "B1 reuses Qwiic. B5 matches a1aca7 after reversing only R5. B4 swaps jumper ends relative to a733a2, so keep a separate design.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466",
+          "disposition": "reuse",
+          "prior": "a1aca7.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_motion_accelerometer_adxl313_sparkfun_spar_fa6d88",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_communication_handshake_cs_address_sparkfun_spar_fa6d88",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_communication_i2c_pullups_sparkfun_spar_fa6d88",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_status_power_sparkfun_qwiic_spar_16466",
+          "disposition": "reuse",
+          "prior": "a1aca7.B5"
+        },
+        "B6": {
+          "part_id": "functional_block_connector_header_auxiliary_sparkfun_spar_fa6d88",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "aa77f9",
+      "project_id": "oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current",
+      "batch": "B02",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "82d421cf19ed48b613c43d6bc9f4600117f2a9a22c6f25431787dc253f72f251",
+        "working.sch": "52bf2b87fdcc2765d178775a185f39ebe7f9d380a463901948ee9c3d77d901a0"
+      },
+      "proposal_sha256": "065004a68955dec42a6a6f5215ee026588815de8d7853f103770fee18eaa2b15",
+      "analysis_sha256": "f00899cf8052255496ce0facede1ca8fd050c0a6db567e0a1c316cac954a3e6d",
+      "netlist_sha256": "c65dea99f80492c29750e7fb5e967b9a11139b7c6f71147c1618868bbe04e5f4",
+      "export_schematic_sha256": "90462b714dfac2564a67a28aab636a67724a2123541447ea5e281312cd0f0561",
+      "pcb_sha256": "4c4929fb518df4ffa3676173d78ba2084515fe07ec39e1d2c8778ce11d1d50a0",
+      "artifact_hashes_checked": 18,
+      "blocks": 3,
+      "explicit_children": 3,
+      "pins": 20,
+      "shared_groups": 5,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(C2-Pad1)": "N$1",
+        "Net-(U1--IN)": "N$2"
+      },
+      "diagram_links": 2,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 0,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U2 cathode feeds U1.4. R1 and C2 run to the R2 and R3 junction. R2 runs to AOUT, R3 to ground. U1.3 is grounded.",
+      "limits": "Check both packages and ground fill. The 5.0V net is a label, not a rating.",
+      "reuse_basis": "Both matched headers bind power, analog output and ground to pins 1, 2 and 3. Separate the photodiode and amplifier.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_sparkfun_spar_8309b6",
+          "disposition": "reuse",
+          "prior": "8309b6.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_analog_amplifier_transimpedance_mcp6001_adafruit_adaf_aa77f9",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_sensor_optical_ultraviolet_guva_s12sd_adafruit_adaf_aa77f9",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "8a0ace",
+      "project_id": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_hardware_design_sensor_gas_mq135_breakout_current",
+      "batch": "B03",
+      "source": "KiCad",
+      "source_sha256": {
+        "working.kicad_pcb": "2e273ad42eb4d2ba9d68bd3b3d7ee4842c2c70555693de7dc102980d72eb39c2",
+        "working.kicad_sch": "68471807be890e3b615b5b9df84ab8356087f776fca144bb240cd7f923cd110e",
+        "working.kicad_pro": "84431a7973b9131214238bbffa24d3b41e74b2691491769d8da077b6200e4098",
+        "fp-lib-table": "fb039c80f8652af0a2f148dc6d334653b4156afdc0d082df85d579cbda66025a",
+        "sym-lib-table": "f2af81fe2a7df7bdc1e601e8749d86428ec38ce95299761d6d4d73a61d624f46"
+      },
+      "proposal_sha256": "218c05b0574a9cabdcc9b0d453e6c1c933a1912910eb722b478a65766397a6c6",
+      "analysis_sha256": "9fc416fa3466ea07eb06b344411328041148ae6e2c25fa0ec62eba9293552dc2",
+      "netlist_sha256": "4d545a94ad0a30e2fa924565ef6acb0bd77672c9ff6d532df9fc4071195d7436",
+      "export_schematic_sha256": "107db1c6dff59fb6e2d90b69f90b7d78a4bfe3f2d60701f1f6a4563c57f85e31",
+      "pcb_sha256": "2e273ad42eb4d2ba9d68bd3b3d7ee4842c2c70555693de7dc102980d72eb39c2",
+      "artifact_hashes_checked": 21,
+      "blocks": 4,
+      "explicit_children": 8,
+      "pins": 33,
+      "shared_groups": 6,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-A)": "Net-(D1-Pad1)"
+      },
+      "diagram_links": 4,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 3,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U1.4 and .6 share AO with R1, C1 and U2.3. R2 wiper drives U2.2. R3 pulls D0 high. D0 reaches K1.3 and R4 then D1.",
+      "limits": "MQ-X assembly and R2 remain uncertain. Keep U2.5 through .7 isolated.",
+      "reuse_basis": "New analog comparator and header. MQ load and D0 LED become reusable circuits even though the following boards change the driver.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_soldered_electronics_sold_8a0ace",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_gas_mq_series_soldered_electronics_sold_8a0ace",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_analog_comparator_adjustable_lm393_soldered_electronics_sold_8a0ace",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_indicator_status_output_soldered_electronics_sold_8a0ace",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "4bd1af",
+      "project_id": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current",
+      "batch": "B03",
+      "source": "KiCad",
+      "source_sha256": {
+        "working.kicad_pcb": "eaae0b4c485ba45d926fa9278afa6891155233b7d4a10bc21aaf6a39bd2e848e",
+        "working.kicad_sch": "1907ecf57b81da5ef855821068f12d8ac59c90f95b56e636015fa928b499173c",
+        "working.kicad_pro": "d68fc21a108188df55eb47f2eaa7b01c7c9f9d3370b2192e6fe5d1b6981841fe"
+      },
+      "proposal_sha256": "199b846c4471393ac84dcb2f73c91ee91158d54af01fdc9ab6abe0077f2e4e59",
+      "analysis_sha256": "4db9eba57fe026f23d6bdb8010f76a3ef8d434ecb458d789b2b053826548cdc5",
+      "netlist_sha256": "1d8ad4207c1f8936cda34d3a3fad50830b453dec9c15fc17b7a516f61d76e23c",
+      "export_schematic_sha256": "c171e31e21dbea3bf1819f3b0675f428e01cee12ec21a6c9f5ca997b2369313e",
+      "pcb_sha256": "eaae0b4c485ba45d926fa9278afa6891155233b7d4a10bc21aaf6a39bd2e848e",
+      "artifact_hashes_checked": 19,
+      "blocks": 8,
+      "explicit_children": 6,
+      "pins": 80,
+      "shared_groups": 19,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-A)": "Net-(D1-Pad1)",
+        "Net-(U3-SW)": "Net-(L1-Pad1)"
+      },
+      "diagram_links": 9,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 6,
+      "candidates": {
+        "C1": "electronic_capacitor_0603_22_micro_farad",
+        "C2": "electronic_capacitor_0603_22_micro_farad",
+        "C3": "electronic_capacitor_0603_4_7_micro_farad",
+        "K1": "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf",
+        "K3": "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf",
+        "K4": "electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s"
+      },
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U2.4 to .3 carries SCL and .1 to .6 carries SDA. JP2 and JP1 feed the 3V3 and 5V pull-ups. L1 reaches U3 SW. U4 reads A0 on PA5 and drives D0 on PA4.",
+      "limits": "Retain six candidates. K1 and K3 measure 1.00 mm versus 1.25 mm. C1 to C3 use 0805C versus 0603. K4 has three ground straps versus DPDT. Verify jumper cuts and MQ variant.",
+      "reuse_basis": "AO becomes A0 and D0 now comes from U4. Six new supporting circuits.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_easyc_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_controller_microcontroller_avr_attiny404_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_switching_converter_boost_tps613222a_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_sensor_gas_mq_series_soldered_electronics_sold_8a0ace",
+          "disposition": "reuse",
+          "prior": "8a0ace.B2"
+        },
+        "B6": {
+          "part_id": "functional_block_configuration_address_switch_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B7": {
+          "part_id": "functional_block_programming_updi_soldered_electronics_sold_4bd1af",
+          "disposition": "new",
+          "prior": null
+        },
+        "B8": {
+          "part_id": "functional_block_indicator_status_output_soldered_electronics_sold_8a0ace",
+          "disposition": "reuse",
+          "prior": "8a0ace.B4"
+        }
+      }
+    },
+    {
+      "short": "5aa5b4",
+      "project_id": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_with_easy_c_hardware_design_sensor_gas_mq135_easyc_current",
+      "batch": "B03",
+      "source": "KiCad",
+      "source_sha256": {
+        "working.kicad_pcb": "eaae0b4c485ba45d926fa9278afa6891155233b7d4a10bc21aaf6a39bd2e848e",
+        "working.kicad_sch": "1907ecf57b81da5ef855821068f12d8ac59c90f95b56e636015fa928b499173c",
+        "working.kicad_pro": "d68fc21a108188df55eb47f2eaa7b01c7c9f9d3370b2192e6fe5d1b6981841fe"
+      },
+      "proposal_sha256": "7a75bcbc76bc68c930df0792f14de1b09f5d6aac2fb2c4c2ee0c0b1b9a548357",
+      "analysis_sha256": "898e1e19f5b05f601f5c0d1a6f98ebb018e6aef7b48dfe9e58d7721bb1708ba6",
+      "netlist_sha256": "18d22c34f891bd66e4f4b3e130715ad8cc2b1ab906349876ba789210c6e01f5f",
+      "export_schematic_sha256": "c171e31e21dbea3bf1819f3b0675f428e01cee12ec21a6c9f5ca997b2369313e",
+      "pcb_sha256": "eaae0b4c485ba45d926fa9278afa6891155233b7d4a10bc21aaf6a39bd2e848e",
+      "artifact_hashes_checked": 19,
+      "blocks": 8,
+      "explicit_children": 6,
+      "pins": 80,
+      "shared_groups": 19,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D1-A)": "Net-(D1-Pad1)",
+        "Net-(U3-SW)": "Net-(L1-Pad1)"
+      },
+      "diagram_links": 4,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 6,
+      "candidates": {
+        "C1": "electronic_capacitor_0603_22_micro_farad",
+        "C2": "electronic_capacitor_0603_22_micro_farad",
+        "C3": "electronic_capacitor_0603_4_7_micro_farad",
+        "K1": "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf",
+        "K3": "electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf",
+        "K4": "electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s"
+      },
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "K1 and K3 share SCL, SDA and 3V3 with repeated grounded shield pads. U4.9 and .8 face SCL5 and SDA5. ADD1 to ADD3 take K4.1, .3 and .5. UPDI reaches K2.2.",
+      "limits": "Retain the same six candidate downgrades. Measured 1.00 mm contact pitch, 0805C footprints and three ground straps independently agree. Assembly remains unverified.",
+      "reuse_basis": "All eight circuits and placement keys match 4bd1af. Original PCB, schematic and project hashes also match. Preserve both project IDs.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_i2c_easyc_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B1"
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_mosfet_dual_i2c_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B2"
+        },
+        "B3": {
+          "part_id": "functional_block_controller_microcontroller_avr_attiny404_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B3"
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_switching_converter_boost_tps613222a_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B4"
+        },
+        "B5": {
+          "part_id": "functional_block_sensor_gas_mq_series_soldered_electronics_sold_8a0ace",
+          "disposition": "reuse",
+          "prior": "8a0ace.B2"
+        },
+        "B6": {
+          "part_id": "functional_block_configuration_address_switch_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B6"
+        },
+        "B7": {
+          "part_id": "functional_block_programming_updi_soldered_electronics_sold_4bd1af",
+          "disposition": "reuse",
+          "prior": "4bd1af.B7"
+        },
+        "B8": {
+          "part_id": "functional_block_indicator_status_output_soldered_electronics_sold_8a0ace",
+          "disposition": "reuse",
+          "prior": "8a0ace.B4"
+        }
+      }
+    },
+    {
+      "short": "3530cc",
+      "project_id": "oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current",
+      "batch": "B03",
+      "source": "KiCad",
+      "source_sha256": {
+        "working.kicad_pcb": "3f9d64ef9befb6d370e533977651099dee4f600d702d8e3a94861a82c8bdedfe",
+        "working.kicad_sch": "7cbdd723dfeeb04acc87e5fd8801e68c577407b151607b9da0aa97a34ff5088e",
+        "working.kicad_pro": "f537218ff8ea91dfacc7ad737b378fe7186f7c869de6d5c43ec69493b6e69b50"
+      },
+      "proposal_sha256": "e13a6d8591204af65fffd70f6cd97d2493ae3f0bd3569a35ed499380836f93c8",
+      "analysis_sha256": "f14b9f639e849a53249dbe6a1e66b60fb84a147cd1baf2bebad30f122adf0258",
+      "netlist_sha256": "b66af4430463abb8f7595072bd2b0fcf4b75617a93b273a8442c124c2b235e94",
+      "export_schematic_sha256": "82809249b7c2917850644d6ec0251e4047e036bfc6acc01a267dc17aa1d06fbe",
+      "pcb_sha256": "3f9d64ef9befb6d370e533977651099dee4f600d702d8e3a94861a82c8bdedfe",
+      "artifact_hashes_checked": 19,
+      "blocks": 6,
+      "explicit_children": 8,
+      "pins": 53,
+      "shared_groups": 16,
+      "reference_aliases": {
+        "U1": "LIS3DH",
+        "JP1": "I2C_EN",
+        "JP2": "I2C_ADDR",
+        "JP3": "VDD_IO_3V3"
+      },
+      "net_aliases": {
+        "Net-(D1-K)": "Net-(D1-Pad1)",
+        "CS/MODE": "CS{slash}MODE",
+        "SCL/SPC": "SCL{slash}SPC",
+        "SDA/SDI/SDO": "SDA{slash}SDI{slash}SDO",
+        "SDO/SA0": "SDO{slash}SA0",
+        "Net-(JP1-A)": "Net-(JP1-Pad1)",
+        "Net-(JP1-B)": "Net-(JP1-Pad3)",
+        "Net-(JP2-B)": "Net-(JP2-Pad2)"
+      },
+      "diagram_links": 6,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 2,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U1 maps to LIS3DH and JP1 to JP3 map to I2C_EN, I2C_ADDR and VDD_IO_3V3. J1 carries the serial bus, J2 both rails and three ADC inputs. R3 and R2 pull via JP1 to +3V3.",
+      "limits": "Separate VDD_IO until JP3 is verified. Header symbols and footprint descriptions differ. Check C1 and all three links.",
+      "reuse_basis": "The optional SA0 pull-up, split supplies and open 10 kΩ pair differ from the Qwiic circuits.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_dual_six_pin_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_sensor_motion_accelerometer_lis3dh_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_communication_handshake_cs_address_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_communication_i2c_pullups_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_status_power_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_power_supply_rail_selector_jedp_jedp_3530cc",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "af098b",
+      "project_id": "oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current",
+      "batch": "B03",
+      "source": "KiCad",
+      "source_sha256": {
+        "working.kicad_pcb": "43313e819192db622ceed44b8d28e838a8fd83360c2930c35638ad18360112ef",
+        "working.kicad_sch": "dbaeca140c9fa0260ff881a4abbe9091406c90ae1fac67e4db86f2631194d4d1",
+        "working.kicad_pro": "c21877bc1e0df16c41c2481a02b751802516b997a8c2d2a5647e2c2544da99a9",
+        "sym-lib-table": "f5fe1cf0b51008032793c7c0ec19128e65ec8a82c4067ff5fe659c41895ecda9"
+      },
+      "proposal_sha256": "1605fa0c0e0d46723aaed549f80f32fc6f009fda300e1ffc4249e8a3ce1f8798",
+      "analysis_sha256": "0ab416ea7b5972d5529e2abb76501d3b770ea25b48450954087316e2b4516149",
+      "netlist_sha256": "48eca1d4e5f977de22d08f41e584151e0efe4d8b0c602e5807cadbeb3589e1e1",
+      "export_schematic_sha256": "d308fba87d0605fface3ad443f134b984360a297eeee41a11abe35439495a985",
+      "pcb_sha256": "43313e819192db622ceed44b8d28e838a8fd83360c2930c35638ad18360112ef",
+      "artifact_hashes_checked": 20,
+      "blocks": 4,
+      "explicit_children": 5,
+      "pins": 38,
+      "shared_groups": 8,
+      "reference_aliases": {},
+      "net_aliases": {},
+      "diagram_links": 3,
+      "pcb_only_numbered_pads": [
+        "IC1.1",
+        "IC1.3",
+        "IC1.4",
+        "IC1.5",
+        "IC1.10",
+        "IC1.11",
+        "IC1.12",
+        "IC1.13",
+        "IC1.14",
+        "IC1.15",
+        "IC1.16",
+        "IC1.25",
+        "IC1.26",
+        "IC1.27",
+        "IC1.28",
+        "IC1.29",
+        "IC1.30",
+        "IC1.31",
+        "IC1.33"
+      ],
+      "unassigned": [],
+      "generated_nc": 6,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "J1.2, .12 and .8 reach IC1.20, .18 and .17 with independent VDD pulls. SPI clock and data reach pins 19, 24 and 21. Three capacitors share VDD and GND.",
+      "limits": "Source marked untested. IC1.33 is an unassigned PCB-only exposed pad. Verify J1.10 key, VDD and fitted package.",
+      "reuse_basis": "Control bias and parallel bypass have separate functions.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_spi_tpm_12_electrolama_elec_af098b",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_security_trusted_platform_module_spi_slb9670_electrolama_elec_af098b",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_communication_handshake_spi_tpm_pullups_electrolama_elec_af098b",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_bypass_parallel_electrolama_elec_af098b",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "59779d",
+      "project_id": "oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current",
+      "batch": "B04",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "01afb00b78c50a1e08f5a3337562ea86b8842250979989826726291c35a27710",
+        "working.sch": "aa5b78f50ca5fbd949739d90402211961c0de4e11060ea9116b409c645d45421"
+      },
+      "proposal_sha256": "27b82cf778a90231bd52e4b21cd46d032919cb619d0c57dbf9913367895701fa",
+      "analysis_sha256": "ab262c1acb8e748620b2a5ed1503ff95191a66c78fc9967171e3ce7fbf2e8786",
+      "netlist_sha256": "95e1ee1c970d59bef0145bdb3cb121540ec693a13f97b398a34c31d914c12879",
+      "export_schematic_sha256": "5f8cc5965c859c24bf60a5e4c8e091d9ce0df8d0d7139bfe3085c534c6e307a3",
+      "pcb_sha256": "5fee7a4b032d8eea7a7aed87e278caa93d53e46be39638ddb58199b1e6c30023",
+      "artifact_hashes_checked": 18,
+      "blocks": 10,
+      "explicit_children": 0,
+      "pins": 106,
+      "shared_groups": 33,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(D3-PadA)": "N$7",
+        "Net-(LED1-PadC)": "N$4",
+        "Net-(U2-OUT)": "N$3",
+        "Net-(U1-PB6(XTAL1/TOSC1))": "N$2",
+        "Net-(U1-PB7(XTAL2/TOSC2))": "N$1"
+      },
+      "diagram_links": 12,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 1,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U1.7 and .8 flank grounded Q1.2. S1 grounds reset and C2 couples DTR. R1 and R3 tie A4 and A5 to VCC. SJ1 separates U2 OUT and LED1 from VCC. D3 follows SCK.",
+      "limits": "Verify SJ1, rails, Q1 frequency and optional resistors. JP1.5 is grounded. Do not infer populated values.",
+      "reuse_basis": "The controller, breakout headers, resonator and reset path support the MCU breakout classification. JP1.1 carries DTR and .4 VCC. Keep this serial header separate from aa39e5.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_controller_microcontroller_avr_atmega328_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_connector_header_breakout_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_connector_header_uart_six_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_programming_reset_dtr_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_clock_resonator_three_pad_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_communication_i2c_pullups_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B7": {
+          "part_id": "functional_block_power_supply_linear_regulator_mic5205_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B8": {
+          "part_id": "functional_block_power_supply_rail_isolation_two_pad_paste_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B9": {
+          "part_id": "functional_block_indicator_status_power_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        },
+        "B10": {
+          "part_id": "functional_block_indicator_activity_sck_sparkfun_spar_59779d",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "35ae98",
+      "project_id": "oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current",
+      "batch": "B04",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "5bdfaa3b0e0a95d2229419396a0b69b280d810e092c8111a01051f2beb02ae34",
+        "working.sch": "045306806bce2b7bd119795822b6232209ec1d6de85734d973b7cab0777a927d"
+      },
+      "proposal_sha256": "f52791e082bd368c155216f4bde02263487aead1f99ea72065ff740d55117441",
+      "analysis_sha256": "5a3d46a47c9b42439d15e67559edfa7a828e5c0335b1501897c0b0cf0d943f20",
+      "netlist_sha256": "621e9025c3c922e2dac56a46ae3460adf61e5f8ae40120e9f47840a1ab740778",
+      "export_schematic_sha256": "e82c97efcf3f86581f45e2719788653d6e69b045d4f45a91091b159ba88232dc",
+      "pcb_sha256": "4e401a556e3e9d5a9959cec73603b1b685edab1d1aba93864f8ec36380f42b02",
+      "artifact_hashes_checked": 18,
+      "blocks": 4,
+      "explicit_children": 6,
+      "pins": 30,
+      "shared_groups": 7,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(IC2-PGOOD)": "N$2",
+        "Net-(IC2-SW)": "N$1"
+      },
+      "diagram_links": 3,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 0,
+      "candidates": {
+        "R2": "electronic_resistor_0603_450000_ohm"
+      },
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "IC2 P$5 drives L1. R2 runs output to FB with C4 across it. R3 returns FB to ground. R1 links VIN and EN. D1 anode shares PGOOD with R4 to VIN.",
+      "limits": "R2 is a candidate. Verify fitted IC2, L1 and conflicting ratings. No output performance inferred.",
+      "reuse_basis": "Preserve the PGOOD connection as a third LED circuit port and the feedforward divider as its own block.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_power_enable_adafruit_adaf_35ae98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_power_supply_switching_converter_buck_tps6282x_adafruit_adaf_35ae98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_power_supply_feedback_divider_feedforward_adafruit_adaf_35ae98",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_indicator_status_power_good_adafruit_adaf_35ae98",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "aa39e5",
+      "project_id": "oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current",
+      "batch": "B04",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "4467981106b68994be7986831cb30f89d1d42c608a29ea54c21c1cf72dee626f",
+        "working.sch": "4a4252dc6eb3ea7241f0688c9390ae7df9c955130f78cfa36e1d3a4a17df6b38"
+      },
+      "proposal_sha256": "2bae558caf1db42bcb4a614ac86109e2539d1b1b61014459b51689571b11dc84",
+      "analysis_sha256": "9a8be9320ced50c5df3c9523fa7b90bffc13c93d2edff15c11b4be6410edfa1c",
+      "netlist_sha256": "412b3957c49350a4c4f4c9abed65aeb14c316c627e9b8a88dbbc2ffa56c56054",
+      "export_schematic_sha256": "1cbfcc26268af4bd226f81613fbe5b175b003964d0bbb7707f3c6d9d7dbb9c5b",
+      "pcb_sha256": "0e74d6f7ec56fb1fea02681583719469d54c0779441dbf6f97fab3283ba0c24e",
+      "artifact_hashes_checked": 18,
+      "blocks": 6,
+      "explicit_children": 6,
+      "pins": 84,
+      "shared_groups": 26,
+      "reference_aliases": {},
+      "net_aliases": {
+        "Net-(IC1-CP2014VREG)": "N$2",
+        "Net-(D1-PadA)": "N$1",
+        "Net-(IC1-GPIO0/TXLED)": "N$6",
+        "Net-(D2-PadA)": "N$5",
+        "Net-(IC1-GPIO1/RXLED)": "N$7"
+      },
+      "diagram_links": 7,
+      "pcb_only_numbered_pads": [
+        "IC1.10",
+        "X2.M1",
+        "X2.M2",
+        "X2.M3",
+        "X2.M4"
+      ],
+      "unassigned": [],
+      "generated_nc": 2,
+      "candidates": {
+        "X2": "electronic_connector_usb_c_surface_mount_16_pin"
+      },
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "X2.A5 and B5 have separate 5.1 kΩ returns. IC1.7 takes VBUS and .8 takes R6 and R5 sense. GPIO0 and GPIO1 reach LED cathodes. JP1.6 is RTS and JP2.6 is DTR.",
+      "limits": "Check 3.45V annotation, CP2014VREG on pin 16 and PCB-only pad 10. X2 remains a candidate.",
+      "reuse_basis": "Both CC branches, VBUS divider, two LED branches and UART boundary distinguish the bridge from prior examples.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_usb_type_c_dual_rd_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_communication_usb_uart_cp2102n_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_connector_header_uart_six_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_voltage_divider_vbus_detect_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_indicator_activity_dual_gpio_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_connector_header_modem_control_adafruit_adaf_aa39e5",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "69ca77",
+      "project_id": "oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current",
+      "batch": "B04",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "cd6f40bd693b5f0b5db04d0af38832e500135c554ab6e318f0bc73a595c49733",
+        "working.sch": "9fc335cf58eb43ecc0bc7b7f97f5aca305766b1e2140cea0333983afa7e53c1e"
+      },
+      "proposal_sha256": "a26e9512e2b44e41a8473418f801f25114a58c60731ede6590017e25faad30ec",
+      "analysis_sha256": "fc1fca652c87d26345b0c073fd02a01612f7c99da9731d2455dc27990ebcf0d4",
+      "netlist_sha256": "3a29c3350e278ec90ee06f6504a74420323c8bd1ba8f4724ade4d357fc8d7cf6",
+      "export_schematic_sha256": "35d95be707e916562ebfd91c4ef32d69a234ab76d0efecd0aba417f394786a5d",
+      "pcb_sha256": "5207e07e78e689c4bf6ef9f84a427f78578fb7c410979df5673df11c13208ea8",
+      "artifact_hashes_checked": 18,
+      "blocks": 5,
+      "explicit_children": 0,
+      "pins": 46,
+      "shared_groups": 14,
+      "reference_aliases": {},
+      "net_aliases": {},
+      "diagram_links": 5,
+      "pcb_only_numbered_pads": [],
+      "unassigned": [],
+      "generated_nc": 0,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "JP2.1, .7 and .4 reach U1.23, .15 and .19. Each motor output pairs two pins. JP1.7 feeds VCC and .8 VM. C2 is on VCC, C1 and C3 on VM.",
+      "limits": "Verify header geometry, U1, polarized C3 and ratings. Net assignments do not establish manufacturability.",
+      "reuse_basis": "Preserve different control and output pinouts despite identical header values. Separate logic and motor bypass.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_motor_control_sparkfun_spar_69ca77",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_drive_motor_dual_h_bridge_tb6612fng_sparkfun_spar_69ca77",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_connector_header_motor_outputs_power_sparkfun_spar_69ca77",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_bypass_logic_sparkfun_spar_69ca77",
+          "disposition": "new",
+          "prior": null
+        },
+        "B5": {
+          "part_id": "functional_block_power_supply_bypass_motor_sparkfun_spar_69ca77",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    },
+    {
+      "short": "4cad27",
+      "project_id": "oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current",
+      "batch": "B04",
+      "source": "Eagle",
+      "source_sha256": {
+        "working.brd": "aca211c3190b7f232d5e67c19953daa5c15ef90b34e203c4c84808fa96d94b0e",
+        "working.sch": "9a4ad441b31b83f1c505bcb567e0ff69d2e40306e656cfe52302e8a0aa3d7afa"
+      },
+      "proposal_sha256": "910e6f2027c1d1870015e162bdbc5feaf1199e42eaf30d4f6d0dd7b4696ff48f",
+      "analysis_sha256": "f679db1b8422efd33421c60113cacc1a9a73d4222b18260f3afb747276522367",
+      "netlist_sha256": "ff1400862bb04ff769ec026c49c7003d8777981e6e09202f02bb16c4e79e36dd",
+      "export_schematic_sha256": "0c06d1a198e697ada8862c8c4705d82ad1c2644d8e3b742852caeda0eacaef6a",
+      "pcb_sha256": "b5878b71a3cf0f2f774f5fc3656b440a4282d655fc5b40dd0ba9c2c2097bac37",
+      "artifact_hashes_checked": 18,
+      "blocks": 7,
+      "explicit_children": 0,
+      "pins": 74,
+      "shared_groups": 20,
+      "reference_aliases": {},
+      "net_aliases": {
+        "~{TFTRST}": "!TFTRST",
+        "Net-(Q1-B)": "N$1",
+        "Net-(Q1-C)": "N$5",
+        "~{TFTRST_3V}": "!TFTRST_3V"
+      },
+      "diagram_links": 9,
+      "pcb_only_numbered_pads": [
+        "U$2.4",
+        "U3.13",
+        "U3.16"
+      ],
+      "unassigned": [],
+      "generated_nc": 5,
+      "candidates": {},
+      "electrical_partition": "accept",
+      "design_reuse": "accept",
+      "checks": "U3 buffers six controls and data lines. U$2 and CN1 share translated clock and MOSI with separate selects. CN1.7 returns directly to JP1.5. IC5.2 reaches U3.11. R5 joins LED_K to Q1 collector.",
+      "limits": "C3 is drawn at CN1 but placed near U3. Verify IC5, panel, reset drive and PCB-only U$2.4 and U3.13 and .16.",
+      "reuse_basis": "B4 matches abac98 with EN on input and 10 µF on each rail. Six new designs retain card return, reset and backlight boundaries.",
+      "designs": {
+        "B1": {
+          "part_id": "functional_block_connector_header_spi_eleven_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        },
+        "B2": {
+          "part_id": "functional_block_level_translation_integrated_74hc4050_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        },
+        "B3": {
+          "part_id": "functional_block_display_panel_spi_tft_160x80_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        },
+        "B4": {
+          "part_id": "functional_block_power_supply_linear_regulator_3_3_volt_mic5225_adafruit_adaf_abac98",
+          "disposition": "reuse",
+          "prior": "abac98.B4"
+        },
+        "B5": {
+          "part_id": "functional_block_programming_reset_supervisor_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        },
+        "B6": {
+          "part_id": "functional_block_drive_backlight_npn_low_side_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        },
+        "B7": {
+          "part_id": "functional_block_memory_removable_microsd_spi_adafruit_adaf_4cad27",
+          "disposition": "new",
+          "prior": null
+        }
+      }
+    }
+  ]
+}

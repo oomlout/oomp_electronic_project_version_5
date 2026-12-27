@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\verify\working.py", line 137, in main
+    put(D/'checks'/(r['short']+'.json'),result)
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\ledger\working.py", line 50, in put
+    if not path.exists() or path.read_bytes()!=data:
+                            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\pathlib.py", line 1050, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\gh\\oomp_electronic_project_version_5\\report\\functional_blocks\\harvest\\catalogue\\checks\\4b0ba4.json'

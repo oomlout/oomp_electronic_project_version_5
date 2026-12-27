@@ -1,0 +1,19 @@
+# Wave G · 185 complete and 27 partial
+
+[Coverage](../coverage/G.json) · [First 105](G-early.md) · [Last 107](G-late.md) · [Visual review](G-visual.md) · [Header checks](../headers/verified_G.json) · [Contact sheet](../contacts/G07.png)
+
+The 212 controllers took 34.3 minutes against 35–50 forecast. The recorded stages total 517.4 seconds and 100,076,307 bytes, 472 kB per board versus 350 kB in F. Shared navigation and repeat checks add elapsed time. G11 had the slowest summed last stages at 51.7 seconds. The independent electrical passes split 105 and 107 boards, with an extra one-board review for the PyRuler. The visual reviewer sampled 112 boards across 15 sheets, inspected 162 preview pages and checked 637 PDF pages and 19,662 hierarchy links. All 11 visual defects passed retest. The lead exercised every block in Edge and retested all changed artifacts. Four initial binary parse errors are now explicit evidence holds. Navigation audit attempts during rebuilding were repeated after final indexing.
+
+We classified 23,193 terminals in 3,254 blocks. There were 3,098 matches, 356 candidates and 1,376 unknowns. Of 2,753 accepted block occurrences, 1,833 introduced designs and 920 reused them (33%, up from 22% in F). The status search introduced in F distinguishes partial and reviewed records, including the binary projects. Its rail checks helped separate USB input, battery, control and output contacts. The previous forecast did not quantify reuse or storage. Avoid extrapolating G's repeat rate to diverse families.
+
+## Improvements retained
+
+1. **Name the header by use.** [Function navigation](../../../../../navigation/functional_block/connector/header/BY_FUNCTION.md) and exact MCP filters cover 414 headers and 2,670 contacts in G. Check metadata and actual links during review. Two pilot links and three later diagrams opened at the correct section in Edge. R has 116 records on 20 boards. The repair evidence remains partial. Preserve alternate functions, split signals and selectable paths. The Qduino Mini shows all four roles in the PDF title.
+2. **Separate electrical and drawing evidence.** The [PyRuler](../analysis/4ccab6.json) had 33 package drawings represented as false electrical groups. The original footprints, 155 netless rear pads and no schematic or copper contacts justified retaining them as samples. All 109 real terminals agree. Keep K5 lenses as mechanical items. Two pedals and iCufflinks retain questionable outlines as evidence with dimensions suppressed. The four binary sources need readable originals. The two HYPHEN0 references and caf987 J1.5 remain open. Never treat a PCB-only pad as proof of schematic membership.
+3. **Compare equivalent capacitance with safeguards.** Both MQ2 designs retain 0.1uF while reusing all eight blocks from the 100n reference family. Component ID, value equivalence, symbol, footprint, named contacts and units were checked. Negative controls reject a changed value or missing match. The three-pole address switch remains a candidate. The original ten and 65 blocks passed regression. New tests cover unit spelling, pilot fragments, PyRuler and header queries.
+
+The shared checkpoint processed independent navigation folders in four threads with ordered output and a case-insensitive collision guard. Navigation time was 98.6 seconds after the second group, versus 158.2 earlier and 12.7 on the warm single repair. Changes in cache state and volume prevent a direct speed claim. Check again in H.
+
+## Wave H
+
+Start H01 with 7e0ec4, ff6864 and 345eb1. Assign two independent electrical reviewers (45 and 22), one visual reviewer and the lead. Budget 12–20 minutes, 24–34 MB, 10–25% reuse and 5–12 evidence holds for 42 Eagle and 25 KiCad boards. Verify IR receiver output, all accelerometer axes, analog filtering, combined interfaces and physical pins. Recheck duplicates, every hover, contact diagrams and the ten originals before I.

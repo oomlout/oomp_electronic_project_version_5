@@ -1,0 +1,2325 @@
+{
+  "scope": "Wave B visual review. Local hierarchy checked against disk, without GitHub network requests.",
+  "sessions": [
+    {
+      "start": "2026-12-26T20:57:56.113+00:00",
+      "checks": "PyMuPDF all pages and links, Pillow bytewise pixel comparisons, Edge hover, focus, all comparisons, mobile overflow",
+      "edge": "159.0.4402.78",
+      "end": "2026-12-26T20:59:46.001+00:00"
+    },
+    {
+      "start": "2026-12-26T21:00:38.035+00:00",
+      "checks": "Retest viewer rebuild after pad rotation and schematic window correction, validate all SVG pad transforms against payload. PyMuPDF all pages and links, Pillow bytewise pixel comparisons, Edge hover, focus, all comparisons, mobile overflow",
+      "edge": "159.0.4402.78",
+      "end": "2026-12-26T21:01:57.795+00:00"
+    }
+  ],
+  "boards": {
+    "abac98": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current",
+        "batch": "B01",
+        "started": "2026-12-26T20:57:58.513+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 2,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B2",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B2"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "Adafruit 160x80 TFT · 4cad27 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 10,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B6",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          }
+        ],
+        "pdf_links": 35,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "268385067911d2ff355eb1d308c6ab78d6ab3a0b55b876edc1e784396bccfc84",
+          "B01.png": "17532aefcc26e2a0f4a06149ac86c85400725f85f74ab27ec35b898225bbba33",
+          "functional_blocks.pdf": "e9f5b755114b55ca26a6746e8a799e1f317ef30d28493c0b1520d360170181b0",
+          "functional_blocks.png": "1cb790c6cacfa6d55a9f314c095135dff9e439ec5528ba77874156f7875eb5d5",
+          "functional_blocks.html": "2e3888f1d73dcd075d972ba406a9df12e76dd457e84df4f5b780d7a112625a6a"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:06.240+00:00",
+        "elapsed_s": 7.727,
+        "checks": "passed",
+        "visual_disposition": "clarify",
+        "observation": "Asked lead to clarify BMP280 title and BME280 assignment."
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current",
+        "batch": "B01",
+        "started": "2026-12-26T21:00:44.134+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 2,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B2",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B2"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "Adafruit 160x80 TFT · 4cad27 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 10,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B6",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          }
+        ],
+        "pdf_links": 35,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "6c1c0f8acaf497b77dc731f0f6d7386ce8560224d5ec30cd37dd0bb41e7a89f3",
+          "B01.png": "2e91c8f654c3d9291665bf6cf9e8041e60b8944c53fd5080e1ba3840c76dca5d",
+          "functional_blocks.pdf": "783fb12ab81f6f00217dc59c99963c9875137406d4133af463f292a7c6d8f3da",
+          "functional_blocks.png": "1b5def15aac1ab5fb38c2bc4c100a6386421753df325ecc700dec769a8207aeb",
+          "functional_blocks.html": "589e67ee4473ed70620cf2f5cc399dd606fd10fcc7f32ca08d5c8d85027ea214"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:00:47.232+00:00",
+        "elapsed_s": 3.097,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Header names the BMP280 board. The refreshed note distinguishes the owner’s BME280 assignment from the silkscreen."
+      }
+    ],
+    "18cbbd": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current",
+        "batch": "B01",
+        "started": "2026-12-26T20:58:06.241+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit MLX90640 · 1c73f5 / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 6,
+            "first": "Adafruit MLX90640 · 1c73f5 / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit MLX90640 · 1c73f5 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          }
+        ],
+        "pdf_links": 46,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "28dd969818fd8992ef23961cb1947fd116d5105146aab98d31288b4ecb55733f",
+          "B01.png": "17532aefcc26e2a0f4a06149ac86c85400725f85f74ab27ec35b898225bbba33",
+          "functional_blocks.pdf": "5887d41905006f4e6fc3fed54face6a70bf36ee8bb5827f430a8b3d7dcc990c5",
+          "functional_blocks.png": "3c3a621c302bf9b4057a9bfca2a5f111bebd662628375ea7ec66340e8dd0cb68",
+          "functional_blocks.html": "c4429567108fbd581dd3132fd69edb31c2f73d3c2b30e11f3220698f215b42b5"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:11.244+00:00",
+        "elapsed_s": 5.003,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current",
+        "batch": "B01",
+        "started": "2026-12-26T21:00:47.243+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit MLX90640 · 1c73f5 / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 6,
+            "first": "Adafruit MLX90640 · 1c73f5 / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit MLX90640 · 1c73f5 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          }
+        ],
+        "pdf_links": 46,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "0c35cfbb2fd5602e80093e66d461e9379f4c2e8967eacf08f920cbb902e602e7",
+          "B01.png": "2e91c8f654c3d9291665bf6cf9e8041e60b8944c53fd5080e1ba3840c76dca5d",
+          "functional_blocks.pdf": "e68be3cde538b1866368a9239f8b4e971539beab02b111e68999a5fd4f96b18a",
+          "functional_blocks.png": "5506f09c4cbca2b05bcb675ccce086b64c0fa78198554e282627a3ad218a9bb5",
+          "functional_blocks.html": "2dd61a46b5783c0ce13dbba375eb67ee27ea3341e9933664b184280fb9728e1a"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:00:50.791+00:00",
+        "elapsed_s": 3.548,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Two QT connectors and the seven JP1 positions stand out. The MLX90640 peer has a shorter header."
+      }
+    ],
+    "a733a2": [
+      {
+        "project": "oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current",
+        "batch": "B01",
+        "started": "2026-12-26T20:58:11.246+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 2,
+            "first": "Adafruit BMP280 · abac98 / B3",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B3",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B7",
+            "choices": 5,
+            "first": "SparkFun Qwiic ADXL313 · fa6d88 / B6",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B6"
+          }
+        ],
+        "pdf_links": 52,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 7,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "861ac7255e2fd89effe05fc72a15e90e32455fdcaf705d1611e0ae39de6d9f63",
+          "B01.png": "17532aefcc26e2a0f4a06149ac86c85400725f85f74ab27ec35b898225bbba33",
+          "functional_blocks.pdf": "d2c6ffb04fa99140f345b9a1f7a14fd202267ce4309d631bd6ce49759f775771",
+          "functional_blocks.png": "19cc51b864894e319979090b48be9b43acf45c24f77255cadda3923455a7b58b",
+          "functional_blocks.html": "5185fadbd4ed67596cf67bf93f680f3e31f42458f3ca9b1acd340e3d37f38d02"
+        },
+        "blocks": 7,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:16.806+00:00",
+        "elapsed_s": 5.559,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current",
+        "batch": "B01",
+        "started": "2026-12-26T21:00:50.803+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 2,
+            "first": "Adafruit BMP280 · abac98 / B3",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B3",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B7",
+            "choices": 5,
+            "first": "SparkFun Qwiic ADXL313 · fa6d88 / B6",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B6"
+          }
+        ],
+        "pdf_links": 52,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 7,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "fea7d3e12473178b074469ab88e8cd204bf5fa6b12ebad6a1aa1fb93cb732cc6",
+          "B01.png": "2e91c8f654c3d9291665bf6cf9e8041e60b8944c53fd5080e1ba3840c76dca5d",
+          "functional_blocks.pdf": "9dd2a9272c53ccb3951ea3f76e9cda2be6805563378ac1cec0e19a23028aab48",
+          "functional_blocks.png": "a51a8fff11d325aaae04b78f8fd3173c5f7187a400e5a28fe1f2dad5eab5e03b",
+          "functional_blocks.html": "8377774038a6a95e3c37a250c023ec59213c41ed44551ca30413e6f88b9159a9"
+        },
+        "blocks": 7,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:00:54.208+00:00",
+        "elapsed_s": 3.406,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Page 2 isolates J2. Comparing B7 with the ADXL313 shows distinct auxiliary contacts."
+      }
+    ],
+    "1c73f5": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_mlx90640_pcb_adafruit_mlx90640_ir_thermal_camera_current",
+        "batch": "B01",
+        "started": "2026-12-26T20:58:16.808+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B2"
+          },
+          {
+            "block": "B4",
+            "choices": 6,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          }
+        ],
+        "pdf_links": 38,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "0ff0498fe612c84915c8dee07939a375fa20714ce67d3939eb68b2f94eafc3ef",
+          "B01.png": "17532aefcc26e2a0f4a06149ac86c85400725f85f74ab27ec35b898225bbba33",
+          "functional_blocks.pdf": "b4ff545eddbfba19dbca90af6a2a190072dd3283e908cbfac530b804c83e187b",
+          "functional_blocks.png": "fc34dd7a4672791d851906ad21d93d1c146a5cb4c0932ff517d46d4b6a9855e6",
+          "functional_blocks.html": "f74f9b02db885799f8fa88ff261b3b1299037667530fc3c8d253726c144039e2"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:21.262+00:00",
+        "elapsed_s": 4.454,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_mlx90640_pcb_adafruit_mlx90640_ir_thermal_camera_current",
+        "batch": "B01",
+        "started": "2026-12-26T21:00:54.219+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "SparkFun Qwiic MLX90640 · 4c5606 / B2"
+          },
+          {
+            "block": "B4",
+            "choices": 6,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          }
+        ],
+        "pdf_links": 38,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "5ad2523b615498f5557d30ed89a98682550f6cbe5c4161a54aabff29dc99a02d",
+          "B01.png": "2e91c8f654c3d9291665bf6cf9e8041e60b8944c53fd5080e1ba3840c76dca5d",
+          "functional_blocks.pdf": "479383ecc41e2d6d83b70ca44f356825a2f8069cdf716b7707caf0ff002fbf53",
+          "functional_blocks.png": "9ae8b2b407c1700644ac8ff6fb9ea8220ea486abaa047d1814fb35022906add8",
+          "functional_blocks.html": "0ae9c5442c6dffde3d27f5b5a943a2ac8309f16c5c84d16e1ab4f1f9d4b0e25b"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:00:57.490+00:00",
+        "elapsed_s": 3.271,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Both QT rows and JP2 highlight in B1. The MLX90640 comparison marks the SparkFun circuit as different."
+      }
+    ],
+    "4c5606": [
+      {
+        "project": "oomp_project_github_sparkfun_qwiic_ir_array_mlx90640_sparkfun_mlx90640_qwiic_breakout_current",
+        "batch": "B01",
+        "started": "2026-12-26T20:58:21.266+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 1,
+            "first": "Adafruit MLX90640 · 1c73f5 / B3"
+          },
+          {
+            "block": "B3",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B4",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          }
+        ],
+        "pdf_links": 31,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "b396cbbcdd21092d32913a06c57e404a3aaca1d21545517562305e4650b6e827",
+          "B01.png": "17532aefcc26e2a0f4a06149ac86c85400725f85f74ab27ec35b898225bbba33",
+          "functional_blocks.pdf": "f29a2a390c58ff55ba3aa563abe0f77263b734c15869c3826ca4c232e32dd655",
+          "functional_blocks.png": "25521b3980bb623714d9054076a8e6c971896001f8aec87189d39ae032622215",
+          "functional_blocks.html": "a346237c597a766984a3a8b5a64b0ca1c541d10b6c901b4ccf3057ae7f68b758"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:23.927+00:00",
+        "elapsed_s": 2.662,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_sparkfun_qwiic_ir_array_mlx90640_sparkfun_mlx90640_qwiic_breakout_current",
+        "batch": "B01",
+        "started": "2026-12-26T21:00:40.101+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 1,
+            "first": "Adafruit MLX90640 · 1c73f5 / B3"
+          },
+          {
+            "block": "B3",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B4",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          }
+        ],
+        "pdf_links": 31,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "33e879b010ea681c8862a663b41fe3c23f1063a65053e981a36cddcc22acdf39",
+          "B01.png": "2e91c8f654c3d9291665bf6cf9e8041e60b8944c53fd5080e1ba3840c76dca5d",
+          "functional_blocks.pdf": "ddf0d6c2896ddc272332bd374057da81d52ae478c08eae313103464dcc4e4219",
+          "functional_blocks.png": "a4dae56e92f9ab68ae678be3bc6d4fa396c2027447d6c0bfa1493ef439e9212c",
+          "functional_blocks.html": "1504dd04cc164b545b1cd42791e0442039d27c2f8da33215f7f63d17260c0c76"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:00:44.124+00:00",
+        "elapsed_s": 4.022,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "B2 highlights four angled U1 pads and two bypass parts beside the Adafruit peer."
+      }
+    ],
+    "12d373": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current",
+        "batch": "B02",
+        "started": "2026-12-26T20:58:23.932+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "ADXL345 STEMMA QT · 6afc22 / B6"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 6,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B8",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 61,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "295a82030a8b8b9b1ad77e4bd55b533f4430c25e0b102d787df326f8982578db",
+          "B02.png": "6e930db240c6cdd5f17092bd05e43907a944ee24d1ba6b6301d3afc3c8177380",
+          "functional_blocks.pdf": "b0da4ee0dfbcc393ac5a20bcbadeac6ace9123920468bb1b7e437f7d44375b47",
+          "functional_blocks.png": "4bd6eb0240a301fa8606ce3748233022f8a71da306a99f1eda250c1253168363",
+          "functional_blocks.html": "2e1436530fef86936d23c2b6d35550917d5f2250236dc793b7eaf0bbea605c79"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:28.017+00:00",
+        "elapsed_s": 4.085,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_lsm6_ds33_lis3_mdl_pcb_adafruit_lis3_mdl_lsm6_ds33_current",
+        "batch": "B02",
+        "started": "2026-12-26T21:01:14.830+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 4,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B1",
+            "alternate": "Adafruit BME680 · d42e21 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "ADXL345 STEMMA QT · 6afc22 / B6"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 6,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B4",
+            "alternate": "Adafruit BME680 · d42e21 / B4"
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B8",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 61,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "20abba22fcf2de798202692e43ef4841e7f0889ccf9363d4737646d56859e141",
+          "B02.png": "5bb455cbdcea6f93ac611a3fece92964c59a3d70073490491164336b7978ed75",
+          "functional_blocks.pdf": "a630d16da61fa1444a52a595a3145eac4a1aa47beb8f56fe110493d7068c1c7c",
+          "functional_blocks.png": "4e6c2c4275e327ba00f03194e3c4f89588f032f7719793e69b8e4905f20b669d",
+          "functional_blocks.html": "2a2222337ecad9f90cb1a0135ba62317a2cd5a763f0c9c3489fd3bb2c6d0de59"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:19.020+00:00",
+        "elapsed_s": 4.189,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Page 2 lists IC2 and the separate address straps. Page 1 identifies R1A for the indicator."
+      }
+    ],
+    "43ba0d": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current",
+        "batch": "B02",
+        "started": "2026-12-26T20:58:28.022+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 113,
+            "first": "SparkFun QRE1113 Analog · 8309b6 / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 22,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 3,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "0a22206eda707d42225bcf501d97195519adbd8ec8acc21b893fdc9f23e58f92",
+          "B02.png": "6e930db240c6cdd5f17092bd05e43907a944ee24d1ba6b6301d3afc3c8177380",
+          "functional_blocks.pdf": "afeab1e7f79766af20dc019a083eba49f0bfd12af77d99b85df583e6e968b5a0",
+          "functional_blocks.png": "9bdbb97ea1d74f1fbb1aa5a614f8409cf07ccbd2711c54b85d804cfaff4fe80d",
+          "functional_blocks.html": "83ff8c8280759f69cf4c4fb1ad40e99a8001ec0de1ac8b2cd7558446144b956d"
+        },
+        "blocks": 3,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:30.327+00:00",
+        "elapsed_s": 2.306,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_analog_accelerometers_pcbs_adafruit_adxl326_current",
+        "batch": "B02",
+        "started": "2026-12-26T21:01:19.035+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 113,
+            "first": "SparkFun QRE1113 Analog · 8309b6 / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 22,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 3,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "11113a495a323708a6ac99510bb9fa53e0d31947c1f4d5a63611b2d39a3fd984",
+          "B02.png": "5bb455cbdcea6f93ac611a3fece92964c59a3d70073490491164336b7978ed75",
+          "functional_blocks.pdf": "3a58bba9792089687b999cbd3a71daf466c0531a69dd71a8f4bfc94f054afb03",
+          "functional_blocks.png": "2a0eb8dc2bf3c87f3c023caee24d0662b5aa67d6bc25d731a04615e1b847c2f2",
+          "functional_blocks.html": "3af5518ebd2e6c0c7c088957b84d9fe79691935422e4e05c15c7c064f8791aeb"
+        },
+        "blocks": 3,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:21.606+00:00",
+        "elapsed_s": 2.571,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The seven-position analog header includes ST. Uncertain part names retain their question marks."
+      }
+    ],
+    "8309b6": [
+      {
+        "project": "oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current",
+        "batch": "B02",
+        "started": "2026-12-26T20:58:30.332+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 113,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 15,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 2,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "2ce2984bea113a1e792fefe25fb6f0c262dc5cb45169e7e2878011953ebef85e",
+          "B02.png": "6e930db240c6cdd5f17092bd05e43907a944ee24d1ba6b6301d3afc3c8177380",
+          "functional_blocks.pdf": "43a02d5bb3d83d09c6e3f767f749b1514ddff96cb2457202e02c7ac13d3a179b",
+          "functional_blocks.png": "6206d8367396ac33623c448bd041dbdb70e9575fbe948a7835b3f8706a438f42",
+          "functional_blocks.html": "15ad8bff2df86016e9ea10f72a83be95e8254e33b8e0168324e5759f87d4a2bc"
+        },
+        "blocks": 2,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:32.202+00:00",
+        "elapsed_s": 1.871,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_sparkfun_qre1113_line_sensor_analog_qre1113_line_sensor_breakout_analog_current",
+        "batch": "B02",
+        "started": "2026-12-26T21:01:21.620+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 115,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 15,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 2,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "635686c0fb7f07cfa27a587b19acf5bb446d46e12317ef1e592b060c637bdbae",
+          "B02.png": "5bb455cbdcea6f93ac611a3fece92964c59a3d70073490491164336b7978ed75",
+          "functional_blocks.pdf": "86b1f64259cc77b0a4ccd2c5fd363686d8e755b9c50ed4a9184bbe9716117a0a",
+          "functional_blocks.png": "5161e8c33928b23e554062f187ec2202b91bf13bac33a65703679b7ff7a96740",
+          "functional_blocks.html": "9ce57baaacc05be6f2bdbe5db1bc58241d63a1b379a30d8a3222336bc05a27ed"
+        },
+        "blocks": 2,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:23.581+00:00",
+        "elapsed_s": 1.961,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Two blocks fit on one page. The three-pin analog header and optical device are visually distinct."
+      }
+    ],
+    "fa6d88": [
+      {
+        "project": "oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current",
+        "batch": "B02",
+        "started": "2026-12-26T20:58:32.207+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 5,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B7",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B6"
+          }
+        ],
+        "pdf_links": 43,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "b62ffaceacd2a90c38b5a5804456913817363144bd553976e754d10710bc5e4c",
+          "B02.png": "6e930db240c6cdd5f17092bd05e43907a944ee24d1ba6b6301d3afc3c8177380",
+          "functional_blocks.pdf": "466da90650b6cc4464040ec0721b2065aca169f6c576041a28173ce6ff9f045b",
+          "functional_blocks.png": "31d608b980e32fbb84fe0d7cec641d4e1bf01e3b8c196b7e850a89d96ebf20d8",
+          "functional_blocks.html": "97ed59a0e833c7a090a4d2455330270850218d92915692469ec16b06cc141bb1"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:35.789+00:00",
+        "elapsed_s": 3.581,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current",
+        "batch": "B02",
+        "started": "2026-12-26T21:01:23.595+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 6,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B1",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 5,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B7",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B6"
+          }
+        ],
+        "pdf_links": 43,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "de9289e90949b52dba38c6f596fb5d5ce6ac46108120ae04c80b3a893b3afaf2",
+          "B02.png": "5bb455cbdcea6f93ac611a3fece92964c59a3d70073490491164336b7978ed75",
+          "functional_blocks.pdf": "179b4cceae28951828510309875cc67ea0020e28bb59bd3604aa6d782f32ff95",
+          "functional_blocks.png": "f5b2bfc6f54e002e192de7546df564f3d08b7f7932f1307ee35fd6c00118ba10",
+          "functional_blocks.html": "6d78425484ca4ccc0880d1575006bbf5f0691ca73d508c8452027a17356b6b19"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:28.344+00:00",
+        "elapsed_s": 4.749,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The common Qwiic design label survives a different header placement. The bridge warning remains visible."
+      }
+    ],
+    "aa77f9": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current",
+        "batch": "B02",
+        "started": "2026-12-26T20:58:35.794+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 113,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 22,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 3,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "f057b8610ceb63b797a54369b1e06a811f05e1967899bec0e6021dd152f3940b",
+          "B02.png": "6e930db240c6cdd5f17092bd05e43907a944ee24d1ba6b6301d3afc3c8177380",
+          "functional_blocks.pdf": "eda9e106ff0ed19ca095800b2e92e845bc24ec1d77470b713234757c20b69d54",
+          "functional_blocks.png": "cc6a317fb697bf070a933a882b6d3829aed140d257a1375c422e0019c5e6874a",
+          "functional_blocks.html": "1e0f4b004c331c260cd6eb3a0cc12e366fcc45497fb392adc22e156675defc24"
+        },
+        "blocks": 3,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:38.295+00:00",
+        "elapsed_s": 2.501,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_guva_analog_uv_sensor_breakout_pcb_adafruit_guva_uv_sensor_breakout_current",
+        "batch": "B02",
+        "started": "2026-12-26T21:01:28.359+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 115,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 22,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 3,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "9461e4ff3256d525d5c80b387926b002aacb28aa5c5b58dab777c8f7da7fe304",
+          "B02.png": "5bb455cbdcea6f93ac611a3fece92964c59a3d70073490491164336b7978ed75",
+          "functional_blocks.pdf": "59db2696be17a7865f429c2031285e827c5e38a5711c31ab646365dbcc274b40",
+          "functional_blocks.png": "722ba72ba5937fb1207ddbfdd5478cf12dcf1a82adff96bdf443ee5fe3429ce0",
+          "functional_blocks.html": "7f4bef55d08f27c99e821aca2b832c4bacae2a3117a4b41150a6287a037ea9ff"
+        },
+        "blocks": 3,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:31.184+00:00",
+        "elapsed_s": 2.824,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The rounded board outline encloses three header lands. The viewer preserves the AOUT pin and UV branch."
+      }
+    ],
+    "8a0ace": [
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_hardware_design_sensor_gas_mq135_breakout_current",
+        "batch": "B03",
+        "started": "2026-12-26T20:58:38.300+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 113,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 2,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B5",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B5"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 2,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B8",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B8"
+          }
+        ],
+        "pdf_links": 27,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "373eb315ecfbf3f3bd394879c8bc2efc34c9521e96292cf41954bed7bb718b76",
+          "B03.png": "70682d4af647ad7295cafdf01e5a945a8eab71527f54c8ad535f3cdfd94a3b4b",
+          "functional_blocks.pdf": "8ea787afdd24b782c5986beb78e5eb37422f262684a435dda27b9c90b45ecb0f",
+          "functional_blocks.png": "2fbdecae4294d0224540725b9762f9dde5a703efb1ccaa90ad255f2bfc314ba5",
+          "functional_blocks.html": "308be527e18b24b7f8e65cf87fa14e92d18908a0fa4f5d1f449f502776d7067d"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:42.808+00:00",
+        "elapsed_s": 4.509,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_hardware_design_sensor_gas_mq135_breakout_current",
+        "batch": "B03",
+        "started": "2026-12-26T21:01:31.200+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 115,
+            "first": "Adafruit ADXL326 · 43ba0d / B1",
+            "alternate": "Red Board Edge · 80114c / B56"
+          },
+          {
+            "block": "B2",
+            "choices": 2,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B5",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B5"
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 2,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B8",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B8"
+          }
+        ],
+        "pdf_links": 27,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "847fff6ebc88ab2a2e531fc3588e94542aefad4607afe945b05ff6b766f04dd8",
+          "B03.png": "e0ed904694677b59a349bc1b4ce1c305bfef609ba9b2b4b32d91d8de8337c38e",
+          "functional_blocks.pdf": "f3618eaec3d391a59a839414b458e194a3e7968e7febc266feeb93e164bac297",
+          "functional_blocks.png": "ac7c05926b61204cb662d9dc7fe0dd868e04e545485714179da662f6d075f728",
+          "functional_blocks.html": "ab7a83e6293b0602b5fc301e09e2f98fe031ff5f0915d8c1a900f245d60e2f71"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:35.339+00:00",
+        "elapsed_s": 4.139,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "K1’s four positions remain in front projection and the note identifies back mounting."
+      }
+    ],
+    "4bd1af": [
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current",
+        "batch": "B03",
+        "started": "2026-12-26T20:58:42.816+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B2",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B6"
+          },
+          {
+            "block": "B7",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B7"
+          },
+          {
+            "block": "B8",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B4",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B8"
+          }
+        ],
+        "pdf_links": 57,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "a5bed383eebc3773d9aa4097c261ca67da32687317f095839c782aa9dd464008",
+          "B03.png": "70682d4af647ad7295cafdf01e5a945a8eab71527f54c8ad535f3cdfd94a3b4b",
+          "functional_blocks.pdf": "3e4e40a5ac4f4bf7f52e0021601c9221ddfbcc99e5eef88104c34bb1be69432b",
+          "functional_blocks.png": "7d5718e95be998241ad36e16ba2aa54e9f1a3ad1d0cba25f57f67e8c9408a518",
+          "functional_blocks.html": "604acb41134fe7ae6eee81db70ae1948d9cf2e6757c5f16113620fa762538494"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:58:53.500+00:00",
+        "elapsed_s": 10.685,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_qwiic_hardware_design_sensor_gas_mq135_qwiic_current",
+        "batch": "B03",
+        "started": "2026-12-26T21:01:35.354+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B2",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B6"
+          },
+          {
+            "block": "B7",
+            "choices": 1,
+            "first": "MQ135 Breakout easyC · 5aa5b4 / B7"
+          },
+          {
+            "block": "B8",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B4",
+            "alternate": "MQ135 Breakout easyC · 5aa5b4 / B8"
+          }
+        ],
+        "pdf_links": 57,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "902401a4ebacac4ef55d4e96d9f5560f876aba5d026ca9191c556c81715a00e0",
+          "B03.png": "e0ed904694677b59a349bc1b4ce1c305bfef609ba9b2b4b32d91d8de8337c38e",
+          "functional_blocks.pdf": "31df8c3244fa67440412d25415ee22b8730326cfd04dd69fb4c0f1ca2659848d",
+          "functional_blocks.png": "94010dca2cc1545e00b1f95755e2b76c423b150d2a949725863e0a88ab60e8f2",
+          "functional_blocks.html": "bd20ddebda49fe6f485069321b85e92060ffaab2411248ca7433542d0360e0ed"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:41.052+00:00",
+        "elapsed_s": 5.699,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Page 2 separates UPDI and the D0 light. The easyC comparison displays matching K2 positions."
+      }
+    ],
+    "5aa5b4": [
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_with_easy_c_hardware_design_sensor_gas_mq135_easyc_current",
+        "batch": "B03",
+        "started": "2026-12-26T20:58:53.507+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B2",
+            "alternate": "MQ135 Breakout qwiic · 4bd1af / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B6"
+          },
+          {
+            "block": "B7",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B7"
+          },
+          {
+            "block": "B8",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B4",
+            "alternate": "MQ135 Breakout qwiic · 4bd1af / B8"
+          }
+        ],
+        "pdf_links": 57,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "23409ac391d45aa0c0fd13afa8c2b985475d18b156e0307f8746a3a1be29d4de",
+          "B03.png": "70682d4af647ad7295cafdf01e5a945a8eab71527f54c8ad535f3cdfd94a3b4b",
+          "functional_blocks.pdf": "6196195fcaa809d54d0a2f7d722bb405abcc9e36f328c49ef5587e74187b7a78",
+          "functional_blocks.png": "dc390cd2a587e9576294fa301013d68663b262ba6a24e43d8b374c3bb0bc4db2",
+          "functional_blocks.html": "46d86f080857dc4c1f5ced06aaa07034251c96c092f02c2f5423c6e3bf6c635a"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:01.011+00:00",
+        "elapsed_s": 7.505,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_soldered_electronics_air_quality_sensor_mq135_breakout_with_easy_c_hardware_design_sensor_gas_mq135_easyc_current",
+        "batch": "B03",
+        "started": "2026-12-26T21:01:41.069+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 7,
+            "first": "Adafruit BMP280 · abac98 / B2",
+            "alternate": "Adafruit BME680 · d42e21 / B2"
+          },
+          {
+            "block": "B3",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B2",
+            "alternate": "MQ135 Breakout qwiic · 4bd1af / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B6"
+          },
+          {
+            "block": "B7",
+            "choices": 1,
+            "first": "MQ135 Breakout qwiic · 4bd1af / B7"
+          },
+          {
+            "block": "B8",
+            "choices": 2,
+            "first": "Soldered MQ135 Breakout · 8a0ace / B4",
+            "alternate": "MQ135 Breakout qwiic · 4bd1af / B8"
+          }
+        ],
+        "pdf_links": 57,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 8,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "da58ca12f300b135efb6b8b61bc8120811b1fcbb2a95130b946e5d177091f5c9",
+          "B03.png": "e0ed904694677b59a349bc1b4ce1c305bfef609ba9b2b4b32d91d8de8337c38e",
+          "functional_blocks.pdf": "bb4a1e5f41e56e8434df632ee15f9ef4dd84aeecaad4bf14d8abc4cab59cdf42",
+          "functional_blocks.png": "3f7039ffe3683854ec69ff35c7b81c08247b04ece61f213b792de69ca51e3e50",
+          "functional_blocks.html": "68235987dd8726b597fcc3e61f5cbb4308b45120e5c3c3bade075119d8e6bbb2"
+        },
+        "blocks": 8,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:47.125+00:00",
+        "elapsed_s": 6.055,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The qwiic peer opens with both connector banks visible. The connector pitch warning stays in the header."
+      }
+    ],
+    "3530cc": [
+      {
+        "project": "oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current",
+        "batch": "B03",
+        "started": "2026-12-26T20:59:01.019+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 40,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "00902373dc035595de97537ae5b4e9d8a3ac7fb47f6ecb13fbc2075de58ca178",
+          "B03.png": "70682d4af647ad7295cafdf01e5a945a8eab71527f54c8ad535f3cdfd94a3b4b",
+          "functional_blocks.pdf": "310c405feb04b98dc5a0467264cd0e343c9d547441a5f63e8f72c86cda0a76ee",
+          "functional_blocks.png": "fa3c05e544ec0e1de42698aeabf714e06f6c228ce35dc28fc6160c6927104154",
+          "functional_blocks.html": "503a8d9ca8273886603e939ec5f6a88db6debebfe3c35a7b9688e103c382cbdc"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:04.612+00:00",
+        "elapsed_s": 3.593,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current",
+        "batch": "B03",
+        "started": "2026-12-26T21:01:47.143+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 10,
+            "first": "Adafruit BMP280 · abac98 / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 40,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "760564137f107772d302cb97bfd84857bbf081278cda9e79657fc743cbc8e41b",
+          "B03.png": "e0ed904694677b59a349bc1b4ce1c305bfef609ba9b2b4b32d91d8de8337c38e",
+          "functional_blocks.pdf": "012061b2b0c93bcdc1d663b4bbd3e4b86878d921c0a2a3a4d53d1bf373a74bbb",
+          "functional_blocks.png": "1c6b98d7d475d285026239bde0c29c79340854090bbcf3cd4fb5b151ec6ad98c",
+          "functional_blocks.html": "483e1128b9a285635878cff9f1939773155f9ffdaa1ac919ca10211fa8806748"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:50.731+00:00",
+        "elapsed_s": 3.588,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "Both six-pin headers highlight together. The separate I/O rail link is visible as B6."
+      }
+    ],
+    "af098b": [
+      {
+        "project": "oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current",
+        "batch": "B03",
+        "started": "2026-12-26T20:59:04.619+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 29,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "f6ad52184cf5e829c52ec7c7183f827ed2353bf975e83c1f45e7a217b7fcf6de",
+          "B03.png": "70682d4af647ad7295cafdf01e5a945a8eab71527f54c8ad535f3cdfd94a3b4b",
+          "functional_blocks.pdf": "42fea9d0853dafaa4ce1293795f8346f2b62c57a5c909cb7b71a561ca373576e",
+          "functional_blocks.png": "11fbfcb5f7252128ab1c3698f6769b48c07bdfb459c2cdc74e1b91ee63ee62a8",
+          "functional_blocks.html": "f05988c20b57ee154c3976b6e23450ed16083a5cdf373a214432347c086e7e72"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:08.861+00:00",
+        "elapsed_s": 4.243,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current",
+        "batch": "B03",
+        "started": "2026-12-26T21:01:50.748+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 29,
+        "pdf_header_links": 4,
+        "view_header_links": 4,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "7c2ce4a82b7beeb1135b6e58f01ffd58e4a35f18fca33c6617b2875953ad65c7",
+          "B03.png": "e0ed904694677b59a349bc1b4ce1c305bfef609ba9b2b4b32d91d8de8337c38e",
+          "functional_blocks.pdf": "f0d8a00ceb2dedeac447f41567389e9f64c58cbae06edf2ca1f7c456f2c34813",
+          "functional_blocks.png": "d8cd2b1c6e33879d0acdded9d588294872b0e8d0ab579e1c0e173d1219982704",
+          "functional_blocks.html": "6c2046c1ae2b15ef8a34833f299e02e686a0c55d035824733c04316d405899e8"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:54.743+00:00",
+        "elapsed_s": 3.994,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The 2 × 6 host connector appears in front projection and the pin list preserves unconnected positions."
+      }
+    ],
+    "59779d": [
+      {
+        "project": "oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current",
+        "batch": "B04",
+        "started": "2026-12-26T20:59:08.870+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 3,
+            "first": "Adafruit CP2102N Friend · aa39e5 / B3",
+            "alternate": "Serial Basic CH340C · d44969 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B8",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B9",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B10",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 70,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 10,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "f7e91e83d24fc881a8ee5fbf205c009db6586fbdf6524b6a186a49c4089a6c88",
+          "B04.png": "ed4043b6f54f0a709a1cdf5d359cfccf3be747f33042f04d5881c0d5ddb075f8",
+          "functional_blocks.pdf": "3d016956fd557a9098408efdbe42b63e88852734c129c05cfa2693f2832531d6",
+          "functional_blocks.png": "b07c24d69a6170e2c31b1f56f841521082687a7e7303cfe490c6bd33f57a8980",
+          "functional_blocks.html": "892c69520accbf7f6f91de59ecebd0c0f75fa2ba08d06ebbce59bb62dcfa96d5"
+        },
+        "blocks": 10,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:16.140+00:00",
+        "elapsed_s": 7.27,
+        "checks": "passed",
+        "visual_disposition": "revise",
+        "observation": "U1 pads overlapped in the Edge display. KiCad 315 degrees had already been converted to -315 in the saved analysis. The viewer negated the angle a second time. The upper MCU pins were cropped."
+      },
+      {
+        "project": "oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current",
+        "batch": "B04",
+        "started": "2026-12-26T21:00:57.502+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 3,
+            "first": "Adafruit CP2102N Friend · aa39e5 / B3",
+            "alternate": "Serial Basic CH340C · d44969 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 8,
+            "first": "SparkFun Qwiic CCS811 and BME280 · a733a2 / B4",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B4"
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B8",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B9",
+            "choices": 12,
+            "first": "Adafruit BMP280 STEMMA QT · 18cbbd / B5",
+            "alternate": "SparkFun Qwiic BME280 · 655b72 / B5"
+          },
+          {
+            "block": "B10",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 70,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 10,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "69494a4522ccdb322580597323045446e602e3a7530f1bd629b19a6a335f136d",
+          "B04.png": "139c7f507952b73a046d18d046d7f391acb3677fcf1a4467816a3853cda2a392",
+          "functional_blocks.pdf": "8bfad03bd2d520df7b38533c37fb2179240e1109f8e256cf2f8a247ff2ab786d",
+          "functional_blocks.png": "068751c49a406abcf295936c57f3f9ff25b74ffd40c3551303574729926e8578",
+          "functional_blocks.html": "907adebaa595e4b3ba3c4ff086faa020c369e27320aed7950686443a4825b790"
+        },
+        "blocks": 10,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:02.004+00:00",
+        "elapsed_s": 4.502,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "After correction, U1 shows four rows of eight separated pads and the whole symbol. B7 through B10 appear on page 2."
+      }
+    ],
+    "35ae98": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current",
+        "batch": "B04",
+        "started": "2026-12-26T20:59:16.147+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 29,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "ddc95d61f893d844ae352afb1cdf40db91074e397398f4c685e63051d2e184e0",
+          "B04.png": "ed4043b6f54f0a709a1cdf5d359cfccf3be747f33042f04d5881c0d5ddb075f8",
+          "functional_blocks.pdf": "8310569b9b4e14514e3d5c0bdcd1541e94b1dac5c593adb5310010ec3aefbd9b",
+          "functional_blocks.png": "26288cb54ce5e65b3aba466bd4cc94e2451b78a766c333eb580d00fcc00cdc8e",
+          "functional_blocks.html": "cd2a5679776be4f37724b3ec774b1cd1581327b2f346ee4f51ea1bc232fc2cf3"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:20.490+00:00",
+        "elapsed_s": 4.342,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current",
+        "batch": "B04",
+        "started": "2026-12-26T21:01:02.021+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 29,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 4,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "8a9e031add7a9d23bd6b42718af64c3a973b40ea626d41496d5c88f3cdc635b3",
+          "B04.png": "139c7f507952b73a046d18d046d7f391acb3677fcf1a4467816a3853cda2a392",
+          "functional_blocks.pdf": "211114f040fad594a88d616981274598807510d704b4b437c4967e5120b41bd1",
+          "functional_blocks.png": "48f319622b764da827fb7ad838529abbdbb07f614dccc18a10d37ec1652d1acc",
+          "functional_blocks.html": "412092378f1ae05dddbe2ab1d4a7fa12b014107c57c969c15fe46869e161de60"
+        },
+        "blocks": 4,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:04.546+00:00",
+        "elapsed_s": 2.526,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "JP1 has four positions. The converter, feedback and PGOOD branches each have distinct cards."
+      }
+    ],
+    "aa39e5": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current",
+        "batch": "B04",
+        "started": "2026-12-26T20:59:20.498+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "Serial Basic CH340C · d44969 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 3,
+            "first": "SparkFun Arduino Pro Mini 328 · 59779d / B3",
+            "alternate": "Serial Basic CH340C · d44969 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 41,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "f28694424f6de1487f9f697c3233309a98c15de589881b519b7f1d747c5fcf44",
+          "B04.png": "ed4043b6f54f0a709a1cdf5d359cfccf3be747f33042f04d5881c0d5ddb075f8",
+          "functional_blocks.pdf": "9e775926a87fe1da9d59d4404801d92329b4280acecf862f97e6aa3e5763567c",
+          "functional_blocks.png": "f8d67fcddd53628e8dd7cf160d32ef8ea771f41ce69ac0879f94c637ca53e271",
+          "functional_blocks.html": "281c9873a50c376af811225cc158313f61f49adc4420057e5f44de57a548c1bd"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:27.102+00:00",
+        "elapsed_s": 6.605,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current",
+        "batch": "B04",
+        "started": "2026-12-26T21:01:04.559+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 1,
+            "first": "Serial Basic CH340C · d44969 / B1"
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 3,
+            "first": "SparkFun Arduino Pro Mini 328 · 59779d / B3",
+            "alternate": "Serial Basic CH340C · d44969 / B3"
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 41,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 6,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "6774fda51e1f1b7cc3b4a84e8f5718556d755f86f0b06cb6ce769d964025400b",
+          "B04.png": "139c7f507952b73a046d18d046d7f391acb3677fcf1a4467816a3853cda2a392",
+          "functional_blocks.pdf": "38f53378b19a2bd8fe25dd767d039d62315e06b071e59a280c23848e4320e029",
+          "functional_blocks.png": "4b0ebe413d3097d3e630c0a0567ec390bc9dd688eea5c60522235944759222ea",
+          "functional_blocks.html": "4880e023e9c013522910522e841d48588d07c13396d734a409f852b67968d9c9"
+        },
+        "blocks": 6,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:07.898+00:00",
+        "elapsed_s": 3.338,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The USB-C peer loads. The larger crop shows the entire bridge with its bypass components."
+      }
+    ],
+    "69ca77": [
+      {
+        "project": "oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current",
+        "batch": "B04",
+        "started": "2026-12-26T20:59:27.112+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 34,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "979498c9f5e59a63a214d1a994952186c617c51ea74237e98154e5de8b971ca5",
+          "B04.png": "ed4043b6f54f0a709a1cdf5d359cfccf3be747f33042f04d5881c0d5ddb075f8",
+          "functional_blocks.pdf": "64839e75764cb8283f82e7ca33ff3f93fca4fc98c38e181af3b2ed2f1b222865",
+          "functional_blocks.png": "c7eb27df161c6d8ea09bc90d7e384f261406342ffe329463a9e449d1bf55cb82",
+          "functional_blocks.html": "ddc19cc7864f964e95aae2f21fa5160dded9f523c6105cc967c2561a785d84b5"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:31.346+00:00",
+        "elapsed_s": 4.234,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current",
+        "batch": "B04",
+        "started": "2026-12-26T21:01:07.911+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 34,
+        "pdf_header_links": 3,
+        "view_header_links": 3,
+        "hovers": 5,
+        "pages": 1,
+        "sha256": {
+          "functional_blocks.yaml": "cbfcac94cf8c41946b5f423dedae2483417e10e9f832f5843ec430da74345a61",
+          "B04.png": "139c7f507952b73a046d18d046d7f391acb3677fcf1a4467816a3853cda2a392",
+          "functional_blocks.pdf": "1bc73111adf61d65e75fb46efe358181992bc84ba0658ffb899e5f9b2e526d93",
+          "functional_blocks.png": "4f616080d384977330a7422c86df274a692952117166390a8f6bda22592163d3",
+          "functional_blocks.html": "d22976a485549d1f450f85dd774e5013ebd9fddc5f2c10cb89a8eaa1253fa3ad"
+        },
+        "blocks": 5,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:10.641+00:00",
+        "elapsed_s": 2.73,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The driver close-up shows two rows of twelve pads and the comparison includes the driver symbol."
+      }
+    ],
+    "4cad27": [
+      {
+        "project": "oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current",
+        "batch": "B04",
+        "started": "2026-12-26T20:59:31.356+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "Adafruit BMP280 · abac98 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 53,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 7,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "c6bbc7d428d51d407a2b0dd1bd4bc6335cfbbdb7f162227ce750801a7ea4f8c1",
+          "B04.png": "ed4043b6f54f0a709a1cdf5d359cfccf3be747f33042f04d5881c0d5ddb075f8",
+          "functional_blocks.pdf": "cd7117d5b84cdab4188174a2781edba2f9523dbf57872c711ae3b0a8bc6962a3",
+          "functional_blocks.png": "b64b3141a450118e11fb5269a3b625865ee3d63f5c926534ce4d15f9794acac2",
+          "functional_blocks.html": "11b386fae9f1a88950871dd145d8cacd15f3d76baf8a82f2beaf169fb207eca5"
+        },
+        "blocks": 7,
+        "mobile_checked": true,
+        "finished": "2026-12-26T20:59:38.289+00:00",
+        "elapsed_s": 6.933,
+        "checks": "passed"
+      },
+      {
+        "project": "oomp_project_github_adafruit_adafruit_0_96_160x80_tft_display_breakout_pcb_adafruit_0_96in_160x80_tft_display_current",
+        "batch": "B04",
+        "started": "2026-12-26T21:01:10.654+00:00",
+        "warnings": [],
+        "comparison": [
+          {
+            "block": "B1",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B2",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B3",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B4",
+            "choices": 1,
+            "first": "Adafruit BMP280 · abac98 / B4"
+          },
+          {
+            "block": "B5",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B6",
+            "choices": 0,
+            "first": null
+          },
+          {
+            "block": "B7",
+            "choices": 0,
+            "first": null
+          }
+        ],
+        "pdf_links": 53,
+        "pdf_header_links": 8,
+        "view_header_links": 4,
+        "hovers": 7,
+        "pages": 2,
+        "sha256": {
+          "functional_blocks.yaml": "976342866383ba0d1ee6c09683e78088b92c26fad6596d99ad19d4d44e485f8a",
+          "B04.png": "139c7f507952b73a046d18d046d7f391acb3677fcf1a4467816a3853cda2a392",
+          "functional_blocks.pdf": "943eb20ae044c4d9135c679b9ec1ec9d1dc2200add0307b13f0358f3b6c16f33",
+          "functional_blocks.png": "17a1a8921a89ddcd16074f9b14b182febec0999d0bb57e4a023aa058b61a259e",
+          "functional_blocks.html": "bdf85a54ad421d0ed54314435b7723c0cc9fa2610b51b2ec4bf20570c017096d"
+        },
+        "blocks": 7,
+        "mobile_checked": true,
+        "finished": "2026-12-26T21:01:14.816+00:00",
+        "elapsed_s": 4.162,
+        "checks": "passed",
+        "visual_disposition": "pass",
+        "observation": "The recessed outline and eleven-way host header are visible. B7 covers the card slot on page 2."
+      }
+    ]
+  },
+  "reviewer": "Independent visual agent",
+  "completed_utc": "2026-12-26T21:02:13.711+00:00",
+  "totals_latest": {
+    "pages": 26,
+    "pdf_links": 802,
+    "pdf_header_links": 97,
+    "view_header_links": 73,
+    "hovers": 111,
+    "boards": 20,
+    "comparisons": 111,
+    "single": 46,
+    "paired": 65,
+    "alternate_selected": 49
+  }
+}

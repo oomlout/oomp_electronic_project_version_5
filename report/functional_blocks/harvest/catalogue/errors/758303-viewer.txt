@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\verify\working.py", line 132, in main
+    result=inspect(r,page,args.shots)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\verify\working.py", line 44, in inspect
+    page.goto((pres/'functional_blocks.html').as_uri())
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\sync_api\_generated.py", line 18793, in goto
+    self._sync(
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\frame.py", line 217, in goto
+    await self._channel.goto(
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\data_not_in_git\blocks_review\browser_deps\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Page.goto: net::ERR_FILE_NOT_FOUND at file:///C:/gh/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.html
+Call log:
+  - navigating to "file:///C:/gh/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_pcb_adafruit_stcc4_and_sht41_co2_temperature_and_humidity_sensor_current/oomp_normalized/presentation/functional_blocks.html", waiting until "load"
+

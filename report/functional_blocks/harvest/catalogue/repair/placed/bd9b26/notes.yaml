@@ -1,0 +1,60 @@
+wave: R
+batch: R09
+short: bd9b26
+project_id: oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current
+worker: board_harvester_bd9b26
+status: proposed
+stage: independent electrical evidence
+inputs:
+  source_manifest: config/part_details/oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/original/source_manifest.yaml
+  manifest_sha256: 90221fb0146ce83f257a7095a6e380910dc2a5a857342436030f8a6410085e4a
+  source_hashes_verified: true
+  upstream_commit: 5b5dea36851d35875de9edec2523eaacf0cae461
+  schematic_sha256: 76bf98731b296b7a05e4ee2412b0e5b4046a8d55c15760ccc481276a44b7070d
+  pcb_sha256: 08a4e193d23fbbf455d6afe8138fe39a4c142d9cf433e1f367d1e5bb72025d1b
+  generator_revision: Eeschema 10.99.0-7102-g4677421e92
+  authored_config_sha256: 974966ad01b216584a108f7c1e26e9a871c30edb217a219466c5273e32f28934
+  bom_sha256: d65a0316a2728d47c3a118f32103a85bda7e9abbd6a3b007e218bcf72c9b9c8b
+  electronics_component_sha256: 194feab2e60c4a839e3726ce18c120a36242c36d83f26f3a755828c1a99f3a67
+  full_inventory: hashes.json
+attempts: attempts.jsonl
+retries:
+  - Initial intake failed during integration when J2 XML and PCB names differed. The scoped lead correction retained both names.
+  - First preflight passed but omitted J2 and J3. Independent header coverage assertion caught the gap. Rerun after header integration returned all three headers.
+result:
+  partition_sha256: 274cc05680c17819657d158a0906ccf09eaca108b88cf5e3fec101e5fe205f5b
+  blocks: 6
+  terminals_with_unique_leaf: 53
+  issues: []
+  preflight_alerts: []
+  header_types: {J4: gpio, J3: isp, J2: jtag}
+artifacts: [hashes.json, attempts.jsonl, sheet.json, sheet.png, physical.json, clearance.json, dry_run.json, check.py, clearance.py, proposal.yaml, proposals.json, header_proposals.json]
+commands:
+  - .venv\Scripts\python.exe -B data_not_in_git\blocks_review\r_bd9b26\check.py
+  - .venv\Scripts\python.exe -B -m boards.functional_blocks.catalogue.preflight.working bd9b26 --scratch data_not_in_git\blocks_review\r_bd9b26
+evidence:
+  E1: The v1.1 sheet dated 2017-10-05 has 26 unique placements including 13 power symbols. The original cache is present at this revision. No historical substitution needed. Probe reconstructed 60 wires with 8 junctions and 8 distinct labels. PDF page one has the same 60 wire vectors. XML units A agree with source unit 1 and all 53 pin functions.
+  E2: All 17 groups including two singletons agree by terminal identity across schematic, XML, raw PCB and cache. physical.json records all names. Distinct spellings affect seven connected nets and two singletons. All 75 pad positions and layers, 229 segments and 44 vias match. The 16 electrical sites include three rear probes omitted from the 13 purchasing rows. REF*** is a padless rear OSHW graphic.
+  E3: J1.4 at (4750,3900) and J3.6 at (7450,4850) mil touch no wires. Each named PCB net holds just one pad. U1.14 and U1.15 have no net or corresponding legacy symbol pins. Conservative separation from other lands, segments, vias and all 13 saved ground-fill contours exceeds 0.13 mm for these four pads. Both layer previews agree visually. No continuity claim.
+  E4: J2 stamp 598412AC links to four footprints on one five-contact interface. Both silk faces agree on TMS RC5 U1.4, TCK RC4 U1.5, TDI RC3 U1.6, GND and TDO RC2 U1.7 in order. All four project to 2.54 mm pitch. Actual adjacent centre distances are 2.54 mm SMD and 2.552668, 2.557655 and 2.557655 mm staggered through-hole. J3 and J4 also stagger.
+  E5: TP1 /59AE210A maps to D+ at J1.3 and U1.12. TP2 /59AE214D maps to D- at J1.2 and U1.11. TP3 /59AE1FC1 maps to VUSB on J1.1 +5V. All three rear lands measure 1.5 mm and use Small despite Big schematic footprints. J1.5 and all six J1.6 lands share GND.
+  E6: U2.1 and U2.3 share +5V with C1. U2.4 labelled NC explicitly joins U2.5 VOUT at +3V3 by the source wire (3550,1300) to (3550,1400) and by PCB assignment. C2 is near U2, C3 near U1.16 on that shared rail. C4.2 reaches only U1.10 VUSB3V3. C4.1, C1.2, C2.2, C3.2, U1.13 and U2.2 are grounded.
+  E7: J3 exposes VPP U1.3, +3V3, GND, ICSPDAT U1.9, ICSPCLK U1.8 and one isolated pin. J4 exposes GND, +3V3, RA5 U1.1, RA4 U1.2, RC0 U1.9 and RC1 U1.8 with no VPP. GPIO and PIC ICSP have different boundaries.
+  E8: The read-only RocketScream nine-pin working.yaml kicad_review_blocked field records four plated through-hole shield pins. FCI J1 has six surface shield lands and 0.65 mm signal pitch. Candidate only. Four 0603 capacitor values and cases agree with their BOM matches.
+decisions:
+  - Retain all J2 BOM locations as physical evidence under one logical reference. Confirm individual ordered pad sets and path before grouping.
+  - Keep isolated schematic nets and both old PCB names in the reviewed scope. Never extend the exception by name prefix.
+  - Treat C3 ownership as a placement-based inference. The source draws both C2 and C3 in the supply circuit.
+pattern_proposals: [programmer/usb_jtag]
+block_proposals: proposal.yaml
+reuse_candidates: []
+unassigned_pins: []
+pcb_only: [U1.14, U1.15]
+missing_components: [J2, J3, J4, U1, U2]
+candidates: [J1]
+questions:
+  - Which J2 sites are populated is unknown. No procurement or hardware conclusion follows.
+  - Check the regulator pin 4 connection and physical USB shell independently before reuse.
+lessons:
+  - Compare singleton terminal sets and saved geometry before deciding an old generated PCB name contradicts a new unconnected label.
+next_action: Lead to check final header coverage, rendered labels, release evidence and scoped rebuild. No hardware review claimed.

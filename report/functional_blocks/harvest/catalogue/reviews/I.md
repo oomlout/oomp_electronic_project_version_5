@@ -1,0 +1,17 @@
+# Wave I · 175 complete and three partial
+
+[Coverage](../coverage/I.json) · [Source checks](../source_checks/I.json) · [First 90](I-early.md) · [Last 88](I-late.md) · [Visual review](I-visual.md) · [Pixel chains](I-chains.md)
+
+The 178 assignments took 33.1 minutes against 22–36 forecast. Latest per-board stages took 416 seconds and 71.29 MB against 60–90 MB forecast. I06 had the longest summed last stages at 51.4 seconds. The reviewers found 15,538 terminals, 2,091 blocks, 2,309 matches, 158 candidates and 902 unknowns. The 2,058 accepted occurrences include 1,462 new designs and 596 reuses (29%, forecast 15–30%). The three outstanding holds are below the expected 12–30. A binary source remains unsupported on 936b9e. The 67 layer 19 airwires on fc42ea are not routed traces. The OLED on 3b031c has disconnected control nets, copper zones and no tracks or vias. All three have visible warnings.
+
+The reviewers inspected 420 PDF pages and opened 104 previews from 94 boards. They checked 12 contact sheets, 12,361 links and the 197 pixel links. All 46 findings passed retest. The 24 role revisions include an LM2931 whose suffix falsely matched a sensor name. One temporary write collision between overlapping browser checks was retried serially. All 178 final review gates passed for the recorded scope. Subsequent checks must serialize browser receipt writes and wait for the navigation checkpoint before auditing revised roles.
+
+## Improvements retained
+
+1. The [source checker](../../../../../boards/functional_blocks/catalogue/source_check/working.py) identified 26 verified overlays, four alias or implicit pin cases and the binary source among 174 Eagle projects. The other 143 still required full group comparison. Eleven designs use scoped implicit pin evidence. The +3V driver case checks all twelve supply symbols and fails if a pad is absent. H's origin checks also exposed missing routing. The B–I rescan found only one other zero-track project with multiple-contact nets, caf987, already partial. No R case could gain source membership from the implicit pins alone.
+2. Pixel order follows the data pins and the PCB net, including nonsequential 67295b. Sixteen boards cover 181 direct links between 197 pixels. A regression splits a path at a disconnected input. H's exact circuit comparisons helped distinguish the physical and schematic differences of the BMP388 and BMP390 examples. Their actual fitted identity remains unconfirmed.
+3. Longer printed explanations now fit a second footer line or a slightly reduced type size. Display titles keep the source name in the data. The 260-character offline URL on 758303 failed in Edge. Both READMEs link a tested shorter byte-identical copy and the canonical filename remains. Older headers were revisited using remote pins, with all 52 broad labels narrowed to specific roles or literal pin mappings. The combined index covers 2,334 records across 1,030 boards. Check it again at M.
+
+## Next assignments
+
+J01 starts with 85c7ea, 9e6547 and 120f10. Two electrical reviewers split the first 13 and last 14 batches. The lead integrates in order with one independent visual reviewer. Plan 48–75 minutes, 120–190 MB, 12–30% reuse and 20–50 holds for 319 mixed and host projects. Check connector direction and package, bridge defaults, optional daughterboards, variant pinouts, display titles and mixed supply rails. Verify the ten previous pilots and all earlier reuses affected by a rule change.

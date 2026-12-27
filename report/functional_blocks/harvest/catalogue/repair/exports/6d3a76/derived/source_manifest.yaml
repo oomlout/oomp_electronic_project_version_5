@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/Lumenati_8-pack.git
+upstream_commit: 24f57cced6b4000d2886742523fed615c0e1f393
+files:
+- path: Lumenati_8-pack-cache.lib
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-pack/24f57cced6b4000d2886742523fed615c0e1f393/Hardware/Lumenati_8-pack-cache.lib
+  sha256: 8ec76ae84a41a334f4d7fea1c097f2eb3ed7a25a96a2aad5dcc0b34e2a229aca
+- path: Lumenati_8-pack.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-pack/24f57cced6b4000d2886742523fed615c0e1f393/Hardware/Lumenati_8-pack.kicad_pcb
+  sha256: f680542a44ccf319fa85b20d6ffd1e8f652c11d5272f42b641ac9a8bb49dcdf6
+- path: Lumenati_8-pack.net
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-pack/24f57cced6b4000d2886742523fed615c0e1f393/Hardware/Lumenati_8-pack.net
+  sha256: a1bb47d801434711a99eabe99bf0b1755c9b2483dcb8075e938657db4739afe5
+- path: Lumenati_8-pack.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-pack/24f57cced6b4000d2886742523fed615c0e1f393/Hardware/Lumenati_8-pack.pro
+  sha256: 302ff4aac811ce441d92686dc7865c5851a4aa0a51bb49a1190f73daecee7644
+- path: Lumenati_8-pack.sch
+  sha256: 95b41ea4a55c3469bee8b5e0470c13ac224514a728fa3366740bfbc2e3875653
+  role: root
+  symbol_records: 46
+  sheet_references: 0
+  parent_source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-pack/24f57cced6b4000d2886742523fed615c0e1f393/Hardware/Lumenati_8-pack.sch
+  parent_sha256: 1e80f77ca3241c826dbfebf39e7c2d0dc340f2dca0a011fcd41de39db293c5c7
+warnings:
+- Derived evidence only. The upstream commit identifies the parent before four zero-pin
+  reference substitutions.
+derived: true
+parent_manifest: data_not_in_git/ingestion_swarm/legacy_lumenati_8_pack_probe/parent/source_manifest.yaml
+parent_manifest_sha256: 5d71de4caf0527d405a7687b1a36b547ac2bdc42284a668f3b570424dbf7feb7
+transform:
+- - 591CA41A
+  - OSHW-LOGOMINI
+  - LOGO?
+  - LOGO1
+- - 591F53CA
+  - SFE_LOGO_NAME_FLAME.1_INCH
+  - LOGO?
+  - LOGO2
+- - 59970D49
+  - FIDUCIAL1X2
+  - FD?
+  - FD1
+- - 59970EFF
+  - FIDUCIAL1X2
+  - FD?
+  - FD2

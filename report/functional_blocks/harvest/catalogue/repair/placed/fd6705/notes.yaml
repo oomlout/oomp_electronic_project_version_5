@@ -1,0 +1,81 @@
+# Copy once to report/functional_blocks/harvest/<wave>/<short>/notes.yaml.
+# All file paths are relative to the repository root. Use UTC timestamps.
+wave: R
+batch: R03
+short: fd6705
+project_id: oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current
+worker: board_harvester_fd6705
+status: proposed
+stage: legacy source and dry-run partition
+scratch: data_not_in_git/blocks_review/r_fd6705
+timing_log: data_not_in_git/blocks_review/r_fd6705/attempts.jsonl
+command: .venv/Scripts/python.exe -B data_not_in_git/blocks_review/r_fd6705/check.py
+scope: Scratch only. No new CAD, exports, allocation, publication or change to ledger. All links below are relative to scratch unless otherwise specified.
+inputs:
+  source_manifest: config/part_details/oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current/original/source_manifest.yaml
+  manifest_sha256: e8114f4438b0ba507cf2fbf369b65b55300497f62620ffa6760fc5cfd70b63cb
+  source_hashes_verified: true
+  schematic_sha256: 294d74d3c9c6b54edf597ad5983b8f2f089ddb886ba85f64e8cf0c23c12494f2
+  pcb_sha256: d0650db10581726f9b456d0a34b9e9230bf4048cf21305b8973ab3040a08b818
+  generator_revision: Eeschema 10.99.0-7102-g4677421e92
+  authored_config_sha256: fe31c5d79a9bde24e891c93f509068d7b99b45c8476c85c1e27dc714f49c0d4a
+  bom_sha256: 319ab3ab0b10ad25e79f00f3ff5f05c0d94848f0471f4cd962bcda1e996722e3
+  all_fingerprints: hashes.json
+  historical_manifest: data_not_in_git/ingestion_swarm/legacy_lumenati_90l_probe/historical_parent_package/original/source_manifest.yaml
+  historical_manifest_sha256: c2c7de9094bdf96500fc04764f4a10a268353038d46a7d5876eca4ed0f5fd75c
+  cache_library_sha256: 77203b17d56526b20566eb30bdae9e7e161302d39831500467934fd842a372e4
+  repair_folder: report/functional_blocks/harvest/catalogue/repair/exports/fd6705
+# Append a row for every attempt. Preserve failures and superseded decisions.
+# - {at_utc: ..., stage: ..., elapsed_seconds: 0, mode: first_run, action: ..., outcome: ..., reason: ..., artifacts: []}
+attempts:
+  - {stage: intake, at_utc: '2026-12-27T00:55:29Z', mode: inspection, action: "Read project rules, queue, Wave R review, working.yaml, source manifests, receipts and historical evidence", outcome: No earlier wave_r/fd6705 packet present. Current intake reports unverified units and placement.}
+  - {stage: discovery, mode: inspection, action: Inspect routing cache, outcome: "Initial probe failed on missing top-level pads key. Corrected to net-keyed feature lists."}
+  - {stage: verification, mode: first_run_and_retries, action: Execute check.py with increasing scope, outcome: "See attempts.jsonl for measured stages and tracebacks. Missing pin containers on pinless historical symbols are empty. Unplated hole is checked against cad.holes separately from pads."}
+  - {stage: full_proof, at_utc: '2026-12-27T01:03:43.380735Z', elapsed_seconds: 20.3973, action: Run complete scratch check, outcome: Source and geometry pass. Scratch partition has zero issues.}
+  - {stage: rerun, at_utc: '2026-12-27T01:04:38.630184Z', elapsed_seconds: 11.2748, action: Recheck with fixed manifest and receipt digests and stable net ordering, outcome: All checks passed with the same saved CAD and exports.}
+  - {stage: handoff_check, at_utc: '2026-12-27T01:05:29Z', action: Reopen both YAML files and JSON artifacts and compare hashes.json to disk, outcome: 11 listed artifacts present and 53 input hashes unchanged.}
+observed_window_seconds: 600
+# Cite a path plus page, reference, unit, pin, net or PCB layer as appropriate.
+# - {key: E1, file: ..., location: ..., observation: ...}
+evidence:
+  - key: E1
+    file: hashes.json
+    observation: "The 5 files at ef5dddc4e1c84b8cc1fac6350173901c796a175a and 5 files at 4937c93696c8c81529aad9b63af8aee5d804bb23 verify locally. PCB, .sch and .pro are identical across revisions. Parent cache and .net have separate provenance. HiBeams_90L.sch appears inside the historical netlist, which is corroboration only. Its values, footprints, stamps, libparts and groups agree."
+  - key: E2
+    file: sheet.json
+    location: Single A4 sheet, v10, 7/5/17 as printed
+    observation: "Thirty placements including 16 rail symbols. Nine cache DEFs each declare one unit. Fourteen remaining records match one XML unit A and one PCB path each by legacy stamp. Four have no pins. No aliases of references. The tilde on hidden DEF names is retained in source. No explicit NC, isolated electrical pin or unassigned electrical pad. All 36 pins are present before enumerating nets. The 36 wires reproduce 12 groups, including eight terminals on each rail."
+  - key: E3
+    file: physical.json
+    location: Raw PCB and saved MCP features, both copper faces
+    observation: "Six endpoint-proven XML to PCB aliases are recorded per group. U1 and U2 CO/DO become Pad5/Pad6. U3 CO/DO become JP1/JP2 Pad1. 38 unique pad positions match after rotations, with two netless fiducial pads. LOGO1 and LOGO2 have zero pins. Five PCB-only footprints include three lines, a flame and an unplated 2.921 mm hole. All 133 segments and 9 vias agree. GND has a B.Cu zone. No fabrication, continuity or path-length conclusion."
+  - key: E4
+    file: sheet.png
+    location: Page 1, schematic export and source note
+    observation: "Inspected A4, both cached copper views and raw jumper geometry. The PDF's 36 green wire vectors independently match all wire endpoints at 0.072 pt/mil. The note describes JP1 and JP2 as normally closed. Both use Jumpers in schematic and Pete on PCB, same footprint suffix, path, values and terminal identities. A 0.254 mm B.Cu stroke spans -0.508 to +0.508 mm between centres of each pair. The two logical nets on either side stay separate."
+  - key: E5
+    file: dry_run.json
+    observation: "J1 1..4 are GND, DI to U1.1, CI to U1.2, +5V. U1 then U2 each feed pins 5 to 2 and 6 to 1 on the next APA102. U3.5 to JP1.1 and U3.6 to JP2.1. J2 1..4 are +5V, CO from JP1.2, DO from JP2.2, GND. Both rows are 2.54 mm pitch, 1.016 mm drill, 1.8796 mm pads centred 0.0127 mm inside straight Edge.Cuts. Fitted connector style unknown."
+  - key: E6
+    file: physical.json
+    observation: "All U pins 3 and 4 join GND and +5V. C1-C3 pin 1 GND and pin 2 +5V. The three 0.1uF 0603s are the BOM matches. Paired by nearest footprint centres only, U1/C3 3.60447 mm, U2/C2 4.87689 mm, U3/C1 3.57996 mm. Shared rails do not prove exclusive assignments."
+# - {key: D1, proposal: ..., evidence: [E1], alternatives: [], rationale: ..., supersedes: null}
+decisions:
+  - {key: D1, proposal: Verify legacy placement for this exact source package, evidence: [E1, E2, E3, E4], rationale: All source declarations and geometry match the checked export and PCB.}
+  - {key: D2, proposal: Retain existing led_data header descriptions, evidence: [E3, E4, E5]}
+pattern_proposals: [lighting/addressable_led]
+block_proposals: [proposal.yaml, proposals.json]
+reuse_candidates: []
+unassigned_pins: []
+missing_components: [J1, J2, U1, U2, U3]
+# - {issue: ..., evidence: [], impact: ..., owner: ..., next_check: ...}
+questions:
+  - {issue: Actual link cut state and fitted connectors unknown, evidence: [E4, E5], impact: No assembled output path claim, next_check: Physical inspection if needed}
+  - {issue: Profile and gate require scoped lead integration, evidence: [E1, E2, E3], impact: Existing Wave R record remains partial pending review}
+# - {check: ..., reviewer: ..., at_utc: ..., result: ..., evidence: [], correction: ...}
+reviews: []
+artifacts: [check.py, attempts.jsonl, hashes.json, sheet.json, sheet.png, physical.json, verified_sheet.json, proposal.yaml, proposals.json, header_proposals.json, dry_run.json]
+lessons:
+  - Verify cache DEFs and XML unit pin lists before reading connected nodes. Reject extra or missing declarations even when connected groups agree.
+  - This proof is only for this single sheet, diagonal transformations and join-free wiring. It must fail closed for other inputs, especially branches, multipart symbols, singleton or NC contacts.
+next_action: "Lead to independently rerun check.py and inspect the proposal. Current legacy() uses blank placements and a placeholder unit, and collect() flags every truthy legacy marker. Keep the original receipt intact and carry the new placement verification explicitly. The dry run retains the receipt separately in memory, routes partition to this scratch packet and leaves the generic pattern mixed. Apply lighting/addressable_led in the scoped profile. No design reuse or release approved."

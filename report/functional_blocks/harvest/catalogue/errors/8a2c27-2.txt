@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\working.py", line 92, in process
+    doc=partition(row,inputs,decision)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\partition\working.py", line 159, in partition
+    spec=derive(row,parts,spec,role,RAIL,GND)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\derive\working.py", line 212, in derive
+    add_groups(row,nets,add,nest)
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\families\working.py", line 50, in add_groups
+    check(reached==set(refs) and description.strip(),'unsubstantiated group '+title)
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\analysis\working.py", line 16, in check
+    raise ValueError(message)
+ValueError: unsubstantiated group RED sum

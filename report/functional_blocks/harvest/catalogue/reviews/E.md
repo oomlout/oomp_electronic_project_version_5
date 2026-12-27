@@ -1,0 +1,17 @@
+# Wave E · 158 electrical and 12 partial
+
+[Cases E01–04](E-early.md) · [Cases E05–09](E-late.md) · [Visual review](E-visual.md) · [Per-board coverage](../progress.csv) · [Missing parts](../missing_components.csv)
+
+The 170 assignments ran from 21:57:33 to 22:16:22 UTC, about 19 minutes against a 26–33 minute forecast. The two electrical reviews overlapped for roughly 11 minutes. The visual review covered nine sheets, 54 samples and 139 pages, including all 12 partials and 14 changed records. All eight rendering findings passed retest. Full source, endpoint, image, link, search and browser checks ran on every final artifact set. No hardware or assembly testing.
+
+For 12,323 terminals and 2,018 blocks, latest board stages total 286.58 seconds and 58,966,802 bytes, slightly more storage than D on 55 fewer boards. The 158 accepted boards contributed 1,476 new designs and 363 reused occurrences. Reuse was 20%, down from 27% in D. Their interfaces, translators and power domains differ. Across all boards there are 1,879 confirmed matches, 127 candidates and 530 unknowns. Twelve holds include the 2f6968 test fixture with contradictory target markings, prototype strips on dc5b34 and conflicting values or symbols. No unresolved build failures.
+
+## Three changes retained
+
+1. **Check requested power gates.** The D overlay resolved 13 E exports after adding individual implicit power checks. For 6f4016 the unplaced HDMI shell gate maps four GND power pins to specific lands. The declared direction and actual copper must agree. A negative test removes one required pad. Rechecked all 67 BSS138 matches and downgraded only bb6eef and dcd7eb for package mismatches. D's source method also resolved two [C cases](C-overlay-visual.md), now 182 complete and 40 partial. R's 80114c contact disagreement has no equivalent dual-source support. It remains partial.
+2. **Check the public hierarchy before allocation.** Conflicting token boundaries interrupted two index builds. Testing against the original ten also exposed USB filter navigation gaps on 597d60 and 7ffbf1. Single RC examples now share the established usb_filter family with dual RC designs. All 170 final records have raw-source audits, verified destinations and current electrical receipts.
+3. **Verify comparisons after shared assets exist.** The first pass timed out on 21 comparison loads before the role files were present. All passed after indexing. Batch readiness now checks the artifact hashes before browser review. Cached search inputs reproduced 4,847 earlier records in 0.38 seconds against 12.33 cold. First generation of parts and navigation took 137.6 seconds compared with 4–6 seconds on corrections. Shorter warnings preserve overlay evidence. RXI and TXO now remain distinguishable on 8bb00f and 173bc5. The regression suite included the pilot hierarchy and isolated full-folder comparison.
+
+## Next assignment
+
+Start F01 with 06100a, 5586cc and 76efbe. Use two independent electrical reviewers across F01–03 and F04–06, a visual reviewer and the lead. There are 80 Eagle projects with 1,405 BOM records. Allow 14–20 minutes. Trace regulator inputs, switch nodes, feedback paths, battery polarity and protection across every variant. Avoid inferring current ratings or assembly choices. Check every terminal, raw source, exposed return and comparison. Sample at least two per batch and every anomaly. Watch for unresolved pin gates, scope of comparison, index latency and suffix clipping.

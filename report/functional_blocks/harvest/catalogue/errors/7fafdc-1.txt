@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\xml\etree\ElementTree.py", line 1709, in feed
+    self.parser.Parse(data, False)
+xml.parsers.expat.ExpatError: not well-formed (invalid token): line 1, column 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\working.py", line 81, in process
+    doc=partition(row,inputs,decision)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\partition\working.py", line 142, in partition
+    evidence,routing,issues=collect(row,seen,decision,spec)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\intake\working.py", line 224, in collect
+    doc=ET.parse(eagle)
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\xml\etree\ElementTree.py", line 1218, in parse
+    tree.parse(source, parser)
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\xml\etree\ElementTree.py", line 586, in parse
+    parser.feed(data)
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\xml\etree\ElementTree.py", line 1711, in feed
+    self._raiseerror(v)
+  File "C:\Users\aaron\AppData\Local\Programs\KiCad-Python\10.0.8\bin\Lib\xml\etree\ElementTree.py", line 1618, in _raiseerror
+    raise err
+xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 0

@@ -1,0 +1,17 @@
+# Wave D · 203 electrical, six non-electrical and 16 partial
+
+[Early checks](D-early.md) · [Late checks](D-late.md) · [Visual checks](D-visual.md) · [Coverage](../progress.csv) · [Missing parts](../missing_components.csv)
+
+All 225 assignments have a reviewed disposition. Work ran from 21:34:01 to 21:55:11 UTC, 21 minutes against 23 forecast. The ledger's latest per-board stages total 360.29 seconds and 57,765,811 bytes excluding shared indexes, versus 346.35 seconds and 76,037,863 bytes for C. Boards include 219 Eagle and six native KiCad projects. All had a source and terminal check, 10,681 terminals across 1,727 blocks. BOM records comprise 928 matches, 15 candidates and 501 unknowns. Of 1,546 electrically accepted occurrences, 1,130 used new designs and 416 reused them. Reuse fell from 31% in C to 27%. Fewer standard bus assemblies and stricter contact comparison both matter. No hardware testing.
+
+The first 120 electrical checks took 827 seconds while the remaining 105 ran independently. The visual reviewer inspected 116 pages on 60 boards, including all partial, non-electrical and corrected examples. The 391-page pass covered 10,049 hierarchy links. All final analysis hashes match the independent receipts. The ten original pilots still reproduce 65 blocks, 227 module folders and 63 interactive pages.
+
+## Changes and checks
+
+1. **Follow the connector beyond its net name.** C's ordered pins caught swapped functions but could still merge unrelated anonymous labels. A header serving a navigation switch on 892843 had been grouped with a touchscreen on 68a0ff. Added far-end functions, symbols, values, contact numbers and names. Two independent comparisons separated 11 occurrences across four boards. A matching 15-pin FPC pair on a9ec2f remains together. On 64fa9f the test originally expected the wrong connector. Eagle proves JP1 is 1.0 mm and JP3 is 0.5 mm with reversed numbering direction.
+2. **Reconcile sources without replacing the export.** Eight Eagle conversions disagreed with their originals. Requiring exact named contact groups across original schematic, board and exported copper including singletons recovered all eight. Retain every before/after value and repeat the independent raw check. The same check now applies to [two earlier cases](C-overlay-electrical.json). In R, 80114c lacks agreement at the jack and switch and 6d3a76 still lacks verified legacy unit positions. Neither is eligible for this overlay.
+3. **Separate geometry from function.** 52f4eb has five holes and no electrical contacts. The ruler has drawn copper without contacts. Both were independently reviewed. The antenna ground plate and via grids remain partial. The 100 alphabet packages on 2df3b9 have local copper without reliable schematic semantics. Its 400 terminals are individually preserved. Added navigation for verified empty inventories without fictitious electrical search hits.
+
+## Next pass
+
+E01 begins with 0fbea0, 2ca178 and fc2ba5. Use the lead, two electrical reviewers and one visual reviewer on 170 boards, including seven native projects. Check transceiver direction, clock and bus support, isolation, termination and unnamed external contacts. Explicitly check divergent voltage or logic families before merging. Sample at least two per batch and every anomaly. E has 2,536 purchasing rows compared with 1,444 in D and more moderate boards. Allow 26–33 minutes including repair and verification. Check disk cost and browser throughput after the first two batches.

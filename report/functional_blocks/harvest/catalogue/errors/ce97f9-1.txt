@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\working.py", line 56, in process
+    doc=partition(row,inputs,decision)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\catalogue\partition\working.py", line 127, in partition
+    d,*_=analyze(dict(row,id=row['project_id']),spec,evidence=evidence)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\gh\oomp_electronic_project_version_5\boards\functional_blocks\analysis\working.py", line 144, in analyze
+    primary=refs[0], supporting=refs[1:], units=units, role_values=values,
+            ~~~~^^^
+IndexError: list index out of range
