@@ -1,0 +1,323 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: serial_basic_breakout_ch340_g
+project_github_user: sparkfun
+project_github_repository: Serial_Basic_Breakout-CH340G
+project_github_url: https://github.com/sparkfun/Serial_Basic_Breakout-CH340G
+project_git_url: https://github.com/sparkfun/Serial_Basic_Breakout-CH340G.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Serial-Basic
+project_file_path: Hardware/Serial-Basic
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: serial_basic
+taxonomy_7: current
+project_board: serial_basic
+project_board_name: Serial Basic
+project_board_url: https://github.com/sparkfun/Serial_Basic_Breakout-CH340G/blob/master/Hardware/Serial-Basic.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '14050'
+  title: SparkFun Serial Basic Breakout - CH340G
+  product_url: https://www.sparkfun.com/products/14050
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 00f5d713d9da63ac883b8ea6e79cc1bdde7f857148e087be99bc63aed81eca23
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 874d21de2a264e5cc238fc9823567a0fae05afd10c4ea1d87a47e1a67771157f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C5
+    value: 10pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: C6
+    value: 10nF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: Y2
+    value: 12MHz
+    footprint: working-import-fps:CRYSTAL-SMD-3.2X2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 10pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: U4
+    value: 74LVC1G08SE
+    footprint: working-import-fps:SOT353
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: CH340G
+    footprint: working-import-fps:SO016
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: D1
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: D2
+    value: Yellow
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: U1
+    value: AP2112-3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: J1
+    value: microB
+    footprint: working-import-fps:USB-B-MICRO-SMD_V03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X06-SMD-FEMALE-V2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 17.272
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 139.8651
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 0.0
+      - 17.272
+    - - 0.0
+      - 0.0
+  - - - 22.86
+      - 0.0
+    - - 22.86
+      - 17.272
+  - - - 22.86
+      - 17.272
+    - - 0.0
+      - 17.272
+  holes:
+  - reference: J1
+    role: locating
+    x: 18.755
+    y: 10.536
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 18.755
+    y: 6.736
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: D+
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 18.23
+    y: 8.636
+  - reference: J1
+    pin: D-
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 18.23
+    y: 9.286
+  - reference: J1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.23
+    y: 7.336
+  - reference: J1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 18.23
+    y: 7.986
+  - reference: J1
+    pin: SHIELD1
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 20.955
+    y: 12.321
+  - reference: J1
+    pin: SHIELD2
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 20.955
+    y: 4.951
+  - reference: J1
+    pin: SHIELD3
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 20.955
+    y: 8.636
+  - reference: J1
+    pin: VBUS
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.23
+    y: 9.936
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.553
+    y: 2.286
+  - reference: J2
+    pin: '2'
+    name: ~{CTS}
+    net: ~{CTS}
+    description: PCB net, function unverified
+    side: back
+    x: 11.553
+    y: 4.826
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.553
+    y: 7.366
+  - reference: J2
+    pin: '4'
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: back
+    x: 11.553
+    y: 9.906
+  - reference: J2
+    pin: '5'
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: back
+    x: 11.553
+    y: 12.446
+  - reference: J2
+    pin: '6'
+    name: ~{DTR}
+    net: ~{DTR}
+    description: PCB net, function unverified
+    side: back
+    x: 11.553
+    y: 14.986
+# END generated CAD

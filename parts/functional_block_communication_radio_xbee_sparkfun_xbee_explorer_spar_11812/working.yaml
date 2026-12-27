@@ -1,0 +1,148 @@
+id: functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812
+name_readable: communication / radio / xbee / sparkfun / xbee explorer / spar 11812
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_radio_xbee_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: radio
+taxonomy_4: xbee
+taxonomy_5: sparkfun
+taxonomy_6: xbee_explorer
+taxonomy_7: spar_11812
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current
+  block: B4
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current
+  block: B4
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11812
+role_values:
+- XBEE-1B3
+- Reset
+component_selection: d04f8fcc72600041
+resistor_symmetric_key: 3b4ca5859a776d78
+layouts:
+- name: layout_001
+  placement_key: fdcde6bf74d9c55c
+  examples:
+  - project: ab2406
+    source_name: spar_11812
+    evidence: project_products
+    block: B4
+    topology_key: 0a866dd6b9455a6e
+    circuit_key: 3b4ca5859a776d78
+    terminals:
+      3.3V:
+      - U2.1
+      CTS_XBEE:
+      - U2.12
+      DIN:
+      - U2.3
+      DIO0:
+      - U2.20
+      DIO1:
+      - U2.19
+      DIO2:
+      - U2.18
+      DIO3:
+      - U2.17
+      DIO4:
+      - U2.11
+      DIO5:
+      - U2.15
+      DIO9:
+      - U2.13
+      DIO11:
+      - U2.7
+      DIO12:
+      - U2.4
+      DOUT:
+      - U2.2
+      DTR_XBEE:
+      - U2.9
+      GND:
+      - U2.10
+      - S2.1
+      RES1:
+      - U2.8
+      RES2:
+      - U2.14
+      RESET:
+      - U2.5
+      - S2.3
+      RSSI:
+      - U2.6
+      RTS_XBEE:
+      - U2.16
+  - project: cd881f
+    source_name: spar_11697
+    evidence: project_products
+    block: B4
+    topology_key: 0a866dd6b9455a6e
+    circuit_key: 3b4ca5859a776d78
+    terminals:
+      3.3V:
+      - U2.1
+      CTS_XBEE:
+      - U2.12
+      DIN:
+      - U2.3
+      DIO0:
+      - U2.20
+      DIO1:
+      - U2.19
+      DIO2:
+      - U2.18
+      DIO3:
+      - U2.17
+      DIO4:
+      - U2.11
+      DIO5:
+      - U2.15
+      DIO9:
+      - U2.13
+      DIO11:
+      - U2.7
+      DIO12:
+      - U2.4
+      DOUT:
+      - U2.2
+      DTR_XBEE:
+      - U2.9
+      GND:
+      - U2.10
+      - S2.1
+      RES1:
+      - U2.8
+      RES2:
+      - U2.14
+      RESET:
+      - U2.5
+      - S2.3
+      RSSI:
+      - U2.6
+      RTS_XBEE:
+      - U2.16
+ideal: null
+representative:
+  example: ab2406/B4
+  part: functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812
+  title: XBee Explorer USB
+  block: XBee socket
+  layout: layout_001
+  source: spar_11812
+  preview: parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp
+board_count: 2
+display_index: spar_11812
+nested_modules:
+- board: ab2406
+  block: B4
+  children: []
+- board: cd881f
+  block: B4
+  children: []
+layout_count: 1

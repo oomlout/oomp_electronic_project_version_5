@@ -1,0 +1,809 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: simon_says
+project_github_user: sparkfun
+project_github_repository: Simon-Says
+project_github_url: https://github.com/sparkfun/Simon-Says
+project_git_url: https://github.com/sparkfun/Simon-Says.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Simon-PTH
+project_file_path: Hardware/Simon-PTH
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: simon_says_pth
+taxonomy_7: current
+project_board: simon_says_pth
+project_board_name: Simon Says PTH
+project_board_url: https://github.com/sparkfun/Simon-Says/blob/master/Hardware/Simon-PTH.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0e64600493a90b8fab6c3052eb4f53b201c7a7ed32e7273b5ccc6bc1d9b71071
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bfc19a4dd7974470f0496ef690322d284325c6a202dc4aefba814cc1ae8228f2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S1
+    value: Power
+    footprint: working-import-fps:SWITCH-SPDT_KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT1
+    value: AA
+    footprint: working-import-fps:BATTERY-AA-KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1-0
+    value: BUTTONPAD-2X2SINGLEKIT
+    footprint: working-import-fps:BUTTONPAD-2X2SINGLE-KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: ''
+    footprint: working-import-fps:SWITCH-SPDT_KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT2
+    value: AA
+    footprint: working-import-fps:BATTERY-AA-KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X08NOSILK
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: SG1
+    value: BUZZER
+    footprint: working-import-fps:BUZZER-12MM-KIT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:CAP-PTH-SMALL-KIT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: AVR-MEGA8-P
+    footprint: working-import-fps:DIL28-3-SIMON-KIT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: AVR_SPI_PRG_6NS
+    footprint: working-import-fps:2X3-NS
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: Serial
+    footprint: working-import-fps:1X06-NOSILK
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:CAP-PTH-SMALL-KIT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 76.2
+  height: 68.58
+  thickness: 1.6
+  origin:
+  - 171.8945
+  - 114.2111
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 66.04
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 68.58
+    - - 2.3302
+      - 68.5713
+    - - 2.1219
+      - 68.5454
+    - - 1.9165
+      - 68.5023
+    - - 1.7153
+      - 68.4424
+    - - 1.5197
+      - 68.3661
+    - - 1.3311
+      - 68.2739
+    - - 1.1508
+      - 68.1664
+    - - 0.9799
+      - 68.0444
+    - - 0.8197
+      - 67.9087
+    - - 0.6713
+      - 67.7603
+    - - 0.5356
+      - 67.6001
+    - - 0.4136
+      - 67.4292
+    - - 0.3061
+      - 67.2489
+    - - 0.2139
+      - 67.0603
+    - - 0.1376
+      - 66.8647
+    - - 0.0777
+      - 66.6635
+    - - 0.0346
+      - 66.4581
+    - - 0.0087
+      - 66.2498
+    - - 0.0
+      - 66.04
+  - - - 2.54
+      - 68.58
+    - - 73.66
+      - 68.58
+  - - - 73.66
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 73.66
+      - 0.0
+    - - 73.8698
+      - 0.0087
+    - - 74.0781
+      - 0.0346
+    - - 74.2835
+      - 0.0777
+    - - 74.4847
+      - 0.1376
+    - - 74.6803
+      - 0.2139
+    - - 74.8689
+      - 0.3061
+    - - 75.0492
+      - 0.4136
+    - - 75.2201
+      - 0.5356
+    - - 75.3803
+      - 0.6713
+    - - 75.5287
+      - 0.8197
+    - - 75.6644
+      - 0.9799
+    - - 75.7864
+      - 1.1508
+    - - 75.8939
+      - 1.3311
+    - - 75.9861
+      - 1.5197
+    - - 76.0624
+      - 1.7153
+    - - 76.1223
+      - 1.9165
+    - - 76.1654
+      - 2.1219
+    - - 76.1913
+      - 2.3302
+    - - 76.2
+      - 2.54
+  - - - 76.2
+      - 66.04
+    - - 76.1913
+      - 66.2498
+    - - 76.1654
+      - 66.4581
+    - - 76.1223
+      - 66.6635
+    - - 76.0624
+      - 66.8647
+    - - 75.9861
+      - 67.0603
+    - - 75.8939
+      - 67.2489
+    - - 75.7864
+      - 67.4292
+    - - 75.6644
+      - 67.6001
+    - - 75.5287
+      - 67.7603
+    - - 75.3803
+      - 67.9087
+    - - 75.2201
+      - 68.0444
+    - - 75.0492
+      - 68.1664
+    - - 74.8689
+      - 68.2739
+    - - 74.6803
+      - 68.3661
+    - - 74.4847
+      - 68.4424
+    - - 74.2835
+      - 68.5023
+    - - 74.0781
+      - 68.5454
+    - - 73.8698
+      - 68.5713
+    - - 73.66
+      - 68.58
+  - - - 76.2
+      - 66.04
+    - - 76.2
+      - 2.54
+  holes:
+  - reference: P1-0
+    role: locating
+    x: 15.581
+    y: 14.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 15.581
+    y: 59.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 25.581
+    y: 36.706
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 38.081
+    y: 24.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 38.081
+    y: 49.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 50.581
+    y: 36.706
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 60.581
+    y: 14.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: P1-0
+    role: locating
+    x: 60.581
+    y: 59.206
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: R1
+    role: shield_mount
+    x: 6.35
+    y: 5.08
+    drill_x: 1.016
+    drill_y: 1.016
+    plating: plated
+  - reference: R1
+    role: shield_mount
+    x: 13.97
+    y: 5.08
+    drill_x: 1.016
+    drill_y: 1.016
+    plating: plated
+  pins:
+  - reference: P1-0
+    pin: A1
+    name: LED_BLUE/SCK
+    net: LED_BLUE/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 26.797
+    y: 49.133
+  - reference: P1-0
+    pin: A2
+    name: LED_YELLOW
+    net: LED_YELLOW
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 49.26
+  - reference: P1-0
+    pin: A3
+    name: LED_RED
+    net: LED_RED
+    description: PCB net, function unverified
+    side: front
+    x: 26.831
+    y: 24.236
+  - reference: P1-0
+    pin: A4
+    name: LED_GREEN
+    net: LED_GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 24.241
+  - reference: P1-0
+    pin: K1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.257
+    y: 49.133
+  - reference: P1-0
+    pin: K2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.276
+    y: 49.26
+  - reference: P1-0
+    pin: K3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.291
+    y: 24.236
+  - reference: P1-0
+    pin: K4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.276
+    y: 24.241
+  - reference: P1-0
+    pin: SIG1
+    name: BUTTON_BLUE
+    net: BUTTON_BLUE
+    description: PCB net, function unverified
+    side: front
+    x: 18.623
+    y: 46.066
+  - reference: P1-0
+    pin: SIG2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.163
+    y: 48.098
+  - reference: P1-0
+    pin: SIG3
+    name: BUTTON_YELLOW
+    net: BUTTON_YELLOW
+    description: PCB net, function unverified
+    side: front
+    x: 43.623
+    y: 46.193
+  - reference: P1-0
+    pin: SIG4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 46.163
+    y: 48.225
+  - reference: P1-0
+    pin: SIG5
+    name: BUTTON_RED
+    net: BUTTON_RED
+    description: PCB net, function unverified
+    side: front
+    x: 18.469
+    y: 21.193
+  - reference: P1-0
+    pin: SIG6
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.009
+    y: 23.225
+  - reference: P1-0
+    pin: SIG7
+    name: BUTTON_GREEN
+    net: BUTTON_GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 43.623
+    y: 21.193
+  - reference: P1-0
+    pin: SIG8
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 46.163
+    y: 23.225
+  - reference: JP5
+    pin: '1'
+    name: LED_RED
+    net: LED_RED
+    description: PCB net, function unverified
+    side: back
+    x: 25.9389
+    y: 19.812
+  - reference: JP5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.1151
+    y: 19.812
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 44.45
+  - reference: JP4
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 41.91
+  - reference: JP4
+    pin: '3'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 39.37
+  - reference: JP4
+    pin: '4'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 36.83
+  - reference: JP4
+    pin: '5'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 34.29
+  - reference: JP4
+    pin: '6'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 31.75
+  - reference: JP4
+    pin: '7'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 29.21
+  - reference: JP4
+    pin: '8'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 26.67
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.1151
+    y: 28.702
+  - reference: JP2
+    pin: '2'
+    name: LED_RED
+    net: LED_RED
+    description: PCB net, function unverified
+    side: back
+    x: 25.9389
+    y: 28.702
+  - reference: JP9
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.1151
+    y: 44.577
+  - reference: JP9
+    pin: '2'
+    name: LED_BLUE/SCK
+    net: LED_BLUE/SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 25.9389
+    y: 44.577
+  - reference: JP3
+    pin: '1'
+    name: BUTTON_BLUE
+    net: BUTTON_BLUE
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 39.37
+  - reference: JP3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 19.05
+    y: 39.37
+  - reference: JP3
+    pin: '3'
+    name: LED_BLUE/SCK
+    net: LED_BLUE/SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 16.51
+    y: 36.83
+  - reference: JP3
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 19.05
+    y: 36.83
+  - reference: JP3
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: back
+    x: 16.51
+    y: 34.29
+  - reference: JP3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.05
+    y: 34.29
+  - reference: JP1
+    pin: '1'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: back
+    x: 74.93
+    y: 43.18
+  - reference: JP1
+    pin: '2'
+    name: TX-O
+    net: TX-O
+    description: Serial transmit (inferred)
+    side: back
+    x: 74.93
+    y: 40.64
+  - reference: JP1
+    pin: '3'
+    name: RX-I
+    net: RX-I
+    description: Serial receive (inferred)
+    side: back
+    x: 74.93
+    y: 38.1
+  - reference: JP1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 74.93
+    y: 35.56
+  - reference: JP1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 74.93
+    y: 33.02
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 74.93
+    y: 30.48
+  - reference: JP11
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.1341
+    y: 44.831
+  - reference: JP11
+    pin: '2'
+    name: LED_YELLOW
+    net: LED_YELLOW
+    description: PCB net, function unverified
+    side: back
+    x: 50.9579
+    y: 44.831
+  - reference: JP6
+    pin: '1'
+    name: LED_GREEN
+    net: LED_GREEN
+    description: PCB net, function unverified
+    side: back
+    x: 50.8309
+    y: 19.685
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.0071
+    y: 19.685
+  - reference: JP7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.0071
+    y: 28.702
+  - reference: JP7
+    pin: '2'
+    name: LED_GREEN
+    net: LED_GREEN
+    description: PCB net, function unverified
+    side: back
+    x: 50.8309
+    y: 28.702
+  - reference: JP10
+    pin: '1'
+    name: LED_YELLOW
+    net: LED_YELLOW
+    description: PCB net, function unverified
+    side: back
+    x: 50.9579
+    y: 53.721
+  - reference: JP10
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.1341
+    y: 53.721
+  - reference: JP8
+    pin: '1'
+    name: LED_BLUE/SCK
+    net: LED_BLUE/SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 25.8119
+    y: 53.721
+  - reference: JP8
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 24.9881
+    y: 53.721
+# END generated CAD

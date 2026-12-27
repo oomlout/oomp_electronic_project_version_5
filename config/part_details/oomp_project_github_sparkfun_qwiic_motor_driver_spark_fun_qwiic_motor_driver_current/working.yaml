@@ -1,0 +1,367 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_motor_driver
+project_github_user: sparkfun
+project_github_repository: Qwiic_Motor_Driver
+project_github_url: https://github.com/sparkfun/Qwiic_Motor_Driver
+project_git_url: https://github.com/sparkfun/Qwiic_Motor_Driver.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Qwiic_Motor_Driver
+project_file_path: Hardware/SparkFun_Qwiic_Motor_Driver
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_qwiic_motor_driver
+taxonomy_7: current
+project_board: spark_fun_qwiic_motor_driver
+project_board_name: Spark Fun Qwiic Motor Driver
+project_board_url: https://github.com/sparkfun/Qwiic_Motor_Driver/blob/master/Hardware/SparkFun_Qwiic_Motor_Driver.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - License.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0adbf2e6efa2e5b356862c04276f4345c625e06fae0d26162acf68abbd355a83
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cd4a9dbdcd9ea0cb9f42b7144be5788d8e95695898afc61063af8154bfcd54c0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: CY8C4245LQI-483
+    footprint: working-import-fps:QFN-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Qwiic
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Qwiic
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: DRV8835
+    footprint: working-import-fps:WSON-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: '1'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1_ohm
+    candidate: null
+  - reference: R5
+    value: '1'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1_ohm
+    candidate: null
+  - reference: C8
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Motor Connections
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: C5
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: '470'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470_ohm
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: Power In
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C7
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 25.4
+      - 25.4
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 25.4
+    - - 25.4
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 22.86
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J4
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J2
+    pin: '1'
+    name: AOUT1
+    net: AOUT1
+    description: PCB net, function unverified
+    side: front
+    x: 17.907
+    y: 2.794
+  - reference: J2
+    pin: '2'
+    name: AOUT2
+    net: AOUT2
+    description: PCB net, function unverified
+    side: front
+    x: 14.407
+    y: 2.794
+  - reference: J2
+    pin: '3'
+    name: BOUT1
+    net: BOUT1
+    description: PCB net, function unverified
+    side: front
+    x: 10.907
+    y: 2.794
+  - reference: J2
+    pin: '4'
+    name: BOUT2
+    net: BOUT2
+    description: PCB net, function unverified
+    side: front
+    x: 7.407
+    y: 2.794
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.049
+    y: 22.606
+  - reference: J1
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.549
+    y: 22.606
+# END generated CAD

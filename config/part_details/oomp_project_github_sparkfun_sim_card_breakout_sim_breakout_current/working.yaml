@@ -1,0 +1,171 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: sim_card_breakout
+project_github_user: sparkfun
+project_github_repository: SIM_Card_Breakout
+project_github_url: https://github.com/sparkfun/SIM_Card_Breakout
+project_git_url: https://github.com/sparkfun/SIM_Card_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Sim_Breakout
+project_file_path: Hardware/Sim_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sim_breakout
+taxonomy_7: current
+project_board: sim_breakout
+project_board_name: Sim Breakout
+project_board_url: https://github.com/sparkfun/SIM_Card_Breakout/blob/master/Hardware/Sim_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6c81cfa924c2dacc47e1f8b1687dc4dc07c88bd3e242f5c29c672ffffbaa593b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d54a8191d41e4c7e70ba089b0ebe0292ead9db5446dddb64d9ae4656667a4bc9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: SIMHOLDER
+    footprint: working-import-fps:SIMHOLDER2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 31.242
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 132.8801
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 31.242
+  - - - 0.0
+      - 31.242
+    - - 25.4
+      - 31.242
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 31.242
+    - - 25.4
+      - 0.0
+  holes:
+  - reference: STANDOFF1
+    role: locating
+    x: 3.81
+    y: 3.302
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 3.81
+    y: 28.702
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 7.112
+  - reference: JP1
+    pin: '2'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 9.652
+  - reference: JP1
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.192
+  - reference: JP1
+    pin: '4'
+    name: SW1
+    net: SW1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 14.732
+  - reference: JP1
+    pin: '5'
+    name: SW2
+    net: SW2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 17.272
+  - reference: JP1
+    pin: '6'
+    name: I/O
+    net: I/O
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.812
+  - reference: JP1
+    pin: '7'
+    name: VPP
+    net: VPP
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 22.352
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 24.892
+# END generated CAD

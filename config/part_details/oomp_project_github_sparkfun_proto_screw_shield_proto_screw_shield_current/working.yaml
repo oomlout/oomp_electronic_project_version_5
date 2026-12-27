@@ -1,0 +1,923 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: proto_screw_shield
+project_github_user: sparkfun
+project_github_repository: ProtoScrewShield
+project_github_url: https://github.com/sparkfun/ProtoScrewShield
+project_git_url: https://github.com/sparkfun/ProtoScrewShield.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: ProtoScrewShield
+project_file_path: Hardware/ProtoScrewShield
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U1 is the Arduino Duemilanove interface. 28 of its 28 positions have a board net.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: proto_screw_shield
+taxonomy_7: current
+project_board: proto_screw_shield
+project_board_name: Proto Screw Shield
+project_board_url: https://github.com/sparkfun/ProtoScrewShield/blob/master/Hardware/ProtoScrewShield.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9729'
+  title: ProtoScrewShield
+  product_url: https://www.sparkfun.com/products/9729
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: Board net RST
+      3.3V:
+        name: 3.3V
+        description: Supply on 3.3V
+      5V:
+        name: 5V
+        description: Supply on 5V
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Supply on VIN
+      A0:
+        name: A0
+        description: To JP1.1
+      A1:
+        name: A1
+        description: To JP1.2
+      A2:
+        name: A2
+        description: To JP1.3
+      A3:
+        name: A3
+        description: To JP1.4
+      A4:
+        name: A4
+        description: To JP1.5
+      A5:
+        name: A5
+        description: To JP1.6, S2.3
+      RX:
+        name: RX
+        description: Board net D0 to JP4.1
+      TX:
+        name: TX
+        description: Board net D1 to JP4.2
+      D2:
+        name: D2
+        description: To JP4.3
+      D3:
+        name: D3
+        description: To JP4.4
+      D4:
+        name: D4
+        description: To JP4.5
+      D5:
+        name: D5
+        description: To JP4.6
+      D6:
+        name: D6
+        description: To JP4.7
+      D7:
+        name: D7
+        description: To JP4.8
+      D8:
+        name: D8
+        description: To JP5.1
+      D9:
+        name: D9
+        description: To JP5.2
+      D10:
+        name: D10
+        description: To JP5.3
+      D11:
+        name: D11
+        description: To JP5.4
+      D12:
+        name: D12
+        description: To JP5.5
+      D13:
+        name: D13
+        description: To JP5.6, LED1.A
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: To JP5.8
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 75ab56f798824bf7b0655601c268a2e69ddd10a7b3facb80d181185a97b04602
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a4e523b01c977f046e0402456a56515a96829fda5ac67fceb1578b652a874ec5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:LED5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ARDUINO_SHIELD
+    footprint: working-import-fps:DUEMILANOVE_SHIELD_NOHOLES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: General
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: Reset
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 68.58
+  height: 81.28
+  thickness: 1.6
+  origin:
+  - 175.7045
+  - 107.8611
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 78.74
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 66.04
+      - 0.0
+  - - - 2.54
+      - 81.28
+    - - 2.3302
+      - 81.2713
+    - - 2.1219
+      - 81.2454
+    - - 1.9165
+      - 81.2023
+    - - 1.7153
+      - 81.1424
+    - - 1.5197
+      - 81.0661
+    - - 1.3311
+      - 80.9739
+    - - 1.1508
+      - 80.8664
+    - - 0.9799
+      - 80.7444
+    - - 0.8197
+      - 80.6087
+    - - 0.6713
+      - 80.4603
+    - - 0.5356
+      - 80.3001
+    - - 0.4136
+      - 80.1292
+    - - 0.3061
+      - 79.9489
+    - - 0.2139
+      - 79.7603
+    - - 0.1376
+      - 79.5647
+    - - 0.0777
+      - 79.3635
+    - - 0.0346
+      - 79.1581
+    - - 0.0087
+      - 78.9498
+    - - 0.0
+      - 78.74
+  - - - 2.54
+      - 81.28
+    - - 66.04
+      - 81.28
+  - - - 66.04
+      - 0.0
+    - - 66.2498
+      - 0.0087
+    - - 66.4581
+      - 0.0346
+    - - 66.6635
+      - 0.0777
+    - - 66.8647
+      - 0.1376
+    - - 67.0603
+      - 0.2139
+    - - 67.2489
+      - 0.3061
+    - - 67.4292
+      - 0.4136
+    - - 67.6001
+      - 0.5356
+    - - 67.7603
+      - 0.6713
+    - - 67.9087
+      - 0.8197
+    - - 68.0444
+      - 0.9799
+    - - 68.1664
+      - 1.1508
+    - - 68.2739
+      - 1.3311
+    - - 68.3661
+      - 1.5197
+    - - 68.4424
+      - 1.7153
+    - - 68.5023
+      - 1.9165
+    - - 68.5454
+      - 2.1219
+    - - 68.5713
+      - 2.3302
+    - - 68.58
+      - 2.54
+  - - - 68.58
+      - 78.74
+    - - 68.5713
+      - 78.9498
+    - - 68.5454
+      - 79.1581
+    - - 68.5023
+      - 79.3635
+    - - 68.4424
+      - 79.5647
+    - - 68.3661
+      - 79.7603
+    - - 68.2739
+      - 79.9489
+    - - 68.1664
+      - 80.1292
+    - - 68.0444
+      - 80.3001
+    - - 67.9087
+      - 80.4603
+    - - 67.7603
+      - 80.6087
+    - - 67.6001
+      - 80.7444
+    - - 67.4292
+      - 80.8664
+    - - 67.2489
+      - 80.9739
+    - - 67.0603
+      - 81.0661
+    - - 66.8647
+      - 81.1424
+    - - 66.6635
+      - 81.2023
+    - - 66.4581
+      - 81.2454
+    - - 66.2498
+      - 81.2713
+    - - 66.04
+      - 81.28
+  - - - 68.58
+      - 78.74
+    - - 68.58
+      - 2.54
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 19.05
+    y: 73.66
+  - reference: JP2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 22.55
+    y: 73.66
+  - reference: JP2
+    pin: '3'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.05
+    y: 73.66
+  - reference: JP2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.55
+    y: 73.66
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.05
+    y: 73.66
+  - reference: JP2
+    pin: '6'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.55
+    y: 73.66
+  - reference: JP3
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 73.66
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.04
+    y: 73.66
+  - reference: JP3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.54
+    y: 73.66
+  - reference: JP3
+    pin: '4'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.04
+    y: 73.66
+  - reference: JP4
+    pin: '1'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 7.62
+  - reference: JP4
+    pin: '2'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: front
+    x: 52.38
+    y: 7.62
+  - reference: JP4
+    pin: '3'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 48.88
+    y: 7.62
+  - reference: JP4
+    pin: '4'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 45.38
+    y: 7.62
+  - reference: JP4
+    pin: '5'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 41.88
+    y: 7.62
+  - reference: JP4
+    pin: '6'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 38.38
+    y: 7.62
+  - reference: JP4
+    pin: '7'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 34.88
+    y: 7.62
+  - reference: JP4
+    pin: '8'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 31.38
+    y: 7.62
+  - reference: U1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: Supply on 3.3V
+    side: front
+    x: 25.4
+    y: 64.77
+  - reference: U1
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supply on 5V
+    side: front
+    x: 27.94
+    y: 64.77
+  - reference: U1
+    pin: A0
+    name: A0
+    net: A0
+    description: To JP1.1
+    side: front
+    x: 40.64
+    y: 64.77
+  - reference: U1
+    pin: A1
+    name: A1
+    net: A1
+    description: To JP1.2
+    side: front
+    x: 43.18
+    y: 64.77
+  - reference: U1
+    pin: A2
+    name: A2
+    net: A2
+    description: To JP1.3
+    side: front
+    x: 45.72
+    y: 64.77
+  - reference: U1
+    pin: A3
+    name: A3
+    net: A3
+    description: To JP1.4
+    side: front
+    x: 48.26
+    y: 64.77
+  - reference: U1
+    pin: A4
+    name: A4
+    net: A4
+    description: To JP1.5
+    side: front
+    x: 50.8
+    y: 64.77
+  - reference: U1
+    pin: A5
+    name: A5
+    net: A5
+    description: To JP1.6, S2.3
+    side: front
+    x: 53.34
+    y: 64.77
+  - reference: U1
+    pin: AREF
+    name: AREF
+    net: AREF
+    description: To JP5.8
+    side: front
+    x: 13.97
+    y: 16.51
+  - reference: U1
+    pin: D2
+    name: D2
+    net: D2
+    description: To JP4.3
+    side: front
+    x: 48.26
+    y: 16.51
+  - reference: U1
+    pin: D3
+    name: D3
+    net: D3
+    description: To JP4.4
+    side: front
+    x: 45.72
+    y: 16.51
+  - reference: U1
+    pin: D4
+    name: D4
+    net: D4
+    description: To JP4.5
+    side: front
+    x: 43.18
+    y: 16.51
+  - reference: U1
+    pin: D5
+    name: D5
+    net: D5
+    description: To JP4.6
+    side: front
+    x: 40.64
+    y: 16.51
+  - reference: U1
+    pin: D6
+    name: D6
+    net: D6
+    description: To JP4.7
+    side: front
+    x: 38.1
+    y: 16.51
+  - reference: U1
+    pin: D7
+    name: D7
+    net: D7
+    description: To JP4.8
+    side: front
+    x: 35.56
+    y: 16.51
+  - reference: U1
+    pin: D8
+    name: D8
+    net: D8
+    description: To JP5.1
+    side: front
+    x: 31.75
+    y: 16.51
+  - reference: U1
+    pin: D9
+    name: D9
+    net: D9
+    description: To JP5.2
+    side: front
+    x: 29.21
+    y: 16.51
+  - reference: U1
+    pin: D10
+    name: D10
+    net: D10
+    description: To JP5.3
+    side: front
+    x: 26.67
+    y: 16.51
+  - reference: U1
+    pin: D11
+    name: D11
+    net: D11
+    description: To JP5.4
+    side: front
+    x: 24.13
+    y: 16.51
+  - reference: U1
+    pin: D12
+    name: D12
+    net: D12
+    description: To JP5.5
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: U1
+    pin: D13
+    name: D13
+    net: D13
+    description: To JP5.6, LED1.A
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: U1
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 30.48
+    y: 64.77
+  - reference: U1
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 33.02
+    y: 64.77
+  - reference: U1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 16.51
+    y: 16.51
+  - reference: U1
+    pin: RES
+    name: RESET
+    net: RST
+    description: Board net RST
+    side: front
+    x: 22.86
+    y: 64.77
+  - reference: U1
+    pin: RX
+    name: RX
+    net: D0
+    description: Board net D0 to JP4.1
+    side: front
+    x: 53.34
+    y: 16.51
+  - reference: U1
+    pin: TX
+    name: TX
+    net: D1
+    description: Board net D1 to JP4.2
+    side: front
+    x: 50.8
+    y: 16.51
+  - reference: U1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Supply on VIN
+    side: front
+    x: 35.56
+    y: 64.77
+  - reference: JP6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 7.62
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 60.0
+    y: 7.62
+  - reference: JP1
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 73.66
+  - reference: JP1
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 45.41
+    y: 73.66
+  - reference: JP1
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 48.91
+    y: 73.66
+  - reference: JP1
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 52.41
+    y: 73.66
+  - reference: JP1
+    pin: '5'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 55.91
+    y: 73.66
+  - reference: JP1
+    pin: '6'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 59.41
+    y: 73.66
+  - reference: JP1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 62.91
+    y: 73.66
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.41
+    y: 73.66
+  - reference: JP5
+    pin: '1'
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 7.62
+  - reference: JP5
+    pin: '2'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 23.17
+    y: 7.62
+  - reference: JP5
+    pin: '3'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 19.67
+    y: 7.62
+  - reference: JP5
+    pin: '4'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 16.17
+    y: 7.62
+  - reference: JP5
+    pin: '5'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 12.67
+    y: 7.62
+  - reference: JP5
+    pin: '6'
+    name: D13
+    net: D13
+    description: PCB net, function unverified
+    side: front
+    x: 9.17
+    y: 7.62
+  - reference: JP5
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.67
+    y: 7.62
+  - reference: JP5
+    pin: '8'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 2.17
+    y: 7.62
+# END generated CAD

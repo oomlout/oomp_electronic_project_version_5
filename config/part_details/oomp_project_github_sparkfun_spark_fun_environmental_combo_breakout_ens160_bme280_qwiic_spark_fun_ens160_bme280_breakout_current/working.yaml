@@ -1,0 +1,397 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_environmental_combo_breakout_ens160_bme280_qwiic
+project_github_user: sparkfun
+project_github_repository: SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+project_github_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC
+project_git_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_ENS160_BME280_Breakout
+project_file_path: Hardware/SparkFun_ENS160_BME280_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_ens160_bme280_breakout
+taxonomy_7: current
+project_board: spark_fun_ens160_bme280_breakout
+project_board_name: Spark Fun ENS160 BME280 Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_Environmental_Combo_Breakout_ENS160_BME280_QWIIC/blob/main/Hardware/SparkFun_ENS160_BME280_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a59a2add3395533e9b5adaccd0dc94cb8a7444fce544bfebaba1d460c1c825db
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ed77abc1e1107fb5dd403933968efe4aa2daeea443cfc4371d29c9f15151d17e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 1.0uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: Qwiic Right Angle
+    footprint: JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R14
+    value: 2.2k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: J4
+    value: PTH
+    footprint: 1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: J3
+    value: Qwiic Right Angle
+    footprint: JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: INT0
+    value: ''
+    footprint: 1X01_NO_SILK_STAND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R7
+    value: 10k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R8
+    value: 10k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: U3
+    value: BME280
+    footprint: LGA-8-2.5X2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 1.0uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: PWR0
+    value: RED
+    footprint: LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R13
+    value: 2.2k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: U1
+    value: AP2127K-1.8V
+    footprint: SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ENS160
+    footprint: LGA-9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 0.0
+    - - 25.4
+      - 25.4
+  - - - 25.4
+      - 25.4
+    - - 0.0
+      - 25.4
+  holes:
+  - reference: H4
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 22.86
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+  - reference: J1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 15.5
+  - reference: J1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 9.9
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 24.13
+  - reference: J4
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: J4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.7
+    y: 24.13
+  - reference: J4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.24
+    y: 24.13
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J3
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 9.9
+  - reference: J3
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 15.5
+  - reference: INT0
+    pin: '1'
+    name: ~{INT}
+    net: ~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 17.78
+    y: 24.13
+# END generated CAD

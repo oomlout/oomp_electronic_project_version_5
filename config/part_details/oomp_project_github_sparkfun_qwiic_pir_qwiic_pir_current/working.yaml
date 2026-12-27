@@ -1,0 +1,303 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_pir
+project_github_user: sparkfun
+project_github_repository: Qwiic_PIR
+project_github_url: https://github.com/sparkfun/Qwiic_PIR
+project_git_url: https://github.com/sparkfun/Qwiic_PIR.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Qwiic_PIR
+project_file_path: Hardware/Qwiic_PIR
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_pir
+taxonomy_7: current
+project_board: qwiic_pir
+project_board_name: Qwiic PIR
+project_board_url: https://github.com/sparkfun/Qwiic_PIR/blob/master/Hardware/Qwiic_PIR.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ef47f82eef89eee6e17a9c85df91b3769d58a60d655badd1e66d62be7dee8608
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ca813ed3dd2483e0bb7d29875bdf61d21f7ffff5754f9709dbee7ed7755c278c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: J5
+    value: ''
+    footprint: working-import-fps:1X01_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J2
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: EKMC4607112k
+    footprint: working-import-fps:TO-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 24V
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: U4
+    value: ATTINY84-ARDUINO
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R11
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 47k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 25.4
+      - 25.4
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 25.4
+    - - 25.4
+      - 0.0
+  holes:
+  - reference: H2
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+  - reference: J5
+    pin: '1'
+    name: ~{INT}
+    net: ~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 17.78
+    y: 24.13
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.24
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.7
+    y: 24.13
+  - reference: J1
+    pin: '3'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 24.13
+# END generated CAD

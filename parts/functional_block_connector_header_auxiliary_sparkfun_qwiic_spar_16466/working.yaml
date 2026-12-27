@@ -1,0 +1,72 @@
+id: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466
+name_readable: connector / header / auxiliary / sparkfun / qwiic / spar 16466
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_header_auxiliary_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: auxiliary
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_16466
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current
+  block: B6
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_16466
+role_values:
+- SPI
+component_selection: 856502a023980fd2
+resistor_symmetric_key: 1c68b3869bbedfb6
+layouts:
+- name: layout_001
+  placement_key: a6811e9a18bd4388
+  examples:
+  - project: a1aca7
+    source_name: spar_16466
+    evidence: README.upstream.md
+    block: B6
+    topology_key: 117766cc19d51b7e
+    circuit_key: 1c68b3869bbedfb6
+    terminals:
+      3.3V:
+      - J2.5
+      GND:
+      - J2.6
+      SCK/SCL:
+      - J2.4
+      SDI/SDA:
+      - J2.2
+      SDO/ADR:
+      - J2.3
+      ~{CS}:
+      - J2.1
+    source_selection:
+    - ref: J2
+      footprint: working-import-fps:1X06_NO_SILK
+      value: SPI
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+ideal: null
+representative:
+  example: a1aca7/B6
+  part: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466
+  title: SparkFun BME680
+  block: SPI header
+  layout: layout_001
+  source: spar_16466
+  preview: parts/functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp
+board_count: 1
+display_index: spar_16466
+nested_modules:
+- board: a1aca7
+  block: B6
+  children:
+  - module: pinout_auxiliary
+    label: Pinout J2
+    refs:
+    - J2
+    note: 1 ~{CS} · 2 SDI/SDA · 3 SDO/ADR · 4 SCK/SCL · 5 3.3V · 6 GND
+layout_count: 1

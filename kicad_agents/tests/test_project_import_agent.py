@@ -19,6 +19,25 @@ from kicad_agents.project_import_helpers import (
 
 
 class ProjectImportAgentTests(unittest.TestCase):
+    def test_case_variants_never_replace_the_selected_pcb_or_exact_sheet(self):
+        paths = {p:p for p in ("SparkFun.brd", "Sparkfun.brd", "Sparkfun.sch")}
+        first = _candidate("SparkFun.brd",paths)
+        self.assertEqual(first["project_source_paths"],{".sch":"Sparkfun.sch"})
+        self.assertEqual(_candidate("Sparkfun.brd",paths)["project_source_paths"],{})
+        paths["SparkFun.sch"] = "SparkFun.sch"
+        self.assertEqual(_candidate("SparkFun.brd",paths)["project_source_paths"],{})
+
+    def test_eagle_import_preserves_discovered_source_extensions(self):
+        paths = {name.lower(): name for name in ("Design.brd", "Design.sch")}
+        candidate = _candidate("Design.brd", paths)
+        _assign_board_names([candidate])
+        project = build_project_record({"full_name": "adafruit/Test"}, [candidate])
+        with tempfile.TemporaryDirectory() as temporary:
+            path = append_project_record("adafruit", project, Path(temporary))
+            saved = yaml.safe_load(path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["project_source_format"], "eagle")
+        self.assertEqual(saved["project_file_extensions"], [".brd", ".sch"])
+
     def test_selects_first_todo_not_already_declared(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -80,13 +99,14 @@ class ProjectImportAgentTests(unittest.TestCase):
             }
             project = build_project_record(entry, [candidate])
             working = append_project_record("sparkfun", project, project_data)
-            self.assertEqual(working.name, "general.yaml")
+            self.assertEqual(working.name, "working.yaml")
+            self.assertEqual(working.parent.parent, project_data / "part_details")
             with self.assertRaisesRegex(ValueError, "already declared"):
                 append_project_record("sparkfun", project, project_data)
             loaded = yaml.safe_load(working.read_text(encoding="utf-8"))
-        version = loaded["projects"][0]["versions"][0]
-        self.assertEqual(version["version"], "current")
-        self.assertEqual(version["project_file_extensions"], [".kicad_pcb"])
+        self.assertEqual(loaded["project_version"], "current")
+        self.assertEqual(loaded["project_file_extensions"], [".kicad_pcb"])
+        self.assertEqual(loaded["project_file_path"], "Hardware/Test Board")
 
     def test_marks_only_matching_queue_entry_added(self):
         with tempfile.TemporaryDirectory() as temporary:

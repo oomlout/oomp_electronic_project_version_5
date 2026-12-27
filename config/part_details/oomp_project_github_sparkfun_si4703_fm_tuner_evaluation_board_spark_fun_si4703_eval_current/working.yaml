@@ -1,0 +1,390 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: si4703_fm_tuner_evaluation_board
+project_github_user: sparkfun
+project_github_repository: Si4703_FM_Tuner_Evaluation_Board
+project_github_url: https://github.com/sparkfun/Si4703_FM_Tuner_Evaluation_Board
+project_git_url: https://github.com/sparkfun/Si4703_FM_Tuner_Evaluation_Board.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Si4703_Eval
+project_file_path: Hardware/SparkFun_Si4703_Eval
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_si4703_eval
+taxonomy_7: current
+project_board: spark_fun_si4703_eval
+project_board_name: Spark Fun Si4703 Eval
+project_board_url: https://github.com/sparkfun/Si4703_FM_Tuner_Evaluation_Board/blob/master/Hardware/SparkFun_Si4703_Eval.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 35da33e6bb9dc1e4fb781be13cb77b9f86e875d7fbe85f1bbb7d04020e1c4450
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 803a3d13b663aa71bb9ecf3c40963e1092565a278608030f7b74569ff3a6083c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: L2
+    value: Ferrite 2.5k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: C4
+    value: 22pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: U4
+    value: ''
+    footprint: working-import-fps:AUDIO-JACK-3.5MM-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 32.768kHz
+    footprint: working-import-fps:CRYSTAL-32KHZ-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C10
+    value: 1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R7
+    value: 20k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 22pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: U3
+    value: TPA6111
+    footprint: working-import-fps:SO08-TIGHT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R11
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: R5
+    value: 20k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R10
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: L3
+    value: Ferrite 2.5k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: R4
+    value: 20k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: C5
+    value: 1nF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: C7
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22nF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_nano_farad
+    candidate: null
+  - reference: R6
+    value: 20k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: R12
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: U1
+    value: SI4703
+    footprint: working-import-fps:SI470X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: L1
+    value: 270nH
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_270_nano_henry
+  status: ready
+  width: 22.86
+  height: 31.75
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 132.6261
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 31.75
+  - - - 0.0
+      - 31.75
+    - - 22.86
+      - 31.75
+  - - - 22.86
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 22.86
+      - 31.75
+    - - 22.86
+      - 0.0
+  holes:
+  - reference: U4
+    role: locating
+    x: 6.35
+    y: 3.5
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 6.35
+    y: 10.5
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 27.94
+  - reference: JP1
+    pin: '1'
+    name: GPIO2
+    net: GPIO2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 30.48
+  - reference: JP1
+    pin: '2'
+    name: GPIO1
+    net: GPIO1
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 30.48
+  - reference: JP1
+    pin: '3'
+    name: ~{RST}
+    net: ~{RST}
+    description: Reset (inferred)
+    side: front
+    x: 7.62
+    y: 30.48
+  - reference: JP1
+    pin: '4'
+    name: ~{SEN}
+    net: ~{SEN}
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 30.48
+  - reference: JP1
+    pin: '5'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 30.48
+  - reference: JP1
+    pin: '6'
+    name: SDIO
+    net: SDIO
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 30.48
+  - reference: JP1
+    pin: '7'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 30.48
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 30.48
+  - reference: JP5
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 7.62
+# END generated CAD

@@ -1,0 +1,188 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: rtc_module
+project_github_user: sparkfun
+project_github_repository: RTC-Module
+project_github_url: https://github.com/sparkfun/RTC-Module
+project_git_url: https://github.com/sparkfun/RTC-Module.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: RTC-Module
+project_file_path: hardware/RTC-Module
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rtc_module
+taxonomy_7: current
+project_board: rtc_module
+project_board_name: RTC Module
+project_board_url: https://github.com/sparkfun/RTC-Module/blob/master/hardware/RTC-Module.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12708'
+  title: SparkFun DS1307 RTC Module
+  product_url: https://www.sparkfun.com/products/12708
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c64f7bb323a9aba973133ed174526959c9bd9dd32aa61f60dac163933a203266
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 783edb89e69773882b3893481bd26dae8bce9e3ebcb84e24a86e59df7997ff65
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: DS1307
+    footprint: working-import-fps:SO08-TIGHT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: Q1
+    value: 32.768kHz
+    footprint: working-import-fps:CRYSTAL-32KHZ-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: BAT1
+    value: ''
+    footprint: working-import-fps:BATTCON_12MM_PTH
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 200.4695
+  - 138.9761
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.05
+  - - - 0.0
+      - 19.05
+    - - 19.05
+      - 19.05
+  - - - 19.05
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 19.05
+      - 19.05
+    - - 19.05
+      - 0.0
+  holes:
+  - reference: U$6
+    role: locating
+    x: 16.51
+    y: 16.51
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 17.78
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 17.78
+  - reference: JP1
+    pin: '3'
+    name: SQW
+    net: SQW
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 17.78
+  - reference: JP1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 17.78
+  - reference: JP1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 2.54
+    y: 17.78
+# END generated CAD

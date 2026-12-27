@@ -1,0 +1,302 @@
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/SparkFun_DE9_Breakout SparkFun DE9 Breakout - Male current
+name_readable: Project sparkfun/SparkFun_DE9_Breakout SparkFun DE9 Breakout - Male current
+name_short: Project sparkfun/SparkFun_DE9_Breakout SparkFun DE9 Breakout - Male current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_de9_male_breakout
+project_board_name: SparkFun DE9 Breakout - Male
+project_board_url: https://github.com/sparkfun/SparkFun_DE9_Breakout/blob/main/Hardware/Male/SparkFun_DE9_Male_Breakout.kicad_pcb
+project_file_basename: SparkFun_DE9_Male_Breakout
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_file_folder: Hardware/Male
+project_file_path: Hardware/Male/SparkFun_DE9_Male_Breakout
+project_file_path_original: ''
+project_git_ref: main
+project_git_url: https://github.com/sparkfun/SparkFun_DE9_Breakout.git
+project_github_repository: SparkFun_DE9_Breakout
+project_github_url: https://github.com/sparkfun/SparkFun_DE9_Breakout
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- provider: sparkfun
+  product_id: BOB-29195
+  title: SparkFun DE9 Breakout - Male
+  product_url: https://www.sparkfun.com/sparkfun-de9-breakout-male.html
+  board_type: breakout
+project_review_notes: []
+project_sparse_checkout: false
+project_version: current
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_de9_breakout
+taxonomy_6: spark_fun_de9_male_breakout
+taxonomy_7: current
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 437b934c52ae56a9989325e6ee46576e00b44904df17786d63d420fb6f07eeb3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9cbc172c13d1963cebb0150acb2b130a15269b92e7573c18d0da6cef0f8e0012
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x01
+    footprint: SparkFun-Connector:1x01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x01
+    footprint: SparkFun-Connector:1x01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J3
+    value: DE9 Header
+    footprint: SparkFun-Connector:DE9_Header_Horizontal_PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x09
+    footprint: SparkFun-Connector:1x09
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  status: ready
+  width: 22.862
+  height: 31.75
+  thickness: 1.6
+  origin:
+  - 115.57
+  - 92.71
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.862
+      - 0.0
+    - - 22.862
+      - 31.75
+    - - 0.0
+      - 31.75
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: ST1
+    role: locating
+    x: 16.51
+    y: 3.175
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST2
+    role: locating
+    x: 16.51
+    y: 28.575
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 3.175
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 28.575
+  - reference: J3
+    pin: '1'
+    name: Net-(J2-Pin_1)
+    net: Net-(J2-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.945
+    y: 10.4325
+  - reference: J3
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.945
+    y: 13.2125
+  - reference: J3
+    pin: '3'
+    name: Net-(J2-Pin_3)
+    net: Net-(J2-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.945
+    y: 15.9925
+  - reference: J3
+    pin: '4'
+    name: Net-(J2-Pin_4)
+    net: Net-(J2-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 10.945
+    y: 18.7725
+  - reference: J3
+    pin: '5'
+    name: Net-(J2-Pin_5)
+    net: Net-(J2-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 10.945
+    y: 21.5525
+  - reference: J3
+    pin: '6'
+    name: Net-(J2-Pin_6)
+    net: Net-(J2-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 8.105
+    y: 11.8225
+  - reference: J3
+    pin: '7'
+    name: Net-(J2-Pin_7)
+    net: Net-(J2-Pin_7)
+    description: PCB net, function unverified
+    side: front
+    x: 8.105
+    y: 14.6025
+  - reference: J3
+    pin: '8'
+    name: Net-(J2-Pin_8)
+    net: Net-(J2-Pin_8)
+    description: PCB net, function unverified
+    side: front
+    x: 8.105
+    y: 17.3825
+  - reference: J3
+    pin: '9'
+    name: Net-(J2-Pin_9)
+    net: Net-(J2-Pin_9)
+    description: PCB net, function unverified
+    side: front
+    x: 8.105
+    y: 20.1625
+  - reference: J3
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 28.4925
+  - reference: J3
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 3.4925
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pin_1)
+    net: Net-(J2-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 5.715
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 8.255
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pin_3)
+    net: Net-(J2-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 10.795
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pin_4)
+    net: Net-(J2-Pin_4)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 13.335
+  - reference: J2
+    pin: '5'
+    name: Net-(J2-Pin_5)
+    net: Net-(J2-Pin_5)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 15.875
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pin_6)
+    net: Net-(J2-Pin_6)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 18.415
+  - reference: J2
+    pin: '7'
+    name: Net-(J2-Pin_7)
+    net: Net-(J2-Pin_7)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 20.955
+  - reference: J2
+    pin: '8'
+    name: Net-(J2-Pin_8)
+    net: Net-(J2-Pin_8)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 23.495
+  - reference: J2
+    pin: '9'
+    name: Net-(J2-Pin_9)
+    net: Net-(J2-Pin_9)
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 26.035
+# END generated CAD

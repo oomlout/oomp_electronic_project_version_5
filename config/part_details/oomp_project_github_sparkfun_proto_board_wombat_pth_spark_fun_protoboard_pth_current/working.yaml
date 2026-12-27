@@ -1,0 +1,118 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: proto_board_wombat_pth
+project_github_user: sparkfun
+project_github_repository: ProtoBoard_Wombat-PTH
+project_github_url: https://github.com/sparkfun/ProtoBoard_Wombat-PTH
+project_git_url: https://github.com/sparkfun/ProtoBoard_Wombat-PTH.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Protoboard-PTH-v14
+project_file_path: Hardware/SparkFun_Protoboard-PTH-v14
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Each of the 1,124 plated holes occupies a separate signal with no wires. The four mechanical drills are separate.
+  The original Eagle schematic has no parts or nets.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_protoboard_pth
+taxonomy_7: current
+project_board: spark_fun_protoboard_pth
+project_board_name: Spark Fun Protoboard PTH
+project_board_url: https://github.com/sparkfun/ProtoBoard_Wombat-PTH/blob/master/Hardware/SparkFun_Protoboard-PTH-v14.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '8619'
+  title: SparkFun ProtoBoard Wombat(PTH)
+  product_url: https://www.sparkfun.com/products/8619
+project_eagle_via_array:
+  vias: 1124
+  sha256: b52382cef7887cf9b664424cbb7d29b462a9e85b94f381385341d4fea6d09fd2
+  empty_schematic: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d0e08c10bcf412aad98d3c947fc60eb2f6ad7a5b781385a0c66e981536ff836b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6b61360469cd5e53ae354da009854b7356bcbd41432a3461e6bd1c0b0f07fe88
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components: []
+  status: ready
+  width: 78.74
+  height: 99.06
+  thickness: 1.6
+  origin:
+  - 170.6245
+  - 98.9711
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 78.74
+      - 0.0
+  - - - 0.0
+      - 99.06
+    - - 0.0
+      - 0.0
+  - - - 78.74
+      - 0.0
+    - - 78.74
+      - 99.06
+  - - - 78.74
+      - 99.06
+    - - 0.0
+      - 99.06
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 76.2
+    y: 2.54
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 76.2
+    y: 96.52
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.54
+    y: 96.52
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  pins: []
+# END generated CAD

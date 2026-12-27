@@ -1,0 +1,369 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: wi_fly_shield
+project_github_user: sparkfun
+project_github_repository: WiFly-Shield
+project_github_url: https://github.com/sparkfun/WiFly-Shield
+project_git_url: https://github.com/sparkfun/WiFly-Shield.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_WiFly_Shield
+project_file_path: Hardware/SparkFun_WiFly_Shield
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: wifly_shield
+taxonomy_7: current
+project_board: wifly_shield
+project_board_name: WiFly Shield
+project_board_url: https://github.com/sparkfun/WiFly-Shield/blob/master/Hardware/SparkFun_WiFly_Shield.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d85ad73a8d070f97d50c5146dfa40566bb405801d2022a1bb21b2702af4546a3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ec6831005755d22565c56b192afd09c5ebbdf5b1a0fec9f584990be8f1476e39
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 22k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: R7
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  - reference: R9
+    value: 1M
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000000_ohm
+    candidate: null
+  - reference: U4
+    value: 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 18pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_18_pico_farad
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ARDUINO_SHIELD
+    footprint: working-import-fps:DUEMILANOVE_SHIELD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U3
+    value: SC16IS750
+    footprint: working-import-fps:QFN-24
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: LED2
+    value: YELLOW
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: LED1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: R5
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  - reference: R10
+    value: 1k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 18pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_18_pico_farad
+    candidate: null
+  - reference: LED4
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: LED3
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R6
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  - reference: R3
+    value: 49k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_49000_ohm
+  - reference: R4
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: Q1
+    value: 14.7456MHz
+    footprint: working-import-fps:CRYSTAL-SMD-5X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: WIFLY_GSX
+    footprint: working-import-fps:WIFLY_GSX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 59.69
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 180.1495
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 50.8
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 55.88
+      - 0.0
+  - - - 2.54
+      - 53.34
+    - - 0.0
+      - 50.8
+  - - - 55.88
+      - 0.0
+    - - 57.15
+      - 1.27
+  - - - 57.15
+      - 1.27
+    - - 57.15
+      - 12.7
+  - - - 57.15
+      - 12.7
+    - - 59.69
+      - 15.24
+  - - - 57.15
+      - 50.8
+    - - 57.15
+      - 53.34
+  - - - 57.15
+      - 53.34
+    - - 2.54
+      - 53.34
+  - - - 59.69
+      - 15.24
+    - - 59.69
+      - 48.26
+  - - - 59.69
+      - 48.26
+    - - 57.15
+      - 50.8
+  holes:
+  - reference: U1
+    role: locating
+    x: 6.35
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 57.15
+    y: 45.72
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: SENS2
+    net: SENS2
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 38.92
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.8
+    y: 39.82
+  - reference: JP7
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.75
+    y: 41.91
+  - reference: JP8
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 8.89
+  - reference: JP1
+    pin: '1'
+    name: SENS1
+    net: SENS1
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 38.92
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.26
+    y: 39.82
+  - reference: JP3
+    pin: '1'
+    name: SENS3
+    net: SENS3
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 38.92
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 53.34
+    y: 39.82
+  - reference: JP4
+    pin: '1'
+    name: PIO9
+    net: PIO9
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 38.92
+  - reference: JP4
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 39.82
+# END generated CAD

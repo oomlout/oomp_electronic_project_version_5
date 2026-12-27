@@ -1,0 +1,603 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: sht15_breakout
+project_github_user: sparkfun
+project_github_repository: SHT15_Breakout
+project_github_url: https://github.com/sparkfun/SHT15_Breakout
+project_git_url: https://github.com/sparkfun/SHT15_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SHT1x-Breakout
+project_file_path: Hardware/SHT1x-Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sht1x_breakout
+taxonomy_7: current
+project_board: sht1x_breakout
+project_board_name: SHT1x Breakout
+project_board_url: https://github.com/sparkfun/SHT15_Breakout/blob/master/Hardware/SHT1x-Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b8870d2217a1378d14715b75f4a20202e064df2c8e7e514bead67b86f8c3bcd9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 72e64d2bafc7b5cde777f984403a8d81d477365fbe2ad4e131e08e799126e764
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: U1
+    value: SHT1XSMD
+    footprint: working-import-fps:SHT1X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 0.0
+      - 17.78
+    - - 0.0
+      - 0.0
+  - - - 7.7216
+      - 12.2174
+    - - 7.7216
+      - 12.2174
+    - - 7.7239
+      - 12.1608
+    - - 7.731
+      - 12.1045
+    - - 7.7426
+      - 12.049
+    - - 7.7588
+      - 11.9947
+    - - 7.7794
+      - 11.9419
+    - - 7.8043
+      - 11.891
+    - - 7.8333
+      - 11.8423
+    - - 7.8662
+      - 11.7962
+    - - 7.9028
+      - 11.7529
+    - - 7.9429
+      - 11.7128
+    - - 7.9862
+      - 11.6762
+    - - 8.0323
+      - 11.6433
+    - - 8.081
+      - 11.6143
+    - - 8.1319
+      - 11.5894
+    - - 8.1847
+      - 11.5688
+    - - 8.239
+      - 11.5526
+    - - 8.2945
+      - 11.541
+    - - 8.3508
+      - 11.5339
+    - - 8.4074
+      - 11.5316
+    - - 8.4074
+      - 11.5316
+  - - - 7.7216
+      - 13.97
+    - - 7.7216
+      - 12.2174
+  - - - 7.747
+      - 3.81
+    - - 7.747
+      - 5.588
+  - - - 7.747
+      - 3.81
+    - - 7.7494
+      - 3.7513
+    - - 7.7567
+      - 3.6929
+    - - 7.7688
+      - 3.6354
+    - - 7.7855
+      - 3.5791
+    - - 7.8069
+      - 3.5243
+    - - 7.8327
+      - 3.4715
+    - - 7.8628
+      - 3.421
+    - - 7.897
+      - 3.3732
+    - - 7.935
+      - 3.3283
+    - - 7.9765
+      - 3.2868
+    - - 8.0214
+      - 3.2488
+    - - 8.0692
+      - 3.2146
+    - - 8.1197
+      - 3.1845
+    - - 8.1725
+      - 3.1587
+    - - 8.2273
+      - 3.1373
+    - - 8.2836
+      - 3.1206
+    - - 8.3411
+      - 3.1085
+    - - 8.3995
+      - 3.1012
+    - - 8.4582
+      - 3.0988
+  - - - 8.4074
+      - 11.5316
+    - - 8.4629
+      - 11.5349
+    - - 8.518
+      - 11.5429
+    - - 8.5722
+      - 11.5553
+    - - 8.6253
+      - 11.5722
+    - - 8.6767
+      - 11.5934
+    - - 8.7262
+      - 11.6188
+    - - 8.7735
+      - 11.6481
+    - - 8.8181
+      - 11.6813
+    - - 8.8599
+      - 11.7181
+    - - 8.8985
+      - 11.7582
+    - - 8.9337
+      - 11.8013
+    - - 8.9651
+      - 11.8472
+    - - 8.9927
+      - 11.8955
+    - - 9.0162
+      - 11.9459
+    - - 9.0355
+      - 11.9982
+    - - 9.0503
+      - 12.0518
+    - - 9.0607
+      - 12.1064
+    - - 9.0665
+      - 12.1618
+    - - 9.0679
+      - 12.2047
+    - - 9.0678
+      - 12.2174
+  - - - 8.4328
+      - 6.2738
+    - - 8.4328
+      - 6.2738
+    - - 8.3762
+      - 6.2715
+    - - 8.3199
+      - 6.2644
+    - - 8.2644
+      - 6.2528
+    - - 8.2101
+      - 6.2366
+    - - 8.1573
+      - 6.216
+    - - 8.1064
+      - 6.1911
+    - - 8.0577
+      - 6.1621
+    - - 8.0116
+      - 6.1292
+    - - 7.9683
+      - 6.0926
+    - - 7.9282
+      - 6.0525
+    - - 7.8916
+      - 6.0092
+    - - 7.8587
+      - 5.9631
+    - - 7.8297
+      - 5.9144
+    - - 7.8048
+      - 5.8635
+    - - 7.7842
+      - 5.8107
+    - - 7.768
+      - 5.7564
+    - - 7.7564
+      - 5.7009
+    - - 7.7493
+      - 5.6446
+    - - 7.747
+      - 5.588
+    - - 7.747
+      - 5.588
+  - - - 8.4328
+      - 14.6812
+    - - 8.3741
+      - 14.6788
+    - - 8.3157
+      - 14.6715
+    - - 8.2582
+      - 14.6594
+    - - 8.2019
+      - 14.6427
+    - - 8.1471
+      - 14.6213
+    - - 8.0943
+      - 14.5955
+    - - 8.0438
+      - 14.5654
+    - - 7.996
+      - 14.5312
+    - - 7.9511
+      - 14.4932
+    - - 7.9096
+      - 14.4517
+    - - 7.8716
+      - 14.4068
+    - - 7.8374
+      - 14.359
+    - - 7.8073
+      - 14.3085
+    - - 7.7815
+      - 14.2557
+    - - 7.7601
+      - 14.2009
+    - - 7.7434
+      - 14.1446
+    - - 7.7313
+      - 14.0871
+    - - 7.724
+      - 14.0287
+    - - 7.7216
+      - 13.97
+  - - - 9.0678
+      - 12.2174
+    - - 9.0678
+      - 13.335
+  - - - 9.0678
+      - 13.335
+    - - 18.5166
+      - 13.335
+  - - - 9.0932
+      - 4.445
+    - - 18.542
+      - 4.445
+  - - - 9.0932
+      - 5.6134
+    - - 9.0909
+      - 5.6679
+    - - 9.0842
+      - 5.7221
+    - - 9.073
+      - 5.7755
+    - - 9.0574
+      - 5.8278
+    - - 9.0376
+      - 5.8787
+    - - 9.0136
+      - 5.9277
+    - - 8.9857
+      - 5.9746
+    - - 8.9539
+      - 6.019
+    - - 8.9187
+      - 6.0607
+    - - 8.8801
+      - 6.0993
+    - - 8.8384
+      - 6.1345
+    - - 8.794
+      - 6.1663
+    - - 8.7471
+      - 6.1942
+    - - 8.6981
+      - 6.2182
+    - - 8.6472
+      - 6.238
+    - - 8.5949
+      - 6.2536
+    - - 8.5415
+      - 6.2648
+    - - 8.4873
+      - 6.2715
+    - - 8.4328
+      - 6.2738
+  - - - 9.0932
+      - 5.6134
+    - - 9.0932
+      - 4.445
+  - - - 18.5166
+      - 13.335
+    - - 18.5753
+      - 13.3374
+    - - 18.6337
+      - 13.3447
+    - - 18.6912
+      - 13.3568
+    - - 18.7475
+      - 13.3735
+    - - 18.8023
+      - 13.3949
+    - - 18.8551
+      - 13.4207
+    - - 18.9056
+      - 13.4508
+    - - 18.9534
+      - 13.485
+    - - 18.9983
+      - 13.523
+    - - 19.0398
+      - 13.5645
+    - - 19.0778
+      - 13.6094
+    - - 19.112
+      - 13.6572
+    - - 19.1421
+      - 13.7077
+    - - 19.1679
+      - 13.7605
+    - - 19.1893
+      - 13.8153
+    - - 19.206
+      - 13.8716
+    - - 19.2181
+      - 13.9291
+    - - 19.2254
+      - 13.9875
+    - - 19.2278
+      - 14.0462
+  - - - 18.5928
+      - 14.6812
+    - - 8.4328
+      - 14.6812
+  - - - 18.6182
+      - 3.0988
+    - - 8.4582
+      - 3.0988
+  - - - 18.6182
+      - 3.0988
+    - - 18.6182
+      - 3.0988
+    - - 18.6706
+      - 3.101
+    - - 18.7227
+      - 3.1075
+    - - 18.7741
+      - 3.1182
+    - - 18.8244
+      - 3.1332
+    - - 18.8733
+      - 3.1523
+    - - 18.9204
+      - 3.1753
+    - - 18.9655
+      - 3.2022
+    - - 19.0082
+      - 3.2327
+    - - 19.0483
+      - 3.2666
+    - - 19.0854
+      - 3.3037
+    - - 19.1193
+      - 3.3438
+    - - 19.1498
+      - 3.3865
+    - - 19.1767
+      - 3.4316
+    - - 19.1997
+      - 3.4787
+    - - 19.2188
+      - 3.5276
+    - - 19.2338
+      - 3.5779
+    - - 19.2445
+      - 3.6293
+    - - 19.251
+      - 3.6814
+    - - 19.2532
+      - 3.7338
+    - - 19.2532
+      - 3.7338
+  - - - 19.2278
+      - 14.0462
+    - - 19.2278
+      - 14.0462
+    - - 19.2256
+      - 14.0986
+    - - 19.2191
+      - 14.1507
+    - - 19.2084
+      - 14.2021
+    - - 19.1934
+      - 14.2524
+    - - 19.1743
+      - 14.3013
+    - - 19.1513
+      - 14.3484
+    - - 19.1244
+      - 14.3935
+    - - 19.0939
+      - 14.4362
+    - - 19.06
+      - 14.4763
+    - - 19.0229
+      - 14.5134
+    - - 18.9828
+      - 14.5473
+    - - 18.9401
+      - 14.5778
+    - - 18.895
+      - 14.6047
+    - - 18.8479
+      - 14.6277
+    - - 18.799
+      - 14.6468
+    - - 18.7487
+      - 14.6618
+    - - 18.6973
+      - 14.6725
+    - - 18.6452
+      - 14.679
+    - - 18.5928
+      - 14.6812
+    - - 18.5928
+      - 14.6812
+  - - - 19.2532
+      - 3.7338
+    - - 19.2508
+      - 3.7925
+    - - 19.2435
+      - 3.8509
+    - - 19.2314
+      - 3.9084
+    - - 19.2147
+      - 3.9647
+    - - 19.1933
+      - 4.0195
+    - - 19.1675
+      - 4.0723
+    - - 19.1374
+      - 4.1228
+    - - 19.1032
+      - 4.1706
+    - - 19.0652
+      - 4.2155
+    - - 19.0237
+      - 4.257
+    - - 18.9788
+      - 4.295
+    - - 18.931
+      - 4.3292
+    - - 18.8805
+      - 4.3593
+    - - 18.8277
+      - 4.3851
+    - - 18.7729
+      - 4.4065
+    - - 18.7166
+      - 4.4232
+    - - 18.6591
+      - 4.4353
+    - - 18.6007
+      - 4.4426
+    - - 18.542
+      - 4.445
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 17.78
+  - - - 20.32
+      - 17.78
+    - - 0.0
+      - 17.78
+  holes:
+  - reference: STANDOFF2
+    role: locating
+    x: 4.445
+    y: 15.875
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 4.445
+    y: 1.905
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: JP1
+    pin: '2'
+    name: DATA
+    net: DATA
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 5.08
+# END generated CAD

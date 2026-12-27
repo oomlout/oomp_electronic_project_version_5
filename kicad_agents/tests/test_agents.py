@@ -436,16 +436,22 @@ class ProjectPartTests(unittest.TestCase):
 
     def test_project_data_declares_one_current_version_per_board(self):
         project_data_directory = Path(__file__).resolve().parents[2] / 'config'
+        from board_catalog import read_group
+        seen = set()
         for definition_file in definition_files(project_data_directory):
-            definition = yaml.safe_load(definition_file.read_text(encoding='utf-8'))
+            definition = read_group(definition_file)
             for project in definition['projects']:
-                versions_by_board = {}
                 for version in project['versions']:
                     board = version.get('board', project['github_repository'])
-                    versions_by_board.setdefault(board, []).append(version)
-                for board, versions in versions_by_board.items():
-                    self.assertEqual(len(versions), 1, f"{definition_file}: {project['github_repository']}/{board}")
-                    self.assertEqual(versions[0].get('version', 'current'), 'current')
+                    revision = version.get('version', 'current')
+                    key = (definition['github_user'], project['github_repository'], board, revision)
+                    self.assertNotIn(key, seen, str(definition_file))
+                    seen.add(key)
+                    if revision != 'current':
+                        # Historical snapshots now have separate folders beside the active boards.
+                        from boards.definitions.github.working import _normalize_project_slug
+                        self.assertTrue(definition_file.parent.name.endswith('_' + _normalize_project_slug(revision)))
+        self.assertTrue(any(key[-1] == 'current' for key in seen))
 
     def test_bus_pirate_explorer_is_self_contained_and_linked_to_oomp_parts(self):
         generated_data = BUS_PIRATE_PART / 'data' / 'generated_data'

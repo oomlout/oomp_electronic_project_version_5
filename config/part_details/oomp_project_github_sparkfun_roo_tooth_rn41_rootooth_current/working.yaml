@@ -1,0 +1,313 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: roo_tooth
+project_github_user: sparkfun
+project_github_repository: RooTooth
+project_github_url: https://github.com/sparkfun/RooTooth
+project_git_url: https://github.com/sparkfun/RooTooth.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: RN41_Rootooth
+project_file_path: Hardware/RN41_Rootooth
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rn41_rootooth
+taxonomy_7: current
+project_board: rn41_rootooth
+project_board_name: RN41 Rootooth
+project_board_url: https://github.com/sparkfun/RooTooth/blob/master/Hardware/RN41_Rootooth.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 793084ce5fde8cc186be7438fb37975f2d68d336fa9a632a7d7c9e2a0748af1a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 65e2497e93fdf4b05ebb33f244b48ba773373a08985b103961a4724534ba74b1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q2
+    value: MOSFET-NCHANNELSMD
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R5
+    value: '715'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_715_ohm
+    candidate: null
+  - reference: C4
+    value: 10uF/20V
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R7
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R6
+    value: '240'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U3
+    value: V_REG_LDOSMD
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: MOSFET-NCHANNELSMD
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: V_REG_317SMD
+    footprint: working-import-fps:SOT223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: BLUETOOTH-RN41
+    footprint: working-import-fps:RN41
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 41.148
+  height: 22.606
+  thickness: 1.6
+  origin:
+  - 189.4205
+  - 137.1981
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 3.429
+  - - - 0.0
+      - 5.207
+    - - 0.0
+      - 17.653
+  - - - 0.0
+      - 5.207
+    - - 8.636
+      - 5.207
+  - - - 0.0
+      - 19.3294
+    - - 0.0
+      - 22.606
+  - - - 0.0
+      - 19.3294
+    - - 8.636
+      - 19.3294
+  - - - 0.0
+      - 22.606
+    - - 41.148
+      - 22.606
+  - - - 8.636
+      - 3.429
+    - - 0.0
+      - 3.429
+  - - - 8.636
+      - 5.207
+    - - 8.636
+      - 3.429
+  - - - 8.636
+      - 17.653
+    - - 0.0
+      - 17.653
+  - - - 8.636
+      - 19.3294
+    - - 8.636
+      - 17.653
+  - - - 41.148
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 41.148
+      - 22.606
+    - - 41.148
+      - 0.0
+  holes:
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 35.941
+    y: 20.828
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 9.8247
+    y: 6.3144
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 9.8247
+    y: 16.4744
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 5.461
+    y: 1.778
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: 15V
+    net: 15V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.8247
+    y: 5.0444
+  - reference: JP2
+    pin: '2'
+    name: TX_5V
+    net: TX_5V
+    description: Serial transmit (inferred)
+    side: front
+    x: 14.8247
+    y: 7.5844
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.8247
+    y: 10.1244
+  - reference: JP2
+    pin: '4'
+    name: RX_5V
+    net: RX_5V
+    description: Serial receive (inferred)
+    side: front
+    x: 14.8247
+    y: 12.6644
+  - reference: JP2
+    pin: '5'
+    name: DD_5V
+    net: DD_5V
+    description: PCB net, function unverified
+    side: front
+    x: 14.8247
+    y: 15.2044
+  - reference: JP2
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.8247
+    y: 17.7444
+# END generated CAD

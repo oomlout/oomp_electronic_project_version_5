@@ -1,0 +1,420 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: usb_li_poly_charger_single_cell
+project_github_user: sparkfun
+project_github_repository: USB_LiPolyCharger_SingleCell
+project_github_url: https://github.com/sparkfun/USB_LiPolyCharger_SingleCell
+project_git_url: https://github.com/sparkfun/USB_LiPolyCharger_SingleCell.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_USB_LiPolyCharger_SingleCell
+project_file_path: Hardware/SparkFun_USB_LiPolyCharger_SingleCell
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_usb_li_poly_charger_single_cell
+taxonomy_7: current
+project_board: spark_fun_usb_li_poly_charger_single_cell
+project_board_name: Spark Fun USB Li Poly Charger Single Cell
+project_board_url: https://github.com/sparkfun/USB_LiPolyCharger_SingleCell/blob/master/Hardware/SparkFun_USB_LiPolyCharger_SingleCell.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12711'
+  title: Power_Cell_Lipo_Charger_Booster
+  product_url: https://www.sparkfun.com/products/12711
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6e8efba039df07ee25c6ef4555612a97be42163a7f8661513e8c38b683457eed
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6837574c4b5a605df8ac72bc60446e7416ac75b2e23166e376ef852d458bc3fa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R-PROG2
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D2
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: POWER_JACKSMD
+    footprint: working-import-fps:POWER_JACK_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: M02PTH
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: X1
+    value: USBSMD
+    footprint: working-import-fps:USB-MINIB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R-PROG1
+    value: 2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2000_ohm
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 4.7uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: LED2
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: U1
+    value: MCP73831
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: JP2
+    value: M02PTH
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: PROG0
+    value: ''
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 35.56
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 192.2145
+  - 129.4511
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 38.1
+  - - - 0.0
+      - 38.1
+    - - 35.56
+      - 38.1
+  - - - 35.56
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 35.56
+      - 38.1
+    - - 35.56
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 31.75
+    y: 12.7
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 27.178
+    y: 12.7
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 30.48
+    y: 28.87
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 30.48
+    y: 24.47
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: JP9
+    role: locating
+    x: 2.54
+    y: 35.56
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP8
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP10
+    role: locating
+    x: 33.02
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP7
+    role: locating
+    x: 33.02
+    y: 35.56
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.51
+    y: 12.43
+  - reference: J2
+    pin: '2'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 7.51
+    y: 10.43
+  - reference: J1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 7.0
+  - reference: J1
+    pin: P$4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.65
+    y: 7.0
+  - reference: J1
+    pin: VIN0
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 18.4
+  - reference: J1
+    pin: VIN1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.65
+    y: 18.4
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.7
+    y: 12.7
+  - reference: JP1
+    pin: '2'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 10.16
+  - reference: X1
+    pin: D+
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.98
+    y: 26.67
+  - reference: X1
+    pin: D-
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.98
+    y: 27.47
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.98
+    y: 25.07
+  - reference: X1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.98
+    y: 25.87
+  - reference: X1
+    pin: MTN1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 33.48
+    y: 31.17
+  - reference: X1
+    pin: MTN2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.98
+    y: 31.17
+  - reference: X1
+    pin: MTN3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 33.48
+    y: 22.17
+  - reference: X1
+    pin: MTN4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.98
+    y: 22.17
+  - reference: X1
+    pin: VBUS
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 27.98
+    y: 28.27
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.51
+    y: 27.67
+  - reference: J3
+    pin: '2'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 7.51
+    y: 25.67
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.7
+    y: 27.94
+  - reference: JP2
+    pin: '2'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 25.4
+# END generated CAD

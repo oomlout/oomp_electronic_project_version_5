@@ -1,0 +1,265 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: xbee_module_breakout_board
+project_github_user: sparkfun
+project_github_repository: XBee_Module_Breakout_Board
+project_github_url: https://github.com/sparkfun/XBee_Module_Breakout_Board
+project_git_url: https://github.com/sparkfun/XBee_Module_Breakout_Board.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_XBee-Breakout
+project_file_path: Hardware/SparkFun_XBee-Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_xbee_breakout
+taxonomy_7: current
+project_board: spark_fun_xbee_breakout
+project_board_name: Spark Fun XBee Breakout
+project_board_url: https://github.com/sparkfun/XBee_Module_Breakout_Board/blob/master/Hardware/SparkFun_XBee-Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '8276'
+  title: SparkFun XBee Module Breakout Board
+  product_url: https://www.sparkfun.com/products/8276
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7195cd5e668dc99072d479b05240b78a67de7420af0b71e2c036a70485736f0a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3600b11a08417dae1bd051d5475894b92c023afddc2f8592b032b1ab664c1a57
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: XBEE
+    footprint: working-import-fps:XBEE-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  status: ready
+  width: 26.0
+  height: 26.0
+  thickness: 1.6
+  origin:
+  - 196.9945
+  - 135.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 26.0
+      - 0.0
+  - - - 0.0
+      - 26.0
+    - - 0.0
+      - 0.0
+  - - - 26.0
+      - 0.0
+    - - 26.0
+      - 26.0
+  - - - 26.0
+      - 26.0
+    - - 0.0
+      - 26.0
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: N$40
+    net: N$40
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 1.87
+  - reference: JP2
+    pin: '2'
+    name: N$39
+    net: N$39
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 4.41
+  - reference: JP2
+    pin: '3'
+    name: N$38
+    net: N$38
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 6.95
+  - reference: JP2
+    pin: '4'
+    name: N$37
+    net: N$37
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 9.49
+  - reference: JP2
+    pin: '5'
+    name: N$36
+    net: N$36
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 12.03
+  - reference: JP2
+    pin: '6'
+    name: N$35
+    net: N$35
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 14.57
+  - reference: JP2
+    pin: '7'
+    name: N$34
+    net: N$34
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 17.11
+  - reference: JP2
+    pin: '8'
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 19.65
+  - reference: JP2
+    pin: '9'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 22.19
+  - reference: JP2
+    pin: '10'
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: front
+    x: 19.431
+    y: 24.73
+  - reference: JP1
+    pin: '1'
+    name: N$21
+    net: N$21
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 1.87
+  - reference: JP1
+    pin: '2'
+    name: N$22
+    net: N$22
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 4.41
+  - reference: JP1
+    pin: '3'
+    name: N$23
+    net: N$23
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 6.95
+  - reference: JP1
+    pin: '4'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 9.49
+  - reference: JP1
+    pin: '5'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 12.03
+  - reference: JP1
+    pin: '6'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 14.57
+  - reference: JP1
+    pin: '7'
+    name: N$27
+    net: N$27
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 17.11
+  - reference: JP1
+    pin: '8'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 19.65
+  - reference: JP1
+    pin: '9'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 22.19
+  - reference: JP1
+    pin: '10'
+    name: N$30
+    net: N$30
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 24.73
+# END generated CAD

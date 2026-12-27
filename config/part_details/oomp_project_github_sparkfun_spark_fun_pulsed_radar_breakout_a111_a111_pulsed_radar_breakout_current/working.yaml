@@ -1,0 +1,500 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_pulsed_radar_breakout_a111
+project_github_user: sparkfun
+project_github_repository: SparkFun_Pulsed_Radar_Breakout_A111
+project_github_url: https://github.com/sparkfun/SparkFun_Pulsed_Radar_Breakout_A111
+project_git_url: https://github.com/sparkfun/SparkFun_Pulsed_Radar_Breakout_A111.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: A111_Pulsed_Radar_Breakout
+project_file_path: Hardware/A111_Pulsed_Radar_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Reviewed sparkfun product 16826. The board has A111 at U1 and both Eagle files show v11. SEN-16826 is the v1.1
+  board in the version table.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: a111_pulsed_radar_breakout
+taxonomy_7: current
+project_board: a111_pulsed_radar_breakout
+project_board_name: A111 Pulsed Radar Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_Pulsed_Radar_Breakout_A111/blob/master/Hardware/A111_Pulsed_Radar_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '16826'
+  title: SparkFun Pulsed Radar Breakout - A111
+  product_url: https://www.sparkfun.com/products/16826
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c10f78f17b43243a5b686a9ff4f0b624706df4673a2f4dc95ee4e26d5fe436d6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: af0f62f2a0d0eb43e1ccb65f7c359d4cbace84264799f139d74943dd549d8d13
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X09_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: J4
+    value: RASPBERRYPI-26-PIN-GPIO
+    footprint: working-import-fps:2X13
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: A111
+    footprint: working-import-fps:A111
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U4
+    value: TXB0108DQSR
+    footprint: working-import-fps:UFDFN-20
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C10
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10pF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C9
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C8
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U2
+    value: AP2127K-1.8V
+    footprint: working-import-fps:SOT23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10pF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: Y1
+    value: 26MHz
+    footprint: working-import-fps:CRYSTAL-SMD-3.2X2.5MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_crystal_3225_surface_mount_4_pin_26_mhz_20_pf
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 33.02
+  height: 39.37
+  thickness: 1.6
+  origin:
+  - 193.4845
+  - 128.8161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 39.37
+  - - - 0.0
+      - 39.37
+    - - 33.02
+      - 39.37
+  - - - 33.02
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 33.02
+      - 39.37
+    - - 33.02
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 30.48
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: ~{CS}_RPI
+    net: ~{CS}_RPI
+    description: Chip select (inferred)
+    side: front
+    x: 6.35
+    y: 33.02
+  - reference: J1
+    pin: '2'
+    name: SCLK_RPI
+    net: SCLK_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 33.02
+  - reference: J1
+    pin: '3'
+    name: MISO_RPI
+    net: MISO_RPI
+    description: SPI controller data in (inferred)
+    side: front
+    x: 11.43
+    y: 33.02
+  - reference: J1
+    pin: '4'
+    name: MOSI_RPI
+    net: MOSI_RPI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 13.97
+    y: 33.02
+  - reference: J1
+    pin: '5'
+    name: INTERRUPT_RPI
+    net: INTERRUPT_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 33.02
+  - reference: J1
+    pin: '6'
+    name: ENABLE_RPI
+    net: ENABLE_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 33.02
+  - reference: J1
+    pin: '7'
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 33.02
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.13
+    y: 33.02
+  - reference: J1
+    pin: '9'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.67
+    y: 33.02
+  - reference: J4
+    pin: '1'
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 35.56
+  - reference: J4
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 31.75
+    y: 38.1
+  - reference: J4
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.21
+    y: 35.56
+  - reference: J4
+    pin: '4'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.21
+    y: 38.1
+  - reference: J4
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.67
+    y: 35.56
+  - reference: J4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 38.1
+  - reference: J4
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.13
+    y: 35.56
+  - reference: J4
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.13
+    y: 38.1
+  - reference: J4
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 35.56
+  - reference: J4
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 38.1
+  - reference: J4
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 35.56
+  - reference: J4
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 38.1
+  - reference: J4
+    pin: '13'
+    name: ENABLE_RPI
+    net: ENABLE_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 35.56
+  - reference: J4
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 38.1
+  - reference: J4
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 35.56
+  - reference: J4
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 38.1
+  - reference: J4
+    pin: '17'
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 35.56
+  - reference: J4
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.43
+    y: 38.1
+  - reference: J4
+    pin: '19'
+    name: MOSI_RPI
+    net: MOSI_RPI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 8.89
+    y: 35.56
+  - reference: J4
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 38.1
+  - reference: J4
+    pin: '21'
+    name: MISO_RPI
+    net: MISO_RPI
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.35
+    y: 35.56
+  - reference: J4
+    pin: '22'
+    name: INTERRUPT_RPI
+    net: INTERRUPT_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 38.1
+  - reference: J4
+    pin: '23'
+    name: SCLK_RPI
+    net: SCLK_RPI
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 35.56
+  - reference: J4
+    pin: '24'
+    name: ~{CS}_RPI
+    net: ~{CS}_RPI
+    description: Chip select (inferred)
+    side: front
+    x: 3.81
+    y: 38.1
+  - reference: J4
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 35.56
+  - reference: J4
+    pin: '26'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 38.1
+# END generated CAD

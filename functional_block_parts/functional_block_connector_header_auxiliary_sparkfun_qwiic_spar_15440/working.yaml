@@ -1,0 +1,53 @@
+id: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_15440
+name_readable: connector / header / auxiliary / sparkfun / qwiic / spar 15440
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_header_auxiliary_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: auxiliary
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_15440
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current
+  block: B6
+  analysis: parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_15440
+role_values:
+- CONN_021X02_NO_SILK
+component_selection: 73e078c86b49a095
+resistor_symmetric_key: 1ccc3e04c94d3b3a
+layouts:
+- name: layout_001
+  placement_key: 444082343d181814
+  examples:
+  - project: 655b72
+    source_name: spar_15440
+    evidence: README.upstream.md
+    block: B6
+    topology_key: 62ccefa11150dc17
+    circuit_key: 1ccc3e04c94d3b3a
+    terminals:
+      SDO/ADR:
+      - J4.2
+      ~{CS}:
+      - J4.1
+    source_selection:
+    - ref: J4
+      footprint: working-import-fps:1X02_NO_SILK
+      value: ''
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+ideal: null
+representative:
+  example: 655b72/B6
+  part: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_15440
+  title: SparkFun Qwiic BME280
+  block: Extra contacts
+  layout: layout_001
+  source: spar_15440
+  preview: parts/functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_15440/oomp_normalized/presentation/layout_001_655b72.webp
+board_count: 1

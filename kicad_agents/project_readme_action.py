@@ -82,6 +82,7 @@ def match_project_part(details, extracted=None):
     match_override_data = {
         "matches": match_overrides if isinstance(match_overrides, dict) else {},
         "blocked": part_metadata.get("project_match_blocked", {}),
+        "board_features": part_metadata.get("project_board_features", []),
         "review_notes": part_metadata.get("project_review_notes", []),
         "help": "Project definitions live in project_data; reusable component identities live in kicad_agents/oomp_matching_agent.py.",
     }

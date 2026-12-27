@@ -1,0 +1,22 @@
+<!-- functional-block:start -->
+# Communication i2c
+
+Topology · 4 boards · 4 occurrences
+
+**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[i2c](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/i2c)
+
+[Parent module](../functional_block_communication/README.md) · [All functional blocks](../functional_block/README.md)
+
+**Example** · [SparkFun BME680 · Bus pull-ups · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/index.html#a1aca7/B4)
+
+[<img src="../functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" width="520" alt="SparkFun BME680 · Bus pull-ups · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/index.html#a1aca7/B4)
+
+## Explore
+
+| [Pullups](../functional_block_communication_i2c_pullups/README.md) · Digital · 4 |
+| :---: |
+| [<img width="245" src="../functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](../functional_block_communication_i2c_pullups/README.md) |
+
+
+[AI notes](README_AI.md) · [Record](working.yaml)
+<!-- functional-block:end -->

@@ -1,0 +1,263 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: rfm69_hcw_breakout
+project_github_user: sparkfun
+project_github_repository: RFM69HCW_Breakout
+project_github_url: https://github.com/sparkfun/RFM69HCW_Breakout
+project_git_url: https://github.com/sparkfun/RFM69HCW_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: RFM69HCW_BOB
+project_file_path: hardware/RFM69HCW_BOB
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rfm69_hcw_bob
+taxonomy_7: current
+project_board: rfm69_hcw_bob
+project_board_name: RFM69 HCW BOB
+project_board_url: https://github.com/sparkfun/RFM69HCW_Breakout/blob/master/hardware/RFM69HCW_BOB.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a8dc22b1220f46eca032d1cd1f429f6f435828a698d2a17427d70ee6d6a37e1c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 99ed9007d696a3d3f6c0bea5394cacc51850da2f0cf4ae8ad407fc9c27b6f0c6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: RFM69HCW
+    footprint: working-import-fps:RFM69HCW-XXXS2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X05_ROUNDONLY_NOSILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1210_10_micro_farad
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X05_ROUNDONLY_NOSILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X02_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP5
+    value: ANTENNA
+    footprint: working-import-fps:1X03_ROUND_ONLY_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X01NS
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 27.94
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 196.0245
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 20.32
+    - - 27.94
+      - 20.32
+  - - - 27.94
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 27.94
+      - 20.32
+    - - 27.94
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: DIO1
+    net: DIO1
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: JP4
+    pin: '2'
+    name: DIO2
+    net: DIO2
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 3.81
+  - reference: JP4
+    pin: '3'
+    name: DIO3
+    net: DIO3
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 6.35
+  - reference: JP4
+    pin: '4'
+    name: DIO4
+    net: DIO4
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 8.89
+  - reference: JP4
+    pin: '5'
+    name: DIO5
+    net: DIO5
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 11.43
+  - reference: JP2
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP2
+    pin: '4'
+    name: NSS
+    net: NSS
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP2
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 13.97
+  - reference: JP5
+    pin: '2'
+    name: ANT
+    net: ANT
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 16.51
+  - reference: JP5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 19.05
+  - reference: JP3
+    pin: '1'
+    name: DIO0
+    net: DIO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+# END generated CAD

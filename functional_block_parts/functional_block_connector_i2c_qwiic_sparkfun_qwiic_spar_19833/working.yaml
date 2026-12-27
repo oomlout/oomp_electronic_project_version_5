@@ -1,0 +1,57 @@
+id: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_19833
+name_readable: connector / i2c / qwiic / sparkfun / qwiic / spar 19833
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_i2c_qwiic_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: i2c
+taxonomy_4: qwiic
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_19833
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_19833
+role_values:
+- QWIIC_RIGHT_ANGLE
+component_selection: 164d3d8960a07748
+resistor_symmetric_key: f40cdb23e4a63dfd
+layouts:
+- name: layout_001
+  placement_key: 55ef82f62b495665
+  examples:
+  - project: fc6419
+    source_name: spar_19833
+    evidence: README.upstream.md
+    block: B1
+    topology_key: 4593c8442183abde
+    circuit_key: f40cdb23e4a63dfd
+    terminals:
+      GND:
+      - J1.1
+      SCK/SCL:
+      - J1.4
+      SDI/SDA:
+      - J1.3
+      VDD:
+      - J1.2
+    source_selection:
+    - ref: J1
+      footprint: working-import-fps:JST04_1MM_RA
+      value: QWIIC_RIGHT_ANGLE
+      oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+ideal: null
+representative:
+  example: fc6419/B1
+  part: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_19833
+  title: SparkFun Micro BMP384
+  block: Qwiic port
+  layout: layout_001
+  source: spar_19833
+  preview: parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_19833/oomp_normalized/presentation/layout_001_fc6419.webp
+board_count: 1

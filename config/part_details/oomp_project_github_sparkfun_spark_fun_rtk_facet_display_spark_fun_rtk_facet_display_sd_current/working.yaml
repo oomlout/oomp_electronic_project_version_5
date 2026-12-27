@@ -1,0 +1,587 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_rtk_facet
+project_github_user: sparkfun
+project_github_repository: SparkFun_RTK_Facet
+project_github_url: https://github.com/sparkfun/SparkFun_RTK_Facet
+project_git_url: https://github.com/sparkfun/SparkFun_RTK_Facet.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Display
+project_file_basename: SparkFun RTK Facet - Display SD
+project_file_path: Hardware/Display/SparkFun RTK Facet - Display SD
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: display_spark_fun_rtk_facet_display_sd
+taxonomy_7: current
+project_board: display_spark_fun_rtk_facet_display_sd
+project_board_name: Spark Fun RTK Facet Display SD
+project_board_url: https://github.com/sparkfun/SparkFun_RTK_Facet/blob/main/Hardware/Display/SparkFun%20RTK%20Facet%20-%20Display%20SD.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f8c6a0a3d83bd9910993e1c20956129d6410705ed82fa291c8e2219d2efb688c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6dfb8305da0d3e12ea1b556a2b874736182c5e2c4cad0f4d56fcc718a972fcfd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: OLED1
+    value: OLED0.66-TRIMTRIM
+    footprint: working-import-fps:OLED-0.66-64X48-TRIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 100k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C6
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C7
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: R5
+    value: 1k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: S1
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U13
+    value: LIS2DH12NS
+    footprint: working-import-fps:LGA-12-LISDH12-NOSILK
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: MICRO-SD-PUSH-PUSH-EXT-PIN
+    footprint: working-import-fps:MICROSD-EXTERNALPIN
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C28
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:FPC_6_1MM-LIF
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: FPC_12_0.5MM_BACKFLIP
+    footprint: working-import-fps:FPC_12_DOUBLESIDED_BACKFLIP
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: Green
+    footprint: working-import-fps:LED-1206-BOTTOM
+    side: back
+    status: matched
+    oomp_id: electronic_led_1206_bottom_green
+    candidate: null
+  - reference: R1
+    value: 390k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_390000_ohm
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C16
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 4.7uF
+    footprint: working-import-fps:1206
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  status: ready
+  width: 49.5
+  height: 22.0
+  thickness: 1.6
+  origin:
+  - 185.2445
+  - 137.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 22.0
+  - - - 0.0
+      - 22.0
+    - - 49.5
+      - 22.0
+  - - - 19.75
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 19.75
+      - 1.0
+    - - 19.75
+      - 0.0
+  - - - 19.75
+      - 1.0
+    - - 29.75
+      - 1.0
+  - - - 29.75
+      - 0.0
+    - - 49.5
+      - 0.0
+  - - - 29.75
+      - 1.0
+    - - 29.75
+      - 0.0
+  - - - 49.5
+      - 22.0
+    - - 49.5
+      - 0.0
+  holes:
+  - reference: OLED1
+    role: locating
+    x: 16.375
+    y: 15.7
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: OLED1
+    role: locating
+    x: 33.125
+    y: 15.7
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 14.7
+    y: 18.0
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 6.7
+    y: 18.0
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: D1
+    role: locating
+    x: 4.75
+    y: 3.0
+    drill_x: 2.3
+    drill_y: 2.3
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 48.23
+    y: 18.19
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 48.23
+    y: 15.65
+  - reference: J3
+    pin: '3'
+    name: ESP_21/SDA
+    net: ESP_21/SDA
+    description: I2C data (inferred)
+    side: back
+    x: 48.23
+    y: 13.11
+  - reference: J3
+    pin: '4'
+    name: ESP_22/SCL
+    net: ESP_22/SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 48.23
+    y: 10.57
+  - reference: J2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 7.5
+    y: 7.5
+  - reference: J2
+    pin: '2'
+    name: SD_~{CS}
+    net: SD_~{CS}
+    description: Chip select (inferred)
+    side: back
+    x: 8.6
+    y: 7.5
+  - reference: J2
+    pin: '3'
+    name: SD_COPI
+    net: SD_COPI
+    description: PCB net, function unverified
+    side: back
+    x: 9.7
+    y: 7.5
+  - reference: J2
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 10.8
+    y: 7.5
+  - reference: J2
+    pin: '5'
+    name: SD_SCK
+    net: SD_SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 11.9
+    y: 7.5
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.0
+    y: 7.5
+  - reference: J2
+    pin: '7'
+    name: SD_CIPO
+    net: SD_CIPO
+    description: PCB net, function unverified
+    side: back
+    x: 14.1
+    y: 7.5
+  - reference: J2
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 15.2
+    y: 7.5
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.3
+    y: 7.5
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.5
+    y: 8.1
+  - reference: J2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.5
+    y: 17.6
+  - reference: J2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.0
+    y: 17.6
+  - reference: J2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.9
+    y: 8.0
+  - reference: JP1
+    pin: '1'
+    name: V_USB
+    net: V_USB
+    description: PCB net, function unverified
+    side: back
+    x: 22.25
+    y: 20.62
+  - reference: JP1
+    pin: '2'
+    name: CHARGE_LED
+    net: CHARGE_LED
+    description: PCB net, function unverified
+    side: back
+    x: 23.25
+    y: 20.62
+  - reference: JP1
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 24.25
+    y: 20.62
+  - reference: JP1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 25.25
+    y: 20.62
+  - reference: JP1
+    pin: '5'
+    name: POWER_BTN
+    net: POWER_BTN
+    description: PCB net, function unverified
+    side: back
+    x: 26.25
+    y: 20.62
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 27.25
+    y: 20.62
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.0
+    y: 4.35
+  - reference: J1
+    pin: '2'
+    name: POWER_BTN
+    net: POWER_BTN
+    description: PCB net, function unverified
+    side: back
+    x: 13.5
+    y: 4.35
+  - reference: J1
+    pin: '3'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 14.0
+    y: 4.35
+  - reference: J1
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 14.5
+    y: 4.35
+  - reference: J1
+    pin: '5'
+    name: SD_~{CS}
+    net: SD_~{CS}
+    description: Chip select (inferred)
+    side: back
+    x: 15.0
+    y: 4.35
+  - reference: J1
+    pin: '6'
+    name: SD_COPI
+    net: SD_COPI
+    description: PCB net, function unverified
+    side: back
+    x: 15.5
+    y: 4.35
+  - reference: J1
+    pin: '7'
+    name: SD_SCK
+    net: SD_SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 16.0
+    y: 4.35
+  - reference: J1
+    pin: '8'
+    name: SD_CIPO
+    net: SD_CIPO
+    description: PCB net, function unverified
+    side: back
+    x: 16.5
+    y: 4.35
+  - reference: J1
+    pin: '9'
+    name: ESP_22/SCL
+    net: ESP_22/SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 17.0
+    y: 4.35
+  - reference: J1
+    pin: '10'
+    name: ESP_21/SDA
+    net: ESP_21/SDA
+    description: I2C data (inferred)
+    side: back
+    x: 17.5
+    y: 4.35
+  - reference: J1
+    pin: '11'
+    name: CHARGE_LED
+    net: CHARGE_LED
+    description: PCB net, function unverified
+    side: back
+    x: 18.0
+    y: 4.35
+  - reference: J1
+    pin: '12'
+    name: V_USB
+    net: V_USB
+    description: PCB net, function unverified
+    side: back
+    x: 18.5
+    y: 4.35
+  - reference: J1
+    pin: MP1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 12.0
+    y: 1.85
+  - reference: J1
+    pin: MP2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 19.5
+    y: 1.85
+# END generated CAD

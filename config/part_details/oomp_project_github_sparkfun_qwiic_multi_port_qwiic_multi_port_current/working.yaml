@@ -1,0 +1,359 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_multi_port
+project_github_user: sparkfun
+project_github_repository: Qwiic_MultiPort
+project_github_url: https://github.com/sparkfun/Qwiic_MultiPort
+project_git_url: https://github.com/sparkfun/Qwiic_MultiPort.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Qwiic_MultiPort
+project_file_path: Hardware/Qwiic_MultiPort
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_multi_port
+taxonomy_7: current
+project_board: qwiic_multi_port
+project_board_name: Qwiic Multi Port
+project_board_url: https://github.com/sparkfun/Qwiic_MultiPort/blob/main/Hardware/Qwiic_MultiPort.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f6f60d5f30a9b8dfdaf7ce61b96a626b2e4e8b7c5011149ea9b84e47bf0276be
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1bd969f42f8094792fef6e9c695522cb3204b20c60906fa39c0f190787c8600d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: J3
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: J4
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: J1
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 8.89
+    - - 0.0
+      - 16.51
+  - - - 8.89
+      - 0.0
+    - - 8.89
+      - 8.89
+  - - - 8.89
+      - 8.89
+    - - 0.0
+      - 8.89
+  - - - 8.89
+      - 16.51
+    - - 0.0
+      - 16.51
+  - - - 8.89
+      - 25.4
+    - - 8.89
+      - 16.51
+  - - - 8.89
+      - 25.4
+    - - 16.51
+      - 25.4
+  - - - 16.51
+      - 0.0
+    - - 8.89
+      - 0.0
+  - - - 16.51
+      - 0.0
+    - - 16.51
+      - 8.89
+  - - - 16.51
+      - 8.89
+    - - 25.4
+      - 8.89
+  - - - 16.51
+      - 16.51
+    - - 25.4
+      - 16.51
+  - - - 16.51
+      - 25.4
+    - - 16.51
+      - 16.51
+  - - - 25.4
+      - 16.51
+    - - 25.4
+      - 8.89
+  holes:
+  - reference: H1
+    role: locating
+    x: 16.51
+    y: 8.89
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 8.89
+    y: 16.51
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+  - reference: J2
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 15.5
+  - reference: J2
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 9.9
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J3
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 9.9
+  - reference: J3
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 15.5
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.2
+    y: 5.08
+  - reference: J4
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 5.08
+  - reference: J4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.2
+    y: 5.08
+  - reference: J4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.2
+    y: 5.08
+  - reference: J4
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.9
+    y: 1.405
+  - reference: J4
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.5
+    y: 1.405
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.2
+    y: 20.32
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.2
+    y: 20.32
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 13.2
+    y: 20.32
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 14.2
+    y: 20.32
+  - reference: J1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.5
+    y: 23.995
+  - reference: J1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.9
+    y: 23.995
+# END generated CAD

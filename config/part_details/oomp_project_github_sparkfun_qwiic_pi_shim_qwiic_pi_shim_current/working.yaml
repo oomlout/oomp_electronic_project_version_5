@@ -1,0 +1,413 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_pi_shim
+project_github_user: sparkfun
+project_github_repository: Qwiic_Pi_SHIM
+project_github_url: https://github.com/sparkfun/Qwiic_Pi_SHIM
+project_git_url: https://github.com/sparkfun/Qwiic_Pi_SHIM.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Qwiic Pi SHIM
+project_file_path: Hardware/Qwiic Pi SHIM
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_pi_shim
+taxonomy_7: current
+project_board: qwiic_pi_shim
+project_board_name: Qwiic Pi SHIM
+project_board_url: https://github.com/sparkfun/Qwiic_Pi_SHIM/blob/master/Hardware/Qwiic%20Pi%20SHIM.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - License.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 034575474979c0ed88fcabfd5b98e44a35f9d10a9359b2e516235168c4ba9168
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8bcd58b8e8109e1fdf67e2c58e961d7ad427acf0bc239e50a443e55623d01ee7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U2
+    value: 3.3V/600mA
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: Qwiic Right Angle
+    footprint: working-import-fps:1X04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: J9
+    value: ''
+    footprint: working-import-fps:SPARKFUN-CONNECTORS_2X3-NS_PISHIM_LOCKING_SLOTS-4MILS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.16
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 204.9145
+  - 141.5161
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0067
+      - 1.1659
+    - - 0.0217
+      - 1.0627
+    - - 0.045
+      - 0.9611
+    - - 0.0763
+      - 0.8616
+    - - 0.1154
+      - 0.7649
+    - - 0.1622
+      - 0.6717
+    - - 0.2162
+      - 0.5826
+    - - 0.2773
+      - 0.498
+    - - 0.3449
+      - 0.4186
+    - - 0.4186
+      - 0.3449
+    - - 0.498
+      - 0.2773
+    - - 0.5826
+      - 0.2162
+    - - 0.6717
+      - 0.1622
+    - - 0.7649
+      - 0.1154
+    - - 0.8616
+      - 0.0763
+    - - 0.9611
+      - 0.045
+    - - 1.0627
+      - 0.0217
+    - - 1.1659
+      - 0.0067
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 13.97
+    - - 1.27
+      - 13.97
+    - - 1.1651
+      - 13.9657
+    - - 1.061
+      - 13.9527
+    - - 0.9582
+      - 13.9311
+    - - 0.8576
+      - 13.9012
+    - - 0.7598
+      - 13.863
+    - - 0.6655
+      - 13.8169
+    - - 0.5754
+      - 13.7632
+    - - 0.49
+      - 13.7022
+    - - 0.4099
+      - 13.6344
+    - - 0.3356
+      - 13.5601
+    - - 0.2678
+      - 13.4801
+    - - 0.2068
+      - 13.3946
+    - - 0.1531
+      - 13.3045
+    - - 0.107
+      - 13.2102
+    - - 0.0688
+      - 13.1124
+    - - 0.0389
+      - 13.0118
+    - - 0.0173
+      - 12.909
+    - - 0.0043
+      - 12.8049
+    - - 0.0
+      - 12.7
+    - - 0.0
+      - 12.7
+  - - - 6.35
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 6.35
+      - 0.0
+    - - 6.35
+      - 0.0
+    - - 6.4549
+      - 0.0043
+    - - 6.559
+      - 0.0173
+    - - 6.6618
+      - 0.0389
+    - - 6.7624
+      - 0.0688
+    - - 6.8602
+      - 0.107
+    - - 6.9545
+      - 0.1531
+    - - 7.0446
+      - 0.2068
+    - - 7.1301
+      - 0.2678
+    - - 7.2101
+      - 0.3356
+    - - 7.2844
+      - 0.4099
+    - - 7.3522
+      - 0.4899
+    - - 7.4132
+      - 0.5754
+    - - 7.4669
+      - 0.6655
+    - - 7.513
+      - 0.7598
+    - - 7.5512
+      - 0.8576
+    - - 7.5811
+      - 0.9582
+    - - 7.6027
+      - 1.061
+    - - 7.6157
+      - 1.1651
+    - - 7.62
+      - 1.27
+    - - 7.62
+      - 1.27
+  - - - 7.62
+      - 4.7752
+    - - 7.62
+      - 1.27
+  - - - 7.62
+      - 4.7752
+    - - 9.525
+      - 4.7752
+  - - - 8.89
+      - 13.97
+    - - 1.27
+      - 13.97
+  - - - 9.525
+      - 4.7752
+    - - 9.5377
+      - 4.7751
+    - - 9.5764
+      - 4.7763
+    - - 9.6276
+      - 4.7816
+    - - 9.6782
+      - 4.7911
+    - - 9.7277
+      - 4.8048
+    - - 9.776
+      - 4.8225
+    - - 9.8227
+      - 4.8442
+    - - 9.8674
+      - 4.8696
+    - - 9.9099
+      - 4.8986
+    - - 9.9498
+      - 4.9311
+    - - 9.9869
+      - 4.9667
+    - - 10.021
+      - 5.0053
+    - - 10.0517
+      - 5.0465
+    - - 10.079
+      - 5.0901
+    - - 10.1025
+      - 5.1359
+    - - 10.1222
+      - 5.1834
+    - - 10.1378
+      - 5.2324
+    - - 10.1494
+      - 5.2825
+    - - 10.1568
+      - 5.3335
+    - - 10.16
+      - 5.3848
+  - - - 10.16
+      - 5.3848
+    - - 10.16
+      - 12.7
+  - - - 10.16
+      - 12.7
+    - - 10.1533
+      - 12.8041
+    - - 10.1383
+      - 12.9073
+    - - 10.115
+      - 13.0089
+    - - 10.0837
+      - 13.1084
+    - - 10.0446
+      - 13.2051
+    - - 9.9978
+      - 13.2983
+    - - 9.9438
+      - 13.3874
+    - - 9.8827
+      - 13.472
+    - - 9.8151
+      - 13.5514
+    - - 9.7414
+      - 13.6251
+    - - 9.662
+      - 13.6927
+    - - 9.5774
+      - 13.7538
+    - - 9.4883
+      - 13.8078
+    - - 9.3951
+      - 13.8546
+    - - 9.2984
+      - 13.8937
+    - - 9.1989
+      - 13.925
+    - - 9.0973
+      - 13.9483
+    - - 8.9941
+      - 13.9633
+    - - 8.89
+      - 13.97
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.9784
+    y: 6.882
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 4.9784
+    y: 7.882
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.9784
+    y: 8.882
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 4.9784
+    y: 9.882
+  - reference: J9
+    pin: '1'
+    name: NC
+    net: NC
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.5814
+  - reference: J9
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.4478
+  - reference: J9
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 3.81
+    y: 3.5814
+  - reference: J9
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 1.4478
+  - reference: J9
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 6.35
+    y: 3.5814
+  - reference: J9
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 1.4478
+# END generated CAD

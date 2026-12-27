@@ -1,0 +1,58 @@
+id: functional_block_communication_handshake_xbee_sparkfun_xbee_explorer_spar_11812
+name_readable: communication / handshake / xbee / sparkfun / xbee explorer / spar 11812
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_handshake_xbee_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: handshake
+taxonomy_4: xbee
+taxonomy_5: sparkfun
+taxonomy_6: xbee_explorer
+taxonomy_7: spar_11812
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current
+  block: B7
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11812
+role_values:
+- CTS_EN
+- RTS_EN
+- DTR
+component_selection: 0120c9ae5e400b55
+resistor_symmetric_key: 462024126416a962
+layouts:
+- name: layout_001
+  placement_key: 1918b344e1c8af66
+  examples:
+  - project: ab2406
+    source_name: spar_11812
+    evidence: project_products
+    block: B7
+    topology_key: b9740543261cee62
+    circuit_key: 462024126416a962
+    terminals:
+      RTS:
+      - SJ2.1
+      RTS_XBEE:
+      - SJ2.2
+      CTS:
+      - SJ3.1
+      CTS_XBEE:
+      - SJ3.2
+      DTR:
+      - SJ4.1
+      DTR_XBEE:
+      - SJ4.2
+ideal: null
+representative:
+  example: ab2406/B7
+  part: functional_block_communication_handshake_xbee_sparkfun_xbee_explorer_spar_11812
+  title: XBee Explorer USB
+  block: Control links
+  layout: layout_001
+  source: spar_11812
+  preview: parts/functional_block_communication_handshake_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp
+board_count: 1

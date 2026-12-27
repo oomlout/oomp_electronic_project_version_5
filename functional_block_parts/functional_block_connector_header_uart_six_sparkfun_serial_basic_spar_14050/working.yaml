@@ -1,0 +1,56 @@
+id: functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050
+name_readable: connector / header / uart six / sparkfun / serial basic / spar 14050
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_header_uart_six_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: uart_six
+taxonomy_5: sparkfun
+taxonomy_6: serial_basic
+taxonomy_7: spar_14050
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+  block: B3
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_14050
+role_values:
+- M06SMD-FEMALE-V2
+component_selection: 23fc005401165122
+resistor_symmetric_key: 4a30f92ffc6269b9
+layouts:
+- name: layout_001
+  placement_key: b90604575c07dd34
+  examples:
+  - project: dac161
+    source_name: spar_14050
+    evidence: project_products
+    block: B3
+    topology_key: 117766cc19d51b7e
+    circuit_key: 4a30f92ffc6269b9
+    terminals:
+      GND:
+      - J2.1
+      RXI:
+      - J2.5
+      TXO:
+      - J2.4
+      VCC:
+      - J2.3
+      ~{CTS}:
+      - J2.2
+      ~{DTR}:
+      - J2.6
+ideal: null
+representative:
+  example: dac161/B3
+  part: functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050
+  title: Serial Basic CH340G
+  block: Serial header
+  layout: layout_001
+  source: spar_14050
+  preview: parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp
+board_count: 1

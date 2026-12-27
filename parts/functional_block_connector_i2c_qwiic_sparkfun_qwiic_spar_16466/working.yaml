@@ -1,0 +1,156 @@
+id: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466
+name_readable: connector / i2c / qwiic / sparkfun / qwiic / spar 16466
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_i2c_qwiic_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: i2c
+taxonomy_4: qwiic
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_16466
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_16466
+role_values:
+- QWIIC
+- QWIIC
+- 4-pin I2C header
+component_selection: fe8c5656508fdb57
+resistor_symmetric_key: abdecc402d5197c3
+layouts:
+- name: layout_001
+  placement_key: cb5ca6e16a0fb25b
+  examples:
+  - project: a1aca7
+    source_name: spar_16466
+    evidence: README.upstream.md
+    block: B1
+    topology_key: 80f81180da6d8bf4
+    circuit_key: abdecc402d5197c3
+    terminals:
+      3.3V:
+      - J5.2
+      - J7.2
+      - J1.2
+      GND:
+      - J5.1
+      - J7.1
+      - J1.1
+      SCK/SCL:
+      - J5.4
+      - J7.4
+      - J1.4
+      SDI/SDA:
+      - J5.3
+      - J7.3
+      - J1.3
+    source_selection:
+    - ref: J5
+      footprint: working-import-fps:JST04_1MM_RA
+      value: QWIIC
+      oomp_id: null
+    - ref: J7
+      footprint: working-import-fps:JST04_1MM_RA
+      value: QWIIC
+      oomp_id: null
+    - ref: J1
+      footprint: working-import-fps:1X04_NO_SILK
+      value: I2C
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+- name: layout_002
+  placement_key: e195df495a6608ac
+  examples:
+  - project: 655b72
+    source_name: spar_15440
+    evidence: README.upstream.md
+    block: B1
+    topology_key: 80f81180da6d8bf4
+    circuit_key: abdecc402d5197c3
+    terminals:
+      3.3V:
+      - J1.2
+      - J2.2
+      - J3.2
+      GND:
+      - J1.1
+      - J2.1
+      - J3.1
+      SCK/SCL:
+      - J1.4
+      - J2.4
+      - J3.4
+      SDI/SDA:
+      - J1.3
+      - J2.3
+      - J3.3
+    source_selection:
+    - ref: J1
+      footprint: working-import-fps:JST04_1MM_RA
+      value: QWIIC
+      oomp_id: null
+    - ref: J2
+      footprint: working-import-fps:JST04_1MM_RA
+      value: QWIIC
+      oomp_id: null
+    - ref: J3
+      footprint: working-import-fps:1X04_NO_SILK
+      value: PTH
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+ideal: null
+representative:
+  example: a1aca7/B1
+  part: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466
+  title: SparkFun BME680
+  block: Bus access
+  layout: layout_001
+  source: spar_16466
+  preview: parts/functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp
+board_count: 2
+display_index: spar_16466
+nested_modules:
+- board: a1aca7
+  block: B1
+  children:
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J5
+    refs:
+    - J5
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J7
+    refs:
+    - J7
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_header
+    label: Pinout J1
+    refs:
+    - J1
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+- board: 655b72
+  block: B1
+  children:
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J1
+    refs:
+    - J1
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J2
+    refs:
+    - J2
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_header
+    label: Pinout J3
+    refs:
+    - J3
+    note: 1 GND · 2 3.3V · 3 SDI/SDA · 4 SCK/SCL
+layout_count: 2

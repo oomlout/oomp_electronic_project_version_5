@@ -1,0 +1,235 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_bme280_breakout_board
+project_github_user: sparkfun
+project_github_repository: SparkFun_BME280_Breakout_Board
+project_github_url: https://github.com/sparkfun/SparkFun_BME280_Breakout_Board
+project_git_url: https://github.com/sparkfun/SparkFun_BME280_Breakout_Board.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_BME280_Breakout
+project_file_path: Hardware/SparkFun_BME280_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_bme280_breakout
+taxonomy_7: current
+project_board: spark_fun_bme280_breakout
+project_board_name: Spark Fun BME280 Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_BME280_Breakout_Board/blob/master/Hardware/SparkFun_BME280_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13676'
+  title: SparkFun BME280
+  product_url: https://www.sparkfun.com/products/13676
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9e599114d2118a3f6564a4c2437dd3a767d86675543e84accc1cc8ab4b5427ce
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b82c07a707b9f85858f5ba28663497eaf72f3d1b51a8d2d3cdec97756a0777ae
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R3
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: U1
+    value: BME280
+    footprint: working-import-fps:BME280_LGA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 20.32
+    - - 12.7
+      - 20.32
+  - - - 12.7
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 12.7
+      - 20.32
+    - - 12.7
+      - 0.0
+  holes:
+  - reference: STANDOFF4
+    role: locating
+    x: 6.35
+    y: 17.78
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: ~{CS}
+    net: ~{CS}
+    description: Chip select (inferred)
+    side: front
+    x: 11.43
+    y: 15.24
+  - reference: JP2
+    pin: '2'
+    name: SDI/SDA
+    net: SDI/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 11.43
+    y: 12.7
+  - reference: JP2
+    pin: '3'
+    name: SDO/ADR
+    net: SDO/ADR
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 10.16
+  - reference: JP2
+    pin: '4'
+    name: SCK/SCL
+    net: SCK/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.43
+    y: 7.62
+  - reference: JP2
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 5.08
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 2.54
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 2.54
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: JP1
+    pin: '3'
+    name: SDI/SDA
+    net: SDI/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: SCK/SCL
+    net: SCK/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.27
+    y: 10.16
+# END generated CAD

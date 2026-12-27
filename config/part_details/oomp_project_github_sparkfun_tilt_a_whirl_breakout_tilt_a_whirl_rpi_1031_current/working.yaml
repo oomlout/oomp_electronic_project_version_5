@@ -1,0 +1,146 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: tilt_a_whirl_breakout
+project_github_user: sparkfun
+project_github_repository: Tilt-a-Whirl_Breakout
+project_github_url: https://github.com/sparkfun/Tilt-a-Whirl_Breakout
+project_git_url: https://github.com/sparkfun/Tilt-a-Whirl_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Tilt-A-Whirl_RPI-1031
+project_file_path: Hardware/Tilt-A-Whirl_RPI-1031
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: tilt_a_whirl_rpi_1031
+taxonomy_7: current
+project_board: tilt_a_whirl_rpi_1031
+project_board_name: Tilt A Whirl RPI 1031
+project_board_url: https://github.com/sparkfun/Tilt-a-Whirl_Breakout/blob/master/Hardware/Tilt-A-Whirl_RPI-1031.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7d51e5bbb474caca4bcd7f4ca7e3bf0957bbb3f19d796d1bacf1926370a75144
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a939d05cdff66811a5b114a8f986d66657dd14335ecc2dc0a981f7e03746b5dd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: '240'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: U1
+    value: RPI-1031
+    footprint: working-import-fps:RPI-1031
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 22k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: R2
+    value: 22k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  status: ready
+  width: 10.16
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 204.9145
+  - 143.4211
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 10.16
+    - - 10.16
+      - 10.16
+  - - - 10.16
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 10.16
+      - 10.16
+    - - 10.16
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: S2
+    net: S2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP1
+    pin: '2'
+    name: S1
+    net: S1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP1
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.27
+# END generated CAD

@@ -1,0 +1,241 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_qwiic_6_do_f_bmi270
+project_github_user: sparkfun
+project_github_repository: SparkFun_Qwiic_6DoF_BMI270
+project_github_url: https://github.com/sparkfun/SparkFun_Qwiic_6DoF_BMI270
+project_git_url: https://github.com/sparkfun/SparkFun_Qwiic_6DoF_BMI270.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Qwiic Micro
+project_file_basename: SparkFun_Qwiic_6DoF_BMI270
+project_file_path: Hardware/Qwiic Micro/SparkFun_Qwiic_6DoF_BMI270
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_micro_spark_fun_qwiic_6_do_f_bmi270
+taxonomy_7: current
+project_board: qwiic_micro_spark_fun_qwiic_6_do_f_bmi270
+project_board_name: Spark Fun Qwiic 6 Do F BMI270
+project_board_url: https://github.com/sparkfun/SparkFun_Qwiic_6DoF_BMI270/blob/main/Hardware/Qwiic%20Micro/SparkFun_Qwiic_6DoF_BMI270.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f87275518e794d9ade7ba737e4fcedbd253d439cc82c0a5b240f186022a8aac4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 79dbf317838d031d31d8dd49c268dc53eb2790257149fad867045743a49f83a5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0402
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_red
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: R5
+    value: 100k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: U1
+    value: BMI270
+    footprint: working-import-fps:BMI270
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 4.7k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: R3
+    value: 100k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X01_1MM_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X01_1MM_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J1
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R6
+    value: 100k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 7.62
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 206.1845
+  - 138.9761
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.05
+  - - - 0.0
+      - 19.05
+    - - 7.62
+      - 19.05
+  - - - 7.62
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 7.62
+      - 19.05
+    - - 7.62
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 3.81
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: INT1
+    net: INT1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 5.08
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.31
+    y: 13.97
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 3.31
+    y: 13.97
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.31
+    y: 13.97
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.31
+    y: 13.97
+  - reference: J1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.61
+    y: 17.645
+  - reference: J1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.01
+    y: 17.645
+# END generated CAD

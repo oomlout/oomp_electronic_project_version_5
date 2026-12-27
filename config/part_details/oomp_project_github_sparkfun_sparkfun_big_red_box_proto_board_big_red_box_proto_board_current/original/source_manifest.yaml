@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/sparkfun/Sparkfun_Big_Red_Box_Proto_Board.git
+upstream_ref: master
+upstream_design: Hardware/Big_Red_Box_Proto_Board
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/sparkfun/Sparkfun_Big_Red_Box_Proto_Board/e40b5c361770dddfb4438c081b69cdaf12924fa6/Hardware/Big_Red_Box_Proto_Board.brd
+  sha256: 931a4c83de972745d7729da02d9379e5f72d6696df6f7ec7ae0153b0cfac87e1
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Sparkfun_Big_Red_Box_Proto_Board/e40b5c361770dddfb4438c081b69cdaf12924fa6/LICENSE.md
+  sha256: f817b3c202574097a651eb77a91cc2da0fe988e52e4fb3a8a8b65bb3b9a3a7e8
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Sparkfun_Big_Red_Box_Proto_Board/e40b5c361770dddfb4438c081b69cdaf12924fa6/README.md
+  sha256: 71b20782a10ab4f2be0b98b1c85f0adcee299ad8d5910fa9cf9796e23d2565ec
+warnings:
+- Board only. No Eagle schematic in the inspected revision.
+eagle_via_array:
+  vias: 1488
+  sha256: 931a4c83de972745d7729da02d9379e5f72d6696df6f7ec7ae0153b0cfac87e1
+upstream_commit: e40b5c361770dddfb4438c081b69cdaf12924fa6

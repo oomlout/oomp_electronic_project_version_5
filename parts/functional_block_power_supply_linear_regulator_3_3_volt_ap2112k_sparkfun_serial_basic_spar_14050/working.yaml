@@ -1,0 +1,92 @@
+id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050
+name_readable: power supply / linear regulator / 3 3 volt / ap2112k / sparkfun / serial
+  basic / spar 14050
+category: power
+color: '#ae500d'
+kind: design
+parent_id: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: power_supply
+taxonomy_3: linear_regulator
+taxonomy_4: 3_3_volt
+taxonomy_5: ap2112k
+taxonomy_6: sparkfun
+taxonomy_7: serial_basic
+taxonomy_8: spar_14050
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+  block: B4
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+  block: B4
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_14050
+role_values:
+- AP2112K-3.3
+- 1uF
+- 1uF
+component_selection: 22a2668a64206d20
+resistor_symmetric_key: 95c8c024cab35ed0
+layouts:
+- name: layout_001
+  placement_key: d51aa4712ed592df
+  examples:
+  - project: dac161
+    source_name: spar_14050
+    evidence: project_products
+    block: B4
+    topology_key: 2427b1727e0cf00d
+    circuit_key: 95c8c024cab35ed0
+    terminals:
+      3.3V:
+      - U1.5
+      - C2.1
+      5V:
+      - U1.1
+      - U1.3
+      - C1.1
+      GND:
+      - U1.2
+      - C1.2
+      - C2.2
+- name: layout_002
+  placement_key: 98794e183c6f3a85
+  examples:
+  - project: d44969
+    source_name: spar_d44969
+    evidence: board_short_id
+    block: B4
+    topology_key: 2427b1727e0cf00d
+    circuit_key: 95c8c024cab35ed0
+    terminals:
+      3.3V:
+      - U1.5
+      - C2.1
+      5V:
+      - U1.1
+      - U1.3
+      - C1.1
+      GND:
+      - U1.2
+      - C1.2
+      - C2.2
+ideal: null
+representative:
+  example: dac161/B4
+  part: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050
+  title: Serial Basic CH340G
+  block: AP2112K
+  layout: layout_001
+  source: spar_14050
+  preview: parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp
+board_count: 2
+display_index: spar_14050
+nested_modules:
+- board: dac161
+  block: B4
+  children: []
+- board: d44969
+  block: B4
+  children: []
+layout_count: 2

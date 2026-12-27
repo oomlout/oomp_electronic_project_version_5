@@ -1,0 +1,388 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: venus_gps_sma_connector
+project_github_user: sparkfun
+project_github_repository: Venus_GPS_SMA_Connector
+project_github_url: https://github.com/sparkfun/Venus_GPS_SMA_Connector
+project_git_url: https://github.com/sparkfun/Venus_GPS_SMA_Connector.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Venus_GPS_SMA_Connector
+project_file_path: Hardware/SparkFun_Venus_GPS_SMA_Connector
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_venus_gps_sma_connector
+taxonomy_7: current
+project_board: spark_fun_venus_gps_sma_connector
+project_board_name: Spark Fun Venus GPS SMA Connector
+project_board_url: https://github.com/sparkfun/Venus_GPS_SMA_Connector/blob/master/Hardware/SparkFun_Venus_GPS_SMA_Connector.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3678f5e8890938c23ae74aa965eabac530b80756211f68529a3107c635f2370e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b10b0abadfb8fc2bcb30243d1ca412fcd1d0ff0c0e5c26b3b21399aa1e20effa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 22pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: BAS16
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: R1
+    value: 33k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33000_ohm
+    candidate: null
+  - reference: R4
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: R3
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: LED1
+    value: Red
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: L1
+    value: 33nH
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_33_nano_henry
+  - reference: U1
+    value: VENUS638FLPX-L
+    footprint: working-import-fps:VENUS638FLPX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: SMA_EDGE
+    footprint: working-import-fps:SMA-EDGE
+    side: front
+    status: matched
+    oomp_id: electronic_connector_sma_edge_mount
+    candidate: null
+  - reference: JP3
+    value: SPI
+    footprint: working-import-fps:1X04
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R7
+    value: '0'
+    footprint: working-import-fps:GND-JUMP
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: AUX
+    footprint: working-import-fps:1X04
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP2
+    value: MISC
+    footprint: working-import-fps:1X04
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP1
+    value: MAIN
+    footprint: working-import-fps:1X04
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 29.21
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 195.3895
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.78
+  - - - 0.0
+      - 17.78
+    - - 29.21
+      - 17.78
+  - - - 29.21
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 29.21
+      - 17.78
+    - - 29.21
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP5
+    pin: GND@0
+    name: RFGND
+    net: RFGND
+    description: PCB net, function unverified
+    side: front
+    x: 27.0764
+    y: 8.2296
+  - reference: JP5
+    pin: GND@1
+    name: RFGND
+    net: RFGND
+    description: PCB net, function unverified
+    side: front
+    x: 27.0764
+    y: 3.1496
+  - reference: JP5
+    pin: GND@2
+    name: RFGND
+    net: RFGND
+    description: PCB net, function unverified
+    side: back
+    x: 27.0764
+    y: 8.2296
+  - reference: JP5
+    pin: GND@3
+    name: RFGND
+    net: RFGND
+    description: PCB net, function unverified
+    side: back
+    x: 27.0764
+    y: 3.1496
+  - reference: JP5
+    pin: SIG
+    name: ANT
+    net: ANT
+    description: PCB net, function unverified
+    side: front
+    x: 27.0764
+    y: 5.6896
+  - reference: JP3
+    pin: '1'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: back
+    x: 11.43
+    y: 1.27
+  - reference: JP3
+    pin: '2'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: back
+    x: 13.97
+    y: 1.27
+  - reference: JP3
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 16.51
+    y: 1.27
+  - reference: JP3
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 19.05
+    y: 1.27
+  - reference: JP4
+    pin: '1'
+    name: RX1
+    net: RX1
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 16.51
+  - reference: JP4
+    pin: '2'
+    name: TX1
+    net: TX1
+    description: PCB net, function unverified
+    side: back
+    x: 13.97
+    y: 16.51
+  - reference: JP4
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 16.51
+    y: 16.51
+  - reference: JP4
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 19.05
+    y: 16.51
+  - reference: JP2
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.27
+    y: 16.51
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.81
+    y: 16.51
+  - reference: JP2
+    pin: '3'
+    name: NAV
+    net: NAV
+    description: PCB net, function unverified
+    side: back
+    x: 6.35
+    y: 16.51
+  - reference: JP2
+    pin: '4'
+    name: PPS
+    net: PPS
+    description: PCB net, function unverified
+    side: back
+    x: 8.89
+    y: 16.51
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 1.27
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 3.81
+    y: 1.27
+  - reference: JP1
+    pin: '3'
+    name: TX0
+    net: TX0
+    description: PCB net, function unverified
+    side: back
+    x: 6.35
+    y: 1.27
+  - reference: JP1
+    pin: '4'
+    name: RX01
+    net: RX01
+    description: PCB net, function unverified
+    side: back
+    x: 8.89
+    y: 1.27
+# END generated CAD

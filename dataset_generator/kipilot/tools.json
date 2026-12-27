@@ -1,0 +1,1035 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_create_track_segments",
+      "description": "Create straight track segments from a polyline of board-space points.",
+      "parameters": {
+        "properties": {
+          "points": {
+            "items": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            "title": "Points",
+            "type": "array"
+          },
+          "layer": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Layer"
+          },
+          "width_mm": {
+            "title": "Width Mm",
+            "type": "number"
+          },
+          "net_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Net Name"
+          },
+          "locked": {
+            "default": false,
+            "title": "Locked",
+            "type": "boolean"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "points",
+          "layer",
+          "width_mm"
+        ],
+        "title": "kicad_create_track_segmentsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_create_via",
+      "description": "Create a via at an absolute board position.",
+      "parameters": {
+        "properties": {
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "diameter_mm": {
+            "title": "Diameter Mm",
+            "type": "number"
+          },
+          "drill_diameter_mm": {
+            "title": "Drill Diameter Mm",
+            "type": "number"
+          },
+          "net_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Net Name"
+          },
+          "via_type": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "default": 1,
+            "title": "Via Type"
+          },
+          "locked": {
+            "default": false,
+            "title": "Locked",
+            "type": "boolean"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "x_mm",
+          "y_mm",
+          "diameter_mm",
+          "drill_diameter_mm"
+        ],
+        "title": "kicad_create_viaArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_find_footprints",
+      "description": "Find footprints by reference, ID, text query, layer, or area, including child-graphics summaries.",
+      "parameters": {
+        "properties": {
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reference"
+          },
+          "footprint_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Footprint Id"
+          },
+          "text_query": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Text Query"
+          },
+          "layer": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Layer"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Area"
+          },
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_find_footprintsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_board_summary",
+      "description": "Return high-level counts and metadata for the currently open PCB.",
+      "parameters": {
+        "properties": {},
+        "title": "kicad_get_board_summaryArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_connected_items",
+      "description": "Return copper-connected items for one source board item.",
+      "parameters": {
+        "properties": {
+          "item_id": {
+            "title": "Item Id",
+            "type": "string"
+          },
+          "item_types": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Item Types"
+          },
+          "layer": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Layer"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Area"
+          },
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "item_id"
+        ],
+        "title": "kicad_get_connected_itemsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_design_rules",
+      "description": "Return board design rules: minimum constraints, predefined sizes, DRC severities.",
+      "parameters": {
+        "properties": {},
+        "title": "kicad_get_design_rulesArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_items_by_net",
+      "description": "Return board items associated with a named net, with optional layer and area filters.",
+      "parameters": {
+        "properties": {
+          "net_name": {
+            "title": "Net Name",
+            "type": "string"
+          },
+          "item_types": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Item Types"
+          },
+          "layer": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Layer"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Area"
+          },
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "net_name"
+        ],
+        "title": "kicad_get_items_by_netArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_netclass_for_nets",
+      "description": "Return the effective net class for one or more named nets.",
+      "parameters": {
+        "properties": {
+          "net_names": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Net Names",
+            "type": "array"
+          }
+        },
+        "required": [
+          "net_names"
+        ],
+        "title": "kicad_get_netclass_for_netsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_pads",
+      "description": "Return board pads, with optional net, layer, and area filters.",
+      "parameters": {
+        "properties": {
+          "net_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Net Name"
+          },
+          "layer": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Layer"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Area"
+          },
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reference"
+          },
+          "footprint_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Footprint Id"
+          }
+        },
+        "title": "kicad_get_padsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_tracks",
+      "description": "Return tracks from the current PCB.",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_get_tracksArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_vias",
+      "description": "Return vias from the current PCB.",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_get_viasArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_import_netlist",
+      "description": "Import a schematic netlist file into the current board (forward annotation).",
+      "parameters": {
+        "properties": {
+          "netlist_path": {
+            "title": "Netlist Path",
+            "type": "string"
+          },
+          "match_mode": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "default": "uuid",
+            "title": "Match Mode"
+          },
+          "delete_extra_footprints": {
+            "default": true,
+            "title": "Delete Extra Footprints",
+            "type": "boolean"
+          },
+          "update_footprints": {
+            "default": true,
+            "title": "Update Footprints",
+            "type": "boolean"
+          },
+          "transfer_groups": {
+            "default": true,
+            "title": "Transfer Groups",
+            "type": "boolean"
+          },
+          "override_locks": {
+            "default": false,
+            "title": "Override Locks",
+            "type": "boolean"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "netlist_path"
+        ],
+        "title": "kicad_import_netlistArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_lib_get_symbol",
+      "description": "Load a symbol definition with its pins, fields, and attributes (KiCad 11+).\n\n``lib_id`` uses the ``<library>:<symbol>`` form (for example ``Device:R``).\n",
+      "parameters": {
+        "properties": {
+          "lib_id": {
+            "title": "Lib Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "lib_id"
+        ],
+        "title": "kicad_lib_get_symbolArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_list_open_documents",
+      "description": "Return the active board/project documents or query explicit document types.",
+      "parameters": {
+        "properties": {
+          "document_types": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Document Types"
+          }
+        },
+        "title": "kicad_list_open_documentsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_create_items",
+      "description": "Create schematic items (wires, buses, junctions, labels, text, symbols).\n\nEach entry of ``items`` is an object with a ``kind`` plus geometry. Wires and buses\naccept a ``points`` polyline of ``{\"x_mm\": ..., \"y_mm\": ...}`` vertices and are split\ninto one segment per consecutive pair. Supported kinds:\n``wire``, ``bus`` (``points``), ``junction`` (``x_mm``, ``y_mm``, ``diameter_mm``),\n``no_connect`` (``x_mm``, ``y_mm``), ``label``, ``global_label``, ``hierarchical_label``\n(``text``, ``x_mm``, ``y_mm``, ``spin_style``, ``shape``), ``text`` (``text``, ``x_mm``,\n``y_mm``) and ``symbol`` (``x_mm``, ``y_mm``, ``lib_id``, ``reference``, ``value``,\n``unit``, ``body_style``). Geometry is in millimeters.\n",
+      "parameters": {
+        "properties": {
+          "items": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Items",
+            "type": "array"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "title": "kicad_sch_create_itemsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_export_png",
+      "description": "Export the current schematic to PNG files (KiCad 11+).\n\nWith ``sheet_mode=\"all_sheets\"`` (the default) ``output_path`` is a directory and one\nPNG file is written per sheet.  With ``sheet_mode=\"single_sheet\"`` the bound sheet is\nwritten to the file named by ``output_path``.  ``dpi`` must be between 72 and 2400.\n",
+      "parameters": {
+        "properties": {
+          "output_path": {
+            "title": "Output Path",
+            "type": "string"
+          },
+          "plot_settings": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Plot Settings"
+          },
+          "dpi": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Dpi"
+          },
+          "antialiasing": {
+            "default": "standard",
+            "title": "Antialiasing",
+            "type": "string"
+          },
+          "sheet_mode": {
+            "default": "all_sheets",
+            "title": "Sheet Mode",
+            "type": "string"
+          }
+        },
+        "required": [
+          "output_path"
+        ],
+        "title": "kicad_sch_export_pngArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_get_hierarchy",
+      "description": "Return the top-level schematic hierarchy tree for the current schematic.",
+      "parameters": {
+        "properties": {},
+        "title": "kicad_sch_get_hierarchyArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_get_items",
+      "description": "List schematic items, optionally filtered by kind (wire, bus, junction, label, ...).",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          },
+          "kinds": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Kinds"
+          }
+        },
+        "title": "kicad_sch_get_itemsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_get_labels",
+      "description": "List local, global and hierarchical labels on the current schematic sheet.",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_sch_get_labelsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_get_netlist",
+      "description": "Return the current schematic netlist, optionally filtered by item types.",
+      "parameters": {
+        "properties": {
+          "item_types": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Item Types"
+          }
+        },
+        "title": "kicad_sch_get_netlistArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_get_symbols",
+      "description": "List symbol instances placed on the current schematic sheet.",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_sch_get_symbolsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_hit_test",
+      "description": "Run a hit test against one schematic item at a schematic-space position.",
+      "parameters": {
+        "properties": {
+          "item_id": {
+            "title": "Item Id",
+            "type": "string"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "tolerance_mm": {
+            "default": 0.0,
+            "title": "Tolerance Mm",
+            "type": "number"
+          }
+        },
+        "required": [
+          "item_id",
+          "x_mm",
+          "y_mm"
+        ],
+        "title": "kicad_sch_hit_testArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_place_symbol_from_library",
+      "description": "Place a symbol from a library onto the current schematic (KiCad 11+).\n\n``lib_id`` uses the ``<library>:<symbol>`` form (for example ``Device:R``).  The\nlibrary symbol is loaded by KiCad, so pins, fields, and graphics are preserved.\n``orientation`` accepts 0, 90, 180, or 270.  ``sheet_path`` may be a hierarchical\nsheet path (as returned by ``kicad_sch_get_hierarchy``) to place on a subsheet.\n",
+      "parameters": {
+        "properties": {
+          "lib_id": {
+            "title": "Lib Id",
+            "type": "string"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "orientation": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Orientation"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Unit"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reference"
+          },
+          "sheet_path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Sheet Path"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "lib_id",
+          "x_mm",
+          "y_mm"
+        ],
+        "title": "kicad_sch_place_symbol_from_libraryArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_sch_update_items",
+      "description": "Update existing schematic items by ID.\n\nEach entry requires an ``item_id`` and at least one supported field: ``x_mm``/``y_mm``\n(move, both required), ``text``, ``reference``, ``value``, ``unit``, ``spin_style``,\n``shape``, ``diameter_mm`` or ``locked``. Geometry is in millimeters.\n",
+      "parameters": {
+        "properties": {
+          "updates": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Updates",
+            "type": "array"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "updates"
+        ],
+        "title": "kicad_sch_update_itemsArguments",
+        "type": "object"
+      }
+    }
+  }
+]

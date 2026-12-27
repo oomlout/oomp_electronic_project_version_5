@@ -1,0 +1,785 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qtechknow_ardu_sensor_learning_kit
+project_github_user: sparkfun
+project_github_repository: Qtechknow_ArduSensor_Learning_Kit
+project_github_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit
+project_git_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: ArduSensor PCB/Hardware
+project_file_basename: SensorBoard-v11
+project_file_path: ArduSensor PCB/Hardware/SensorBoard-v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The original schematic maps Eagle P$ pads on 1_R1, R1, R2, R3, R4, R5, R6, S2 to electrical pins. Retain these
+  contacts in the circuit and exclude them from mechanical drill counts.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensor_board
+taxonomy_7: current
+project_board: sensor_board
+project_board_name: Sensor Board
+project_board_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit/blob/master/ArduSensor%20PCB/Hardware/SensorBoard-v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 015b44fe1e7a7b22bb57fbd176041b1a8d1e70b9bd2ffcf0286de569bfe0129e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ffbd35cab5e63e2ff1d399fb6f1f899df92fc2b99ab03139b1df0127dc4d2d9c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: METHANE_SENSOR
+    footprint: working-import-fps:MQ-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: SWITCH-MOMENTARY-2PTH_REED2
+    footprint: working-import-fps:REED_SWITCH_PLASTIC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP13
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP12
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP18
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP6
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP14
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP9
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP10
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP2
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R7
+    value: PHOTOCELLPTH
+    footprint: working-import-fps:PHOTOCELL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP5
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: S1
+    value: SWITCH-MOMENTARY-2PTH
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP11
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R6
+    value: 1M
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP19
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP16
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP17
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:TO-92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP15
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: UNK1_R1
+    value: 10k
+    footprint: working-import-fps:AXIAL-0.3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 76.454
+  height: 33.528
+  thickness: 1.6
+  origin:
+  - 171.7675
+  - 131.7371
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 16.51
+  - - - 0.0
+      - 17.018
+    - - 0.0
+      - 33.528
+  - - - 0.0
+      - 17.018
+    - - 17.78
+      - 17.018
+  - - - 0.0
+      - 33.528
+    - - 17.78
+      - 33.528
+  - - - 17.78
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 17.78
+      - 16.51
+  - - - 17.78
+      - 16.51
+    - - 0.0
+      - 16.51
+  - - - 17.78
+      - 17.018
+    - - 17.78
+      - 33.528
+  - - - 18.288
+      - 0.0
+    - - 18.288
+      - 16.51
+  - - - 18.288
+      - 17.018
+    - - 36.068
+      - 17.018
+  - - - 18.288
+      - 33.528
+    - - 18.288
+      - 17.018
+  - - - 18.288
+      - 33.528
+    - - 36.068
+      - 33.528
+  - - - 36.068
+      - 0.0
+    - - 18.288
+      - 0.0
+  - - - 36.068
+      - 0.0
+    - - 36.068
+      - 16.51
+  - - - 36.068
+      - 16.51
+    - - 18.288
+      - 16.51
+  - - - 36.068
+      - 17.018
+    - - 36.068
+      - 33.528
+  - - - 36.576
+      - 16.51
+    - - 36.576
+      - 0.0
+  - - - 36.576
+      - 16.51
+    - - 54.356
+      - 16.51
+  - - - 36.576
+      - 17.018
+    - - 54.356
+      - 17.018
+  - - - 36.576
+      - 33.528
+    - - 36.576
+      - 17.018
+  - - - 36.576
+      - 33.528
+    - - 54.356
+      - 33.528
+  - - - 54.356
+      - 0.0
+    - - 36.576
+      - 0.0
+  - - - 54.356
+      - 0.0
+    - - 54.356
+      - 16.51
+  - - - 54.356
+      - 17.018
+    - - 54.356
+      - 33.528
+  - - - 54.864
+      - 0.0
+    - - 54.864
+      - 16.51
+  - - - 54.864
+      - 16.51
+    - - 76.454
+      - 16.51
+  - - - 54.864
+      - 17.018
+    - - 76.454
+      - 17.018
+  - - - 54.864
+      - 33.528
+    - - 54.864
+      - 17.018
+  - - - 76.454
+      - 0.0
+    - - 54.864
+      - 0.0
+  - - - 76.454
+      - 16.51
+    - - 76.454
+      - 0.0
+  - - - 76.454
+      - 17.018
+    - - 76.454
+      - 33.528
+  - - - 76.454
+      - 33.528
+    - - 54.864
+      - 33.528
+  holes:
+  - reference: U2
+    role: locating
+    x: 70.104
+    y: 25.908
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: 2_6_N$1
+    net: 2_6_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 59.055
+    y: 2.54
+  - reference: JP13
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 19.558
+  - reference: JP13
+    pin: '2'
+    name: 2_7_N$2
+    net: 2_7_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 19.558
+  - reference: JP13
+    pin: '3'
+    name: 2_7_N$2
+    net: 2_7_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 19.558
+  - reference: JP13
+    pin: '4'
+    name: 2_7_N$3
+    net: 2_7_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 19.558
+  - reference: JP12
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 64.135
+    y: 2.54
+  - reference: JP12
+    pin: '2'
+    name: 2_6_N$2
+    net: 2_6_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 2.54
+  - reference: JP12
+    pin: '3'
+    name: 2_6_N$2
+    net: 2_6_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 69.215
+    y: 2.54
+  - reference: JP12
+    pin: '4'
+    name: 2_6_N$3
+    net: 2_6_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 71.755
+    y: 2.54
+  - reference: JP18
+    pin: '1'
+    name: 2_3_N$3
+    net: 2_3_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 11.43
+  - reference: JP18
+    pin: '2'
+    name: 2_3_N$1
+    net: 2_3_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 44.196
+    y: 11.43
+  - reference: JP8
+    pin: '1'
+    name: 1_N$1
+    net: 1_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 57.404
+    y: 32.258
+  - reference: JP6
+    pin: '1'
+    name: 2_5_N$1
+    net: 2_5_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 20.828
+    y: 19.558
+  - reference: JP14
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.908
+    y: 19.558
+  - reference: JP14
+    pin: '2'
+    name: 2_5_N$2
+    net: 2_5_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 19.558
+  - reference: JP14
+    pin: '3'
+    name: 2_5_N$2
+    net: 2_5_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 30.988
+    y: 19.558
+  - reference: JP14
+    pin: '4'
+    name: 2_5_N$3
+    net: 2_5_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 33.528
+    y: 19.558
+  - reference: JP9
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 2.54
+  - reference: JP9
+    pin: '2'
+    name: 2_1_N$2
+    net: 2_1_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: JP9
+    pin: '3'
+    name: 2_1_N$2
+    net: 2_1_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.54
+  - reference: JP9
+    pin: '4'
+    name: 2_1_N$3
+    net: 2_1_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.54
+  - reference: JP10
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.908
+    y: 2.54
+  - reference: JP10
+    pin: '2'
+    name: 2_2_N$2
+    net: 2_2_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 2.54
+  - reference: JP10
+    pin: '3'
+    name: 2_2_N$2
+    net: 2_2_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 30.988
+    y: 2.54
+  - reference: JP10
+    pin: '4'
+    name: 2_2_N$3
+    net: 2_2_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 33.528
+    y: 2.54
+  - reference: JP7
+    pin: '1'
+    name: 2_4_N$1
+    net: 2_4_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 19.558
+  - reference: JP2
+    pin: '1'
+    name: 2_2_N$1
+    net: 2_2_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 20.828
+    y: 2.54
+  - reference: JP1
+    pin: '1'
+    name: 2_1_N$1
+    net: 2_1_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: JP5
+    pin: '1'
+    name: 2_7_N$1
+    net: 2_7_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 19.558
+  - reference: JP11
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 44.196
+    y: 2.54
+  - reference: JP11
+    pin: '2'
+    name: 2_3_N$2
+    net: 2_3_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 2.54
+  - reference: JP11
+    pin: '3'
+    name: 2_3_N$2
+    net: 2_3_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 2.54
+  - reference: JP11
+    pin: '4'
+    name: 2_3_N$3
+    net: 2_3_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 2.54
+  - reference: JP3
+    pin: '1'
+    name: 2_3_N$1
+    net: 2_3_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 2.54
+  - reference: JP19
+    pin: '1'
+    name: 2_4_N$2
+    net: 2_4_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 28.448
+  - reference: JP19
+    pin: '2'
+    name: 2_4_N$1
+    net: 2_4_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 44.196
+    y: 28.448
+  - reference: JP16
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 57.404
+    y: 27.178
+  - reference: JP16
+    pin: '2'
+    name: 1_N$3
+    net: 1_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 57.404
+    y: 24.638
+  - reference: JP16
+    pin: '3'
+    name: 1_N$3
+    net: 1_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 57.404
+    y: 22.098
+  - reference: JP16
+    pin: '4'
+    name: 1_N$2
+    net: 1_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 57.404
+    y: 19.558
+  - reference: JP17
+    pin: '1'
+    name: 2_2_N$3
+    net: 2_2_N$3
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 11.43
+  - reference: JP17
+    pin: '2'
+    name: 2_2_N$1
+    net: 2_2_N$1
+    description: PCB net, function unverified
+    side: front
+    x: 25.908
+    y: 11.43
+  - reference: JP15
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 44.196
+    y: 19.558
+  - reference: JP15
+    pin: '2'
+    name: 2_4_N$2
+    net: 2_4_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 19.558
+  - reference: JP15
+    pin: '3'
+    name: 2_4_N$2
+    net: 2_4_N$2
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 19.558
+  - reference: JP15
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 51.816
+    y: 19.558
+# END generated CAD

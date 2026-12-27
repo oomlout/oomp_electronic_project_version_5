@@ -1,0 +1,439 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: solder_able_breadboard
+project_github_user: sparkfun
+project_github_repository: Solder-able_Breadboard
+project_github_url: https://github.com/sparkfun/Solder-able_Breadboard
+project_git_url: https://github.com/sparkfun/Solder-able_Breadboard.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: SIK-DIP-board
+project_file_path: hardware/SIK-DIP-board
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Verified bare board at d2f918f4d67f5cb8e67c62c3cb7ca51790675b15. Each strip and power rail is commoned. JP65 through
+  JP68 connect to the four plated corner standoffs. No fitted headers are specified.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references:
+- JP10
+- JP11
+- JP12
+- JP13
+- JP14
+- JP15
+- JP16
+- JP17
+- JP18
+- JP19
+- JP20
+- JP21
+- JP22
+- JP23
+- JP24
+- JP25
+- JP26
+- JP27
+- JP28
+- JP29
+- JP30
+- JP31
+- JP32
+- JP33
+- JP34
+- JP35
+- JP36
+- JP37
+- JP38
+- JP39
+- JP40
+- JP41
+- JP42
+- JP43
+- JP44
+- JP45
+- JP46
+- JP47
+- JP48
+- JP49
+- JP5
+- JP50
+- JP51
+- JP52
+- JP53
+- JP54
+- JP55
+- JP56
+- JP57
+- JP58
+- JP59
+- JP6
+- JP60
+- JP61
+- JP62
+- JP63
+- JP64
+- JP7
+- JP8
+- JP9
+- JP1
+- JP2
+- JP3
+- JP4
+- JP65
+- JP66
+- JP67
+- JP68
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sik_dip_board
+taxonomy_7: current
+project_board: sik_dip_board
+project_board_name: SIK DIP board
+project_board_url: https://github.com/sparkfun/Solder-able_Breadboard/blob/master/hardware/SIK-DIP-board.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12070'
+  title: Solder-able Breadboard
+  product_url: https://www.sparkfun.com/products/12070
+project_board_features:
+- footprint: working-import-fps:1X05_NO_SILK
+  references:
+  - JP10
+  - JP11
+  - JP12
+  - JP13
+  - JP14
+  - JP15
+  - JP16
+  - JP17
+  - JP18
+  - JP19
+  - JP20
+  - JP21
+  - JP22
+  - JP23
+  - JP24
+  - JP25
+  - JP26
+  - JP27
+  - JP28
+  - JP29
+  - JP30
+  - JP31
+  - JP32
+  - JP33
+  - JP34
+  - JP35
+  - JP36
+  - JP37
+  - JP38
+  - JP39
+  - JP40
+  - JP41
+  - JP42
+  - JP43
+  - JP44
+  - JP45
+  - JP46
+  - JP47
+  - JP48
+  - JP49
+  - JP5
+  - JP50
+  - JP51
+  - JP52
+  - JP53
+  - JP54
+  - JP55
+  - JP56
+  - JP57
+  - JP58
+  - JP59
+  - JP6
+  - JP60
+  - JP61
+  - JP62
+  - JP63
+  - JP64
+  - JP7
+  - JP8
+  - JP9
+  reason: Five commoned holes in the prototyping grid.
+  common_net: true
+- footprint: working-import-fps:1X29_NO_SILK
+  references:
+  - JP1
+  - JP2
+  - JP3
+  - JP4
+  reason: Commoned power rail.
+  common_net: true
+- footprint: working-import-fps:1X01NS
+  references:
+  - JP65
+  - JP66
+  - JP67
+  - JP68
+  reason: Tie point on the plated corner standoff net.
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 92ffed169390fcaa4a543b31417cdf84fd0e51f38c9c3a2b39aab571404d99b2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 91c53aef666ca83657024ae131b11e4d30cb62fbce6366b3ae4817bb9a2a7786
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components: []
+  status: ready
+  width: 93.98
+  height: 63.5
+  thickness: 1.6
+  origin:
+  - 163.0045
+  - 116.7511
+  outline:
+  - - - 0.0
+      - 2.3221
+    - - 0.0
+      - 61.1779
+  - - - 0.0
+      - 2.3221
+    - - 0.0
+      - 2.3221
+    - - 0.0079
+      - 2.1303
+    - - 0.0317
+      - 1.9399
+    - - 0.0711
+      - 1.7521
+    - - 0.1258
+      - 1.5681
+    - - 0.1956
+      - 1.3893
+    - - 0.2799
+      - 1.2169
+    - - 0.3781
+      - 1.052
+    - - 0.4896
+      - 0.8958
+    - - 0.6137
+      - 0.7494
+    - - 0.7494
+      - 0.6137
+    - - 0.8958
+      - 0.4896
+    - - 1.052
+      - 0.3781
+    - - 1.2169
+      - 0.2799
+    - - 1.3893
+      - 0.1956
+    - - 1.5681
+      - 0.1258
+    - - 1.7521
+      - 0.0711
+    - - 1.9399
+      - 0.0317
+    - - 2.1303
+      - 0.0079
+    - - 2.3221
+      - 0.0
+    - - 2.3221
+      - 0.0
+  - - - 2.3221
+      - 63.5
+    - - 2.3221
+      - 63.5
+    - - 2.1303
+      - 63.4921
+    - - 1.9399
+      - 63.4683
+    - - 1.7521
+      - 63.4289
+    - - 1.5681
+      - 63.3742
+    - - 1.3893
+      - 63.3044
+    - - 1.2169
+      - 63.2201
+    - - 1.052
+      - 63.1219
+    - - 0.8958
+      - 63.0104
+    - - 0.7494
+      - 62.8863
+    - - 0.6137
+      - 62.7506
+    - - 0.4896
+      - 62.6042
+    - - 0.3781
+      - 62.448
+    - - 0.2799
+      - 62.2831
+    - - 0.1956
+      - 62.1107
+    - - 0.1258
+      - 61.9319
+    - - 0.0711
+      - 61.7479
+    - - 0.0317
+      - 61.5601
+    - - 0.0079
+      - 61.3697
+    - - 0.0
+      - 61.1779
+    - - 0.0
+      - 61.1779
+  - - - 2.3221
+      - 63.5
+    - - 91.6579
+      - 63.5
+  - - - 91.6579
+      - 0.0
+    - - 2.3221
+      - 0.0
+  - - - 91.6579
+      - 0.0
+    - - 91.6579
+      - 0.0
+    - - 91.8497
+      - 0.0079
+    - - 92.0401
+      - 0.0317
+    - - 92.2279
+      - 0.0711
+    - - 92.4119
+      - 0.1258
+    - - 92.5907
+      - 0.1956
+    - - 92.7631
+      - 0.2799
+    - - 92.928
+      - 0.3781
+    - - 93.0842
+      - 0.4896
+    - - 93.2306
+      - 0.6137
+    - - 93.3663
+      - 0.7494
+    - - 93.4904
+      - 0.8958
+    - - 93.6019
+      - 1.052
+    - - 93.7001
+      - 1.2169
+    - - 93.7844
+      - 1.3893
+    - - 93.8542
+      - 1.5681
+    - - 93.9089
+      - 1.7521
+    - - 93.9483
+      - 1.9399
+    - - 93.9721
+      - 2.1303
+    - - 93.98
+      - 2.3221
+    - - 93.98
+      - 2.3221
+  - - - 93.98
+      - 61.1779
+    - - 93.98
+      - 61.1779
+    - - 93.9721
+      - 61.3697
+    - - 93.9483
+      - 61.5601
+    - - 93.9089
+      - 61.7479
+    - - 93.8542
+      - 61.9319
+    - - 93.7844
+      - 62.1107
+    - - 93.7001
+      - 62.2831
+    - - 93.6019
+      - 62.448
+    - - 93.4904
+      - 62.6042
+    - - 93.3663
+      - 62.7506
+    - - 93.2306
+      - 62.8863
+    - - 93.0842
+      - 63.0104
+    - - 92.928
+      - 63.1219
+    - - 92.7631
+      - 63.2201
+    - - 92.5907
+      - 63.3044
+    - - 92.4119
+      - 63.3742
+    - - 92.2279
+      - 63.4289
+    - - 92.0401
+      - 63.4683
+    - - 91.8497
+      - 63.4921
+    - - 91.6579
+      - 63.5
+    - - 91.6579
+      - 63.5
+  - - - 93.98
+      - 61.1779
+    - - 93.98
+      - 2.3221
+  holes:
+  - reference: S3
+    role: mounting
+    x: 3.81
+    y: 59.69
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: S1
+    role: mounting
+    x: 3.81
+    y: 3.81
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: S2
+    role: mounting
+    x: 90.17
+    y: 3.81
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: S4
+    role: mounting
+    x: 90.17
+    y: 59.69
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins: []
+# END generated CAD

@@ -1,0 +1,232 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: red_bot_buzzer
+project_github_user: sparkfun
+project_github_repository: RedBot_Buzzer
+project_github_url: https://github.com/sparkfun/RedBot_Buzzer
+project_git_url: https://github.com/sparkfun/RedBot_Buzzer.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: RedBot_Buzzer
+project_file_path: Hardware/RedBot_Buzzer
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: red_bot_buzzer
+taxonomy_7: current
+project_board: red_bot_buzzer
+project_board_name: Red Bot Buzzer
+project_board_url: https://github.com/sparkfun/RedBot_Buzzer/blob/master/Hardware/RedBot_Buzzer.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12567'
+  title: RedBot Buzzer Board
+  product_url: https://www.sparkfun.com/products/12567
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7012ab1321088a4510c95d5c84cb45396a4fb686634ed7f1562d9a4a4c7ae6f8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 23b80d3ed6a6adce4ca5a5d6a1fb419f5fa458fb1fdd852f2d557f20f03598fe
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: B1
+    value: Buzzer
+    footprint: working-import-fps:BUZZER-CCV
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: 1x3 RA Female .1"
+    footprint: working-import-fps:1X03_SMD_RA_FEMALE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 11.43
+      - 0.0
+  - - - 8.89
+      - 12.7
+    - - 12.7
+      - 8.89
+  - - - 8.89
+      - 25.4
+    - - 0.0
+      - 25.4
+  - - - 8.89
+      - 25.4
+    - - 8.89
+      - 12.7
+  - - - 11.43
+      - 0.0
+    - - 11.43
+      - 0.0
+    - - 11.5349
+      - 0.0043
+    - - 11.639
+      - 0.0173
+    - - 11.7418
+      - 0.0389
+    - - 11.8424
+      - 0.0688
+    - - 11.9402
+      - 0.107
+    - - 12.0345
+      - 0.1531
+    - - 12.1246
+      - 0.2068
+    - - 12.2101
+      - 0.2678
+    - - 12.2901
+      - 0.3356
+    - - 12.3644
+      - 0.4099
+    - - 12.4322
+      - 0.4899
+    - - 12.4932
+      - 0.5754
+    - - 12.5469
+      - 0.6655
+    - - 12.593
+      - 0.7598
+    - - 12.6312
+      - 0.8576
+    - - 12.6611
+      - 0.9582
+    - - 12.6827
+      - 1.061
+    - - 12.6957
+      - 1.1651
+    - - 12.7
+      - 1.27
+    - - 12.7
+      - 1.27
+  - - - 12.7
+      - 1.27
+    - - 12.7
+      - 8.89
+  holes:
+  - reference: B1
+    role: locating
+    x: 10.25
+    y: 4.1
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 4.1
+    y: 10.25
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 13.73
+  - reference: JP1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.445
+    y: 13.73
+  - reference: JP1
+    pin: '3'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 6.985
+    y: 13.73
+# END generated CAD

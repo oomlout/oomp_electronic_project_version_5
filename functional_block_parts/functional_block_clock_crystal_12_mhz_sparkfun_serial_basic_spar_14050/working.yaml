@@ -1,0 +1,57 @@
+id: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050
+name_readable: clock / crystal / 12 mhz / sparkfun / serial basic / spar 14050
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: clock
+taxonomy_3: crystal
+taxonomy_4: 12_mhz
+taxonomy_5: sparkfun
+taxonomy_6: serial_basic
+taxonomy_7: spar_14050
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+  block: B7
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_14050
+role_values:
+- 12MHz
+- 10pF
+- 10pF
+component_selection: 7796dcfabdd24e47
+resistor_symmetric_key: 0cce5730be873219
+layouts:
+- name: layout_001
+  placement_key: 7b5f084771c9e875
+  examples:
+  - project: dac161
+    source_name: spar_14050
+    evidence: project_products
+    block: B7
+    topology_key: bb8100b89d1fe16f
+    circuit_key: 0cce5730be873219
+    terminals:
+      GND:
+      - Y2.2
+      - Y2.4
+      - C4.1
+      - C5.1
+      Net-(U2-XI):
+      - Y2.1
+      - C4.2
+      Net-(U2-XO):
+      - Y2.3
+      - C5.2
+ideal: null
+representative:
+  example: dac161/B7
+  part: functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050
+  title: Serial Basic CH340G
+  block: 12 MHz clock
+  layout: layout_001
+  source: spar_14050
+  preview: parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp
+board_count: 1

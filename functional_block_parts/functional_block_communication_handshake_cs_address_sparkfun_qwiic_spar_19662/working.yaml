@@ -1,0 +1,109 @@
+id: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_19662
+name_readable: communication / handshake / cs address / sparkfun / qwiic / spar 19662
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_handshake_cs_address_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: handshake
+taxonomy_4: cs_address
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_19662
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current
+  block: B3
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current
+  block: B3
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_19662
+role_values:
+- ADR
+- 10k
+- 10k
+component_selection: 450a1c6837d657e4
+resistor_symmetric_key: 46244bdf3503c51a
+layouts:
+- name: layout_001
+  placement_key: 19fdefc679f8701b
+  examples:
+  - project: 0c4fe4
+    source_name: spar_19662
+    evidence: README.upstream.md
+    block: B3
+    topology_key: 90af8a24ccfc3994
+    circuit_key: d429578eb73fdfed
+    terminals:
+      Net-(JP1-Pad1):
+      - JP1.1
+      - R4.2
+      Net-(JP1-Pad3):
+      - JP1.3
+      - R3.1
+      SDO/ADR:
+      - JP1.2
+      VDD:
+      - R3.2
+      GND:
+      - R4.1
+    source_selection:
+    - ref: JP1
+      footprint: working:SMT-JUMPER_3_1-NC_TRACE_SILK
+      value: ADR
+      oomp_id: null
+    - ref: R3
+      footprint: working-import-fps:0603
+      value: 10k
+      oomp_id: electronic_resistor_0603_10000_ohm
+    - ref: R4
+      footprint: working-import-fps:0603
+      value: 10k
+      oomp_id: electronic_resistor_0603_10000_ohm
+- name: layout_002
+  placement_key: b61a09149be327e8
+  examples:
+  - project: fc6419
+    source_name: spar_19833
+    evidence: README.upstream.md
+    block: B3
+    topology_key: 90af8a24ccfc3994
+    circuit_key: d429578eb73fdfed
+    terminals:
+      Net-(JP1-Pad1):
+      - JP1.1
+      - R4.2
+      Net-(JP1-Pad3):
+      - JP1.3
+      - R3.1
+      SDO/ADR:
+      - JP1.2
+      VDD:
+      - R3.2
+      GND:
+      - R4.1
+    source_selection:
+    - ref: JP1
+      footprint: working:SMT-JUMPER_3_1-NC_TRACE_SILK
+      value: ADR
+      oomp_id: null
+    - ref: R3
+      footprint: working-import-fps:0402-TIGHT
+      value: 10K
+      oomp_id: electronic_resistor_0402_10000_ohm
+    - ref: R4
+      footprint: working-import-fps:0402-TIGHT
+      value: 10K
+      oomp_id: electronic_resistor_0402_10000_ohm
+ideal: null
+representative:
+  example: 0c4fe4/B3
+  part: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_19662
+  title: SparkFun BMP384
+  block: Address select
+  layout: layout_001
+  source: spar_19662
+  preview: parts/functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp
+board_count: 2

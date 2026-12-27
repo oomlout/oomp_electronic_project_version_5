@@ -1,0 +1,883 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: wi_fi_shield_da16200
+project_github_user: sparkfun
+project_github_repository: WiFi_Shield-DA16200
+project_github_url: https://github.com/sparkfun/WiFi_Shield-DA16200
+project_git_url: https://github.com/sparkfun/WiFi_Shield-DA16200.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun WiFi Shield - DA16200
+project_file_path: Hardware/SparkFun WiFi Shield - DA16200
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- B1 is the Arduino R3 interface. 20 of its 32 positions have a board net. The reserved NC position has a physical
+  pad and no mapped symbol pin.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_wi_fi_shield_da16200
+taxonomy_7: current
+project_board: spark_fun_wi_fi_shield_da16200
+project_board_name: Spark Fun Wi Fi Shield DA16200
+project_board_url: https://github.com/sparkfun/WiFi_Shield-DA16200/blob/main/Hardware/SparkFun%20WiFi%20Shield%20-%20DA16200.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  B1:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: Board net ARD_RESET to S2.3
+      3.3V:
+        name: 3.3V
+        description: To MEAS.2, MEAS.4 via N$1
+      5V:
+        name: 5V
+        description: Unused on this board
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Unused on this board
+      A0:
+        name: A0
+        description: Unused on this board
+      A1:
+        name: A1
+        description: Unused on this board
+      A2:
+        name: A2
+        description: Unused on this board
+      A3:
+        name: A3
+        description: Unused on this board
+      A4:
+        name: A4
+        description: Unused on this board
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: Board net ARD_HW_RX to S1.1
+      TX:
+        name: TX
+        description: Board net ARD_HW_TX to S1.4
+      D2:
+        name: D2
+        description: Board net GPIOA11 to U1.22
+      D3:
+        name: D3
+        description: Board net ARD_GPIOA10 to JP6.3
+      D4:
+        name: D4
+        description: Board net RTC_PWR_KEY
+      D5:
+        name: D5
+        description: Board net RTC_WAKE1
+      D6:
+        name: D6
+        description: Unused on this board
+      D7:
+        name: D7
+        description: Board net GPIOA7
+      D8:
+        name: D8
+        description: Board net ARD_SW_RX to S1.3
+      D9:
+        name: D9
+        description: Board net ARD_SW_TX to S1.6
+      D10:
+        name: D10
+        description: Board net SPI_CS to JP4.3
+      D11:
+        name: D11
+        description: Board net SPI_COPI to JP3.3
+      D12:
+        name: D12
+        description: Board net SPI_CIPO to JP2.3
+      D13:
+        name: D13
+        description: Board net SPI_SCK to JP5.3
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: Unused on this board
+      SDA:
+        name: SDA
+        description: Board net ARD_SDA
+      SCL:
+        name: SCL
+        description: Board net ARD_SCL
+      IOREF:
+        name: IOREF
+        description: Unused on this board
+      NC:
+        name: NC
+        description: Reserved position, no symbol pin
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8134cc16b36a11f2f225ef9eb3f5e200029284336b200d5bf78665e14cde188e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f1e38c376cc7a7afaed1e11f6552bfe0c219c2a9dde1c0a1290984f3e21bf672
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R7
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R8
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: S3
+    value: ''
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: B1
+    value: ARDUINO_UNO_R3_SHIELD
+    footprint: working-import-fps:UNO_R3_SHIELD_NOLABELS_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: S2
+    value: Reset
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: J3
+    value: QWIIC_RA
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R6
+    value: '200'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: J5
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X06_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:1X08_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: U1
+    value: DA16200MOD
+    footprint: working-import-fps:XCVR_DA16200MOD-AAC4WA32
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: J1
+    value: CORTEX_JTAG_DEBUG
+    footprint: working-import-fps:2X5-PTH-1.27MM-NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: S1
+    value: DPDT
+    footprint: working-import-fps:SWITCH_DPDT_SMD_AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  status: ready
+  width: 59.69
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 180.1495
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 50.8
+  - - - 0.0
+      - 50.8
+    - - 2.54
+      - 53.34
+  - - - 2.54
+      - 0.0
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 53.34
+    - - 57.15
+      - 53.34
+  - - - 55.88
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 57.15
+      - 1.27
+    - - 55.88
+      - 0.0
+  - - - 57.15
+      - 12.7
+    - - 57.15
+      - 1.27
+  - - - 57.15
+      - 50.8
+    - - 59.69
+      - 48.26
+  - - - 57.15
+      - 53.34
+    - - 57.15
+      - 50.8
+  - - - 59.69
+      - 15.24
+    - - 57.15
+      - 12.7
+  - - - 59.69
+      - 48.26
+    - - 59.69
+      - 15.24
+  holes:
+  - reference: S1
+    role: locating
+    x: 39.6
+    y: 11.6205
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 36.6
+    y: 11.6205
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  pins:
+  - reference: B1
+    pin: 3.3V
+    name: 3.3V
+    net: N$1
+    description: To MEAS.2, MEAS.4 via N$1
+    side: front
+    x: 26.67
+    y: 50.8
+  - reference: B1
+    pin: 5V
+    name: 5V
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 29.21
+    y: 51.054
+  - reference: B1
+    pin: A0
+    name: A0
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 41.91
+    y: 51.054
+  - reference: B1
+    pin: A1
+    name: A1
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 44.45
+    y: 50.8
+  - reference: B1
+    pin: A2
+    name: A2
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 46.99
+    y: 51.054
+  - reference: B1
+    pin: A3
+    name: A3
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 49.53
+    y: 50.8
+  - reference: B1
+    pin: A4
+    name: A4
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 52.07
+    y: 51.054
+  - reference: B1
+    pin: A5
+    name: A5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 54.61
+    y: 50.8
+  - reference: B1
+    pin: AREF
+    name: AREF
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 15.24
+    y: 2.286
+  - reference: B1
+    pin: D2
+    name: D2
+    net: GPIOA11
+    description: Board net GPIOA11 to U1.22
+    side: front
+    x: 49.53
+    y: 2.54
+  - reference: B1
+    pin: D3
+    name: D3
+    net: ARD_GPIOA10
+    description: Board net ARD_GPIOA10 to JP6.3
+    side: front
+    x: 46.99
+    y: 2.286
+  - reference: B1
+    pin: D4
+    name: D4
+    net: RTC_PWR_KEY
+    description: Board net RTC_PWR_KEY
+    side: front
+    x: 44.45
+    y: 2.54
+  - reference: B1
+    pin: D5
+    name: D5
+    net: RTC_WAKE1
+    description: Board net RTC_WAKE1
+    side: front
+    x: 41.91
+    y: 2.286
+  - reference: B1
+    pin: D6
+    name: D6
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 39.37
+    y: 2.54
+  - reference: B1
+    pin: D7
+    name: D7
+    net: GPIOA7
+    description: Board net GPIOA7
+    side: front
+    x: 36.83
+    y: 2.286
+  - reference: B1
+    pin: D8
+    name: D8
+    net: ARD_SW_RX
+    description: Board net ARD_SW_RX to S1.3
+    side: front
+    x: 33.02
+    y: 2.54
+  - reference: B1
+    pin: D9
+    name: D9
+    net: ARD_SW_TX
+    description: Board net ARD_SW_TX to S1.6
+    side: front
+    x: 30.48
+    y: 2.286
+  - reference: B1
+    pin: D10
+    name: D10
+    net: SPI_CS
+    description: Board net SPI_CS to JP4.3
+    side: front
+    x: 27.94
+    y: 2.54
+  - reference: B1
+    pin: D11
+    name: D11
+    net: SPI_COPI
+    description: Board net SPI_COPI to JP3.3
+    side: front
+    x: 25.4
+    y: 2.286
+  - reference: B1
+    pin: D12
+    name: D12
+    net: SPI_CIPO
+    description: Board net SPI_CIPO to JP2.3
+    side: front
+    x: 22.86
+    y: 2.54
+  - reference: B1
+    pin: D13
+    name: D13
+    net: SPI_SCK
+    description: Board net SPI_SCK to JP5.3
+    side: front
+    x: 20.32
+    y: 2.286
+  - reference: B1
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 31.75
+    y: 50.8
+  - reference: B1
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 34.29
+    y: 51.054
+  - reference: B1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 17.78
+    y: 2.54
+  - reference: B1
+    pin: IOREF
+    name: IOREF
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 21.59
+    y: 50.8
+  - reference: B1
+    pin: NC
+    name: NC
+    net: ''
+    description: Reserved position, no symbol pin
+    side: front
+    x: 19.05
+    y: 51.054
+  - reference: B1
+    pin: RES
+    name: RESET
+    net: ARD_RESET
+    description: Board net ARD_RESET to S2.3
+    side: front
+    x: 24.13
+    y: 51.054
+  - reference: B1
+    pin: RX
+    name: RX
+    net: ARD_HW_RX
+    description: Board net ARD_HW_RX to S1.1
+    side: front
+    x: 54.61
+    y: 2.54
+  - reference: B1
+    pin: SCL
+    name: SCL
+    net: ARD_SCL
+    description: Board net ARD_SCL
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: B1
+    pin: SDA
+    name: SDA
+    net: ARD_SDA
+    description: Board net ARD_SDA
+    side: front
+    x: 12.7
+    y: 2.54
+  - reference: B1
+    pin: TX
+    name: TX
+    net: ARD_HW_TX
+    description: Board net ARD_HW_TX to S1.4
+    side: front
+    x: 52.07
+    y: 2.286
+  - reference: B1
+    pin: VIN
+    name: VIN
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 36.83
+    y: 50.8
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.6435
+    y: 6.0325
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.6435
+    y: 6.0325
+  - reference: J3
+    pin: '3'
+    name: ARD_SDA
+    net: ARD_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.6435
+    y: 6.0325
+  - reference: J3
+    pin: '4'
+    name: ARD_SCL
+    net: ARD_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 3.6435
+    y: 6.0325
+  - reference: J5
+    pin: '1'
+    name: HDR_GPIOA3
+    net: HDR_GPIOA3
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 36.83
+  - reference: J5
+    pin: '2'
+    name: HDR_GPIOA2
+    net: HDR_GPIOA2
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 39.37
+  - reference: J5
+    pin: '3'
+    name: HDR_GPIOA1
+    net: HDR_GPIOA1
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 41.91
+  - reference: J5
+    pin: '4'
+    name: HDR_GPIOA0
+    net: HDR_GPIOA0
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 44.45
+  - reference: J2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: J2
+    pin: '2'
+    name: U0TXO
+    net: U0TXO
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: J2
+    pin: '3'
+    name: U0RXI
+    net: U0RXI
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: J2
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 17.78
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 20.32
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 22.86
+  - reference: J4
+    pin: '1'
+    name: HDR_RTC_WAKE2
+    net: HDR_RTC_WAKE2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 49.53
+  - reference: J4
+    pin: '2'
+    name: HDR_GPIOA6
+    net: HDR_GPIOA6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 46.99
+  - reference: J4
+    pin: '3'
+    name: HDR_GPIOA10
+    net: HDR_GPIOA10
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 44.45
+  - reference: J4
+    pin: '4'
+    name: HDR_GPIOC6
+    net: HDR_GPIOC6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 41.91
+  - reference: J4
+    pin: '5'
+    name: HDR_GPIOC7
+    net: HDR_GPIOC7
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 39.37
+  - reference: J4
+    pin: '6'
+    name: HDR_GPIOC8
+    net: HDR_GPIOC8
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 36.83
+  - reference: J4
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 34.29
+  - reference: J4
+    pin: '8'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 31.75
+  - reference: J1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 32.639
+    y: 31.5595
+  - reference: J1
+    pin: '2'
+    name: TMS
+    net: TMS
+    description: PCB net, function unverified
+    side: front
+    x: 31.369
+    y: 31.5595
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.639
+    y: 30.2895
+  - reference: J1
+    pin: '4'
+    name: TCLK
+    net: TCLK
+    description: PCB net, function unverified
+    side: front
+    x: 31.369
+    y: 30.2895
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.639
+    y: 29.0195
+  - reference: J1
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.369
+    y: 29.0195
+  - reference: J1
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 32.639
+    y: 27.7495
+  - reference: J1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.369
+    y: 27.7495
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.639
+    y: 26.4795
+  - reference: J1
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.369
+    y: 26.4795
+# END generated CAD

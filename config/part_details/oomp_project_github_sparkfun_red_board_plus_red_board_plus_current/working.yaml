@@ -1,0 +1,1495 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: red_board_plus
+project_github_user: sparkfun
+project_github_repository: RedBoard_Plus
+project_github_url: https://github.com/sparkfun/RedBoard_Plus
+project_git_url: https://github.com/sparkfun/RedBoard_Plus.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: RedBoard_Plus
+project_file_path: Hardware/RedBoard_Plus
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: red_board_plus
+taxonomy_7: current
+project_board: red_board_plus
+project_board_name: Red Board Plus
+project_board_url: https://github.com/sparkfun/RedBoard_Plus/blob/main/Hardware/RedBoard_Plus.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '18158'
+  title: SparkFun RedBoard Plus
+  product_url: https://www.sparkfun.com/products/18158
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 536536a26542be66881819f9ec419b5345778e069f317270341ffbcfb6dd8494
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 533e4df5b1201917bc0671430bbb5f7031653ecc2a90c7884f754e9de45b538f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C10
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP11
+    value: JP11
+    footprint: working-import-fps:1X08_SMD_COMBINED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 5.1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: C12
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R11
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: Y2
+    value: 12MHz
+    footprint: working-import-fps:CRYSTAL-SMD-3.2X2.5MM
+    side: front
+    status: matched
+    oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf
+    candidate: null
+  - reference: C5
+    value: 47uF
+    footprint: working-import-fps:PANASONIC_D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R15
+    value: '240'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_240_ohm
+    candidate: null
+  - reference: R5
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: D1
+    value: 1A/40V/500mV
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: USB Female Type C Connector
+    footprint: working-import-fps:USB-C-16P-2LAYER-PADS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: JP10
+    value: ''
+    footprint: working-import-fps:1X08_SMD_COMBINED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C15
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+  - reference: R8
+    value: 5.1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: J3
+    value: 5.5x2.1mm Barrel
+    footprint: working-import-fps:POWER_JACK_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: '715'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_715_ohm
+    candidate: null
+  - reference: R16
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C17
+    value: 10nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: J2
+    value: ISP
+    footprint: working-import-fps:2X3_SMT_POSTS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: LED2
+    value: GREEN
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_green
+    candidate: null
+  - reference: LED1
+    value: Blue
+    footprint: working-import-fps:LED-1206-HIDDENSILK
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_blue
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: Y1
+    value: 16MHz
+    footprint: working-import-fps:RESONATOR-SMD-3.2X1.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: D2
+    value: GREEN
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_green
+    candidate: null
+  - reference: D3
+    value: YELLOW
+    footprint: working-import-fps:LED-1206-HIDDENSILK
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_yellow
+    candidate: null
+  - reference: C7
+    value: 10pF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+  - reference: C16
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C18
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U4
+    value: ATMEGA328P_TQFP
+    footprint: working-import-fps:TQFP32-08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: S1
+    value: Tall Switch
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: 310mA/60V/1.6Ω
+    footprint: working-import-fps:SOT323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 20V/4.2A/52mΩ/1.4W
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: S2
+    value: ''
+    footprint: working-import-fps:SWITCH_DPDT_SMD_AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC3
+    value: LM1117
+    footprint: working-import-fps:SOT223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F2
+    value: 6V/2A
+    footprint: working-import-fps:1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 10pF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: J4
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP13
+    value: ''
+    footprint: working-import-fps:1X06_SMD_STRAIGHT_COMBO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X10_SMD_COMBINED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: 310mA/60V/1.6Ω
+    footprint: working-import-fps:SOT323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C8
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: CH340G
+    footprint: working-import-fps:SO016
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  status: ready
+  width: 68.58
+  height: 58.42
+  thickness: 1.6
+  origin:
+  - 175.7045
+  - 119.2911
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 64.516
+      - 0.0
+  - - - 0.0
+      - 58.42
+    - - 0.0
+      - 0.0
+  - - - 64.516
+      - 0.0
+    - - 66.04
+      - 1.524
+  - - - 66.04
+      - 1.524
+    - - 66.04
+      - 15.494
+  - - - 66.04
+      - 15.494
+    - - 68.58
+      - 18.034
+  - - - 66.04
+      - 53.34
+    - - 66.04
+      - 58.42
+  - - - 66.04
+      - 58.42
+    - - 0.0
+      - 58.42
+  - - - 68.58
+      - 18.034
+    - - 68.58
+      - 50.8
+  - - - 68.58
+      - 50.8
+    - - 66.04
+      - 53.34
+  holes:
+  - reference: JP4
+    role: locating
+    x: 66.04
+    y: 48.26
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: JP3
+    role: locating
+    x: 13.97
+    y: 53.34
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 4.905
+    y: 13.62
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 4.905
+    y: 19.4
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 2.032
+    y: 47.244
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 6.604
+    y: 47.244
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 64.77
+    y: 26.67
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 64.77
+    y: 29.21
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: JP5
+    role: locating
+    x: 66.04
+    y: 20.32
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 26.44
+    y: 40.64
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 29.44
+    y: 40.64
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: JP6
+    role: locating
+    x: 15.24
+    y: 5.08
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: JP11
+    pin: '1'
+    name: RX-I
+    net: RX-I
+    description: Serial receive (inferred)
+    side: front
+    x: 63.5
+    y: 6.73
+  - reference: JP11
+    pin: '2'
+    name: TX-O
+    net: TX-O
+    description: Serial transmit (inferred)
+    side: front
+    x: 60.96
+    y: 6.73
+  - reference: JP11
+    pin: '3'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 6.73
+  - reference: JP11
+    pin: '4'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 6.732
+  - reference: JP11
+    pin: '5'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 6.73
+  - reference: JP11
+    pin: '6'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 6.732
+  - reference: JP11
+    pin: '7'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 6.73
+  - reference: JP11
+    pin: '8'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 6.732
+  - reference: J1
+    pin: '1'
+    name: A6
+    net: A6
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 57.15
+  - reference: J1
+    pin: '2'
+    name: A7
+    net: A7
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 57.15
+  - reference: JP15
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.72
+    y: 57.15
+  - reference: JP15
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 57.15
+  - reference: JP15
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.64
+    y: 57.15
+  - reference: JP15
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 57.15
+  - reference: JP15
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 57.15
+  - reference: JP15
+    pin: '6'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 33.02
+    y: 57.15
+  - reference: JP15
+    pin: '7'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 57.15
+  - reference: JP15
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 57.15
+  - reference: J5
+    pin: A5
+    name: CC1
+    net: CC1
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 15.26
+  - reference: J5
+    pin: A6
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 16.26
+  - reference: J5
+    pin: A7
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 16.76
+  - reference: J5
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.01
+    y: 17.76
+  - reference: J5
+    pin: B5
+    name: CC2
+    net: CC2
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 18.26
+  - reference: J5
+    pin: B6
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 17.26
+  - reference: J5
+    pin: B7
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 15.76
+  - reference: J5
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.01
+    y: 14.76
+  - reference: J5
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.01
+    y: 13.285
+  - reference: J5
+    pin: GND2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.01
+    y: 19.735
+  - reference: J5
+    pin: SHLD1
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 5.435
+    y: 12.192
+  - reference: J5
+    pin: SHLD2
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 5.435
+    y: 20.828
+  - reference: J5
+    pin: SHLD3
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 1.255
+    y: 12.192
+  - reference: J5
+    pin: SHLD4
+    name: SHLD
+    net: SHLD
+    description: PCB net, function unverified
+    side: front
+    x: 1.255
+    y: 20.828
+  - reference: J5
+    pin: VBUS1
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 14.06
+  - reference: J5
+    pin: VBUS2
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 6.01
+    y: 18.96
+  - reference: JP10
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.72
+    y: 54.99
+  - reference: JP10
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 54.99
+  - reference: JP10
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.64
+    y: 54.99
+  - reference: JP10
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 54.992
+  - reference: JP10
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 54.99
+  - reference: JP10
+    pin: '6'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 33.02
+    y: 54.992
+  - reference: JP10
+    pin: '7'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 54.99
+  - reference: JP10
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 54.992
+  - reference: J3
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.032
+    y: 52.944
+  - reference: J3
+    pin: P$4
+    name: INSERT
+    net: INSERT
+    description: PCB net, function unverified
+    side: front
+    x: 8.132
+    y: 52.944
+  - reference: J3
+    pin: VIN0
+    name: PWRIN
+    net: PWRIN
+    description: PCB net, function unverified
+    side: front
+    x: 2.032
+    y: 41.544
+  - reference: J3
+    pin: VIN1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.132
+    y: 41.544
+  - reference: J2
+    pin: '1'
+    name: CIPO
+    net: CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 62.23
+    y: 25.4
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 67.31
+    y: 25.4
+  - reference: J2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 62.23
+    y: 27.94
+  - reference: J2
+    pin: '4'
+    name: COPI
+    net: COPI
+    description: PCB net, function unverified
+    side: front
+    x: 67.31
+    y: 27.94
+  - reference: J2
+    pin: '5'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 62.23
+    y: 30.48
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 67.31
+    y: 30.48
+  - reference: JP18
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 57.15
+  - reference: JP18
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 57.15
+  - reference: JP18
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 57.15
+  - reference: JP18
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 57.15
+  - reference: JP18
+    pin: '5'
+    name: A4/SDA
+    net: A4/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 60.96
+    y: 57.15
+  - reference: JP18
+    pin: '6'
+    name: A5/SCL
+    net: A5/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 63.5
+    y: 57.15
+  - reference: JP12
+    pin: '1'
+    name: A5/SCL
+    net: A5/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 18.796
+    y: 1.27
+  - reference: JP12
+    pin: '2'
+    name: A4/SDA
+    net: A4/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 21.336
+    y: 1.27
+  - reference: JP12
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 1.27
+  - reference: JP12
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.416
+    y: 1.27
+  - reference: JP12
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 28.956
+    y: 1.27
+  - reference: JP12
+    pin: '6'
+    name: CIPO
+    net: CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 31.496
+    y: 1.27
+  - reference: JP12
+    pin: '7'
+    name: COPI
+    net: COPI
+    description: PCB net, function unverified
+    side: front
+    x: 34.036
+    y: 1.27
+  - reference: JP12
+    pin: '8'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 36.576
+    y: 1.27
+  - reference: JP12
+    pin: '9'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 1.27
+  - reference: JP12
+    pin: '10'
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 41.656
+    y: 1.27
+  - reference: JP19
+    pin: '1'
+    name: RX-I
+    net: RX-I
+    description: Serial receive (inferred)
+    side: front
+    x: 63.5
+    y: 1.27
+  - reference: JP19
+    pin: '2'
+    name: TX-O
+    net: TX-O
+    description: Serial transmit (inferred)
+    side: front
+    x: 60.96
+    y: 1.27
+  - reference: JP19
+    pin: '3'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 1.27
+  - reference: JP19
+    pin: '4'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 1.27
+  - reference: JP19
+    pin: '5'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 1.27
+  - reference: JP19
+    pin: '6'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 1.27
+  - reference: JP19
+    pin: '7'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 1.27
+  - reference: JP19
+    pin: '8'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 1.27
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 40.87
+  - reference: J4
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 63.5
+    y: 39.87
+  - reference: J4
+    pin: '3'
+    name: LV_SDA
+    net: LV_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 63.5
+    y: 38.87
+  - reference: J4
+    pin: '4'
+    name: LV_SCL
+    net: LV_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 63.5
+    y: 37.87
+  - reference: JP13
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 54.99
+  - reference: JP13
+    pin: 1-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 50.8
+    y: 51.69
+  - reference: JP13
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 51.69
+  - reference: JP13
+    pin: 2-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 53.34
+    y: 54.99
+  - reference: JP13
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 54.99
+  - reference: JP13
+    pin: 3-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 55.88
+    y: 51.69
+  - reference: JP13
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 51.69
+  - reference: JP13
+    pin: 4-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 58.42
+    y: 54.99
+  - reference: JP13
+    pin: '5'
+    name: A4/SDA
+    net: A4/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 60.96
+    y: 54.99
+  - reference: JP13
+    pin: 5-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 60.96
+    y: 51.69
+  - reference: JP13
+    pin: '6'
+    name: A5/SCL
+    net: A5/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 63.5
+    y: 51.69
+  - reference: JP13
+    pin: 6-2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 63.5
+    y: 54.99
+  - reference: JP2
+    pin: 1A
+    name: A5/SCL
+    net: A5/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 18.796
+    y: 3.43
+  - reference: JP2
+    pin: 1B
+    name: A5/SCL
+    net: A5/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 18.796
+    y: 6.73
+  - reference: JP2
+    pin: 2A
+    name: A4/SDA
+    net: A4/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 21.336
+    y: 3.43
+  - reference: JP2
+    pin: 2B
+    name: A4/SDA
+    net: A4/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 21.336
+    y: 6.73
+  - reference: JP2
+    pin: 3A
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 3.43
+  - reference: JP2
+    pin: 3B
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 6.73
+  - reference: JP2
+    pin: 4A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.416
+    y: 3.43
+  - reference: JP2
+    pin: 4B
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.416
+    y: 6.73
+  - reference: JP2
+    pin: 5A
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 28.956
+    y: 3.43
+  - reference: JP2
+    pin: 5B
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 28.956
+    y: 6.73
+  - reference: JP2
+    pin: 6A
+    name: CIPO
+    net: CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 31.496
+    y: 3.43
+  - reference: JP2
+    pin: 6B
+    name: CIPO
+    net: CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 31.496
+    y: 6.73
+  - reference: JP2
+    pin: 7A
+    name: COPI
+    net: COPI
+    description: PCB net, function unverified
+    side: front
+    x: 34.036
+    y: 3.43
+  - reference: JP2
+    pin: 7B
+    name: COPI
+    net: COPI
+    description: PCB net, function unverified
+    side: front
+    x: 34.036
+    y: 6.73
+  - reference: JP2
+    pin: 8A
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 36.576
+    y: 3.43
+  - reference: JP2
+    pin: 8B
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 36.576
+    y: 6.73
+  - reference: JP2
+    pin: 9A
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 3.43
+  - reference: JP2
+    pin: 9B
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 6.73
+  - reference: JP2
+    pin: 10A
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 41.656
+    y: 3.43
+  - reference: JP2
+    pin: 10B
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 41.656
+    y: 6.73
+  - reference: JP14
+    pin: D+
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: back
+    x: 1.905
+    y: 17.399
+  - reference: JP14
+    pin: D-
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: back
+    x: 1.905
+    y: 15.621
+  - reference: JP14
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.905
+    y: 19.177
+  - reference: JP14
+    pin: VBUS
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: back
+    x: 1.905
+    y: 13.843
+# END generated CAD

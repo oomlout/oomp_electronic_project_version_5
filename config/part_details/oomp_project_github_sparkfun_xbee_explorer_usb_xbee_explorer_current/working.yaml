@@ -1,0 +1,535 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: xbee_explorer_usb
+project_github_user: sparkfun
+project_github_repository: XBee_Explorer_USB
+project_github_url: https://github.com/sparkfun/XBee_Explorer_USB
+project_git_url: https://github.com/sparkfun/XBee_Explorer_USB.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: XBee-Explorer
+project_file_path: Hardware/XBee-Explorer
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: xbee_explorer
+taxonomy_7: current
+project_board: xbee_explorer
+project_board_name: XBee Explorer
+project_board_url: https://github.com/sparkfun/XBee_Explorer_USB/blob/master/Hardware/XBee-Explorer.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11812'
+  title: SparkFun XBee Explorer USB
+  product_url: https://www.sparkfun.com/products/11812
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ff3b8a5c1d0ede5a63aa4e93d49c58c04b381672bb25c0a0482f4ad59b7e6cd2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fb4ff877537954f8566be52aa8d9b30ac0331fe600eb0fd6d0346b02f19c1eb8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D3
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R5
+    value: '27'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_27_ohm
+    candidate: null
+  - reference: U3
+    value: MIC5219 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP6
+    value: M111X11_NO_SILK
+    footprint: working-import-fps:1X11_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP5
+    value: M111X11_NO_SILK
+    footprint: working-import-fps:1X11_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: R7
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: D4
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: S2
+    value: Reset
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 47pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_pico_farad
+    candidate: null
+  - reference: R2
+    value: '27'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_27_ohm
+    candidate: null
+  - reference: R6
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C3
+    value: 47pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_pico_farad
+    candidate: null
+  - reference: X1
+    value: USBSMD
+    footprint: working-import-fps:USB-MINIB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: XBEE-1B3
+    footprint: working-import-fps:XBEE-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: FT231XS
+    footprint: working-import-fps:SSOP20_L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 35.56
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 192.2145
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 27.94
+  - - - 0.0
+      - 0.0
+    - - 35.56
+      - 0.0
+  - - - 0.0
+      - 27.94
+    - - 35.56
+      - 27.94
+  - - - 35.56
+      - 27.94
+    - - 35.56
+      - 0.0
+  holes:
+  - reference: U$11
+    role: locating
+    x: 33.02
+    y: 24.13
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 2.54
+    y: 24.13
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 33.02
+    y: 3.81
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 5.08
+    y: 11.77
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 5.08
+    y: 16.17
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 2.54
+    y: 3.81
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP6
+    pin: '1'
+    name: DIO0
+    net: DIO0
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 21.463
+  - reference: JP6
+    pin: '2'
+    name: DIO1
+    net: DIO1
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 21.463
+  - reference: JP6
+    pin: '3'
+    name: DIO2
+    net: DIO2
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 21.463
+  - reference: JP6
+    pin: '4'
+    name: DIO3
+    net: DIO3
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 21.463
+  - reference: JP6
+    pin: '5'
+    name: RTS_XBEE
+    net: RTS_XBEE
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 21.463
+  - reference: JP6
+    pin: '6'
+    name: DIO5
+    net: DIO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 21.463
+  - reference: JP6
+    pin: '7'
+    name: RES2
+    net: RES2
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 21.463
+  - reference: JP6
+    pin: '8'
+    name: DIO9
+    net: DIO9
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 21.463
+  - reference: JP6
+    pin: '9'
+    name: CTS_XBEE
+    net: CTS_XBEE
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 21.463
+  - reference: JP6
+    pin: '10'
+    name: DIO4
+    net: DIO4
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 21.463
+  - reference: JP6
+    pin: '11'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 21.463
+  - reference: JP5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 6.477
+  - reference: JP5
+    pin: '2'
+    name: DTR_XBEE
+    net: DTR_XBEE
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 6.477
+  - reference: JP5
+    pin: '3'
+    name: RES1
+    net: RES1
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 6.477
+  - reference: JP5
+    pin: '4'
+    name: DIO11
+    net: DIO11
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 6.477
+  - reference: JP5
+    pin: '5'
+    name: RSSI
+    net: RSSI
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 6.477
+  - reference: JP5
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 17.78
+    y: 6.477
+  - reference: JP5
+    pin: '7'
+    name: DIO12
+    net: DIO12
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 6.477
+  - reference: JP5
+    pin: '8'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 6.477
+  - reference: JP5
+    pin: '9'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 6.477
+  - reference: JP5
+    pin: '10'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 6.477
+  - reference: JP5
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 6.477
+  - reference: X1
+    pin: D+
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 7.58
+    y: 13.97
+  - reference: X1
+    pin: D-
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 7.58
+    y: 13.17
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.58
+    y: 15.57
+  - reference: X1
+    pin: GND@1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.08
+    y: 18.47
+  - reference: X1
+    pin: GND@2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.08
+    y: 9.47
+  - reference: X1
+    pin: GND@3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.58
+    y: 9.47
+  - reference: X1
+    pin: GND@4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.58
+    y: 18.47
+  - reference: X1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.58
+    y: 14.77
+  - reference: X1
+    pin: VBUS
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.58
+    y: 12.37
+# END generated CAD

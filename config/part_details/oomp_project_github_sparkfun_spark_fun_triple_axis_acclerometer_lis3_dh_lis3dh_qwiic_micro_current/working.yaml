@@ -1,0 +1,257 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_triple_axis_acclerometer_lis3_dh
+project_github_user: sparkfun
+project_github_repository: SparkFun_Triple_Axis_Acclerometer-LIS3DH
+project_github_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH
+project_git_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Micro
+project_file_basename: SparkFun_LIS3DH_Micro
+project_file_path: Hardware/Micro/SparkFun_LIS3DH_Micro
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+legacy_match_overrides:
+  U1: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lis3dh_qwiic_micro
+taxonomy_7: current
+project_board: lis3dh_qwiic_micro
+project_board_name: LIS3DH Qwiic Micro
+project_board_url: https://github.com/sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH/tree/main/Hardware/Micro
+project_products:
+- provider: sparkfun
+  product_id: SEN-29529
+  title: SparkFun Micro Triple Axis Accelerometer Breakout - LIS3DH (Qwiic)
+  product_url: https://www.sparkfun.com/sparkfun-micro-triple-axis-accelerometer-breakout-lis3dh-qwiic.html
+  board_type: sensor
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4ad5f624dfb481aed0d225f530821a389da20d23ea2917e455db471db0a87181
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 18e2dced31dc402f23721e5fe82adce044e0ee10356e0f6baa516894ba57311a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10k
+    footprint: SparkFun-Resistor:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: J5
+    value: PTH_1x1mm
+    footprint: SparkFun-Connector:1x01_1x1mm
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J1
+    value: PTH_1x1mm
+    footprint: SparkFun-Connector:1x01_1x1mm
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: SparkFun-Resistor:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: D1
+    value: Red
+    footprint: SparkFun-LED:LED_0402_1005Metric_Red
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_red
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: SparkFun-Capacitor:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: LIS3DH
+    footprint: SparkFun-Sensor:ST_LGA-16_3x3mm_P0.5mm_5x3
+    side: front
+    status: matched
+    oomp_id: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
+    candidate: null
+  - reference: J2
+    value: Qwiic_RA
+    footprint: SparkFun-Connector:JST_SMD_1.0mm-4_Black
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R6
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: SparkFun-Capacitor:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: TP7
+    value: 0.75mm
+    footprint: SparkFun-Connector:TestPoint-0.75mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP8
+    value: 0.75mm
+    footprint: SparkFun-Connector:TestPoint-0.75mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP6
+    value: 0.75mm
+    footprint: SparkFun-Connector:TestPoint-0.75mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP5
+    value: 0.75mm
+    footprint: SparkFun-Connector:TestPoint-0.75mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 7.62
+  thickness: 1.6
+  origin:
+  - 123.266
+  - 103.186
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 19.05
+      - 0.0
+    - - 19.05
+      - 7.62
+    - - 0.0
+      - 7.62
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: ST1
+    role: locating
+    x: 2.54
+    y: 3.81
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 1.27
+  - reference: J1
+    pin: '1'
+    name: INT1
+    net: INT1
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 6.35
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.1175
+    y: 5.31
+  - reference: J2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 14.1175
+    y: 4.31
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.1175
+    y: 3.31
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 14.1175
+    y: 2.31
+  - reference: J2
+    pin: NC1
+    name: unconnected-(J2-NC-PadNC1)
+    net: unconnected-(J2-NC-PadNC1)
+    description: No named connection in PCB
+    side: front
+    x: 17.7925
+    y: 1.01
+  - reference: J2
+    pin: NC2
+    name: unconnected-(J2-NC-PadNC2)
+    net: unconnected-(J2-NC-PadNC2)
+    description: No named connection in PCB
+    side: front
+    x: 17.7925
+    y: 6.61
+# END generated CAD

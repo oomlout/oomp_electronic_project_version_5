@@ -1,0 +1,917 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: stupid_arduinos
+project_github_user: sparkfun
+project_github_repository: StupidArduinos
+project_github_url: https://github.com/sparkfun/StupidArduinos
+project_git_url: https://github.com/sparkfun/StupidArduinos.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Pro Micro-ATX
+project_file_basename: Shield_Card
+project_file_path: Pro Micro-ATX/Shield_Card
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Both faces carry 14 edge contacts. Count from the top of the front view on each face. The PCB leaves their references
+  blank, so the guide uses the board analysis IDs.
+- The B1 pads called SCL and SDA carry D3 and D2. Three separate four-position header footprints share the placeholder
+  >NAME. The PCB is the only available electrical source.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: shield_card
+taxonomy_7: current
+project_board: shield_card
+project_board_name: Shield Card
+project_board_url: https://github.com/sparkfun/StupidArduinos/blob/master/Pro%20Micro-ATX/Shield_Card.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  B1:
+    include: true
+    pins:
+      SCL:
+        name: D3
+        description: SCL pad on D3 net
+      SDA:
+        name: D2
+        description: SDA pad on D2 net
+      VIN:
+        name: 12V
+        description: VIN pad on 12V net
+      NC:
+        name: NC
+        description: No assigned PCB net
+  board_only_5A20D0E6:
+    include: true
+    pins:
+      P$1:
+        name: 3.3V
+        description: Front edge contact 1 from top
+  board_only_5A20D107:
+    include: true
+    pins:
+      P$1:
+        name: 5V
+        description: Front edge contact 2 from top
+  board_only_5A20D10B:
+    include: true
+    pins:
+      P$1:
+        name: 12V
+        description: Front edge contact 3 from top
+  board_only_5A20D10F:
+    include: true
+    pins:
+      P$1:
+        name: SS
+        description: Front edge contact 4 from top
+  board_only_5A20D113:
+    include: true
+    pins:
+      P$1:
+        name: SCK
+        description: Front edge contact 5 from top
+  board_only_5A20D117:
+    include: true
+    pins:
+      P$1:
+        name: MISO
+        description: Front edge contact 6 from top
+  board_only_5A20D11B:
+    include: true
+    pins:
+      P$1:
+        name: MOSI
+        description: Front edge contact 7 from top
+  board_only_5A20D11F:
+    include: true
+    pins:
+      P$1:
+        name: A0
+        description: Front edge contact 8 from top
+  board_only_5A20D123:
+    include: true
+    pins:
+      P$1:
+        name: A1
+        description: Front edge contact 9 from top
+  board_only_5A20D12B:
+    include: true
+    pins:
+      P$1:
+        name: A2
+        description: Front edge contact 10 from top
+  board_only_5A20D135:
+    include: true
+    pins:
+      P$1:
+        name: A3
+        description: Front edge contact 11 from top
+  board_only_5A20D139:
+    include: true
+    pins:
+      P$1:
+        name: A4
+        description: Front edge contact 12 from top
+  board_only_5A20D13D:
+    include: true
+    pins:
+      P$1:
+        name: A5
+        description: Front edge contact 13 from top
+  board_only_5A20D141:
+    include: true
+    pins:
+      P$1:
+        name: GND
+        description: Front edge contact 14 from top
+  board_only_5A20D14A:
+    include: true
+    pins:
+      P$1:
+        name: D13
+        description: Back edge contact 1 from top
+  board_only_5A20D15E:
+    include: true
+    pins:
+      P$1:
+        name: D12
+        description: Back edge contact 2 from top
+  board_only_5A20D15A:
+    include: true
+    pins:
+      P$1:
+        name: D11
+        description: Back edge contact 3 from top
+  board_only_5A20D156:
+    include: true
+    pins:
+      P$1:
+        name: D10
+        description: Back edge contact 4 from top
+  board_only_5A20D17E:
+    include: true
+    pins:
+      P$1:
+        name: D9
+        description: Back edge contact 5 from top
+  board_only_5A20D17A:
+    include: true
+    pins:
+      P$1:
+        name: D8
+        description: Back edge contact 6 from top
+  board_only_5A20D176:
+    include: true
+    pins:
+      P$1:
+        name: D7
+        description: Back edge contact 7 from top
+  board_only_5A20D172:
+    include: true
+    pins:
+      P$1:
+        name: D6
+        description: Back edge contact 8 from top
+  board_only_5A20D16E:
+    include: true
+    pins:
+      P$1:
+        name: D5
+        description: Back edge contact 9 from top
+  board_only_5A20D16A:
+    include: true
+    pins:
+      P$1:
+        name: D4
+        description: Back edge contact 10 from top
+  board_only_5A20D166:
+    include: true
+    pins:
+      P$1:
+        name: D3
+        description: Back edge contact 11 from top
+  board_only_5A20D162:
+    include: true
+    pins:
+      P$1:
+        name: D2
+        description: Back edge contact 12 from top
+  board_only_5A20D152:
+    include: true
+    pins:
+      P$1:
+        name: D1
+        description: Back edge contact 13 from top
+  board_only_5A20D14E:
+    include: true
+    pins:
+      P$1:
+        name: D0
+        description: Back edge contact 14 from top
+project_board_features:
+- references:
+  - board_only_5A20D0E6
+  - board_only_5A20D107
+  - board_only_5A20D10B
+  - board_only_5A20D10F
+  - board_only_5A20D113
+  - board_only_5A20D117
+  - board_only_5A20D11B
+  - board_only_5A20D11F
+  - board_only_5A20D123
+  - board_only_5A20D12B
+  - board_only_5A20D135
+  - board_only_5A20D139
+  - board_only_5A20D13D
+  - board_only_5A20D141
+  - board_only_5A20D14A
+  - board_only_5A20D15E
+  - board_only_5A20D15A
+  - board_only_5A20D156
+  - board_only_5A20D17E
+  - board_only_5A20D17A
+  - board_only_5A20D176
+  - board_only_5A20D172
+  - board_only_5A20D16E
+  - board_only_5A20D16A
+  - board_only_5A20D166
+  - board_only_5A20D162
+  - board_only_5A20D152
+  - board_only_5A20D14E
+  footprint: Connectors:PAD.02X.02
+  reason: Exposed card edge contacts on 2.54 mm centres.
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 09484f513c676dfeeeb80b777af2908a9ae6ab932839ffb75deab18e100a0e72
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2a4c3c93ab819658190833e632954b06e6a2d34c65f7f9c74601a47ccd631d26
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: B1
+    value: ARDUINO_UNO_R3_SHIELDUNO_R3_SHIELD_NOLABELS_LOCK
+    footprint: UNO_R3_SHIELD_NOLABELS_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: '>NAME'
+    value: '>VALUE'
+    footprint: Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: '>NAME'
+    value: '>VALUE'
+    footprint: Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: '>NAME'
+    value: '>VALUE'
+    footprint: Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 71.501
+  height: 62.992
+  thickness: 1.6
+  origin:
+  - 163.703
+  - 115.824
+  outline:
+  - - - 71.501
+      - 62.992
+    - - 71.3105
+      - 62.992
+  - - - 71.501
+      - 24.892
+    - - 71.501
+      - 62.992
+  - - - 0.0
+      - 62.992
+    - - 71.3105
+      - 62.992
+  - - - 71.501
+      - 24.892
+    - - 71.501
+      - 0.0
+  - - - 13.081
+      - 24.892
+    - - 0.0
+      - 24.892
+  - - - 0.0
+      - 62.992
+    - - 0.0
+      - 24.892
+  - - - 13.081
+      - 0.0
+    - - 13.081
+      - 24.892
+  - - - 71.501
+      - 0.0
+    - - 13.081
+      - 0.0
+  holes: []
+  pins:
+  - reference: B1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 28.194
+  - reference: B1
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.907
+    y: 30.734
+  - reference: B1
+    pin: A0
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 17.907
+    y: 43.434
+  - reference: B1
+    pin: A1
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 45.974
+  - reference: B1
+    pin: A2
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 17.907
+    y: 48.514
+  - reference: B1
+    pin: A3
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 51.054
+  - reference: B1
+    pin: A4
+    name: /A4
+    net: /A4
+    description: PCB net, function unverified
+    side: front
+    x: 17.907
+    y: 53.594
+  - reference: B1
+    pin: A5
+    name: /A5
+    net: /A5
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 56.134
+  - reference: B1
+    pin: AREF
+    name: Net-(B1-PadAREF)
+    net: Net-(B1-PadAREF)
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 16.764
+  - reference: B1
+    pin: D2
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 51.054
+  - reference: B1
+    pin: D3
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 48.514
+  - reference: B1
+    pin: D4
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 45.974
+  - reference: B1
+    pin: D5
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 43.434
+  - reference: B1
+    pin: D6
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 40.894
+  - reference: B1
+    pin: D7
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 38.354
+  - reference: B1
+    pin: D8
+    name: /D8
+    net: /D8
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 34.544
+  - reference: B1
+    pin: D9
+    name: /D9
+    net: /D9
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 32.004
+  - reference: B1
+    pin: D10
+    name: /D10
+    net: /D10
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 29.464
+  - reference: B1
+    pin: D11
+    name: /D11
+    net: /D11
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 26.924
+  - reference: B1
+    pin: D12
+    name: /D12
+    net: /D12
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 24.384
+  - reference: B1
+    pin: D13
+    name: /D13
+    net: /D13
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 21.844
+  - reference: B1
+    pin: GND@
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.161
+    y: 33.274
+  - reference: B1
+    pin: GND@
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.907
+    y: 35.814
+  - reference: B1
+    pin: GND@
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.421
+    y: 19.304
+  - reference: B1
+    pin: IORE
+    name: Net-(B1-PadIORE)
+    net: Net-(B1-PadIORE)
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 23.114
+  - reference: B1
+    pin: NC
+    name: NC
+    net: ''
+    description: No assigned PCB net
+    side: front
+    x: 17.907
+    y: 20.574
+  - reference: B1
+    pin: RES
+    name: /RESET
+    net: /RESET
+    description: Reset (inferred)
+    side: front
+    x: 17.907
+    y: 25.654
+  - reference: B1
+    pin: RX
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 66.421
+    y: 56.134
+  - reference: B1
+    pin: SCL
+    name: D3
+    net: /D3
+    description: SCL pad on D3 net
+    side: front
+    x: 66.421
+    y: 11.684
+  - reference: B1
+    pin: SDA
+    name: D2
+    net: /D2
+    description: SDA pad on D2 net
+    side: front
+    x: 66.421
+    y: 14.224
+  - reference: B1
+    pin: TX
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 66.675
+    y: 53.594
+  - reference: B1
+    pin: VIN
+    name: 12V
+    net: 12V
+    description: VIN pad on 12V net
+    side: front
+    x: 18.161
+    y: 38.354
+  - reference: '>NAME'
+    pin: '1'
+    name: /D13
+    net: /D13
+    description: PCB net, function unverified
+    side: front
+    x: 61.341
+    y: 21.9153
+  - reference: '>NAME'
+    pin: '2'
+    name: /D12
+    net: /D12
+    description: PCB net, function unverified
+    side: front
+    x: 61.341
+    y: 24.4553
+  - reference: '>NAME'
+    pin: D11
+    name: /D11
+    net: /D11
+    description: PCB net, function unverified
+    side: front
+    x: 61.341
+    y: 26.9953
+  - reference: '>NAME'
+    pin: '4'
+    name: /D10
+    net: /D10
+    description: PCB net, function unverified
+    side: front
+    x: 61.341
+    y: 29.5353
+  - reference: '>NAME'
+    pin: '1'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 56.261
+    y: 21.9153
+  - reference: '>NAME'
+    pin: '2'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 56.261
+    y: 24.4553
+  - reference: '>NAME'
+    pin: '3'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 56.261
+    y: 26.9953
+  - reference: '>NAME'
+    pin: '4'
+    name: /SS
+    net: /SS
+    description: PCB net, function unverified
+    side: front
+    x: 56.261
+    y: 29.5353
+  - reference: '>NAME'
+    pin: '1'
+    name: /D13
+    net: /D13
+    description: PCB net, function unverified
+    side: front
+    x: 58.801
+    y: 21.9153
+  - reference: '>NAME'
+    pin: '2'
+    name: /D12
+    net: /D12
+    description: PCB net, function unverified
+    side: front
+    x: 58.801
+    y: 24.4553
+  - reference: '>NAME'
+    pin: D11
+    name: /D11
+    net: /D11
+    description: PCB net, function unverified
+    side: front
+    x: 58.801
+    y: 26.9953
+  - reference: '>NAME'
+    pin: '4'
+    name: /D10
+    net: /D10
+    description: PCB net, function unverified
+    side: front
+    x: 58.801
+    y: 29.5353
+  - reference: board_only_5A20D17E
+    pin: P$1
+    name: D9
+    net: /D9
+    description: Back edge contact 5 from top
+    side: back
+    x: 6.604
+    y: 37.5059
+  - reference: board_only_5A20D17A
+    pin: P$1
+    name: D8
+    net: /D8
+    description: Back edge contact 6 from top
+    side: back
+    x: 6.604
+    y: 40.0459
+  - reference: board_only_5A20D176
+    pin: P$1
+    name: D7
+    net: /D7
+    description: Back edge contact 7 from top
+    side: back
+    x: 6.604
+    y: 42.5859
+  - reference: board_only_5A20D172
+    pin: P$1
+    name: D6
+    net: /D6
+    description: Back edge contact 8 from top
+    side: back
+    x: 6.604
+    y: 45.1259
+  - reference: board_only_5A20D16E
+    pin: P$1
+    name: D5
+    net: /D5
+    description: Back edge contact 9 from top
+    side: back
+    x: 6.604
+    y: 47.6659
+  - reference: board_only_5A20D16A
+    pin: P$1
+    name: D4
+    net: /D4
+    description: Back edge contact 10 from top
+    side: back
+    x: 6.604
+    y: 50.2059
+  - reference: board_only_5A20D166
+    pin: P$1
+    name: D3
+    net: /D3
+    description: Back edge contact 11 from top
+    side: back
+    x: 6.604
+    y: 52.7459
+  - reference: board_only_5A20D162
+    pin: P$1
+    name: D2
+    net: /D2
+    description: Back edge contact 12 from top
+    side: back
+    x: 6.604
+    y: 55.2859
+  - reference: board_only_5A20D15E
+    pin: P$1
+    name: D12
+    net: /D12
+    description: Back edge contact 2 from top
+    side: back
+    x: 6.604
+    y: 29.8859
+  - reference: board_only_5A20D15A
+    pin: P$1
+    name: D11
+    net: /D11
+    description: Back edge contact 3 from top
+    side: back
+    x: 6.604
+    y: 32.4259
+  - reference: board_only_5A20D156
+    pin: P$1
+    name: D10
+    net: /D10
+    description: Back edge contact 4 from top
+    side: back
+    x: 6.604
+    y: 34.9659
+  - reference: board_only_5A20D152
+    pin: P$1
+    name: D1
+    net: /D1
+    description: Back edge contact 13 from top
+    side: back
+    x: 6.604
+    y: 57.8259
+  - reference: board_only_5A20D14E
+    pin: P$1
+    name: D0
+    net: /D0
+    description: Back edge contact 14 from top
+    side: back
+    x: 6.604
+    y: 60.3659
+  - reference: board_only_5A20D14A
+    pin: P$1
+    name: D13
+    net: /D13
+    description: Back edge contact 1 from top
+    side: back
+    x: 6.604
+    y: 27.3459
+  - reference: board_only_5A20D141
+    pin: P$1
+    name: GND
+    net: GND
+    description: Front edge contact 14 from top
+    side: front
+    x: 6.604
+    y: 60.452
+  - reference: board_only_5A20D13D
+    pin: P$1
+    name: A5
+    net: /A5
+    description: Front edge contact 13 from top
+    side: front
+    x: 6.604
+    y: 57.912
+  - reference: board_only_5A20D139
+    pin: P$1
+    name: A4
+    net: /A4
+    description: Front edge contact 12 from top
+    side: front
+    x: 6.604
+    y: 55.372
+  - reference: board_only_5A20D135
+    pin: P$1
+    name: A3
+    net: /A3
+    description: Front edge contact 11 from top
+    side: front
+    x: 6.604
+    y: 52.832
+  - reference: board_only_5A20D12B
+    pin: P$1
+    name: A2
+    net: /A2
+    description: Front edge contact 10 from top
+    side: front
+    x: 6.604
+    y: 50.292
+  - reference: board_only_5A20D123
+    pin: P$1
+    name: A1
+    net: /A1
+    description: Front edge contact 9 from top
+    side: front
+    x: 6.604
+    y: 47.752
+  - reference: board_only_5A20D11F
+    pin: P$1
+    name: A0
+    net: /A0
+    description: Front edge contact 8 from top
+    side: front
+    x: 6.604
+    y: 45.212
+  - reference: board_only_5A20D11B
+    pin: P$1
+    name: MOSI
+    net: /MOSI
+    description: Front edge contact 7 from top
+    side: front
+    x: 6.604
+    y: 42.672
+  - reference: board_only_5A20D117
+    pin: P$1
+    name: MISO
+    net: /MISO
+    description: Front edge contact 6 from top
+    side: front
+    x: 6.604
+    y: 40.132
+  - reference: board_only_5A20D113
+    pin: P$1
+    name: SCK
+    net: /SCK
+    description: Front edge contact 5 from top
+    side: front
+    x: 6.604
+    y: 37.592
+  - reference: board_only_5A20D10F
+    pin: P$1
+    name: SS
+    net: /SS
+    description: Front edge contact 4 from top
+    side: front
+    x: 6.604
+    y: 35.052
+  - reference: board_only_5A20D10B
+    pin: P$1
+    name: 12V
+    net: 12V
+    description: Front edge contact 3 from top
+    side: front
+    x: 6.604
+    y: 32.512
+  - reference: board_only_5A20D107
+    pin: P$1
+    name: 5V
+    net: 5V
+    description: Front edge contact 2 from top
+    side: front
+    x: 6.604
+    y: 29.972
+  - reference: board_only_5A20D0E6
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: Front edge contact 1 from top
+    side: front
+    x: 6.604
+    y: 27.432
+# END generated CAD

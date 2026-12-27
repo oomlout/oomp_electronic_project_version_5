@@ -18,7 +18,7 @@ import tempfile
 from typing import Iterable
 from urllib.parse import quote
 
-from board_catalog import CONFIG_DIR, board_category, definition_files
+from board_catalog import CONFIG_DIR, definition_files, read_group
 import yaml
 
 
@@ -41,7 +41,8 @@ class QueueSelection:
 
 
 def _load_mapping(path: Path) -> dict:
-    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    data = yaml.load(path.read_text(encoding="utf-8"),
+                     Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
     if not isinstance(data, dict):
         raise ValueError(f"{path}: expected a YAML mapping")
     return data
@@ -63,7 +64,7 @@ def existing_repositories(project_data_directory: Path = DEFAULT_PROJECT_DATA) -
     """Return lower-case ``owner/repository`` identifiers already declared."""
     existing = set()
     for path in definition_files(project_data_directory):
-        data = _load_mapping(path)
+        data = read_group(path)
         owner = str(data.get("github_user", path.parent.name)).strip()
         for project in data.get("projects", []):
             if isinstance(project, dict) and project.get("github_repository"):
@@ -160,11 +161,14 @@ def _candidate(relative_path: str, all_paths: dict[str, str]) -> dict:
     source_format = BOARD_SUFFIXES[suffix]
     source_stem = source.name[: -len(source.suffix)]
     family_stem, version_key, version_text = _version_details(source_stem)
-    lower_lookup = {key.lower(): value for key, value in all_paths.items()}
+    # Use the exact Git path for the PCB even when case variants coexist.
+    # Prefer an exact companion and surface any collision for human review.
+    paths = set(all_paths.values())
+    lower_lookup = {path.lower(): path for path in sorted(paths)}
     base_path = str(source.with_suffix(""))
     companions = []
     if source_format == "kicad":
-        for extension in KICAD_COMPANIONS:
+        for extension in (*KICAD_COMPANIONS, ".kicad_dru"):
             possible = f"{base_path}{extension}"
             if possible.lower() in lower_lookup:
                 companions.append(extension)
@@ -175,6 +179,15 @@ def _candidate(relative_path: str, all_paths: dict[str, str]) -> dict:
     words = set(_normalise_slug(str(source)).split("_"))
     auxiliary = sorted(words & AUXILIARY_WORDS)
     family_key = f"{_normalise_slug(str(source.parent))}/{_normalise_slug(family_stem)}"
+    # GitHub raw paths are case sensitive. Keep the on-disk working.* names canonical.
+    exact_paths = {ext: lower_lookup[(base_path + ext).lower()] for ext in companions
+                   if ext != suffix and base_path + ext not in paths}
+    if source.suffix != suffix:
+        exact_paths[suffix] = relative_path
+    legacy = []
+    if source_format == "kicad" and ".kicad_sch" not in companions:
+        from boards.definitions.download.legacy.working import inventory
+        legacy = inventory(base_path, lower_lookup.values())
     return {
         "path": relative_path,
         "source_format": source_format,
@@ -182,6 +195,8 @@ def _candidate(relative_path: str, all_paths: dict[str, str]) -> dict:
         "basename": source_stem,
         "project_file_path": base_path,
         "project_file_extensions": companions,
+        "project_source_paths": exact_paths,
+        "project_legacy_kicad_sources": legacy,
         "has_schematic": source_format == "kicad" and ".kicad_sch" in companions
         or source_format == "eagle" and ".sch" in companions,
         "family_stem": family_stem,
@@ -246,12 +261,15 @@ def inspect_repository(entry: dict, temporary_root: Path | None = None) -> dict:
     with tempfile.TemporaryDirectory(prefix="oomp_project_import_", dir=parent) as temporary:
         clone = Path(temporary) / "repository"
         _run_git([
-            "clone", "--filter=blob:none", "--no-checkout", "--single-branch",
+            "clone", "--depth=1", "--filter=blob:none", "--no-checkout", "--single-branch",
             "--branch", branch, f"{url}.git", str(clone),
         ])
         tree_output = _run_git(["-C", str(clone), "ls-tree", "-r", "--name-only", "HEAD"])
         tree_paths = [line.strip().replace("\\", "/") for line in tree_output.splitlines() if line.strip()]
-        lookup = {path.lower(): path for path in tree_paths}
+        lookup = {path: path for path in tree_paths}
+        by_case = {}
+        for path in tree_paths:
+            by_case.setdefault(path.lower(), []).append(path)
         candidates = [
             _candidate(path, lookup)
             for path in tree_paths
@@ -268,7 +286,7 @@ def inspect_repository(entry: dict, temporary_root: Path | None = None) -> dict:
             if board_format == "legacy_binary":
                 legacy_binary_files.append({"path": candidate["path"], "kind": "board"})
             schematic_path = f"{candidate['project_file_path']}.sch"
-            actual_schematic = lookup.get(schematic_path.lower())
+            actual_schematic = lookup.get(candidate["project_source_paths"].get(".sch", schematic_path))
             if actual_schematic:
                 schematic_format = eagle_storage_format(
                     _run_git_bytes(["-C", str(clone), "show", f"HEAD:{actual_schematic}"])
@@ -284,10 +302,16 @@ def inspect_repository(entry: dict, temporary_root: Path | None = None) -> dict:
     too_old = bool(legacy_binary_files)
     ambiguous = []
     for candidate in selected:
+        for ext in candidate["project_file_extensions"]:
+            variants = by_case.get((candidate["project_file_path"] + ext).lower(), [])
+            if len(variants) > 1:
+                ambiguous.append({"path": candidate["path"],
+                                  "reason": "Compare Git files differing only by case",
+                                  "variants": sorted(variants)})
         if candidate["source_format"] == "eagle" and not candidate["has_schematic"]:
             ambiguous.append({
                 "path": candidate["path"],
-                "reason": "Eagle board has no same-basename .sch; board-only Eagle import is not enabled",
+                "reason": "Eagle board has no same-basename .sch; review schematic pairing or isolated via array",
             })
     return {
         "repository": full_name,
@@ -295,6 +319,9 @@ def inspect_repository(entry: dict, temporary_root: Path | None = None) -> dict:
         "default_branch": branch,
         "commit": commit,
         "temporary_clone_removed": True,
+        "source_documents": [name for name in tree_paths if "/" not in name and
+                             name.lower().split(".")[0] in ("readme","license","licence","copying","notice")],
+        "eagle_schematics": [name for name in tree_paths if name.lower().endswith(".sch")],
         "board_file_count": len(candidates),
         "selected_boards": selected,
         "excluded_boards": excluded,
@@ -325,8 +352,20 @@ def build_project_record(entry: dict, candidates: Iterable[dict]) -> dict:
             "sparse_checkout": bool(candidate["folder"]),
             "project_file_path": candidate["project_file_path"],
         }
+        if candidate.get("project_source_paths"):
+            version["project_source_paths"] = candidate["project_source_paths"]
+        if candidate.get("project_legacy_kicad_sources"):
+            version["project_legacy_kicad_sources"] = candidate["project_legacy_kicad_sources"]
         if candidate["source_format"] == "eagle":
             version["source_format"] = "eagle"
+            version["project_file_extensions"] = candidate["project_file_extensions"]
+            if candidate.get("project_eagle_via_array"):
+                evidence = candidate["project_eagle_via_array"]
+                version["project_eagle_via_array"] = evidence
+                version["review_notes"] = [f"Board only. {evidence['vias']} isolated through vias, no component pads. No Eagle schematic in the inspected revision."]
+            if candidate.get("project_schematic_path"):
+                version["project_schematic_path"] = candidate["project_schematic_path"]
+                version["review_notes"] = [candidate["pair_review"]]
         else:
             extensions = candidate["project_file_extensions"]
             if extensions != KICAD_COMPANIONS:
@@ -347,28 +386,40 @@ def append_project_record(
     project: dict,
     project_data_directory: Path = DEFAULT_PROJECT_DATA,
 ) -> Path:
-    """Append exactly one repository block while preserving existing text."""
+    """Write one source definition per board and return the first path."""
     repository = project["github_repository"]
     if f"{owner}/{repository}".lower() in existing_repositories(project_data_directory):
         raise ValueError(f"{owner}/{repository} is already declared")
-    destination = project_data_directory / _normalise_slug(owner) / (board_category(project) + ".yaml")
-    if not destination.is_file():
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        return write_yaml(destination, {"github_user": owner, "projects": [project]})
-    data = _load_mapping(destination)
-    if str(data.get("github_user", "")).lower() != owner.lower():
-        raise ValueError(f"{destination}: github_user does not match {owner}")
-    fragment = yaml.safe_dump([project], sort_keys=False, allow_unicode=True).rstrip()
-    original = destination.read_text(encoding="utf-8").rstrip()
-    original = re.sub(r"(?m)^projects:\s*\[\]\s*$", "projects:", original)
-    destination.write_text(f"{original}\n{fragment}\n", encoding="utf-8")
-    _load_mapping(destination)
-    return destination
+    return write_new_boards(owner, project, project_data_directory)
+
+
+def write_new_boards(owner: str, project: dict, project_data_directory: Path) -> Path:
+    """Write preselected new board IDs. Preflight all destinations first."""
+    repository = project["github_repository"]
+    from boards.definitions.working import create, identifier
+    from boards.definitions.github.working import definition, _normalise_version
+    url = project.get("github_url") or f"https://github.com/{owner}/{repository}"
+    settings = dict(project,github_user=owner,github_url=url,repository_url=project.get("repository_url") or url+".git")
+    rows = [definition(settings,_normalise_version(v,repository)) for v in project["versions"]]
+    if not rows or len({identifier(row) for row in rows}) != len(rows):
+        raise ValueError(f"{repository}: missing or duplicate board IDs")
+    for row in rows:
+        destination = project_data_directory / "part_details" / identifier(row)
+        if destination.exists():
+            raise FileExistsError(destination)
+    return [create(project_data_directory,row) for row in rows][0]
 
 
 def _mark_queue_status(queue_path: Path, full_name: str, status: str, note: str = "") -> None:
     """Change only one repository's status and optional note in the queue text."""
-    lines = queue_path.read_text(encoding="utf-8").splitlines()
+    from kicad_agents.work_queue import queue_lock
+    with queue_lock(REPOSITORY_ROOT / "data_not_in_git/ingestion_swarm/queue_writer", wait=True):
+        _replace_status(queue_path, full_name, status, note)
+
+
+def _replace_status(queue_path: Path, full_name: str, status: str, note: str) -> None:
+    before = queue_path.read_bytes()
+    lines = before.decode("utf-8").splitlines()
     target = f'    full_name: "{full_name}"'
     found = False
     changed = False
@@ -394,8 +445,14 @@ def _mark_queue_status(queue_path: Path, full_name: str, status: str, note: str 
         raise ValueError(f"{full_name} is not present in {queue_path}")
     if not changed:
         raise ValueError(f"Could not update status for {full_name} in {queue_path}")
-    queue_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    _load_mapping(queue_path)
+    newline = "\r\n" if b"\r\n" in before else "\n"
+    with tempfile.TemporaryDirectory(dir=queue_path.parent) as folder:
+        temporary = Path(folder) / "queue.tmp"
+        temporary.write_bytes((newline.join(lines) + newline).encode("utf-8"))
+        _load_mapping(temporary)
+        if queue_path.read_bytes() != before:
+            raise RuntimeError("Queue was edited during status update")
+        temporary.replace(queue_path)
 
 
 def mark_queue_added(queue_path: Path, full_name: str) -> None:
@@ -408,9 +465,13 @@ def mark_queue_too_old(queue_path: Path, full_name: str, note: str) -> None:
 
 def write_yaml(path: Path, data: dict) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8"
-    )
+    # A source worker may be watching for this packet. Publish only complete YAML.
+    with tempfile.TemporaryDirectory(dir=path.parent) as temp:
+        staged = Path(temp) / "packet.tmp"
+        staged.write_text(
+            yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8"
+        )
+        staged.replace(path)
     return path
 
 
@@ -441,6 +502,19 @@ def load_decisions(path: Path | None, inspection: dict) -> tuple[list[dict], lis
         llm_decisions.append({"kind": "exclude_paths", "count": len(exclude)})
     for candidate in selected:
         override = overrides.get(candidate["path"], {})
+        if "schematic_path" in override:
+            from boards.ingestion.eagle.working import review
+            evidence = review(inspection, candidate, override["schematic_path"])
+            candidate.update(project_schematic_path=override["schematic_path"],has_schematic=True,
+                             project_file_extensions=[".brd",".sch"],pair_review=evidence)
+            llm_decisions.append({"kind":"schematic_path","path":candidate["path"],"evidence":evidence})
+        if override.get("board_only") is True:
+            from boards.ingestion.eagle.working import review_array
+            evidence = review_array(inspection,candidate)
+            candidate["project_eagle_via_array"] = evidence
+            llm_decisions.append({"kind":"board_only","path":candidate["path"],"evidence":evidence})
+        elif candidate.get("source_format")=="eagle" and not candidate.get("has_schematic"):
+            raise ValueError("Review the missing Eagle schematic before including this board")
         for field in ["board", "board_name"]:
             if field in override:
                 candidate[field] = str(override[field])

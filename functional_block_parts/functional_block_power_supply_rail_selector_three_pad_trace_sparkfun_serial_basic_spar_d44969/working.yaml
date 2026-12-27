@@ -1,0 +1,51 @@
+id: functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic_spar_d44969
+name_readable: power supply / rail selector / three pad / trace / sparkfun / serial basic / spar d44969
+category: power
+color: '#ae500d'
+kind: design
+parent_id: functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: power_supply
+taxonomy_3: rail_selector
+taxonomy_4: three_pad
+taxonomy_5: trace
+taxonomy_6: sparkfun
+taxonomy_7: serial_basic
+taxonomy_8: spar_d44969
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+  block: B5
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_d44969
+role_values:
+- JUMPER-SMT_3_1-NC_TRACE_SILK
+component_selection: 689f98c10aef2f3b
+resistor_symmetric_key: 75e4871274a3c7b2
+layouts:
+- name: layout_001
+  placement_key: e768efe212d0a204
+  examples:
+  - project: d44969
+    source_name: spar_d44969
+    evidence: board_short_id
+    block: B5
+    topology_key: cc1f0803e5543ec1
+    circuit_key: 75e4871274a3c7b2
+    terminals:
+      3.3V:
+      - JP1.3
+      5V:
+      - JP1.1
+      VCC:
+      - JP1.2
+ideal: null
+representative:
+  example: d44969/B5
+  part: functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic_spar_d44969
+  title: Serial Basic CH340C
+  block: VCC select
+  layout: layout_001
+  source: spar_d44969
+  preview: parts/functional_block_power_supply_rail_selector_three_pad_trace_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp
+board_count: 1

@@ -1,0 +1,58 @@
+id: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050
+name_readable: power supply / rail selector / three pad / paste / sparkfun / serial
+  basic / spar 14050
+category: power
+color: '#ae500d'
+kind: design
+parent_id: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: power_supply
+taxonomy_3: rail_selector
+taxonomy_4: three_pad
+taxonomy_5: paste
+taxonomy_6: sparkfun
+taxonomy_7: serial_basic
+taxonomy_8: spar_14050
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+  block: B5
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_14050
+role_values:
+- JUMPER-PAD-3-2OF3_NC_BY_PASTE
+component_selection: ebfdd26e5e359948
+resistor_symmetric_key: 3c70042782d8e989
+layouts:
+- name: layout_001
+  placement_key: 02ac1325b58c29e5
+  examples:
+  - project: dac161
+    source_name: spar_14050
+    evidence: project_products
+    block: B5
+    topology_key: cc1f0803e5543ec1
+    circuit_key: 3c70042782d8e989
+    terminals:
+      3.3V:
+      - JP1.3
+      5V:
+      - JP1.1
+      VCC:
+      - JP1.2
+ideal: null
+representative:
+  example: dac161/B5
+  part: functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050
+  title: Serial Basic CH340G
+  block: VCC select
+  layout: layout_001
+  source: spar_14050
+  preview: parts/functional_block_power_supply_rail_selector_three_pad_paste_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp
+board_count: 1
+display_index: spar_14050
+nested_modules:
+- board: dac161
+  block: B5
+  children: []
+layout_count: 1

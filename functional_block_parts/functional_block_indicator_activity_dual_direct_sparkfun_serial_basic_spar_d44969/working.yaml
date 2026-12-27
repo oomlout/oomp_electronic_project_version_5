@@ -1,0 +1,61 @@
+id: functional_block_indicator_activity_dual_direct_sparkfun_serial_basic_spar_d44969
+name_readable: indicator / activity / dual / direct / sparkfun / serial basic / spar d44969
+category: display
+color: '#b32c60'
+kind: design
+parent_id: functional_block_indicator_activity_dual_direct_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: indicator
+taxonomy_3: activity
+taxonomy_4: dual
+taxonomy_5: direct
+taxonomy_6: sparkfun
+taxonomy_7: serial_basic
+taxonomy_8: spar_d44969
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+  block: B6
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_d44969
+role_values:
+- Yellow
+- 1k
+- GREEN
+- 1k
+component_selection: c33ae5e2d01d5920
+resistor_symmetric_key: edadba0304078058
+layouts:
+- name: layout_001
+  placement_key: 4a6870c2fa2f5d09
+  examples:
+  - project: d44969
+    source_name: spar_d44969
+    evidence: board_short_id
+    block: B6
+    topology_key: d0d22a5c4f8d9cbc
+    circuit_key: f633d3be430b7b04
+    terminals:
+      Net-(LED2-PadA):
+      - LED2.A
+      - R5.1
+      TXO:
+      - LED2.C
+      3.3V:
+      - R5.2
+      - R6.2
+      Net-(LED1-PadA):
+      - LED1.A
+      - R6.1
+      RXI:
+      - LED1.C
+ideal: null
+representative:
+  example: d44969/B6
+  part: functional_block_indicator_activity_dual_direct_sparkfun_serial_basic_spar_d44969
+  title: Serial Basic CH340C
+  block: Activity
+  layout: layout_001
+  source: spar_d44969
+  preview: parts/functional_block_indicator_activity_dual_direct_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp
+board_count: 1

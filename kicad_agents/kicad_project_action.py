@@ -247,7 +247,7 @@ def convert_project(details):
             parts_by_reference[component['reference']] = match['oomp_id']
     candidates = project_candidates(PROJECT_PARTS)
     # Library generation writes manifests and derived assets. Work on local
-    # per-project copies, never mutate the versioned dependency snapshot.
+    # per-project copies so the electronics checkout stays read-only.
     library_work = data_directory / 'component_library_work'
     library_work.mkdir(parents=True, exist_ok=True)
     for part_id in sorted(set(parts_by_reference.values())):

@@ -1,0 +1,74 @@
+id: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_19662
+name_readable: connector / header / auxiliary / sparkfun / qwiic / spar 19662
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_header_auxiliary_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: header
+taxonomy_4: auxiliary
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_19662
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current
+  block: B6
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_19662
+role_values:
+- CONN_07NO_SILK
+component_selection: 627a9c6d312ec662
+resistor_symmetric_key: d18f4d1676aaee7e
+layouts:
+- name: layout_001
+  placement_key: b10cee8621361680
+  examples:
+  - project: 0c4fe4
+    source_name: spar_19662
+    evidence: README.upstream.md
+    block: B6
+    topology_key: e2c2b85a1cbea522
+    circuit_key: d18f4d1676aaee7e
+    terminals:
+      GND:
+      - J3.1
+      INT:
+      - J3.7
+      SCK/SCL:
+      - J3.4
+      SDI/SDA:
+      - J3.3
+      SDO/ADR:
+      - J3.5
+      VDD:
+      - J3.2
+      ~{CSB}:
+      - J3.6
+    source_selection:
+    - ref: J3
+      footprint: working-import-fps:1X07_NO_SILK
+      value: ''
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+ideal: null
+representative:
+  example: 0c4fe4/B6
+  part: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_19662
+  title: SparkFun BMP384
+  block: Breakout
+  layout: layout_001
+  source: spar_19662
+  preview: parts/functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_19662/oomp_normalized/presentation/layout_001_0c4fe4.webp
+board_count: 1
+display_index: spar_19662
+nested_modules:
+- board: 0c4fe4
+  block: B6
+  children:
+  - module: pinout_auxiliary
+    label: Pinout J3
+    refs:
+    - J3
+    note: 1 GND · 2 VDD · 3 SDI/SDA · 4 SCK/SCL · 5 SDO/ADR · 6 ~{CSB} · 7 INT
+layout_count: 1

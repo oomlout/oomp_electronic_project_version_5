@@ -1,0 +1,3 @@
+# KiCad with OOMP • Additional sources
+
+The following source notice comes from the original KiCad Curriculum. Additional observations are filtered from OOMP component catalogue records, saved board measurements and KiPilot interface definitions. Component IDs and catalogue source paths are in [parts.jsonl](provenance/parts.jsonl). Synthetic geometry and pair labels are generated for these exercises. No blanket redistribution rights are asserted for catalogue records, manufacturer material or new contributions. Check the applicable source terms and credits before sharing. Do not distribute the private response cache.

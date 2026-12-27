@@ -1,0 +1,379 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_micro_oled
+project_github_user: sparkfun
+project_github_repository: Qwiic_Micro_OLED
+project_github_url: https://github.com/sparkfun/Qwiic_Micro_OLED
+project_git_url: https://github.com/sparkfun/Qwiic_Micro_OLED.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Qwiic_OLED_Breakout
+project_file_path: Hardware/Qwiic_OLED_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_oled_breakout
+taxonomy_7: current
+project_board: qwiic_oled_breakout
+project_board_name: Qwiic OLED Breakout
+project_board_url: https://github.com/sparkfun/Qwiic_Micro_OLED/blob/master/Hardware/Qwiic_OLED_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7892f52bc9bc6ff867ae0be1d4ceb93bea1ec60f57bfd592444ac0e07005b866
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0665fa0b5c4ff5d91c39407ab0410b3217404a3adcd5950c340811631ccd13b9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: J2
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R14
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: QWIIC_RIGHT_ANGLE
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C5
+    value: 4.7uF
+    footprint: working-import-fps:1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: R13
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C6
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: I2C0
+    value: JUMPER-SMT_3_2-NC_PASTE_SILK
+    footprint: working-import-fps:SMT-JUMPER_3_2-NC_PASTE_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 390k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_390000_ohm
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C7
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: OLED1
+    value: OLED0.66
+    footprint: working-import-fps:OLED-0.66-64X48
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 27.305
+  height: 29.464
+  thickness: 1.6
+  origin:
+  - 196.342
+  - 133.7691
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 5.08
+  - - - 0.0
+      - 5.08
+    - - 5.461
+      - 5.08
+  - - - 3.556
+      - 9.144
+    - - 3.556
+      - 29.464
+  - - - 3.556
+      - 9.144
+    - - 23.876
+      - 9.144
+  - - - 3.556
+      - 29.464
+    - - 23.876
+      - 29.464
+  - - - 5.461
+      - 5.08
+    - - 5.461
+      - 8.89
+  - - - 5.461
+      - 8.89
+    - - 21.971
+      - 8.89
+  - - - 9.716
+      - 2.16
+    - - 9.716
+      - 4.16
+  - - - 9.716
+      - 4.16
+    - - 17.716
+      - 4.16
+  - - - 15.716
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 15.716
+      - 0.0
+    - - 15.716
+      - 2.16
+  - - - 15.716
+      - 2.16
+    - - 9.716
+      - 2.16
+  - - - 17.719
+      - 0.0
+    - - 27.305
+      - 0.0
+  - - - 17.719
+      - 4.1554
+    - - 17.719
+      - 0.0
+  - - - 21.971
+      - 5.08
+    - - 27.305
+      - 5.08
+  - - - 21.971
+      - 8.89
+    - - 21.971
+      - 5.08
+  - - - 23.876
+      - 29.464
+    - - 23.876
+      - 9.144
+  - - - 27.305
+      - 5.08
+    - - 27.305
+      - 0.0
+  holes:
+  - reference: H2
+    role: locating
+    x: 3.556
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 23.876
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: OLED1
+    role: locating
+    x: 22.091
+    y: 25.752
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: OLED1
+    role: locating
+    x: 5.341
+    y: 25.752
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.216
+    y: 24.384
+  - reference: J2
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.216
+    y: 24.384
+  - reference: J2
+    pin: '3'
+    name: D1/SDA/PICO
+    net: D1/SDA/PICO
+    description: PCB net, function unverified
+    side: front
+    x: 14.216
+    y: 24.384
+  - reference: J2
+    pin: '4'
+    name: D0/SCL/SCK
+    net: D0/SCL/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 15.216
+    y: 24.384
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.216
+    y: 14.224
+  - reference: J1
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.216
+    y: 14.224
+  - reference: J1
+    pin: '3'
+    name: D1/SDA/PICO
+    net: D1/SDA/PICO
+    description: PCB net, function unverified
+    side: front
+    x: 13.216
+    y: 14.224
+  - reference: J1
+    pin: '4'
+    name: D0/SCL/SCK
+    net: D0/SCL/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 12.216
+    y: 14.224
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.606
+    y: 18.034
+  - reference: J4
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.606
+    y: 15.494
+  - reference: J4
+    pin: '3'
+    name: D1/SDA/PICO
+    net: D1/SDA/PICO
+    description: PCB net, function unverified
+    side: front
+    x: 22.606
+    y: 12.954
+  - reference: J4
+    pin: '4'
+    name: D0/SCL/SCK
+    net: D0/SCL/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 22.606
+    y: 10.414
+# END generated CAD

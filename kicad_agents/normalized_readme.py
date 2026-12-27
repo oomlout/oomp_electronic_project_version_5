@@ -17,7 +17,9 @@ def holder_directories():
 
 
 def holder_link(board_id):
-    holder = holder_directories().get(board_id)
+    from boards.definitions.working import definition_path, read
+    source = definition_path(ROOT, board_id)
+    holder = read(source).get("holder_id") if source.is_file() else holder_directories().get(board_id)
     if holder:
         return f"[3D-printable OOBB holder]({HOLDER_URL}/tree/main/parts/{quote(holder, safe='')}/)"
     return f"[OOBB holder catalogue]({HOLDER_URL})"
@@ -45,11 +47,14 @@ def board_images(presentation):
 
     def embed(label, path):
         url = f"{media}/{quote(path.relative_to(presentation).as_posix())}"
+        preview = presentation / "previews" / (path.stem + ".webp")
+        if available(preview):
+            return f"[![{label}]({media}/previews/{preview.name})]({url})"
         return f"![{label}]({url})"
 
     renders = [
-        ("Studio render of the populated PCB", images / "pcb_studio.png"),
-        ("KiCad populated view", images / "pcb_3d_populated.png"),
+        ("Studio render with available component models", images / "pcb_studio.png"),
+        ("KiCad 3D view", images / "pcb_3d_populated.png"),
         ("Isometric view", images / "pcb_isometric.png"),
     ]
     renders = [(label, path) for label, path in renders if available(path)]
@@ -101,7 +106,8 @@ def board_readme(original, outputs, coverage):
     media = "oomp_normalized/presentation"
     cad = "oomp_normalized/oomp"
     lines = [f"# {source['upstream_design']}", ""]
-    views = [("Board explorer", "board_explorer.html"), ("Interactive BOM", "ibom.html"),
+    views = [("Functional blocks", "functional_blocks.html"),
+             ("Board explorer", "board_explorer.html"), ("Interactive BOM", "ibom.html"),
              ("Schematic", "data/generated_data/src/schematic.svg"),
              ("Front", "images/pcb_front.png"), ("Back", "images/pcb_back.png")]
     board_id = original.parents[1].name
@@ -111,11 +117,28 @@ def board_readme(original, outputs, coverage):
         if (presentation/path).is_file() and (presentation/path).stat().st_size:
             url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
             links.append(f"[{label}]({url})")
+    if (presentation / "images/schematic.svg").is_file():
+        links.append(f"[Schematic sheets]({media}/images/schematic.svg)")
+    for name, file in (("Bare STEP","bare.step"), ("Assembly STEP","interface.step"),
+                       ("DRC","working.kicad.drc"), ("ERC","working.kicad.erc")):
+        if (oomp / file).is_file():
+            links.append(f"[{name}]({cad}/{file})")
     links.append(holder_link(board_id))
     lines += [" · ".join(links), ""]
     lines += board_images(presentation)
-    assembly = (f"The last render placed {coverage['counts']['placed']} component models."
-                if coverage else "Assembly placement coverage is unavailable.")
+    assembly = "Assembly placement coverage is unavailable."
+    if coverage:
+        placed = coverage["counts"]["placed"]
+        assembly = f"The last render placed {placed} component model{'s' if placed!=1 else ''}."
+        missing = [p["reference"] for p in coverage["placements"]
+                   if p["status"] in ("missing_model","unmatched","placement_review")]
+        if missing:
+            assembly += " Check model coverage for " + ", ".join(cell(r) for r in missing) + "."
+    mechanical = sum(len(refs) for (key,_,_),refs in groups.items()
+                     if key.startswith("mechanical_mounting_hole_"))
+    if mechanical:
+        assembly += (f" The match total includes {mechanical} mounting "
+                     f"hole{'s' if mechanical!=1 else ''}. The component BOM excludes them.")
     lines += [
         "## Component matching", "",
         f"OOMP matched **{count} of {total} eligible references{ratio}**. "
@@ -128,7 +151,7 @@ def board_readme(original, outputs, coverage):
         "| --- | ---: | --- | --- | --- |",
     ]
     for (identifier, evidence, placement), refs in groups.items():
-        lines.append(f"| {', '.join(map(cell, refs))} | {len(refs)} | `{identifier}` | "
+        lines.append(f"| {', '.join(map(cell, refs))} | {len(refs)} | [`{identifier}`](https://oom.lt/{identifier}) | "
                      f"{cell(evidence)} | {cell(placement)} |")
     if not count:
         lines.append("| — | 0 | — | No accepted matches | — |")
@@ -173,4 +196,9 @@ def board_readme(original, outputs, coverage):
     if source.get('upstream_repository'):
         links.append(f"[Upstream repository]({source['upstream_repository'].removesuffix('.git')})")
     lines += [" · ".join(links), ""]
-    return "\n".join(lines)
+    content = "\n".join(lines)
+    record = load_json(outputs / "generated_reference.json", {})
+    if record.get("files"):
+        from boards.presentation.publication.working import add_links
+        content = add_links(content,record["files"],source.get("eagle_via_array"))
+    return content

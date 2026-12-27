@@ -1,0 +1,16 @@
+# Connector
+
+[Up one level](../README.md) · [Module record](../../../parts/functional_block_connector/README.md)
+
+**Physical** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[connector](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/connector)
+
+**Example** · [ADXL345 STEMMA QT · Bus access · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
+
+[<img src="../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · Bus access · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B1)
+
+## Explore
+
+| [Header](header/README.md) · Physical · 9 | [I2C](i2c/README.md) · Physical · 6 | [USB](usb/README.md) · Physical · 4 |
+| :---: | :---: | :---: |
+| [<img width="245" src="../../../parts/functional_block_connector_header_uart_six_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](header/README.md) | [<img width="245" src="../../../parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" alt="ADXL345 STEMMA QT">](i2c/README.md) | [<img width="245" src="../../../parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](usb/README.md) |
+

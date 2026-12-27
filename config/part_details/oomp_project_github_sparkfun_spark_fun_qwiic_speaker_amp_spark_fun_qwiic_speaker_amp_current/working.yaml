@@ -1,0 +1,505 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_qwiic_speaker_amp
+project_github_user: sparkfun
+project_github_repository: SparkFun_Qwiic_Speaker_Amp
+project_github_url: https://github.com/sparkfun/SparkFun_Qwiic_Speaker_Amp
+project_git_url: https://github.com/sparkfun/SparkFun_Qwiic_Speaker_Amp.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Qwiic_Speaker_Amp
+project_file_path: Hardware/SparkFun_Qwiic_Speaker_Amp
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_qwiic_speaker_amp
+taxonomy_7: current
+project_board: spark_fun_qwiic_speaker_amp
+project_board_name: Spark Fun Qwiic Speaker Amp
+project_board_url: https://github.com/sparkfun/SparkFun_Qwiic_Speaker_Amp/blob/main/Hardware/SparkFun_Qwiic_Speaker_Amp.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 60f3357bc2941501d3c7d39c84f2e13230e7fd6a1c6dee6756c59f9cbd9e7ab5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5bda55a2fa2e3021492a82534bb2953605d071eea40456fee4b8e465134b56b4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C13
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C12
+    value: 1nF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: R5
+    value: 1k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: J2
+    value: TRS_INPUT
+    footprint: working-import-fps:AUDIO-JACK-3.5MM-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: L1
+    value: 220Ω
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 1nF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: L2
+    value: 220Ω
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: SCREW
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 1nF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: R3
+    value: 2.2k
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: L3
+    value: 220Ω
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: L4
+    value: 220Ω
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: '100'
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: C5
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: U6
+    value: TPA2016D2
+    footprint: working-import-fps:QFN-20-0.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 1nF
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: J5
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C14
+    value: 0.1uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 47nF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_nano_farad
+    candidate: null
+  - reference: C7
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C16
+    value: 0.1uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 47nF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_nano_farad
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R6
+    value: '100'
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: C15
+    value: 1.0uF
+    footprint: working-import-fps:0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 43.18
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 188.4045
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 43.18
+      - 25.4
+  - - - 43.18
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 43.18
+      - 25.4
+    - - 43.18
+      - 0.0
+  holes:
+  - reference: H3
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 13.937
+    y: 3.5127
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 13.937
+    y: 10.5127
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 40.64
+    y: 22.86
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 40.64
+    y: 2.54
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: RING
+    name: INR
+    net: INR
+    description: PCB net, function unverified
+    side: front
+    x: 17.387
+    y: 4.3127
+  - reference: J2
+    pin: RSH
+    name: INR_SCRWPN
+    net: INR_SCRWPN
+    description: PCB net, function unverified
+    side: front
+    x: 17.387
+    y: 1.5127
+  - reference: J2
+    pin: SLEEVE
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.487
+    y: 2.4127
+  - reference: J2
+    pin: TIP
+    name: INL
+    net: INL
+    description: PCB net, function unverified
+    side: front
+    x: 10.487
+    y: 11.7127
+  - reference: J2
+    pin: TSH
+    name: INL_SCRWPN
+    net: INL_SCRWPN
+    description: PCB net, function unverified
+    side: front
+    x: 14.687
+    y: 15.7627
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 7.45
+  - reference: J6
+    pin: '2'
+    name: INR_SCRWPN
+    net: INR_SCRWPN
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 10.95
+  - reference: J6
+    pin: '3'
+    name: INL_SCRWPN
+    net: INL_SCRWPN
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 14.45
+  - reference: J6
+    pin: '4'
+    name: ~{SDZ}
+    net: ~{SDZ}
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 17.95
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.2461
+    y: 3.5941
+  - reference: J4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.7461
+    y: 3.5941
+  - reference: J5
+    pin: '1'
+    name: SPK_L_+
+    net: SPK_L_+
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 17.95
+  - reference: J5
+    pin: '2'
+    name: SPK_L_-
+    net: SPK_L_-
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 14.45
+  - reference: J5
+    pin: '3'
+    name: SPK_R_-
+    net: SPK_R_-
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 10.95
+  - reference: J5
+    pin: '4'
+    name: SPK_R_+
+    net: SPK_R_+
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 7.45
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.36
+    y: 5.08
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 23.36
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 22.36
+    y: 5.08
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 21.36
+    y: 5.08
+# END generated CAD

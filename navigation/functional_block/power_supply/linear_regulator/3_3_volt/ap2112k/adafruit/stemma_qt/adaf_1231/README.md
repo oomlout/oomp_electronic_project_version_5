@@ -1,0 +1,12 @@
+# adaf_1231 · AP2112K
+
+[Up one level](../README.md) · [Module record](../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/README.md)
+
+**Power** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[power_supply](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply)\_[linear_regulator](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator)\_[3_3_volt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt)\_[ap2112k](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k)\_[adafruit](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit)\_[stemma_qt](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/stemma_qt)\_[adaf_1231](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/power_supply/linear_regulator/3_3_volt/ap2112k/adafruit/stemma_qt/adaf_1231)
+
+**Example** · [ADXL345 STEMMA QT · AP2112K · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B4)
+
+[<img src="../../../../../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp" width="520" alt="ADXL345 STEMMA QT · AP2112K · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B4)
+
+- [adaf_1231 · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/index.html#6afc22/B4)
+- [adaf_bme680 · layout_002](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231/index.html#d42e21/B4)

@@ -1,0 +1,69 @@
+id: functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_spar_d44969
+name_readable: communication / usb uart / ch340c / sparkfun / serial basic / spar d44969
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: usb_uart
+taxonomy_4: ch340c
+taxonomy_5: sparkfun
+taxonomy_6: serial_basic
+taxonomy_7: spar_d44969
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_d44969
+role_values:
+- CH340C
+- 10nF
+- 0.1uF
+component_selection: 877977202a2e96da
+resistor_symmetric_key: 6e9a9b54f5247da5
+layouts:
+- name: layout_001
+  placement_key: efd41e1b6fa0a18e
+  examples:
+  - project: d44969
+    source_name: spar_d44969
+    evidence: board_short_id
+    block: B2
+    topology_key: b9619c97352cc801
+    circuit_key: 6e9a9b54f5247da5
+    terminals:
+      D+:
+      - U5.5
+      D-:
+      - U5.6
+      GND:
+      - U5.1
+      - C9.2
+      - C5.2
+      Net-(U5-V3):
+      - U5.4
+      - C9.1
+      RXI:
+      - U5.3
+      TXO:
+      - U5.2
+      VCC:
+      - U5.16
+      ~{CTS}:
+      - U5.9
+      ~{DTR}:
+      - U5.13
+      5V:
+      - C5.1
+ideal: null
+representative:
+  example: d44969/B2
+  part: functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_spar_d44969
+  title: Serial Basic CH340C
+  block: CH340C
+  layout: layout_001
+  source: spar_d44969
+  preview: parts/functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp
+board_count: 1

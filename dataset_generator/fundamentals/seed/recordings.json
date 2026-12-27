@@ -1,0 +1,2073 @@
+{
+  "divider": {
+    "kicad": "10.99.0 (10.99.0-7102-g4677421e92)",
+    "checks": {
+      "values": {
+        "R1": "10k",
+        "R2": "4.7k"
+      },
+      "pins": {
+        "OUT": [
+          [
+            "R1",
+            "2"
+          ],
+          [
+            "R2",
+            "1"
+          ]
+        ],
+        "RETURN": [
+          [
+            "R2",
+            "2"
+          ]
+        ],
+        "VIN": [
+          [
+            "R1",
+            "1"
+          ]
+        ]
+      }
+    },
+    "steps": {
+      "unsupported": [
+        "kicad_create_document",
+        {
+          "document_type": "project",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pro",
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: Only PCB and schematic documents can be created"
+        }
+      ],
+      "sch_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "sch_new": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "pcb_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "pcb_new": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "hierarchy": [
+        "kicad_sch_get_hierarchy",
+        {},
+        {
+          "ok": true,
+          "count": 1
+        }
+      ],
+      "missing": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:NotARealPart"
+        },
+        {
+          "ok": false,
+          "error": "Unable to load library symbol 'Device:NotARealPart': KiCad returned error: none of the requested items were found"
+        }
+      ],
+      "lib_a": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:R"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:R",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R1"
+        }
+      ],
+      "place_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "placed": {
+            "id": "728a5b05-2aa8-4236-bae0-ac6dfc31c70f",
+            "reference": "R1",
+            "value": "R"
+          }
+        }
+      ],
+      "lib_b": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:R"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:R",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R2"
+        }
+      ],
+      "place_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "placed": {
+            "id": "11adc891-2c2b-4155-b228-41d74c8fb130",
+            "reference": "R2",
+            "value": "R"
+          }
+        }
+      ],
+      "symbols": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "728a5b05-2aa8-4236-bae0-ac6dfc31c70f",
+              "reference": "R1",
+              "value": "R",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "11adc891-2c2b-4155-b228-41d74c8fb130",
+              "reference": "R2",
+              "value": "R",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "edit_preview": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "728a5b05-2aa8-4236-bae0-ac6dfc31c70f",
+              "value": "10k"
+            },
+            {
+              "item_id": "11adc891-2c2b-4155-b228-41d74c8fb130",
+              "value": "4.7k"
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 2
+        }
+      ],
+      "edit": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "728a5b05-2aa8-4236-bae0-ac6dfc31c70f",
+              "value": "10k"
+            },
+            {
+              "item_id": "11adc891-2c2b-4155-b228-41d74c8fb130",
+              "value": "4.7k"
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 2
+        }
+      ],
+      "readback": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "728a5b05-2aa8-4236-bae0-ac6dfc31c70f",
+              "reference": "R1",
+              "value": "10k",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "11adc891-2c2b-4155-b228-41d74c8fb130",
+              "reference": "R2",
+              "value": "4.7k",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "wire_preview": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "wire": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "nets": [
+        "kicad_sch_get_netlist",
+        {},
+        {
+          "ok": true,
+          "count": 3,
+          "nets": [
+            {
+              "name": "/OUT"
+            },
+            {
+              "name": "/RETURN"
+            },
+            {
+              "name": "/VIN"
+            }
+          ]
+        }
+      ],
+      "save_sch": [
+        "kicad_sch_save",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false
+        }
+      ],
+      "board_nets": [
+        "kicad_get_nets",
+        {},
+        {
+          "ok": true,
+          "count": 1,
+          "nets": [
+            {
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "empty": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "blocked": [
+        "kicad_create_track_segments",
+        {
+          "points": [
+            {
+              "x_mm": 20,
+              "y_mm": 20
+            },
+            {
+              "x_mm": 30,
+              "y_mm": 20
+            }
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.25,
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: GetVisibleLayers is not available in headless mode"
+        }
+      ],
+      "unchanged": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "save_pcb": [
+        "kicad_save_board",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "saved_filename": "Practice.kicad_pcb"
+        }
+      ]
+    }
+  },
+  "lowpass": {
+    "kicad": "10.99.0 (10.99.0-7102-g4677421e92)",
+    "checks": {
+      "values": {
+        "C2": "100n",
+        "R1": "10k"
+      },
+      "pins": {
+        "OUT": [
+          [
+            "C2",
+            "1"
+          ],
+          [
+            "R1",
+            "2"
+          ]
+        ],
+        "RETURN": [
+          [
+            "C2",
+            "2"
+          ]
+        ],
+        "VIN": [
+          [
+            "R1",
+            "1"
+          ]
+        ]
+      }
+    },
+    "steps": {
+      "unsupported": [
+        "kicad_create_document",
+        {
+          "document_type": "project",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pro",
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: Only PCB and schematic documents can be created"
+        }
+      ],
+      "sch_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "sch_new": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "pcb_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "pcb_new": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "hierarchy": [
+        "kicad_sch_get_hierarchy",
+        {},
+        {
+          "ok": true,
+          "count": 1
+        }
+      ],
+      "missing": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:NotARealPart"
+        },
+        {
+          "ok": false,
+          "error": "Unable to load library symbol 'Device:NotARealPart': KiCad returned error: none of the requested items were found"
+        }
+      ],
+      "lib_a": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:R"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:R",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R1"
+        }
+      ],
+      "place_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R1",
+          "placed": {
+            "id": "3c38716d-87da-4f4f-b5f9-ab18dd67e18c",
+            "reference": "R1",
+            "value": "R"
+          }
+        }
+      ],
+      "lib_b": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:C"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:C",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:C",
+          "reference": "C2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:C",
+          "reference": "C2"
+        }
+      ],
+      "place_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:C",
+          "reference": "C2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:C",
+          "reference": "C2",
+          "placed": {
+            "id": "a74f31db-5062-40df-a32d-590dc9e52588",
+            "reference": "C2",
+            "value": "C"
+          }
+        }
+      ],
+      "symbols": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "3c38716d-87da-4f4f-b5f9-ab18dd67e18c",
+              "reference": "R1",
+              "value": "R",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "a74f31db-5062-40df-a32d-590dc9e52588",
+              "reference": "C2",
+              "value": "C",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "edit_preview": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "3c38716d-87da-4f4f-b5f9-ab18dd67e18c",
+              "value": "10k"
+            },
+            {
+              "item_id": "a74f31db-5062-40df-a32d-590dc9e52588",
+              "value": "100n"
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 2
+        }
+      ],
+      "edit": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "3c38716d-87da-4f4f-b5f9-ab18dd67e18c",
+              "value": "10k"
+            },
+            {
+              "item_id": "a74f31db-5062-40df-a32d-590dc9e52588",
+              "value": "100n"
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 2
+        }
+      ],
+      "readback": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "3c38716d-87da-4f4f-b5f9-ab18dd67e18c",
+              "reference": "R1",
+              "value": "10k",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "a74f31db-5062-40df-a32d-590dc9e52588",
+              "reference": "C2",
+              "value": "100n",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "wire_preview": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "wire": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "nets": [
+        "kicad_sch_get_netlist",
+        {},
+        {
+          "ok": true,
+          "count": 3,
+          "nets": [
+            {
+              "name": "/OUT"
+            },
+            {
+              "name": "/RETURN"
+            },
+            {
+              "name": "/VIN"
+            }
+          ]
+        }
+      ],
+      "save_sch": [
+        "kicad_sch_save",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false
+        }
+      ],
+      "board_nets": [
+        "kicad_get_nets",
+        {},
+        {
+          "ok": true,
+          "count": 1,
+          "nets": [
+            {
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "empty": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "blocked": [
+        "kicad_create_track_segments",
+        {
+          "points": [
+            {
+              "x_mm": 20,
+              "y_mm": 20
+            },
+            {
+              "x_mm": 30,
+              "y_mm": 20
+            }
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.25,
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: GetVisibleLayers is not available in headless mode"
+        }
+      ],
+      "unchanged": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "save_pcb": [
+        "kicad_save_board",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "saved_filename": "Practice.kicad_pcb"
+        }
+      ]
+    }
+  },
+  "highpass": {
+    "kicad": "10.99.0 (10.99.0-7102-g4677421e92)",
+    "checks": {
+      "values": {
+        "C1": "100n",
+        "R2": "4.7k"
+      },
+      "pins": {
+        "OUT": [
+          [
+            "C1",
+            "2"
+          ],
+          [
+            "R2",
+            "1"
+          ]
+        ],
+        "RETURN": [
+          [
+            "R2",
+            "2"
+          ]
+        ],
+        "VIN": [
+          [
+            "C1",
+            "1"
+          ]
+        ]
+      }
+    },
+    "steps": {
+      "unsupported": [
+        "kicad_create_document",
+        {
+          "document_type": "project",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pro",
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: Only PCB and schematic documents can be created"
+        }
+      ],
+      "sch_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "sch_new": [
+        "kicad_create_document",
+        {
+          "document_type": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "schematic",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_sch"
+        }
+      ],
+      "pcb_preview": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "pcb_new": [
+        "kicad_create_document",
+        {
+          "document_type": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb",
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "document_type_name": "pcb",
+          "path": "C:/KiCadLab/Practice/Practice.kicad_pcb"
+        }
+      ],
+      "hierarchy": [
+        "kicad_sch_get_hierarchy",
+        {},
+        {
+          "ok": true,
+          "count": 1
+        }
+      ],
+      "missing": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:NotARealPart"
+        },
+        {
+          "ok": false,
+          "error": "Unable to load library symbol 'Device:NotARealPart': KiCad returned error: none of the requested items were found"
+        }
+      ],
+      "lib_a": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:C"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:C",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:C",
+          "reference": "C1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:C",
+          "reference": "C1"
+        }
+      ],
+      "place_a": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:C",
+          "reference": "C1",
+          "x_mm": 50.8,
+          "y_mm": 50.8
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:C",
+          "reference": "C1",
+          "placed": {
+            "id": "ae852189-4a93-4317-9156-b670133b052a",
+            "reference": "C1",
+            "value": "C"
+          }
+        }
+      ],
+      "lib_b": [
+        "kicad_lib_get_symbol",
+        {
+          "lib_id": "Device:R"
+        },
+        {
+          "ok": true,
+          "lib_id": "Device:R",
+          "symbol": {
+            "pin_count": 2,
+            "pins": [
+              {
+                "number": "1",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": -3.81
+                }
+              },
+              {
+                "number": "2",
+                "position": {
+                  "x_mm": 0.0,
+                  "y_mm": 3.81
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "preview_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "lib_id": "Device:R",
+          "reference": "R2"
+        }
+      ],
+      "place_b": [
+        "kicad_sch_place_symbol_from_library",
+        {
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "x_mm": 50.8,
+          "y_mm": 66.04
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "lib_id": "Device:R",
+          "reference": "R2",
+          "placed": {
+            "id": "0a389766-f1e5-4973-90fc-9c90c8a85433",
+            "reference": "R2",
+            "value": "R"
+          }
+        }
+      ],
+      "symbols": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "ae852189-4a93-4317-9156-b670133b052a",
+              "reference": "C1",
+              "value": "C",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "0a389766-f1e5-4973-90fc-9c90c8a85433",
+              "reference": "R2",
+              "value": "R",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "edit_preview": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "ae852189-4a93-4317-9156-b670133b052a",
+              "value": "100n"
+            },
+            {
+              "item_id": "0a389766-f1e5-4973-90fc-9c90c8a85433",
+              "value": "4.7k"
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 2
+        }
+      ],
+      "edit": [
+        "kicad_sch_update_items",
+        {
+          "updates": [
+            {
+              "item_id": "ae852189-4a93-4317-9156-b670133b052a",
+              "value": "100n"
+            },
+            {
+              "item_id": "0a389766-f1e5-4973-90fc-9c90c8a85433",
+              "value": "4.7k"
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 2
+        }
+      ],
+      "readback": [
+        "kicad_sch_get_symbols",
+        {},
+        {
+          "count": 2,
+          "total": 2,
+          "truncated": false,
+          "symbols": [
+            {
+              "id": "ae852189-4a93-4317-9156-b670133b052a",
+              "reference": "C1",
+              "value": "100n",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 50800000,
+                "x_mm": 50.8,
+                "y_mm": 50.8
+              }
+            },
+            {
+              "id": "0a389766-f1e5-4973-90fc-9c90c8a85433",
+              "reference": "R2",
+              "value": "4.7k",
+              "position": {
+                "x_nm": 50800000,
+                "y_nm": 66040000,
+                "x_mm": 50.8,
+                "y_mm": 66.04
+              }
+            }
+          ]
+        }
+      ],
+      "wire_preview": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": true
+        },
+        {
+          "ok": true,
+          "dry_run": true,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "wire": [
+        "kicad_sch_create_items",
+        {
+          "items": [
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 41.91
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 46.99
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 54.61
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 58.42
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 62.23
+                }
+              ]
+            },
+            {
+              "kind": "wire",
+              "points": [
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 69.85
+                },
+                {
+                  "x_mm": 50.8,
+                  "y_mm": 74.93
+                }
+              ]
+            },
+            {
+              "kind": "label",
+              "text": "VIN",
+              "x_mm": 50.8,
+              "y_mm": 41.91
+            },
+            {
+              "kind": "label",
+              "text": "OUT",
+              "x_mm": 50.8,
+              "y_mm": 58.42
+            },
+            {
+              "kind": "label",
+              "text": "RETURN",
+              "x_mm": 50.8,
+              "y_mm": 74.93
+            }
+          ],
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "count": 7,
+          "requested_specs": 7,
+          "kinds": [
+            "wire",
+            "wire",
+            "wire",
+            "wire",
+            "label",
+            "label",
+            "label"
+          ]
+        }
+      ],
+      "nets": [
+        "kicad_sch_get_netlist",
+        {},
+        {
+          "ok": true,
+          "count": 3,
+          "nets": [
+            {
+              "name": "/OUT"
+            },
+            {
+              "name": "/RETURN"
+            },
+            {
+              "name": "/VIN"
+            }
+          ]
+        }
+      ],
+      "save_sch": [
+        "kicad_sch_save",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false
+        }
+      ],
+      "board_nets": [
+        "kicad_get_nets",
+        {},
+        {
+          "ok": true,
+          "count": 1,
+          "nets": [
+            {
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "empty": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "blocked": [
+        "kicad_create_track_segments",
+        {
+          "points": [
+            {
+              "x_mm": 20,
+              "y_mm": 20
+            },
+            {
+              "x_mm": 30,
+              "y_mm": 20
+            }
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.25,
+          "dry_run": false
+        },
+        {
+          "ok": false,
+          "error": "KiCad returned error: GetVisibleLayers is not available in headless mode"
+        }
+      ],
+      "unchanged": [
+        "kicad_get_tracks",
+        {},
+        {
+          "ok": true,
+          "count": 0,
+          "tracks": []
+        }
+      ],
+      "save_pcb": [
+        "kicad_save_board",
+        {
+          "dry_run": false
+        },
+        {
+          "ok": true,
+          "dry_run": false,
+          "saved_filename": "Practice.kicad_pcb"
+        }
+      ]
+    }
+  },
+  "editor": {
+    "empty": [
+      "kicad_get_tracks",
+      {},
+      {
+        "ok": true,
+        "count": 0,
+        "tracks": []
+      }
+    ],
+    "preview": [
+      "kicad_create_track_segments",
+      {
+        "points": [
+          {
+            "x_mm": 20,
+            "y_mm": 20
+          },
+          {
+            "x_mm": 30,
+            "y_mm": 20
+          }
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.25,
+        "dry_run": true
+      },
+      {
+        "ok": true,
+        "dry_run": true,
+        "count": 1,
+        "tracks": [
+          {
+            "start": {
+              "x_nm": 20000000,
+              "y_nm": 20000000,
+              "x_mm": 20.0,
+              "y_mm": 20.0
+            },
+            "end": {
+              "x_nm": 30000000,
+              "y_nm": 20000000,
+              "x_mm": 30.0,
+              "y_mm": 20.0
+            },
+            "width_mm": 0.25,
+            "layer": {
+              "id": 3,
+              "name": "F.Cu"
+            },
+            "net": {
+              "name": "",
+              "code": 0
+            }
+          }
+        ]
+      }
+    ],
+    "draw": [
+      "kicad_create_track_segments",
+      {
+        "points": [
+          {
+            "x_mm": 20,
+            "y_mm": 20
+          },
+          {
+            "x_mm": 30,
+            "y_mm": 20
+          }
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.25,
+        "dry_run": false
+      },
+      {
+        "ok": true,
+        "dry_run": false,
+        "count": 1,
+        "tracks": [
+          {
+            "start": {
+              "x_nm": 20000000,
+              "y_nm": 20000000,
+              "x_mm": 20.0,
+              "y_mm": 20.0
+            },
+            "end": {
+              "x_nm": 30000000,
+              "y_nm": 20000000,
+              "x_mm": 30.0,
+              "y_mm": 20.0
+            },
+            "width_mm": 0.25,
+            "layer": {
+              "id": 3,
+              "name": "F.Cu"
+            },
+            "net": {
+              "name": "",
+              "code": 0
+            }
+          }
+        ]
+      }
+    ],
+    "tracks": [
+      "kicad_get_tracks",
+      {},
+      {
+        "ok": true,
+        "count": 1,
+        "tracks": [
+          {
+            "start": {
+              "x_nm": 20000000,
+              "y_nm": 20000000,
+              "x_mm": 20.0,
+              "y_mm": 20.0
+            },
+            "end": {
+              "x_nm": 30000000,
+              "y_nm": 20000000,
+              "x_mm": 30.0,
+              "y_mm": 20.0
+            },
+            "width_mm": 0.25,
+            "layer": {
+              "id": 3,
+              "name": "F.Cu"
+            },
+            "net": {
+              "name": "",
+              "code": 0
+            }
+          }
+        ]
+      }
+    ],
+    "save_pcb": [
+      "kicad_save_board",
+      {
+        "dry_run": false
+      },
+      {
+        "ok": true,
+        "dry_run": false,
+        "saved_filename": "Practice.kicad_pcb"
+      }
+    ]
+  }
+}

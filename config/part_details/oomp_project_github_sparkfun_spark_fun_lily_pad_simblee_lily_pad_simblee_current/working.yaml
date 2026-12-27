@@ -1,0 +1,878 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_lily_pad_simblee
+project_github_user: sparkfun
+project_github_repository: SparkFun_LilyPad_Simblee
+project_github_url: https://github.com/sparkfun/SparkFun_LilyPad_Simblee
+project_git_url: https://github.com/sparkfun/SparkFun_LilyPad_Simblee.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad-Simblee
+project_file_path: Hardware/LilyPad-Simblee
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_simblee
+taxonomy_7: current
+project_board: lily_pad_simblee
+project_board_name: Lily Pad Simblee
+project_board_url: https://github.com/sparkfun/SparkFun_LilyPad_Simblee/blob/master/Hardware/LilyPad-Simblee.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cc6df4a571cd2eeef64a8c3ff666871a41e217aaa6f39a842ce6ac8f265786bb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f7fabb6b899e85762a3bce40515f916913a901df2ca8fa6dea6598e690616329
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D4
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: S3
+    value: Reset
+    footprint: working-import-fps:TACTILE-SWITCH-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U3
+    value: RFD77101
+    footprint: working-import-fps:RFD77101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D1
+    value: BAT20JFILM
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: MCP73831
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R9
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: S2
+    value: DPDT
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10nF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: JP1
+    value: LiPo
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ADP160
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: C10
+    value: 22uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: C9
+    value: 22uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: C2
+    value: 2.2uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 45.26
+  height: 45.25
+  thickness: 1.6
+  origin:
+  - 187.3645
+  - 125.8761
+  outline:
+  - - - 0.0
+      - 22.62
+    - - 0.03
+      - 21.59
+  - - - 0.03
+      - 21.59
+    - - 0.1
+      - 20.56
+  - - - 0.03
+      - 23.66
+    - - 0.0
+      - 22.62
+  - - - 0.1
+      - 20.56
+    - - 0.21
+      - 19.55
+  - - - 0.1
+      - 24.68
+    - - 0.03
+      - 23.66
+  - - - 0.21
+      - 19.55
+    - - 0.37
+      - 18.56
+  - - - 0.21
+      - 25.69
+    - - 0.1
+      - 24.68
+  - - - 0.37
+      - 18.56
+    - - 0.57
+      - 17.57
+  - - - 0.37
+      - 26.69
+    - - 0.21
+      - 25.69
+  - - - 0.57
+      - 17.57
+    - - 0.81
+      - 16.61
+  - - - 0.57
+      - 27.67
+    - - 0.37
+      - 26.69
+  - - - 0.81
+      - 16.61
+    - - 1.1
+      - 15.66
+  - - - 0.81
+      - 28.64
+    - - 0.57
+      - 27.67
+  - - - 1.1
+      - 15.66
+    - - 1.42
+      - 14.73
+  - - - 1.1
+      - 29.59
+    - - 0.81
+      - 28.64
+  - - - 1.42
+      - 14.73
+    - - 1.78
+      - 13.82
+  - - - 1.42
+      - 30.52
+    - - 1.1
+      - 29.59
+  - - - 1.78
+      - 13.82
+    - - 2.18
+      - 12.92
+  - - - 1.78
+      - 31.43
+    - - 1.42
+      - 30.52
+  - - - 2.18
+      - 12.92
+    - - 2.62
+      - 12.05
+  - - - 2.18
+      - 32.32
+    - - 1.78
+      - 31.43
+  - - - 2.62
+      - 12.05
+    - - 3.09
+      - 11.2
+  - - - 2.62
+      - 33.19
+    - - 2.18
+      - 32.32
+  - - - 3.09
+      - 11.2
+    - - 3.6
+      - 10.38
+  - - - 3.09
+      - 34.04
+    - - 2.62
+      - 33.19
+  - - - 3.6
+      - 10.38
+    - - 4.14
+      - 9.57
+  - - - 3.6
+      - 34.87
+    - - 3.09
+      - 34.04
+  - - - 4.14
+      - 9.57
+    - - 4.72
+      - 8.8
+  - - - 4.14
+      - 35.67
+    - - 3.6
+      - 34.87
+  - - - 4.72
+      - 8.8
+    - - 5.33
+      - 8.05
+  - - - 4.72
+      - 36.45
+    - - 4.14
+      - 35.67
+  - - - 5.33
+      - 8.05
+    - - 5.96
+      - 7.32
+  - - - 5.33
+      - 37.2
+    - - 4.72
+      - 36.45
+  - - - 5.96
+      - 7.32
+    - - 6.63
+      - 6.62
+  - - - 5.96
+      - 37.93
+    - - 5.33
+      - 37.2
+  - - - 6.63
+      - 6.62
+    - - 7.33
+      - 5.96
+  - - - 6.63
+      - 38.62
+    - - 5.96
+      - 37.93
+  - - - 7.33
+      - 5.96
+    - - 8.05
+      - 5.32
+  - - - 7.33
+      - 39.29
+    - - 6.63
+      - 38.62
+  - - - 8.05
+      - 5.32
+    - - 8.81
+      - 4.71
+  - - - 8.05
+      - 39.93
+    - - 7.33
+      - 39.29
+  - - - 8.81
+      - 4.71
+    - - 9.58
+      - 4.14
+  - - - 8.81
+      - 40.54
+    - - 8.05
+      - 39.93
+  - - - 9.58
+      - 4.14
+    - - 10.39
+      - 3.59
+  - - - 9.58
+      - 41.11
+    - - 8.81
+      - 40.54
+  - - - 10.39
+      - 3.59
+    - - 11.21
+      - 3.09
+  - - - 10.39
+      - 41.65
+    - - 9.58
+      - 41.11
+  - - - 11.21
+      - 3.09
+    - - 12.06
+      - 2.61
+  - - - 11.21
+      - 42.16
+    - - 10.39
+      - 41.65
+  - - - 12.06
+      - 2.61
+    - - 12.93
+      - 2.18
+  - - - 12.06
+      - 42.64
+    - - 11.21
+      - 42.16
+  - - - 12.93
+      - 2.18
+    - - 13.82
+      - 1.77
+  - - - 12.93
+      - 43.07
+    - - 12.06
+      - 42.64
+  - - - 13.82
+      - 1.77
+    - - 14.74
+      - 1.41
+  - - - 13.82
+      - 43.47
+    - - 12.93
+      - 43.07
+  - - - 14.74
+      - 1.41
+    - - 15.67
+      - 1.09
+  - - - 14.74
+      - 43.84
+    - - 13.82
+      - 43.47
+  - - - 15.67
+      - 1.09
+    - - 16.62
+      - 0.81
+  - - - 15.67
+      - 44.16
+    - - 14.74
+      - 43.84
+  - - - 16.62
+      - 0.81
+    - - 17.58
+      - 0.56
+  - - - 16.62
+      - 44.44
+    - - 15.67
+      - 44.16
+  - - - 17.58
+      - 0.56
+    - - 18.56
+      - 0.36
+  - - - 17.58
+      - 44.69
+    - - 16.62
+      - 44.44
+  - - - 18.56
+      - 0.36
+    - - 19.56
+      - 0.2
+  - - - 18.56
+      - 44.89
+    - - 17.58
+      - 44.69
+  - - - 19.56
+      - 0.2
+    - - 20.57
+      - 0.09
+  - - - 19.56
+      - 45.04
+    - - 18.56
+      - 44.89
+  - - - 20.57
+      - 0.09
+    - - 21.6
+      - 0.02
+  - - - 20.57
+      - 45.16
+    - - 19.56
+      - 45.04
+  - - - 21.6
+      - 0.02
+    - - 22.63
+      - 0.0
+  - - - 21.6
+      - 45.23
+    - - 20.57
+      - 45.16
+  - - - 22.63
+      - 0.0
+    - - 23.67
+      - 0.02
+  - - - 22.63
+      - 45.25
+    - - 21.6
+      - 45.23
+  - - - 23.67
+      - 0.02
+    - - 24.69
+      - 0.09
+  - - - 23.67
+      - 45.23
+    - - 22.63
+      - 45.25
+  - - - 24.69
+      - 0.09
+    - - 25.7
+      - 0.2
+  - - - 24.69
+      - 45.16
+    - - 23.67
+      - 45.23
+  - - - 25.7
+      - 0.2
+    - - 26.7
+      - 0.36
+  - - - 25.7
+      - 45.04
+    - - 24.69
+      - 45.16
+  - - - 26.7
+      - 0.36
+    - - 27.68
+      - 0.56
+  - - - 26.7
+      - 44.89
+    - - 25.7
+      - 45.04
+  - - - 27.68
+      - 0.56
+    - - 28.65
+      - 0.81
+  - - - 27.68
+      - 44.69
+    - - 26.7
+      - 44.89
+  - - - 28.65
+      - 0.81
+    - - 29.6
+      - 1.09
+  - - - 28.65
+      - 44.44
+    - - 27.68
+      - 44.69
+  - - - 29.6
+      - 1.09
+    - - 30.53
+      - 1.41
+  - - - 29.6
+      - 44.16
+    - - 28.65
+      - 44.44
+  - - - 30.53
+      - 1.41
+    - - 31.44
+      - 1.77
+  - - - 30.53
+      - 43.84
+    - - 29.6
+      - 44.16
+  - - - 31.44
+      - 1.77
+    - - 32.33
+      - 2.18
+  - - - 31.44
+      - 43.47
+    - - 30.53
+      - 43.84
+  - - - 32.33
+      - 2.18
+    - - 33.2
+      - 2.61
+  - - - 32.33
+      - 43.07
+    - - 31.44
+      - 43.47
+  - - - 33.2
+      - 2.61
+    - - 34.05
+      - 3.09
+  - - - 33.2
+      - 42.64
+    - - 32.33
+      - 43.07
+  - - - 34.05
+      - 3.09
+    - - 34.88
+      - 3.59
+  - - - 34.05
+      - 42.16
+    - - 33.2
+      - 42.64
+  - - - 34.88
+      - 3.59
+    - - 35.68
+      - 4.14
+  - - - 34.88
+      - 41.65
+    - - 34.05
+      - 42.16
+  - - - 35.68
+      - 4.14
+    - - 36.46
+      - 4.71
+  - - - 35.68
+      - 41.11
+    - - 34.88
+      - 41.65
+  - - - 36.46
+      - 4.71
+    - - 37.21
+      - 5.32
+  - - - 36.46
+      - 40.54
+    - - 35.68
+      - 41.11
+  - - - 37.21
+      - 5.32
+    - - 37.93
+      - 5.96
+  - - - 37.21
+      - 39.93
+    - - 36.46
+      - 40.54
+  - - - 37.93
+      - 5.96
+    - - 38.63
+      - 6.62
+  - - - 37.93
+      - 39.29
+    - - 37.21
+      - 39.93
+  - - - 38.63
+      - 6.62
+    - - 39.3
+      - 7.32
+  - - - 38.63
+      - 38.62
+    - - 37.93
+      - 39.29
+  - - - 39.3
+      - 7.32
+    - - 39.94
+      - 8.05
+  - - - 39.3
+      - 37.93
+    - - 38.63
+      - 38.62
+  - - - 39.94
+      - 8.05
+    - - 40.54
+      - 8.8
+  - - - 39.94
+      - 37.2
+    - - 39.3
+      - 37.93
+  - - - 40.54
+      - 8.8
+    - - 41.12
+      - 9.57
+  - - - 40.54
+      - 36.45
+    - - 39.94
+      - 37.2
+  - - - 41.12
+      - 9.57
+    - - 41.66
+      - 10.38
+  - - - 41.12
+      - 35.67
+    - - 40.54
+      - 36.45
+  - - - 41.66
+      - 10.38
+    - - 42.17
+      - 11.2
+  - - - 41.66
+      - 34.87
+    - - 41.12
+      - 35.67
+  - - - 42.17
+      - 11.2
+    - - 42.64
+      - 12.05
+  - - - 42.17
+      - 34.04
+    - - 41.66
+      - 34.87
+  - - - 42.64
+      - 12.05
+    - - 43.08
+      - 12.92
+  - - - 42.64
+      - 33.19
+    - - 42.17
+      - 34.04
+  - - - 43.08
+      - 12.92
+    - - 43.48
+      - 13.82
+  - - - 43.08
+      - 32.32
+    - - 42.64
+      - 33.19
+  - - - 43.48
+      - 13.82
+    - - 43.84
+      - 14.73
+  - - - 43.48
+      - 31.43
+    - - 43.08
+      - 32.32
+  - - - 43.84
+      - 14.73
+    - - 44.17
+      - 15.66
+  - - - 43.84
+      - 30.52
+    - - 43.48
+      - 31.43
+  - - - 44.17
+      - 15.66
+    - - 44.45
+      - 16.61
+  - - - 44.17
+      - 29.59
+    - - 43.84
+      - 30.52
+  - - - 44.45
+      - 16.61
+    - - 44.69
+      - 17.57
+  - - - 44.45
+      - 28.64
+    - - 44.17
+      - 29.59
+  - - - 44.69
+      - 17.57
+    - - 44.89
+      - 18.56
+  - - - 44.69
+      - 27.67
+    - - 44.45
+      - 28.64
+  - - - 44.89
+      - 18.56
+    - - 45.05
+      - 19.55
+  - - - 44.89
+      - 26.69
+    - - 44.69
+      - 27.67
+  - - - 45.05
+      - 19.55
+    - - 45.17
+      - 20.56
+  - - - 45.05
+      - 25.69
+    - - 44.89
+      - 26.69
+  - - - 45.17
+      - 20.56
+    - - 45.24
+      - 21.59
+  - - - 45.17
+      - 24.68
+    - - 45.05
+      - 25.69
+  - - - 45.24
+      - 21.59
+    - - 45.26
+      - 22.62
+  - - - 45.24
+      - 23.66
+    - - 45.17
+      - 24.68
+  - - - 45.26
+      - 22.62
+    - - 45.24
+      - 23.66
+  holes:
+  - reference: S2
+    role: locating
+    x: 32.7636
+    y: 24.1161
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 32.7636
+    y: 21.1161
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 27.6836
+    y: 9.9161
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 17.5236
+    y: 9.9161
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.6036
+    y: 30.3461
+  - reference: JP1
+    pin: '2'
+    name: V_BATT
+    net: V_BATT
+    description: PCB net, function unverified
+    side: front
+    x: 21.6036
+    y: 30.3461
+  - reference: JP2
+    pin: '1'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 28.9536
+    y: 14.9161
+  - reference: JP2
+    pin: '2'
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: front
+    x: 26.4136
+    y: 14.9161
+  - reference: JP2
+    pin: '3'
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: front
+    x: 23.8736
+    y: 14.9161
+  - reference: JP2
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.3336
+    y: 14.9161
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.7936
+    y: 14.9161
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.2536
+    y: 14.9161
+# END generated CAD

@@ -1,0 +1,82 @@
+id: functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812
+name_readable: power supply / linear regulator / 3 3 volt / mic5219 / sparkfun / xbee explorer / spar 11812
+category: power
+color: '#ae500d'
+kind: design
+parent_id: functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: power_supply
+taxonomy_3: linear_regulator
+taxonomy_4: 3_3_volt
+taxonomy_5: mic5219
+taxonomy_6: sparkfun
+taxonomy_7: xbee_explorer
+taxonomy_8: spar_11812
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current
+  block: B5
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current
+  block: B5
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11812
+role_values:
+- MIC5219 3.3V
+- 10uF
+- 0.1uF
+component_selection: eee437db7f6394cf
+resistor_symmetric_key: dd2708c4b63d91b8
+layouts:
+- name: layout_001
+  placement_key: 09f55fe6ee6f29f2
+  examples:
+  - project: ab2406
+    source_name: spar_11812
+    evidence: project_products
+    block: B5
+    topology_key: d8b2074aaae42d60
+    circuit_key: dd2708c4b63d91b8
+    terminals:
+      3.3V:
+      - U3.5
+      - C1.A
+      - C7.1
+      5V:
+      - U3.1
+      - U3.3
+      GND:
+      - U3.2
+      - C1.C
+      - C7.2
+- name: layout_002
+  placement_key: fe2e5fbefc796874
+  examples:
+  - project: cd881f
+    source_name: spar_11697
+    evidence: project_products
+    block: B5
+    topology_key: d8b2074aaae42d60
+    circuit_key: dd2708c4b63d91b8
+    terminals:
+      3.3V:
+      - U3.5
+      - C1.A
+      - C2.1
+      5V:
+      - U3.1
+      - U3.3
+      GND:
+      - U3.2
+      - C1.C
+      - C2.2
+ideal: null
+representative:
+  example: ab2406/B5
+  part: functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812
+  title: XBee Explorer USB
+  block: MIC5219
+  layout: layout_001
+  source: spar_11812
+  preview: parts/functional_block_power_supply_linear_regulator_3_3_volt_mic5219_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp
+board_count: 2

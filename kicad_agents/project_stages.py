@@ -135,6 +135,12 @@ class ProjectStages(WorkbookStages):
         if work != board and name == 'manifest':
             from project_config import ROOT
             values['selected'] = list(self.selected)
+            from boards.definitions.working import definition_path
+            source = definition_path(board.parents[1],board.name)
+            if source.is_file():
+                values["definition"] = files.get(source)
+                for recipe in sorted((ROOT/"boards").rglob("working.py")):
+                    values[str(recipe)] = files.get(recipe)
             for path in (Path(__file__), ROOT / 'config/holders.yaml', ROOT / 'kicad_agents/normalized_readme.py',
                          work / GENERATED / 'project.json', work / GENERATED / 'unmatched_parts.json'):
                 values[str(path)] = files.get(path)
@@ -152,6 +158,10 @@ class ProjectStages(WorkbookStages):
             if 'match' in self.selected:
                 outputs.extend(base / path for path in MATCH_OUTPUTS)
                 outputs.append(board / 'README.md')
+                manifest = base / "generated_reference.json"
+                if manifest.is_file():
+                    outputs.extend([manifest, board/"README_AI.md"])
+                    outputs.extend(base/"presentation"/p for p in load_json(manifest)["files"])
         return outputs
 
     def execute(self, name, board):

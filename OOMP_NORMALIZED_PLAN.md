@@ -1,5 +1,9 @@
 # Plan for normalized board projects
 
+The editable input now lives in [config/part_details](config/part_details/README.md).
+Each board owns its source files and a CAD-derived section of `working.yaml`.
+See [the current build guide](BUILDING.md#local-board-builds) for the implementation.
+
 Each `parts/<board-id>/` gets the same four public folders under `oomp_normalized/`. Beside them, `data_not_in_git/` holds the full local analysis. This keeps the verbose records available for inspection and gives a fresh checkout everything needed to open the published designs and browse the results.
 
 ```text

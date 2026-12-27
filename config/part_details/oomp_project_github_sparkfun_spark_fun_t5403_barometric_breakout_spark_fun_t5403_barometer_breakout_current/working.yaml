@@ -1,0 +1,206 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_t5403_barometric_breakout
+project_github_user: sparkfun
+project_github_repository: SparkFun_T5403_Barometric_Breakout
+project_github_url: https://github.com/sparkfun/SparkFun_T5403_Barometric_Breakout
+project_git_url: https://github.com/sparkfun/SparkFun_T5403_Barometric_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_T5403_Barometer_Breakout
+project_file_path: Hardware/SparkFun_T5403_Barometer_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_t5403_barometer_breakout
+taxonomy_7: current
+project_board: spark_fun_t5403_barometer_breakout
+project_board_name: Spark Fun T5403 Barometer Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_T5403_Barometric_Breakout/blob/master/Hardware/SparkFun_T5403_Barometer_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c902c808c70b635dfea9d79e9676557f21e124148920ec94f77d2d1927d69a00
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a2e80a10be21bf1f281a2ac3e779277c06655d05f6a254079f8621f62bc658f6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: .1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: U1
+    value: T5400
+    footprint: working-import-fps:T5400
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 16.51
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 140.2461
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 16.51
+  - - - 0.0
+      - 16.51
+    - - 25.4
+      - 16.51
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 16.51
+    - - 25.4
+      - 0.0
+  holes:
+  - reference: STANDOFF1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 15.24
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 15.24
+  - reference: JP1
+    pin: '3'
+    name: SCL/SCLK
+    net: SCL/SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 15.24
+  - reference: JP1
+    pin: '4'
+    name: SDA/MOSI
+    net: SDA/MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 11.43
+    y: 15.24
+  - reference: JP1
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 13.97
+    y: 15.24
+  - reference: JP1
+    pin: '6'
+    name: ~{RST}/&SS
+    net: ~{RST}/&SS
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 15.24
+  - reference: JP1
+    pin: '7'
+    name: SEL
+    net: SEL
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 15.24
+  - reference: JP1
+    pin: '8'
+    name: EOC
+    net: EOC
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 15.24
+# END generated CAD

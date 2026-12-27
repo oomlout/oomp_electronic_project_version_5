@@ -1,0 +1,246 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: sd_sniffer
+project_github_user: sparkfun
+project_github_repository: SD_Sniffer
+project_github_url: https://github.com/sparkfun/SD_Sniffer
+project_git_url: https://github.com/sparkfun/SD_Sniffer.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: SD_Sniffer
+project_file_path: hardware/SD_Sniffer
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sd_sniffer
+taxonomy_7: current
+project_board: sd_sniffer
+project_board_name: SD Sniffer
+project_board_url: https://github.com/sparkfun/SD_Sniffer/blob/master/hardware/SD_Sniffer.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3fa2689d3cbb7cdccc6004530c1aa43c94e7d091138206e7d09155b7f51e92a8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f217575869aa6955ac3dcc24593dfb20c8ce27ba0999d6509703e9d0eb6e056a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: SD_CARD_SOCKET
+    footprint: working-import-fps:SD_1_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: M11PTH
+    footprint: working-import-fps:1X11
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: U2
+    value: SD_MMC_CARDSD_PCB
+    footprint: working-import-fps:SD-MMC-CARD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 73.66
+  height: 34.798
+  thickness: 1.6
+  origin:
+  - 173.1645
+  - 131.1021
+  outline:
+  - - - 0.0
+      - 9.398
+    - - 0.0
+      - 29.718
+  - - - 3.81
+      - 5.588
+    - - 0.0
+      - 9.398
+  - - - 34.29
+      - 4.318
+    - - 36.83
+      - 0.0
+  - - - 34.29
+      - 5.588
+    - - 3.81
+      - 5.588
+  - - - 34.29
+      - 5.588
+    - - 34.29
+      - 4.318
+  - - - 34.29
+      - 29.718
+    - - 0.0
+      - 29.718
+  - - - 34.29
+      - 30.988
+    - - 34.29
+      - 29.718
+  - - - 36.83
+      - 34.798
+    - - 34.29
+      - 30.988
+  - - - 73.66
+      - 0.0
+    - - 36.83
+      - 0.0
+  - - - 73.66
+      - 34.798
+    - - 36.83
+      - 34.798
+  - - - 73.66
+      - 34.798
+    - - 73.66
+      - 0.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 67.75
+    y: 5.078
+    drill_x: 1.55
+    drill_y: 1.55
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 67.75
+    y: 29.338
+    drill_x: 1.55
+    drill_y: 1.55
+    plating: unplated
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 5.588
+  - reference: JP4
+    pin: '2'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 8.128
+  - reference: JP4
+    pin: '3'
+    name: CMD
+    net: CMD
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 10.668
+  - reference: JP4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.64
+    y: 13.208
+  - reference: JP4
+    pin: '5'
+    name: CD
+    net: CD
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 15.748
+  - reference: JP4
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 40.64
+    y: 18.288
+  - reference: JP4
+    pin: '7'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 20.828
+  - reference: JP4
+    pin: '8'
+    name: VSS2
+    net: VSS2
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 23.368
+  - reference: JP4
+    pin: '9'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 25.908
+  - reference: JP4
+    pin: '10'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 28.448
+  - reference: JP4
+    pin: '11'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 30.988
+  - reference: JP3
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 38.1
+    y: 33.528
+  - reference: JP2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 72.136
+    y: 1.27
+# END generated CAD

@@ -1,0 +1,160 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_roller_encoder_breakout
+project_github_user: sparkfun
+project_github_repository: SparkFun_Roller_Encoder_Breakout
+project_github_url: https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout
+project_git_url: https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Roller_Encoder_Breakout
+project_file_path: Hardware/SparkFun_Roller_Encoder_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: roller_encoder_breakout
+taxonomy_7: current
+project_board: roller_encoder_breakout
+project_board_name: Roller Encoder Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_Roller_Encoder_Breakout
+project_products:
+- provider: sparkfun
+  product_id: BOB-29094
+  title: SparkFun Roller Encoder Breakout
+  product_url: https://www.sparkfun.com/sparkfun-roller-encoder-breakout.html
+  board_type: breakout
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0f081a11c40819692c093ae0ab2588fc2273dfd74504e172dba2239c28d71e81
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7eafeca9112d28797e51983a47fbd4fb7e3e44db6192ec25889c0db42643968d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: Roller_Encoder_Switch
+    footprint: RollerEncoder:RollerEncoder
+    side: front
+    status: matched
+    oomp_id: electronic_switch_roller_encoder_through_hole_roller_encoder_switch
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: SparkFun-Connector:1x04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 135.255
+  - 92.075
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+    - - 25.4
+      - 25.4
+    - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: SW1
+    role: locating
+    x: 12.3825
+    y: 18.7
+    drill_x: 1.6
+    drill_y: 1.6
+    plating: unplated
+  - reference: ST2
+    role: locating
+    x: 22.86
+    y: 22.86
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST1
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST3
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST4
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J1
+    pin: '2'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: J1
+    pin: '3'
+    name: SWITCH
+    net: SWITCH
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 8.89
+# END generated CAD

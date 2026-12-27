@@ -1,18 +1,18 @@
 # Project workflow
 
-Edit project definitions in `config/<owner>/<category>.yaml`; follow
+Edit project definitions in `config/part_details/<oomp-id>/working.yaml`. Follow
 [Adding projects](../ADDING_PROJECTS.md). Generate using the commands in the
 [repository README](../README.md).
 
-Normal generation uses saved sources and a committed component snapshot.
-`--refresh-sources` explicitly refreshes upstream Git sources. Only
-`action_sync_component_catalog.py` reads an electronics checkout; its source path
-is configurable in `project_config.json` or with `--source`.
+Normal generation reads the configured electronics checkout. First use without
+one clones it into the ignored `component_catalog/` directory. Keep both locations
+read-only. See [component library setup](../BUILDING.md#component-library-setup).
+`--refresh-sources` refreshes upstream board sources.
 
 Use exact identity evidence for component matches. Preserve blocked references,
 ambiguities and review notes. Unknown parts must remain unmatched. Add new
 components in the [electronics repository](https://github.com/oomlout/oomp_electronic_version_5),
-then explicitly update the snapshot and inspect matching changes.
+then start a new matching run and inspect the changes.
 
 Component facts and datasheet research use the interactive browser. Python tools
 extract and generate from saved evidence; they do not fetch supplier facts or

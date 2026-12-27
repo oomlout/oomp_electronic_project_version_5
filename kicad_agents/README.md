@@ -17,23 +17,25 @@ KiCad design copies, and reviewable manufacturing outputs.
 
 ## How the pipeline fits together
 
+For one board use [the local build](../BUILDING.md#local-board-builds). The [module guide](../README_AI.md) maps definition, CAD and publication steps to their respective `working.py` files.
+
 `action_generate.py` coordinates these stages:
 
 1. Populate project definitions and select the requested boards.
 2. Refresh upstream inputs when `--refresh-sources` is supplied.
-3. Extract KiCad data and match components against the committed catalogue.
+3. Extract KiCad data and match components against the selected electronics checkout.
 4. Build project documentation and board explorers.
 5. Run requested image, InteractiveHtmlBom, and production stages.
 6. Update navigation and component usage.
 
-The project tools run using their own code and committed component snapshot.
+The project tools use a [read-only electronics checkout](../BUILDING.md#component-library-setup).
 Roboclick and the electronics Python framework are not required.
 
 ## Files and review boundaries
 
 Each `parts/<project-id>` directory owns its inputs and outputs. Source refresh is
 explicit. Conversion preserves originals and edits a separate `oomp_design` copy.
-Library generation works on per-project copies, leaving `component_catalog`
+Library generation works on per-project copies, leaving the electronics checkout
 unchanged. Missing matches remain unresolved; fabrication warnings require review.
 
 ## Check changes

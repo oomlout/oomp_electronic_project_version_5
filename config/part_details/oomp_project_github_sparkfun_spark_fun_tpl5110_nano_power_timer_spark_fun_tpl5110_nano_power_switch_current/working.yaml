@@ -1,0 +1,292 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_tpl5110_nano_power_timer
+project_github_user: sparkfun
+project_github_repository: SparkFun_TPL5110_Nano_Power_Timer
+project_github_url: https://github.com/sparkfun/SparkFun_TPL5110_Nano_Power_Timer
+project_git_url: https://github.com/sparkfun/SparkFun_TPL5110_Nano_Power_Timer.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_TPL5110_Nano_Power_Switch
+project_file_path: Hardware/SparkFun_TPL5110_Nano_Power_Switch
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_tpl5110_nano_power_switch
+taxonomy_7: current
+project_board: spark_fun_tpl5110_nano_power_switch
+project_board_name: Spark Fun TPL5110 Nano Power Switch
+project_board_url: https://github.com/sparkfun/SparkFun_TPL5110_Nano_Power_Timer/blob/master/Hardware/SparkFun_TPL5110_Nano_Power_Switch.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4950ec744962cfc4c50b6c40c2bd4afd3d903cb97266e543c50b272483cbb831
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8d97265ed2059eb7acd59c8fe3c42e6bbb074e6136537d1f1475331582c1de50
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X06_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: Q1
+    value: 1.1A/60V/600mΩ
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: DIP-06
+    footprint: working-import-fps:DIPSWITCH-06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 22k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: U1
+    value: TPL5110
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R7
+    value: ' '
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 16.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_16200_ohm
+  - reference: R4
+    value: 124k
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_124000_ohm
+  - reference: S1
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 93.1k
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_93100_ohm
+  - reference: R5
+    value: 169K
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_169000_ohm
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 0.0
+    - - 25.4
+      - 25.4
+  - - - 25.4
+      - 25.4
+    - - 0.0
+      - 25.4
+  holes:
+  - reference: H1
+    role: locating
+    x: 2.032
+    y: 2.032
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 2.032
+    y: 23.368
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 23.368
+    y: 2.032
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: R8
+    role: shield_mount
+    x: 14.478
+    y: 14.224
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: plated
+  - reference: R8
+    role: shield_mount
+    x: 14.478
+    y: 6.604
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: J2
+    pin: '2'
+    name: VDD_OUT
+    net: VDD_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 24.13
+  - reference: J2
+    pin: '3'
+    name: DONE
+    net: DONE
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 24.13
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 24.13
+  - reference: J2
+    pin: '5'
+    name: DELAY/M_DRIVE
+    net: DELAY/M_DRIVE
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 24.13
+  - reference: J2
+    pin: '6'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 24.13
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.89
+    y: 8.906
+  - reference: J1
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.89
+    y: 10.906
+  - reference: J1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.09
+    y: 6.506
+  - reference: J1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.09
+    y: 13.306
+# END generated CAD

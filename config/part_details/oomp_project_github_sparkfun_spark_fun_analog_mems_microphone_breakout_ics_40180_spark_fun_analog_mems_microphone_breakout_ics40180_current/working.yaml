@@ -1,0 +1,188 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_analog_mems_microphone_breakout_ics_40180
+project_github_user: sparkfun
+project_github_repository: SparkFun_Analog_MEMS_Microphone_Breakout_ICS-40180
+project_github_url: https://github.com/sparkfun/SparkFun_Analog_MEMS_Microphone_Breakout_ICS-40180
+project_git_url: https://github.com/sparkfun/SparkFun_Analog_MEMS_Microphone_Breakout_ICS-40180.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Analog_MEMS_Microphone_Breakout_ICS40180
+project_file_path: Hardware/SparkFun_Analog_MEMS_Microphone_Breakout_ICS40180
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_analog_mems_microphone_breakout_ics40180
+taxonomy_7: current
+project_board: spark_fun_analog_mems_microphone_breakout_ics40180
+project_board_name: Spark Fun Analog MEMS Microphone Breakout ICS40180
+project_board_url: https://github.com/sparkfun/SparkFun_Analog_MEMS_Microphone_Breakout_ICS-40180/blob/main/Hardware/SparkFun_Analog_MEMS_Microphone_Breakout_ICS40180.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dceb60fc4a4bdbe27cf720161bb1bc0f832f35c1e2704ca85239616067f5cd8e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a71d36016b62fd40ef4fad12efc24d41eaed1b14a969d26a8b4274e383b372db
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: ICS40180
+    footprint: working-import-fps:ICS40180
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R4
+    value: 300k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_300000_ohm
+    candidate: null
+  - reference: U1
+    value: OPA344
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 27pF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_27_pico_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 13.97
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 203.0095
+  - 143.4211
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 10.16
+    - - 13.97
+      - 10.16
+  - - - 13.97
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 13.97
+      - 10.16
+    - - 13.97
+      - 0.0
+  holes:
+  - reference: U2
+    role: locating
+    x: 2.54
+    y: 6.35
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 7.62
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.7
+    y: 5.08
+  - reference: JP1
+    pin: '3'
+    name: AUD
+    net: AUD
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.54
+# END generated CAD

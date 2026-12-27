@@ -1,0 +1,117 @@
+id: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231
+name_readable: level translation / mosfet / dual i2c / adafruit / stemma qt / adaf
+  1231
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt
+taxonomy_1: functional_block
+taxonomy_2: level_translation
+taxonomy_3: mosfet
+taxonomy_4: dual_i2c
+taxonomy_5: adafruit
+taxonomy_6: stemma_qt
+taxonomy_7: adaf_1231
+children: []
+occurrences:
+- project_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current
+  block: B2
+  analysis: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current
+  block: B2
+  analysis: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: adaf_1231
+role_values:
+- BSS138
+- 10K
+component_selection: 5d57119aec2f25be
+resistor_symmetric_key: d9dada724857581f
+layouts:
+- name: layout_001
+  placement_key: 2b47b9cc2271a7b9
+  examples:
+  - project: 6afc22
+    source_name: adaf_1231
+    evidence: holder_id
+    block: B2
+    topology_key: 541ff3a6430c403d
+    circuit_key: d9dada724857581f
+    terminals:
+      3.3V:
+      - Q2.2
+      - Q2.5
+      - R3.2
+      - R3.4
+      SCL:
+      - Q2.6
+      - R3.8
+      SCL_3V:
+      - Q2.1
+      - R3.7
+      SDA/SDIO:
+      - Q2.3
+      - R3.6
+      SDA/SDIO_3V:
+      - Q2.4
+      - R3.5
+      VCC:
+      - R3.1
+      - R3.3
+- name: layout_002
+  placement_key: c83d54664d70ac55
+  examples:
+  - project: d42e21
+    source_name: adaf_bme680
+    evidence: project_github_repository
+    block: B2
+    topology_key: 541ff3a6430c403d
+    circuit_key: d9dada724857581f
+    terminals:
+      3.3V:
+      - Q2.2
+      - Q2.5
+      - R3.2
+      - R3.4
+      SCK/SCL:
+      - Q2.6
+      - R3.8
+      SCK_3V:
+      - Q2.1
+      - R3.7
+      SDI/SDA:
+      - Q2.3
+      - R3.6
+      SDI_3V:
+      - Q2.4
+      - R3.5
+      VCC:
+      - R3.1
+      - R3.3
+    source_selection:
+    - ref: Q2
+      footprint: working-import-fps:SOT363
+      value: BSS138
+      oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    - ref: R3
+      footprint: working-import-fps:RESPACK_4X0603
+      value: 10K
+      oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+ideal: null
+representative:
+  example: 6afc22/B2
+  part: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231
+  title: ADXL345 STEMMA QT
+  block: Level shift
+  layout: layout_001
+  source: adaf_1231
+  preview: parts/functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp
+board_count: 2
+display_index: adaf_1231
+nested_modules:
+- board: 6afc22
+  block: B2
+  children: []
+- board: d42e21
+  block: B2
+  children: []
+layout_count: 2

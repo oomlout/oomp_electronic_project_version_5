@@ -6,7 +6,8 @@ import shutil
 
 import yaml
 
-from project_config import COMPONENT_PARTS, ROOT
+from project_config import COMPONENT_PARTS, COMPONENT_INDEX, ROOT, component_artwork
+from action_sync_component_catalog import matching_index
 from .work_queue import load_json, save_json
 from .kicad_cli import find_kicad_cli
 from . import workbook_readme
@@ -111,19 +112,20 @@ class WorkbookStages:
         if name in ('match', 'docs', 'production', 'manifest'):
             paths.append(board/'working.yaml')
         if name in ('match', 'docs', 'production'):
-            paths += [COMPONENT_PARTS.parent / 'manifest.json', COMPONENT_PARTS.parent / 'matching_index.json']
+            matching_index()
+            paths.append(COMPONENT_INDEX)
         if name == 'match':
+            if (board/'working.yaml').is_file() and 'project_board_features:' in (board/'working.yaml').read_text(encoding='utf-8'):
+                paths.append(ROOT/'boards/cad/features/working.py')
             paths += [cache/'extracted.json', ROOT/'component_taxonomy.py', ROOT/'working_oomp_populate_category.py']
         if name in ('docs', 'production', 'assembly'):
             paths.append(board/PROJECT)
         if name == 'docs':
-            artwork_index = COMPONENT_PARTS.parent/'artwork_index.json'
-            if artwork_index.is_file():
-                from project_config import component_artwork
-                ids = {item.get('oomp', {}).get('oomp_id') for item in load_json(board/PROJECT)['components']} - {None, ''}
-                for identifier in sorted(ids):
-                    for filename in ('working_svg_assembly.svg', 'working_svg_square_pins.svg', 'working_svg_assembly_pins.svg'):
-                        paths.append(component_artwork(COMPONENT_PARTS, identifier, filename))
+            ids = {item.get('oomp', {}).get('oomp_id') for item in load_json(board/PROJECT, {}).get('components', [])} - {None, ''}
+            for identifier in sorted(ids):
+                for filename in ('working_svg_assembly.svg', 'working_svg_square_pins.svg',
+                                 'working_svg_assembly_pins.svg', 'working_svg_outline.svg'):
+                    paths.append(component_artwork(COMPONENT_PARTS, identifier, filename))
             paths += [ROOT/'styles/style_project_summary.yaml', ROOT/'source_file/template_jinja/project_summary/working.md.j2',
                       board/GENERATED/'project_style_override.yaml']
         if name == 'ibom':

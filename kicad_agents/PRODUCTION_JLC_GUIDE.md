@@ -54,7 +54,7 @@ Primary references:
 ## Human-editable project settings
 
 Put overrides beside the other version details in that user's
-`config/<github-user>/<category>.yaml`. Empty lists and dictionaries are
+`config/part_details/<id>/working.yaml`. Empty lists and dictionaries are
 added by default, so most boards need no production-specific declaration.
 
 ```yaml

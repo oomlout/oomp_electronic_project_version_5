@@ -1,0 +1,565 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: teensy_view
+project_github_user: sparkfun
+project_github_repository: TeensyView
+project_github_url: https://github.com/sparkfun/TeensyView
+project_git_url: https://github.com/sparkfun/TeensyView.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: TeensyView
+project_file_path: Hardware/TeensyView
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: teensy_view
+taxonomy_7: current
+project_board: teensy_view
+project_board_name: Teensy View
+project_board_url: https://github.com/sparkfun/TeensyView/blob/master/Hardware/TeensyView.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 65962e80555e7920f783d128549f9dccd92e8862a21c70553ba24bfc7dde8fac
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a4fd01e068f7df0fcaa91efceaa6e1c1b533431633d591162ad5830fbcdec831
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: OLED1
+    value: 32x128 OLED
+    footprint: working-import-fps:OLED-UG-2832TSWGG01-REAR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R4
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: R1
+    value: 390k
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_390000_ohm
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C6
+    value: 4.7uF
+    footprint: working-import-fps:1206
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  status: ready
+  width: 35.56
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 192.2145
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 2.54
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 17.78
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 15.24
+    - - 0.0043
+      - 15.1351
+    - - 0.0173
+      - 15.031
+    - - 0.0389
+      - 14.9282
+    - - 0.0688
+      - 14.8276
+    - - 0.107
+      - 14.7298
+    - - 0.1531
+      - 14.6355
+    - - 0.2068
+      - 14.5454
+    - - 0.2678
+      - 14.4599
+    - - 0.3356
+      - 14.3799
+    - - 0.4099
+      - 14.3056
+    - - 0.4899
+      - 14.2378
+    - - 0.5754
+      - 14.1768
+    - - 0.6655
+      - 14.1231
+    - - 0.7598
+      - 14.077
+    - - 0.8576
+      - 14.0388
+    - - 0.9582
+      - 14.0089
+    - - 1.061
+      - 13.9873
+    - - 1.1651
+      - 13.9743
+    - - 1.27
+      - 13.97
+    - - 1.27
+      - 13.97
+  - - - 0.0
+      - 17.78
+    - - 35.56
+      - 17.78
+  - - - 1.27
+      - 3.81
+    - - 1.27
+      - 3.81
+    - - 1.1651
+      - 3.8057
+    - - 1.061
+      - 3.7927
+    - - 0.9582
+      - 3.7711
+    - - 0.8576
+      - 3.7412
+    - - 0.7598
+      - 3.703
+    - - 0.6655
+      - 3.6569
+    - - 0.5754
+      - 3.6032
+    - - 0.4899
+      - 3.5422
+    - - 0.4099
+      - 3.4744
+    - - 0.3356
+      - 3.4001
+    - - 0.2678
+      - 3.3201
+    - - 0.2068
+      - 3.2346
+    - - 0.1531
+      - 3.1445
+    - - 0.107
+      - 3.0502
+    - - 0.0688
+      - 2.9524
+    - - 0.0389
+      - 2.8518
+    - - 0.0173
+      - 2.749
+    - - 0.0043
+      - 2.6449
+    - - 0.0
+      - 2.54
+    - - 0.0
+      - 2.54
+  - - - 1.27
+      - 3.81
+    - - 3.81
+      - 3.81
+  - - - 3.81
+      - 3.81
+    - - 4.0198
+      - 3.8187
+    - - 4.2281
+      - 3.8446
+    - - 4.4335
+      - 3.8877
+    - - 4.6347
+      - 3.9476
+    - - 4.8303
+      - 4.0239
+    - - 5.0189
+      - 4.1161
+    - - 5.1992
+      - 4.2236
+    - - 5.3701
+      - 4.3456
+    - - 5.5303
+      - 4.4813
+    - - 5.6787
+      - 4.6297
+    - - 5.8144
+      - 4.7899
+    - - 5.9364
+      - 4.9608
+    - - 6.0439
+      - 5.1411
+    - - 6.1361
+      - 5.3297
+    - - 6.2124
+      - 5.5253
+    - - 6.2723
+      - 5.7265
+    - - 6.3154
+      - 5.9319
+    - - 6.3413
+      - 6.1402
+    - - 6.35
+      - 6.35
+  - - - 3.81
+      - 13.97
+    - - 1.27
+      - 13.97
+  - - - 6.35
+      - 6.35
+    - - 6.35
+      - 11.43
+  - - - 6.35
+      - 11.43
+    - - 6.3413
+      - 11.6398
+    - - 6.3154
+      - 11.8481
+    - - 6.2723
+      - 12.0535
+    - - 6.2124
+      - 12.2547
+    - - 6.1361
+      - 12.4503
+    - - 6.0439
+      - 12.6389
+    - - 5.9364
+      - 12.8192
+    - - 5.8144
+      - 12.9901
+    - - 5.6787
+      - 13.1503
+    - - 5.5303
+      - 13.2987
+    - - 5.3701
+      - 13.4344
+    - - 5.1992
+      - 13.5564
+    - - 5.0189
+      - 13.6639
+    - - 4.8303
+      - 13.7561
+    - - 4.6347
+      - 13.8324
+    - - 4.4335
+      - 13.8923
+    - - 4.2281
+      - 13.9354
+    - - 4.0198
+      - 13.9613
+    - - 3.81
+      - 13.97
+  - - - 35.56
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 35.56
+      - 17.78
+    - - 35.56
+      - 0.0
+  holes:
+  - reference: OLED1
+    role: locating
+    x: 32.978
+    y: 4.175
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: OLED1
+    role: locating
+    x: 32.978
+    y: 13.425
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.29
+    y: 1.27
+  - reference: J1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.75
+    y: 1.27
+  - reference: J1
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.21
+    y: 1.27
+  - reference: J1
+    pin: '4'
+    name: N$15
+    net: N$15
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: J1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: J1
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: J1
+    pin: '7'
+    name: N$16
+    net: N$16
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: J1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 1.27
+  - reference: J1
+    pin: '9'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 1.27
+  - reference: J1
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.43
+    y: 1.27
+  - reference: J1
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.89
+    y: 1.27
+  - reference: J1
+    pin: '12'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 1.27
+  - reference: J1
+    pin: '13'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 1.27
+  - reference: J1
+    pin: '14'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: J2
+    pin: '1'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J2
+    pin: '2'
+    name: N$11
+    net: N$11
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 16.51
+  - reference: J2
+    pin: '3'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 16.51
+  - reference: J2
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.89
+    y: 16.51
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.43
+    y: 16.51
+  - reference: J2
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 16.51
+  - reference: J2
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 16.51
+  - reference: J2
+    pin: '8'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: J2
+    pin: '9'
+    name: N$17
+    net: N$17
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: J2
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.13
+    y: 16.51
+  - reference: J2
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.67
+    y: 16.51
+  - reference: J2
+    pin: '12'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.21
+    y: 16.51
+  - reference: J2
+    pin: '13'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.75
+    y: 16.51
+  - reference: J2
+    pin: '14'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 34.29
+    y: 16.51
+# END generated CAD

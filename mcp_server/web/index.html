@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOMP · Board inspector</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152e35;background:#f5f6f3;font:15px/1.45 system-ui,sans-serif}header{display:flex;align-items:center;gap:22px;background:white;border-bottom:1px solid #ced9d9;padding:15px 3%}header strong{font-size:21px;letter-spacing:-.6px}header b{color:#007067;margin-right:12px}a{color:#006961}header a:first-of-type{margin-left:auto}main{display:grid;grid-template-columns:minmax(265px,26%) 1fr;max-width:1800px;margin:auto}aside{padding:24px 18px;border-right:1px solid #d2dcd8;background:white;min-height:94vh}article{min-width:0;padding:26px 4%}input,select,button{color:inherit;font:inherit;background:white;border:1px solid #b8c7c4;border-radius:5px;padding:9px;min-width:0}button{cursor:pointer}button:hover,button.active{color:#005f58;background:#e2f3ef}button:disabled{opacity:.5;cursor:default}label{display:grid;gap:4px;font-size:13px;font-weight:600}label>*{font-weight:400;font-size:15px}form{display:grid;gap:12px}form button{background:#006960;color:white;border:none;font-weight:600}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row>*{flex:1}#pages{margin-top:22px;justify-content:space-between}#pages button{flex:0;padding:4px 10px}#pages small{flex:auto}#results button{display:block;text-align:left;width:100%;border:none;border-top:1px solid #dbe4e0;border-radius:0;padding:13px 8px;overflow-wrap:anywhere}#results small{display:block;margin-top:4px}#results{margin-top:10px}small,.muted{color:#516b71}h1{font-size:clamp(21px,2.4vw,32px);line-height:1.2;letter-spacing:-.6px;margin:0 0 8px}h2{font-size:19px;margin:0}#meta{margin:0 0 14px}#stats{display:flex;gap:30px;flex-wrap:wrap;margin:20px 0}#stats strong{font:600 18px ui-monospace,monospace;display:block}#picker{display:flex;gap:10px;align-items:center;flex-wrap:wrap}figure{margin:12px 0;background:#101b25;border-radius:6px;min-height:190px;position:relative}img{display:block;width:100%;max-height:60vh;object-fit:contain}#status{color:#b3e5db;position:absolute;left:24px;top:24px}#warning{font-size:14px;color:#894513;margin:8px 0}#key{font:12px monospace;overflow-wrap:anywhere;margin-top:10px}table{width:100%;border-collapse:collapse;font:14px ui-monospace,monospace;background:white}th,td{text-align:right;border-bottom:1px solid #d6dede;padding:9px 12px;white-space:nowrap}th{font:600 13px system-ui;color:#405e60}th:first-child,td:first-child{text-align:left}td button{padding:3px 8px;border:0;color:#006960}.scroll{overflow:auto;max-height:440px}.tools{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin:24px 0 12px}#error{color:#9a332a}#note{font-size:13px}#method{font-size:13px}#total{font-size:13px} @media(max-width:760px){main{display:block}aside{min-height:0}#results{max-height:200px;overflow:auto}form{grid-template-columns:1fr 1fr}header{flex-wrap:wrap;font-size:13px;gap:10px}header strong{font-size:17px}#stats{gap:14px}#picker>*{max-width:100%}}
+.tabs{display:flex;gap:24px;border-bottom:1px solid #bdceca;margin-top:16px}
+.tabs button{background:none;color:#436165;border:none;border-radius:0;font-size:16px;padding:10px 2px}
+.tabs button[aria-pressed=true]{color:#006960;box-shadow:inset 0 -3px #007564}
+#schematic figure{background:white;border:1px solid #dde4e3}#schematic figure span{position:absolute;top:16px;left:16px;color:#1a5352}
+#schematic th,#schematic td{text-align:left}#schematic button{color:#006960}#schematic select{max-width:100%}
+#circuitInfo,#schNotice,#connections{font-size:14px;line-height:1.6;margin:12px 0}
+#schNotice{color:#894513}#connections button{margin:2px 4px}#schematic .tools input{min-width:180px}
+#schematic .tools{margin-top:15px}#schView{max-height:70vh}#schematic .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+button[disabled]{cursor:default}
+</style>
+<header><strong><b>OOMP</b>Board inspector</strong><span id="total"></span><a href="/docs/ai">AI guide</a><a href="/api/tools">Tools</a></header>
+<main><aside>
+<form id="search">
+<label>Board<input id="query" placeholder="ADXL345, Fruit Jam…" type="search"></label>
+<label>Board type<select id="type"><option value="">All types</option></select></label>
+<label>Complexity<select id="level"><option value="">All complexities</option></select></label>
+<label>Component<input id="component" type="search" placeholder="Part, footprint or OOMP ID"></label>
+<label>Schematic symbol<input id="symbolFilter" type="search" placeholder="Value or library symbol"></label>
+<label>Schematic net<input id="signalFilter" type="search" placeholder="SCL, VBUS…"></label>
+<button>Search boards</button>
+</form>
+<div id="pages" class="row"><small id="count"></small><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+<div id="results"></div>
+</aside>
+<article>
+<p id="error" role="alert"></p>
+<h1 id="title">Opening the board catalogue…</h1><p class="muted" id="meta"></p>
+<div class="tabs"><button id="pcbTab" aria-pressed="true">PCB</button><button id="schTab" aria-pressed="false">Schematic</button></div>
+<section id="schematic" hidden>
+<div id="circuitInfo"></div><div id="schNotice"></div>
+<div id="schematicBody" hidden>
+<div class="row"><select id="schPage" aria-label="Schematic sheet"></select><button id="whole">Whole sheet</button><a id="schFull" target="_blank" rel="noopener">Full image ↗</a></div>
+<figure><span id="schStatus" role="status"></span><img id="schView" alt="Schematic sheet"></figure>
+<div class="tools"><h2 id="symbolsTitle">Symbols</h2><input id="lookup" type="search" placeholder="Find a symbol or net" aria-label="Filter schematic"><button id="listSymbols">Symbols</button><button id="listNets">Nets</button><button id="schMore">Next</button></div>
+<div id="connections"></div>
+<div class="scroll"><table><thead id="schHead"></thead><tbody id="schRows"></tbody></table></div>
+</div>
+</section>
+<section id="layout">
+<div id="stats"></div>
+<div id="picker"><select id="layer" aria-label="Layer"></select><button id="reset">Clear highlight</button><a id="full" target="_blank" rel="noopener">Full image ↗</a></div>
+<figure><span id="status" role="status"></span><img id="plot" alt=""></figure>
+<div id="warning"></div><div id="note" class="muted"></div>
+<div id="key"></div>
+<div class="tools"><h2>Routed nets</h2><input type="search" id="net" placeholder="Filter nets…" aria-label="Filter nets"><button id="more">Next nets</button></div>
+<div class="scroll"><table><thead><tr><th>Highlight net</th><th>Total mm</th><th>Widths mm</th><th>Vias</th><th>Pads</th><th>Layers with traces</th></tr></thead><tbody id="nets"></tbody></table></div>
+<p id="method" class="muted"></p>
+</section></article></main>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text)=>{const node=document.createElement(tag);node.textContent=text;return node};
+let board,selected=null,start=0,page=0,next,searchNo=0,boardNo=0,netNo=0;
+async function api(tool,args={}){
+ const response=await fetch('/api/tools/'+tool,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(args)});
+ const result=await response.json();if(!response.ok)throw Error(result.error);return result
+}
+function showError(error){$('error').textContent=error.message}
+function plot(){
+ const key=$('layer').value;
+ if(!key||!board)return;
+ if(!key.endsWith('.Cu'))selected=null;
+ const src='/image/'+board.board.id+'/'+encodeURIComponent(key)+(selected!==null?'?net='+encodeURIComponent(selected):'');
+ $('status').textContent='Reading '+key+'…';$('plot').style.visibility='hidden';
+ $('reset').disabled=selected===null;$('plot').onload=()=>{$('status').textContent=board.empty_layers.includes(key)?'Empty KiCad layer':'';$('plot').style.visibility='visible'};
+ $('plot').onerror=()=>{$('status').textContent='This view is unavailable. Check the layer or clear the net.'};
+ $('plot').alt=board.board.title+' · '+key;$('full').href=src;$('plot').src=src;
+ $('note').textContent=selected!==null?'Yellow shows the selected route. Cyan circles mark via and pad centres. Zone fills stay in the background.':board.layers.includes(key)?'All layers viewed from the front. Bottom layers are unmirrored.':'Published board view'
+}
+async function nets(){
+ const seq=++netNo, r=await api('get_routing',{identifier:board.board.id,net_query:$('net').value,offset:page,limit:35});if(seq!==netNo)return;
+ $('nets').replaceChildren();$('method').textContent=r.method;
+ $('more').disabled=r.total<=35;$('more').textContent=r.next_offset===null?'First nets':'Next nets';
+ $('more').onclick=()=>{page=r.next_offset??0;nets().catch(showError)};
+ for(const n of r.items){
+  const row=el('tr',''),cell=el('td',''),action=el('button',n.net||'Unassigned');
+  action.onclick=()=>{const names=Object.keys(n.layers_mm);selected=n.net;if(!names.includes($('layer').value))$('layer').value=names[0]||'F.Cu';plot()};
+  cell.append(action);row.append(cell);
+  for(const value of [n.length_mm.toFixed(3),n.widths_mm.join(', '),n.vias,n.pads,Object.keys(n.layers_mm).join(' · ')])row.append(el('td',value));
+  $('nets').append(row)
+ }
+}
+async function openBoard(id){
+ const seq=++boardNo;++netNo;$('error').textContent='';const b=await api('get_board',{identifier:id});if(seq!==boardNo)return;
+ board=b;selected=null;page=0;$('net').value='';const r=b.board;
+ $('schTab').textContent=r.has_schematic?'Schematic'+(r.sheets?' · '+r.sheets:''):'No schematic';
+ $('schTab').disabled=!r.has_schematic;
+ for(const button of $('results').children)button.classList.toggle('active',button.dataset.id===r.id);
+ $('title').textContent=r.title;$('key').textContent=r.id;
+ $('meta').textContent=[r.owner,r.revision,r.complexity,...r.types.map(t=>t.replaceAll('_',' '))].join(' · ')+' ('+r.type_source+')';
+ $('stats').replaceChildren();
+ for(const [label,value] of [['Components',r.components],['Copper layers',b.routing.layer_count],['Trace length',b.routing.trace_length_mm.toFixed(2)+' mm'],['Vias',b.routing.vias],['Named nets',b.routing.nets]]){
+  const item=el('div','');item.append(el('strong',value),el('small',label));$('stats').append(item)
+ }
+ $('warning').textContent=b.warnings.slice(0,3).join(' ');
+ $('layer').replaceChildren();for(const name of [...b.layers,...b.presentation_images])$('layer').add(new Option(name,name));
+ $('layer').value='F.Cu';await changeView(schActive&&r.has_schematic)
+}
+async function find(offset=0,initial=false){
+ const seq=++searchNo;$('error').textContent='';const r=await api('search_boards',{query:$('query').value,board_type:$('type').value,complexity:$('level').value,component:$('component').value,schematic_symbol:$('symbolFilter').value,schematic_net:$('signalFilter').value,offset,limit:12});
+ if(seq!==searchNo)return;
+ start=offset;next=r.next_offset;$('count').textContent=r.total?(offset+1)+'–'+(offset+r.items.length)+' of '+r.total:'No boards found';
+ $('prev').disabled=!start;$('next').disabled=next===null;$('results').replaceChildren();
+ for(const b of r.items){const button=el('button',b.title);button.dataset.id=b.id;button.append(el('small',b.owner+' · '+b.complexity+' · '+b.components+' parts'));button.onclick=()=>openBoard(b.id).catch(showError);$('results').append(button)}
+ if(!initial&&($('symbolFilter').value||$('signalFilter').value))schActive=true;
+ if(initial)await openBoard('6afc22');else if(r.items.length)await openBoard(r.items[0].id)
+}
+$('search').onsubmit=e=>{e.preventDefault();find().catch(showError)};
+$('prev').onclick=()=>find(start-12).catch(showError);$('next').onclick=()=>find(next).catch(showError);
+$('layer').onchange=plot;$('reset').onclick=()=>{selected=null;plot()};
+let timer;$('net').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{page=0;nets().catch(showError)},230)};
+let schActive=false,viewNo=0,requestNo=0,mode='symbols',schTimer;
+function showSheet(ref='',unit=''){
+ const url='/schematic/'+board.board.id+'/'+$('schPage').value+(ref?'?'+new URLSearchParams({reference:ref,unit}):'');
+ const img=$('schView');$('schStatus').textContent='Reading schematic…';img.style.visibility='hidden';
+ img.onload=()=>{$('schStatus').textContent='';img.style.visibility='visible'};
+ img.onerror=()=>{$('schStatus').textContent='Image unavailable. Try the whole sheet.'};
+ img.alt=board.board.title+' · Sheet '+$('schPage').value+(ref?' · '+ref:'');
+ $('schFull').href=url;img.src=url;
+}
+async function changeView(active){
+ if(!board)return;
+ const turn=++viewNo;++requestNo;clearTimeout(schTimer);schActive=active;
+ $('pcbTab').setAttribute('aria-pressed',!active);$('schTab').setAttribute('aria-pressed',active);
+ $('layout').hidden=active;$('schematic').hidden=!active;$('error').textContent='';
+ if(!active){plot();await nets();return}
+ $('schematicBody').hidden=true;$('schNotice').textContent='';$('circuitInfo').textContent='Reading KiCad netlist…';
+ const r=await api('get_schematic',{identifier:board.board.id,limit:1});if(turn!==viewNo)return;
+ if(!r.available){$('circuitInfo').textContent=r.note;return}
+ $('circuitInfo').textContent=[r.counts.symbols+' symbols',r.counts.nets+' nets',r.counts.terminals+' pin assignments',r.counts.labels+' labels'].join('  ·  ');
+ $('schNotice').textContent=r.warnings.join(' ');$('schPage').replaceChildren();
+ for(const s of r.sheets)$('schPage').add(new Option('Sheet '+s.number+'   '+(s.name==='/'?s.title:s.name.slice(1,-1)),s.page));
+ $('schematicBody').hidden=false;$('lookup').value='';showSheet();await schematicList('symbols')
+}
+function linkButton(text,handler){
+ const b=el('button',text);b.onclick=()=>Promise.resolve(handler()).catch(showError);return b
+}
+function tableRow(cells,header=false){
+ const tr=el('tr','');for(const value of cells){
+  const td=el(header?'th':'td','');td.append(value??'—');tr.append(td)
+ }$(header?'schHead':'schRows').append(tr)
+}
+async function schematicList(kind,name='',offset=0){
+ const no=++requestNo,identifier=board.board.id,sheet=Number($('schPage').value),query=$('lookup').value;
+ clearTimeout(schTimer);mode=kind;
+ const [tool,args,cols]={
+  symbols:['get_schematic_symbols',{sheet,query},['Ref','Value','Library symbol','Pins']],
+  nets:['get_schematic',{sheet,net_query:query},['Net','Pins','Class']],
+  pins:['get_schematic_symbols',{reference:name},['Pin','Name','Type','Net']],
+  terminals:['get_schematic_net',{net:name},['Ref','Value','Pin','Name','Sheet']]
+ }[kind];
+ const r=await api(tool,{identifier,...args,offset,limit:40});if(no!==requestNo)return;
+ $('schRows').replaceChildren();$('schHead').replaceChildren();$('connections').replaceChildren();
+ $('symbolsTitle').textContent=(name|| (kind==='nets'?'Nets':'Symbols'))+' · '+r.total;
+ $('schMore').disabled=!offset&&r.next_offset===null;$('schMore').textContent=r.next_offset===null?'First':'Next';
+ $('schMore').onclick=()=>schematicList(kind,name,r.next_offset??0).catch(showError);
+ tableRow(cols,true);
+ function ref(s){return linkButton(s.reference,()=>schematicList('pins',s.reference))}
+ function signal(n){return n?linkButton(n,()=>schematicList('terminals',n)):'—'}
+ for(const s of r.items){
+  if(kind==='symbols')tableRow([ref(s),s.value,s.symbol,s.pin_count]);
+  if(kind==='nets')tableRow([signal(s.net),s.terminals,s.net_class]);
+  if(kind==='pins')tableRow([s.pin,s.name,s.electrical_type,signal(s.net)]);
+  if(kind==='terminals')tableRow([ref(s),s.value,s.pin,s.name,s.pages.join(', ')]);
+ }
+ if(kind==='pins'){
+  const locations=r.placements,go=p=>{$('schPage').value=p.page;showSheet(name,p.unit)};
+  $('connections').textContent=r.component.value+' · '+r.component.symbol+' ';
+  for(const p of locations)$('connections').append(linkButton('Sheet '+p.page+' · Unit '+p.unit,()=>go(p)));
+  if(locations.length)go(locations.find(p=>p.page===sheet)||locations[0])
+ }
+ if(kind==='terminals'){
+  const check=await api('compare_schematic_pcb',{identifier,net:name});if(no!==requestNo)return;
+  const result=check.items[0];if(!result)return;
+  $('connections').textContent='PCB pad comparison · '+result.status.replaceAll('_',' ')+' ';
+  for(const n of result.routing)if(Object.keys(n.layers_mm).length)$('connections').append(linkButton('Show '+n.net+' on PCB · '+n.length_mm.toFixed(3)+' mm',async()=>{
+   selected=n.net;$('net').value=n.net;page=0;$('layer').value=Object.keys(n.layers_mm)[0];await changeView(false)
+  }))
+ }
+}
+$('pcbTab').onclick=()=>changeView(false).catch(showError);$('schTab').onclick=()=>changeView(true).catch(showError);
+$('whole').onclick=()=>showSheet();
+$('schPage').onchange=()=>{showSheet();$('lookup').value='';schematicList('symbols').catch(showError)};
+$('listSymbols').onclick=()=>schematicList('symbols').catch(showError);$('listNets').onclick=()=>schematicList('nets').catch(showError);
+$('lookup').oninput=()=>{clearTimeout(schTimer);schTimer=setTimeout(()=>schematicList(mode==='nets'||mode==='terminals'?'nets':'symbols').catch(showError),250)};
+api('catalog_summary').then(r=>{
+ $('total').textContent=r.boards+' designs';
+ for(const [key,obj] of [['type',r.types],['level',r.complexity]])for(const [name,n] of Object.entries(obj))$(key).add(new Option(name.replaceAll('_',' ')+' ('+n+')',name));
+ return find(0,true)
+}).catch(showError)
+</script></html>

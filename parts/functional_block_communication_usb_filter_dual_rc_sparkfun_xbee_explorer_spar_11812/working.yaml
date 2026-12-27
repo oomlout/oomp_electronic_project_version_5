@@ -1,0 +1,96 @@
+id: functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812
+name_readable: communication / usb filter / dual rc / sparkfun / xbee explorer / spar
+  11812
+category: analog
+color: '#74449c'
+kind: design
+parent_id: functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: usb_filter
+taxonomy_4: dual_rc
+taxonomy_5: sparkfun
+taxonomy_6: xbee_explorer
+taxonomy_7: spar_11812
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11812
+role_values:
+- '27'
+- 47pF
+- '27'
+- 47pF
+component_selection: 9ddbd66b44b51bbe
+resistor_symmetric_key: 2a534f3a5c1c0a61
+layouts:
+- name: layout_001
+  placement_key: 041c114a4b8c2a39
+  examples:
+  - project: ab2406
+    source_name: spar_11812
+    evidence: project_products
+    block: B2
+    topology_key: bd2099ba29db178e
+    circuit_key: 11f68b6f943494bd
+    terminals:
+      Net-(C3-Pad1):
+      - R5.1
+      - C3.1
+      Net-(U4-USBDP):
+      - R5.2
+      GND:
+      - C3.2
+      - C4.2
+      Net-(C4-Pad1):
+      - R2.1
+      - C4.1
+      Net-(U4-USBDM):
+      - R2.2
+- name: layout_002
+  placement_key: afa9dab714ba318c
+  examples:
+  - project: cd881f
+    source_name: spar_11697
+    evidence: project_products
+    block: B2
+    topology_key: 1369133f8bcc735f
+    circuit_key: 9653e22946993779
+    terminals:
+      Net-(C3-Pad1):
+      - R5.2
+      - C3.1
+      Net-(U4-USBDP):
+      - R5.1
+      GND:
+      - C3.2
+      - C4.2
+      Net-(C4-Pad1):
+      - R2.1
+      - C4.1
+      Net-(U4-USBDM):
+      - R2.2
+ideal: null
+representative:
+  example: ab2406/B2
+  part: functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812
+  title: XBee Explorer USB
+  block: Data filter
+  layout: layout_001
+  source: spar_11812
+  preview: parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp
+board_count: 2
+display_index: spar_11812
+nested_modules:
+- board: ab2406
+  block: B2
+  children: []
+- board: cd881f
+  block: B2
+  children: []
+layout_count: 2

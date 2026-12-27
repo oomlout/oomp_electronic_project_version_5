@@ -1,0 +1,39 @@
+id: functional_block_sensor_environmental
+name_readable: sensor / environmental
+category: analog
+color: '#74449c'
+kind: topology
+parent_id: functional_block_sensor
+taxonomy_1: functional_block
+taxonomy_2: sensor
+taxonomy_3: environmental
+children:
+- functional_block_sensor_environmental_bme280
+- functional_block_sensor_environmental_bme680
+- functional_block_sensor_environmental_bmp384
+occurrences:
+- project_id: oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current
+  block: B3
+  analysis: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+- project_id: oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current
+  block: B2
+  analysis: parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/analysis/functional_blocks.yaml
+ideal: null
+representative:
+  example: d42e21/B3
+  part: functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680
+  title: Adafruit BME680
+  block: BME680
+  layout: layout_001
+  source: adaf_bme680
+  preview: parts/functional_block_sensor_environmental_bme680_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp
+board_count: 5

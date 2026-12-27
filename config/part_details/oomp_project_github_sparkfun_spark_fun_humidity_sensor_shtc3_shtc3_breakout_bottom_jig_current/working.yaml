@@ -1,0 +1,1180 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_humidity_sensor_shtc3
+project_github_user: sparkfun
+project_github_repository: SparkFun_Humidity_Sensor_SHTC3
+project_github_url: https://github.com/sparkfun/SparkFun_Humidity_Sensor_SHTC3
+project_git_url: https://github.com/sparkfun/SparkFun_Humidity_Sensor_SHTC3.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Jig
+project_file_basename: SHTC3 Breakout-BottomJig
+project_file_path: Hardware/Jig/SHTC3 Breakout-BottomJig
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Separate SHTC3 electrical test fixture. U1 is a Flying Jalapeno controller and U2 and U3 are 74LVC4066 switches.
+  The PCB has 126 wired contacts and a dedicated test schematic.
+- The board carries reused GPS-RTK and DEV-14566 text. The sensor links in the shared README describe the board
+  under test. The matching top and middle jig plates have no wired contacts.
+- U1 is the Flying Jalapeno interface. 44 of its 60 positions have a board net. Pins 6 and 35 carry PASS and FAIL.
+  Pins 7 and 36 carry PT_PASS and PT_FAIL.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: shtc3_breakout_bottom_jig
+taxonomy_7: current
+project_board: shtc3_breakout_bottom_jig
+project_board_name: SHTC3 Breakout Bottom Jig
+project_board_url: https://github.com/sparkfun/SparkFun_Humidity_Sensor_SHTC3/blob/master/Hardware/Jig/SHTC3%20Breakout-BottomJig.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground return
+      '2':
+        name: V1
+        description: Board net 3.3V_POWER
+      '3':
+        name: V2
+        description: Board net 5V_POWER to U1.33
+      '4':
+        name: RAW
+        description: Unused on this board
+      '5':
+        name: CAP_PAD1
+        description: Board net N$9
+      '6':
+        name: PASS
+        description: To MT_PASS.A via N$6
+      '7':
+        name: PT_PASS
+        description: To PT_PASS.A via N$4
+      '8':
+        name: A1
+        description: Net J_A1, no other pad
+      '9':
+        name: A3
+        description: Net J_A3, no other pad
+      '10':
+        name: A5
+        description: Unused on this board
+      '11':
+        name: A7
+        description: Unused on this board
+      '12':
+        name: A9
+        description: Unused on this board
+      '13':
+        name: A11
+        description: Unused on this board
+      '14':
+        name: D2/INT0
+        description: Net J_PWM2, no other pad
+      '15':
+        name: D4
+        description: Net J_PWM4, no other pad
+      '16':
+        name: D6
+        description: Unused on this board
+      '17':
+        name: D8
+        description: To R5.2 via N$13
+      '18':
+        name: D10
+        description: To R3.2 via N$15
+      '19':
+        name: D12
+        description: To R1.2 via N$11
+      '20':
+        name: D14
+        description: Unused on this board
+      '21':
+        name: D16
+        description: Unused on this board
+      '22':
+        name: D18/TX1
+        description: Board net JALAPENO_TX1-O
+      '23':
+        name: D20/SDA
+        description: Board net JALAPENO_SDA
+      '24':
+        name: D22
+        description: Board net JALAPENO_I2C_EN
+      '25':
+        name: D24
+        description: Net J_24, no other pad
+      '26':
+        name: D26
+        description: Net J_26, no other pad
+      '27':
+        name: D28
+        description: Net J_28, no other pad
+      '28':
+        name: D30
+        description: Net J_30, no other pad
+      '29':
+        name: D50/MISO
+        description: Board net JALAPENO_MISO
+      '30':
+        name: D52/SCK
+        description: Board net JALAPENO_SCK
+      '31':
+        name: GND
+        description: Ground return
+      '32':
+        name: V1
+        description: Board net 3.3V_POWER
+      '33':
+        name: V2
+        description: Board net 5V_POWER to U1.3
+      '34':
+        name: RAW
+        description: Unused on this board
+      '35':
+        name: FAIL
+        description: To MT_FAIL.A via N$7
+      '36':
+        name: PT_FAIL
+        description: To PT_FAIL.A via N$5
+      '37':
+        name: A0
+        description: Net J_A0, no other pad
+      '38':
+        name: A2
+        description: Net J_A2, no other pad
+      '39':
+        name: A4
+        description: Net J_A4, no other pad
+      '40':
+        name: A6
+        description: Unused on this board
+      '41':
+        name: A8
+        description: Unused on this board
+      '42':
+        name: A10
+        description: Unused on this board
+      '43':
+        name: A12
+        description: Unused on this board
+      '44':
+        name: D3/INT1
+        description: Net J_PWM3, no other pad
+      '45':
+        name: D5
+        description: Net J_PWM5, no other pad
+      '46':
+        name: D7
+        description: To R6.2 via N$10
+      '47':
+        name: D9
+        description: To R4.2 via N$14
+      '48':
+        name: D11
+        description: To R2.2 via N$16
+      '49':
+        name: D13
+        description: Unused on this board
+      '50':
+        name: D15
+        description: Unused on this board
+      '51':
+        name: D17
+        description: Unused on this board
+      '52':
+        name: D19/RX1
+        description: Board net JALAPENO_RX1-I
+      '53':
+        name: D21/SCL
+        description: Board net JALAPENO_SCL
+      '54':
+        name: D23
+        description: Board net JALAPENO_SERIAL_EN
+      '55':
+        name: D25
+        description: Net J_25, no other pad
+      '56':
+        name: D27
+        description: Net J_27, no other pad
+      '57':
+        name: D29
+        description: Net J_29, no other pad
+      '58':
+        name: CAP_PAD2
+        description: Board net N$8
+      '59':
+        name: D51/MOSI
+        description: Board net JALAPENO_MOSI
+      '60':
+        name: D53/SS
+        description: Board net JALAPENO_CS
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 23bd77e4ce4db2e031365accd25bb5a3ac38778b9e619cd73009cf807cec7a15
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dc43d4a92efb688a19f608e51f5737f7ba00967131c8effe5a984aaa35f38908
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: R2
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: BUTTON1
+    value: CAPSENSE_BUTTON_PAD_ONLY
+    footprint: working-import-fps:CAPSENSE_BUTTON_PADS_ONLY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S4
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: MT_PASS0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: J3
+    value: PTH
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: BUTTON2
+    value: CAPSENSE_BUTTON_PAD_ONLY
+    footprint: working-import-fps:CAPSENSE_BUTTON_PADS_ONLY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PT_FAIL0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: U2
+    value: 74LVC4066
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S3
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: U1
+    value: FLYING_JALAPENO
+    footprint: working-import-fps:FLYING_JALAPENO_V3_M
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PT_PASS0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: R4
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: MT_FAIL0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: PROGRAM0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: R5
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: S0
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: R6
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: U3
+    value: 74LVC4066
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: ''
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: R3
+    value: '330'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  status: ready
+  width: 125.73
+  height: 109.22
+  thickness: 1.6
+  origin:
+  - 147.1295
+  - 93.8911
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 106.68
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 123.19
+      - 0.0
+  - - - 2.54
+      - 109.22
+    - - 2.3302
+      - 109.2113
+    - - 2.1219
+      - 109.1854
+    - - 1.9165
+      - 109.1423
+    - - 1.7153
+      - 109.0824
+    - - 1.5197
+      - 109.0061
+    - - 1.3311
+      - 108.9139
+    - - 1.1508
+      - 108.8064
+    - - 0.9799
+      - 108.6844
+    - - 0.8197
+      - 108.5487
+    - - 0.6713
+      - 108.4003
+    - - 0.5356
+      - 108.2401
+    - - 0.4136
+      - 108.0692
+    - - 0.3061
+      - 107.8889
+    - - 0.2139
+      - 107.7003
+    - - 0.1376
+      - 107.5047
+    - - 0.0777
+      - 107.3035
+    - - 0.0346
+      - 107.0981
+    - - 0.0087
+      - 106.8898
+    - - 0.0
+      - 106.68
+  - - - 123.19
+      - 0.0
+    - - 123.3998
+      - 0.0087
+    - - 123.6081
+      - 0.0346
+    - - 123.8135
+      - 0.0777
+    - - 124.0147
+      - 0.1376
+    - - 124.2103
+      - 0.2139
+    - - 124.3989
+      - 0.3061
+    - - 124.5792
+      - 0.4136
+    - - 124.7501
+      - 0.5356
+    - - 124.9103
+      - 0.6713
+    - - 125.0587
+      - 0.8197
+    - - 125.1944
+      - 0.9799
+    - - 125.3164
+      - 1.1508
+    - - 125.4239
+      - 1.3311
+    - - 125.5161
+      - 1.5197
+    - - 125.5924
+      - 1.7153
+    - - 125.6523
+      - 1.9165
+    - - 125.6954
+      - 2.1219
+    - - 125.7213
+      - 2.3302
+    - - 125.73
+      - 2.54
+  - - - 123.19
+      - 109.22
+    - - 2.54
+      - 109.22
+  - - - 125.73
+      - 2.54
+    - - 125.73
+      - 106.68
+  - - - 125.73
+      - 106.68
+    - - 125.7213
+      - 106.8898
+    - - 125.6954
+      - 107.0981
+    - - 125.6523
+      - 107.3035
+    - - 125.5924
+      - 107.5047
+    - - 125.5161
+      - 107.7003
+    - - 125.4239
+      - 107.8889
+    - - 125.3164
+      - 108.0692
+    - - 125.1944
+      - 108.2401
+    - - 125.0587
+      - 108.4003
+    - - 124.9103
+      - 108.5487
+    - - 124.7501
+      - 108.6844
+    - - 124.5792
+      - 108.8064
+    - - 124.3989
+      - 108.9139
+    - - 124.2103
+      - 109.0061
+    - - 124.0147
+      - 109.0824
+    - - 123.8135
+      - 109.1423
+    - - 123.6081
+      - 109.1854
+    - - 123.3998
+      - 109.2113
+    - - 123.19
+      - 109.22
+  holes:
+  - reference: U$13
+    role: locating
+    x: 79.375
+    y: 50.8
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 79.375
+    y: 25.4
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 63.5
+    y: 53.975
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 123.19
+    y: 106.68
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 63.5
+    y: 22.225
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 47.625
+    y: 25.4
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 31.115
+    y: 3.4036
+    drill_x: 2.794
+    drill_y: 2.794
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 98.425
+    y: 3.4036
+    drill_x: 2.794
+    drill_y: 2.794
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 2.54
+    y: 106.68
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 123.19
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 47.625
+    y: 50.8
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.69
+    y: 49.53
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 62.23
+    y: 49.53
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 64.77
+    y: 49.53
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 67.31
+    y: 49.53
+  - reference: U1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 35.77
+    y: 5.1
+  - reference: U1
+    pin: '2'
+    name: V1
+    net: 3.3V_POWER
+    description: Board net 3.3V_POWER
+    side: front
+    x: 37.77
+    y: 5.0
+  - reference: U1
+    pin: '3'
+    name: V2
+    net: 5V_POWER
+    description: Board net 5V_POWER to U1.33
+    side: front
+    x: 39.77
+    y: 5.0
+  - reference: U1
+    pin: '4'
+    name: RAW
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 41.77
+    y: 5.0
+  - reference: U1
+    pin: '5'
+    name: CAP_PAD1
+    net: N$9
+    description: Board net N$9
+    side: front
+    x: 43.77
+    y: 5.0
+  - reference: U1
+    pin: '6'
+    name: PASS
+    net: N$6
+    description: To MT_PASS.A via N$6
+    side: front
+    x: 45.77
+    y: 5.0
+  - reference: U1
+    pin: '7'
+    name: PT_PASS
+    net: N$4
+    description: To PT_PASS.A via N$4
+    side: front
+    x: 47.77
+    y: 5.0
+  - reference: U1
+    pin: '8'
+    name: A1
+    net: J_A1
+    description: Net J_A1, no other pad
+    side: front
+    x: 49.77
+    y: 5.0
+  - reference: U1
+    pin: '9'
+    name: A3
+    net: J_A3
+    description: Net J_A3, no other pad
+    side: front
+    x: 51.77
+    y: 5.0
+  - reference: U1
+    pin: '10'
+    name: A5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 53.77
+    y: 5.0
+  - reference: U1
+    pin: '11'
+    name: A7
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 55.77
+    y: 5.0
+  - reference: U1
+    pin: '12'
+    name: A9
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 57.77
+    y: 5.0
+  - reference: U1
+    pin: '13'
+    name: A11
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 59.77
+    y: 5.0
+  - reference: U1
+    pin: '14'
+    name: D2/INT0
+    net: J_PWM2
+    description: Net J_PWM2, no other pad
+    side: front
+    x: 61.77
+    y: 5.0
+  - reference: U1
+    pin: '15'
+    name: D4
+    net: J_PWM4
+    description: Net J_PWM4, no other pad
+    side: front
+    x: 63.77
+    y: 5.0
+  - reference: U1
+    pin: '16'
+    name: D6
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 65.77
+    y: 5.0
+  - reference: U1
+    pin: '17'
+    name: D8
+    net: N$13
+    description: To R5.2 via N$13
+    side: front
+    x: 67.77
+    y: 5.0
+  - reference: U1
+    pin: '18'
+    name: D10
+    net: N$15
+    description: To R3.2 via N$15
+    side: front
+    x: 69.77
+    y: 5.0
+  - reference: U1
+    pin: '19'
+    name: D12
+    net: N$11
+    description: To R1.2 via N$11
+    side: front
+    x: 71.77
+    y: 5.0
+  - reference: U1
+    pin: '20'
+    name: D14
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 73.77
+    y: 5.0
+  - reference: U1
+    pin: '21'
+    name: D16
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 75.77
+    y: 5.0
+  - reference: U1
+    pin: '22'
+    name: D18/TX1
+    net: JALAPENO_TX1-O
+    description: Board net JALAPENO_TX1-O
+    side: front
+    x: 77.77
+    y: 5.0
+  - reference: U1
+    pin: '23'
+    name: D20/SDA
+    net: JALAPENO_SDA
+    description: Board net JALAPENO_SDA
+    side: front
+    x: 79.77
+    y: 5.0
+  - reference: U1
+    pin: '24'
+    name: D22
+    net: JALAPENO_I2C_EN
+    description: Board net JALAPENO_I2C_EN
+    side: front
+    x: 81.77
+    y: 5.0
+  - reference: U1
+    pin: '25'
+    name: D24
+    net: J_24
+    description: Net J_24, no other pad
+    side: front
+    x: 83.77
+    y: 5.0
+  - reference: U1
+    pin: '26'
+    name: D26
+    net: J_26
+    description: Net J_26, no other pad
+    side: front
+    x: 85.77
+    y: 5.0
+  - reference: U1
+    pin: '27'
+    name: D28
+    net: J_28
+    description: Net J_28, no other pad
+    side: front
+    x: 87.77
+    y: 5.0
+  - reference: U1
+    pin: '28'
+    name: D30
+    net: J_30
+    description: Net J_30, no other pad
+    side: front
+    x: 89.77
+    y: 5.0
+  - reference: U1
+    pin: '29'
+    name: D50/MISO
+    net: JALAPENO_MISO
+    description: Board net JALAPENO_MISO
+    side: front
+    x: 91.77
+    y: 5.0
+  - reference: U1
+    pin: '30'
+    name: D52/SCK
+    net: JALAPENO_SCK
+    description: Board net JALAPENO_SCK
+    side: front
+    x: 93.77
+    y: 5.1
+  - reference: U1
+    pin: '31'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 35.77
+    y: 2.9
+  - reference: U1
+    pin: '32'
+    name: V1
+    net: 3.3V_POWER
+    description: Board net 3.3V_POWER
+    side: front
+    x: 37.77
+    y: 3.0
+  - reference: U1
+    pin: '33'
+    name: V2
+    net: 5V_POWER
+    description: Board net 5V_POWER to U1.3
+    side: front
+    x: 39.77
+    y: 3.0
+  - reference: U1
+    pin: '34'
+    name: RAW
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 41.77
+    y: 3.0
+  - reference: U1
+    pin: '35'
+    name: FAIL
+    net: N$7
+    description: To MT_FAIL.A via N$7
+    side: front
+    x: 43.77
+    y: 3.0
+  - reference: U1
+    pin: '36'
+    name: PT_FAIL
+    net: N$5
+    description: To PT_FAIL.A via N$5
+    side: front
+    x: 45.77
+    y: 3.0
+  - reference: U1
+    pin: '37'
+    name: A0
+    net: J_A0
+    description: Net J_A0, no other pad
+    side: front
+    x: 47.77
+    y: 3.0
+  - reference: U1
+    pin: '38'
+    name: A2
+    net: J_A2
+    description: Net J_A2, no other pad
+    side: front
+    x: 49.77
+    y: 3.0
+  - reference: U1
+    pin: '39'
+    name: A4
+    net: J_A4
+    description: Net J_A4, no other pad
+    side: front
+    x: 51.77
+    y: 3.0
+  - reference: U1
+    pin: '40'
+    name: A6
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 53.77
+    y: 3.0
+  - reference: U1
+    pin: '41'
+    name: A8
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 55.77
+    y: 3.0
+  - reference: U1
+    pin: '42'
+    name: A10
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 57.77
+    y: 3.0
+  - reference: U1
+    pin: '43'
+    name: A12
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 59.77
+    y: 3.0
+  - reference: U1
+    pin: '44'
+    name: D3/INT1
+    net: J_PWM3
+    description: Net J_PWM3, no other pad
+    side: front
+    x: 61.77
+    y: 3.0
+  - reference: U1
+    pin: '45'
+    name: D5
+    net: J_PWM5
+    description: Net J_PWM5, no other pad
+    side: front
+    x: 63.77
+    y: 3.0
+  - reference: U1
+    pin: '46'
+    name: D7
+    net: N$10
+    description: To R6.2 via N$10
+    side: front
+    x: 65.77
+    y: 3.0
+  - reference: U1
+    pin: '47'
+    name: D9
+    net: N$14
+    description: To R4.2 via N$14
+    side: front
+    x: 67.77
+    y: 3.0
+  - reference: U1
+    pin: '48'
+    name: D11
+    net: N$16
+    description: To R2.2 via N$16
+    side: front
+    x: 69.77
+    y: 3.0
+  - reference: U1
+    pin: '49'
+    name: D13
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 71.77
+    y: 3.0
+  - reference: U1
+    pin: '50'
+    name: D15
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 73.77
+    y: 3.0
+  - reference: U1
+    pin: '51'
+    name: D17
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 75.77
+    y: 3.0
+  - reference: U1
+    pin: '52'
+    name: D19/RX1
+    net: JALAPENO_RX1-I
+    description: Board net JALAPENO_RX1-I
+    side: front
+    x: 77.77
+    y: 3.0
+  - reference: U1
+    pin: '53'
+    name: D21/SCL
+    net: JALAPENO_SCL
+    description: Board net JALAPENO_SCL
+    side: front
+    x: 79.77
+    y: 3.0
+  - reference: U1
+    pin: '54'
+    name: D23
+    net: JALAPENO_SERIAL_EN
+    description: Board net JALAPENO_SERIAL_EN
+    side: front
+    x: 81.77
+    y: 3.0
+  - reference: U1
+    pin: '55'
+    name: D25
+    net: J_25
+    description: Net J_25, no other pad
+    side: front
+    x: 83.77
+    y: 3.0
+  - reference: U1
+    pin: '56'
+    name: D27
+    net: J_27
+    description: Net J_27, no other pad
+    side: front
+    x: 85.77
+    y: 3.0
+  - reference: U1
+    pin: '57'
+    name: D29
+    net: J_29
+    description: Net J_29, no other pad
+    side: front
+    x: 87.77
+    y: 3.0
+  - reference: U1
+    pin: '58'
+    name: CAP_PAD2
+    net: N$8
+    description: Board net N$8
+    side: front
+    x: 89.77
+    y: 3.0
+  - reference: U1
+    pin: '59'
+    name: D51/MOSI
+    net: JALAPENO_MOSI
+    description: Board net JALAPENO_MOSI
+    side: front
+    x: 91.77
+    y: 3.0
+  - reference: U1
+    pin: '60'
+    name: D53/SS
+    net: JALAPENO_CS
+    description: Board net JALAPENO_CS
+    side: front
+    x: 93.77
+    y: 2.9
+# END generated CAD

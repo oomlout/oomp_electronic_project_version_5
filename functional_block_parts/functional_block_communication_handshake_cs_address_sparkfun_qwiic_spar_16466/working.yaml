@@ -1,0 +1,69 @@
+id: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466
+name_readable: communication / handshake / cs address / sparkfun / qwiic / spar 16466
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_handshake_cs_address_sparkfun_qwiic
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: handshake
+taxonomy_4: cs_address
+taxonomy_5: sparkfun
+taxonomy_6: qwiic
+taxonomy_7: spar_16466
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current
+  block: B3
+  analysis: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_16466
+role_values:
+- 4.7k
+- 4.7k
+- JUMPER-SMT_2_NO_SILK
+component_selection: b59b1ff94e5f0fc1
+resistor_symmetric_key: b87a5ed6b891eb15
+layouts:
+- name: layout_001
+  placement_key: 14bcfea91d44368d
+  examples:
+  - project: a1aca7
+    source_name: spar_16466
+    evidence: README.upstream.md
+    block: B3
+    topology_key: 0b7ca76dde704292
+    circuit_key: 728050231fdb4215
+    terminals:
+      3.3V:
+      - R5.2
+      - R1.2
+      ~{CS}:
+      - R5.1
+      SDO/ADR:
+      - R1.1
+      - ADDR0.2
+      GND:
+      - ADDR0.1
+    source_selection:
+    - ref: R5
+      footprint: working-import-fps:0603@1
+      value: 4.7k
+      oomp_id: electronic_resistor_0603_4700_ohm
+    - ref: R1
+      footprint: working-import-fps:0603@1
+      value: 4.7k
+      oomp_id: electronic_resistor_0603_4700_ohm
+    - ref: ADDR0
+      footprint: working:SMT-JUMPER_2_NO_SILK
+      value: JUMPER-SMT_2_NO_SILK
+      oomp_id: null
+ideal: null
+representative:
+  example: a1aca7/B3
+  part: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466
+  title: SparkFun BME680
+  block: CS and address
+  layout: layout_001
+  source: spar_16466
+  preview: parts/functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp
+board_count: 1

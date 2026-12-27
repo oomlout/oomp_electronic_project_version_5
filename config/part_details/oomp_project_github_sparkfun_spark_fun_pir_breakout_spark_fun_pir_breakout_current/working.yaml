@@ -1,0 +1,146 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_pir_breakout
+project_github_user: sparkfun
+project_github_repository: SparkFun_PIR_Breakout
+project_github_url: https://github.com/sparkfun/SparkFun_PIR_Breakout
+project_git_url: https://github.com/sparkfun/SparkFun_PIR_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_PIR_Breakout
+project_file_path: Hardware/SparkFun_PIR_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_pir_breakout
+taxonomy_7: current
+project_board: spark_fun_pir_breakout
+project_board_name: Spark Fun PIR Breakout
+project_board_url: https://github.com/sparkfun/SparkFun_PIR_Breakout/blob/master/Hardware/SparkFun_PIR_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c8abde489956b71311eb4a2ada6b19be16cc12174fced83dc70a8498713b695a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b153ffae2a583ed5fb41e6b119667cde53306f2e409b1e8eb2f1d6d89aa3c102
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: EKMC4607112k
+    footprint: working-import-fps:TO-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 47k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: D1
+    value: 24V
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X03_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 137.7061
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 21.59
+  - - - 0.0
+      - 21.59
+    - - 12.7
+      - 21.59
+  - - - 12.7
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 12.7
+      - 21.59
+    - - 12.7
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 6.35
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 20.32
+  - reference: J1
+    pin: '2'
+    name: PIR_OUT
+    net: PIR_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 20.32
+  - reference: J1
+    pin: '3'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 20.32
+# END generated CAD

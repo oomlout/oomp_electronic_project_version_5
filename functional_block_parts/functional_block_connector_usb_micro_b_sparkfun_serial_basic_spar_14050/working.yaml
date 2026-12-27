@@ -1,0 +1,56 @@
+id: functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050
+name_readable: connector / usb / micro b / sparkfun / serial basic / spar 14050
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_usb_micro_b_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: usb
+taxonomy_4: micro_b
+taxonomy_5: sparkfun
+taxonomy_6: serial_basic
+taxonomy_7: spar_14050
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_14050
+role_values:
+- microB
+component_selection: 242002ca02f347b7
+resistor_symmetric_key: 6c0510e95e32cbdb
+layouts:
+- name: layout_001
+  placement_key: af52881ade01af1f
+  examples:
+  - project: dac161
+    source_name: spar_14050
+    evidence: project_products
+    block: B1
+    topology_key: 6c55206f7d8bd0bc
+    circuit_key: 6c0510e95e32cbdb
+    terminals:
+      5V:
+      - J1.VBUS
+      GND:
+      - J1.GND
+      Net-(U2-UD+):
+      - J1.D+
+      Net-(U2-UD-):
+      - J1.D-
+      SHLD:
+      - J1.SHIELD1
+      - J1.SHIELD2
+      - J1.SHIELD3
+ideal: null
+representative:
+  example: dac161/B1
+  part: functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050
+  title: Serial Basic CH340G
+  block: Micro-B
+  layout: layout_001
+  source: spar_14050
+  preview: parts/functional_block_connector_usb_micro_b_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp
+board_count: 1

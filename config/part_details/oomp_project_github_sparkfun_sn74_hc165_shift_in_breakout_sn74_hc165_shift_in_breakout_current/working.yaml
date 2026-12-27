@@ -1,0 +1,286 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: sn74_hc165_shift_in_breakout
+project_github_user: sparkfun
+project_github_repository: SN74HC165-Shift-In-Breakout
+project_github_url: https://github.com/sparkfun/SN74HC165-Shift-In-Breakout
+project_git_url: https://github.com/sparkfun/SN74HC165-Shift-In-Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: SN74HC165 Shift-In Breakout-v12
+project_file_path: hardware/SN74HC165 Shift-In Breakout-v12
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sn74_hc165_shift_in_breakout
+taxonomy_7: current
+project_board: sn74_hc165_shift_in_breakout
+project_board_name: SN74 HC165 Shift In Breakout
+project_board_url: https://github.com/sparkfun/SN74HC165-Shift-In-Breakout/blob/master/hardware/SN74HC165%20Shift-In%20Breakout-v12.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11512'
+  title: SN74HC165 Shift-In Breakout
+  product_url: https://www.sparkfun.com/products/11512
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a7f17e7716b99b900b09b1db35e27471d1f50d68228f1acdbad1298da7cab865
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bb7e7cc3e8b79587cef95811f06d55d420157503971221cb8b4bad2310a409ff
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: U1
+    value: 74HC165D
+    footprint: working-import-fps:SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: .1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 133.2611
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 30.48
+  - - - 0.0
+      - 30.48
+    - - 20.32
+      - 30.48
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 30.48
+    - - 20.32
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 29.21
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 29.21
+  - reference: JP3
+    pin: '3'
+    name: ~{CLK_ENABLE}
+    net: ~{CLK_ENABLE}
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 29.21
+  - reference: JP3
+    pin: '4'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 29.21
+  - reference: JP3
+    pin: '5'
+    name: SHIFT/~{LOAD}
+    net: SHIFT/~{LOAD}
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 29.21
+  - reference: JP3
+    pin: '6'
+    name: SERIAL_OUT
+    net: SERIAL_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 29.21
+  - reference: JP2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 1.27
+  - reference: JP2
+    pin: '3'
+    name: ~{CLK_ENABLE}
+    net: ~{CLK_ENABLE}
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 1.27
+  - reference: JP2
+    pin: '4'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 1.27
+  - reference: JP2
+    pin: '5'
+    name: SHIFT/~{LOAD}
+    net: SHIFT/~{LOAD}
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 1.27
+  - reference: JP2
+    pin: '6'
+    name: SERIAL_IN
+    net: SERIAL_IN
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 1.27
+  - reference: JP1
+    pin: '1'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP1
+    pin: '2'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP1
+    pin: '3'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP1
+    pin: '4'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP1
+    pin: '5'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP1
+    pin: '6'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP1
+    pin: '7'
+    name: G
+    net: G
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP1
+    pin: '8'
+    name: H
+    net: H
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.13
+# END generated CAD

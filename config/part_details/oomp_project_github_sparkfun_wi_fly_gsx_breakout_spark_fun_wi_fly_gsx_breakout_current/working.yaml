@@ -1,0 +1,406 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: wi_fly_gsx_breakout
+project_github_user: sparkfun
+project_github_repository: WiFly_GSX_Breakout
+project_github_url: https://github.com/sparkfun/WiFly_GSX_Breakout
+project_git_url: https://github.com/sparkfun/WiFly_GSX_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_WiFly_GSX_Breakout
+project_file_path: Hardware/SparkFun_WiFly_GSX_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_wi_fly_gsx_breakout
+taxonomy_7: current
+project_board: spark_fun_wi_fly_gsx_breakout
+project_board_name: Spark Fun Wi Fly GSX Breakout
+project_board_url: https://github.com/sparkfun/WiFly_GSX_Breakout/blob/master/Hardware/SparkFun_WiFly_GSX_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10050'
+  title: SparkFun WiFly GSX Breakout
+  product_url: https://www.sparkfun.com/products/10050
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cf2d5039e8dc446ebb0e0f3c419367b148457c9c84de446837723267bc74a50d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 76b3a1c81a69f7a16ca037dc4ec51dfbb542a3a1e7873db7ce3b5375cbf34f38
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  - reference: U1
+    value: RN-131G
+    footprint: working-import-fps:RN-131G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: J1
+    value: M17
+    footprint: working-import-fps:1X17
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_17_pin
+    candidate: null
+  - reference: J2
+    value: M17
+    footprint: working-import-fps:1X17
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_17_pin
+    candidate: null
+  - reference: LED2
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R2
+    value: '220'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_220_ohm
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 43.72
+  thickness: 1.6
+  origin:
+  - 194.7545
+  - 126.6411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 43.72
+  - - - 0.0
+      - 43.72
+    - - 30.48
+      - 43.72
+  - - - 30.48
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 30.48
+      - 43.72
+    - - 30.48
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: SEN6
+    net: SEN6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.54
+  - reference: J1
+    pin: '2'
+    name: SEN4
+    net: SEN4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 4.08
+  - reference: J1
+    pin: '3'
+    name: SEN5
+    net: SEN5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.62
+  - reference: J1
+    pin: '4'
+    name: SEN7
+    net: SEN7
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 9.16
+  - reference: J1
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 11.7
+  - reference: J1
+    pin: '6'
+    name: EPC-A
+    net: EPC-A
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 14.24
+  - reference: J1
+    pin: '7'
+    name: EPC-B
+    net: EPC-B
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.78
+  - reference: J1
+    pin: '8'
+    name: S_CAP
+    net: S_CAP
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.32
+  - reference: J1
+    pin: '9'
+    name: F_AWAKE
+    net: F_AWAKE
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.86
+  - reference: J1
+    pin: '10'
+    name: GPIO-13
+    net: GPIO-13
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.4
+  - reference: J1
+    pin: '11'
+    name: GPIO-12
+    net: GPIO-12
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 26.94
+  - reference: J1
+    pin: '12'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 1.27
+    y: 29.48
+  - reference: J1
+    pin: '13'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 1.27
+    y: 32.02
+  - reference: J1
+    pin: '14'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 1.27
+    y: 34.56
+  - reference: J1
+    pin: '15'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 37.1
+  - reference: J1
+    pin: '16'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.27
+    y: 39.64
+  - reference: J1
+    pin: '17'
+    name: 3.3V-ROUT
+    net: 3.3V-ROUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 42.18
+  - reference: J2
+    pin: '1'
+    name: SEN0
+    net: SEN0
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 1.54
+  - reference: J2
+    pin: '2'
+    name: SENSE-PWR
+    net: SENSE-PWR
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 4.08
+  - reference: J2
+    pin: '3'
+    name: SEN3
+    net: SEN3
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 6.62
+  - reference: J2
+    pin: '4'
+    name: SEN2
+    net: SEN2
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 9.16
+  - reference: J2
+    pin: '5'
+    name: SEN1
+    net: SEN1
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 11.7
+  - reference: J2
+    pin: '6'
+    name: GPIO-4
+    net: GPIO-4
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 14.24
+  - reference: J2
+    pin: '7'
+    name: GPIO-5
+    net: GPIO-5
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 16.78
+  - reference: J2
+    pin: '8'
+    name: GPIO-6
+    net: GPIO-6
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 19.32
+  - reference: J2
+    pin: '9'
+    name: GPIO-7
+    net: GPIO-7
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 21.86
+  - reference: J2
+    pin: '10'
+    name: GPIO-8
+    net: GPIO-8
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 24.4
+  - reference: J2
+    pin: '11'
+    name: GPIO-9
+    net: GPIO-9
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 26.94
+  - reference: J2
+    pin: '12'
+    name: DMA-RX
+    net: DMA-RX
+    description: Serial receive (inferred)
+    side: front
+    x: 29.21
+    y: 29.48
+  - reference: J2
+    pin: '13'
+    name: DMA-TX
+    net: DMA-TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 29.21
+    y: 32.02
+  - reference: J2
+    pin: '14'
+    name: VDD-IN
+    net: VDD-IN
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 34.56
+  - reference: J2
+    pin: '15'
+    name: VDD-BATT
+    net: VDD-BATT
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 37.1
+  - reference: J2
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.21
+    y: 39.64
+  - reference: J2
+    pin: '17'
+    name: 3.3V-RIN
+    net: 3.3V-RIN
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 42.18
+# END generated CAD

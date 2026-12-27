@@ -1,0 +1,76 @@
+id: functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic_spar_d44969
+name_readable: connector / usb / type c / dual rd / sparkfun / serial basic / spar d44969
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: usb
+taxonomy_4: type_c
+taxonomy_5: dual_rd
+taxonomy_6: sparkfun
+taxonomy_7: serial_basic
+taxonomy_8: spar_d44969
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_c_serial_basic_ch340_c_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_d44969
+role_values:
+- USB_C16PIN
+- 5.1k
+- 5.1k
+component_selection: 0c52f07eb6dcf403
+resistor_symmetric_key: 75b6d113c7a41501
+layouts:
+- name: layout_001
+  placement_key: 844e766b60a7fe9c
+  examples:
+  - project: d44969
+    source_name: spar_d44969
+    evidence: board_short_id
+    block: B1
+    topology_key: 80b9940de025b52c
+    circuit_key: e681a495b9eb36f6
+    terminals:
+      5V:
+      - J2.VBUS1
+      - J2.VBUS2
+      CC1:
+      - J2.A5
+      - R4.2
+      CC2:
+      - J2.B5
+      - R1.2
+      D+:
+      - J2.A6
+      - J2.B6
+      D-:
+      - J2.A7
+      - J2.B7
+      GND:
+      - J2.GND
+      - J2.GND2
+      - R4.1
+      - R1.1
+      SHLD:
+      - J2.SHLD1
+      - J2.SHLD2
+      - J2.SHLD3
+      - J2.SHLD4
+      - J2.SHLD5
+      - J2.SHLD6
+      - J2.SHLD7
+      - J2.SHLD8
+ideal: null
+representative:
+  example: d44969/B1
+  part: functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic_spar_d44969
+  title: Serial Basic CH340C
+  block: USB-C
+  layout: layout_001
+  source: spar_d44969
+  preview: parts/functional_block_connector_usb_type_c_dual_rd_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp
+board_count: 1

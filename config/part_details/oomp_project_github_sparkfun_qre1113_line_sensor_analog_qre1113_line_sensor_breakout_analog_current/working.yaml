@@ -1,0 +1,138 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qre1113_line_sensor_analog
+project_github_user: sparkfun
+project_github_repository: QRE1113_Line_Sensor-Analog
+project_github_url: https://github.com/sparkfun/QRE1113_Line_Sensor-Analog
+project_git_url: https://github.com/sparkfun/QRE1113_Line_Sensor-Analog.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: QRE1113 Line Sensor Breakout - Analog
+project_file_path: Hardware/QRE1113 Line Sensor Breakout - Analog
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qre1113_line_sensor_breakout_analog
+taxonomy_7: current
+project_board: qre1113_line_sensor_breakout_analog
+project_board_name: QRE1113 Line Sensor Breakout Analog
+project_board_url: https://github.com/sparkfun/QRE1113_Line_Sensor-Analog/blob/master/Hardware/QRE1113%20Line%20Sensor%20Breakout%20-%20Analog.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0f7e6be49a1ca638e308d9281b9f54af3e750afe0a09365fc9fa04fa697d2366
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b584da2ff1a77f1bedc14004c82176a2fe9bedde2133c0a2172ad9e8657931bc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: QRE11131:1
+    footprint: working-import-fps:QRE1113-1_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 7.62
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 206.1845
+  - 141.5161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.97
+  - - - 0.0
+      - 13.97
+    - - 7.62
+      - 13.97
+  - - - 7.62
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 7.62
+      - 13.97
+    - - 7.62
+      - 0.0
+  holes:
+  - reference: JP3
+    role: locating
+    x: 3.81
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.35
+    y: 12.7
+  - reference: JP1
+    pin: '2'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 3.81
+    y: 12.7
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 12.7
+# END generated CAD

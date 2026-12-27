@@ -1,0 +1,346 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: sound_detector
+project_github_user: sparkfun
+project_github_repository: Sound_Detector
+project_github_url: https://github.com/sparkfun/Sound_Detector
+project_git_url: https://github.com/sparkfun/Sound_Detector.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: sound-detector
+project_file_path: hardware/sound-detector
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The original schematic maps Eagle P$ pads on R17 to electrical pins. Retain these contacts in the circuit and
+  exclude them from mechanical drill counts.
+- SJ1. Two exposed solder-jumper lands.
+- Reviewed sparkfun product 12642. The product caption matches the Sound Detector lettering and GATE, ENVELOPE and
+  AUDIO outputs. The VKey keypad link describes another design.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sound_detector
+taxonomy_7: current
+project_board: sound_detector
+project_board_name: sound detector
+project_board_url: https://github.com/sparkfun/Sound_Detector/blob/master/hardware/sound-detector.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12642'
+  title: Sound Detector
+  product_url: https://www.sparkfun.com/products/12642
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5c064a75076d9b1713f9611c768d289c02a82b77753985e051671ecb65e97602
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a42de54990c9a61bcc0bcf118d4fcff1ce6e3b110f76d8d106a135267b40ff66
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R19
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R12
+    value: 3.3k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_3300_ohm
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R13
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R16
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R14
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: IC1
+    value: LMV324
+    footprint: working-import-fps:SO014
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: MIC1
+    value: MIC9.7MM
+    footprint: working-import-fps:MIC-9.7MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R15
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R18
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: D3
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: D2
+    value: RB751
+    footprint: working-import-fps:SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_523
+  - reference: R3
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R17
+    value: GAIN
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 22K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: R9
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R11
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R10
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: JP1
+    value: IO Connector
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: D1
+    value: RB751
+    footprint: working-import-fps:SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_523
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 43.18
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 188.4045
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 22.86
+  - - - 0.0
+      - 22.86
+    - - 43.18
+      - 22.86
+  - - - 43.18
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 43.18
+      - 22.86
+    - - 43.18
+      - 0.0
+  holes:
+  - reference: STANDOFF2
+    role: locating
+    x: 40.64
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 41.91
+    y: 17.78
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 41.91
+    y: 15.24
+  - reference: JP1
+    pin: '3'
+    name: GATE
+    net: GATE
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 12.7
+  - reference: JP1
+    pin: '4'
+    name: ENVELOPE
+    net: ENVELOPE
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 10.16
+  - reference: JP1
+    pin: '5'
+    name: AUDIO
+    net: AUDIO
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 7.62
+# END generated CAD

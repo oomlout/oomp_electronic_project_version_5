@@ -1,0 +1,1567 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qwiic_shield_for_photon
+project_github_user: sparkfun
+project_github_repository: Qwiic_Shield_for_Photon
+project_github_url: https://github.com/sparkfun/Qwiic_Shield_for_Photon
+project_git_url: https://github.com/sparkfun/Qwiic_Shield_for_Photon.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Qwiic_Shield_for_Photon
+project_file_path: Hardware/Qwiic_Shield_for_Photon
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- JP1 has 24 numbered through holes and 24 adjacent labelled holes. Each numbered pad and its named counterpart
+  share a net. D0 and D1 carry SDA and SCL at positions 13 and 14. JP2 brings those signals out alongside ground
+  and VCC.
+- JP3 has three VCC contacts and JP4 has three ground contacts. JP5 through JP8 are individual prototyping holes
+  without assigned nets.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: qwiic_shield_for_photon
+taxonomy_7: current
+project_board: qwiic_shield_for_photon
+project_board_name: Qwiic Shield for Photon
+project_board_url: https://github.com/sparkfun/Qwiic_Shield_for_Photon/blob/master/Hardware/Qwiic_Shield_for_Photon.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        name: VIN
+        description: Paired with JP1.VIN on VIN
+      '2':
+        name: GND
+        description: Paired with JP1.GND@0 on GND
+      '3':
+        name: TX
+        description: Paired with JP1.TX on TX
+      3V3:
+        name: +3V3
+        description: Paired with JP1.24 on VCC
+      '4':
+        name: RX
+        description: Paired with JP1.RX on RX
+      '5':
+        name: WKP
+        description: Paired with JP1.WKP on WKP
+      '6':
+        name: DAC
+        description: Paired with JP1.DAC on DAC
+      '7':
+        name: A5(SPI1_MOSI)
+        description: Paired with JP1.A5 on A5
+      '8':
+        name: A4(SPI1_MISO)
+        description: Paired with JP1.A4 on A4
+      '9':
+        name: A3(SPI1_SCK)
+        description: Paired with JP1.A3 on A3
+      '10':
+        name: A2(SPI1_SS)
+        description: Paired with JP1.A2 on A2
+      '11':
+        name: A1
+        description: Paired with JP1.A1 on A1
+      '12':
+        name: A0
+        description: Paired with JP1.A0 on A0
+      '13':
+        name: (SDA)D0
+        description: Paired with JP1.D0 on SDA
+      '14':
+        name: (SCL)D1
+        description: Paired with JP1.D1 on SCL
+      '15':
+        name: D2
+        description: Paired with JP1.D2 on D2
+      '16':
+        name: (JTAG_TRST)D3
+        description: Paired with JP1.D3 on D3
+      '17':
+        name: (JTAG_TDO)D4
+        description: Paired with JP1.D4 on D4
+      '18':
+        name: (JTAG_TDI)D5
+        description: Paired with JP1.D5 on D5
+      '19':
+        name: (JTAG_TCK)D6
+        description: Paired with JP1.D6 on D6
+      '20':
+        name: (JTAG_TMS)D7
+        description: Paired with JP1.D7 on D7
+      '21':
+        name: GND
+        description: Paired with JP1.GND@2 on GND
+      '22':
+        name: VBAT
+        description: Paired with JP1.VBAT on VBAT
+      '23':
+        name: '!RST!'
+        description: Paired with JP1.RST on RST
+      '24':
+        name: +3V3
+        description: Paired with JP1.3V3 on VCC
+      A0:
+        name: A0
+        description: Paired with JP1.12 on A0
+      A1:
+        name: A1
+        description: Paired with JP1.11 on A1
+      A2:
+        name: A2(SPI1_SS)
+        description: Paired with JP1.10 on A2
+      A3:
+        name: A3(SPI1_SCK)
+        description: Paired with JP1.9 on A3
+      A4:
+        name: A4(SPI1_MISO)
+        description: Paired with JP1.8 on A4
+      A5:
+        name: A5(SPI1_MOSI)
+        description: Paired with JP1.7 on A5
+      D0:
+        name: (SDA)D0
+        description: Paired with JP1.13 on SDA
+      D1:
+        name: (SCL)D1
+        description: Paired with JP1.14 on SCL
+      D2:
+        name: D2
+        description: Paired with JP1.15 on D2
+      D3:
+        name: (JTAG_TRST)D3
+        description: Paired with JP1.16 on D3
+      D4:
+        name: (JTAG_TDO)D4
+        description: Paired with JP1.17 on D4
+      D5:
+        name: (JTAG_TDI)D5
+        description: Paired with JP1.18 on D5
+      D6:
+        name: (JTAG_TCK)D6
+        description: Paired with JP1.19 on D6
+      D7:
+        name: (JTAG_TMS)D7
+        description: Paired with JP1.20 on D7
+      DAC:
+        name: DAC
+        description: Paired with JP1.6 on DAC
+      GND@0:
+        name: GND
+        description: Paired with JP1.2 on GND
+      GND@2:
+        name: GND
+        description: Paired with JP1.21 on GND
+      RST:
+        name: '!RST!'
+        description: Paired with JP1.23 on RST
+      RX:
+        name: RX
+        description: Paired with JP1.4 on RX
+      TX:
+        name: TX
+        description: Paired with JP1.3 on TX
+      VBAT:
+        name: VBAT
+        description: Paired with JP1.22 on VBAT
+      VIN:
+        name: VIN
+        description: Paired with JP1.1 on VIN
+      WKP:
+        name: WKP
+        description: Paired with JP1.5 on WKP
+  JP2:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground return
+      '2':
+        name: VCC
+        description: Photon 3V3 supply
+      '3':
+        name: SDA
+        description: I2C data on D0
+      '4':
+        name: SCL
+        description: I2C clock on D1
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4eb3f6045fa6d71786bc15e7863a9b1d2571fbdb673bbcfc37e89510aa5d8d03
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 85133e9ddf67c8315489f7aae16fc34966ac926ff0036e0aa99cd84ad6da21af
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X10_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X10_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X09_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP9
+    value: ''
+    footprint: working-import-fps:1X09_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: JP10
+    value: ''
+    footprint: working-import-fps:1X09_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:1X04_1MM_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X09_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 43.18
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 188.4045
+  - 130.7211
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 33.02
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 40.64
+      - 0.0
+  - - - 2.54
+      - 35.56
+    - - 2.3302
+      - 35.5513
+    - - 2.1219
+      - 35.5254
+    - - 1.9165
+      - 35.4823
+    - - 1.7153
+      - 35.4224
+    - - 1.5197
+      - 35.3461
+    - - 1.3311
+      - 35.2539
+    - - 1.1508
+      - 35.1464
+    - - 0.9799
+      - 35.0244
+    - - 0.8197
+      - 34.8887
+    - - 0.6713
+      - 34.7403
+    - - 0.5356
+      - 34.5801
+    - - 0.4136
+      - 34.4092
+    - - 0.3061
+      - 34.2289
+    - - 0.2139
+      - 34.0403
+    - - 0.1376
+      - 33.8447
+    - - 0.0777
+      - 33.6435
+    - - 0.0346
+      - 33.4381
+    - - 0.0087
+      - 33.2298
+    - - 0.0
+      - 33.02
+  - - - 40.64
+      - 0.0
+    - - 40.8498
+      - 0.0087
+    - - 41.0581
+      - 0.0346
+    - - 41.2635
+      - 0.0777
+    - - 41.4647
+      - 0.1376
+    - - 41.6603
+      - 0.2139
+    - - 41.8489
+      - 0.3061
+    - - 42.0292
+      - 0.4136
+    - - 42.2001
+      - 0.5356
+    - - 42.3603
+      - 0.6713
+    - - 42.5087
+      - 0.8197
+    - - 42.6444
+      - 0.9799
+    - - 42.7664
+      - 1.1508
+    - - 42.8739
+      - 1.3311
+    - - 42.9661
+      - 1.5197
+    - - 43.0424
+      - 1.7153
+    - - 43.1023
+      - 1.9165
+    - - 43.1454
+      - 2.1219
+    - - 43.1713
+      - 2.3302
+    - - 43.18
+      - 2.54
+  - - - 40.64
+      - 35.56
+    - - 2.54
+      - 35.56
+  - - - 43.18
+      - 2.54
+    - - 43.18
+      - 33.02
+  - - - 43.18
+      - 33.02
+    - - 43.1713
+      - 33.2298
+    - - 43.1454
+      - 33.4381
+    - - 43.1023
+      - 33.6435
+    - - 43.0424
+      - 33.8447
+    - - 42.9661
+      - 34.0403
+    - - 42.8739
+      - 34.2289
+    - - 42.7664
+      - 34.4092
+    - - 42.6444
+      - 34.5801
+    - - 42.5087
+      - 34.7403
+    - - 42.3603
+      - 34.8887
+    - - 42.2001
+      - 35.0244
+    - - 42.0292
+      - 35.1464
+    - - 41.8489
+      - 35.2539
+    - - 41.6603
+      - 35.3461
+    - - 41.4647
+      - 35.4224
+    - - 41.2635
+      - 35.4823
+    - - 41.0581
+      - 35.5254
+    - - 40.8498
+      - 35.5513
+    - - 40.64
+      - 35.56
+  holes:
+  - reference: H3
+    role: locating
+    x: 2.54
+    y: 33.02
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 40.64
+    y: 33.02
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 40.64
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP5
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 31.75
+  - reference: JP5
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 29.21
+  - reference: JP5
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 26.67
+  - reference: JP5
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 24.13
+  - reference: JP5
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 21.59
+  - reference: JP5
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 19.05
+  - reference: JP5
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 16.51
+  - reference: JP5
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 13.97
+  - reference: JP5
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 11.43
+  - reference: JP5
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.24
+    y: 8.89
+  - reference: JP6
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 31.75
+  - reference: JP6
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 29.21
+  - reference: JP6
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 26.67
+  - reference: JP6
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 24.13
+  - reference: JP6
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 21.59
+  - reference: JP6
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 19.05
+  - reference: JP6
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 16.51
+  - reference: JP6
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 13.97
+  - reference: JP6
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 11.43
+  - reference: JP6
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.78
+    y: 8.89
+  - reference: JP7
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 29.21
+  - reference: JP7
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 26.67
+  - reference: JP7
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 24.13
+  - reference: JP7
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 21.59
+  - reference: JP7
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 19.05
+  - reference: JP7
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 16.51
+  - reference: JP7
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 13.97
+  - reference: JP7
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 11.43
+  - reference: JP7
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 8.89
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.1
+    y: 25.63
+  - reference: J3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 24.63
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 38.1
+    y: 23.63
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 38.1
+    y: 22.63
+  - reference: JP1
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Paired with JP1.VIN on VIN
+    side: front
+    x: 12.7
+    y: 3.81
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Paired with JP1.GND@0 on GND
+    side: front
+    x: 12.7
+    y: 6.35
+  - reference: JP1
+    pin: '3'
+    name: TX
+    net: TX
+    description: Paired with JP1.TX on TX
+    side: front
+    x: 12.7
+    y: 8.89
+  - reference: JP1
+    pin: 3V3
+    name: +3V3
+    net: VCC
+    description: Paired with JP1.24 on VCC
+    side: front
+    x: 33.02
+    y: 3.81
+  - reference: JP1
+    pin: '4'
+    name: RX
+    net: RX
+    description: Paired with JP1.RX on RX
+    side: front
+    x: 12.7
+    y: 11.43
+  - reference: JP1
+    pin: '5'
+    name: WKP
+    net: WKP
+    description: Paired with JP1.WKP on WKP
+    side: front
+    x: 12.7
+    y: 13.97
+  - reference: JP1
+    pin: '6'
+    name: DAC
+    net: DAC
+    description: Paired with JP1.DAC on DAC
+    side: front
+    x: 12.7
+    y: 16.51
+  - reference: JP1
+    pin: '7'
+    name: A5(SPI1_MOSI)
+    net: A5
+    description: Paired with JP1.A5 on A5
+    side: front
+    x: 12.7
+    y: 19.05
+  - reference: JP1
+    pin: '8'
+    name: A4(SPI1_MISO)
+    net: A4
+    description: Paired with JP1.A4 on A4
+    side: front
+    x: 12.7
+    y: 21.59
+  - reference: JP1
+    pin: '9'
+    name: A3(SPI1_SCK)
+    net: A3
+    description: Paired with JP1.A3 on A3
+    side: front
+    x: 12.7
+    y: 24.13
+  - reference: JP1
+    pin: '10'
+    name: A2(SPI1_SS)
+    net: A2
+    description: Paired with JP1.A2 on A2
+    side: front
+    x: 12.7
+    y: 26.67
+  - reference: JP1
+    pin: '11'
+    name: A1
+    net: A1
+    description: Paired with JP1.A1 on A1
+    side: front
+    x: 12.7
+    y: 29.21
+  - reference: JP1
+    pin: '12'
+    name: A0
+    net: A0
+    description: Paired with JP1.A0 on A0
+    side: front
+    x: 12.7
+    y: 31.75
+  - reference: JP1
+    pin: '13'
+    name: (SDA)D0
+    net: SDA
+    description: Paired with JP1.D0 on SDA
+    side: front
+    x: 30.48
+    y: 31.75
+  - reference: JP1
+    pin: '14'
+    name: (SCL)D1
+    net: SCL
+    description: Paired with JP1.D1 on SCL
+    side: front
+    x: 30.48
+    y: 29.21
+  - reference: JP1
+    pin: '15'
+    name: D2
+    net: D2
+    description: Paired with JP1.D2 on D2
+    side: front
+    x: 30.48
+    y: 26.67
+  - reference: JP1
+    pin: '16'
+    name: (JTAG_TRST)D3
+    net: D3
+    description: Paired with JP1.D3 on D3
+    side: front
+    x: 30.48
+    y: 24.13
+  - reference: JP1
+    pin: '17'
+    name: (JTAG_TDO)D4
+    net: D4
+    description: Paired with JP1.D4 on D4
+    side: front
+    x: 30.48
+    y: 21.59
+  - reference: JP1
+    pin: '18'
+    name: (JTAG_TDI)D5
+    net: D5
+    description: Paired with JP1.D5 on D5
+    side: front
+    x: 30.48
+    y: 19.05
+  - reference: JP1
+    pin: '19'
+    name: (JTAG_TCK)D6
+    net: D6
+    description: Paired with JP1.D6 on D6
+    side: front
+    x: 30.48
+    y: 16.51
+  - reference: JP1
+    pin: '20'
+    name: (JTAG_TMS)D7
+    net: D7
+    description: Paired with JP1.D7 on D7
+    side: front
+    x: 30.48
+    y: 13.97
+  - reference: JP1
+    pin: '21'
+    name: GND
+    net: GND
+    description: Paired with JP1.GND@2 on GND
+    side: front
+    x: 30.48
+    y: 11.43
+  - reference: JP1
+    pin: '22'
+    name: VBAT
+    net: VBAT
+    description: Paired with JP1.VBAT on VBAT
+    side: front
+    x: 30.48
+    y: 8.89
+  - reference: JP1
+    pin: '23'
+    name: '!RST!'
+    net: RST
+    description: Paired with JP1.RST on RST
+    side: front
+    x: 30.48
+    y: 6.35
+  - reference: JP1
+    pin: '24'
+    name: +3V3
+    net: VCC
+    description: Paired with JP1.3V3 on VCC
+    side: front
+    x: 30.48
+    y: 3.81
+  - reference: JP1
+    pin: A0
+    name: A0
+    net: A0
+    description: Paired with JP1.12 on A0
+    side: front
+    x: 10.16
+    y: 31.75
+  - reference: JP1
+    pin: A1
+    name: A1
+    net: A1
+    description: Paired with JP1.11 on A1
+    side: front
+    x: 10.16
+    y: 29.21
+  - reference: JP1
+    pin: A2
+    name: A2(SPI1_SS)
+    net: A2
+    description: Paired with JP1.10 on A2
+    side: front
+    x: 10.16
+    y: 26.67
+  - reference: JP1
+    pin: A3
+    name: A3(SPI1_SCK)
+    net: A3
+    description: Paired with JP1.9 on A3
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: JP1
+    pin: A4
+    name: A4(SPI1_MISO)
+    net: A4
+    description: Paired with JP1.8 on A4
+    side: front
+    x: 10.16
+    y: 21.59
+  - reference: JP1
+    pin: A5
+    name: A5(SPI1_MOSI)
+    net: A5
+    description: Paired with JP1.7 on A5
+    side: front
+    x: 10.16
+    y: 19.05
+  - reference: JP1
+    pin: D0
+    name: (SDA)D0
+    net: SDA
+    description: Paired with JP1.13 on SDA
+    side: front
+    x: 33.02
+    y: 31.75
+  - reference: JP1
+    pin: D1
+    name: (SCL)D1
+    net: SCL
+    description: Paired with JP1.14 on SCL
+    side: front
+    x: 33.02
+    y: 29.21
+  - reference: JP1
+    pin: D2
+    name: D2
+    net: D2
+    description: Paired with JP1.15 on D2
+    side: front
+    x: 33.02
+    y: 26.67
+  - reference: JP1
+    pin: D3
+    name: (JTAG_TRST)D3
+    net: D3
+    description: Paired with JP1.16 on D3
+    side: front
+    x: 33.02
+    y: 24.13
+  - reference: JP1
+    pin: D4
+    name: (JTAG_TDO)D4
+    net: D4
+    description: Paired with JP1.17 on D4
+    side: front
+    x: 33.02
+    y: 21.59
+  - reference: JP1
+    pin: D5
+    name: (JTAG_TDI)D5
+    net: D5
+    description: Paired with JP1.18 on D5
+    side: front
+    x: 33.02
+    y: 19.05
+  - reference: JP1
+    pin: D6
+    name: (JTAG_TCK)D6
+    net: D6
+    description: Paired with JP1.19 on D6
+    side: front
+    x: 33.02
+    y: 16.51
+  - reference: JP1
+    pin: D7
+    name: (JTAG_TMS)D7
+    net: D7
+    description: Paired with JP1.20 on D7
+    side: front
+    x: 33.02
+    y: 13.97
+  - reference: JP1
+    pin: DAC
+    name: DAC
+    net: DAC
+    description: Paired with JP1.6 on DAC
+    side: front
+    x: 10.16
+    y: 16.51
+  - reference: JP1
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Paired with JP1.2 on GND
+    side: front
+    x: 10.16
+    y: 6.35
+  - reference: JP1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Paired with JP1.21 on GND
+    side: front
+    x: 33.02
+    y: 11.43
+  - reference: JP1
+    pin: RST
+    name: '!RST!'
+    net: RST
+    description: Paired with JP1.23 on RST
+    side: front
+    x: 33.02
+    y: 6.35
+  - reference: JP1
+    pin: RX
+    name: RX
+    net: RX
+    description: Paired with JP1.4 on RX
+    side: front
+    x: 10.16
+    y: 11.43
+  - reference: JP1
+    pin: TX
+    name: TX
+    net: TX
+    description: Paired with JP1.3 on TX
+    side: front
+    x: 10.16
+    y: 8.89
+  - reference: JP1
+    pin: VBAT
+    name: VBAT
+    net: VBAT
+    description: Paired with JP1.22 on VBAT
+    side: front
+    x: 33.02
+    y: 8.89
+  - reference: JP1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Paired with JP1.1 on VIN
+    side: front
+    x: 10.16
+    y: 3.81
+  - reference: JP1
+    pin: WKP
+    name: WKP
+    net: WKP
+    description: Paired with JP1.5 on WKP
+    side: front
+    x: 10.16
+    y: 13.97
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.1
+    y: 12.93
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 11.93
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 38.1
+    y: 10.93
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 38.1
+    y: 9.93
+  - reference: JP9
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 29.21
+  - reference: JP9
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 26.67
+  - reference: JP9
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 24.13
+  - reference: JP9
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 21.59
+  - reference: JP9
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 19.05
+  - reference: JP9
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 16.51
+  - reference: JP9
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 13.97
+  - reference: JP9
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 11.43
+  - reference: JP9
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 8.89
+  - reference: JP10
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 29.21
+  - reference: JP10
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 26.67
+  - reference: JP10
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 24.13
+  - reference: JP10
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 21.59
+  - reference: JP10
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 19.05
+  - reference: JP10
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 16.51
+  - reference: JP10
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 13.97
+  - reference: JP10
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 11.43
+  - reference: JP10
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 8.89
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 17.78
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Photon 3V3 supply
+    side: front
+    x: 20.32
+    y: 1.27
+  - reference: JP2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data on D0
+    side: front
+    x: 22.86
+    y: 1.27
+  - reference: JP2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock on D1
+    side: front
+    x: 25.4
+    y: 1.27
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 9.93
+  - reference: J4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 10.93
+  - reference: J4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 11.93
+  - reference: J4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 12.93
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 22.63
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 23.63
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 24.63
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 25.63
+  - reference: JP3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.86
+    y: 5.08
+  - reference: JP3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.4
+    y: 5.08
+  - reference: JP3
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 5.08
+  - reference: JP8
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 29.21
+  - reference: JP8
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 26.67
+  - reference: JP8
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 24.13
+  - reference: JP8
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 21.59
+  - reference: JP8
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 19.05
+  - reference: JP8
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 16.51
+  - reference: JP8
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 13.97
+  - reference: JP8
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 11.43
+  - reference: JP8
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 8.89
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 5.08
+  - reference: JP4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 5.08
+  - reference: JP4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 5.08
+# END generated CAD

@@ -1,0 +1,81 @@
+id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680
+name_readable: connector / i2c / stemma qt / adafruit / stemma qt / adaf bme680
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: i2c
+taxonomy_4: stemma_qt
+taxonomy_5: adafruit
+taxonomy_6: stemma_qt
+taxonomy_7: adaf_bme680
+children: []
+occurrences:
+- project_id: oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current
+  block: B1
+  analysis: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: adaf_bme680
+role_values:
+- STEMMA_I2C_QT
+- STEMMA_I2C_QT
+- HEADER-1X770MIL
+component_selection: bdd6f078b513809d
+resistor_symmetric_key: a3a290e304c940c2
+layouts:
+- name: layout_001
+  placement_key: 0a0b096863cd2174
+  examples:
+  - project: d42e21
+    source_name: adaf_bme680
+    evidence: project_github_repository
+    block: B1
+    topology_key: b91f2e46505061fc
+    circuit_key: a3a290e304c940c2
+    terminals:
+      GND:
+      - CONN3.1
+      - CONN4.1
+      - JP1.3
+      SCK/SCL:
+      - CONN3.4
+      - CONN4.4
+      - JP1.4
+      SDI/SDA:
+      - CONN3.3
+      - CONN4.3
+      - JP1.6
+      VCC:
+      - CONN3.2
+      - CONN4.2
+      - JP1.1
+      3.3V:
+      - JP1.2
+      CS:
+      - JP1.7
+      SDO/ADR:
+      - JP1.5
+    source_selection:
+    - ref: CONN3
+      footprint: working-import-fps:JST_SH4
+      value: STEMMA_I2C_QT
+      oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    - ref: CONN4
+      footprint: working-import-fps:JST_SH4
+      value: STEMMA_I2C_QT
+      oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    - ref: JP1
+      footprint: working-import-fps:1X07_ROUND_70
+      value: ''
+      oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+ideal: null
+representative:
+  example: d42e21/B1
+  part: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680
+  title: Adafruit BME680
+  block: Bus access
+  layout: layout_001
+  source: adaf_bme680
+  preview: parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp
+board_count: 1

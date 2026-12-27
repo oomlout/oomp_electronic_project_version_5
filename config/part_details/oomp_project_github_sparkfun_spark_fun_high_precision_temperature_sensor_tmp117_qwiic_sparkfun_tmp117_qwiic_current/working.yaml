@@ -1,0 +1,1006 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_high_precision_temperature_sensor_tmp117_qwiic
+project_github_user: sparkfun
+project_github_repository: SparkFun_High_Precision_Temperature_Sensor_TMP117_Qwiic
+project_github_url: https://github.com/sparkfun/SparkFun_High_Precision_Temperature_Sensor_TMP117_Qwiic
+project_git_url: https://github.com/sparkfun/SparkFun_High_Precision_Temperature_Sensor_TMP117_Qwiic.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Sparkfun_TMP117_Qwiic
+project_file_path: Hardware/Sparkfun_TMP117_Qwiic
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sparkfun_tmp117_qwiic
+taxonomy_7: current
+project_board: sparkfun_tmp117_qwiic
+project_board_name: Sparkfun TMP117 Qwiic
+project_board_url: https://github.com/sparkfun/SparkFun_High_Precision_Temperature_Sensor_TMP117_Qwiic/blob/master/Hardware/Sparkfun_TMP117_Qwiic.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ec7c49df57639e1d463ce5008e476c00d40fd518d8f3995c16614cbae4815498
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0fd9455c0dd6db701233f8d44b0bb5f005935d884e4aeaf02ad46d73a74d20a2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: PTH
+    footprint: working-import-fps:1X04_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:1X01_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J2
+    value: QWIIC_RA
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: TMP117
+    footprint: working-import-fps:TMP117
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: J3
+    value: QWIIC_RA
+    footprint: working-import-fps:JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R5
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  - - - 9.8298
+      - 11.938
+    - - 9.8349
+      - 11.8405
+    - - 9.848
+      - 11.7438
+    - - 9.8691
+      - 11.6484
+    - - 9.8979
+      - 11.5552
+    - - 9.9344
+      - 11.4646
+    - - 9.9782
+      - 11.3774
+    - - 10.0291
+      - 11.2941
+    - - 10.0866
+      - 11.2152
+    - - 10.1505
+      - 11.1414
+    - - 10.2203
+      - 11.0731
+    - - 10.2955
+      - 11.0108
+    - - 10.3755
+      - 10.955
+    - - 10.4599
+      - 10.9059
+    - - 10.5481
+      - 10.864
+    - - 10.6394
+      - 10.8295
+    - - 10.7333
+      - 10.8026
+    - - 10.829
+      - 10.7836
+    - - 10.926
+      - 10.7726
+    - - 11.0109
+      - 10.7695
+    - - 11.0236
+      - 10.7696
+  - - - 9.8298
+      - 14.0208
+    - - 9.8298
+      - 11.938
+  - - - 10.7188
+      - 11.9634
+    - - 10.7188
+      - 13.9192
+  - - - 10.7188
+      - 11.9634
+    - - 10.7187
+      - 11.9532
+    - - 10.7192
+      - 11.9342
+    - - 10.7219
+      - 11.9052
+    - - 10.7271
+      - 11.8764
+    - - 10.7346
+      - 11.8482
+    - - 10.7445
+      - 11.8207
+    - - 10.7565
+      - 11.7941
+    - - 10.7707
+      - 11.7686
+    - - 10.787
+      - 11.7444
+    - - 10.8052
+      - 11.7216
+    - - 10.8253
+      - 11.7004
+    - - 10.847
+      - 11.6809
+    - - 10.8702
+      - 11.6632
+    - - 10.8949
+      - 11.6476
+    - - 10.9207
+      - 11.634
+    - - 10.9476
+      - 11.6226
+    - - 10.9753
+      - 11.6135
+    - - 11.0037
+      - 11.6067
+    - - 11.0326
+      - 11.6022
+    - - 11.0617
+      - 11.6002
+  - - - 10.9906
+      - 15.1994
+    - - 10.894
+      - 15.1946
+    - - 10.7982
+      - 15.1819
+    - - 10.7037
+      - 15.1614
+    - - 10.6113
+      - 15.1331
+    - - 10.5215
+      - 15.0973
+    - - 10.4349
+      - 15.0542
+    - - 10.3523
+      - 15.004
+    - - 10.274
+      - 14.9473
+    - - 10.2007
+      - 14.8842
+    - - 10.1329
+      - 14.8153
+    - - 10.071
+      - 14.7411
+    - - 10.0154
+      - 14.662
+    - - 9.9665
+      - 14.5786
+    - - 9.9247
+      - 14.4914
+    - - 9.8903
+      - 14.4011
+    - - 9.8634
+      - 14.3082
+    - - 9.8443
+      - 14.2134
+    - - 9.8331
+      - 14.1174
+    - - 9.8298
+      - 14.0297
+    - - 9.8298
+      - 14.0208
+  - - - 10.9906
+      - 14.2951
+    - - 10.964
+      - 14.2897
+    - - 10.938
+      - 14.2821
+    - - 10.9127
+      - 14.2724
+    - - 10.8882
+      - 14.2607
+    - - 10.8649
+      - 14.2469
+    - - 10.8427
+      - 14.2313
+    - - 10.8219
+      - 14.2139
+    - - 10.8026
+      - 14.1949
+    - - 10.785
+      - 14.1743
+    - - 10.7691
+      - 14.1523
+    - - 10.7551
+      - 14.1291
+    - - 10.7431
+      - 14.1048
+    - - 10.733
+      - 14.0796
+    - - 10.7252
+      - 14.0537
+    - - 10.7194
+      - 14.0272
+    - - 10.7159
+      - 14.0003
+    - - 10.7146
+      - 13.9732
+    - - 10.7146
+      - 13.9713
+    - - 10.7156
+      - 13.9461
+    - - 10.7188
+      - 13.9192
+  - - - 10.9906
+      - 14.2951
+    - - 11.1125
+      - 14.3129
+  - - - 11.0236
+      - 10.7696
+    - - 11.2014
+      - 10.7696
+  - - - 11.0922
+      - 15.1968
+    - - 10.9906
+      - 15.1994
+  - - - 11.1125
+      - 14.3129
+    - - 11.147
+      - 14.3164
+    - - 11.1811
+      - 14.3228
+    - - 11.2146
+      - 14.332
+    - - 11.2472
+      - 14.3439
+    - - 11.2787
+      - 14.3584
+    - - 11.3089
+      - 14.3755
+    - - 11.3376
+      - 14.395
+    - - 11.3646
+      - 14.4169
+    - - 11.3896
+      - 14.4409
+    - - 11.4126
+      - 14.4668
+    - - 11.4334
+      - 14.4946
+    - - 11.4518
+      - 14.524
+    - - 11.4678
+      - 14.5549
+    - - 11.4811
+      - 14.5869
+    - - 11.4917
+      - 14.6199
+    - - 11.4996
+      - 14.6537
+    - - 11.5047
+      - 14.6881
+    - - 11.5069
+      - 14.7227
+    - - 11.507
+      - 14.732
+    - - 11.5062
+      - 14.7574
+  - - - 11.1709
+      - 11.5951
+    - - 11.0617
+      - 11.6002
+  - - - 11.2014
+      - 10.7696
+    - - 11.235
+      - 10.771
+    - - 11.2683
+      - 10.7751
+    - - 11.3012
+      - 10.782
+    - - 11.3334
+      - 10.7916
+    - - 11.3646
+      - 10.8038
+    - - 11.3948
+      - 10.8186
+    - - 11.4237
+      - 10.8358
+    - - 11.451
+      - 10.8553
+    - - 11.4766
+      - 10.877
+    - - 11.5004
+      - 10.9008
+    - - 11.5221
+      - 10.9264
+    - - 11.5416
+      - 10.9537
+    - - 11.5588
+      - 10.9826
+    - - 11.5736
+      - 11.0128
+    - - 11.5858
+      - 11.044
+    - - 11.5954
+      - 11.0762
+    - - 11.6023
+      - 11.1091
+    - - 11.6064
+      - 11.1424
+    - - 11.6078
+      - 11.176
+  - - - 11.5062
+      - 14.7574
+    - - 11.5064
+      - 14.7701
+    - - 11.5058
+      - 14.7927
+    - - 11.5025
+      - 14.8278
+    - - 11.4963
+      - 14.8625
+    - - 11.4872
+      - 14.8966
+    - - 11.4754
+      - 14.9299
+    - - 11.4608
+      - 14.962
+    - - 11.4437
+      - 14.9929
+    - - 11.424
+      - 15.0222
+    - - 11.402
+      - 15.0498
+    - - 11.3778
+      - 15.0754
+    - - 11.3516
+      - 15.099
+    - - 11.3235
+      - 15.1204
+    - - 11.2937
+      - 15.1393
+    - - 11.2625
+      - 15.1558
+    - - 11.23
+      - 15.1696
+    - - 11.1965
+      - 15.1806
+    - - 11.1622
+      - 15.1889
+    - - 11.1274
+      - 15.1943
+    - - 11.0922
+      - 15.1968
+  - - - 11.6078
+      - 11.176
+    - - 11.6056
+      - 11.2113
+    - - 11.6005
+      - 11.2463
+    - - 11.5925
+      - 11.2808
+    - - 11.5817
+      - 11.3145
+    - - 11.5682
+      - 11.3472
+    - - 11.552
+      - 11.3786
+    - - 11.5332
+      - 11.4086
+    - - 11.5121
+      - 11.437
+    - - 11.4887
+      - 11.4635
+    - - 11.4631
+      - 11.488
+    - - 11.4357
+      - 11.5103
+    - - 11.4065
+      - 11.5303
+    - - 11.3757
+      - 11.5477
+    - - 11.3436
+      - 11.5626
+    - - 11.3104
+      - 11.5748
+    - - 11.2763
+      - 11.5842
+    - - 11.2415
+      - 11.5907
+    - - 11.2063
+      - 11.5944
+    - - 11.1798
+      - 11.5952
+    - - 11.1709
+      - 11.5951
+  - - - 13.5382
+      - 14.732
+    - - 13.5419
+      - 14.6943
+    - - 13.5486
+      - 14.6571
+    - - 13.5584
+      - 14.6205
+    - - 13.5712
+      - 14.5849
+    - - 13.5869
+      - 14.5505
+    - - 13.6054
+      - 14.5175
+    - - 13.6265
+      - 14.4861
+    - - 13.6502
+      - 14.4565
+    - - 13.6762
+      - 14.4291
+    - - 13.7044
+      - 14.4038
+    - - 13.7346
+      - 14.381
+    - - 13.7666
+      - 14.3608
+    - - 13.8001
+      - 14.3432
+    - - 13.835
+      - 14.3285
+    - - 13.871
+      - 14.3167
+    - - 13.9078
+      - 14.308
+    - - 13.9452
+      - 14.3023
+    - - 13.983
+      - 14.2997
+    - - 13.9954
+      - 14.2995
+    - - 14.0208
+      - 14.3002
+  - - - 13.8328
+      - 11.2192
+    - - 13.8327
+      - 11.2103
+    - - 13.8335
+      - 11.1861
+    - - 13.8368
+      - 11.1532
+    - - 13.8429
+      - 11.1207
+    - - 13.8516
+      - 11.0888
+    - - 13.863
+      - 11.0577
+    - - 13.8768
+      - 11.0277
+    - - 13.8931
+      - 10.9989
+    - - 13.9117
+      - 10.9716
+    - - 13.9325
+      - 10.9459
+    - - 13.9554
+      - 10.922
+    - - 13.9802
+      - 10.9001
+    - - 14.0066
+      - 10.8802
+    - - 14.0347
+      - 10.8627
+    - - 14.0641
+      - 10.8475
+    - - 14.0946
+      - 10.8348
+    - - 14.1261
+      - 10.8247
+    - - 14.1583
+      - 10.8172
+    - - 14.191
+      - 10.8123
+    - - 14.224
+      - 10.8102
+  - - - 14.0208
+      - 14.3002
+    - - 14.1351
+      - 14.3053
+  - - - 14.097
+      - 15.1638
+    - - 14.0559
+      - 15.1674
+    - - 14.0335
+      - 15.1679
+    - - 14.0146
+      - 15.1675
+    - - 13.9735
+      - 15.1642
+    - - 13.9327
+      - 15.1576
+    - - 13.8927
+      - 15.1476
+    - - 13.8536
+      - 15.1343
+    - - 13.8158
+      - 15.1179
+    - - 13.7794
+      - 15.0984
+    - - 13.7448
+      - 15.0759
+    - - 13.7121
+      - 15.0507
+    - - 13.6816
+      - 15.0228
+    - - 13.6536
+      - 14.9926
+    - - 13.6281
+      - 14.9601
+    - - 13.6054
+      - 14.9256
+    - - 13.5857
+      - 14.8894
+    - - 13.5689
+      - 14.8516
+    - - 13.5554
+      - 14.8127
+    - - 13.5451
+      - 14.7727
+    - - 13.5382
+      - 14.732
+  - - - 14.224
+      - 10.8102
+    - - 14.2951
+      - 10.8081
+    - - 14.3211
+      - 10.8084
+    - - 14.4181
+      - 10.8145
+    - - 14.5142
+      - 10.8287
+    - - 14.6089
+      - 10.8507
+    - - 14.7014
+      - 10.8805
+    - - 14.7911
+      - 10.9178
+    - - 14.8774
+      - 10.9624
+    - - 14.9598
+      - 11.014
+    - - 15.0376
+      - 11.0722
+    - - 15.1103
+      - 11.1366
+    - - 15.1775
+      - 11.2068
+    - - 15.2386
+      - 11.2823
+    - - 15.2933
+      - 11.3627
+    - - 15.3412
+      - 11.4472
+    - - 15.3819
+      - 11.5354
+    - - 15.4152
+      - 11.6267
+    - - 15.4409
+      - 11.7204
+    - - 15.4587
+      - 11.8159
+    - - 15.4686
+      - 11.9126
+  - - - 14.2748
+      - 15.1638
+    - - 14.097
+      - 15.1638
+  - - - 14.3485
+      - 11.6713
+    - - 14.3167
+      - 11.6723
+    - - 14.3084
+      - 11.6723
+    - - 14.2684
+      - 11.6699
+    - - 14.2287
+      - 11.6643
+    - - 14.1896
+      - 11.6554
+    - - 14.1514
+      - 11.6433
+    - - 14.1143
+      - 11.6281
+    - - 14.0786
+      - 11.6099
+    - - 14.0446
+      - 11.5888
+    - - 14.0124
+      - 11.5649
+    - - 13.9822
+      - 11.5385
+    - - 13.9544
+      - 11.5097
+    - - 13.929
+      - 11.4787
+    - - 13.9063
+      - 11.4457
+    - - 13.8863
+      - 11.4109
+    - - 13.8694
+      - 11.3746
+    - - 13.8554
+      - 11.337
+    - - 13.8447
+      - 11.2984
+    - - 13.8371
+      - 11.259
+    - - 13.8328
+      - 11.2192
+  - - - 14.3485
+      - 11.6713
+    - - 14.37
+      - 11.6737
+    - - 14.3913
+      - 11.6778
+    - - 14.4121
+      - 11.6837
+    - - 14.4324
+      - 11.6912
+    - - 14.4521
+      - 11.7005
+    - - 14.4708
+      - 11.7113
+    - - 14.4887
+      - 11.7236
+    - - 14.5054
+      - 11.7374
+    - - 14.521
+      - 11.7525
+    - - 14.5352
+      - 11.7688
+    - - 14.5481
+      - 11.7863
+    - - 14.5594
+      - 11.8047
+    - - 14.5692
+      - 11.824
+    - - 14.5774
+      - 11.8441
+    - - 14.5839
+      - 11.8648
+    - - 14.5887
+      - 11.8859
+    - - 14.5917
+      - 11.9074
+    - - 14.5929
+      - 11.929
+    - - 14.5929
+      - 11.9329
+    - - 14.5923
+      - 11.9507
+  - - - 14.5796
+      - 13.716
+    - - 14.5838
+      - 13.7589
+    - - 14.5846
+      - 13.7884
+    - - 14.5845
+      - 13.8021
+    - - 14.5816
+      - 13.8451
+    - - 14.5751
+      - 13.8878
+    - - 14.5651
+      - 13.9297
+    - - 14.5518
+      - 13.9707
+    - - 14.535
+      - 14.0105
+    - - 14.5151
+      - 14.0487
+    - - 14.492
+      - 14.0852
+    - - 14.466
+      - 14.1197
+    - - 14.4373
+      - 14.1518
+    - - 14.406
+      - 14.1815
+    - - 14.3724
+      - 14.2085
+    - - 14.3366
+      - 14.2327
+    - - 14.299
+      - 14.2538
+    - - 14.2598
+      - 14.2717
+    - - 14.2192
+      - 14.2863
+    - - 14.1775
+      - 14.2975
+    - - 14.1351
+      - 14.3053
+  - - - 14.5796
+      - 13.716
+    - - 14.5923
+      - 11.9507
+  - - - 15.4686
+      - 11.9126
+    - - 15.4686
+      - 13.9954
+  - - - 15.4686
+      - 13.9954
+    - - 15.4635
+      - 14.0929
+    - - 15.4504
+      - 14.1896
+    - - 15.4293
+      - 14.285
+    - - 15.4005
+      - 14.3782
+    - - 15.364
+      - 14.4688
+    - - 15.3202
+      - 14.556
+    - - 15.2693
+      - 14.6393
+    - - 15.2118
+      - 14.7182
+    - - 15.1479
+      - 14.792
+    - - 15.0781
+      - 14.8603
+    - - 15.0029
+      - 14.9226
+    - - 14.9229
+      - 14.9784
+    - - 14.8385
+      - 15.0275
+    - - 14.7503
+      - 15.0694
+    - - 14.659
+      - 15.1039
+    - - 14.5651
+      - 15.1308
+    - - 14.4694
+      - 15.1498
+    - - 14.3724
+      - 15.1608
+    - - 14.2875
+      - 15.1639
+    - - 14.2748
+      - 15.1638
+  - - - 25.4
+      - 0.0
+    - - 25.4
+      - 25.4
+  - - - 25.4
+      - 25.4
+    - - 0.0
+      - 25.4
+  holes:
+  - reference: JP8
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP9
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: JP3
+    role: locating
+    x: 22.86
+    y: 22.86
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.7
+    y: 24.13
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.24
+    y: 24.13
+  - reference: J4
+    pin: '1'
+    name: ~{INT}
+    net: ~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 17.78
+    y: 24.13
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+# END generated CAD

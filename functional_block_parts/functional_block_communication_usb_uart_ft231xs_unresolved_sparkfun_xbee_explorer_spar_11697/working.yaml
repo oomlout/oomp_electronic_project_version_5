@@ -1,0 +1,77 @@
+id: functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer_spar_11697
+name_readable: communication / usb uart / ft231xs unresolved / sparkfun / xbee explorer / spar 11697
+category: digital
+color: '#006d61'
+kind: design
+parent_id: functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: communication
+taxonomy_3: usb_uart
+taxonomy_4: ft231xs_unresolved
+taxonomy_5: sparkfun
+taxonomy_6: xbee_explorer
+taxonomy_7: spar_11697
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current
+  block: B3
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11697
+role_values:
+- FTS31XS-U
+- 0.1uF
+- 0.1uF
+component_selection: 0cf98047e97dfbbf
+resistor_symmetric_key: d1d37c571329452c
+layouts:
+- name: layout_001
+  placement_key: c470473d09d283a2
+  examples:
+  - project: cd881f
+    source_name: spar_11697
+    evidence: project_products
+    block: B3
+    topology_key: 5f0a4424118a4378
+    circuit_key: d1d37c571329452c
+    terminals:
+      3V-INT:
+      - U4.13
+      - U4.14
+      - U4.3
+      - C11.1
+      5V:
+      - U4.15
+      - C14.1
+      CTS:
+      - U4.9
+      DIN:
+      - U4.20
+      DOUT:
+      - U4.4
+      DTR:
+      - U4.1
+      GND:
+      - U4.16
+      - U4.6
+      - C14.2
+      - C11.2
+      Net-(U4-USBDM):
+      - U4.12
+      Net-(U4-USBDP):
+      - U4.11
+      RTS:
+      - U4.2
+      RXLED:
+      - U4.17
+      TXLED:
+      - U4.10
+ideal: null
+representative:
+  example: cd881f/B3
+  part: functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer_spar_11697
+  title: XBee Explorer Dongle
+  block: FT231XS ?
+  layout: layout_001
+  source: spar_11697
+  preview: parts/functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp
+board_count: 1

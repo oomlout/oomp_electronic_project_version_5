@@ -1,0 +1,179 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_board_outline",
+      "description": "Return Edge.Cuts-derived board outline shapes for the current PCB.",
+      "parameters": {
+        "properties": {},
+        "title": "kicad_get_board_outlineArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_get_footprints",
+      "description": "Return placed footprints with instance data and compact child-graphics layer summaries.",
+      "parameters": {
+        "properties": {
+          "limit": {
+            "default": 200,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "kicad_get_footprintsArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_move_footprint",
+      "description": "Move a footprint to an absolute board position, with optional dry run.",
+      "parameters": {
+        "properties": {
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reference"
+          },
+          "footprint_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Footprint Id"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "x_mm",
+          "y_mm"
+        ],
+        "title": "kicad_move_footprintArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_rotate_footprint",
+      "description": "Set a footprint orientation in degrees, with optional dry run.",
+      "parameters": {
+        "properties": {
+          "orientation_degrees": {
+            "title": "Orientation Degrees",
+            "type": "number"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Reference"
+          },
+          "footprint_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Footprint Id"
+          },
+          "dry_run": {
+            "default": false,
+            "title": "Dry Run",
+            "type": "boolean"
+          },
+          "commit_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Commit Message"
+          }
+        },
+        "required": [
+          "orientation_degrees"
+        ],
+        "title": "kicad_rotate_footprintArguments",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "kicad_lib_get_footprint",
+      "description": "Load a footprint definition with its pads and fields (KiCad 11+).\n\n``lib_id`` uses the ``<library>:<footprint>`` form (for example\n``Resistor_SMD:R_0603_1608Metric``).\n",
+      "parameters": {
+        "properties": {
+          "lib_id": {
+            "title": "Lib Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "lib_id"
+        ],
+        "title": "kicad_lib_get_footprintArguments",
+        "type": "object"
+      }
+    }
+  }
+]

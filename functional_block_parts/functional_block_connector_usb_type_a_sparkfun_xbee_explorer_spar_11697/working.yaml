@@ -1,0 +1,52 @@
+id: functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697
+name_readable: connector / usb / type a / sparkfun / xbee explorer / spar 11697
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_usb_type_a_sparkfun_xbee_explorer
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: usb
+taxonomy_4: type_a
+taxonomy_5: sparkfun
+taxonomy_6: xbee_explorer
+taxonomy_7: spar_11697
+children: []
+occurrences:
+- project_id: oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current
+  block: B1
+  analysis: parts/oomp_project_github_sparkfun_xbee_explorer_dongle_xbee_explorer_dongle_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: spar_11697
+role_values:
+- USB-A-H
+component_selection: bfa46b3d931801f1
+resistor_symmetric_key: 8d9e0281558ced27
+layouts:
+- name: layout_001
+  placement_key: 9160398c1ce0c171
+  examples:
+  - project: cd881f
+    source_name: spar_11697
+    evidence: project_products
+    block: B1
+    topology_key: 1b9abee94fc535bd
+    circuit_key: 8d9e0281558ced27
+    terminals:
+      5V:
+      - JP4.VBUS
+      GND:
+      - JP4.GND
+      Net-(C3-Pad1):
+      - JP4.D+
+      Net-(C4-Pad1):
+      - JP4.D-
+ideal: null
+representative:
+  example: cd881f/B1
+  part: functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697
+  title: XBee Explorer Dongle
+  block: USB-A
+  layout: layout_001
+  source: spar_11697
+  preview: parts/functional_block_connector_usb_type_a_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp
+board_count: 1

@@ -1,0 +1,378 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: rotary_switch_potentiometer
+project_github_user: sparkfun
+project_github_repository: Rotary_Switch_Potentiometer
+project_github_url: https://github.com/sparkfun/Rotary_Switch_Potentiometer
+project_git_url: https://github.com/sparkfun/Rotary_Switch_Potentiometer.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Rotary_Switch_Potentiometer
+project_file_path: Hardware/Rotary_Switch_Potentiometer
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The original schematic maps Eagle P$ pads on R1, R2, R3, R4, R5, R6, R7, R8, R9 to electrical pins. Retain these
+  contacts in the circuit and exclude them from mechanical drill counts.
+- Reviewed sparkfun product 13099. The silkscreen matches BOB-13099, explicitly listed as the breakout. Switches,
+  knobs, headers and resistors are separate purchases.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rotary_switch_potentiometer
+taxonomy_7: current
+project_board: rotary_switch_potentiometer
+project_board_name: Rotary Switch Potentiometer
+project_board_url: https://github.com/sparkfun/Rotary_Switch_Potentiometer/blob/master/Hardware/Rotary_Switch_Potentiometer.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13099'
+  title: Rotary Switch Potentiometer
+  product_url: https://www.sparkfun.com/products/13099
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8d45d5cb0035e81017888fd333c23591072d1532d6723393270ad8c1a44ec486
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8cebb98eff0083385b4ed931ff829cc5f73e55d0b4f76dd1d3854d8f4f13b05f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R8
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: 1x10
+    footprint: working-import-fps:ROTARY_SWITCH_1X10_KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R6
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: ''
+    footprint: working-import-fps:AXIAL-0.1EZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 46.99
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 186.4995
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 1.7961
+    - - 0.0
+      - 23.6039
+  - - - 0.0
+      - 1.7961
+    - - 0.0061
+      - 1.6477
+    - - 0.0245
+      - 1.5004
+    - - 0.055
+      - 1.3551
+    - - 0.0973
+      - 1.2129
+    - - 0.1513
+      - 1.0746
+    - - 0.2165
+      - 0.9412
+    - - 0.2925
+      - 0.8137
+    - - 0.3787
+      - 0.6929
+    - - 0.4747
+      - 0.5796
+    - - 0.5796
+      - 0.4747
+    - - 0.6929
+      - 0.3787
+    - - 0.8137
+      - 0.2925
+    - - 0.9412
+      - 0.2165
+    - - 1.0746
+      - 0.1513
+    - - 1.2129
+      - 0.0973
+    - - 1.3551
+      - 0.055
+    - - 1.5004
+      - 0.0245
+    - - 1.6477
+      - 0.0061
+    - - 1.7961
+      - 0.0
+  - - - 1.7961
+      - 25.4
+    - - 1.6477
+      - 25.3939
+    - - 1.5004
+      - 25.3755
+    - - 1.3551
+      - 25.345
+    - - 1.2129
+      - 25.3027
+    - - 1.0746
+      - 25.2487
+    - - 0.9412
+      - 25.1835
+    - - 0.8137
+      - 25.1075
+    - - 0.6929
+      - 25.0213
+    - - 0.5796
+      - 24.9253
+    - - 0.4747
+      - 24.8204
+    - - 0.3787
+      - 24.7071
+    - - 0.2925
+      - 24.5863
+    - - 0.2165
+      - 24.4588
+    - - 0.1513
+      - 24.3254
+    - - 0.0973
+      - 24.1871
+    - - 0.055
+      - 24.0449
+    - - 0.0245
+      - 23.8996
+    - - 0.0061
+      - 23.7523
+    - - 0.0
+      - 23.6039
+  - - - 1.7961
+      - 25.4
+    - - 45.194
+      - 25.4
+  - - - 45.194
+      - 0.0
+    - - 1.7961
+      - 0.0
+  - - - 45.194
+      - 0.0
+    - - 45.3423
+      - 0.0061
+    - - 45.4896
+      - 0.0245
+    - - 45.6349
+      - 0.055
+    - - 45.7771
+      - 0.0973
+    - - 45.9154
+      - 0.1513
+    - - 46.0488
+      - 0.2165
+    - - 46.1763
+      - 0.2925
+    - - 46.2971
+      - 0.3787
+    - - 46.4104
+      - 0.4747
+    - - 46.5153
+      - 0.5796
+    - - 46.6113
+      - 0.6929
+    - - 46.6975
+      - 0.8137
+    - - 46.7735
+      - 0.9412
+    - - 46.8387
+      - 1.0746
+    - - 46.8927
+      - 1.2129
+    - - 46.935
+      - 1.3551
+    - - 46.9655
+      - 1.5004
+    - - 46.9839
+      - 1.6477
+    - - 46.99
+      - 1.7961
+  - - - 46.99
+      - 23.6039
+    - - 46.9839
+      - 23.7523
+    - - 46.9655
+      - 23.8996
+    - - 46.935
+      - 24.0449
+    - - 46.8927
+      - 24.1871
+    - - 46.8387
+      - 24.3254
+    - - 46.7735
+      - 24.4588
+    - - 46.6975
+      - 24.5863
+    - - 46.6113
+      - 24.7071
+    - - 46.5153
+      - 24.8204
+    - - 46.4104
+      - 24.9253
+    - - 46.2971
+      - 25.0213
+    - - 46.1763
+      - 25.1075
+    - - 46.0488
+      - 25.1835
+    - - 45.9154
+      - 25.2487
+    - - 45.7771
+      - 25.3027
+    - - 45.6349
+      - 25.345
+    - - 45.4896
+      - 25.3755
+    - - 45.3423
+      - 25.3939
+    - - 45.194
+      - 25.4
+  - - - 46.99
+      - 23.6039
+    - - 46.99
+      - 1.7961
+  holes:
+  - reference: STANDOFF2
+    role: locating
+    x: 42.545
+    y: 3.175
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 42.545
+    y: 22.225
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF5
+    role: locating
+    x: 10.795
+    y: 3.175
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF6
+    role: locating
+    x: 10.795
+    y: 22.225
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 15.24
+  - reference: JP1
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 12.7
+  - reference: JP1
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 10.16
+# END generated CAD

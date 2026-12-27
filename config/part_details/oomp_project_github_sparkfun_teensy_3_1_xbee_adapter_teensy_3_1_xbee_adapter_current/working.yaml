@@ -1,0 +1,1198 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: teensy_3_1_xbee_adapter
+project_github_user: sparkfun
+project_github_repository: Teensy_3_1_XBee_Adapter
+project_github_url: https://github.com/sparkfun/Teensy_3_1_XBee_Adapter
+project_git_url: https://github.com/sparkfun/Teensy_3_1_XBee_Adapter.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Teensy_3_1 XBee _Adapter
+project_file_path: Hardware/Teensy_3_1 XBee _Adapter
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: teensy_3_1_xbee_adapter
+taxonomy_7: current
+project_board: teensy_3_1_xbee_adapter
+project_board_name: Teensy 3 1 XBee Adapter
+project_board_url: https://github.com/sparkfun/Teensy_3_1_XBee_Adapter/blob/master/Hardware/Teensy_3_1%20XBee%20_Adapter.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13311'
+  title: SparkFun Teensy 3.1 XBee Adapter
+  product_url: https://www.sparkfun.com/products/13311
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ea5aece9096545f5964cf3a8162bb5c7403f0747afff555c4440a9bb27354db2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5315f4bd7f7aef5975f0294bbbf268c54aaeff6299c007af5f79e7262734b9fa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S3
+    value: Reset
+    footprint: working-import-fps:TACTILE-SWITCH-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: LED4
+    value: Green
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X10_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP9
+    value: CONN-09042
+    footprint: working-import-fps:XBEE-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: LED1
+    value: Red
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: LED5
+    value: Green
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X10_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP7
+    value: DNP\
+    footprint: working-import-fps:1X18
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_18_pin
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: JP1
+    value: TEENSY-3.1NOSILK
+    footprint: working-import-fps:TEENSY-3.1_NOSILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: DPDT
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: Green
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: LED2
+    value: Red
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R11
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 33.02
+  height: 86.36
+  thickness: 1.6
+  origin:
+  - 193.4845
+  - 105.3211
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 86.36
+  - - - 0.0
+      - 86.36
+    - - 33.02
+      - 86.36
+  - - - 33.02
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 33.02
+      - 86.36
+    - - 33.02
+      - 0.0
+  holes:
+  - reference: STANDOFF4
+    role: locating
+    x: 16.51
+    y: 27.94
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 5.08
+    y: 5.08
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 12.93
+    y: 34.6075
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 9.93
+    y: 34.6075
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 27.94
+    y: 5.08
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF3
+    role: locating
+    x: 16.51
+    y: 83.82
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: DIO4
+    net: DIO4
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 29.21
+  - reference: JP3
+    pin: '2'
+    name: CTS
+    net: CTS
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 26.67
+  - reference: JP3
+    pin: '3'
+    name: DIO9
+    net: DIO9
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 24.13
+  - reference: JP3
+    pin: '4'
+    name: RES2
+    net: RES2
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 21.59
+  - reference: JP3
+    pin: '5'
+    name: DIO5
+    net: DIO5
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 19.05
+  - reference: JP3
+    pin: '6'
+    name: RTS
+    net: RTS
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 16.51
+  - reference: JP3
+    pin: '7'
+    name: DIO3
+    net: DIO3
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 13.97
+  - reference: JP3
+    pin: '8'
+    name: DIO2
+    net: DIO2
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 11.43
+  - reference: JP3
+    pin: '9'
+    name: DIO1
+    net: DIO1
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 8.89
+  - reference: JP3
+    pin: '10'
+    name: DIO0
+    net: DIO0
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 6.35
+  - reference: JP9
+    pin: '1'
+    name: XBEE_VDD
+    net: XBEE_VDD
+    description: PCB net, function unverified
+    side: front
+    x: 4.01
+    y: 10.48
+  - reference: JP9
+    pin: '2'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 7.01
+    y: 12.48
+  - reference: JP9
+    pin: '3'
+    name: IN
+    net: IN
+    description: PCB net, function unverified
+    side: front
+    x: 4.01
+    y: 14.48
+  - reference: JP9
+    pin: '4'
+    name: DIO12
+    net: DIO12
+    description: PCB net, function unverified
+    side: front
+    x: 7.01
+    y: 16.48
+  - reference: JP9
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 4.01
+    y: 18.48
+  - reference: JP9
+    pin: '6'
+    name: RSSI
+    net: RSSI
+    description: PCB net, function unverified
+    side: front
+    x: 7.01
+    y: 20.48
+  - reference: JP9
+    pin: '7'
+    name: DIO11
+    net: DIO11
+    description: PCB net, function unverified
+    side: front
+    x: 4.01
+    y: 22.48
+  - reference: JP9
+    pin: '8'
+    name: RES
+    net: RES
+    description: PCB net, function unverified
+    side: front
+    x: 7.01
+    y: 24.48
+  - reference: JP9
+    pin: '9'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 4.01
+    y: 26.48
+  - reference: JP9
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.01
+    y: 28.48
+  - reference: JP9
+    pin: '11'
+    name: DIO4
+    net: DIO4
+    description: PCB net, function unverified
+    side: front
+    x: 29.01
+    y: 28.48
+  - reference: JP9
+    pin: '12'
+    name: CTS
+    net: CTS
+    description: PCB net, function unverified
+    side: front
+    x: 26.01
+    y: 26.48
+  - reference: JP9
+    pin: '13'
+    name: DIO9
+    net: DIO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.01
+    y: 24.48
+  - reference: JP9
+    pin: '14'
+    name: RES2
+    net: RES2
+    description: PCB net, function unverified
+    side: front
+    x: 26.01
+    y: 22.48
+  - reference: JP9
+    pin: '15'
+    name: DIO5
+    net: DIO5
+    description: PCB net, function unverified
+    side: front
+    x: 29.01
+    y: 20.48
+  - reference: JP9
+    pin: '16'
+    name: RTS
+    net: RTS
+    description: PCB net, function unverified
+    side: front
+    x: 26.01
+    y: 18.48
+  - reference: JP9
+    pin: '17'
+    name: DIO3
+    net: DIO3
+    description: PCB net, function unverified
+    side: front
+    x: 29.01
+    y: 16.48
+  - reference: JP9
+    pin: '18'
+    name: DIO2
+    net: DIO2
+    description: PCB net, function unverified
+    side: front
+    x: 26.01
+    y: 14.48
+  - reference: JP9
+    pin: '19'
+    name: DIO1
+    net: DIO1
+    description: PCB net, function unverified
+    side: front
+    x: 29.01
+    y: 12.48
+  - reference: JP9
+    pin: '20'
+    name: DIO0
+    net: DIO0
+    description: PCB net, function unverified
+    side: front
+    x: 26.01
+    y: 10.48
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 29.21
+  - reference: JP2
+    pin: '2'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 26.67
+  - reference: JP2
+    pin: '3'
+    name: RES
+    net: RES
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: JP2
+    pin: '4'
+    name: DIO11
+    net: DIO11
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 21.59
+  - reference: JP2
+    pin: '5'
+    name: RSSI
+    net: RSSI
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 19.05
+  - reference: JP2
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 10.16
+    y: 16.51
+  - reference: JP2
+    pin: '7'
+    name: DIO12
+    net: DIO12
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 13.97
+  - reference: JP2
+    pin: '8'
+    name: IN
+    net: IN
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 11.43
+  - reference: JP2
+    pin: '9'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 8.89
+  - reference: JP2
+    pin: '10'
+    name: XBEE_VDD
+    net: XBEE_VDD
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 6.35
+  - reference: JP6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 83.82
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.21
+    y: 83.82
+  - reference: JP6
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 83.82
+  - reference: JP7
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 83.82
+  - reference: JP7
+    pin: '2'
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 81.28
+  - reference: JP7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 78.74
+  - reference: JP7
+    pin: '4'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 76.2
+  - reference: JP7
+    pin: '5'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 73.66
+  - reference: JP7
+    pin: '6'
+    name: A11
+    net: A11
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 71.12
+  - reference: JP7
+    pin: '7'
+    name: A10
+    net: A10
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 68.58
+  - reference: JP7
+    pin: '8'
+    name: A9/23
+    net: A9/23
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 66.04
+  - reference: JP7
+    pin: '9'
+    name: A8/22
+    net: A8/22
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 63.5
+  - reference: JP7
+    pin: '10'
+    name: A7/21
+    net: A7/21
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 60.96
+  - reference: JP7
+    pin: '11'
+    name: A6/20
+    net: A6/20
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 58.42
+  - reference: JP7
+    pin: '12'
+    name: A5/19/SCL0
+    net: A5/19/SCL0
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 55.88
+  - reference: JP7
+    pin: '13'
+    name: A4/18/SDA0
+    net: A4/18/SDA0
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 53.34
+  - reference: JP7
+    pin: '14'
+    name: A3/17
+    net: A3/17
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 50.8
+  - reference: JP7
+    pin: '15'
+    name: A2/16
+    net: A2/16
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 48.26
+  - reference: JP7
+    pin: '16'
+    name: A1/15
+    net: A1/15
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 45.72
+  - reference: JP7
+    pin: '17'
+    name: A0/14
+    net: A0/14
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 43.18
+  - reference: JP7
+    pin: '18'
+    name: 13/SCK
+    net: 13/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 40.64
+  - reference: JP5
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 40.64
+  - reference: JP5
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 40.64
+  - reference: JP5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 40.64
+  - reference: JP5
+    pin: '4'
+    name: PROG
+    net: PROG
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 40.64
+  - reference: JP5
+    pin: '5'
+    name: A14/DAC
+    net: A14/DAC
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 40.64
+  - reference: JP1
+    pin: '0'
+    name: UART_RX
+    net: UART_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 24.13
+    y: 76.2
+  - reference: JP1
+    pin: '1'
+    name: UART_TX
+    net: UART_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 24.13
+    y: 73.66
+  - reference: JP1
+    pin: '2'
+    name: '2'
+    net: '2'
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 71.12
+  - reference: JP1
+    pin: '3'
+    name: '3'
+    net: '3'
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 68.58
+  - reference: JP1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 45.72
+  - reference: JP1
+    pin: 3V
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 73.66
+  - reference: JP1
+    pin: '4'
+    name: '4'
+    net: '4'
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 66.04
+  - reference: JP1
+    pin: '5'
+    name: '5'
+    net: '5'
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 63.5
+  - reference: JP1
+    pin: '6'
+    name: '6'
+    net: '6'
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 60.96
+  - reference: JP1
+    pin: '7'
+    name: 7/RX3
+    net: 7/RX3
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 58.42
+  - reference: JP1
+    pin: '8'
+    name: 8/TX3
+    net: 8/TX3
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 55.88
+  - reference: JP1
+    pin: '9'
+    name: 9/RX2
+    net: 9/RX2
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 53.34
+  - reference: JP1
+    pin: '10'
+    name: 10/TX2/CS
+    net: 10/TX2/CS
+    description: Chip select (inferred)
+    side: front
+    x: 24.13
+    y: 50.8
+  - reference: JP1
+    pin: '11'
+    name: 11/DOUT
+    net: 11/DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 48.26
+  - reference: JP1
+    pin: '12'
+    name: 12/DIN
+    net: 12/DIN
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 45.72
+  - reference: JP1
+    pin: '13'
+    name: 13/SCK
+    net: 13/SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 8.89
+    y: 45.72
+  - reference: JP1
+    pin: '14'
+    name: A0/14
+    net: A0/14
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 48.26
+  - reference: JP1
+    pin: '15'
+    name: A1/15
+    net: A1/15
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 50.8
+  - reference: JP1
+    pin: '16'
+    name: A2/16
+    net: A2/16
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 53.34
+  - reference: JP1
+    pin: '17'
+    name: A3/17
+    net: A3/17
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 55.88
+  - reference: JP1
+    pin: '18'
+    name: A4/18/SDA0
+    net: A4/18/SDA0
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 58.42
+  - reference: JP1
+    pin: '19'
+    name: A5/19/SCL0
+    net: A5/19/SCL0
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 60.96
+  - reference: JP1
+    pin: '20'
+    name: A6/20
+    net: A6/20
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 63.5
+  - reference: JP1
+    pin: '21'
+    name: A7/21
+    net: A7/21
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 66.04
+  - reference: JP1
+    pin: '22'
+    name: A8/22
+    net: A8/22
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 68.58
+  - reference: JP1
+    pin: '23'
+    name: A9/23
+    net: A9/23
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 71.12
+  - reference: JP1
+    pin: A10
+    name: A10
+    net: A10
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 68.58
+  - reference: JP1
+    pin: A11
+    name: A11
+    net: A11
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 66.04
+  - reference: JP1
+    pin: A14/DAC
+    name: A14/DAC
+    net: A14/DAC
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 45.72
+  - reference: JP1
+    pin: AGND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 76.2
+  - reference: JP1
+    pin: AREF
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 71.12
+  - reference: JP1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 45.72
+  - reference: JP1
+    pin: GND1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.13
+    y: 78.74
+  - reference: JP1
+    pin: PROG
+    name: PROG
+    net: PROG
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 45.72
+  - reference: JP1
+    pin: VBAT
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.59
+    y: 45.72
+  - reference: JP1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 78.74
+  - reference: JP1
+    pin: VUSB
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 76.2
+  - reference: JP8
+    pin: '1'
+    name: EXT_3.3V
+    net: EXT_3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 34.29
+  - reference: JP8
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 36.83
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 78.74
+  - reference: JP4
+    pin: '2'
+    name: UART_RX
+    net: UART_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 31.75
+    y: 76.2
+  - reference: JP4
+    pin: '3'
+    name: UART_TX
+    net: UART_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 31.75
+    y: 73.66
+  - reference: JP4
+    pin: '4'
+    name: '2'
+    net: '2'
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 71.12
+  - reference: JP4
+    pin: '5'
+    name: '3'
+    net: '3'
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 68.58
+  - reference: JP4
+    pin: '6'
+    name: '4'
+    net: '4'
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 66.04
+  - reference: JP4
+    pin: '7'
+    name: '5'
+    net: '5'
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 63.5
+  - reference: JP4
+    pin: '8'
+    name: '6'
+    net: '6'
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 60.96
+  - reference: JP4
+    pin: '9'
+    name: 7/RX3
+    net: 7/RX3
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 58.42
+  - reference: JP4
+    pin: '10'
+    name: 8/TX3
+    net: 8/TX3
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 55.88
+  - reference: JP4
+    pin: '11'
+    name: 9/RX2
+    net: 9/RX2
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 53.34
+  - reference: JP4
+    pin: '12'
+    name: 10/TX2/CS
+    net: 10/TX2/CS
+    description: Chip select (inferred)
+    side: front
+    x: 31.75
+    y: 50.8
+  - reference: JP4
+    pin: '13'
+    name: 11/DOUT
+    net: 11/DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 48.26
+  - reference: JP4
+    pin: '14'
+    name: 12/DIN
+    net: 12/DIN
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 45.72
+# END generated CAD

@@ -1,0 +1,265 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: ssop_dip_adapter_20_pin
+project_github_user: sparkfun
+project_github_repository: SSOP-DIP_Adapter_20-Pin
+project_github_url: https://github.com/sparkfun/SSOP-DIP_Adapter_20-Pin
+project_git_url: https://github.com/sparkfun/SSOP-DIP_Adapter_20-Pin.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Adapter-SSOP20-v10
+project_file_path: Hardware/SparkFun_Adapter-SSOP20-v10
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_adapter_ssop20
+taxonomy_7: current
+project_board: spark_fun_adapter_ssop20
+project_board_name: Spark Fun Adapter SSOP20
+project_board_url: https://github.com/sparkfun/SSOP-DIP_Adapter_20-Pin/blob/master/Hardware/SparkFun_Adapter-SSOP20-v10.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '499'
+  title: SSOP DIP Adapter 20-Pin
+  product_url: https://www.sparkfun.com/products/499
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fc1d1985255daaa3fa952ca2af494f803658faeb47caefaa8c6bae3510606f4e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fd8b521f006f5725c64ca8d858990482cfb0bfae0e5616b610ade9d5d487e6ed
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: M10"
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP1
+    value: M10"
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: U$1
+    value: SSOP20
+    footprint: working-import-fps:SSOP20-LONG
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 25.4
+  - - - 20.32
+      - 25.4
+    - - 0.0
+      - 25.4
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: N$21
+    net: N$21
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: JP2
+    pin: '2'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: JP2
+    pin: '3'
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: JP2
+    pin: '4'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: JP2
+    pin: '5'
+    name: N$35
+    net: N$35
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: JP2
+    pin: '6'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: JP2
+    pin: '7'
+    name: N$37
+    net: N$37
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: JP2
+    pin: '8'
+    name: N$38
+    net: N$38
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 6.35
+  - reference: JP2
+    pin: '9'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP2
+    pin: '10'
+    name: N$30
+    net: N$30
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: JP1
+    pin: '1'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: JP1
+    pin: '2'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP1
+    pin: '3'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP1
+    pin: '4'
+    name: N$17
+    net: N$17
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP1
+    pin: '5'
+    name: N$16
+    net: N$16
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP1
+    pin: '6'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP1
+    pin: '7'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP1
+    pin: '8'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP1
+    pin: '9'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP1
+    pin: '10'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+# END generated CAD

@@ -586,6 +586,33 @@ def _mounting_hole_oomp_id(drill, plating):
     return f"mechanical_mounting_hole_{diameter_token}_mm_round_{plating}"
 
 
+def _eagle_anchor_pads(footprint_name, pads):
+    """Eagle's automatic P$ numbering is also used on ordinary signal pins."""
+    if not any(str(p.get("number", "")).startswith("P$") for p in pads):
+        return set()
+    plated = {str(p["number"]) for p in pads if p.get("type") == "thru_hole"}
+    contacts = {str(p.get("number", "")) for p in pads if p.get("type") in {"thru_hole", "smd"}}
+    if footprint_name in {"microshield", "microshield_dim"}:
+        anchors = {"P$1","P$2"}
+        if (plated == {str(n) for n in range(1,29)} | anchors and contacts == plated
+                and sum(p.get("type")=="thru_hole" for p in pads)==30
+                and all(not p.get("net") and (p.get("drill") or {}).get("diameter")==2.5
+                        for p in pads if p.get("number") in anchors)):
+            return anchors
+    if footprint_name in {"featherwing", "featherwing_dim", "featherwing_nodim"}:
+        if len(plated)==30 and {"P$1","P$2"} <= plated:
+            return {"P$1","P$2"}
+    if footprint_name == "rj45_pulsejack" and len(plated)==14:
+        return {"P$5","P$6"}
+    if footprint_name == "usb_b_pth" and len(plated)==6 and {"1","2","3","4"} <= plated:
+        return {n for n in plated if n.startswith("P$")}
+    signals = {"usb_c_vertical":16, "hdmi_molex_47151_0001":19}
+    shell = {"P$1","P$2","P$3","P$4"}
+    if footprint_name in signals and plated == shell and len(contacts-shell)==signals[footprint_name]:
+        return shell
+    return set()
+
+
 def _mounting_hole_records(pads, reference, library_id):
     """Classify physical mounting/locating holes without treating signal pins as holes."""
     reference_upper = str(reference).upper()
@@ -595,6 +622,9 @@ def _mounting_hole_records(pads, reference, library_id):
         reference_upper.startswith("UNK_HOLE")
         or footprint_name.startswith("mounting_hole")
         or footprint_name.startswith("mountinghole")
+        or (footprint_name in {"slot_4mm_plated", "smt_nut_3mm"} and len(pads)==1)
+        or (footprint_name == "standoff_electrical" and len(pads)==1
+            and pads[0].get("number")=="P1")
         or footprint_text.startswith("dummyfp")
     )
     integrated_mounting_holes = "withmountingholes" in footprint_name or "with_mounting_holes" in footprint_name
@@ -604,8 +634,8 @@ def _mounting_hole_records(pads, reference, library_id):
         "MOUNT",
         "SHIELD",
         "CASE",
-        "P$",
     ]
+    eagle_anchors = _eagle_anchor_pads(footprint_name, pads)
 
     mounting_holes = []
     for pad_index in range(len(pads)):
@@ -614,7 +644,7 @@ def _mounting_hole_records(pads, reference, library_id):
         pad_type = str(pad.get("type", ""))
         pad_number = str(pad.get("number", ""))
         pad_number_upper = pad_number.upper()
-        has_mechanical_number = False
+        has_mechanical_number = pad_number in eagle_anchors
         for mechanical_pad_prefix in mechanical_pad_prefixes:
             if pad_number_upper.startswith(mechanical_pad_prefix):
                 has_mechanical_number = True
@@ -1098,6 +1128,10 @@ def _write_component_tree(output_directory, components, part_index):
         copied_working = oomp_directory / "working.yaml"
         if matched_id and matched_id in part_index.by_id:
             source_working = Path(part_index.by_id[matched_id]["working_yaml"])
+            if not source_working.is_file():
+                raise FileNotFoundError(
+                    f"Component record disappeared during matching: {source_working}. "
+                    "Restart the action after the electronics checkout is ready.")
             shutil.copyfile(source_working, copied_working)
         elif copied_working.exists():
             copied_working.unlink()
@@ -1378,12 +1412,15 @@ def process_project(project_directory, parts_directory, output_directory=None, l
     overrides = load_overrides(overrides_path)
     override_details = yaml.safe_load(overrides_path.read_text(encoding="utf-8")) or {}
     blocked = override_details.get("blocked", {})
+    from boards.cad.features.working import reviewed_features
+    features = reviewed_features(override_details.get("board_features"), components, overrides, blocked)
     review_notes = list(override_details.get("review_notes", []))
     part_index = OompPartIndex(parts_directory)
     from working_oomp_populate_category import category_name, unmatched_category
     category_metadata = {}
     for component in components:
-        component["oomp"] = match_component(part_index, component, overrides=overrides, blocked=blocked)
+        component["oomp"] = features.get(component["reference"]) or match_component(
+            part_index, component, overrides=overrides, blocked=blocked)
         matched_id = component["oomp"].get("oomp_id")
         if component["oomp"].get("status") == "not_applicable":
             # Board artwork, logos, fiducials and other excluded symbols are

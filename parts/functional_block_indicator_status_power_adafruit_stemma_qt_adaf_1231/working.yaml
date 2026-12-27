@@ -1,0 +1,69 @@
+id: functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231
+name_readable: indicator / status / power / adafruit / stemma qt / adaf 1231
+category: display
+color: '#b32c60'
+kind: design
+parent_id: functional_block_indicator_status_power_adafruit_stemma_qt
+taxonomy_1: functional_block
+taxonomy_2: indicator
+taxonomy_3: status
+taxonomy_4: power
+taxonomy_5: adafruit
+taxonomy_6: stemma_qt
+taxonomy_7: adaf_1231
+children: []
+occurrences:
+- project_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current
+  block: B5
+  analysis: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: adaf_1231
+role_values:
+- GREEN
+- SOLDERJUMPERCLOSED
+- 10K
+component_selection: ced32d6b691c40a7
+resistor_symmetric_key: 20a5ef7d3bdedf01
+layouts:
+- name: layout_001
+  placement_key: 8a8855157e5ddeff
+  examples:
+  - project: 6afc22
+    source_name: adaf_1231
+    evidence: holder_id
+    block: B5
+    topology_key: 915e02c2f0bafe6d
+    circuit_key: 20a5ef7d3bdedf01
+    terminals:
+      GND:
+      - D1.C
+      Net-(D1-PadA):
+      - D1.A
+      - SJ1.1
+      Net-(R1A-2):
+      - SJ1.2
+      - R1.8
+      3.3V:
+      - R1.1
+ideal: null
+representative:
+  example: 6afc22/B5
+  part: functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231
+  title: ADXL345 STEMMA QT
+  block: Power light
+  layout: layout_001
+  source: adaf_1231
+  preview: parts/functional_block_indicator_status_power_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp
+board_count: 1
+display_index: adaf_1231
+nested_modules:
+- board: 6afc22
+  block: B5
+  children:
+  - module: indicator_led_series
+    label: LED D1
+    refs:
+    - D1
+    - SJ1
+    - R1
+    note: D1 GREEN · SJ1 SOLDERJUMPERCLOSED · R1 10K
+layout_count: 1

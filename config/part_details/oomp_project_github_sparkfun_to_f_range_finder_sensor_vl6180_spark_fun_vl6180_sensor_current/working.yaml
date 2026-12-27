@@ -1,0 +1,451 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: to_f_range_finder_sensor_vl6180
+project_github_user: sparkfun
+project_github_repository: ToF_Range_Finder_Sensor-VL6180
+project_github_url: https://github.com/sparkfun/ToF_Range_Finder_Sensor-VL6180
+project_git_url: https://github.com/sparkfun/ToF_Range_Finder_Sensor-VL6180.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_VL6180_Sensor
+project_file_path: Hardware/SparkFun_VL6180_Sensor
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_vl6180_sensor
+taxonomy_7: current
+project_board: spark_fun_vl6180_sensor
+project_board_name: Spark Fun VL6180 Sensor
+project_board_url: https://github.com/sparkfun/ToF_Range_Finder_Sensor-VL6180/blob/master/Hardware/SparkFun_VL6180_Sensor.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12785'
+  title: SparkFun ToF Range Finder Sensor-VL6180
+  product_url: https://www.sparkfun.com/products/12785
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7ea66007e5eb882dda46ccfcba1d461fd4c974b8e1f7a3a42565c71770e3de91
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f43e64bdc52d6b5387cf2bf82659cb16fcaa34e859f66d7490f13a84dcb462eb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R4
+    value: 47k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R1
+    value: 47k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R3
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: Q2
+    value: BSS138
+    footprint: working-import-fps:SOT23
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: U3
+    value: MIC5219 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: Q1
+    value: BSS138
+    footprint: working-import-fps:SOT23
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R6
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: U1
+    value: VL6180
+    footprint: working-import-fps:VL6180
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 2.2k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R8
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 44.5
+  height: 13.0
+  thickness: 1.6
+  origin:
+  - 187.7445
+  - 142.0011
+  outline:
+  - - - 3.75
+      - 2.75
+    - - 7.75
+      - 2.75
+  - - - 3.75
+      - 10.25
+    - - 3.75
+      - 10.25
+    - - 3.4403
+      - 10.2372
+    - - 3.1328
+      - 10.1989
+    - - 2.8294
+      - 10.1353
+    - - 2.5324
+      - 10.0468
+    - - 2.2436
+      - 9.9341
+    - - 1.9652
+      - 9.798
+    - - 1.6989
+      - 9.6394
+    - - 1.4467
+      - 9.4593
+    - - 1.2102
+      - 9.259
+    - - 0.991
+      - 9.0398
+    - - 0.7907
+      - 8.8033
+    - - 0.6106
+      - 8.5511
+    - - 0.452
+      - 8.2848
+    - - 0.3159
+      - 8.0064
+    - - 0.2032
+      - 7.7176
+    - - 0.1147
+      - 7.4206
+    - - 0.0511
+      - 7.1172
+    - - 0.0128
+      - 6.8097
+    - - 0.0
+      - 6.5
+    - - 0.0
+      - 6.5
+    - - 0.0128
+      - 6.1903
+    - - 0.0511
+      - 5.8828
+    - - 0.1147
+      - 5.5794
+    - - 0.2032
+      - 5.2824
+    - - 0.3159
+      - 4.9936
+    - - 0.452
+      - 4.7152
+    - - 0.6106
+      - 4.4489
+    - - 0.7907
+      - 4.1967
+    - - 0.991
+      - 3.9602
+    - - 1.2102
+      - 3.741
+    - - 1.4467
+      - 3.5407
+    - - 1.6989
+      - 3.3606
+    - - 1.9652
+      - 3.202
+    - - 2.2436
+      - 3.0659
+    - - 2.5324
+      - 2.9532
+    - - 2.8294
+      - 2.8647
+    - - 3.1328
+      - 2.8011
+    - - 3.4403
+      - 2.7628
+    - - 3.75
+      - 2.75
+    - - 3.75
+      - 2.75
+  - - - 3.75
+      - 10.25
+    - - 7.75
+      - 10.25
+  - - - 7.75
+      - 0.0
+    - - 36.75
+      - 0.0
+  - - - 7.75
+      - 2.75
+    - - 7.75
+      - 0.0
+  - - - 7.75
+      - 13.0
+    - - 7.75
+      - 10.25
+  - - - 36.75
+      - 0.0
+    - - 36.75
+      - 2.75
+  - - - 36.75
+      - 2.75
+    - - 40.75
+      - 2.75
+  - - - 36.75
+      - 10.25
+    - - 36.75
+      - 13.0
+  - - - 36.75
+      - 13.0
+    - - 7.75
+      - 13.0
+  - - - 40.75
+      - 2.75
+    - - 40.75
+      - 2.75
+    - - 41.0597
+      - 2.7628
+    - - 41.3672
+      - 2.8011
+    - - 41.6706
+      - 2.8647
+    - - 41.9676
+      - 2.9532
+    - - 42.2564
+      - 3.0659
+    - - 42.5348
+      - 3.202
+    - - 42.8011
+      - 3.3606
+    - - 43.0533
+      - 3.5407
+    - - 43.2898
+      - 3.741
+    - - 43.509
+      - 3.9602
+    - - 43.7093
+      - 4.1967
+    - - 43.8894
+      - 4.4489
+    - - 44.048
+      - 4.7152
+    - - 44.1841
+      - 4.9936
+    - - 44.2968
+      - 5.2824
+    - - 44.3852
+      - 5.5794
+    - - 44.4489
+      - 5.8828
+    - - 44.4872
+      - 6.1903
+    - - 44.5
+      - 6.5
+    - - 44.5
+      - 6.5
+    - - 44.4872
+      - 6.8097
+    - - 44.4489
+      - 7.1172
+    - - 44.3852
+      - 7.4206
+    - - 44.2968
+      - 7.7176
+    - - 44.1841
+      - 8.0064
+    - - 44.048
+      - 8.2848
+    - - 43.8894
+      - 8.5511
+    - - 43.7093
+      - 8.8033
+    - - 43.509
+      - 9.0398
+    - - 43.2898
+      - 9.259
+    - - 43.0533
+      - 9.4593
+    - - 42.8011
+      - 9.6394
+    - - 42.5348
+      - 9.798
+    - - 42.2564
+      - 9.9341
+    - - 41.9676
+      - 10.0468
+    - - 41.6706
+      - 10.1353
+    - - 41.3672
+      - 10.1989
+    - - 41.0597
+      - 10.2372
+    - - 40.75
+      - 10.25
+    - - 40.75
+      - 10.25
+  - - - 40.75
+      - 10.25
+    - - 36.75
+      - 10.25
+  holes:
+  - reference: STANDOFF2
+    role: locating
+    x: 40.7497
+    y: 6.5006
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 3.7497
+    y: 6.5006
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.5999
+    y: 11.7306
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.0599
+    y: 11.7306
+  - reference: JP1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 23.5199
+    y: 11.7306
+  - reference: JP1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.9799
+    y: 11.7306
+  - reference: JP1
+    pin: '5'
+    name: GPIO0
+    net: GPIO0
+    description: PCB net, function unverified
+    side: front
+    x: 18.4399
+    y: 11.7306
+  - reference: JP1
+    pin: '6'
+    name: GPIO1
+    net: GPIO1
+    description: PCB net, function unverified
+    side: front
+    x: 15.8999
+    y: 11.7306
+# END generated CAD

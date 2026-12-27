@@ -1,0 +1,212 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_qwiic_magnetometer_mmc5983_ma
+project_github_user: sparkfun
+project_github_repository: SparkFun_Qwiic_Magnetometer-MMC5983MA
+project_github_url: https://github.com/sparkfun/SparkFun_Qwiic_Magnetometer-MMC5983MA
+project_git_url: https://github.com/sparkfun/SparkFun_Qwiic_Magnetometer-MMC5983MA.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Magnetometer_MMC5983MA_Qwiic_Micro
+project_file_path: Hardware/SparkFun_Magnetometer_MMC5983MA_Qwiic_Micro
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_magnetometer_mmc5983_ma_qwiic_micro
+taxonomy_7: current
+project_board: spark_fun_magnetometer_mmc5983_ma_qwiic_micro
+project_board_name: Spark Fun Magnetometer MMC5983 MA Qwiic Micro
+project_board_url: https://github.com/sparkfun/SparkFun_Qwiic_Magnetometer-MMC5983MA/blob/main/Hardware/SparkFun_Magnetometer_MMC5983MA_Qwiic_Micro.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 85f4a658fda865c068e8b5f3038f7881dce0781e8ad673a8b128d6fc41332564
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c6188dd0cb68441c91afedfe62b95432fc297065f4f85f0debe35b8f619ff61b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: 1X01_1MM_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: U2
+    value: MMC5983MA_QFN16
+    footprint: LGA-16-3X3MM-4X4PINS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: 1X01_1MM_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: R7
+    value: 100k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: J1
+    value: QWIIC_RIGHT_ANGLE
+    footprint: JST04_1MM_RA
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: LED-0402
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_red
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: 0402-TIGHT
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  status: ready
+  width: 7.62
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 206.1845
+  - 138.9761
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.05
+  - - - 0.0
+      - 19.05
+    - - 7.62
+      - 19.05
+  - - - 7.62
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 7.62
+      - 19.05
+    - - 7.62
+      - 0.0
+  holes:
+  - reference: STANDOFF3
+    role: locating
+    x: 3.81
+    y: 2.54
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 5.08
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.31
+    y: 13.97
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 3.31
+    y: 13.97
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.31
+    y: 13.97
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.31
+    y: 13.97
+# END generated CAD

@@ -1,0 +1,404 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: shifting_micro_sd
+project_github_user: sparkfun
+project_github_repository: Shifting_microSD
+project_github_url: https://github.com/sparkfun/Shifting_microSD
+project_git_url: https://github.com/sparkfun/Shifting_microSD.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Shifting_microSD
+project_file_path: Hardware/Shifting_microSD
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The TXB0104 at U1 translates four SPI signals. JP1 pad 4 uses N$3 to U1 B3 and SCK_3V3 from A3. Pad 6 uses N$1
+  to B1 and !CS_3V3 from A1. DI and DO are named from the card perspective.
+- JP1 pad 2 goes to the card switch CD2. CD1 goes through 100 kOhm R3 to VDD_IO. TP1 is an exposed 0.762 mm copper
+  probe pad on the regulated 3V3 rail.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: shifting_micro_sd
+taxonomy_7: current
+project_board: shifting_micro_sd
+project_board_name: Shifting micro SD
+project_board_url: https://github.com/sparkfun/Shifting_microSD/blob/master/Hardware/Shifting_microSD.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_board_features:
+- references:
+  - TP1
+  footprint: working-import-fps:PAD.03X.03
+  reason: Single exposed 0.762 mm copper probe pad on 3V3, without paste.
+  common_net: true
+connector_overrides:
+  JP1:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground return
+      '2':
+        name: CD
+        description: Card detect at JP2 pad CD2
+      '3':
+        name: MISO
+        description: Card data out via U1 channel 4
+      '4':
+        name: SCK
+        description: SPI clock via U1 channel 3
+      '5':
+        name: MOSI
+        description: Card data in via U1 channel 2
+      '6':
+        name: '!CS'
+        description: Card select via U1 channel 1
+      '7':
+        name: VDD_IO
+        description: Host supply to U1 and U2
+  JP2:
+    include: true
+    pins:
+      CD2:
+        name: CD
+        description: Detect switch to JP1 pad 2
+      CD1:
+        name: CD1
+        description: Switch to VDD_IO via R3
+      GND3:
+        name: GND
+        description: Shield return
+      GND1:
+        name: GND
+        description: Shield return
+      RSV1:
+        name: RSV1
+        description: Reserved card contact
+      RSV2:
+        name: RSV2
+        description: Reserved card contact
+      GND:
+        name: GND
+        description: Card ground
+      CS:
+        name: '!CS'
+        description: Select from U1 pad 2
+      DI:
+        name: MOSI
+        description: Data into card via U1 pad 3
+      VCC:
+        name: 3V3
+        description: Regulated card supply
+      SCLK:
+        name: SCK
+        description: Clock from U1 pad 4
+      DO:
+        name: MISO
+        description: Card output to U1 pad 5
+  TP1:
+    include: true
+    pins:
+      P$1:
+        name: 3V3
+        description: Probe the output of regulator U2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5ec87bc9a3c8051621f12a993b729332a0cd134b6e5d4b29332c52324385fc45
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c11cb69f1299d7d9048e48e9b7e3c4a5a3ce87de11b7740e0f125bf0478724da
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: USD_CONNECTOR
+    footprint: working-import-fps:MICRO-SD-SOCKET-PP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R2
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: U2
+    value: 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: back
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: TXB0104
+    footprint: working-import-fps:SO14
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R3
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: working-import-fps:0603-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 24.13
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 136.4361
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 17.78
+      - 0.0
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 17.78
+      - 24.13
+  - - - 17.78
+      - 24.13
+    - - 0.0
+      - 24.13
+  holes: []
+  pins:
+  - reference: JP2
+    pin: CD1
+    name: CD1
+    net: CDSDSD
+    description: Switch to VDD_IO via R3
+    side: front
+    x: 13.7869
+    y: 17.1895
+  - reference: JP2
+    pin: CD2
+    name: CD
+    net: CD
+    description: Detect switch to JP1 pad 2
+    side: front
+    x: 8.0869
+    y: 17.1895
+  - reference: JP2
+    pin: CS
+    name: '!CS'
+    net: ~{CS_3V3}
+    description: Select from U1 pad 2
+    side: front
+    x: 7.9969
+    y: 7.2895
+  - reference: JP2
+    pin: DI
+    name: MOSI
+    net: DI_3V3
+    description: Data into card via U1 pad 3
+    side: front
+    x: 9.0969
+    y: 6.8895
+  - reference: JP2
+    pin: DO
+    name: MISO
+    net: DO_3V3
+    description: Card output to U1 pad 5
+    side: front
+    x: 13.4969
+    y: 6.8895
+  - reference: JP2
+    pin: GND
+    name: GND
+    net: GND
+    description: Card ground
+    side: front
+    x: 12.3969
+    y: 6.6895
+  - reference: JP2
+    pin: GND1
+    name: GND
+    net: GND
+    description: Shield return
+    side: front
+    x: 2.2369
+    y: 3.0395
+  - reference: JP2
+    pin: GND3
+    name: GND
+    net: GND
+    description: Shield return
+    side: front
+    x: 15.3869
+    y: 4.0395
+  - reference: JP2
+    pin: RSV1
+    name: RSV1
+    net: RSV@1
+    description: Reserved card contact
+    side: front
+    x: 6.8969
+    y: 6.8895
+  - reference: JP2
+    pin: RSV2
+    name: RSV2
+    net: RSV@2
+    description: Reserved card contact
+    side: front
+    x: 14.5969
+    y: 6.8895
+  - reference: JP2
+    pin: SCLK
+    name: SCK
+    net: SCK_3V3
+    description: Clock from U1 pad 4
+    side: front
+    x: 11.2969
+    y: 6.8895
+  - reference: JP2
+    pin: VCC
+    name: 3V3
+    net: 3V3
+    description: Regulated card supply
+    side: front
+    x: 10.1969
+    y: 6.6895
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 16.51
+    y: 22.86
+  - reference: JP1
+    pin: '2'
+    name: CD
+    net: CD
+    description: Card detect at JP2 pad CD2
+    side: front
+    x: 13.97
+    y: 22.86
+  - reference: JP1
+    pin: '3'
+    name: MISO
+    net: DO
+    description: Card data out via U1 channel 4
+    side: front
+    x: 11.43
+    y: 22.86
+  - reference: JP1
+    pin: '4'
+    name: SCK
+    net: N$3
+    description: SPI clock via U1 channel 3
+    side: front
+    x: 8.89
+    y: 22.86
+  - reference: JP1
+    pin: '5'
+    name: MOSI
+    net: DI
+    description: Card data in via U1 channel 2
+    side: front
+    x: 6.35
+    y: 22.86
+  - reference: JP1
+    pin: '6'
+    name: '!CS'
+    net: N$1
+    description: Card select via U1 channel 1
+    side: front
+    x: 3.81
+    y: 22.86
+  - reference: JP1
+    pin: '7'
+    name: VDD_IO
+    net: VDD_IO
+    description: Host supply to U1 and U2
+    side: front
+    x: 1.27
+    y: 22.86
+  - reference: TP1
+    pin: P$1
+    name: 3V3
+    net: 3V3
+    description: Probe the output of regulator U2
+    side: back
+    x: 1.27
+    y: 3.81
+# END generated CAD

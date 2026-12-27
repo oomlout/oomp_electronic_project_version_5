@@ -1,0 +1,692 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: qtechknow_ardu_sensor_learning_kit
+project_github_user: sparkfun
+project_github_repository: Qtechknow_ArduSensor_Learning_Kit
+project_github_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit
+project_git_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: ArduSensor Shield/Hardware
+project_file_basename: ArduSensor Shield-v11
+project_file_path: ArduSensor Shield/Hardware/ArduSensor Shield-v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The original schematic maps Eagle P$ pads on R4, R5 to electrical pins. Retain these contacts in the circuit and
+  exclude them from mechanical drill counts.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ardu_sensor_shield
+taxonomy_7: current
+project_board: ardu_sensor_shield
+project_board_name: Ardu Sensor Shield
+project_board_url: https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit/blob/master/ArduSensor%20Shield/Hardware/ArduSensor%20Shield-v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8d0d9a0940fbf7c9efd0623556ce2179a63f09f5f2ddf1d802dd1b5d0207e56d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2ee064add2e5697a9bdc65a573469d1f373ee2b8ed55e75f5a3ffd1a4c9fe1ae
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP4
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R2
+    value: '330'
+    footprint: working-import-fps:1_6W-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP11
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: JP1
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP13
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: JP12
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R3
+    value: '330'
+    footprint: working-import-fps:1_6W-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:1_6W-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP15
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: SG1
+    value: BUZZERPTH
+    footprint: working-import-fps:BUZZER-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP14
+    value: M10"
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP3
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: S1
+    value: SWITCH-MOMENTARY-2PTH
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: ''
+    footprint: working-import-fps:LED_BARGAPH_10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R4
+    value: '330'
+    footprint: working-import-fps:RPACK-SIP-PTH-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: '330'
+    footprint: working-import-fps:RPACK-SIP-PTH-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 60.96
+  height: 53.3402
+  thickness: 1.6
+  origin:
+  - 179.5145
+  - 121.831
+  outline:
+  - - - 0.0
+      - 0.0102
+    - - 0.0
+      - 53.3402
+  - - - 0.0
+      - 53.3402
+    - - 58.4202
+      - 53.3402
+  - - - 58.42
+      - 12.7002
+    - - 58.42
+      - 0.0002
+  - - - 58.42
+      - 50.8002
+    - - 60.96
+      - 48.2602
+  - - - 58.42
+      - 53.3402
+    - - 58.42
+      - 50.8002
+  - - - 58.4202
+      - 0.0
+    - - 0.0
+      - 0.0102
+  - - - 60.96
+      - 15.2402
+    - - 58.42
+      - 12.7002
+  - - - 60.96
+      - 48.2602
+    - - 60.96
+      - 15.2402
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 50.8002
+  - reference: JP4
+    pin: '1'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 31.7502
+  - reference: JP11
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 50.8002
+  - reference: JP11
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 50.8002
+  - reference: JP11
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 50.8002
+  - reference: JP11
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 50.8002
+  - reference: JP11
+    pin: '5'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 50.8002
+  - reference: JP11
+    pin: '6'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 43.18
+    y: 50.8002
+  - reference: JP1
+    pin: '1'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 43.1802
+  - reference: JP6
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 45.7202
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 43.1802
+  - reference: JP6
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 40.6402
+  - reference: JP6
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 38.1002
+  - reference: JP13
+    pin: '1'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 2.5402
+  - reference: JP13
+    pin: '2'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 2.5402
+  - reference: JP13
+    pin: '3'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 43.18
+    y: 2.5402
+  - reference: JP13
+    pin: '4'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 2.5402
+  - reference: JP13
+    pin: '5'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 2.5402
+  - reference: JP13
+    pin: '6'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 2.5402
+  - reference: JP13
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 53.34
+    y: 2.5402
+  - reference: JP13
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 55.88
+    y: 2.5402
+  - reference: JP12
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 38.1
+    y: 50.8002
+  - reference: JP12
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.56
+    y: 50.8002
+  - reference: JP12
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.02
+    y: 50.8002
+  - reference: JP12
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 50.8002
+  - reference: JP12
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 50.8002
+  - reference: JP12
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 25.4
+    y: 50.8002
+  - reference: JP12
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 50.8002
+  - reference: JP12
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.32
+    y: 50.8002
+  - reference: JP15
+    pin: '1'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.7002
+  - reference: JP15
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 12.7002
+  - reference: JP15
+    pin: '3'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 12.7002
+  - reference: JP15
+    pin: '4'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 12.7002
+  - reference: JP8
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 52.07
+    y: 38.1002
+  - reference: JP8
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.07
+    y: 35.5602
+  - reference: JP8
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.07
+    y: 33.0202
+  - reference: JP8
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.07
+    y: 30.4802
+  - reference: JP14
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.43
+    y: 2.5402
+  - reference: JP14
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 2.5402
+  - reference: JP14
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 2.5402
+  - reference: JP14
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 2.5402
+  - reference: JP14
+    pin: '5'
+    name: D13
+    net: D13
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 2.5402
+  - reference: JP14
+    pin: '6'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 2.5402
+  - reference: JP14
+    pin: '7'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 2.5402
+  - reference: JP14
+    pin: '8'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 2.5402
+  - reference: JP14
+    pin: '9'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 2.5402
+  - reference: JP14
+    pin: '10'
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 2.5402
+  - reference: JP5
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 26.6702
+  - reference: JP5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 24.1302
+  - reference: JP5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 21.5902
+  - reference: JP5
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 19.0502
+  - reference: JP3
+    pin: '1'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 43.1802
+  - reference: JP7
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 38.1002
+  - reference: JP7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.94
+    y: 35.5602
+  - reference: JP7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.94
+    y: 33.0202
+  - reference: JP7
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 30.4802
+# END generated CAD

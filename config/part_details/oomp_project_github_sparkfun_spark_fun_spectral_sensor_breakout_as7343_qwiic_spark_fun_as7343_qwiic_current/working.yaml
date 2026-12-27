@@ -1,0 +1,413 @@
+distributors: []
+manufacturers: []
+name_proper: Project sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic SparkFun Spectral Sensor - AS7343 (Qwiic)
+  current
+name_readable: Project sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic SparkFun Spectral Sensor - AS7343
+  (Qwiic) current
+name_short: Project sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic SparkFun Spectral Sensor - AS7343 (Qwiic)
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_as7343_qwiic
+project_board_name: SparkFun Spectral Sensor - AS7343 (Qwiic)
+project_board_url: https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic/blob/main/Hardware/SparkFun_AS7343_Qwiic.kicad_pcb
+project_file_basename: SparkFun_AS7343_Qwiic
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_AS7343_Qwiic
+project_file_path_original: ''
+project_git_ref: main
+project_git_url: https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic.git
+project_github_repository: SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic
+project_github_url: https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- provider: sparkfun
+  product_id: SEN-23220
+  title: SparkFun Spectral Sensor - AS7343 (Qwiic)
+  product_url: https://www.sparkfun.com/sparkfun-spectral-sensor-as7343-qwiic.html
+  board_type: sensor
+project_review_notes: []
+project_sparse_checkout: false
+project_version: current
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_spectral_sensor_breakout_as7343_qwiic
+taxonomy_6: spark_fun_as7343_qwiic
+taxonomy_7: current
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5756bfd766c55069c4dc68221540034dfe5d56a9feed0e22179a1280f7afdcb3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1d71107e48d0cc44b14b411954fc4efbca7f4aad44649ec6f2c7238646082d19
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C6
+    value: 4.7uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: '22'
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: D2
+    value: White
+    footprint: AS7343:LUXEON_3014_SMD_LED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 4.7uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: D1
+    value: Red
+    footprint: SparkFun-LED:LED_0603_1608Metric_Red
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: J3
+    value: Conn_01x06
+    footprint: SparkFun-Connector:1x06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: RT9080-1.8V
+    footprint: SparkFun-Semiconductor-Standard:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Qwiic_RA
+    footprint: SparkFun-Connector:JST_SMD_1.0mm-4_Black
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb
+    candidate: null
+  - reference: U2
+    value: AS7343
+    footprint: AS7343:AMS_OLGA-8_2x3.1mm_P0.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Qwiic_RA
+    footprint: SparkFun-Connector:JST_SMD_1.0mm-4_Black
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb
+    candidate: null
+  - reference: Q1
+    value: BSS138
+    footprint: SparkFun-Semiconductor-Standard:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: R5
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R8
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C5
+    value: 4.7uF
+    footprint: SparkFun-Capacitor:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R7
+    value: 2.2k
+    footprint: SparkFun-Resistor:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: Q2
+    value: BSS138
+    footprint: SparkFun-Semiconductor-Standard:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 123.266
+  - 85.406
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+    - - 25.4
+      - 25.4
+    - - 0.0
+      - 25.4
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: ST3
+    role: locating
+    x: 22.86
+    y: 22.86
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST2
+    role: locating
+    x: 22.86
+    y: 2.54
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: ST4
+    role: locating
+    x: 2.54
+    y: 22.86
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 24.13
+  - reference: J3
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 24.13
+  - reference: J3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 11.43
+    y: 24.13
+  - reference: J3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.97
+    y: 24.13
+  - reference: J3
+    pin: '5'
+    name: GPIO
+    net: GPIO
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 24.13
+  - reference: J3
+    pin: '6'
+    name: ~{INT}
+    net: ~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 14.2
+  - reference: J1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 13.2
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.32
+    y: 12.2
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 11.2
+  - reference: J1
+    pin: NC1
+    name: unconnected-(J1-NC-PadNC1)
+    net: unconnected-(J1-NC-PadNC1)
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 9.9
+  - reference: J1
+    pin: NC2
+    name: unconnected-(J1-NC-PadNC2)
+    net: unconnected-(J1-NC-PadNC2)
+    description: No named connection in PCB
+    side: front
+    x: 23.995
+    y: 15.5
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 11.2
+  - reference: J2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.2
+  - reference: J2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 13.2
+  - reference: J2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 14.2
+  - reference: J2
+    pin: NC1
+    name: unconnected-(J2-NC-PadNC1)
+    net: unconnected-(J2-NC-PadNC1)
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 15.5
+  - reference: J2
+    pin: NC2
+    name: unconnected-(J2-NC-PadNC2)
+    net: unconnected-(J2-NC-PadNC2)
+    description: No named connection in PCB
+    side: front
+    x: 1.405
+    y: 9.9
+# END generated CAD

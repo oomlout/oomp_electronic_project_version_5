@@ -1,0 +1,172 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: rotary_encoder_breakout_illuminated
+project_github_user: sparkfun
+project_github_repository: Rotary_Encoder_Breakout-Illuminated
+project_github_url: https://github.com/sparkfun/Rotary_Encoder_Breakout-Illuminated
+project_git_url: https://github.com/sparkfun/Rotary_Encoder_Breakout-Illuminated.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Rotary_Encoder-Illuminated
+project_file_path: Hardware/SparkFun_Rotary_Encoder-Illuminated
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_rotary_encoder_illuminated
+taxonomy_7: current
+project_board: spark_fun_rotary_encoder_illuminated
+project_board_name: Spark Fun Rotary Encoder Illuminated
+project_board_url: https://github.com/sparkfun/Rotary_Encoder_Breakout-Illuminated/blob/main/Hardware/SparkFun_Rotary_Encoder-Illuminated.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 71818ab0806592b72d3419a02f9559b5e8470baeeccb8c8a16394eb23604d695
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e5f1416951553b6d528886bef86d89e9e3e0a4191ae79160bfd07b7b44d262cf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: SW1
+    value: ''
+    footprint: working-import-fps:ENCODER_LED_3_KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: U1
+    value: ENCODER_2LEDKIT
+    footprint: working-import-fps:ENCODER_LED_2_KIT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 202.3745
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 0.0
+      - 27.94
+    - - 0.0
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.24
+      - 27.94
+  - - - 15.24
+      - 27.94
+    - - 0.0
+      - 27.94
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 26.67
+  - reference: JP1
+    pin: '2'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 26.67
+  - reference: JP1
+    pin: '3'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 26.67
+  - reference: JP2
+    pin: '1'
+    name: COMMON
+    net: COMMON
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: BLUE
+    net: BLUE
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 1.27
+  - reference: JP2
+    pin: '3'
+    name: SWITCH
+    net: SWITCH
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 1.27
+  - reference: JP2
+    pin: '4'
+    name: GREEN
+    net: GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 1.27
+  - reference: JP2
+    pin: '5'
+    name: RED
+    net: RED
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 1.27
+# END generated CAD

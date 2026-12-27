@@ -1,0 +1,11 @@
+<!-- functional-block:start -->
+# FT231XS · USB to serial
+
+`functional_block_communication_usb_uart_ft231xs_sparkfun`
+
+[Library record](../../functional_block_parts/functional_block_communication_usb_uart_ft231xs_sparkfun/working.yaml) · [Guide](../../boards/functional_blocks/AGENTS.md)
+
+Generated from the local functional block library. Edit the membership packet and rerun `python -m boards.functional_blocks.working`. Component groupings are inferred. Inspect assigned units and terminal membership in the source analysis before reusing them.
+
+- [ab2406 B3](../oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/oomp_normalized/analysis/functional_blocks.yaml) · communication/usb_uart/ft231xs
+<!-- functional-block:end -->

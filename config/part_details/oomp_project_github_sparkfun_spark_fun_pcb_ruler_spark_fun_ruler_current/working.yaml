@@ -1,0 +1,348 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: spark_fun_pcb_ruler
+project_github_user: sparkfun
+project_github_repository: SparkFun_PCB_Ruler
+project_github_url: https://github.com/sparkfun/SparkFun_PCB_Ruler
+project_git_url: https://github.com/sparkfun/SparkFun_PCB_Ruler.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFunRuler
+project_file_path: Hardware/SparkFunRuler
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- This is a mechanical wire and drill gauge. The original PCB has 23 standalone drill holes and two stand-off holes.
+  Its 567 signal wires and two polygons have no component contacts. An empty connector list is expected.
+- The printed 28 AWG label says 0.328 mm, while the source drill at (215.9, 2.54) mm is 0.321 mm. The 18 AWG legend
+  says 1.028 mm, while the source drill at (139.7, 2.54) mm is 1.024 mm. The drawing follows the original drill
+  values.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_ruler
+taxonomy_7: current
+project_board: spark_fun_ruler
+project_board_name: Spark Fun Ruler
+project_board_url: https://github.com/sparkfun/SparkFun_PCB_Ruler/blob/master/Hardware/SparkFunRuler.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '15295'
+  title: SparkFun PCB Ruler
+  product_url: https://www.sparkfun.com/products/15295
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d135d7244c488ae3b321e59505580aeb44ef4d79762fdb941791dcf2feca107d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 293eebe81cbcce91c366f312bf9498aad00d15e6331237d9856b9a9f4e2e8846
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components: []
+  status: ready
+  width: 304.8
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 57.5945
+  - 129.4511
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 304.8
+      - 0.0
+  - - - 0.0
+      - 38.1
+    - - 0.0
+      - 0.0
+  - - - 132.08
+      - 35.56
+    - - 132.08
+      - 35.5389
+    - - 132.1424
+      - 33.9469
+    - - 132.3325
+      - 32.3438
+    - - 132.6492
+      - 30.7608
+    - - 133.0904
+      - 29.208
+    - - 133.6533
+      - 27.695
+    - - 134.3345
+      - 26.2314
+    - - 135.1296
+      - 24.8265
+    - - 136.0336
+      - 23.489
+    - - 137.0408
+      - 22.2275
+    - - 138.1449
+      - 21.0498
+    - - 139.3389
+      - 19.9633
+    - - 140.6153
+      - 18.975
+    - - 141.9661
+      - 18.091
+    - - 143.3827
+      - 17.3169
+    - - 144.8563
+      - 16.6576
+    - - 146.3775
+      - 16.1173
+    - - 147.9368
+      - 15.6993
+    - - 149.5243
+      - 15.4062
+    - - 151.13
+      - 15.24
+  - - - 153.67
+      - 15.24
+    - - 155.2757
+      - 15.4062
+    - - 156.8632
+      - 15.6993
+    - - 158.4225
+      - 16.1173
+    - - 159.9437
+      - 16.6576
+    - - 161.4173
+      - 17.3169
+    - - 162.8339
+      - 18.091
+    - - 164.1847
+      - 18.975
+    - - 165.4611
+      - 19.9633
+    - - 166.6551
+      - 21.0498
+    - - 167.7592
+      - 22.2275
+    - - 168.7664
+      - 23.489
+    - - 169.6704
+      - 24.8265
+    - - 170.4655
+      - 26.2314
+    - - 171.1467
+      - 27.695
+    - - 171.7096
+      - 29.208
+    - - 172.1508
+      - 30.7608
+    - - 172.4675
+      - 32.3438
+    - - 172.6576
+      - 33.9469
+    - - 172.72
+      - 35.5389
+    - - 172.72
+      - 35.56
+  - - - 304.8
+      - 0.0
+    - - 304.8
+      - 38.1
+  - - - 304.8
+      - 38.1
+    - - 0.0
+      - 38.1
+  holes:
+  - reference: UNK_HOLE_9
+    role: mounting
+    x: 114.3
+    y: 35.56
+    drill_x: 1.628
+    drill_y: 1.628
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 215.9
+    y: 35.56
+    drill_x: 0.321
+    drill_y: 0.321
+    plating: unplated
+  - reference: UNK_HOLE_21
+    role: mounting
+    x: 50.8
+    y: 19.05
+    drill_x: 4.4
+    drill_y: 4.4
+    plating: unplated
+  - reference: UNK_HOLE_22
+    role: mounting
+    x: 73.66
+    y: 19.05
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 165.1
+    y: 35.56
+    drill_x: 0.812
+    drill_y: 0.812
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 228.6
+    y: 35.56
+    drill_x: 0.255
+    drill_y: 0.255
+    plating: unplated
+  - reference: UNK_HOLE_6
+    role: mounting
+    x: 152.4
+    y: 35.56
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: UNK_HOLE_7
+    role: mounting
+    x: 139.7
+    y: 35.56
+    drill_x: 1.024
+    drill_y: 1.024
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 203.2
+    y: 35.56
+    drill_x: 0.405
+    drill_y: 0.405
+    plating: unplated
+  - reference: UNK_HOLE_11
+    role: mounting
+    x: 88.9
+    y: 35.56
+    drill_x: 2.588
+    drill_y: 2.588
+    plating: unplated
+  - reference: UNK_HOLE_13
+    role: mounting
+    x: 152.4
+    y: 17.78
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_14
+    role: mounting
+    x: 16.51
+    y: 19.05
+    drill_x: 6.7564
+    drill_y: 6.7564
+    plating: unplated
+  - reference: UNK_HOLE_19
+    role: mounting
+    x: 5.08
+    y: 19.05
+    drill_x: 8.0
+    drill_y: 8.0
+    plating: unplated
+  - reference: UNK_HOLE_18
+    role: mounting
+    x: 35.56
+    y: 19.05
+    drill_x: 5.1054
+    drill_y: 5.1054
+    plating: unplated
+  - reference: UNK_HOLE_16
+    role: mounting
+    x: 58.42
+    y: 19.05
+    drill_x: 3.7973
+    drill_y: 3.7973
+    plating: unplated
+  - reference: UNK_HOLE_20
+    role: mounting
+    x: 26.162
+    y: 19.05
+    drill_x: 5.5
+    drill_y: 5.5
+    plating: unplated
+  - reference: UNK_HOLE_10
+    role: mounting
+    x: 101.6
+    y: 35.56
+    drill_x: 2.053
+    drill_y: 2.053
+    plating: unplated
+  - reference: UNK_HOLE_17
+    role: mounting
+    x: 43.18
+    y: 19.05
+    drill_x: 4.4958
+    drill_y: 4.4958
+    plating: unplated
+  - reference: UNK_HOLE_12
+    role: mounting
+    x: 76.2
+    y: 35.56
+    drill_x: 3.264
+    drill_y: 3.264
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 190.5
+    y: 35.56
+    drill_x: 0.511
+    drill_y: 0.511
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 177.8
+    y: 35.56
+    drill_x: 0.644
+    drill_y: 0.644
+    plating: unplated
+  - reference: UNK_HOLE_8
+    role: mounting
+    x: 127.0
+    y: 35.56
+    drill_x: 1.291
+    drill_y: 1.291
+    plating: unplated
+  - reference: UNK_HOLE_15
+    role: mounting
+    x: 66.04
+    y: 19.05
+    drill_x: 3.2639
+    drill_y: 3.2639
+    plating: unplated
+  - reference: E$3
+    role: locating
+    x: 2.54
+    y: 35.56
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: E$2
+    role: locating
+    x: 302.26
+    y: 35.56
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins: []
+# END generated CAD

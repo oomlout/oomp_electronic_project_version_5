@@ -22,7 +22,7 @@ class MissingSheetError(FileNotFoundError):
     """A saved hierarchical schematic references a sheet that is unavailable."""
 
 
-def referenced_sheets(root_file):
+def referenced_sheets(root_file, *, supply=None):
     """Follow actual hierarchical references, retaining their relative folders."""
     from kicad_agents import kicad_sexpr as sx
     root_file = Path(root_file).resolve()
@@ -40,6 +40,8 @@ def referenced_sheets(root_file):
             target = (source.parent / filename).resolve()
             if not filename or not target.is_relative_to(base):
                 raise ValueError(f'External or invalid hierarchical sheet reference: {filename}')
+            if not target.is_file() and supply is not None:
+                supply(target)
             if not target.is_file():
                 raise MissingSheetError(f'Missing hierarchical sheet: {target}')
             pending.append(target)
@@ -332,6 +334,8 @@ def refresh_project_files(details):
             if table.is_file():
                 shutil.copy2(table, data_directory / table_name)
         preserve_originals(data_directory)
+        from boards.definitions.sources.working import capture
+        capture(part_directory)
         error_path = data_directory / "error.txt"
         if error_path.is_file():
             error_path.unlink()

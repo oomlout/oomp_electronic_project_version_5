@@ -8,6 +8,7 @@ import argparse
 import json
 import math
 import re
+from copy import deepcopy
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -950,19 +951,19 @@ class OompPartIndex:
         self.parts = []
         self.by_id = {}
         self.generic_parts = []
+        self._rankings = {}
         self._load()
 
     def _load(self):
+        from project_config import COMPONENT_PARTS
+        if self.parts_directory == COMPONENT_PARTS:
+            from action_sync_component_catalog import matching_index
+            index = matching_index()
+        else:
+            index = None
         if not self.parts_directory.is_dir():
             raise FileNotFoundError(f"OOMP parts directory does not exist: {self.parts_directory}")
-        # The committed snapshot compiles these exact fields at sync time.
-        # Avoid thousands of metadata reads on every independent board build.
-        index_file = self.parts_directory.parent / 'matching_index.json'
-        if self.parts_directory.name == 'parts' and index_file.is_file():
-            import json
-            index = json.loads(index_file.read_text(encoding='utf-8'))
-            if index.get('schema_version') != 1:
-                raise ValueError('Unsupported component matching index')
+        if index is not None:
             for identifier in index['part_ids']:
                 if Path(identifier).name != identifier or identifier in ('.', '..'):
                     raise ValueError('Invalid component ID in matching index')
@@ -1044,19 +1045,52 @@ def _pcb_feature_reason(fields, pcb):
     pads = pcb.get("pads")
     if not name or not isinstance(pads, list):
         return None
+    if name.startswith(("petal_small_2side","sewingtap_","sewalli","pcb_alli")):
+        from boards.cad.features.working import sew_contact
+        if sew_contact(pcb):
+            if name.startswith("pcb_alli"):
+                return "Plated alligator clip contact formed in the board."
+            return "Plated sewing contact formed in the board."
+    if len(pads)==1:
+        from boards.cad.features.working import single_contact_reason
+        reason = single_contact_reason(fields.get("reference"), pcb)
+        if reason:
+            return reason
     types = sorted(pad.get("type") or "" for pad in pads)
     numbers = {pad.get("number") for pad in pads}
+    if (name in {"pad_03x_05", "pad_1_5x2_0"} and types == ["smd"] and numbers == {"P$1"}
+            and re.fullmatch(r"TP\d+", str(fields.get("reference", "")), re.I)):
+        return "Single exposed probe pad."
     if name == "tp_15th" and types == ["thru_hole"]:
         return "Bare plated test point."
     if name == "1x01_no_silk" and types == ["thru_hole"] and normalize_text(fields["value"]) == "test_pointpogo_pth":
         return "Bare plated test point."
     if types == ["smd"] and (re.fullmatch(r"testpoint_round_\d+(?:_\d+)?mm(?:_no)?", name)
-            or (re.fullmatch(r"pad_\d+x_\d+", name) and normalize_text(fields["value"]).startswith("test_point"))):
+            or (re.fullmatch(r"pad_\d+x_\d+", name) and normalize_text(fields.get("value")).startswith("test_point"))):
         return "Exposed test pad."
     if name == "perfhole" and types == ["thru_hole"]:
         return "Plated perfboard prototyping hole."
-    if name in {"sj", "sj_2s_no", "sj_2s_no_silk", "sj_2s_trace"} and types == ["smd", "smd"] and numbers == {"1", "2"}:
+    if name in {"sj", "sj_2s", "sj_2s_no", "sj_2s_no_ns", "sj_2s_no_silk", "sj_2s_trace", "sj_2s_notrace"} and types == ["smd", "smd"] and numbers == {"1", "2"}:
         return "Two exposed solder-jumper lands."
+    if name in {"smt_jumper_2_no_no_silk","sj_3_paste1_2_3"}:
+        count = 2 if name.startswith("smt_") else 3
+        if (types==["smd"]*count and numbers=={str(i+1) for i in range(count)}
+                and all((p.get("size") or {}).get("x")==.635 and
+                        (p.get("size") or {}).get("y")==1.27 for p in pads)):
+            return "Exposed solder jumper lands formed in the board."
+    jumper = re.fullmatch(r"pad_jumper_([23])_(?:no|(?:[12]of3_)?nc_by_paste)_(?:yes|no)_silk(?:_full_box)?", name)
+    if jumper or name in {"sj_2", "sj_3", "sj_3_paste1_2", "sj_3_paste2_3"}:
+        count = int(jumper[1]) if jumper else 3
+        if types == ["smd"] * count and numbers == {str(n+1) for n in range(count)}:
+            return "Solder jumper formed by exposed copper pads."
+    if (name == "pth_jumper_nc_bottom_no_silk" and types == ["smd","thru_hole","thru_hole"]
+            and numbers == {"1","2","P$1"} and any(p["number"]=="P$1" and p["type"]=="smd"
+                                                  and not p.get("net") for p in pads)):
+        return "Normally closed jumper with a copper link on the underside."
+    if (name == "2x3_test_points" and types == ["thru_hole"] * 6
+            and numbers == {"1","2","3","4","5","6"}
+            and all((p.get("drill") or {}).get("diameter") == 0.508 for p in pads)):
+        return "Six plated programming test contacts with 0.508 mm drills."
     if name == "elast_pad_square_10mm_4x4wide" and types == ["smd", "smd"]:
         return "Copper electrodes for an elastomer keypad."
     if name == "petal_nohole_2side" and not pads and normalize_text(fields["value"]) == "sewtap_nohole2":
@@ -1202,11 +1236,17 @@ def _is_physical_component(component, fields, feature_reason):
 
 def _rank_candidates(index, component, proposed_id, kind, maximum=5):
     fields = component_fields(component)
+    # One index belongs to one board. Only the final suggestion ranking is
+    # shared. Acceptance, overrides and pad checks still run per reference.
+    cache = getattr(index, "_rankings", None)
+    key = (kind, proposed_id, fields["value"], fields["footprint"], fields["library_id"], maximum)
+    if cache is not None and key in cache:
+        return deepcopy(cache[key])
     package_size = infer_package_size(fields)
     query_tokens = set(
         normalize_text(
             " ".join(
-                [kind, infer_package_size(fields), fields["value"], fields["footprint"], fields["library_id"]]
+                [kind, package_size, fields["value"], fields["footprint"], fields["library_id"]]
             )
         ).split("_")
     )
@@ -1254,7 +1294,10 @@ def _rank_candidates(index, component, proposed_id, kind, maximum=5):
             score = round(token_score * 0.65 + text_score * 0.35, 4)
         candidates.append({"oomp_id": part["oomp_id"], "score": score, "reasons": reasons})
     candidates.sort(key=lambda candidate: (-candidate["score"], candidate["oomp_id"]))
-    return candidates[:maximum]
+    ranked = candidates[:maximum]
+    if cache is not None and len(cache) < 1024:
+        cache[key] = deepcopy(ranked)
+    return ranked
 
 
 def match_component(index, component, overrides=None, blocked=None):

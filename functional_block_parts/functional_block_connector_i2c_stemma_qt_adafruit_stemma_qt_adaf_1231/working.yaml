@@ -1,0 +1,70 @@
+id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231
+name_readable: connector / i2c / stemma qt / adafruit / stemma qt / adaf 1231
+category: physical
+color: '#315e99'
+kind: design
+parent_id: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt
+taxonomy_1: functional_block
+taxonomy_2: connector
+taxonomy_3: i2c
+taxonomy_4: stemma_qt
+taxonomy_5: adafruit
+taxonomy_6: stemma_qt
+taxonomy_7: adaf_1231
+children: []
+occurrences:
+- project_id: oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current
+  block: B1
+  analysis: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+source_name: adaf_1231
+role_values:
+- STEMMA_I2C_QT
+- STEMMA_I2C_QT
+- HEADER-1X670MIL
+component_selection: dae02e328f2c5646
+resistor_symmetric_key: dd050eeb5ef34172
+layouts:
+- name: layout_001
+  placement_key: de5ba0bb1256c589
+  examples:
+  - project: 6afc22
+    source_name: adaf_1231
+    evidence: holder_id
+    block: B1
+    topology_key: c2fdb140833bde64
+    circuit_key: dd050eeb5ef34172
+    terminals:
+      GND:
+      - CONN3.1
+      - CONN3.MT1
+      - CONN3.MT2
+      - CONN4.1
+      - CONN4.MT1
+      - CONN4.MT2
+      - JP1.3
+      SCL:
+      - CONN3.4
+      - CONN4.4
+      - JP1.4
+      SDA/SDIO:
+      - CONN3.3
+      - CONN4.3
+      - JP1.5
+      VCC:
+      - CONN3.2
+      - CONN4.2
+      - JP1.1
+      3.3V:
+      - JP1.2
+      INT1:
+      - JP1.6
+ideal: null
+representative:
+  example: 6afc22/B1
+  part: functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231
+  title: ADXL345 STEMMA QT
+  block: Bus access
+  layout: layout_001
+  source: adaf_1231
+  preview: parts/functional_block_connector_i2c_stemma_qt_adafruit_stemma_qt_adaf_1231/oomp_normalized/presentation/layout_001_6afc22.webp
+board_count: 1

@@ -1,0 +1,498 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: serial_lcd_kit
+project_github_user: sparkfun
+project_github_repository: Serial-LCD-Kit
+project_github_url: https://github.com/sparkfun/Serial-LCD-Kit
+project_git_url: https://github.com/sparkfun/Serial-LCD-Kit.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: Serial-LCD-Kit
+project_file_path: hardware/Serial-LCD-Kit
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: serial_lcd_kit
+taxonomy_7: current
+project_board: serial_lcd_kit
+project_board_name: Serial LCD Kit
+project_board_url: https://github.com/sparkfun/Serial-LCD-Kit/blob/master/hardware/Serial-LCD-Kit.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 511e97aed60dc0306d1b7e0dfe5aef477cc84b6edd25956b01dc67b5dac2cf20
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 26fa87612827a4aa27fa7f1a00db99d45caff6ea83fccb07a5ffcd793b1a4d8d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: working-import-fps:CAP-PTH-SMALL2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: TRIMPOT-PTH-KNOB
+    footprint: working-import-fps:3386U
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 22pF
+    footprint: working-import-fps:CAP-PTH-SMALL2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:CAP-PTH-SMALL2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:CAP-PTH-SMALL2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N3904
+    footprint: working-import-fps:TO-92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ATmega328-DIP-Prgrammed
+    footprint: working-import-fps:DIL28-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 16MHz
+    footprint: working-import-fps:HC49US
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: JP1
+    value: JST-PTH
+    footprint: working-import-fps:JST-3-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: AVR_SPI_PRG_6PTH
+    footprint: working-import-fps:2X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:CPOL-RADIAL-10UF-25V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: U1
+    value: LCD-16X2NOSILK
+    footprint: working-import-fps:LCD-16X2_NOSILK
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  off_board_holes:
+  - reference: U1
+    role: locating
+    x: 76.87
+    y: 33.28
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 1.87
+    y: 33.28
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  status: ready
+  width: 78.74
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 170.6245
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 78.74
+      - 25.4
+  - - - 78.74
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 78.74
+      - 25.4
+    - - 78.74
+      - 0.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 76.87
+    y: 2.28
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 1.87
+    y: 2.28
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 58.42
+    y: 24.13
+  - reference: JP4
+    pin: '1'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 77.47
+    y: 19.05
+  - reference: JP4
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 77.47
+    y: 16.51
+  - reference: JP4
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 77.47
+    y: 13.97
+  - reference: JP4
+    pin: '4'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 77.47
+    y: 11.43
+  - reference: JP4
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 77.47
+    y: 8.89
+  - reference: JP4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 77.47
+    y: 6.35
+  - reference: JP1
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.27
+    y: 14.7
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.27
+    y: 12.7
+  - reference: JP1
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 6.27
+    y: 10.7
+  - reference: J1
+    pin: '1'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 15.24
+  - reference: J1
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 17.78
+  - reference: J1
+    pin: '3'
+    name: D13
+    net: D13
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 15.24
+  - reference: J1
+    pin: '4'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 17.78
+  - reference: J1
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 13.97
+    y: 15.24
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 17.78
+  - reference: JP5
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.86
+    y: 24.13
+  - reference: JP5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.4
+    y: 24.13
+  - reference: JP5
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 27.94
+    y: 24.13
+  - reference: JP5
+    pin: '4'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 30.48
+    y: 24.13
+  - reference: JP5
+    pin: '5'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 24.13
+  - reference: JP5
+    pin: '6'
+    name: D11
+    net: D11
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 24.13
+  - reference: JP5
+    pin: '7'
+    name: D12
+    net: D12
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 24.13
+  - reference: JP5
+    pin: '8'
+    name: D13
+    net: D13
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 24.13
+  - reference: JP6
+    pin: '1'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: JP6
+    pin: '3'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: JP7
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 43.18
+    y: 24.13
+  - reference: JP7
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 24.13
+  - reference: JP7
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 24.13
+  - reference: JP7
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 24.13
+  - reference: JP7
+    pin: '5'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 24.13
+  - reference: JP7
+    pin: '6'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 24.13
+# END generated CAD
