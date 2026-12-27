@@ -1,0 +1,253 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: adapter_board_icd_icd2
+project_github_user: sparkfun
+project_github_repository: Adapter_Board-ICD_ICD2
+project_github_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2
+project_git_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_ICD-ICD2
+project_file_path: Hardware/SparkFun_ICD-ICD2
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Each numbered RJ11 contact runs directly to the same number on the six-pin header. The original uses unnamed signals.
+  The rear silkscreen marks header pins 1 to 6.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_icd_icd2
+taxonomy_7: current
+project_board: spark_fun_icd_icd2
+project_board_name: Spark Fun ICD ICD2
+project_board_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2/blob/master/Hardware/SparkFun_ICD-ICD2.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '193'
+  title: SparkFun Adapter Board-ICD/ICD2
+  product_url: https://www.sparkfun.com/products/193
+connector_overrides:
+  RJ11:
+    include: true
+    pins:
+      '1':
+        name: Pin 1
+        description: Direct to header pin 1
+      '2':
+        name: Pin 2
+        description: Direct to header pin 2
+      '3':
+        name: Pin 3
+        description: Direct to header pin 3
+      '4':
+        name: Pin 4
+        description: Direct to header pin 4
+      '5':
+        name: Pin 5
+        description: Direct to header pin 5
+      '6':
+        name: Pin 6
+        description: Direct to header pin 6
+  HEADERS0:
+    include: true
+    pins:
+      '1':
+        name: Pin 1
+        description: Direct to RJ11 pin 1
+      '2':
+        name: Pin 2
+        description: Direct to RJ11 pin 2
+      '3':
+        name: Pin 3
+        description: Direct to RJ11 pin 3
+      '4':
+        name: Pin 4
+        description: Direct to RJ11 pin 4
+      '5':
+        name: Pin 5
+        description: Direct to RJ11 pin 5
+      '6':
+        name: Pin 6
+        description: Direct to RJ11 pin 6
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 97f89333b8f7f6d3af2d1184681602b12c699c85a30b260b303e4bfe85968b83
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 45fa6a8b5e53a9cbd2f3e7618d178225aa6dfaebc3558e9bba104657eef5518d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RJ11
+    value: RJ11-6PTH
+    footprint: working-import-fps:RJ11-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: HEADERS0
+    value: ''
+    footprint: working-import-fps:MOLEX-1X6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 24.13
+  height: 15.494
+  thickness: 1.6
+  origin:
+  - 197.9295
+  - 140.7541
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.494
+  - - - 0.0
+      - 15.494
+    - - 24.13
+      - 15.494
+  - - - 24.13
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 24.13
+      - 15.494
+    - - 24.13
+      - 0.0
+  holes:
+  - reference: RJ11
+    role: locating
+    x: 18.669
+    y: 12.827
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  - reference: RJ11
+    role: locating
+    x: 18.669
+    y: 2.667
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  pins:
+  - reference: RJ11
+    pin: '1'
+    name: Pin 1
+    net: N$2
+    description: Direct to header pin 1
+    side: front
+    x: 9.779
+    y: 10.922
+  - reference: RJ11
+    pin: '2'
+    name: Pin 2
+    net: N$3
+    description: Direct to header pin 2
+    side: front
+    x: 12.319
+    y: 9.652
+  - reference: RJ11
+    pin: '3'
+    name: Pin 3
+    net: N$4
+    description: Direct to header pin 3
+    side: front
+    x: 9.779
+    y: 8.382
+  - reference: RJ11
+    pin: '4'
+    name: Pin 4
+    net: N$5
+    description: Direct to header pin 4
+    side: front
+    x: 12.319
+    y: 7.112
+  - reference: RJ11
+    pin: '5'
+    name: Pin 5
+    net: N$6
+    description: Direct to header pin 5
+    side: front
+    x: 9.779
+    y: 5.842
+  - reference: RJ11
+    pin: '6'
+    name: Pin 6
+    net: N$1
+    description: Direct to header pin 6
+    side: front
+    x: 12.319
+    y: 4.572
+  - reference: HEADERS0
+    pin: '1'
+    name: Pin 1
+    net: N$2
+    description: Direct to RJ11 pin 1
+    side: front
+    x: 2.667
+    y: 1.397
+  - reference: HEADERS0
+    pin: '2'
+    name: Pin 2
+    net: N$3
+    description: Direct to RJ11 pin 2
+    side: front
+    x: 2.667
+    y: 3.937
+  - reference: HEADERS0
+    pin: '3'
+    name: Pin 3
+    net: N$4
+    description: Direct to RJ11 pin 3
+    side: front
+    x: 2.667
+    y: 6.477
+  - reference: HEADERS0
+    pin: '4'
+    name: Pin 4
+    net: N$5
+    description: Direct to RJ11 pin 4
+    side: front
+    x: 2.667
+    y: 9.017
+  - reference: HEADERS0
+    pin: '5'
+    name: Pin 5
+    net: N$6
+    description: Direct to RJ11 pin 5
+    side: front
+    x: 2.667
+    y: 11.557
+  - reference: HEADERS0
+    pin: '6'
+    name: Pin 6
+    net: N$1
+    description: Direct to RJ11 pin 6
+    side: front
+    x: 2.667
+    y: 14.097
+# END generated CAD

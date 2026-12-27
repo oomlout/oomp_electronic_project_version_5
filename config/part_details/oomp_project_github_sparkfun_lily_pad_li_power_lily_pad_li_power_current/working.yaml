@@ -1,0 +1,427 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_li_power
+project_github_user: sparkfun
+project_github_repository: LilyPad_LiPower
+project_github_url: https://github.com/sparkfun/LilyPad_LiPower
+project_git_url: https://github.com/sparkfun/LilyPad_LiPower.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad_LiPower
+project_file_path: Hardware/LilyPad_LiPower
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The B contact reaches L1 and S1. C reaches the anode of D1. Only the + pad connects to the output side of the
+  PTC.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets and uses the converted references.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_li_power
+taxonomy_7: current
+project_board: lily_pad_li_power
+project_board_name: Lily Pad Li Power
+project_board_url: https://github.com/sparkfun/LilyPad_LiPower/blob/master/Hardware/LilyPad_LiPower.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11260'
+  title: LilyPad LiPower
+  product_url: https://www.sparkfun.com/products/11260
+connector_overrides:
+  U$1:
+    include: true
+    pins:
+      '1':
+        name: +
+        description: Output via resettable fuse
+  U$2:
+    include: true
+    pins:
+      '1':
+        name: C
+        description: D1 anode contact
+  U$4:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground sewing contact
+  U$5:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground sewing contact
+  U$3:
+    include: true
+    pins:
+      '1':
+        name: B
+        description: S1 and inductor L1 node
+project_board_features:
+- references:
+  - U$1
+  - U$2
+  - U$4
+  - U$5
+  - U$3
+  footprint: working-import-fps:PETAL-LONG-2-2SIDE
+  reason: Plated sewing contacts in the board.
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2c9ddbc2d8d2ea8359ac1d2f0e0f6d46dab9e0eb00a80f805f1f0383c7d49be0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d78a739890763694d2b0b1c4b552f393c755c4ef748d634c4630a9f4c5119060
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C11
+    value: 10uF
+    footprint: working-import-fps:CPOL_1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: UNK100MA0
+    value: PTC
+    footprint: working-import-fps:PTC-1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: LiPo
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: NCP1400-5V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 22uH
+    footprint: working-import-fps:CR54
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 47uF
+    footprint: working-import-fps:EIA3528-21
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: AYZ0202
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: LED1
+    value: Red
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_red
+    candidate: null
+  status: ready
+  width: 35.6
+  height: 35.6
+  thickness: 1.6
+  origin:
+  - 192.1945
+  - 130.7011
+  outline:
+  - - - 35.6
+      - 17.8
+    - - 35.5392
+      - 19.2699
+    - - 35.3572
+      - 20.7298
+    - - 35.0553
+      - 22.1696
+    - - 34.6355
+      - 23.5797
+    - - 34.1008
+      - 24.9502
+    - - 33.4546
+      - 26.2719
+    - - 32.7016
+      - 27.5357
+    - - 31.8467
+      - 28.733
+    - - 30.8959
+      - 29.8556
+    - - 29.8556
+      - 30.8959
+    - - 28.733
+      - 31.8467
+    - - 27.5357
+      - 32.7016
+    - - 26.2719
+      - 33.4546
+    - - 24.9502
+      - 34.1008
+    - - 23.5797
+      - 34.6355
+    - - 22.1696
+      - 35.0553
+    - - 20.7298
+      - 35.3572
+    - - 19.2699
+      - 35.5392
+    - - 17.8
+      - 35.6
+    - - 17.8
+      - 35.6
+    - - 16.3301
+      - 35.5392
+    - - 14.8702
+      - 35.3572
+    - - 13.4304
+      - 35.0553
+    - - 12.0203
+      - 34.6355
+    - - 10.6498
+      - 34.1008
+    - - 9.3281
+      - 33.4546
+    - - 8.0643
+      - 32.7016
+    - - 6.867
+      - 31.8467
+    - - 5.7444
+      - 30.8959
+    - - 4.7041
+      - 29.8556
+    - - 3.7533
+      - 28.733
+    - - 2.8984
+      - 27.5357
+    - - 2.1454
+      - 26.2719
+    - - 1.4992
+      - 24.9502
+    - - 0.9645
+      - 23.5797
+    - - 0.5447
+      - 22.1696
+    - - 0.2428
+      - 20.7298
+    - - 0.0608
+      - 19.2699
+    - - 0.0
+      - 17.8
+    - - 0.0
+      - 17.8
+    - - 0.0608
+      - 16.3301
+    - - 0.2428
+      - 14.8702
+    - - 0.5447
+      - 13.4304
+    - - 0.9645
+      - 12.0203
+    - - 1.4992
+      - 10.6498
+    - - 2.1454
+      - 9.3281
+    - - 2.8984
+      - 8.0643
+    - - 3.7533
+      - 6.867
+    - - 4.7041
+      - 5.7444
+    - - 5.7444
+      - 4.7041
+    - - 6.867
+      - 3.7533
+    - - 8.0643
+      - 2.8984
+    - - 9.3281
+      - 2.1454
+    - - 10.6498
+      - 1.4992
+    - - 12.0203
+      - 0.9645
+    - - 13.4304
+      - 0.5447
+    - - 14.8702
+      - 0.2428
+    - - 16.3301
+      - 0.0608
+    - - 17.8
+      - 0.0
+    - - 17.8
+      - 0.0
+    - - 19.2699
+      - 0.0608
+    - - 20.7298
+      - 0.2428
+    - - 22.1696
+      - 0.5447
+    - - 23.5797
+      - 0.9645
+    - - 24.9502
+      - 1.4992
+    - - 26.2719
+      - 2.1454
+    - - 27.5357
+      - 2.8984
+    - - 28.733
+      - 3.7533
+    - - 29.8556
+      - 4.7041
+    - - 30.8959
+      - 5.7444
+    - - 31.8467
+      - 6.867
+    - - 32.7016
+      - 8.0643
+    - - 33.4546
+      - 9.3281
+    - - 34.1008
+      - 10.6498
+    - - 34.6355
+      - 12.0203
+    - - 35.0553
+      - 13.4304
+    - - 35.3572
+      - 14.8702
+    - - 35.5392
+      - 16.3301
+    - - 35.6
+      - 17.8
+  holes:
+  - reference: S1
+    role: locating
+    x: 6.37
+    y: 19.3
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 6.37
+    y: 16.3
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.8
+    y: 25.53
+  - reference: JP1
+    pin: '2'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 16.8
+    y: 25.53
+  - reference: U$5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground sewing contact
+    side: front
+    x: 7.132
+    y: 7.132
+  - reference: U$2
+    pin: '1'
+    name: C
+    net: C
+    description: D1 anode contact
+    side: front
+    x: 7.132
+    y: 28.468
+  - reference: U$3
+    pin: '1'
+    name: B
+    net: B
+    description: S1 and inductor L1 node
+    side: front
+    x: 28.468
+    y: 28.468
+  - reference: U$1
+    pin: '1'
+    name: +
+    net: +
+    description: Output via resettable fuse
+    side: front
+    x: 32.786
+    y: 17.8
+  - reference: U$4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground sewing contact
+    side: front
+    x: 28.468
+    y: 7.132
+# END generated CAD

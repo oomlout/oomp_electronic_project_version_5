@@ -1,0 +1,424 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: li_po_charger_plus
+project_github_user: sparkfun
+project_github_repository: LiPo_Charger_Plus
+project_github_url: https://github.com/sparkfun/LiPo_Charger_Plus
+project_git_url: https://github.com/sparkfun/LiPo_Charger_Plus.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_LiPo_Charger_Plus
+project_file_path: Hardware/SparkFun_LiPo_Charger_Plus
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_li_po_charger_plus
+taxonomy_7: current
+project_board: spark_fun_li_po_charger_plus
+project_board_name: Spark Fun Li Po Charger Plus
+project_board_url: https://github.com/sparkfun/LiPo_Charger_Plus/blob/master/Hardware/SparkFun_LiPo_Charger_Plus.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - License.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '15217'
+  title: SparkFun LiPo Charger Plus
+  product_url: https://www.sparkfun.com/products/15217
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5cc245ba47135f2bb240b984256f9ab6a3f810939f8c9a1f427ddea67acea637
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 48a3cafb39619ae81f3121db6dde59b49ddace2e4457a71f0e3ac46767e9fad1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 1.5k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1500_ohm
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R9
+    value: 5.1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: D2
+    value: GREEN
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R7
+    value: THERM
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP73833
+    footprint: working-import-fps:DFN-10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X02_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:USB-C-16P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: PROG
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1.5k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1500_ohm
+    candidate: null
+  - reference: D3
+    value: Yellow
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: R1
+    value: 1.5k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1500_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: R8
+    value: 5.1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  status: ready
+  width: 38.1
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 190.9445
+  - 141.5161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.97
+  - - - 0.0
+      - 13.97
+    - - 38.1
+      - 13.97
+  - - - 38.1
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 38.1
+      - 13.97
+    - - 38.1
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 22.86
+    y: 6.985
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.778
+    y: 4.095
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.778
+    y: 9.875
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.971
+    y: 5.985
+  - reference: J1
+    pin: '2'
+    name: V_BATT
+    net: V_BATT
+    description: PCB net, function unverified
+    side: front
+    x: 30.971
+    y: 7.985
+  - reference: J3
+    pin: '1'
+    name: V_BATT
+    net: V_BATT
+    description: PCB net, function unverified
+    side: front
+    x: 27.178
+    y: 8.255
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.178
+    y: 5.715
+  - reference: J2
+    pin: A5
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 6.223
+    y: 5.735
+  - reference: J2
+    pin: A6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 6.735
+  - reference: J2
+    pin: A7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 7.235
+  - reference: J2
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 8.235
+  - reference: J2
+    pin: B5
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 6.223
+    y: 8.735
+  - reference: J2
+    pin: B6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 7.735
+  - reference: J2
+    pin: B7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 6.235
+  - reference: J2
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.223
+    y: 5.235
+  - reference: J2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.223
+    y: 3.76
+  - reference: J2
+    pin: GND2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.223
+    y: 10.21
+  - reference: J2
+    pin: SHLD1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.308
+    y: 2.665
+  - reference: J2
+    pin: SHLD2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.308
+    y: 11.305
+  - reference: J2
+    pin: SHLD3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.308
+    y: 2.665
+  - reference: J2
+    pin: SHLD4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.308
+    y: 11.305
+  - reference: J2
+    pin: SHLD5
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.128
+    y: 2.665
+  - reference: J2
+    pin: SHLD6
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.128
+    y: 2.665
+  - reference: J2
+    pin: SHLD7
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.128
+    y: 11.305
+  - reference: J2
+    pin: SHLD8
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.128
+    y: 11.305
+  - reference: J2
+    pin: VBUS1
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.223
+    y: 4.535
+  - reference: J2
+    pin: VBUS2
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.223
+    y: 9.435
+# END generated CAD

@@ -1,0 +1,2626 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_feather_wing_proto_doubler_tripler_and_quad
+project_github_user: adafruit
+project_github_repository: Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+project_github_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad
+project_git_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: QuadWing 2x2
+project_file_path: QuadWing 2x2
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Reviewed adafruit product 4253. Vendor ordering list and product page agree with QuadWing 2x2. Schematic has 4
+  FeatherWing position(s), arranged 2 by 2 on the PCB. IDs 2830 and 2886 are separate header products.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1, MS2, MS3, MS4. P$1 and P$2 are mounting
+  holes. The pin table follows the numbered contacts.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: quad_wing_2x2
+taxonomy_7: current
+project_board: quad_wing_2x2
+project_board_name: Quad Wing 2x2
+project_board_url: https://github.com/adafruit/Adafruit-FeatherWing-Proto-Doubler-Tripler-and-Quad/blob/master/QuadWing%202x2.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '4253'
+  title: Adafruit Quad 2x2 FeatherWing Kit with Headers
+  product_url: https://www.adafruit.com/product/4253
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS2:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS3:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+  MS4:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3 V rail
+      '3':
+        name: AREF
+        description: Analog reference
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Also routed to JP2.12, JP3.12
+      '6':
+        name: A1
+        description: Also routed to JP2.11, JP3.11
+      '7':
+        name: A2
+        description: Also routed to JP2.10, JP3.10
+      '8':
+        name: A3
+        description: Also routed to JP2.9, JP3.9
+      '9':
+        name: A4
+        description: Also routed to JP2.8, JP3.8
+      '10':
+        name: A5
+        description: Also routed to JP2.7, JP3.7
+      '11':
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      '16':
+        name: RESERVED
+        description: Also routed to JP2.1, JP3.1
+      '17':
+        name: SDA
+        description: I2C data
+      '18':
+        name: SCL
+        description: I2C clock
+      '19':
+        name: D5
+        description: Also routed to JP1.10, JP4.10
+      '20':
+        name: D6
+        description: Also routed to JP1.9, JP4.9
+      '21':
+        name: D9
+        description: Also routed to JP1.8, JP4.8
+      '22':
+        name: D10
+        description: Also routed to JP1.7, JP4.7
+      '23':
+        name: D11
+        description: Also routed to JP1.6, JP4.6
+      '24':
+        name: D12
+        description: Also routed to JP1.5, JP4.5
+      '25':
+        name: D13
+        description: Also routed to JP1.4, JP4.4
+      '26':
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 93515437a63d96992d510233b46c52b00ca07010f7234a1460d56cce43a01df2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 466c8adda6f9e53319779ddc9072e86eb62d7d94e0dfb90c814871abf8b5124b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: MS2
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_DIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X16_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X16_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    candidate: null
+  - reference: MS1
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_DIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X16_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: MS3
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_DIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X16_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    candidate: null
+  - reference: MS4
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_DIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 102.87
+  height: 46.99
+  thickness: 1.6
+  origin:
+  - 158.5595
+  - 125.0061
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 44.45
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 46.99
+    - - 2.3302
+      - 46.9813
+    - - 2.1219
+      - 46.9554
+    - - 1.9165
+      - 46.9123
+    - - 1.7153
+      - 46.8524
+    - - 1.5197
+      - 46.7761
+    - - 1.3311
+      - 46.6839
+    - - 1.1508
+      - 46.5764
+    - - 0.9799
+      - 46.4544
+    - - 0.8197
+      - 46.3187
+    - - 0.6713
+      - 46.1703
+    - - 0.5356
+      - 46.0101
+    - - 0.4136
+      - 45.8392
+    - - 0.3061
+      - 45.6589
+    - - 0.2139
+      - 45.4703
+    - - 0.1376
+      - 45.2747
+    - - 0.0777
+      - 45.0735
+    - - 0.0346
+      - 44.8681
+    - - 0.0087
+      - 44.6598
+    - - 0.0
+      - 44.45
+  - - - 2.54
+      - 46.99
+    - - 100.33
+      - 46.99
+  - - - 100.33
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 100.33
+      - 0.0
+    - - 100.5398
+      - 0.0087
+    - - 100.7481
+      - 0.0346
+    - - 100.9535
+      - 0.0777
+    - - 101.1547
+      - 0.1376
+    - - 101.3503
+      - 0.2139
+    - - 101.5389
+      - 0.3061
+    - - 101.7192
+      - 0.4136
+    - - 101.8901
+      - 0.5356
+    - - 102.0503
+      - 0.6713
+    - - 102.1987
+      - 0.8197
+    - - 102.3344
+      - 0.9799
+    - - 102.4564
+      - 1.1508
+    - - 102.5639
+      - 1.3311
+    - - 102.6561
+      - 1.5197
+    - - 102.7324
+      - 1.7153
+    - - 102.7923
+      - 1.9165
+    - - 102.8354
+      - 2.1219
+    - - 102.8613
+      - 2.3302
+    - - 102.87
+      - 2.54
+  - - - 100.33
+      - 0.0
+    - - 100.5398
+      - 0.0087
+    - - 100.7481
+      - 0.0346
+    - - 100.9535
+      - 0.0777
+    - - 101.1547
+      - 0.1376
+    - - 101.3503
+      - 0.2139
+    - - 101.5389
+      - 0.3061
+    - - 101.7192
+      - 0.4136
+    - - 101.8901
+      - 0.5356
+    - - 102.0503
+      - 0.6713
+    - - 102.1987
+      - 0.8197
+    - - 102.3344
+      - 0.9799
+    - - 102.4564
+      - 1.1508
+    - - 102.5639
+      - 1.3311
+    - - 102.6561
+      - 1.5197
+    - - 102.7324
+      - 1.7153
+    - - 102.7923
+      - 1.9165
+    - - 102.8354
+      - 2.1219
+    - - 102.8613
+      - 2.3302
+    - - 102.87
+      - 2.54
+  - - - 102.87
+      - 44.45
+    - - 102.8613
+      - 44.6598
+    - - 102.8354
+      - 44.8681
+    - - 102.7923
+      - 45.0735
+    - - 102.7324
+      - 45.2747
+    - - 102.6561
+      - 45.4703
+    - - 102.5639
+      - 45.6589
+    - - 102.4564
+      - 45.8392
+    - - 102.3344
+      - 46.0101
+    - - 102.1987
+      - 46.1703
+    - - 102.0503
+      - 46.3187
+    - - 101.8901
+      - 46.4544
+    - - 101.7192
+      - 46.5764
+    - - 101.5389
+      - 46.6839
+    - - 101.3503
+      - 46.7761
+    - - 101.1547
+      - 46.8524
+    - - 100.9535
+      - 46.9123
+    - - 100.7481
+      - 46.9554
+    - - 100.5398
+      - 46.9813
+    - - 100.33
+      - 46.99
+  - - - 102.87
+      - 44.45
+    - - 102.87
+      - 2.54
+  holes:
+  - reference: MS2
+    role: locating
+    x: 48.26
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS2
+    role: locating
+    x: 48.26
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS2
+    role: shield_mount
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS2
+    role: shield_mount
+    x: 2.54
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 26.67
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 44.45
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 26.67
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 44.45
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS3
+    role: locating
+    x: 100.33
+    y: 26.67
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS3
+    role: locating
+    x: 100.33
+    y: 44.45
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS3
+    role: shield_mount
+    x: 54.61
+    y: 26.67
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS3
+    role: shield_mount
+    x: 54.61
+    y: 44.45
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS4
+    role: locating
+    x: 100.33
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS4
+    role: locating
+    x: 100.33
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS4
+    role: shield_mount
+    x: 54.61
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS4
+    role: shield_mount
+    x: 54.61
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: MS2
+    pin: '1'
+    name: '!RESET'
+    net: RESET
+    description: Feather reset
+    side: front
+    x: 6.35
+    y: 21.59
+  - reference: MS2
+    pin: '2'
+    name: 3V3
+    net: 3V
+    description: 3 V rail
+    side: front
+    x: 8.89
+    y: 21.59
+  - reference: MS2
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: Analog reference
+    side: front
+    x: 11.43
+    y: 21.59
+  - reference: MS2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.97
+    y: 21.59
+  - reference: MS2
+    pin: '5'
+    name: A0
+    net: A
+    description: Also routed to JP2.12, JP3.12
+    side: front
+    x: 16.51
+    y: 21.59
+  - reference: MS2
+    pin: '6'
+    name: A1
+    net: B
+    description: Also routed to JP2.11, JP3.11
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: MS2
+    pin: '7'
+    name: A2
+    net: C
+    description: Also routed to JP2.10, JP3.10
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: MS2
+    pin: '8'
+    name: A3
+    net: D
+    description: Also routed to JP2.9, JP3.9
+    side: front
+    x: 24.13
+    y: 21.59
+  - reference: MS2
+    pin: '9'
+    name: A4
+    net: E
+    description: Also routed to JP2.8, JP3.8
+    side: front
+    x: 26.67
+    y: 21.59
+  - reference: MS2
+    pin: '10'
+    name: A5
+    net: F
+    description: Also routed to JP2.7, JP3.7
+    side: front
+    x: 29.21
+    y: 21.59
+  - reference: MS2
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 31.75
+    y: 21.59
+  - reference: MS2
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 34.29
+    y: 21.59
+  - reference: MS2
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 36.83
+    y: 21.59
+  - reference: MS2
+    pin: '14'
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 39.37
+    y: 21.59
+  - reference: MS2
+    pin: '15'
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 41.91
+    y: 21.59
+  - reference: MS2
+    pin: '16'
+    name: RESERVED
+    net: G
+    description: Also routed to JP2.1, JP3.1
+    side: front
+    x: 44.45
+    y: 21.59
+  - reference: MS2
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 44.45
+    y: 1.27
+  - reference: MS2
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 41.91
+    y: 1.27
+  - reference: MS2
+    pin: '19'
+    name: D5
+    net: J
+    description: Also routed to JP1.10, JP4.10
+    side: front
+    x: 39.37
+    y: 1.27
+  - reference: MS2
+    pin: '20'
+    name: D6
+    net: I
+    description: Also routed to JP1.9, JP4.9
+    side: front
+    x: 36.83
+    y: 1.27
+  - reference: MS2
+    pin: '21'
+    name: D9
+    net: K
+    description: Also routed to JP1.8, JP4.8
+    side: front
+    x: 34.29
+    y: 1.27
+  - reference: MS2
+    pin: '22'
+    name: D10
+    net: L
+    description: Also routed to JP1.7, JP4.7
+    side: front
+    x: 31.75
+    y: 1.27
+  - reference: MS2
+    pin: '23'
+    name: D11
+    net: M
+    description: Also routed to JP1.6, JP4.6
+    side: front
+    x: 29.21
+    y: 1.27
+  - reference: MS2
+    pin: '24'
+    name: D12
+    net: N
+    description: Also routed to JP1.5, JP4.5
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: MS2
+    pin: '25'
+    name: D13
+    net: O
+    description: Also routed to JP1.4, JP4.4
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: MS2
+    pin: '26'
+    name: USB
+    net: USB
+    description: USB supply
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: MS2
+    pin: '27'
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: MS2
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 16.51
+    y: 1.27
+  - reference: JP8
+    pin: '1'
+    name: G
+    net: G
+    description: PCB net, function unverified
+    side: front
+    x: 96.52
+    y: 19.05
+  - reference: JP8
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 93.98
+    y: 19.05
+  - reference: JP8
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 91.44
+    y: 19.05
+  - reference: JP8
+    pin: '4'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 88.9
+    y: 19.05
+  - reference: JP8
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 86.36
+    y: 19.05
+  - reference: JP8
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 83.82
+    y: 19.05
+  - reference: JP8
+    pin: '7'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 81.28
+    y: 19.05
+  - reference: JP8
+    pin: '8'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 78.74
+    y: 19.05
+  - reference: JP8
+    pin: '9'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 76.2
+    y: 19.05
+  - reference: JP8
+    pin: '10'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 73.66
+    y: 19.05
+  - reference: JP8
+    pin: '11'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 71.12
+    y: 19.05
+  - reference: JP8
+    pin: '12'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 68.58
+    y: 19.05
+  - reference: JP8
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.04
+    y: 19.05
+  - reference: JP8
+    pin: '14'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 63.5
+    y: 19.05
+  - reference: JP8
+    pin: '15'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 60.96
+    y: 19.05
+  - reference: JP8
+    pin: '16'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 58.42
+    y: 19.05
+  - reference: JP5
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 68.58
+    y: 27.94
+  - reference: JP5
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 71.12
+    y: 27.94
+  - reference: JP5
+    pin: '3'
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 73.66
+    y: 27.94
+  - reference: JP5
+    pin: '4'
+    name: O
+    net: O
+    description: PCB net, function unverified
+    side: front
+    x: 76.2
+    y: 27.94
+  - reference: JP5
+    pin: '5'
+    name: N
+    net: N
+    description: PCB net, function unverified
+    side: front
+    x: 78.74
+    y: 27.94
+  - reference: JP5
+    pin: '6'
+    name: M
+    net: M
+    description: PCB net, function unverified
+    side: front
+    x: 81.28
+    y: 27.94
+  - reference: JP5
+    pin: '7'
+    name: L
+    net: L
+    description: PCB net, function unverified
+    side: front
+    x: 83.82
+    y: 27.94
+  - reference: JP5
+    pin: '8'
+    name: K
+    net: K
+    description: PCB net, function unverified
+    side: front
+    x: 86.36
+    y: 27.94
+  - reference: JP5
+    pin: '9'
+    name: I
+    net: I
+    description: PCB net, function unverified
+    side: front
+    x: 88.9
+    y: 27.94
+  - reference: JP5
+    pin: '10'
+    name: J
+    net: J
+    description: PCB net, function unverified
+    side: front
+    x: 91.44
+    y: 27.94
+  - reference: JP5
+    pin: '11'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 93.98
+    y: 27.94
+  - reference: JP5
+    pin: '12'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 96.52
+    y: 27.94
+  - reference: JP3
+    pin: '1'
+    name: G
+    net: G
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 43.18
+  - reference: JP3
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 41.91
+    y: 43.18
+  - reference: JP3
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 39.37
+    y: 43.18
+  - reference: JP3
+    pin: '4'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 36.83
+    y: 43.18
+  - reference: JP3
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 34.29
+    y: 43.18
+  - reference: JP3
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 31.75
+    y: 43.18
+  - reference: JP3
+    pin: '7'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 43.18
+  - reference: JP3
+    pin: '8'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 43.18
+  - reference: JP3
+    pin: '9'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 43.18
+  - reference: JP3
+    pin: '10'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 43.18
+  - reference: JP3
+    pin: '11'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 43.18
+  - reference: JP3
+    pin: '12'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 43.18
+  - reference: JP3
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 43.18
+  - reference: JP3
+    pin: '14'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 43.18
+  - reference: JP3
+    pin: '15'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 43.18
+  - reference: JP3
+    pin: '16'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 6.35
+    y: 43.18
+  - reference: MS1
+    pin: '1'
+    name: '!RESET'
+    net: RESET
+    description: Feather reset
+    side: front
+    x: 6.35
+    y: 45.72
+  - reference: MS1
+    pin: '2'
+    name: 3V3
+    net: 3V
+    description: 3 V rail
+    side: front
+    x: 8.89
+    y: 45.72
+  - reference: MS1
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: Analog reference
+    side: front
+    x: 11.43
+    y: 45.72
+  - reference: MS1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.97
+    y: 45.72
+  - reference: MS1
+    pin: '5'
+    name: A0
+    net: A
+    description: Also routed to JP2.12, JP3.12
+    side: front
+    x: 16.51
+    y: 45.72
+  - reference: MS1
+    pin: '6'
+    name: A1
+    net: B
+    description: Also routed to JP2.11, JP3.11
+    side: front
+    x: 19.05
+    y: 45.72
+  - reference: MS1
+    pin: '7'
+    name: A2
+    net: C
+    description: Also routed to JP2.10, JP3.10
+    side: front
+    x: 21.59
+    y: 45.72
+  - reference: MS1
+    pin: '8'
+    name: A3
+    net: D
+    description: Also routed to JP2.9, JP3.9
+    side: front
+    x: 24.13
+    y: 45.72
+  - reference: MS1
+    pin: '9'
+    name: A4
+    net: E
+    description: Also routed to JP2.8, JP3.8
+    side: front
+    x: 26.67
+    y: 45.72
+  - reference: MS1
+    pin: '10'
+    name: A5
+    net: F
+    description: Also routed to JP2.7, JP3.7
+    side: front
+    x: 29.21
+    y: 45.72
+  - reference: MS1
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 31.75
+    y: 45.72
+  - reference: MS1
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 34.29
+    y: 45.72
+  - reference: MS1
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 36.83
+    y: 45.72
+  - reference: MS1
+    pin: '14'
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 39.37
+    y: 45.72
+  - reference: MS1
+    pin: '15'
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 41.91
+    y: 45.72
+  - reference: MS1
+    pin: '16'
+    name: RESERVED
+    net: G
+    description: Also routed to JP2.1, JP3.1
+    side: front
+    x: 44.45
+    y: 45.72
+  - reference: MS1
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 44.45
+    y: 25.4
+  - reference: MS1
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 41.91
+    y: 25.4
+  - reference: MS1
+    pin: '19'
+    name: D5
+    net: J
+    description: Also routed to JP1.10, JP4.10
+    side: front
+    x: 39.37
+    y: 25.4
+  - reference: MS1
+    pin: '20'
+    name: D6
+    net: I
+    description: Also routed to JP1.9, JP4.9
+    side: front
+    x: 36.83
+    y: 25.4
+  - reference: MS1
+    pin: '21'
+    name: D9
+    net: K
+    description: Also routed to JP1.8, JP4.8
+    side: front
+    x: 34.29
+    y: 25.4
+  - reference: MS1
+    pin: '22'
+    name: D10
+    net: L
+    description: Also routed to JP1.7, JP4.7
+    side: front
+    x: 31.75
+    y: 25.4
+  - reference: MS1
+    pin: '23'
+    name: D11
+    net: M
+    description: Also routed to JP1.6, JP4.6
+    side: front
+    x: 29.21
+    y: 25.4
+  - reference: MS1
+    pin: '24'
+    name: D12
+    net: N
+    description: Also routed to JP1.5, JP4.5
+    side: front
+    x: 26.67
+    y: 25.4
+  - reference: MS1
+    pin: '25'
+    name: D13
+    net: O
+    description: Also routed to JP1.4, JP4.4
+    side: front
+    x: 24.13
+    y: 25.4
+  - reference: MS1
+    pin: '26'
+    name: USB
+    net: USB
+    description: USB supply
+    side: front
+    x: 21.59
+    y: 25.4
+  - reference: MS1
+    pin: '27'
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 19.05
+    y: 25.4
+  - reference: MS1
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 16.51
+    y: 25.4
+  - reference: JP6
+    pin: '1'
+    name: G
+    net: G
+    description: PCB net, function unverified
+    side: front
+    x: 96.52
+    y: 43.18
+  - reference: JP6
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 93.98
+    y: 43.18
+  - reference: JP6
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 91.44
+    y: 43.18
+  - reference: JP6
+    pin: '4'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 88.9
+    y: 43.18
+  - reference: JP6
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 86.36
+    y: 43.18
+  - reference: JP6
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 83.82
+    y: 43.18
+  - reference: JP6
+    pin: '7'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 81.28
+    y: 43.18
+  - reference: JP6
+    pin: '8'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 78.74
+    y: 43.18
+  - reference: JP6
+    pin: '9'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 76.2
+    y: 43.18
+  - reference: JP6
+    pin: '10'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 73.66
+    y: 43.18
+  - reference: JP6
+    pin: '11'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 71.12
+    y: 43.18
+  - reference: JP6
+    pin: '12'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 68.58
+    y: 43.18
+  - reference: JP6
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.04
+    y: 43.18
+  - reference: JP6
+    pin: '14'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 63.5
+    y: 43.18
+  - reference: JP6
+    pin: '15'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 60.96
+    y: 43.18
+  - reference: JP6
+    pin: '16'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 58.42
+    y: 43.18
+  - reference: JP4
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 3.81
+  - reference: JP4
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP4
+    pin: '3'
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 3.81
+  - reference: JP4
+    pin: '4'
+    name: O
+    net: O
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 3.81
+  - reference: JP4
+    pin: '5'
+    name: N
+    net: N
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 3.81
+  - reference: JP4
+    pin: '6'
+    name: M
+    net: M
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 3.81
+  - reference: JP4
+    pin: '7'
+    name: L
+    net: L
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 3.81
+  - reference: JP4
+    pin: '8'
+    name: K
+    net: K
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 3.81
+  - reference: JP4
+    pin: '9'
+    name: I
+    net: I
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 3.81
+  - reference: JP4
+    pin: '10'
+    name: J
+    net: J
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 3.81
+  - reference: JP4
+    pin: '11'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 41.91
+    y: 3.81
+  - reference: JP4
+    pin: '12'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 44.45
+    y: 3.81
+  - reference: JP7
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 68.58
+    y: 3.81
+  - reference: JP7
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 71.12
+    y: 3.81
+  - reference: JP7
+    pin: '3'
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 73.66
+    y: 3.81
+  - reference: JP7
+    pin: '4'
+    name: O
+    net: O
+    description: PCB net, function unverified
+    side: front
+    x: 76.2
+    y: 3.81
+  - reference: JP7
+    pin: '5'
+    name: N
+    net: N
+    description: PCB net, function unverified
+    side: front
+    x: 78.74
+    y: 3.81
+  - reference: JP7
+    pin: '6'
+    name: M
+    net: M
+    description: PCB net, function unverified
+    side: front
+    x: 81.28
+    y: 3.81
+  - reference: JP7
+    pin: '7'
+    name: L
+    net: L
+    description: PCB net, function unverified
+    side: front
+    x: 83.82
+    y: 3.81
+  - reference: JP7
+    pin: '8'
+    name: K
+    net: K
+    description: PCB net, function unverified
+    side: front
+    x: 86.36
+    y: 3.81
+  - reference: JP7
+    pin: '9'
+    name: I
+    net: I
+    description: PCB net, function unverified
+    side: front
+    x: 88.9
+    y: 3.81
+  - reference: JP7
+    pin: '10'
+    name: J
+    net: J
+    description: PCB net, function unverified
+    side: front
+    x: 91.44
+    y: 3.81
+  - reference: JP7
+    pin: '11'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 93.98
+    y: 3.81
+  - reference: JP7
+    pin: '12'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 96.52
+    y: 3.81
+  - reference: JP1
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 27.94
+  - reference: JP1
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 19.05
+    y: 27.94
+  - reference: JP1
+    pin: '3'
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 27.94
+  - reference: JP1
+    pin: '4'
+    name: O
+    net: O
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 27.94
+  - reference: JP1
+    pin: '5'
+    name: N
+    net: N
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 27.94
+  - reference: JP1
+    pin: '6'
+    name: M
+    net: M
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 27.94
+  - reference: JP1
+    pin: '7'
+    name: L
+    net: L
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 27.94
+  - reference: JP1
+    pin: '8'
+    name: K
+    net: K
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 27.94
+  - reference: JP1
+    pin: '9'
+    name: I
+    net: I
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 27.94
+  - reference: JP1
+    pin: '10'
+    name: J
+    net: J
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 27.94
+  - reference: JP1
+    pin: '11'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 41.91
+    y: 27.94
+  - reference: JP1
+    pin: '12'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 44.45
+    y: 27.94
+  - reference: MS3
+    pin: '1'
+    name: '!RESET'
+    net: RESET
+    description: Feather reset
+    side: front
+    x: 58.42
+    y: 45.72
+  - reference: MS3
+    pin: '2'
+    name: 3V3
+    net: 3V
+    description: 3 V rail
+    side: front
+    x: 60.96
+    y: 45.72
+  - reference: MS3
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: Analog reference
+    side: front
+    x: 63.5
+    y: 45.72
+  - reference: MS3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 66.04
+    y: 45.72
+  - reference: MS3
+    pin: '5'
+    name: A0
+    net: A
+    description: Also routed to JP2.12, JP3.12
+    side: front
+    x: 68.58
+    y: 45.72
+  - reference: MS3
+    pin: '6'
+    name: A1
+    net: B
+    description: Also routed to JP2.11, JP3.11
+    side: front
+    x: 71.12
+    y: 45.72
+  - reference: MS3
+    pin: '7'
+    name: A2
+    net: C
+    description: Also routed to JP2.10, JP3.10
+    side: front
+    x: 73.66
+    y: 45.72
+  - reference: MS3
+    pin: '8'
+    name: A3
+    net: D
+    description: Also routed to JP2.9, JP3.9
+    side: front
+    x: 76.2
+    y: 45.72
+  - reference: MS3
+    pin: '9'
+    name: A4
+    net: E
+    description: Also routed to JP2.8, JP3.8
+    side: front
+    x: 78.74
+    y: 45.72
+  - reference: MS3
+    pin: '10'
+    name: A5
+    net: F
+    description: Also routed to JP2.7, JP3.7
+    side: front
+    x: 81.28
+    y: 45.72
+  - reference: MS3
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 83.82
+    y: 45.72
+  - reference: MS3
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 86.36
+    y: 45.72
+  - reference: MS3
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 88.9
+    y: 45.72
+  - reference: MS3
+    pin: '14'
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 91.44
+    y: 45.72
+  - reference: MS3
+    pin: '15'
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 93.98
+    y: 45.72
+  - reference: MS3
+    pin: '16'
+    name: RESERVED
+    net: G
+    description: Also routed to JP2.1, JP3.1
+    side: front
+    x: 96.52
+    y: 45.72
+  - reference: MS3
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 96.52
+    y: 25.4
+  - reference: MS3
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 93.98
+    y: 25.4
+  - reference: MS3
+    pin: '19'
+    name: D5
+    net: J
+    description: Also routed to JP1.10, JP4.10
+    side: front
+    x: 91.44
+    y: 25.4
+  - reference: MS3
+    pin: '20'
+    name: D6
+    net: I
+    description: Also routed to JP1.9, JP4.9
+    side: front
+    x: 88.9
+    y: 25.4
+  - reference: MS3
+    pin: '21'
+    name: D9
+    net: K
+    description: Also routed to JP1.8, JP4.8
+    side: front
+    x: 86.36
+    y: 25.4
+  - reference: MS3
+    pin: '22'
+    name: D10
+    net: L
+    description: Also routed to JP1.7, JP4.7
+    side: front
+    x: 83.82
+    y: 25.4
+  - reference: MS3
+    pin: '23'
+    name: D11
+    net: M
+    description: Also routed to JP1.6, JP4.6
+    side: front
+    x: 81.28
+    y: 25.4
+  - reference: MS3
+    pin: '24'
+    name: D12
+    net: N
+    description: Also routed to JP1.5, JP4.5
+    side: front
+    x: 78.74
+    y: 25.4
+  - reference: MS3
+    pin: '25'
+    name: D13
+    net: O
+    description: Also routed to JP1.4, JP4.4
+    side: front
+    x: 76.2
+    y: 25.4
+  - reference: MS3
+    pin: '26'
+    name: USB
+    net: USB
+    description: USB supply
+    side: front
+    x: 73.66
+    y: 25.4
+  - reference: MS3
+    pin: '27'
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 71.12
+    y: 25.4
+  - reference: MS3
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 68.58
+    y: 25.4
+  - reference: JP2
+    pin: '1'
+    name: G
+    net: G
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 19.05
+  - reference: JP2
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 41.91
+    y: 19.05
+  - reference: JP2
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 39.37
+    y: 19.05
+  - reference: JP2
+    pin: '4'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 36.83
+    y: 19.05
+  - reference: JP2
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 34.29
+    y: 19.05
+  - reference: JP2
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 31.75
+    y: 19.05
+  - reference: JP2
+    pin: '7'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 19.05
+  - reference: JP2
+    pin: '8'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 19.05
+  - reference: JP2
+    pin: '9'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 19.05
+  - reference: JP2
+    pin: '10'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 19.05
+  - reference: JP2
+    pin: '11'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: JP2
+    pin: '12'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 19.05
+  - reference: JP2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 19.05
+  - reference: JP2
+    pin: '14'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 19.05
+  - reference: JP2
+    pin: '15'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 19.05
+  - reference: JP2
+    pin: '16'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 6.35
+    y: 19.05
+  - reference: MS4
+    pin: '1'
+    name: '!RESET'
+    net: RESET
+    description: Feather reset
+    side: front
+    x: 58.42
+    y: 21.59
+  - reference: MS4
+    pin: '2'
+    name: 3V3
+    net: 3V
+    description: 3 V rail
+    side: front
+    x: 60.96
+    y: 21.59
+  - reference: MS4
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: Analog reference
+    side: front
+    x: 63.5
+    y: 21.59
+  - reference: MS4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 66.04
+    y: 21.59
+  - reference: MS4
+    pin: '5'
+    name: A0
+    net: A
+    description: Also routed to JP2.12, JP3.12
+    side: front
+    x: 68.58
+    y: 21.59
+  - reference: MS4
+    pin: '6'
+    name: A1
+    net: B
+    description: Also routed to JP2.11, JP3.11
+    side: front
+    x: 71.12
+    y: 21.59
+  - reference: MS4
+    pin: '7'
+    name: A2
+    net: C
+    description: Also routed to JP2.10, JP3.10
+    side: front
+    x: 73.66
+    y: 21.59
+  - reference: MS4
+    pin: '8'
+    name: A3
+    net: D
+    description: Also routed to JP2.9, JP3.9
+    side: front
+    x: 76.2
+    y: 21.59
+  - reference: MS4
+    pin: '9'
+    name: A4
+    net: E
+    description: Also routed to JP2.8, JP3.8
+    side: front
+    x: 78.74
+    y: 21.59
+  - reference: MS4
+    pin: '10'
+    name: A5
+    net: F
+    description: Also routed to JP2.7, JP3.7
+    side: front
+    x: 81.28
+    y: 21.59
+  - reference: MS4
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 83.82
+    y: 21.59
+  - reference: MS4
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 86.36
+    y: 21.59
+  - reference: MS4
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 88.9
+    y: 21.59
+  - reference: MS4
+    pin: '14'
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 91.44
+    y: 21.59
+  - reference: MS4
+    pin: '15'
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 93.98
+    y: 21.59
+  - reference: MS4
+    pin: '16'
+    name: RESERVED
+    net: G
+    description: Also routed to JP2.1, JP3.1
+    side: front
+    x: 96.52
+    y: 21.59
+  - reference: MS4
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 96.52
+    y: 1.27
+  - reference: MS4
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 93.98
+    y: 1.27
+  - reference: MS4
+    pin: '19'
+    name: D5
+    net: J
+    description: Also routed to JP1.10, JP4.10
+    side: front
+    x: 91.44
+    y: 1.27
+  - reference: MS4
+    pin: '20'
+    name: D6
+    net: I
+    description: Also routed to JP1.9, JP4.9
+    side: front
+    x: 88.9
+    y: 1.27
+  - reference: MS4
+    pin: '21'
+    name: D9
+    net: K
+    description: Also routed to JP1.8, JP4.8
+    side: front
+    x: 86.36
+    y: 1.27
+  - reference: MS4
+    pin: '22'
+    name: D10
+    net: L
+    description: Also routed to JP1.7, JP4.7
+    side: front
+    x: 83.82
+    y: 1.27
+  - reference: MS4
+    pin: '23'
+    name: D11
+    net: M
+    description: Also routed to JP1.6, JP4.6
+    side: front
+    x: 81.28
+    y: 1.27
+  - reference: MS4
+    pin: '24'
+    name: D12
+    net: N
+    description: Also routed to JP1.5, JP4.5
+    side: front
+    x: 78.74
+    y: 1.27
+  - reference: MS4
+    pin: '25'
+    name: D13
+    net: O
+    description: Also routed to JP1.4, JP4.4
+    side: front
+    x: 76.2
+    y: 1.27
+  - reference: MS4
+    pin: '26'
+    name: USB
+    net: USB
+    description: USB supply
+    side: front
+    x: 73.66
+    y: 1.27
+  - reference: MS4
+    pin: '27'
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 71.12
+    y: 1.27
+  - reference: MS4
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 68.58
+    y: 1.27
+# END generated CAD

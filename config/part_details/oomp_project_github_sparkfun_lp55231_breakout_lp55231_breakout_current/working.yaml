@@ -1,0 +1,364 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lp55231_breakout
+project_github_user: sparkfun
+project_github_repository: LP55231_Breakout
+project_github_url: https://github.com/sparkfun/LP55231_Breakout
+project_git_url: https://github.com/sparkfun/LP55231_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LP55231_breakout
+project_file_path: Hardware/LP55231_breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lp55231_breakout
+taxonomy_7: current
+project_board: lp55231_breakout
+project_board_name: LP55231 breakout
+project_board_url: https://github.com/sparkfun/LP55231_Breakout/blob/master/Hardware/LP55231_breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13884'
+  title: SparkFun LP55231 LED Driver Breakout
+  product_url: https://www.sparkfun.com/products/13884
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9bb77a334addc9d3a1a8966edef3c0b252780899a1bb24bdc56a67d9665a2e39
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 02a6373019616a1453251c4aede3c7f6351abd7ab0e09b0b2aa98f8c5e50103d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 150K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_150000_ohm
+    candidate: null
+  - reference: J1
+    value: To micro
+    footprint: working-import-fps:1X08_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 150K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_150000_ohm
+    candidate: null
+  - reference: R5
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: J3
+    value: USER LED
+    footprint: working-import-fps:1X04_NO_SILK_ALL_ROUND
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: TRICOLOR-5050
+    footprint: working-import-fps:LED-TRICOLOR-5050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050
+  - reference: J2
+    value: USER LED
+    footprint: working-import-fps:1X04_NO_SILK_ALL_ROUND
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: USER LED
+    footprint: working-import-fps:1X04_NO_SILK_ALL_ROUND
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: TRICOLOR-5050
+    footprint: working-import-fps:LED-TRICOLOR-5050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050
+  - reference: U1
+    value: LP55231WQFN
+    footprint: working-import-fps:WQFN-24
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: TRICOLOR-5050
+    footprint: working-import-fps:LED-TRICOLOR-5050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 0.47uf
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_470_nano_farad
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C2
+    value: 0.47uf
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_470_nano_farad
+    candidate: null
+  - reference: R1
+    value: 150K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_150000_ohm
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 133.2611
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 30.48
+  - - - 0.0
+      - 30.48
+    - - 22.86
+      - 30.48
+  - - - 22.86
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 22.86
+      - 30.48
+    - - 22.86
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: J1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J1
+    pin: '5'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: J1
+    pin: '6'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: J1
+    pin: '7'
+    name: TRIG
+    net: TRIG
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: J1
+    pin: '8'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: J3
+    pin: '1'
+    name: R2
+    net: R2
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 19.05
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: J3
+    pin: '3'
+    name: G2
+    net: G2
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 13.97
+  - reference: J3
+    pin: '4'
+    name: B2
+    net: B2
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 11.43
+  - reference: J2
+    pin: '1'
+    name: R1
+    net: R1
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 8.89
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 6.35
+  - reference: J2
+    pin: '3'
+    name: G1
+    net: G1
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 3.81
+  - reference: J2
+    pin: '4'
+    name: B1
+    net: B1
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: J4
+    pin: '1'
+    name: R3
+    net: R3
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 29.21
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 26.67
+  - reference: J4
+    pin: '3'
+    name: G3
+    net: G3
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 24.13
+  - reference: J4
+    pin: '4'
+    name: B3
+    net: B3
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 21.59
+# END generated CAD

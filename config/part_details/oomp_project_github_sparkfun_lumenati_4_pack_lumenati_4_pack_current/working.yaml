@@ -1,0 +1,399 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lumenati_4_pack
+project_github_user: sparkfun
+project_github_repository: Lumenati_4-pack
+project_github_url: https://github.com/sparkfun/Lumenati_4-pack
+project_git_url: https://github.com/sparkfun/Lumenati_4-pack.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Lumenati_4-pack
+project_file_path: Hardware/Lumenati_4-pack
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- At 20f09e72a070a05e63a345e0f908985e3df78dd2 all four LED and eight connector records agree. C1 to C4 read C on the PCB and 0.1uF in the schematic, with different footprint identifiers. Check connectivity and library pins before accepting a conversion.
+- The 4-pack places 5 V on J1. Input clock and data start at J2 and J3. The LED chain ends at U4.
+project_board_features:
+- references: [J1, J2, J3, J4, J5, J6, J7, J8]
+  footprint: Pete:solder_pad_2
+  common_net: true
+  reason: Individual back copper pads provide power and daisy chain connections.
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1': {name: '+5V', description: 5 V supply shared with J7}
+  J2:
+    include: true
+    pins:
+      '1': {name: CI, description: Clock input to U1 pad 2}
+  J3:
+    include: true
+    pins:
+      '1': {name: DI, description: Data input to U1 pad 1}
+  J4:
+    include: true
+    pins:
+      '1': {name: GND, description: Ground shared with J8}
+  J5:
+    include: true
+    pins:
+      '1': {name: CO, description: Clock output from U4 pad 5}
+  J6:
+    include: true
+    pins:
+      '1': {name: DO, description: Data output from U4 pad 6}
+  J7:
+    include: true
+    pins:
+      '1': {name: '+5V', description: 5 V supply shared with J1}
+  J8:
+    include: true
+    pins:
+      '1': {name: GND, description: Ground shared with J4}
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lumenati_4_pack
+taxonomy_7: current
+project_board: lumenati_4_pack
+project_board_name: Lumenati 4 pack
+project_board_url: https://github.com/sparkfun/Lumenati_4-pack/blob/master/Hardware/Lumenati_4-pack.kicad_pcb
+project_legacy_kicad_sources:
+- Hardware/Lumenati_4-pack.pro
+- Hardware/Lumenati_4-pack.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/Lumenati_4-pack.pro
+  - legacy_kicad/Lumenati_4-pack.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+project_products:
+- provider: sparkfun
+  product_id: '14353'
+  title: SparkFun Lumenati 4-pack
+  product_url: https://www.sparkfun.com/products/14353
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a97221f567b4b712e745e4372db99c70b2be6f921090c015e8df0ea86b31b1c1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 15956e071665118f66177de4129d3bbd038c40d73d3ecb71e5e940ac6a044378
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U3
+    value: APA102C
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: APA102C
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: APA102C
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: APA102C
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Pete:0603_revised
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C
+    footprint: Pete:0603_revised
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: C
+    footprint: Pete:0603_revised
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: C
+    footprint: Pete:0603_revised
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 21.6273
+  height: 21.6273
+  thickness: 1.6
+  origin:
+  - 135.1093
+  - 87.6113
+  outline:
+  - - - 21.6273
+      - 10.8137
+    - - 21.5904
+      - 11.7066
+    - - 21.4798
+      - 12.5935
+    - - 21.2964
+      - 13.4683
+    - - 21.0414
+      - 14.3249
+    - - 20.7165
+      - 15.1575
+    - - 20.324
+      - 15.9604
+    - - 19.8665
+      - 16.7282
+    - - 19.3472
+      - 17.4555
+    - - 18.7695
+      - 18.1376
+    - - 18.1376
+      - 18.7695
+    - - 17.4555
+      - 19.3472
+    - - 16.7282
+      - 19.8665
+    - - 15.9604
+      - 20.324
+    - - 15.1575
+      - 20.7165
+    - - 14.3249
+      - 21.0414
+    - - 13.4683
+      - 21.2964
+    - - 12.5935
+      - 21.4798
+    - - 11.7066
+      - 21.5904
+    - - 10.8137
+      - 21.6273
+    - - 10.8137
+      - 21.6273
+    - - 9.9207
+      - 21.5904
+    - - 9.0338
+      - 21.4798
+    - - 8.1591
+      - 21.2964
+    - - 7.3025
+      - 21.0414
+    - - 6.4699
+      - 20.7165
+    - - 5.6669
+      - 20.324
+    - - 4.8991
+      - 19.8665
+    - - 4.1718
+      - 19.3472
+    - - 3.4898
+      - 18.7695
+    - - 2.8578
+      - 18.1376
+    - - 2.2802
+      - 17.4555
+    - - 1.7608
+      - 16.7282
+    - - 1.3033
+      - 15.9604
+    - - 0.9108
+      - 15.1575
+    - - 0.5859
+      - 14.3249
+    - - 0.3309
+      - 13.4683
+    - - 0.1475
+      - 12.5935
+    - - 0.0369
+      - 11.7066
+    - - 0.0
+      - 10.8137
+    - - 0.0
+      - 10.8137
+    - - 0.0369
+      - 9.9207
+    - - 0.1475
+      - 9.0338
+    - - 0.3309
+      - 8.1591
+    - - 0.5859
+      - 7.3025
+    - - 0.9108
+      - 6.4699
+    - - 1.3033
+      - 5.6669
+    - - 1.7608
+      - 4.8991
+    - - 2.2802
+      - 4.1718
+    - - 2.8578
+      - 3.4898
+    - - 3.4898
+      - 2.8578
+    - - 4.1718
+      - 2.2802
+    - - 4.8991
+      - 1.7608
+    - - 5.6669
+      - 1.3033
+    - - 6.4699
+      - 0.9108
+    - - 7.3025
+      - 0.5859
+    - - 8.1591
+      - 0.3309
+    - - 9.0338
+      - 0.1475
+    - - 9.9207
+      - 0.0369
+    - - 10.8137
+      - 0.0
+    - - 10.8137
+      - 0.0
+    - - 11.7066
+      - 0.0369
+    - - 12.5935
+      - 0.1475
+    - - 13.4683
+      - 0.3309
+    - - 14.3249
+      - 0.5859
+    - - 15.1575
+      - 0.9108
+    - - 15.9604
+      - 1.3033
+    - - 16.7282
+      - 1.7608
+    - - 17.4555
+      - 2.2802
+    - - 18.1376
+      - 2.8578
+    - - 18.7695
+      - 3.4898
+    - - 19.3472
+      - 4.1718
+    - - 19.8665
+      - 4.8991
+    - - 20.324
+      - 5.6669
+    - - 20.7165
+      - 6.4699
+    - - 21.0414
+      - 7.3025
+    - - 21.2964
+      - 8.1591
+    - - 21.4798
+      - 9.0338
+    - - 21.5904
+      - 9.9207
+    - - 21.6273
+      - 10.8137
+  holes:
+  - reference: Ref**
+    role: locating
+    x: 10.8137
+    y: 10.8137
+    drill_x: 2.921
+    drill_y: 2.921
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J7
+    side: back
+    x: 11.4487
+    y: 19.0687
+  - reference: J6
+    pin: '1'
+    name: DO
+    net: Net-(J6-Pad1)
+    description: Data output from U4 pad 6
+    side: back
+    x: 20.1355
+    y: 10.7883
+  - reference: J5
+    pin: '1'
+    name: CO
+    net: Net-(J5-Pad1)
+    description: Clock output from U4 pad 5
+    side: back
+    x: 17.6209
+    y: 10.7883
+  - reference: J2
+    pin: '1'
+    name: CI
+    net: Net-(J2-Pad1)
+    description: Clock input to U1 pad 2
+    side: back
+    x: 15.6397
+    y: 15.6397
+  - reference: J3
+    pin: '1'
+    name: DI
+    net: Net-(J3-Pad1)
+    description: Data input to U1 pad 1
+    side: back
+    x: 17.4177
+    y: 17.4177
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground shared with J8
+    side: back
+    x: 11.4233
+    y: 15.8429
+  - reference: J7
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J1
+    side: back
+    x: 9.0357
+    y: 19.0687
+  - reference: J8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground shared with J4
+    side: back
+    x: 9.0103
+    y: 15.8429
+# END generated CAD

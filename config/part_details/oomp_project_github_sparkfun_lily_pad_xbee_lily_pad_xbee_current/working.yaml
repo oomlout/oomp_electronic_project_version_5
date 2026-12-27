@@ -1,0 +1,360 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_xbee
+project_github_user: sparkfun
+project_github_repository: LilyPad_XBee
+project_github_url: https://github.com/sparkfun/LilyPad_XBee
+project_git_url: https://github.com/sparkfun/LilyPad_XBee.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad_XBee
+project_file_path: Hardware/LilyPad_XBee
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_xbee
+taxonomy_7: current
+project_board: lily_pad_xbee
+project_board_name: Lily Pad XBee
+project_board_url: https://github.com/sparkfun/LilyPad_XBee/blob/master/Hardware/LilyPad_XBee.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '8937'
+  title: LilyPad XBee
+  product_url: https://www.sparkfun.com/products/8937
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 51347b7a6388da76981050f3473ae2b1cad3d4f00ff8b4c293480742bd4f1d07
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0223f69feb5db1cd7686df94fd044c1f468c920439b6a5158392a1bf32a1bfb2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: Status
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: U1
+    value: XBEE-1B3
+    footprint: working-import-fps:XBEE-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: Status
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U2
+    value: V_REG_LDOSMD
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 50.0
+  thickness: 1.6
+  origin:
+  - 184.9945
+  - 123.5011
+  outline:
+  - - - 50.0
+      - 25.0
+    - - 49.9146
+      - 27.0645
+    - - 49.659
+      - 29.1149
+    - - 49.235
+      - 31.1371
+    - - 48.6454
+      - 33.1175
+    - - 47.8943
+      - 35.0424
+    - - 46.9868
+      - 36.8987
+    - - 45.9292
+      - 38.6737
+    - - 44.7285
+      - 40.3553
+    - - 43.3931
+      - 41.932
+    - - 41.932
+      - 43.3931
+    - - 40.3553
+      - 44.7285
+    - - 38.6737
+      - 45.9292
+    - - 36.8987
+      - 46.9868
+    - - 35.0424
+      - 47.8943
+    - - 33.1175
+      - 48.6454
+    - - 31.1371
+      - 49.235
+    - - 29.1149
+      - 49.659
+    - - 27.0645
+      - 49.9146
+    - - 25.0
+      - 50.0
+    - - 25.0
+      - 50.0
+    - - 22.9355
+      - 49.9146
+    - - 20.8851
+      - 49.659
+    - - 18.8629
+      - 49.235
+    - - 16.8825
+      - 48.6454
+    - - 14.9576
+      - 47.8943
+    - - 13.1013
+      - 46.9868
+    - - 11.3263
+      - 45.9292
+    - - 9.6447
+      - 44.7285
+    - - 8.068
+      - 43.3931
+    - - 6.6069
+      - 41.932
+    - - 5.2715
+      - 40.3553
+    - - 4.0708
+      - 38.6737
+    - - 3.0132
+      - 36.8987
+    - - 2.1057
+      - 35.0424
+    - - 1.3546
+      - 33.1175
+    - - 0.765
+      - 31.1371
+    - - 0.341
+      - 29.1149
+    - - 0.0854
+      - 27.0645
+    - - 0.0
+      - 25.0
+    - - 0.0
+      - 25.0
+    - - 0.0854
+      - 22.9355
+    - - 0.341
+      - 20.8851
+    - - 0.765
+      - 18.8629
+    - - 1.3546
+      - 16.8825
+    - - 2.1057
+      - 14.9576
+    - - 3.0132
+      - 13.1013
+    - - 4.0708
+      - 11.3263
+    - - 5.2715
+      - 9.6447
+    - - 6.6069
+      - 8.068
+    - - 8.068
+      - 6.6069
+    - - 9.6447
+      - 5.2715
+    - - 11.3263
+      - 4.0708
+    - - 13.1013
+      - 3.0132
+    - - 14.9576
+      - 2.1057
+    - - 16.8825
+      - 1.3546
+    - - 18.8629
+      - 0.765
+    - - 20.8851
+      - 0.341
+    - - 22.9355
+      - 0.0854
+    - - 25.0
+      - 0.0
+    - - 25.0
+      - 0.0
+    - - 27.0645
+      - 0.0854
+    - - 29.1149
+      - 0.341
+    - - 31.1371
+      - 0.765
+    - - 33.1175
+      - 1.3546
+    - - 35.0424
+      - 2.1057
+    - - 36.8987
+      - 3.0132
+    - - 38.6737
+      - 4.0708
+    - - 40.3553
+      - 5.2715
+    - - 41.932
+      - 6.6069
+    - - 43.3931
+      - 8.068
+    - - 44.7285
+      - 9.6447
+    - - 45.9292
+      - 11.3263
+    - - 46.9868
+      - 13.1013
+    - - 47.8943
+      - 14.9576
+    - - 48.6454
+      - 16.8825
+    - - 49.235
+      - 18.8629
+    - - 49.659
+      - 20.8851
+    - - 49.9146
+      - 22.9355
+    - - 50.0
+      - 25.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 9.76
+    y: 18.65
+  - reference: JP1
+    pin: '2'
+    name: TX-O
+    net: TX-O
+    description: Serial transmit (inferred)
+    side: back
+    x: 9.76
+    y: 21.19
+  - reference: JP1
+    pin: '3'
+    name: RX-I
+    net: RX-I
+    description: Serial receive (inferred)
+    side: back
+    x: 9.76
+    y: 23.73
+  - reference: JP1
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 9.76
+    y: 26.27
+  - reference: JP1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 9.76
+    y: 28.81
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.76
+    y: 31.35
+# END generated CAD

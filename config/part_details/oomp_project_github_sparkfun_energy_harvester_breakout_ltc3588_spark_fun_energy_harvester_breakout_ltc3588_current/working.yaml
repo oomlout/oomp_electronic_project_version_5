@@ -1,0 +1,222 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: energy_harvester_breakout_ltc3588
+project_github_user: sparkfun
+project_github_repository: Energy_Harvester_Breakout-LTC3588
+project_github_url: https://github.com/sparkfun/Energy_Harvester_Breakout-LTC3588
+project_git_url: https://github.com/sparkfun/Energy_Harvester_Breakout-LTC3588.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Energy_Harvester_Breakout-LTC3588
+project_file_path: Hardware/SparkFun_Energy_Harvester_Breakout-LTC3588
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_energy_harvester_breakout_ltc3588
+taxonomy_7: current
+project_board: spark_fun_energy_harvester_breakout_ltc3588
+project_board_name: Spark Fun Energy Harvester Breakout LTC3588
+project_board_url: https://github.com/sparkfun/Energy_Harvester_Breakout-LTC3588/blob/master/Hardware/SparkFun_Energy_Harvester_Breakout-LTC3588.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c8622453b5babaa4679c0d6d3dc618b6b5717e5bdbb068292a8dcecafd95bb20
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 94b7cd85078fc3df255a4b661b037f07330339e9c47facf5ec8b7fe97b105795
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: JP4
+    value: Input
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: C7
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: 10uH
+    footprint: working-import-fps:CDRH3D28
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: U1
+    value: LTC3588
+    footprint: working-import-fps:MSOP-10-GNDPAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SJ1
+    value: D1
+    footprint: working-import-fps:SJ_3_PASTE2&3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SJ2
+    value: D0
+    footprint: working-import-fps:SJ_3_PASTE1&2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: Control
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 199.8445
+  - 142.1511
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 12.7
+  - - - 0.0
+      - 12.7
+    - - 20.3
+      - 12.7
+  - - - 20.3
+      - 12.7
+    - - 20.32
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP4
+    pin: '2'
+    name: PZ2
+    net: PZ2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP4
+    pin: '3'
+    name: PZ1
+    net: PZ1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP4
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: JP2
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: JP2
+    pin: '3'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 6.35
+  - reference: JP2
+    pin: '4'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 1.27
+# END generated CAD

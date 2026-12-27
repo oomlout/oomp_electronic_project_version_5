@@ -1,0 +1,563 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_led_backpacks
+project_github_user: adafruit
+project_github_repository: Adafruit-LED-Backpacks
+project_github_url: https://github.com/adafruit/Adafruit-LED-Backpacks
+project_git_url: https://github.com/adafruit/Adafruit-LED-Backpacks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit HT16K33 breakout
+project_file_path: Adafruit HT16K33 breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ht16_k33_breakout
+taxonomy_7: current
+project_board: adafruit_ht16_k33_breakout
+project_board_name: Adafruit HT16 K33 breakout
+project_board_url: https://github.com/adafruit/Adafruit-LED-Backpacks/blob/master/Adafruit%20HT16K33%20breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 47dfc19eefeb0c97acbc8defe101d8629e1749eb2e4c073f126d92f20067d39f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fe2034f15d0e834c2fd72a47f22a9d4ce6312eefe3b37d5202847b844af9ef90
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X14-CB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: R3
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U2
+    value: 28-SOIC
+    footprint: working-import-fps:SOP28_300MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R5
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X14-CB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: R4
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 130.7211
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 34.29
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 19.05
+      - 0.0
+  - - - 1.27
+      - 35.56
+    - - 1.27
+      - 35.56
+    - - 1.1651
+      - 35.5557
+    - - 1.061
+      - 35.5427
+    - - 0.9582
+      - 35.5211
+    - - 0.8576
+      - 35.4912
+    - - 0.7598
+      - 35.453
+    - - 0.6655
+      - 35.4069
+    - - 0.5754
+      - 35.3532
+    - - 0.4899
+      - 35.2922
+    - - 0.4099
+      - 35.2244
+    - - 0.3356
+      - 35.1501
+    - - 0.2678
+      - 35.0701
+    - - 0.2068
+      - 34.9846
+    - - 0.1531
+      - 34.8945
+    - - 0.107
+      - 34.8002
+    - - 0.0688
+      - 34.7024
+    - - 0.0389
+      - 34.6018
+    - - 0.0173
+      - 34.499
+    - - 0.0043
+      - 34.3949
+    - - 0.0
+      - 34.29
+    - - 0.0
+      - 34.29
+  - - - 19.05
+      - 0.0
+    - - 19.05
+      - 0.0
+    - - 19.1549
+      - 0.0043
+    - - 19.259
+      - 0.0173
+    - - 19.3618
+      - 0.0389
+    - - 19.4624
+      - 0.0688
+    - - 19.5602
+      - 0.107
+    - - 19.6545
+      - 0.1531
+    - - 19.7446
+      - 0.2068
+    - - 19.8301
+      - 0.2678
+    - - 19.9101
+      - 0.3356
+    - - 19.9844
+      - 0.4099
+    - - 20.0522
+      - 0.4899
+    - - 20.1132
+      - 0.5754
+    - - 20.1669
+      - 0.6655
+    - - 20.213
+      - 0.7598
+    - - 20.2512
+      - 0.8576
+    - - 20.2811
+      - 0.9582
+    - - 20.3027
+      - 1.061
+    - - 20.3157
+      - 1.1651
+    - - 20.32
+      - 1.27
+    - - 20.32
+      - 1.27
+  - - - 19.05
+      - 35.56
+    - - 1.27
+      - 35.56
+  - - - 20.32
+      - 1.27
+    - - 20.32
+      - 34.29
+  - - - 20.32
+      - 34.29
+    - - 20.32
+      - 34.29
+    - - 20.3157
+      - 34.3949
+    - - 20.3027
+      - 34.499
+    - - 20.2811
+      - 34.6018
+    - - 20.2512
+      - 34.7024
+    - - 20.213
+      - 34.8002
+    - - 20.1669
+      - 34.8945
+    - - 20.1132
+      - 34.9846
+    - - 20.0522
+      - 35.0701
+    - - 19.9844
+      - 35.1501
+    - - 19.9101
+      - 35.2244
+    - - 19.8301
+      - 35.2922
+    - - 19.7446
+      - 35.3532
+    - - 19.6545
+      - 35.4069
+    - - 19.5602
+      - 35.453
+    - - 19.4624
+      - 35.4912
+    - - 19.3618
+      - 35.5211
+    - - 19.259
+      - 35.5427
+    - - 19.1549
+      - 35.5557
+    - - 19.05
+      - 35.56
+    - - 19.05
+      - 35.56
+  holes:
+  - reference: U$5
+    role: mounting
+    x: 10.16
+    y: 33.02
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$4
+    role: mounting
+    x: 10.16
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: CATH0
+    net: CATH0
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: CATH1
+    net: CATH1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP2
+    pin: '4'
+    name: CATH2
+    net: CATH2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP2
+    pin: '5'
+    name: CATH3
+    net: CATH3
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP2
+    pin: '6'
+    name: CATH4
+    net: CATH4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP2
+    pin: '7'
+    name: CATH5
+    net: CATH5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP2
+    pin: '8'
+    name: CATH6
+    net: CATH6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP2
+    pin: '9'
+    name: CATH7
+    net: CATH7
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP2
+    pin: '10'
+    name: ANOD15
+    net: ANOD15
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: JP2
+    pin: '11'
+    name: ANOD14
+    net: ANOD14
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 26.67
+  - reference: JP2
+    pin: '12'
+    name: ANOD13
+    net: ANOD13
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 29.21
+  - reference: JP2
+    pin: '13'
+    name: ANOD12
+    net: ANOD12
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 31.75
+  - reference: JP2
+    pin: '14'
+    name: ANOD11
+    net: ANOD11
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 34.29
+  - reference: JP1
+    pin: '1'
+    name: ANOD10
+    net: ANOD10
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 34.29
+  - reference: JP1
+    pin: '2'
+    name: ANOD9
+    net: ANOD9
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 31.75
+  - reference: JP1
+    pin: '3'
+    name: ANOD8
+    net: ANOD8
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 29.21
+  - reference: JP1
+    pin: '4'
+    name: ANOD7
+    net: ANOD7
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 26.67
+  - reference: JP1
+    pin: '5'
+    name: ANOD6
+    net: ANOD6
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: JP1
+    pin: '6'
+    name: ANOD5
+    net: ANOD5
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: JP1
+    pin: '7'
+    name: ANOD4
+    net: ANOD4
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: JP1
+    pin: '8'
+    name: ANOD3
+    net: ANOD3
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: JP1
+    pin: '9'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: JP1
+    pin: '10'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: JP1
+    pin: '11'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: JP1
+    pin: '12'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 19.05
+    y: 6.35
+  - reference: JP1
+    pin: '13'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP1
+    pin: '14'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 1.27
+# END generated CAD

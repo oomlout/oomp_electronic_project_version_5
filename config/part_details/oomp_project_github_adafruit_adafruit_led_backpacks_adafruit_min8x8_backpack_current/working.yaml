@@ -1,0 +1,362 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_led_backpacks
+project_github_user: adafruit
+project_github_repository: Adafruit-LED-Backpacks
+project_github_url: https://github.com/adafruit/Adafruit-LED-Backpacks
+project_git_url: https://github.com/adafruit/Adafruit-LED-Backpacks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit min8x8 backpack
+project_file_path: Adafruit min8x8 backpack
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_min8x8_backpack
+taxonomy_7: current
+project_board: adafruit_min8x8_backpack
+project_board_name: Adafruit min8x8 backpack
+project_board_url: https://github.com/adafruit/Adafruit-LED-Backpacks/blob/master/Adafruit%20min8x8%20backpack.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 71f70f772d73cd278c626cbde8c0f252daef8a2433a6b963c4836956bbf93907
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6a4c6e65ff4dc0b86d2705446d2b842f286041a6bdbc8458c85640c16c154958
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:SOP24_300MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: CN1
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: LED1
+    value: BL-M07C881UR
+    footprint: working-import-fps:SEGMENT_BL-M07C881UR
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3303
+    - - 0.0347
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.214
+      - 1.5197
+    - - 0.3062
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3062
+    - - 1.5197
+      - 0.214
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0347
+    - - 2.3303
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 27.94
+    - - 2.3302
+      - 27.9313
+    - - 2.1219
+      - 27.9054
+    - - 1.9165
+      - 27.8623
+    - - 1.7153
+      - 27.8024
+    - - 1.5197
+      - 27.7261
+    - - 1.3311
+      - 27.6339
+    - - 1.1508
+      - 27.5264
+    - - 0.9799
+      - 27.4044
+    - - 0.8197
+      - 27.2687
+    - - 0.6713
+      - 27.1203
+    - - 0.5356
+      - 26.9601
+    - - 0.4136
+      - 26.7892
+    - - 0.3061
+      - 26.6089
+    - - 0.2139
+      - 26.4203
+    - - 0.1376
+      - 26.2247
+    - - 0.0777
+      - 26.0235
+    - - 0.0346
+      - 25.8181
+    - - 0.0087
+      - 25.6098
+    - - 0.0
+      - 25.4
+  - - - 2.54
+      - 27.94
+    - - 17.78
+      - 27.94
+  - - - 17.78
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 17.9897
+      - 0.0087
+    - - 18.1981
+      - 0.0347
+    - - 18.4035
+      - 0.0777
+    - - 18.6047
+      - 0.1376
+    - - 18.8003
+      - 0.214
+    - - 18.9889
+      - 0.3062
+    - - 19.1692
+      - 0.4136
+    - - 19.3401
+      - 0.5356
+    - - 19.5003
+      - 0.6713
+    - - 19.6487
+      - 0.8197
+    - - 19.7844
+      - 0.9799
+    - - 19.9064
+      - 1.1508
+    - - 20.0138
+      - 1.3311
+    - - 20.106
+      - 1.5197
+    - - 20.1824
+      - 1.7153
+    - - 20.2423
+      - 1.9165
+    - - 20.2853
+      - 2.1219
+    - - 20.3113
+      - 2.3303
+    - - 20.32
+      - 2.54
+  - - - 20.32
+      - 25.4
+    - - 20.3113
+      - 25.6097
+    - - 20.2853
+      - 25.8181
+    - - 20.2423
+      - 26.0235
+    - - 20.1824
+      - 26.2247
+    - - 20.106
+      - 26.4203
+    - - 20.0138
+      - 26.6089
+    - - 19.9064
+      - 26.7892
+    - - 19.7844
+      - 26.9601
+    - - 19.6487
+      - 27.1203
+    - - 19.5003
+      - 27.2687
+    - - 19.3401
+      - 27.4044
+    - - 19.1692
+      - 27.5264
+    - - 18.9889
+      - 27.6338
+    - - 18.8003
+      - 27.726
+    - - 18.6047
+      - 27.8024
+    - - 18.4035
+      - 27.8623
+    - - 18.1981
+      - 27.9053
+    - - 17.9897
+      - 27.9313
+    - - 17.78
+      - 27.94
+  - - - 20.32
+      - 25.4
+    - - 20.32
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 3.175
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 17.145
+    y: 26.035
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 17.145
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.175
+    y: 26.035
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 6.604
+    y: 1.905
+  - reference: CN1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 9.144
+    y: 1.905
+  - reference: CN1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.684
+    y: 1.905
+  - reference: CN1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.224
+    y: 1.905
+# END generated CAD

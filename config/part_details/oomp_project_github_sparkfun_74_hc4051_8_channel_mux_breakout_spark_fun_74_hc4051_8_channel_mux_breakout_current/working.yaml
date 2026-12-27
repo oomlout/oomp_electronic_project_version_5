@@ -1,0 +1,287 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: 74_hc4051_8_channel_mux_breakout
+project_github_user: sparkfun
+project_github_repository: 74HC4051_8-Channel_Mux_Breakout
+project_github_url: https://github.com/sparkfun/74HC4051_8-Channel_Mux_Breakout
+project_git_url: https://github.com/sparkfun/74HC4051_8-Channel_Mux_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun-74HC4051-8-Channel-Mux-Breakout
+project_file_path: Hardware/SparkFun-74HC4051-8-Channel-Mux-Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_74_hc4051_8_channel_mux_breakout
+taxonomy_7: current
+project_board: spark_fun_74_hc4051_8_channel_mux_breakout
+project_board_name: Spark Fun 74 HC4051 8 Channel Mux Breakout
+project_board_url: https://github.com/sparkfun/74HC4051_8-Channel_Mux_Breakout/blob/master/Hardware/SparkFun-74HC4051-8-Channel-Mux-Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2666ac6e260cee0f5ac6061477409a4f9c4db0ccfb72e87ff70900df3af343e8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: aa8977d64d72c225527e04c8ea9e8ed56438b2733a6d4f10b87a0a5afde76ce1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: VEE-GND
+    footprint: working-import-fps:PAD-JUMPER-2-NC_BY_PASTE_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:DHVQFN-16-2.5X3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X11
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X08_ROUND
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 27.94
+  - - - 0.0
+      - 27.94
+    - - 12.7
+      - 27.94
+  - - - 12.7
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 12.7
+      - 27.94
+    - - 12.7
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 6.35
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 6.35
+    y: 25.4
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Y7
+    net: Y7
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 26.67
+  - reference: J1
+    pin: '2'
+    name: Y6
+    net: Y6
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 24.13
+  - reference: J1
+    pin: '3'
+    name: Y5
+    net: Y5
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 21.59
+  - reference: J1
+    pin: '4'
+    name: Y4
+    net: Y4
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 19.05
+  - reference: J1
+    pin: '5'
+    name: Y3
+    net: Y3
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 16.51
+  - reference: J1
+    pin: '6'
+    name: Y2
+    net: Y2
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 13.97
+  - reference: J1
+    pin: '7'
+    name: Y1
+    net: Y1
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 11.43
+  - reference: J1
+    pin: '8'
+    name: Y0
+    net: Y0
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 8.89
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.43
+    y: 6.35
+  - reference: J1
+    pin: '10'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.43
+    y: 3.81
+  - reference: J1
+    pin: '11'
+    name: VEE
+    net: VEE
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 1.27
+  - reference: J2
+    pin: '1'
+    name: ~{E}
+    net: ~{E}
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 21.59
+  - reference: J2
+    pin: '2'
+    name: S2
+    net: S2
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 19.05
+  - reference: J2
+    pin: '3'
+    name: S1
+    net: S1
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 16.51
+  - reference: J2
+    pin: '4'
+    name: S0
+    net: S0
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 13.97
+  - reference: J2
+    pin: '5'
+    name: Z
+    net: Z
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 11.43
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 8.89
+  - reference: J2
+    pin: '7'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.27
+    y: 6.35
+  - reference: J2
+    pin: '8'
+    name: VEE
+    net: VEE
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 3.81
+# END generated CAD

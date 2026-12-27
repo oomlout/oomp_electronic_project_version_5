@@ -1,0 +1,300 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: apds_9960_rgb_and_gesture_sensor
+project_github_user: sparkfun
+project_github_repository: APDS-9960_RGB_and_Gesture_Sensor
+project_github_url: https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor
+project_git_url: https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Kicad
+project_file_basename: SparkFun_APDS-9960_RGB_and_Gesture_Sensor
+project_file_path: Hardware/Kicad/SparkFun_APDS-9960_RGB_and_Gesture_Sensor
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_apds_9960_rgb_and_gesture_sensor
+taxonomy_7: current
+project_board: spark_fun_apds_9960_rgb_and_gesture_sensor
+project_board_name: Spark Fun APDS 9960 RGB and Gesture Sensor
+project_board_url: https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor/blob/master/Hardware/Kicad/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  - sym-lib-table
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency APDS_9960.pretty'
+  - 'sym-lib-table: unavailable local dependency sparkfun_apds_9960.lib'
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1392f8f0b73533aef125602d062d72947f70706f2b99028b88d74391687a4754
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6bc52f01931d7ba9ef2c91b58a1dee3c6dca4b510c4e9ca4c9969a9e61638a85
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SJ2
+    value: SOLDERJUMPERNC
+    footprint: APDS_9960:SJ_2S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: APDS-9960
+    footprint: APDS_9960:APDS-9960
+    side: front
+    status: matched
+    oomp_id: electronic_sensor_apds_9960_broadcom_apds_9960
+    candidate: null
+  - reference: C1
+    value: 100uF
+    footprint: APDS_9960:c_2917
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: APDS_9960:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: APDS_9960:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: JP1
+    value: M06SIP
+    footprint: APDS_9960:1X06
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: APDS_9960:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 4.7k
+    footprint: APDS_9960:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R3
+    value: 4.7k
+    footprint: APDS_9960:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: SJ1
+    value: SOLDERJUMPER_2WAYPASTE1&2&3
+    footprint: APDS_9960:SJ_3_PASTE1&2&3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 127.0
+  - 76.2
+  outline:
+  - - - 1.016
+      - 0.0
+    - - 0.9321
+      - 0.0035
+    - - 0.8488
+      - 0.0139
+    - - 0.7666
+      - 0.0311
+    - - 0.6861
+      - 0.055
+    - - 0.6079
+      - 0.0856
+    - - 0.5324
+      - 0.1225
+    - - 0.4603
+      - 0.1654
+    - - 0.392
+      - 0.2142
+    - - 0.3279
+      - 0.2685
+    - - 0.2685
+      - 0.3279
+    - - 0.2142
+      - 0.392
+    - - 0.1654
+      - 0.4603
+    - - 0.1225
+      - 0.5324
+    - - 0.0856
+      - 0.6079
+    - - 0.055
+      - 0.6861
+    - - 0.0311
+      - 0.7666
+    - - 0.0139
+      - 0.8488
+    - - 0.0035
+      - 0.9321
+    - - 0.0
+      - 1.016
+  - - - 15.24
+      - 1.016
+    - - 15.2365
+      - 0.9321
+    - - 15.2261
+      - 0.8488
+    - - 15.2089
+      - 0.7666
+    - - 15.185
+      - 0.6861
+    - - 15.1544
+      - 0.6079
+    - - 15.1175
+      - 0.5324
+    - - 15.0746
+      - 0.4603
+    - - 15.0258
+      - 0.392
+    - - 14.9715
+      - 0.3279
+    - - 14.9121
+      - 0.2685
+    - - 14.848
+      - 0.2142
+    - - 14.7797
+      - 0.1654
+    - - 14.7076
+      - 0.1225
+    - - 14.6321
+      - 0.0856
+    - - 14.5539
+      - 0.055
+    - - 14.4734
+      - 0.0311
+    - - 14.3912
+      - 0.0139
+    - - 14.3079
+      - 0.0035
+    - - 14.224
+      - 0.0
+  - - - 14.732
+      - 20.32
+    - - 15.24
+      - 19.812
+  - - - 0.508
+      - 20.32
+    - - 0.0
+      - 19.812
+  - - - 0.0
+      - 1.016
+    - - 0.0
+      - 19.812
+  - - - 0.508
+      - 20.32
+    - - 14.732
+      - 20.32
+  - - - 15.24
+      - 19.812
+    - - 15.24
+      - 1.016
+  - - - 14.224
+      - 0.0
+    - - 1.016
+      - 0.0
+  holes:
+  - reference: STANDOFF1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 12.7
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '6'
+    name: /INT
+    net: /INT
+    description: Interrupt (inferred)
+    side: front
+    x: 13.97
+    y: 19.05
+  - reference: JP1
+    pin: '5'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.43
+    y: 19.05
+  - reference: JP1
+    pin: '4'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 8.89
+    y: 19.05
+  - reference: JP1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 19.05
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 19.05
+  - reference: JP1
+    pin: '1'
+    name: /VL
+    net: /VL
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+# END generated CAD

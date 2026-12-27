@@ -1,0 +1,285 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_reed_switch
+project_github_user: sparkfun
+project_github_repository: LilyPad_Reed_Switch
+project_github_url: https://github.com/sparkfun/LilyPad_Reed_Switch
+project_git_url: https://github.com/sparkfun/LilyPad_Reed_Switch.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad-reed
+project_file_path: Hardware/LilyPad-reed
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets and uses the converted references.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_reed
+taxonomy_7: current
+project_board: lily_pad_reed
+project_board_name: Lily Pad reed
+project_board_url: https://github.com/sparkfun/LilyPad_Reed_Switch/blob/master/Hardware/LilyPad-reed.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13343'
+  title: SparkFun LilyPad Reed Switch
+  product_url: https://www.sparkfun.com/products/13343
+connector_overrides:
+  SLIDEOFF0:
+    include: true
+    pins:
+      '1':
+        name: S1.2
+        description: Reed switch contact
+  SLIDEON0:
+    include: true
+    pins:
+      '1':
+        name: S1.1
+        description: Reed switch contact
+project_board_features:
+- footprint: working-import-fps:PETAL-MEDIUM-2SIDE
+  reason: Plated sewing contacts in the board.
+  references:
+  - SLIDEOFF0
+  common_net: true
+- footprint: working-import-fps:PETAL-MEDIUM-2SIDE_1
+  reason: Plated sewing contacts in the board.
+  references:
+  - SLIDEON0
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b627e5d7e9b6daa3b928810cb6caa240ded76fd40687e3fd60ceb57b6256f3fa
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5c573babc569eddfb7aeb59067abbf5d05b58f2a9b0a77f8c6613f5f1400993e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S1
+    value: REED
+    footprint: working-import-fps:REED_SWITCH_PLASTIC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 7.6
+  height: 33.38
+  thickness: 1.6
+  origin:
+  - 206.1945
+  - 131.8111
+  outline:
+  - - - 0.0
+      - 3.8
+    - - 0.0
+      - 29.58
+  - - - 0.0
+      - 3.8
+    - - 0.013
+      - 3.4862
+    - - 0.0518
+      - 3.1745
+    - - 0.1163
+      - 2.8672
+    - - 0.2059
+      - 2.5661
+    - - 0.3201
+      - 2.2736
+    - - 0.458
+      - 1.9914
+    - - 0.6188
+      - 1.7216
+    - - 0.8013
+      - 1.466
+    - - 1.0042
+      - 1.2263
+    - - 1.2263
+      - 1.0042
+    - - 1.466
+      - 0.8013
+    - - 1.7216
+      - 0.6188
+    - - 1.9914
+      - 0.458
+    - - 2.2736
+      - 0.3201
+    - - 2.5661
+      - 0.2059
+    - - 2.8672
+      - 0.1163
+    - - 3.1745
+      - 0.0518
+    - - 3.4862
+      - 0.013
+    - - 3.8
+      - 0.0
+    - - 3.8
+      - 0.0
+    - - 4.1138
+      - 0.013
+    - - 4.4255
+      - 0.0518
+    - - 4.7328
+      - 0.1163
+    - - 5.0339
+      - 0.2059
+    - - 5.3264
+      - 0.3201
+    - - 5.6086
+      - 0.458
+    - - 5.8784
+      - 0.6188
+    - - 6.134
+      - 0.8013
+    - - 6.3737
+      - 1.0042
+    - - 6.5958
+      - 1.2263
+    - - 6.7987
+      - 1.466
+    - - 6.9812
+      - 1.7216
+    - - 7.142
+      - 1.9914
+    - - 7.2799
+      - 2.2736
+    - - 7.3941
+      - 2.5661
+    - - 7.4837
+      - 2.8672
+    - - 7.5482
+      - 3.1745
+    - - 7.587
+      - 3.4862
+    - - 7.6
+      - 3.8
+  - - - 7.6
+      - 3.8
+    - - 7.6
+      - 29.58
+  - - - 7.6
+      - 29.58
+    - - 7.587
+      - 29.8938
+    - - 7.5482
+      - 30.2055
+    - - 7.4837
+      - 30.5128
+    - - 7.3941
+      - 30.8139
+    - - 7.2799
+      - 31.1064
+    - - 7.142
+      - 31.3886
+    - - 6.9812
+      - 31.6584
+    - - 6.7987
+      - 31.914
+    - - 6.5958
+      - 32.1537
+    - - 6.3737
+      - 32.3758
+    - - 6.134
+      - 32.5787
+    - - 5.8784
+      - 32.7612
+    - - 5.6086
+      - 32.922
+    - - 5.3264
+      - 33.0599
+    - - 5.0339
+      - 33.1741
+    - - 4.7328
+      - 33.2637
+    - - 4.4255
+      - 33.3282
+    - - 4.1138
+      - 33.367
+    - - 3.8
+      - 33.38
+    - - 3.8
+      - 33.38
+    - - 3.4862
+      - 33.367
+    - - 3.1745
+      - 33.3282
+    - - 2.8672
+      - 33.2637
+    - - 2.5661
+      - 33.1741
+    - - 2.2736
+      - 33.0599
+    - - 1.9914
+      - 32.922
+    - - 1.7216
+      - 32.7612
+    - - 1.466
+      - 32.5787
+    - - 1.2263
+      - 32.3758
+    - - 1.0042
+      - 32.1537
+    - - 0.8013
+      - 31.914
+    - - 0.6188
+      - 31.6584
+    - - 0.458
+      - 31.3886
+    - - 0.3201
+      - 31.1064
+    - - 0.2059
+      - 30.8139
+    - - 0.1163
+      - 30.5128
+    - - 0.0518
+      - 30.2055
+    - - 0.013
+      - 29.8938
+    - - 0.0
+      - 29.58
+  holes: []
+  pins:
+  - reference: SLIDEOFF0
+    pin: '1'
+    name: S1.2
+    net: N$1
+    description: Reed switch contact
+    side: front
+    x: 3.8
+    y: 29.771
+  - reference: SLIDEON0
+    pin: '1'
+    name: S1.1
+    net: N$2
+    description: Reed switch contact
+    side: front
+    x: 3.8
+    y: 3.609
+# END generated CAD

@@ -1,0 +1,390 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_led_backpacks
+project_github_user: adafruit
+project_github_repository: Adafruit-LED-Backpacks
+project_github_url: https://github.com/adafruit/Adafruit-LED-Backpacks
+project_git_url: https://github.com/adafruit/Adafruit-LED-Backpacks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 16x8 Monochrome LED Backpack
+project_file_path: Adafruit 16x8 Monochrome LED Backpack
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_16x8_monochrome_led_backpack
+taxonomy_7: current
+project_board: adafruit_16x8_monochrome_led_backpack
+project_board_name: Adafruit 16x8 Monochrome LED Backpack
+project_board_url: https://github.com/adafruit/Adafruit-LED-Backpacks/blob/master/Adafruit%2016x8%20Monochrome%20LED%20Backpack.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 990bb3b68d621b97f59cb34d3f04eab10a4b7678dd79295dc8f92a837e708d77
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 39d5cc446e352d6fa986ad920ef47d80123600978e6e9f8e8ac2bc942810b54e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U2
+    value: 28-SOIC
+    footprint: working-import-fps:SOP28_300MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: CN1
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:SEGMENT_BL-M12A881UR
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: ''
+    footprint: working-import-fps:SEGMENT_BL-M12A881UR
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 72.39
+  height: 32.004
+  thickness: 1.6
+  origin:
+  - 173.7995
+  - 132.4991
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 29.464
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 69.85
+      - 0.0
+  - - - 2.54
+      - 32.004
+    - - 2.3302
+      - 31.9953
+    - - 2.1219
+      - 31.9694
+    - - 1.9165
+      - 31.9263
+    - - 1.7153
+      - 31.8664
+    - - 1.5197
+      - 31.7901
+    - - 1.3311
+      - 31.6979
+    - - 1.1508
+      - 31.5904
+    - - 0.9799
+      - 31.4684
+    - - 0.8197
+      - 31.3327
+    - - 0.6713
+      - 31.1843
+    - - 0.5356
+      - 31.0241
+    - - 0.4136
+      - 30.8532
+    - - 0.3061
+      - 30.6729
+    - - 0.2139
+      - 30.4843
+    - - 0.1376
+      - 30.2887
+    - - 0.0777
+      - 30.0875
+    - - 0.0346
+      - 29.8821
+    - - 0.0087
+      - 29.6738
+    - - 0.0
+      - 29.464
+  - - - 69.85
+      - 0.0
+    - - 70.0598
+      - 0.0087
+    - - 70.2681
+      - 0.0346
+    - - 70.4735
+      - 0.0777
+    - - 70.6747
+      - 0.1376
+    - - 70.8703
+      - 0.2139
+    - - 71.0589
+      - 0.3061
+    - - 71.2392
+      - 0.4136
+    - - 71.4101
+      - 0.5356
+    - - 71.5703
+      - 0.6713
+    - - 71.7187
+      - 0.8197
+    - - 71.8544
+      - 0.9799
+    - - 71.9764
+      - 1.1508
+    - - 72.0839
+      - 1.3311
+    - - 72.1761
+      - 1.5197
+    - - 72.2524
+      - 1.7153
+    - - 72.3123
+      - 1.9165
+    - - 72.3554
+      - 2.1219
+    - - 72.3813
+      - 2.3302
+    - - 72.39
+      - 2.54
+  - - - 69.85
+      - 32.004
+    - - 2.54
+      - 32.004
+  - - - 72.39
+      - 2.54
+    - - 72.39
+      - 29.464
+  - - - 72.39
+      - 29.464
+    - - 72.3813
+      - 29.6738
+    - - 72.3554
+      - 29.8821
+    - - 72.3123
+      - 30.0875
+    - - 72.2524
+      - 30.2887
+    - - 72.1761
+      - 30.4843
+    - - 72.0839
+      - 30.6729
+    - - 71.9764
+      - 30.8532
+    - - 71.8544
+      - 31.0241
+    - - 71.7187
+      - 31.1843
+    - - 71.5703
+      - 31.3327
+    - - 71.4101
+      - 31.4684
+    - - 71.2392
+      - 31.5904
+    - - 71.0589
+      - 31.6979
+    - - 70.8703
+      - 31.7901
+    - - 70.6747
+      - 31.8664
+    - - 70.4735
+      - 31.9263
+    - - 70.2681
+      - 31.9694
+    - - 70.0598
+      - 31.9953
+    - - 69.85
+      - 32.004
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 1.905
+    y: 2.032
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 70.485
+    y: 29.972
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 70.485
+    y: 2.032
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 1.905
+    y: 29.972
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 70.485
+    y: 12.192
+  - reference: CN1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 70.485
+    y: 14.732
+  - reference: CN1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 70.485
+    y: 17.272
+  - reference: CN1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 70.485
+    y: 19.812
+# END generated CAD

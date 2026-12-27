@@ -1,0 +1,362 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: tsl2561_breakout_board_pcb
+project_github_user: adafruit
+project_github_repository: TSL2561-breakout-board-PCB
+project_github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+project_git_url: https://github.com/adafruit/TSL2561-breakout-board-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: TSL2561 Stemma
+project_file_path: TSL2561 Stemma
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: tsl2561_stemma
+taxonomy_7: current
+project_board: tsl2561_stemma
+project_board_name: TSL2561 STEMMA
+project_board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561%20Stemma.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ecfe5432e48153e96fae4ee8b85dcf6409a1ae66a2be8a6a626caa580de1ed78
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0eef6421753c1c134f8ca087675ae0cf9465817ee2f0fc6741cf5a0ee0680e26
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: MIC5225-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: STEMMA_I2C_RASMT
+    footprint: working-import-fps:JSTPH4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: TSL2561
+    footprint: working-import-fps:TSL2561_FN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: 2N7002D
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 135.8011
+  outline:
+  - - - 25.4
+      - 12.7
+    - - 25.3566
+      - 13.7488
+    - - 25.2268
+      - 14.7904
+    - - 25.0114
+      - 15.8177
+    - - 24.7119
+      - 16.8237
+    - - 24.3303
+      - 17.8015
+    - - 23.8693
+      - 18.7445
+    - - 23.332
+      - 19.6462
+    - - 22.7221
+      - 20.5005
+    - - 22.0437
+      - 21.3015
+    - - 21.3015
+      - 22.0437
+    - - 20.5005
+      - 22.7221
+    - - 19.6462
+      - 23.332
+    - - 18.7445
+      - 23.8693
+    - - 17.8015
+      - 24.3303
+    - - 16.8237
+      - 24.7119
+    - - 15.8177
+      - 25.0114
+    - - 14.7904
+      - 25.2268
+    - - 13.7488
+      - 25.3566
+    - - 12.7
+      - 25.4
+    - - 12.7
+      - 25.4
+    - - 11.6512
+      - 25.3566
+    - - 10.6096
+      - 25.2268
+    - - 9.5823
+      - 25.0114
+    - - 8.5763
+      - 24.7119
+    - - 7.5985
+      - 24.3303
+    - - 6.6555
+      - 23.8693
+    - - 5.7538
+      - 23.332
+    - - 4.8995
+      - 22.7221
+    - - 4.0985
+      - 22.0437
+    - - 3.3563
+      - 21.3015
+    - - 2.6779
+      - 20.5005
+    - - 2.068
+      - 19.6462
+    - - 1.5307
+      - 18.7445
+    - - 1.0697
+      - 17.8015
+    - - 0.6881
+      - 16.8237
+    - - 0.3886
+      - 15.8177
+    - - 0.1732
+      - 14.7904
+    - - 0.0434
+      - 13.7488
+    - - 0.0
+      - 12.7
+    - - 0.0
+      - 12.7
+    - - 0.0434
+      - 11.6512
+    - - 0.1732
+      - 10.6096
+    - - 0.3886
+      - 9.5823
+    - - 0.6881
+      - 8.5763
+    - - 1.0697
+      - 7.5985
+    - - 1.5307
+      - 6.6555
+    - - 2.068
+      - 5.7538
+    - - 2.6779
+      - 4.8995
+    - - 3.3563
+      - 4.0985
+    - - 4.0985
+      - 3.3563
+    - - 4.8995
+      - 2.6779
+    - - 5.7538
+      - 2.068
+    - - 6.6555
+      - 1.5307
+    - - 7.5985
+      - 1.0697
+    - - 8.5763
+      - 0.6881
+    - - 9.5823
+      - 0.3886
+    - - 10.6096
+      - 0.1732
+    - - 11.6512
+      - 0.0434
+    - - 12.7
+      - 0.0
+    - - 12.7
+      - 0.0
+    - - 13.7488
+      - 0.0434
+    - - 14.7904
+      - 0.1732
+    - - 15.8177
+      - 0.3886
+    - - 16.8237
+      - 0.6881
+    - - 17.8015
+      - 1.0697
+    - - 18.7445
+      - 1.5307
+    - - 19.6462
+      - 2.068
+    - - 20.5005
+      - 2.6779
+    - - 21.3015
+      - 3.3563
+    - - 22.0437
+      - 4.0985
+    - - 22.7221
+      - 4.8995
+    - - 23.332
+      - 5.7538
+    - - 23.8693
+      - 6.6555
+    - - 24.3303
+      - 7.5985
+    - - 24.7119
+      - 8.5763
+    - - 25.0114
+      - 9.5823
+    - - 25.2268
+      - 10.6096
+    - - 25.3566
+      - 11.6512
+    - - 25.4
+      - 12.7
+  holes:
+  - reference: GND_PAD0
+    role: shield_mount
+    x: 3.6241
+    y: 18.034
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: SCL_PAD0
+    role: shield_mount
+    x: 3.6241
+    y: 7.366
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: VIN_PAD0
+    role: shield_mount
+    x: 21.7759
+    y: 18.034
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: SDA_PAD0
+    role: shield_mount
+    x: 21.7759
+    y: 7.366
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 22.86
+    y: 12.7
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.54
+    y: 12.7
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.7
+    y: 8.907
+  - reference: X1
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.7
+    y: 8.907
+  - reference: X1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 13.7
+    y: 8.907
+  - reference: X1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.7
+    y: 8.907
+  - reference: X1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.0
+    y: 3.707
+  - reference: X1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 18.4
+    y: 3.707
+# END generated CAD

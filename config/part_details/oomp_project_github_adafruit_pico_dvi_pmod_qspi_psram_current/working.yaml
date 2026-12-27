@@ -1,0 +1,447 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: pico_dvi
+project_github_user: adafruit
+project_github_repository: PicoDVI
+project_github_url: https://github.com/adafruit/PicoDVI
+project_git_url: https://github.com/adafruit/PicoDVI.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/pmod_qspi_psram
+project_file_basename: pmod_qspi_psram
+project_file_path: hardware/pmod_qspi_psram/pmod_qspi_psram
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pmod_qspi_psram
+taxonomy_7: current
+project_board: pmod_qspi_psram
+project_board_name: pmod qspi psram
+project_board_url: https://github.com/adafruit/PicoDVI/blob/master/hardware/pmod_qspi_psram/pmod_qspi_psram.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency ../board/picodvi.pretty'
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e849902bf130a9017cab638a1c38d1276c22f5ee06133ec59854fa92ab2b0ace
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 78832531851dfa88d2e8ec47edb5d22247ed41fdf8f5b95fba7dab5687d56a23
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: 2.54mm_2x06
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: picodvi:SW_SPST_PTS815
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: picodvi:SW_SPST_PTS815
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LY68L6400
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 19.0
+  height: 16.75
+  thickness: 1.6
+  origin:
+  - 110.4
+  - 90.0
+  outline:
+  - - - 1.0
+      - 0.0
+    - - 0.9174
+      - 0.0034
+    - - 0.8354
+      - 0.0136
+    - - 0.7545
+      - 0.0306
+    - - 0.6753
+      - 0.0542
+    - - 0.5983
+      - 0.0842
+    - - 0.5241
+      - 0.1205
+    - - 0.4531
+      - 0.1628
+    - - 0.3858
+      - 0.2109
+    - - 0.3227
+      - 0.2643
+    - - 0.2643
+      - 0.3227
+    - - 0.2109
+      - 0.3858
+    - - 0.1628
+      - 0.4531
+    - - 0.1205
+      - 0.5241
+    - - 0.0842
+      - 0.5983
+    - - 0.0542
+      - 0.6753
+    - - 0.0306
+      - 0.7545
+    - - 0.0136
+      - 0.8354
+    - - 0.0034
+      - 0.9174
+    - - 0.0
+      - 1.0
+  - - - 0.0
+      - 15.75
+    - - 0.0034
+      - 15.8326
+    - - 0.0136
+      - 15.9146
+    - - 0.0306
+      - 15.9955
+    - - 0.0542
+      - 16.0747
+    - - 0.0842
+      - 16.1517
+    - - 0.1205
+      - 16.2259
+    - - 0.1628
+      - 16.2969
+    - - 0.2109
+      - 16.3642
+    - - 0.2643
+      - 16.4273
+    - - 0.3227
+      - 16.4857
+    - - 0.3858
+      - 16.5391
+    - - 0.4531
+      - 16.5872
+    - - 0.5241
+      - 16.6295
+    - - 0.5983
+      - 16.6658
+    - - 0.6753
+      - 16.6958
+    - - 0.7545
+      - 16.7194
+    - - 0.8354
+      - 16.7364
+    - - 0.9174
+      - 16.7466
+    - - 1.0
+      - 16.75
+  - - - 18.0
+      - 16.75
+    - - 18.0826
+      - 16.7466
+    - - 18.1646
+      - 16.7364
+    - - 18.2455
+      - 16.7194
+    - - 18.3247
+      - 16.6958
+    - - 18.4017
+      - 16.6658
+    - - 18.4759
+      - 16.6295
+    - - 18.5469
+      - 16.5872
+    - - 18.6142
+      - 16.5391
+    - - 18.6773
+      - 16.4857
+    - - 18.7357
+      - 16.4273
+    - - 18.7891
+      - 16.3642
+    - - 18.8372
+      - 16.2969
+    - - 18.8795
+      - 16.2259
+    - - 18.9158
+      - 16.1517
+    - - 18.9458
+      - 16.0747
+    - - 18.9694
+      - 15.9955
+    - - 18.9864
+      - 15.9146
+    - - 18.9966
+      - 15.8326
+    - - 19.0
+      - 15.75
+  - - - 19.0
+      - 1.0
+    - - 18.9966
+      - 0.9174
+    - - 18.9864
+      - 0.8354
+    - - 18.9694
+      - 0.7545
+    - - 18.9458
+      - 0.6753
+    - - 18.9158
+      - 0.5983
+    - - 18.8795
+      - 0.5241
+    - - 18.8372
+      - 0.4531
+    - - 18.7891
+      - 0.3858
+    - - 18.7357
+      - 0.3227
+    - - 18.6773
+      - 0.2643
+    - - 18.6142
+      - 0.2109
+    - - 18.5469
+      - 0.1628
+    - - 18.4759
+      - 0.1205
+    - - 18.4017
+      - 0.0842
+    - - 18.3247
+      - 0.0542
+    - - 18.2455
+      - 0.0306
+    - - 18.1646
+      - 0.0136
+    - - 18.0826
+      - 0.0034
+    - - 18.0
+      - 0.0
+  - - - 0.0
+      - 15.75
+    - - 0.0
+      - 1.0
+  - - - 18.0
+      - 16.75
+    - - 1.0
+      - 16.75
+  - - - 19.0
+      - 1.0
+    - - 19.0
+      - 15.75
+  - - - 1.0
+      - 0.0
+    - - 18.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /SD0
+    net: /SD0
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 2.0
+  - reference: J1
+    pin: '2'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 2.06
+    y: 2.0
+  - reference: J1
+    pin: '3'
+    name: /SD1
+    net: /SD1
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 4.54
+  - reference: J1
+    pin: '4'
+    name: /~CS~
+    net: /~CS~
+    description: Chip select (inferred)
+    side: front
+    x: 2.06
+    y: 4.54
+  - reference: J1
+    pin: '5'
+    name: /SD2
+    net: /SD2
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 7.08
+  - reference: J1
+    pin: '6'
+    name: /BUTTON_B
+    net: /BUTTON_B
+    description: PCB net, function unverified
+    side: front
+    x: 2.06
+    y: 7.08
+  - reference: J1
+    pin: '7'
+    name: /SD3
+    net: /SD3
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 9.62
+  - reference: J1
+    pin: '8'
+    name: /BUTTON_A
+    net: /BUTTON_A
+    description: PCB net, function unverified
+    side: front
+    x: 2.06
+    y: 9.62
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.6
+    y: 12.16
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.06
+    y: 12.16
+  - reference: J1
+    pin: '11'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.6
+    y: 14.7
+  - reference: J1
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.06
+    y: 14.7
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.89
+    y: 14.75
+  - reference: J3
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.35
+    y: 14.75
+  - reference: J2
+    pin: '1'
+    name: /~CS~
+    net: /~CS~
+    description: Chip select (inferred)
+    side: front
+    x: 8.59
+    y: 14.7
+  - reference: J2
+    pin: '2'
+    name: /SD2
+    net: /SD2
+    description: PCB net, function unverified
+    side: front
+    x: 8.59
+    y: 12.16
+  - reference: J2
+    pin: '3'
+    name: /SD3
+    net: /SD3
+    description: PCB net, function unverified
+    side: front
+    x: 8.59
+    y: 9.62
+  - reference: J2
+    pin: '4'
+    name: /SD1
+    net: /SD1
+    description: PCB net, function unverified
+    side: front
+    x: 8.59
+    y: 7.08
+  - reference: J2
+    pin: '5'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 8.59
+    y: 4.54
+  - reference: J2
+    pin: '6'
+    name: /SD0
+    net: /SD0
+    description: PCB net, function unverified
+    side: front
+    x: 8.59
+    y: 2.0
+# END generated CAD

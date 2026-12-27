@@ -1,0 +1,323 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: mpr121_capacitive_touch_breakout
+project_github_user: sparkfun
+project_github_repository: MPR121_Capacitive_Touch_Breakout
+project_github_url: https://github.com/sparkfun/MPR121_Capacitive_Touch_Breakout
+project_git_url: https://github.com/sparkfun/MPR121_Capacitive_Touch_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: MPR121-Breakout-v13
+project_file_path: Hardware/MPR121-Breakout-v13
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: mpr121_breakout
+taxonomy_7: current
+project_board: mpr121_breakout
+project_board_name: MPR121 Breakout
+project_board_url: https://github.com/sparkfun/MPR121_Capacitive_Touch_Breakout/blob/master/Hardware/MPR121-Breakout-v13.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 141ebfa1150a15199e9bd6024bc5f3ff241690544f2bf099acf245781019e91b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f9893f0f153a2afce8ba816662134a57f1932c64a3e206a8b972c0d2a09d4df8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP1
+    value: ADDR
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP2
+    value: I2C
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP5
+    value: GND
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R1
+    value: 75k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_75000_ohm
+    candidate: null
+  - reference: IC1
+    value: MPR121
+    footprint: working-import-fps:QFN-20-0.4MM-V2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: 3.3V
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP3
+    value: Electrodes
+    footprint: working-import-fps:1X12
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 133.2611
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 0.0
+      - 30.48
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 30.48
+  - - - 20.32
+      - 30.48
+    - - 0.0
+      - 30.48
+  holes: []
+  pins:
+  - reference: JP9
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.9558
+    y: 26.5176
+  - reference: JP1
+    pin: '1'
+    name: ADDR
+    net: ADDR
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP2
+    pin: '1'
+    name: ~{IRQ}
+    net: ~{IRQ}
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP2
+    pin: '2'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP4
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP8
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.8938
+    y: 1.524
+  - reference: JP3
+    pin: '1'
+    name: ELE11
+    net: ELE11
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: JP3
+    pin: '2'
+    name: ELE10
+    net: ELE10
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP3
+    pin: '3'
+    name: ELE9
+    net: ELE9
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 6.35
+  - reference: JP3
+    pin: '4'
+    name: ELE8
+    net: ELE8
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: JP3
+    pin: '5'
+    name: ELE7
+    net: ELE7
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: JP3
+    pin: '6'
+    name: ELE6
+    net: ELE6
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: JP3
+    pin: '7'
+    name: ELE5
+    net: ELE5
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: JP3
+    pin: '8'
+    name: ELE4
+    net: ELE4
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: JP3
+    pin: '9'
+    name: ELE3
+    net: ELE3
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: JP3
+    pin: '10'
+    name: ELE2
+    net: ELE2
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: JP3
+    pin: '11'
+    name: ELE1
+    net: ELE1
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 26.67
+  - reference: JP3
+    pin: '12'
+    name: ELE0
+    net: ELE0
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 29.21
+# END generated CAD

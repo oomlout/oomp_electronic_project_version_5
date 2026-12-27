@@ -1,0 +1,212 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_rgb_lcd_shield_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-RGB-LCD-shield-PCB
+project_github_url: https://github.com/adafruit/Adafruit-RGB-LCD-shield-PCB
+project_git_url: https://github.com/adafruit/Adafruit-RGB-LCD-shield-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit RGB LCD Shield Rev B
+project_file_path: Adafruit RGB LCD Shield Rev B
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rgb_lcd_shield_rev_b
+taxonomy_7: current
+project_board: rgb_lcd_shield_rev_b
+project_board_name: RGB LCD Shield Rev B
+project_board_url: https://github.com/adafruit/Adafruit-RGB-LCD-shield-PCB/blob/master/Adafruit%20RGB%20LCD%20Shield%20Rev%20B.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 29b8c0062218a077d5d6f6feedf9b96406c90f0b724511df79356fe5fb00d03b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 42223dcba582ad0fb15525fd413ba1e432e8d91d8b5f32d4ab766f89b8776f0a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: BLUE0
+    value: '220'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RED0
+    value: '220'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_220_ohm
+    candidate: null
+  - reference: DOWN0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: HD44780LCD_RGBLONGPINS
+    footprint: working-import-fps:LCD1602-RGB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RIGHT0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: SELECT0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LEFT0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TM1
+    value: 10K
+    footprint: working-import-fps:RTRIM3314J
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: MCP23017SS
+    footprint: working-import-fps:SSOP28
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4.7K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: GRN0
+    value: '330'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UP0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ARDUINOR3-NOIOREF-NOTEXT
+    footprint: working-import-fps:ARDUINOR3-NOTEXT-NOIOREF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET0
+    value: 6mm
+    footprint: working-import-fps:6MMX6MM_TACTILE_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 80.772
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 169.6085
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 53.34
+  - - - 0.0
+      - 53.34
+    - - 80.772
+      - 53.34
+  - - - 80.772
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 80.772
+      - 53.34
+    - - 80.772
+      - 0.0
+  holes:
+  - reference: U$1
+    role: locating
+    x: 2.886
+    y: 5.328
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 2.886
+    y: 36.328
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 77.886
+    y: 5.328
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 77.886
+    y: 36.328
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins: []
+# END generated CAD

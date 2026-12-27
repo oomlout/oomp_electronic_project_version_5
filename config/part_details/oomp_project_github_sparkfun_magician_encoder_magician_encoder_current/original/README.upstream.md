@@ -1,0 +1,23 @@
+Magician Chassis Encoder
+==================
+
+Reflectance based wheel encoder for use with the Magician chassis; supported by the RedBot Library.
+
+[![Magician Chassis Encoder](https://cdn.sparkfun.com/assets/parts/9/2/9/1/12617-01.jpg)  
+*Magician Chassis Encoder*](https://www.sparkfun.com/products/12617)
+
+Design files and firmware files for the [Magician Chassis Encoder](https://www.sparkfun.com/products/12617).
+
+Repository Contents
+-------------------
+
+* **/hardware** - Eagle PCB layout files
+* **/Production Files** - Files to support SparkFun production
+
+
+License Information
+-------------------
+
+All contents of this repository are released under [Creative Commons Share-alike 3.0](http://creativecommons.org/licenses/by-sa/3.0/).
+
+Authors: Mike Hord @ SparkFun Electonics

@@ -1,0 +1,250 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_low_profile_micro_sd_to_sd_adapter_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Low-profile-microSD-to-SD-Adapter-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Low-profile-microSD-to-SD-Adapter-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Low-profile-microSD-to-SD-Adapter-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Pi SD Card Adapter
+project_file_path: Adafruit Pi SD Card Adapter
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pi_sd_card_adapter
+taxonomy_7: current
+project_board: adafruit_pi_sd_card_adapter
+project_board_name: Adafruit Pi SD Card Adapter
+project_board_url: https://github.com/adafruit/Adafruit-Low-profile-microSD-to-SD-Adapter-PCB/blob/master/Adafruit%20Pi%20SD%20Card%20Adapter.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c66f08aea1f364efce07315494189515bd76b760f97ef0e790b705ad8ae70594
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6528fba57fe88d656a812d308899fb4028e709db8da2ac55347900cab404ebdd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CN1
+    value: ''
+    footprint: working-import-fps:MICROSD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$2
+    value: SDCARD_PCBCARRIERTDOCU
+    footprint: working-import-fps:SDCARD_PCBCARRIER_DOCU
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 23.492
+  height: 16.6874
+  thickness: 1.6
+  origin:
+  - 198.2485
+  - 140.1574
+  outline:
+  - - - 0.0
+      - 0.5
+    - - 0.0
+      - 16.6874
+  - - - 0.0
+      - 0.5
+    - - 0.0017
+      - 0.4587
+    - - 0.0068
+      - 0.4177
+    - - 0.0153
+      - 0.3773
+    - - 0.0271
+      - 0.3377
+    - - 0.0421
+      - 0.2992
+    - - 0.0603
+      - 0.262
+    - - 0.0814
+      - 0.2265
+    - - 0.1054
+      - 0.1929
+    - - 0.1321
+      - 0.1614
+    - - 0.1614
+      - 0.1321
+    - - 0.1929
+      - 0.1054
+    - - 0.2265
+      - 0.0814
+    - - 0.262
+      - 0.0603
+    - - 0.2992
+      - 0.0421
+    - - 0.3377
+      - 0.0271
+    - - 0.3773
+      - 0.0153
+    - - 0.4177
+      - 0.0068
+    - - 0.4587
+      - 0.0017
+    - - 0.5
+      - 0.0
+  - - - 0.0
+      - 16.6874
+    - - 23.492
+      - 16.6874
+  - - - 19.746
+      - 0.0
+    - - 0.5
+      - 0.0
+  - - - 22.892
+      - 10.0
+    - - 23.492
+      - 10.0
+  - - - 22.892
+      - 11.8
+    - - 22.892
+      - 10.0
+  - - - 23.492
+      - 3.746
+    - - 19.746
+      - 0.0
+  - - - 23.492
+      - 10.0
+    - - 23.492
+      - 3.746
+  - - - 23.492
+      - 11.8
+    - - 22.892
+      - 11.8
+  - - - 23.492
+      - 16.6874
+    - - 23.492
+      - 11.8
+  holes: []
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: DAT2
+    net: DAT2
+    description: PCB net, function unverified
+    side: front
+    x: 13.826
+    y: 11.4234
+  - reference: CN1
+    pin: '2'
+    name: CD/DAT3
+    net: CD/DAT3
+    description: PCB net, function unverified
+    side: front
+    x: 12.726
+    y: 11.0234
+  - reference: CN1
+    pin: '3'
+    name: CMD
+    net: CMD
+    description: PCB net, function unverified
+    side: front
+    x: 11.626
+    y: 11.4234
+  - reference: CN1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.526
+    y: 11.8234
+  - reference: CN1
+    pin: '5'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 9.426
+    y: 11.4234
+  - reference: CN1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.326
+    y: 11.8234
+  - reference: CN1
+    pin: '7'
+    name: DAT0
+    net: DAT0
+    description: PCB net, function unverified
+    side: front
+    x: 7.226
+    y: 11.4234
+  - reference: CN1
+    pin: '8'
+    name: DAT1
+    net: DAT1
+    description: PCB net, function unverified
+    side: front
+    x: 6.126
+    y: 11.4234
+  - reference: CN1
+    pin: CD1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.826
+    y: 1.2234
+  - reference: CN1
+    pin: CD2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.826
+    y: 1.2234
+  - reference: CN1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.226
+    y: 14.3234
+  - reference: CN1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.426
+    y: 15.2234
+# END generated CAD

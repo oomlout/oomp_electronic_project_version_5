@@ -1,0 +1,7006 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_proto_tripler_pi_cowbell_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Proto-Tripler-PiCowbell-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Proto-Tripler-PiCowbell-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Proto-Tripler-PiCowbell-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Proto Tripler PiCowbell
+project_file_path: Adafruit Proto Tripler PiCowbell
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- CB1 uses the PICOWBELL_DUALSMTTHM footprint. The Eagle board and schematic agree on 160 mapped lands. Each Pico
+  position has four lands. Both S and T pairs are shown.
+- CB2 uses the PICOWBELL_DUALSMTTHM footprint. The Eagle board and schematic agree on 160 mapped lands. Each Pico
+  position has four lands. Both S and T pairs are shown.
+- CB3 uses the PICOWBELL_DUALSMTTHM footprint. The Eagle board and schematic agree on 160 mapped lands. Each Pico
+  position has four lands. Both S and T pairs are shown.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_proto_tripler_pi_cowbell
+taxonomy_7: current
+project_board: adafruit_proto_tripler_pi_cowbell
+project_board_name: Adafruit Proto Tripler Pi Cowbell
+project_board_url: https://github.com/adafruit/Adafruit-Proto-Tripler-PiCowbell-PCB/blob/main/Adafruit%20Proto%20Tripler%20PiCowbell.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '5967'
+  title: Adafruit Proto Tripler PiCowbell for Pico and PicoW
+  product_url: https://www.adafruit.com/product/5967
+connector_overrides:
+  CB1:
+    include: true
+    pins:
+      S1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB2.S1
+      S2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB2.S1
+      S3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB2.S3
+      S4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB2.S3
+      S6:
+        name: GND
+        description: Ground return
+      S5:
+        name: GND
+        description: Ground return
+      S8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB2.S7
+      S7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB2.S7
+      S10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB2.S10
+      S9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB2.S10
+      S12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB2.S11
+      S11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB2.S11
+      S14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB2.S13
+      S13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB2.S13
+      S16:
+        name: GND
+        description: Ground return
+      S15:
+        name: GND
+        description: Ground return
+      S18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB2.S17
+      S17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB2.S17
+      S20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB2.S19
+      S19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB2.S19
+      S22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB2.S21
+      S21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB2.S21
+      S24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB2.S23
+      S23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB2.S23
+      S26:
+        name: GND
+        description: Ground return
+      S25:
+        name: GND
+        description: Ground return
+      S28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB2.S27
+      S27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB2.S27
+      S30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB2.S29
+      S29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB2.S29
+      S32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB2.S31
+      S31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB2.S31
+      S34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB2.S33
+      S33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB2.S33
+      S36:
+        name: GND
+        description: Ground return
+      S35:
+        name: GND
+        description: Ground return
+      S38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB2.S37
+      S37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB2.S37
+      S40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB2.S39
+      S39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB2.S39
+      T1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB2.S1
+      T2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB2.S1
+      T3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB2.S3
+      T4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB2.S3
+      T5:
+        name: GND
+        description: Ground return
+      T6:
+        name: GND
+        description: Ground return
+      T7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB2.S7
+      T8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB2.S7
+      T9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB2.S10
+      T10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB2.S10
+      T11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB2.S11
+      T12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB2.S11
+      T13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB2.S13
+      T14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB2.S13
+      T15:
+        name: GND
+        description: Ground return
+      T16:
+        name: GND
+        description: Ground return
+      T17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB2.S17
+      T18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB2.S17
+      T19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB2.S19
+      T20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB2.S19
+      T21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB2.S21
+      T22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB2.S21
+      T23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB2.S23
+      T24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB2.S23
+      T25:
+        name: GND
+        description: Ground return
+      T26:
+        name: GND
+        description: Ground return
+      T27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB2.S27
+      T28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB2.S27
+      T29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB2.S29
+      T30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB2.S29
+      T31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB2.S31
+      T32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB2.S31
+      T33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB2.S33
+      T34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB2.S33
+      T35:
+        name: GND
+        description: Ground return
+      T36:
+        name: GND
+        description: Ground return
+      T37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB2.S37
+      T38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB2.S37
+      T39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB2.S39
+      T40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB2.S39
+      S41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB2.S41
+      S42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB2.S41
+      S43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB2.S43
+      S44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB2.S43
+      S45:
+        name: GND
+        description: Ground return
+      S46:
+        name: GND
+        description: Ground return
+      S47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB2.S47
+      S48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB2.S47
+      S49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB2.S49
+      S50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB2.S49
+      S51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB2.S51
+      S52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB2.S51
+      S53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB2.S53
+      S54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB2.S53
+      S55:
+        name: GND
+        description: Ground return
+      S56:
+        name: GND
+        description: Ground return
+      S57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB2.S57
+      S58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB2.S57
+      S59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB2.S59
+      S60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB2.S59
+      S61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S65:
+        name: GND
+        description: Ground return
+      S66:
+        name: GND
+        description: Ground return
+      S67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S71:
+        name: 3.3V
+        description: 3.3 V supply
+      S72:
+        name: 3.3V
+        description: 3.3 V supply
+      S73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB2.S73
+      S74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB2.S73
+      S75:
+        name: GND
+        description: Ground return
+      S76:
+        name: GND
+        description: Ground return
+      S77:
+        name: VSYS
+        description: VSYS to CB2.S77
+      S78:
+        name: VSYS
+        description: VSYS to CB2.S77
+      S79:
+        name: VBUS
+        description: VBUS to C1.1
+      S80:
+        name: VBUS
+        description: VBUS to C1.1
+      T41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB2.S41
+      T42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB2.S41
+      T43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB2.S43
+      T44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB2.S43
+      T45:
+        name: GND
+        description: Ground return
+      T46:
+        name: GND
+        description: Ground return
+      T47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB2.S47
+      T48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB2.S47
+      T49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB2.S49
+      T50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB2.S49
+      T51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB2.S51
+      T52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB2.S51
+      T53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB2.S53
+      T54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB2.S53
+      T55:
+        name: GND
+        description: Ground return
+      T56:
+        name: GND
+        description: Ground return
+      T57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB2.S57
+      T58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB2.S57
+      T59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB2.S59
+      T60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB2.S59
+      T61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T65:
+        name: GND
+        description: Ground return
+      T66:
+        name: GND
+        description: Ground return
+      T67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T71:
+        name: 3.3V
+        description: 3.3 V supply
+      T72:
+        name: 3.3V
+        description: 3.3 V supply
+      T73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB2.S73
+      T74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB2.S73
+      T75:
+        name: GND
+        description: Ground return
+      T76:
+        name: GND
+        description: Ground return
+      T77:
+        name: VSYS
+        description: VSYS to CB2.S77
+      T78:
+        name: VSYS
+        description: VSYS to CB2.S77
+      T79:
+        name: VBUS
+        description: VBUS to C1.1
+      T80:
+        name: VBUS
+        description: VBUS to C1.1
+  CB2:
+    include: true
+    pins:
+      S1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      S2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      S3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      S4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      S6:
+        name: GND
+        description: Ground return
+      S5:
+        name: GND
+        description: Ground return
+      S8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      S7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      S10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      S9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      S12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      S11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      S14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      S13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      S16:
+        name: GND
+        description: Ground return
+      S15:
+        name: GND
+        description: Ground return
+      S18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      S17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      S20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      S19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      S22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      S21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      S24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      S23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      S26:
+        name: GND
+        description: Ground return
+      S25:
+        name: GND
+        description: Ground return
+      S28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      S27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      S30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      S29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      S32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      S31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      S34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      S33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      S36:
+        name: GND
+        description: Ground return
+      S35:
+        name: GND
+        description: Ground return
+      S38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      S37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      S40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      S39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      T1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      T2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      T3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      T4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      T5:
+        name: GND
+        description: Ground return
+      T6:
+        name: GND
+        description: Ground return
+      T7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      T8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      T9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      T10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      T11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      T12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      T13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      T14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      T15:
+        name: GND
+        description: Ground return
+      T16:
+        name: GND
+        description: Ground return
+      T17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      T18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      T19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      T20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      T21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      T22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      T23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      T24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      T25:
+        name: GND
+        description: Ground return
+      T26:
+        name: GND
+        description: Ground return
+      T27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      T28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      T29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      T30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      T31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      T32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      T33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      T34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      T35:
+        name: GND
+        description: Ground return
+      T36:
+        name: GND
+        description: Ground return
+      T37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      T38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      T39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      T40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      S41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      S42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      S43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      S44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      S45:
+        name: GND
+        description: Ground return
+      S46:
+        name: GND
+        description: Ground return
+      S47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      S48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      S49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      S50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      S51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      S52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      S53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      S54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      S55:
+        name: GND
+        description: Ground return
+      S56:
+        name: GND
+        description: Ground return
+      S57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      S58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      S59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      S60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      S61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S65:
+        name: GND
+        description: Ground return
+      S66:
+        name: GND
+        description: Ground return
+      S67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S71:
+        name: 3.3V
+        description: 3.3 V supply
+      S72:
+        name: 3.3V
+        description: 3.3 V supply
+      S73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      S74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      S75:
+        name: GND
+        description: Ground return
+      S76:
+        name: GND
+        description: Ground return
+      S77:
+        name: VSYS
+        description: VSYS to CB1.S77
+      S78:
+        name: VSYS
+        description: VSYS to CB1.S77
+      S79:
+        name: VBUS
+        description: VBUS to C1.1
+      S80:
+        name: VBUS
+        description: VBUS to C1.1
+      T41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      T42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      T43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      T44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      T45:
+        name: GND
+        description: Ground return
+      T46:
+        name: GND
+        description: Ground return
+      T47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      T48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      T49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      T50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      T51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      T52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      T53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      T54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      T55:
+        name: GND
+        description: Ground return
+      T56:
+        name: GND
+        description: Ground return
+      T57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      T58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      T59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      T60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      T61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T65:
+        name: GND
+        description: Ground return
+      T66:
+        name: GND
+        description: Ground return
+      T67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T71:
+        name: 3.3V
+        description: 3.3 V supply
+      T72:
+        name: 3.3V
+        description: 3.3 V supply
+      T73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      T74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      T75:
+        name: GND
+        description: Ground return
+      T76:
+        name: GND
+        description: Ground return
+      T77:
+        name: VSYS
+        description: VSYS to CB1.S77
+      T78:
+        name: VSYS
+        description: VSYS to CB1.S77
+      T79:
+        name: VBUS
+        description: VBUS to C1.1
+      T80:
+        name: VBUS
+        description: VBUS to C1.1
+  CB3:
+    include: true
+    pins:
+      S1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      S2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      S3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      S4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      S6:
+        name: GND
+        description: Ground return
+      S5:
+        name: GND
+        description: Ground return
+      S8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      S7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      S10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      S9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      S12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      S11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      S14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      S13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      S16:
+        name: GND
+        description: Ground return
+      S15:
+        name: GND
+        description: Ground return
+      S18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      S17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      S20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      S19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      S22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      S21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      S24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      S23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      S26:
+        name: GND
+        description: Ground return
+      S25:
+        name: GND
+        description: Ground return
+      S28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      S27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      S30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      S29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      S32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      S31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      S34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      S33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      S36:
+        name: GND
+        description: Ground return
+      S35:
+        name: GND
+        description: Ground return
+      S38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      S37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      S40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      S39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      T1:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      T2:
+        name: IO0
+        description: Host GPIO0, net IO0 to CB1.S1
+      T3:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      T4:
+        name: IO1
+        description: Host GPIO1, net IO1 to CB1.S3
+      T5:
+        name: GND
+        description: Ground return
+      T6:
+        name: GND
+        description: Ground return
+      T7:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      T8:
+        name: IO2
+        description: Host GPIO2, net IO2 to CB1.S7
+      T9:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      T10:
+        name: IO3
+        description: Host GPIO3, net IO3 to CB1.S10
+      T11:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      T12:
+        name: IO4
+        description: Host GPIO4, net IO4 to CB1.S11
+      T13:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      T14:
+        name: IO5
+        description: Host GPIO5, net IO5 to CB1.S13
+      T15:
+        name: GND
+        description: Ground return
+      T16:
+        name: GND
+        description: Ground return
+      T17:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      T18:
+        name: IO6
+        description: Host GPIO6, net IO6 to CB1.S17
+      T19:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      T20:
+        name: IO7
+        description: Host GPIO7, net IO7 to CB1.S19
+      T21:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      T22:
+        name: IO8
+        description: Host GPIO8, net IO8 to CB1.S21
+      T23:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      T24:
+        name: IO9
+        description: Host GPIO9, net IO9 to CB1.S23
+      T25:
+        name: GND
+        description: Ground return
+      T26:
+        name: GND
+        description: Ground return
+      T27:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      T28:
+        name: IO10
+        description: Host GPIO10, net IO10 to CB1.S27
+      T29:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      T30:
+        name: IO11
+        description: Host GPIO11, net IO11 to CB1.S29
+      T31:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      T32:
+        name: IO12
+        description: Host GPIO12, net IO12 to CB1.S31
+      T33:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      T34:
+        name: IO13
+        description: Host GPIO13, net IO13 to CB1.S33
+      T35:
+        name: GND
+        description: Ground return
+      T36:
+        name: GND
+        description: Ground return
+      T37:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      T38:
+        name: IO14
+        description: Host GPIO14, net IO14 to CB1.S37
+      T39:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      T40:
+        name: IO15
+        description: Host GPIO15, net IO15 to CB1.S39
+      S41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      S42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      S43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      S44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      S45:
+        name: GND
+        description: Ground return
+      S46:
+        name: GND
+        description: Ground return
+      S47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      S48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      S49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      S50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      S51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      S52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      S53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      S54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      S55:
+        name: GND
+        description: Ground return
+      S56:
+        name: GND
+        description: Ground return
+      S57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      S58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      S59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      S60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      S61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      S63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      S65:
+        name: GND
+        description: Ground return
+      S66:
+        name: GND
+        description: Ground return
+      S67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      S69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      S71:
+        name: 3.3V
+        description: 3.3 V supply
+      S72:
+        name: 3.3V
+        description: 3.3 V supply
+      S73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      S74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      S75:
+        name: GND
+        description: Ground return
+      S76:
+        name: GND
+        description: Ground return
+      S77:
+        name: VSYS
+        description: VSYS to CB1.S77
+      S78:
+        name: VSYS
+        description: VSYS to CB1.S77
+      S79:
+        name: VBUS
+        description: VBUS to C1.1
+      S80:
+        name: VBUS
+        description: VBUS to C1.1
+      T41:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      T42:
+        name: IO16
+        description: Host GPIO16, net IO16 to CB1.S41
+      T43:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      T44:
+        name: IO17
+        description: Host GPIO17, net IO17 to CB1.S43
+      T45:
+        name: GND
+        description: Ground return
+      T46:
+        name: GND
+        description: Ground return
+      T47:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      T48:
+        name: IO18
+        description: Host GPIO18, net IO18 to CB1.S47
+      T49:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      T50:
+        name: IO19
+        description: Host GPIO19, net IO19 to CB1.S49
+      T51:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      T52:
+        name: IO20
+        description: Host GPIO20, net IO20 to CB1.S51
+      T53:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      T54:
+        name: IO21
+        description: Host GPIO21, net IO21 to CB1.S53
+      T55:
+        name: GND
+        description: Ground return
+      T56:
+        name: GND
+        description: Ground return
+      T57:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      T58:
+        name: IO22
+        description: Host GPIO22, net IO22 to CB1.S57
+      T59:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      T60:
+        name: '!RESET'
+        description: Host /RUN, net !RESET to CB1.S59
+      T61:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T62:
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      T63:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T64:
+        name: AD1
+        description: Host GPIO27/AD1, net AD1
+      T65:
+        name: GND
+        description: Ground return
+      T66:
+        name: GND
+        description: Ground return
+      T67:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T68:
+        name: AD2
+        description: Host GPIO28/AD2, net AD2
+      T69:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T70:
+        name: VREF
+        description: Host ADC_VREF, net VREF
+      T71:
+        name: 3.3V
+        description: 3.3 V supply
+      T72:
+        name: 3.3V
+        description: 3.3 V supply
+      T73:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      T74:
+        name: '!EN'
+        description: Host 3.3V_EN, net !EN to CB1.S73
+      T75:
+        name: GND
+        description: Ground return
+      T76:
+        name: GND
+        description: Ground return
+      T77:
+        name: VSYS
+        description: VSYS to CB1.S77
+      T78:
+        name: VSYS
+        description: VSYS to CB1.S77
+      T79:
+        name: VBUS
+        description: VBUS to C1.1
+      T80:
+        name: VBUS
+        description: VBUS to C1.1
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 144028062ebaafe6eb56bdf45548510bf90f817e842754557e7700741f9cb626
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cfb642e6881b28284e64c828c4fc032ee6cb978d6ebbe3cdf199da96b75a9f3c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CB3
+    value: PICOWBELL_DUALSMTTHM
+    footprint: working-import-fps:PICOWBELL_DUALSMTTHM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP73831T-2ACI/OT
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X3
+    value: JST_2PH
+    footprint: working-import-fps:JSTPH2_BATT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: RA Tact
+    footprint: working-import-fps:SPST_TACTILE_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: WS2812B_3535FULL
+    footprint: working-import-fps:LED3535_FULLPADS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: ENA_SW0
+    value: SPDT_RA
+    footprint: working-import-fps:SPDT_SMT_SSSS811101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X19_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_19_pin
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: LED1
+    value: ORANGE
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: CB1
+    value: PICOWBELL_DUALSMTTHM
+    footprint: working-import-fps:PICOWBELL_DUALSMTTHM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X19_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_19_pin
+    candidate: null
+  - reference: Q3
+    value: DMG3415UFY
+    footprint: working-import-fps:DFN2015-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 22K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: LED2
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R3
+    value: 4.7K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R5
+    value: 22K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: X1
+    value: EYE_SPI_DISPLAY_SLIM
+    footprint: working-import-fps:EYE_SPI_DISPLAY_SLIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 22K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X18_ROUND70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_18_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X20_ROUND_70MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X20_ROUND_70MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: CB2
+    value: PICOWBELL_DUALSMTTHM
+    footprint: working-import-fps:PICOWBELL_DUALSMTTHM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X18_ROUND70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_18_pin
+    candidate: null
+  status: ready
+  width: 52.07
+  height: 96.52
+  thickness: 1.6
+  origin:
+  - 183.9595
+  - 100.2411
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 93.98
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 49.53
+      - 0.0
+  - - - 2.54
+      - 96.52
+    - - 2.3302
+      - 96.5113
+    - - 2.1219
+      - 96.4854
+    - - 1.9165
+      - 96.4423
+    - - 1.7153
+      - 96.3824
+    - - 1.5197
+      - 96.3061
+    - - 1.3311
+      - 96.2139
+    - - 1.1508
+      - 96.1064
+    - - 0.9799
+      - 95.9844
+    - - 0.8197
+      - 95.8487
+    - - 0.6713
+      - 95.7003
+    - - 0.5356
+      - 95.5401
+    - - 0.4136
+      - 95.3692
+    - - 0.3061
+      - 95.1889
+    - - 0.2139
+      - 95.0003
+    - - 0.1376
+      - 94.8047
+    - - 0.0777
+      - 94.6035
+    - - 0.0346
+      - 94.3981
+    - - 0.0087
+      - 94.1898
+    - - 0.0
+      - 93.98
+  - - - 49.53
+      - 0.0
+    - - 49.7398
+      - 0.0087
+    - - 49.9481
+      - 0.0346
+    - - 50.1535
+      - 0.0777
+    - - 50.3547
+      - 0.1376
+    - - 50.5503
+      - 0.2139
+    - - 50.7389
+      - 0.3061
+    - - 50.9192
+      - 0.4136
+    - - 51.0901
+      - 0.5356
+    - - 51.2503
+      - 0.6713
+    - - 51.3987
+      - 0.8197
+    - - 51.5344
+      - 0.9799
+    - - 51.6564
+      - 1.1508
+    - - 51.7639
+      - 1.3311
+    - - 51.8561
+      - 1.5197
+    - - 51.9324
+      - 1.7153
+    - - 51.9923
+      - 1.9165
+    - - 52.0354
+      - 2.1219
+    - - 52.0613
+      - 2.3302
+    - - 52.07
+      - 2.54
+  - - - 49.53
+      - 96.52
+    - - 2.54
+      - 96.52
+  - - - 52.07
+      - 2.54
+    - - 52.07
+      - 93.98
+  - - - 52.07
+      - 93.98
+    - - 52.0613
+      - 94.1898
+    - - 52.0354
+      - 94.3981
+    - - 51.9923
+      - 94.6035
+    - - 51.9324
+      - 94.8047
+    - - 51.8561
+      - 95.0003
+    - - 51.7639
+      - 95.1889
+    - - 51.6564
+      - 95.3692
+    - - 51.5344
+      - 95.5401
+    - - 51.3987
+      - 95.7003
+    - - 51.2503
+      - 95.8487
+    - - 51.0901
+      - 95.9844
+    - - 50.9192
+      - 96.1064
+    - - 50.7389
+      - 96.2139
+    - - 50.5503
+      - 96.3061
+    - - 50.3547
+      - 96.3824
+    - - 50.1535
+      - 96.4423
+    - - 49.9481
+      - 96.4854
+    - - 49.7398
+      - 96.5113
+    - - 49.53
+      - 96.52
+  holes:
+  - reference: U$7
+    role: mounting
+    x: 49.53
+    y: 93.98
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: CB3
+    role: locating
+    x: 3.175
+    y: 67.31
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB3
+    role: locating
+    x: 3.175
+    y: 87.63
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB3
+    role: locating
+    x: 48.895
+    y: 67.31
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB3
+    role: locating
+    x: 48.895
+    y: 87.63
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U$15
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: SW1
+    role: locating
+    x: 50.6555
+    y: 47.11
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 50.6555
+    y: 49.41
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: ENA_SW0
+    role: locating
+    x: 50.165
+    y: 20.55
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: ENA_SW0
+    role: locating
+    x: 50.165
+    y: 17.55
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: CB1
+    role: locating
+    x: 3.175
+    y: 38.1
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB1
+    role: locating
+    x: 3.175
+    y: 58.42
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB1
+    role: locating
+    x: 48.895
+    y: 38.1
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB1
+    role: locating
+    x: 48.895
+    y: 58.42
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U$16
+    role: mounting
+    x: 49.53
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$5
+    role: mounting
+    x: 2.54
+    y: 93.98
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: CB2
+    role: locating
+    x: 3.175
+    y: 8.89
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB2
+    role: locating
+    x: 3.175
+    y: 29.21
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB2
+    role: locating
+    x: 48.895
+    y: 8.89
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: CB2
+    role: locating
+    x: 48.895
+    y: 29.21
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: CB3
+    pin: S1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.9046
+    y: 90.2986
+  - reference: CB3
+    pin: S2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.9046
+    y: 84.9646
+  - reference: CB3
+    pin: S3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.4446
+    y: 90.2986
+  - reference: CB3
+    pin: S4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.4446
+    y: 84.9646
+  - reference: CB3
+    pin: S5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 89.7906
+  - reference: CB3
+    pin: S6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 85.4726
+  - reference: CB3
+    pin: S7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.5246
+    y: 89.7906
+  - reference: CB3
+    pin: S8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.5246
+    y: 85.4726
+  - reference: CB3
+    pin: S9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.0646
+    y: 89.7906
+  - reference: CB3
+    pin: S10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.0646
+    y: 85.4726
+  - reference: CB3
+    pin: S11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.6046
+    y: 89.7906
+  - reference: CB3
+    pin: S12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.6046
+    y: 85.4726
+  - reference: CB3
+    pin: S13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.1446
+    y: 89.7906
+  - reference: CB3
+    pin: S14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.1446
+    y: 85.4726
+  - reference: CB3
+    pin: S15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 89.7906
+  - reference: CB3
+    pin: S16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 85.4726
+  - reference: CB3
+    pin: S17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.2246
+    y: 89.7906
+  - reference: CB3
+    pin: S18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.2246
+    y: 85.4726
+  - reference: CB3
+    pin: S19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.7646
+    y: 89.7906
+  - reference: CB3
+    pin: S20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.7646
+    y: 85.4726
+  - reference: CB3
+    pin: S21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.3046
+    y: 89.7906
+  - reference: CB3
+    pin: S22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.3046
+    y: 85.4726
+  - reference: CB3
+    pin: S23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.8446
+    y: 89.7906
+  - reference: CB3
+    pin: S24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.8446
+    y: 85.4726
+  - reference: CB3
+    pin: S25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 89.7906
+  - reference: CB3
+    pin: S26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 85.4726
+  - reference: CB3
+    pin: S27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.9246
+    y: 89.7906
+  - reference: CB3
+    pin: S28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.9246
+    y: 85.4726
+  - reference: CB3
+    pin: S29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.4646
+    y: 89.7906
+  - reference: CB3
+    pin: S30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.4646
+    y: 85.4726
+  - reference: CB3
+    pin: S31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.0046
+    y: 89.7906
+  - reference: CB3
+    pin: S32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.0046
+    y: 85.4726
+  - reference: CB3
+    pin: S33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.5446
+    y: 89.7906
+  - reference: CB3
+    pin: S34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.5446
+    y: 85.4726
+  - reference: CB3
+    pin: S35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 89.7906
+  - reference: CB3
+    pin: S36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 85.4726
+  - reference: CB3
+    pin: S37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.6246
+    y: 90.2986
+  - reference: CB3
+    pin: S38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.6246
+    y: 84.9646
+  - reference: CB3
+    pin: S39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.1646
+    y: 90.2986
+  - reference: CB3
+    pin: S40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.1646
+    y: 84.9646
+  - reference: CB3
+    pin: S41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.1654
+    y: 64.6414
+  - reference: CB3
+    pin: S42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.1654
+    y: 69.9754
+  - reference: CB3
+    pin: S43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.6254
+    y: 64.6414
+  - reference: CB3
+    pin: S44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.6254
+    y: 69.9754
+  - reference: CB3
+    pin: S45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 69.4674
+  - reference: CB3
+    pin: S46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 65.1494
+  - reference: CB3
+    pin: S47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.5454
+    y: 69.4674
+  - reference: CB3
+    pin: S48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.5454
+    y: 65.1494
+  - reference: CB3
+    pin: S49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.0054
+    y: 69.4674
+  - reference: CB3
+    pin: S50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.0054
+    y: 65.1494
+  - reference: CB3
+    pin: S51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.4654
+    y: 69.4674
+  - reference: CB3
+    pin: S52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.4654
+    y: 65.1494
+  - reference: CB3
+    pin: S53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.9254
+    y: 69.4674
+  - reference: CB3
+    pin: S54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.9254
+    y: 65.1494
+  - reference: CB3
+    pin: S55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 69.4674
+  - reference: CB3
+    pin: S56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 65.1494
+  - reference: CB3
+    pin: S57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.8454
+    y: 69.4674
+  - reference: CB3
+    pin: S58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.8454
+    y: 65.1494
+  - reference: CB3
+    pin: S59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.3054
+    y: 69.4674
+  - reference: CB3
+    pin: S60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.3054
+    y: 65.1494
+  - reference: CB3
+    pin: S61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 69.4674
+  - reference: CB3
+    pin: S62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 65.1494
+  - reference: CB3
+    pin: S63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 69.4674
+  - reference: CB3
+    pin: S64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 65.1494
+  - reference: CB3
+    pin: S65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 69.4674
+  - reference: CB3
+    pin: S66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 65.1494
+  - reference: CB3
+    pin: S67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 69.4674
+  - reference: CB3
+    pin: S68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 65.1494
+  - reference: CB3
+    pin: S69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 69.4674
+  - reference: CB3
+    pin: S70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 65.1494
+  - reference: CB3
+    pin: S71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 69.4674
+  - reference: CB3
+    pin: S72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 65.1494
+  - reference: CB3
+    pin: S73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.5254
+    y: 69.4674
+  - reference: CB3
+    pin: S74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.5254
+    y: 65.1494
+  - reference: CB3
+    pin: S75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 69.4674
+  - reference: CB3
+    pin: S76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 65.1494
+  - reference: CB3
+    pin: S77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.4454
+    y: 69.9754
+  - reference: CB3
+    pin: S78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.4454
+    y: 64.6414
+  - reference: CB3
+    pin: S79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 69.9754
+  - reference: CB3
+    pin: S80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 64.6414
+  - reference: CB3
+    pin: T1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.905
+    y: 88.9
+  - reference: CB3
+    pin: T2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.905
+    y: 86.36
+  - reference: CB3
+    pin: T3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.445
+    y: 88.9
+  - reference: CB3
+    pin: T4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.445
+    y: 86.36
+  - reference: CB3
+    pin: T5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 88.9
+  - reference: CB3
+    pin: T6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 86.36
+  - reference: CB3
+    pin: T7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.525
+    y: 88.9
+  - reference: CB3
+    pin: T8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.525
+    y: 86.36
+  - reference: CB3
+    pin: T9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.065
+    y: 88.9
+  - reference: CB3
+    pin: T10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.065
+    y: 86.36
+  - reference: CB3
+    pin: T11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.605
+    y: 88.9
+  - reference: CB3
+    pin: T12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.605
+    y: 86.36
+  - reference: CB3
+    pin: T13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.145
+    y: 88.9
+  - reference: CB3
+    pin: T14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.145
+    y: 86.36
+  - reference: CB3
+    pin: T15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 88.9
+  - reference: CB3
+    pin: T16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 86.36
+  - reference: CB3
+    pin: T17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.225
+    y: 88.9
+  - reference: CB3
+    pin: T18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.225
+    y: 86.36
+  - reference: CB3
+    pin: T19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.765
+    y: 88.9
+  - reference: CB3
+    pin: T20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.765
+    y: 86.36
+  - reference: CB3
+    pin: T21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.305
+    y: 88.9
+  - reference: CB3
+    pin: T22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.305
+    y: 86.36
+  - reference: CB3
+    pin: T23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.845
+    y: 88.9
+  - reference: CB3
+    pin: T24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.845
+    y: 86.36
+  - reference: CB3
+    pin: T25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 88.9
+  - reference: CB3
+    pin: T26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 86.36
+  - reference: CB3
+    pin: T27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.925
+    y: 88.9
+  - reference: CB3
+    pin: T28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.925
+    y: 86.36
+  - reference: CB3
+    pin: T29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.465
+    y: 88.9
+  - reference: CB3
+    pin: T30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.465
+    y: 86.36
+  - reference: CB3
+    pin: T31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.005
+    y: 88.9
+  - reference: CB3
+    pin: T32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.005
+    y: 86.36
+  - reference: CB3
+    pin: T33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.545
+    y: 88.9
+  - reference: CB3
+    pin: T34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.545
+    y: 86.36
+  - reference: CB3
+    pin: T35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 88.9
+  - reference: CB3
+    pin: T36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 86.36
+  - reference: CB3
+    pin: T37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.625
+    y: 88.9
+  - reference: CB3
+    pin: T38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.625
+    y: 86.36
+  - reference: CB3
+    pin: T39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.165
+    y: 88.9
+  - reference: CB3
+    pin: T40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.165
+    y: 86.36
+  - reference: CB3
+    pin: T41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.165
+    y: 66.04
+  - reference: CB3
+    pin: T42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.165
+    y: 68.58
+  - reference: CB3
+    pin: T43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.625
+    y: 66.04
+  - reference: CB3
+    pin: T44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.625
+    y: 68.58
+  - reference: CB3
+    pin: T45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 66.04
+  - reference: CB3
+    pin: T46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 68.58
+  - reference: CB3
+    pin: T47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.545
+    y: 66.04
+  - reference: CB3
+    pin: T48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.545
+    y: 68.58
+  - reference: CB3
+    pin: T49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.005
+    y: 66.04
+  - reference: CB3
+    pin: T50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.005
+    y: 68.58
+  - reference: CB3
+    pin: T51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.465
+    y: 66.04
+  - reference: CB3
+    pin: T52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.465
+    y: 68.58
+  - reference: CB3
+    pin: T53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.925
+    y: 66.04
+  - reference: CB3
+    pin: T54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.925
+    y: 68.58
+  - reference: CB3
+    pin: T55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 66.04
+  - reference: CB3
+    pin: T56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 68.58
+  - reference: CB3
+    pin: T57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.845
+    y: 66.04
+  - reference: CB3
+    pin: T58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.845
+    y: 68.58
+  - reference: CB3
+    pin: T59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.305
+    y: 66.04
+  - reference: CB3
+    pin: T60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.305
+    y: 68.58
+  - reference: CB3
+    pin: T61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 66.04
+  - reference: CB3
+    pin: T62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 68.58
+  - reference: CB3
+    pin: T63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 66.04
+  - reference: CB3
+    pin: T64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 68.58
+  - reference: CB3
+    pin: T65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 66.04
+  - reference: CB3
+    pin: T66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 68.58
+  - reference: CB3
+    pin: T67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 66.04
+  - reference: CB3
+    pin: T68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 68.58
+  - reference: CB3
+    pin: T69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 66.04
+  - reference: CB3
+    pin: T70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 68.58
+  - reference: CB3
+    pin: T71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 66.04
+  - reference: CB3
+    pin: T72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 68.58
+  - reference: CB3
+    pin: T73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.525
+    y: 66.04
+  - reference: CB3
+    pin: T74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.525
+    y: 68.58
+  - reference: CB3
+    pin: T75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 66.04
+  - reference: CB3
+    pin: T76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 68.58
+  - reference: CB3
+    pin: T77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.445
+    y: 66.04
+  - reference: CB3
+    pin: T78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.445
+    y: 68.58
+  - reference: CB3
+    pin: T79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 66.04
+  - reference: CB3
+    pin: T80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 68.58
+  - reference: X3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.256
+    y: 20.05
+  - reference: X3
+    pin: '2'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.256
+    y: 18.05
+  - reference: X3
+    pin: NC1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.056
+    y: 22.45
+  - reference: X3
+    pin: NC2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.056
+    y: 15.65
+  - reference: JP5
+    pin: '1'
+    name: IO15
+    net: IO15
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 24.13
+  - reference: JP5
+    pin: '2'
+    name: IO14
+    net: IO14
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 24.13
+  - reference: JP5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 24.13
+  - reference: JP5
+    pin: '4'
+    name: IO13
+    net: IO13
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 24.13
+  - reference: JP5
+    pin: '5'
+    name: IO12
+    net: IO12
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 24.13
+  - reference: JP5
+    pin: '6'
+    name: IO11
+    net: IO11
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 24.13
+  - reference: JP5
+    pin: '7'
+    name: IO10
+    net: IO10
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 24.13
+  - reference: JP5
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 24.13
+  - reference: JP5
+    pin: '9'
+    name: IO9
+    net: IO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 24.13
+  - reference: JP5
+    pin: '10'
+    name: IO8
+    net: IO8
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 24.13
+  - reference: JP5
+    pin: '11'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 24.13
+  - reference: JP5
+    pin: '12'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 24.13
+  - reference: JP5
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 24.13
+  - reference: JP5
+    pin: '14'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 24.13
+  - reference: JP5
+    pin: '15'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 24.13
+  - reference: JP5
+    pin: '16'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 24.13
+  - reference: JP5
+    pin: '17'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 24.13
+  - reference: JP5
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 24.13
+  - reference: JP5
+    pin: '19'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 24.13
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.927
+    y: 75.97
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 4.927
+    y: 76.97
+  - reference: CONN1
+    pin: '3'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 4.927
+    y: 77.97
+  - reference: CONN1
+    pin: '4'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 4.927
+    y: 78.97
+  - reference: CB1
+    pin: S1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB2.S1
+    side: front
+    x: 1.9046
+    y: 61.0886
+  - reference: CB1
+    pin: S2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB2.S1
+    side: front
+    x: 1.9046
+    y: 55.7546
+  - reference: CB1
+    pin: S3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB2.S3
+    side: front
+    x: 4.4446
+    y: 61.0886
+  - reference: CB1
+    pin: S4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB2.S3
+    side: front
+    x: 4.4446
+    y: 55.7546
+  - reference: CB1
+    pin: S5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 60.5806
+  - reference: CB1
+    pin: S6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 56.2626
+  - reference: CB1
+    pin: S7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB2.S7
+    side: front
+    x: 9.5246
+    y: 60.5806
+  - reference: CB1
+    pin: S8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB2.S7
+    side: front
+    x: 9.5246
+    y: 56.2626
+  - reference: CB1
+    pin: S9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB2.S10
+    side: front
+    x: 12.0646
+    y: 60.5806
+  - reference: CB1
+    pin: S10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB2.S10
+    side: front
+    x: 12.0646
+    y: 56.2626
+  - reference: CB1
+    pin: S11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB2.S11
+    side: front
+    x: 14.6046
+    y: 60.5806
+  - reference: CB1
+    pin: S12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB2.S11
+    side: front
+    x: 14.6046
+    y: 56.2626
+  - reference: CB1
+    pin: S13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB2.S13
+    side: front
+    x: 17.1446
+    y: 60.5806
+  - reference: CB1
+    pin: S14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB2.S13
+    side: front
+    x: 17.1446
+    y: 56.2626
+  - reference: CB1
+    pin: S15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 60.5806
+  - reference: CB1
+    pin: S16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 56.2626
+  - reference: CB1
+    pin: S17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB2.S17
+    side: front
+    x: 22.2246
+    y: 60.5806
+  - reference: CB1
+    pin: S18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB2.S17
+    side: front
+    x: 22.2246
+    y: 56.2626
+  - reference: CB1
+    pin: S19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB2.S19
+    side: front
+    x: 24.7646
+    y: 60.5806
+  - reference: CB1
+    pin: S20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB2.S19
+    side: front
+    x: 24.7646
+    y: 56.2626
+  - reference: CB1
+    pin: S21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB2.S21
+    side: front
+    x: 27.3046
+    y: 60.5806
+  - reference: CB1
+    pin: S22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB2.S21
+    side: front
+    x: 27.3046
+    y: 56.2626
+  - reference: CB1
+    pin: S23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB2.S23
+    side: front
+    x: 29.8446
+    y: 60.5806
+  - reference: CB1
+    pin: S24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB2.S23
+    side: front
+    x: 29.8446
+    y: 56.2626
+  - reference: CB1
+    pin: S25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 60.5806
+  - reference: CB1
+    pin: S26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 56.2626
+  - reference: CB1
+    pin: S27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB2.S27
+    side: front
+    x: 34.9246
+    y: 60.5806
+  - reference: CB1
+    pin: S28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB2.S27
+    side: front
+    x: 34.9246
+    y: 56.2626
+  - reference: CB1
+    pin: S29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB2.S29
+    side: front
+    x: 37.4646
+    y: 60.5806
+  - reference: CB1
+    pin: S30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB2.S29
+    side: front
+    x: 37.4646
+    y: 56.2626
+  - reference: CB1
+    pin: S31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB2.S31
+    side: front
+    x: 40.0046
+    y: 60.5806
+  - reference: CB1
+    pin: S32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB2.S31
+    side: front
+    x: 40.0046
+    y: 56.2626
+  - reference: CB1
+    pin: S33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB2.S33
+    side: front
+    x: 42.5446
+    y: 60.5806
+  - reference: CB1
+    pin: S34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB2.S33
+    side: front
+    x: 42.5446
+    y: 56.2626
+  - reference: CB1
+    pin: S35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 60.5806
+  - reference: CB1
+    pin: S36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 56.2626
+  - reference: CB1
+    pin: S37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB2.S37
+    side: front
+    x: 47.6246
+    y: 61.0886
+  - reference: CB1
+    pin: S38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB2.S37
+    side: front
+    x: 47.6246
+    y: 55.7546
+  - reference: CB1
+    pin: S39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB2.S39
+    side: front
+    x: 50.1646
+    y: 61.0886
+  - reference: CB1
+    pin: S40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB2.S39
+    side: front
+    x: 50.1646
+    y: 55.7546
+  - reference: CB1
+    pin: S41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB2.S41
+    side: front
+    x: 50.1654
+    y: 35.4314
+  - reference: CB1
+    pin: S42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB2.S41
+    side: front
+    x: 50.1654
+    y: 40.7654
+  - reference: CB1
+    pin: S43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB2.S43
+    side: front
+    x: 47.6254
+    y: 35.4314
+  - reference: CB1
+    pin: S44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB2.S43
+    side: front
+    x: 47.6254
+    y: 40.7654
+  - reference: CB1
+    pin: S45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 40.2574
+  - reference: CB1
+    pin: S46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 35.9394
+  - reference: CB1
+    pin: S47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB2.S47
+    side: front
+    x: 42.5454
+    y: 40.2574
+  - reference: CB1
+    pin: S48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB2.S47
+    side: front
+    x: 42.5454
+    y: 35.9394
+  - reference: CB1
+    pin: S49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB2.S49
+    side: front
+    x: 40.0054
+    y: 40.2574
+  - reference: CB1
+    pin: S50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB2.S49
+    side: front
+    x: 40.0054
+    y: 35.9394
+  - reference: CB1
+    pin: S51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB2.S51
+    side: front
+    x: 37.4654
+    y: 40.2574
+  - reference: CB1
+    pin: S52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB2.S51
+    side: front
+    x: 37.4654
+    y: 35.9394
+  - reference: CB1
+    pin: S53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB2.S53
+    side: front
+    x: 34.9254
+    y: 40.2574
+  - reference: CB1
+    pin: S54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB2.S53
+    side: front
+    x: 34.9254
+    y: 35.9394
+  - reference: CB1
+    pin: S55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 40.2574
+  - reference: CB1
+    pin: S56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 35.9394
+  - reference: CB1
+    pin: S57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB2.S57
+    side: front
+    x: 29.8454
+    y: 40.2574
+  - reference: CB1
+    pin: S58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB2.S57
+    side: front
+    x: 29.8454
+    y: 35.9394
+  - reference: CB1
+    pin: S59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB2.S59
+    side: front
+    x: 27.3054
+    y: 40.2574
+  - reference: CB1
+    pin: S60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB2.S59
+    side: front
+    x: 27.3054
+    y: 35.9394
+  - reference: CB1
+    pin: S61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 40.2574
+  - reference: CB1
+    pin: S62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 35.9394
+  - reference: CB1
+    pin: S63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 40.2574
+  - reference: CB1
+    pin: S64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 35.9394
+  - reference: CB1
+    pin: S65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 40.2574
+  - reference: CB1
+    pin: S66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 35.9394
+  - reference: CB1
+    pin: S67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 40.2574
+  - reference: CB1
+    pin: S68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 35.9394
+  - reference: CB1
+    pin: S69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 40.2574
+  - reference: CB1
+    pin: S70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 35.9394
+  - reference: CB1
+    pin: S71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 40.2574
+  - reference: CB1
+    pin: S72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 35.9394
+  - reference: CB1
+    pin: S73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB2.S73
+    side: front
+    x: 9.5254
+    y: 40.2574
+  - reference: CB1
+    pin: S74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB2.S73
+    side: front
+    x: 9.5254
+    y: 35.9394
+  - reference: CB1
+    pin: S75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 40.2574
+  - reference: CB1
+    pin: S76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 35.9394
+  - reference: CB1
+    pin: S77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB2.S77
+    side: front
+    x: 4.4454
+    y: 40.7654
+  - reference: CB1
+    pin: S78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB2.S77
+    side: front
+    x: 4.4454
+    y: 35.4314
+  - reference: CB1
+    pin: S79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 40.7654
+  - reference: CB1
+    pin: S80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 35.4314
+  - reference: CB1
+    pin: T1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB2.S1
+    side: front
+    x: 1.905
+    y: 59.69
+  - reference: CB1
+    pin: T2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB2.S1
+    side: front
+    x: 1.905
+    y: 57.15
+  - reference: CB1
+    pin: T3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB2.S3
+    side: front
+    x: 4.445
+    y: 59.69
+  - reference: CB1
+    pin: T4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB2.S3
+    side: front
+    x: 4.445
+    y: 57.15
+  - reference: CB1
+    pin: T5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 59.69
+  - reference: CB1
+    pin: T6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 57.15
+  - reference: CB1
+    pin: T7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB2.S7
+    side: front
+    x: 9.525
+    y: 59.69
+  - reference: CB1
+    pin: T8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB2.S7
+    side: front
+    x: 9.525
+    y: 57.15
+  - reference: CB1
+    pin: T9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB2.S10
+    side: front
+    x: 12.065
+    y: 59.69
+  - reference: CB1
+    pin: T10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB2.S10
+    side: front
+    x: 12.065
+    y: 57.15
+  - reference: CB1
+    pin: T11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB2.S11
+    side: front
+    x: 14.605
+    y: 59.69
+  - reference: CB1
+    pin: T12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB2.S11
+    side: front
+    x: 14.605
+    y: 57.15
+  - reference: CB1
+    pin: T13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB2.S13
+    side: front
+    x: 17.145
+    y: 59.69
+  - reference: CB1
+    pin: T14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB2.S13
+    side: front
+    x: 17.145
+    y: 57.15
+  - reference: CB1
+    pin: T15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 59.69
+  - reference: CB1
+    pin: T16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 57.15
+  - reference: CB1
+    pin: T17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB2.S17
+    side: front
+    x: 22.225
+    y: 59.69
+  - reference: CB1
+    pin: T18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB2.S17
+    side: front
+    x: 22.225
+    y: 57.15
+  - reference: CB1
+    pin: T19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB2.S19
+    side: front
+    x: 24.765
+    y: 59.69
+  - reference: CB1
+    pin: T20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB2.S19
+    side: front
+    x: 24.765
+    y: 57.15
+  - reference: CB1
+    pin: T21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB2.S21
+    side: front
+    x: 27.305
+    y: 59.69
+  - reference: CB1
+    pin: T22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB2.S21
+    side: front
+    x: 27.305
+    y: 57.15
+  - reference: CB1
+    pin: T23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB2.S23
+    side: front
+    x: 29.845
+    y: 59.69
+  - reference: CB1
+    pin: T24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB2.S23
+    side: front
+    x: 29.845
+    y: 57.15
+  - reference: CB1
+    pin: T25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 59.69
+  - reference: CB1
+    pin: T26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 57.15
+  - reference: CB1
+    pin: T27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB2.S27
+    side: front
+    x: 34.925
+    y: 59.69
+  - reference: CB1
+    pin: T28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB2.S27
+    side: front
+    x: 34.925
+    y: 57.15
+  - reference: CB1
+    pin: T29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB2.S29
+    side: front
+    x: 37.465
+    y: 59.69
+  - reference: CB1
+    pin: T30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB2.S29
+    side: front
+    x: 37.465
+    y: 57.15
+  - reference: CB1
+    pin: T31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB2.S31
+    side: front
+    x: 40.005
+    y: 59.69
+  - reference: CB1
+    pin: T32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB2.S31
+    side: front
+    x: 40.005
+    y: 57.15
+  - reference: CB1
+    pin: T33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB2.S33
+    side: front
+    x: 42.545
+    y: 59.69
+  - reference: CB1
+    pin: T34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB2.S33
+    side: front
+    x: 42.545
+    y: 57.15
+  - reference: CB1
+    pin: T35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 59.69
+  - reference: CB1
+    pin: T36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 57.15
+  - reference: CB1
+    pin: T37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB2.S37
+    side: front
+    x: 47.625
+    y: 59.69
+  - reference: CB1
+    pin: T38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB2.S37
+    side: front
+    x: 47.625
+    y: 57.15
+  - reference: CB1
+    pin: T39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB2.S39
+    side: front
+    x: 50.165
+    y: 59.69
+  - reference: CB1
+    pin: T40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB2.S39
+    side: front
+    x: 50.165
+    y: 57.15
+  - reference: CB1
+    pin: T41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB2.S41
+    side: front
+    x: 50.165
+    y: 36.83
+  - reference: CB1
+    pin: T42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB2.S41
+    side: front
+    x: 50.165
+    y: 39.37
+  - reference: CB1
+    pin: T43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB2.S43
+    side: front
+    x: 47.625
+    y: 36.83
+  - reference: CB1
+    pin: T44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB2.S43
+    side: front
+    x: 47.625
+    y: 39.37
+  - reference: CB1
+    pin: T45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 36.83
+  - reference: CB1
+    pin: T46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 39.37
+  - reference: CB1
+    pin: T47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB2.S47
+    side: front
+    x: 42.545
+    y: 36.83
+  - reference: CB1
+    pin: T48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB2.S47
+    side: front
+    x: 42.545
+    y: 39.37
+  - reference: CB1
+    pin: T49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB2.S49
+    side: front
+    x: 40.005
+    y: 36.83
+  - reference: CB1
+    pin: T50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB2.S49
+    side: front
+    x: 40.005
+    y: 39.37
+  - reference: CB1
+    pin: T51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB2.S51
+    side: front
+    x: 37.465
+    y: 36.83
+  - reference: CB1
+    pin: T52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB2.S51
+    side: front
+    x: 37.465
+    y: 39.37
+  - reference: CB1
+    pin: T53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB2.S53
+    side: front
+    x: 34.925
+    y: 36.83
+  - reference: CB1
+    pin: T54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB2.S53
+    side: front
+    x: 34.925
+    y: 39.37
+  - reference: CB1
+    pin: T55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 36.83
+  - reference: CB1
+    pin: T56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 39.37
+  - reference: CB1
+    pin: T57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB2.S57
+    side: front
+    x: 29.845
+    y: 36.83
+  - reference: CB1
+    pin: T58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB2.S57
+    side: front
+    x: 29.845
+    y: 39.37
+  - reference: CB1
+    pin: T59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB2.S59
+    side: front
+    x: 27.305
+    y: 36.83
+  - reference: CB1
+    pin: T60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB2.S59
+    side: front
+    x: 27.305
+    y: 39.37
+  - reference: CB1
+    pin: T61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 36.83
+  - reference: CB1
+    pin: T62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 39.37
+  - reference: CB1
+    pin: T63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 36.83
+  - reference: CB1
+    pin: T64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 39.37
+  - reference: CB1
+    pin: T65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 36.83
+  - reference: CB1
+    pin: T66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 39.37
+  - reference: CB1
+    pin: T67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 36.83
+  - reference: CB1
+    pin: T68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 39.37
+  - reference: CB1
+    pin: T69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 36.83
+  - reference: CB1
+    pin: T70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 39.37
+  - reference: CB1
+    pin: T71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 36.83
+  - reference: CB1
+    pin: T72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 39.37
+  - reference: CB1
+    pin: T73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB2.S73
+    side: front
+    x: 9.525
+    y: 36.83
+  - reference: CB1
+    pin: T74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB2.S73
+    side: front
+    x: 9.525
+    y: 39.37
+  - reference: CB1
+    pin: T75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 36.83
+  - reference: CB1
+    pin: T76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 39.37
+  - reference: CB1
+    pin: T77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB2.S77
+    side: front
+    x: 4.445
+    y: 36.83
+  - reference: CB1
+    pin: T78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB2.S77
+    side: front
+    x: 4.445
+    y: 39.37
+  - reference: CB1
+    pin: T79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 36.83
+  - reference: CB1
+    pin: T80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 39.37
+  - reference: JP6
+    pin: '1'
+    name: VSYS
+    net: VSYS
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 13.97
+  - reference: JP6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 13.97
+  - reference: JP6
+    pin: '3'
+    name: ~{EN}
+    net: ~{EN}
+    description: Enable (inferred)
+    side: front
+    x: 9.525
+    y: 13.97
+  - reference: JP6
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 13.97
+  - reference: JP6
+    pin: '5'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 13.97
+  - reference: JP6
+    pin: '6'
+    name: AD2
+    net: AD2
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 13.97
+  - reference: JP6
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 13.97
+  - reference: JP6
+    pin: '8'
+    name: AD1
+    net: AD1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 13.97
+  - reference: JP6
+    pin: '9'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 13.97
+  - reference: JP6
+    pin: '10'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 27.305
+    y: 13.97
+  - reference: JP6
+    pin: '11'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 13.97
+  - reference: JP6
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 13.97
+  - reference: JP6
+    pin: '13'
+    name: IO21
+    net: IO21
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 13.97
+  - reference: JP6
+    pin: '14'
+    name: IO20
+    net: IO20
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 13.97
+  - reference: JP6
+    pin: '15'
+    name: IO19
+    net: IO19
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 13.97
+  - reference: JP6
+    pin: '16'
+    name: IO18
+    net: IO18
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 13.97
+  - reference: JP6
+    pin: '17'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 13.97
+  - reference: JP6
+    pin: '18'
+    name: IO17
+    net: IO17
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 13.97
+  - reference: JP6
+    pin: '19'
+    name: IO16
+    net: IO16
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 13.97
+  - reference: X1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 73.22
+  - reference: X1
+    pin: '2'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 73.72
+  - reference: X1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 47.5886
+    y: 74.22
+  - reference: X1
+    pin: '4'
+    name: IO18
+    net: IO18
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 74.72
+  - reference: X1
+    pin: '5'
+    name: IO19
+    net: IO19
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 75.22
+  - reference: X1
+    pin: '6'
+    name: IO16
+    net: IO16
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 75.72
+  - reference: X1
+    pin: '7'
+    name: IO20
+    net: IO20
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 76.22
+  - reference: X1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 47.5886
+    y: 76.72
+  - reference: X1
+    pin: '9'
+    name: IO21
+    net: IO21
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 77.22
+  - reference: X1
+    pin: '10'
+    name: IO17
+    net: IO17
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 77.72
+  - reference: X1
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 47.5886
+    y: 78.22
+  - reference: X1
+    pin: '12'
+    name: IO15
+    net: IO15
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 78.72
+  - reference: X1
+    pin: '13'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 79.22
+  - reference: X1
+    pin: '14'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 79.72
+  - reference: X1
+    pin: '15'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 47.5886
+    y: 80.22
+  - reference: X1
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 47.5886
+    y: 80.72
+  - reference: X1
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 47.5886
+    y: 81.22
+  - reference: X1
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 47.5886
+    y: 81.72
+  - reference: X1
+    pin: SUPPORT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.3926
+    y: 82.62
+  - reference: X1
+    pin: SUPPORT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.3926
+    y: 72.32
+  - reference: JP7
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 72.39
+  - reference: JP7
+    pin: '2'
+    name: VSYS
+    net: VSYS
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 72.39
+  - reference: JP7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 72.39
+  - reference: JP7
+    pin: '4'
+    name: ~{EN}
+    net: ~{EN}
+    description: Enable (inferred)
+    side: front
+    x: 9.525
+    y: 72.39
+  - reference: JP7
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 72.39
+  - reference: JP7
+    pin: '6'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 72.39
+  - reference: JP7
+    pin: '7'
+    name: AD2
+    net: AD2
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 72.39
+  - reference: JP7
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 72.39
+  - reference: JP7
+    pin: '9'
+    name: AD1
+    net: AD1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 72.39
+  - reference: JP7
+    pin: '10'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 72.39
+  - reference: JP7
+    pin: '11'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 27.305
+    y: 72.39
+  - reference: JP7
+    pin: '12'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 72.39
+  - reference: JP7
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 72.39
+  - reference: JP7
+    pin: '14'
+    name: IO21
+    net: IO21
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 72.39
+  - reference: JP7
+    pin: '15'
+    name: IO20
+    net: IO20
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 72.39
+  - reference: JP7
+    pin: '16'
+    name: IO19
+    net: IO19
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 72.39
+  - reference: JP7
+    pin: '17'
+    name: IO18
+    net: IO18
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 72.39
+  - reference: JP7
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 72.39
+  - reference: JP1
+    pin: '1'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 53.34
+  - reference: JP1
+    pin: '2'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 53.34
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 53.34
+  - reference: JP1
+    pin: '4'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 53.34
+  - reference: JP1
+    pin: '5'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 53.34
+  - reference: JP1
+    pin: '6'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 53.34
+  - reference: JP1
+    pin: '7'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 53.34
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 53.34
+  - reference: JP1
+    pin: '9'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 53.34
+  - reference: JP1
+    pin: '10'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 53.34
+  - reference: JP1
+    pin: '11'
+    name: IO8
+    net: IO8
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 53.34
+  - reference: JP1
+    pin: '12'
+    name: IO9
+    net: IO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 53.34
+  - reference: JP1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 53.34
+  - reference: JP1
+    pin: '14'
+    name: IO10
+    net: IO10
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 53.34
+  - reference: JP1
+    pin: '15'
+    name: IO11
+    net: IO11
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 53.34
+  - reference: JP1
+    pin: '16'
+    name: IO12
+    net: IO12
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 53.34
+  - reference: JP1
+    pin: '17'
+    name: IO13
+    net: IO13
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 53.34
+  - reference: JP1
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 53.34
+  - reference: JP1
+    pin: '19'
+    name: IO14
+    net: IO14
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 53.34
+  - reference: JP1
+    pin: '20'
+    name: IO15
+    net: IO15
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 53.34
+  - reference: JP2
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 43.18
+  - reference: JP2
+    pin: '2'
+    name: VSYS
+    net: VSYS
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 43.18
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 43.18
+  - reference: JP2
+    pin: '4'
+    name: ~{EN}
+    net: ~{EN}
+    description: Enable (inferred)
+    side: front
+    x: 9.525
+    y: 43.18
+  - reference: JP2
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 43.18
+  - reference: JP2
+    pin: '6'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 43.18
+  - reference: JP2
+    pin: '7'
+    name: AD2
+    net: AD2
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 43.18
+  - reference: JP2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 43.18
+  - reference: JP2
+    pin: '9'
+    name: AD1
+    net: AD1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 43.18
+  - reference: JP2
+    pin: '10'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 43.18
+  - reference: JP2
+    pin: '11'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 27.305
+    y: 43.18
+  - reference: JP2
+    pin: '12'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 43.18
+  - reference: JP2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 43.18
+  - reference: JP2
+    pin: '14'
+    name: IO21
+    net: IO21
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 43.18
+  - reference: JP2
+    pin: '15'
+    name: IO20
+    net: IO20
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 43.18
+  - reference: JP2
+    pin: '16'
+    name: IO19
+    net: IO19
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 43.18
+  - reference: JP2
+    pin: '17'
+    name: IO18
+    net: IO18
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 43.18
+  - reference: JP2
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 43.18
+  - reference: JP2
+    pin: '19'
+    name: IO17
+    net: IO17
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 43.18
+  - reference: JP2
+    pin: '20'
+    name: IO16
+    net: IO16
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 43.18
+  - reference: CB2
+    pin: S1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.9046
+    y: 31.8786
+  - reference: CB2
+    pin: S2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.9046
+    y: 26.5446
+  - reference: CB2
+    pin: S3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.4446
+    y: 31.8786
+  - reference: CB2
+    pin: S4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.4446
+    y: 26.5446
+  - reference: CB2
+    pin: S5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 31.3706
+  - reference: CB2
+    pin: S6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9846
+    y: 27.0526
+  - reference: CB2
+    pin: S7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.5246
+    y: 31.3706
+  - reference: CB2
+    pin: S8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.5246
+    y: 27.0526
+  - reference: CB2
+    pin: S9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.0646
+    y: 31.3706
+  - reference: CB2
+    pin: S10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.0646
+    y: 27.0526
+  - reference: CB2
+    pin: S11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.6046
+    y: 31.3706
+  - reference: CB2
+    pin: S12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.6046
+    y: 27.0526
+  - reference: CB2
+    pin: S13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.1446
+    y: 31.3706
+  - reference: CB2
+    pin: S14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.1446
+    y: 27.0526
+  - reference: CB2
+    pin: S15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 31.3706
+  - reference: CB2
+    pin: S16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6846
+    y: 27.0526
+  - reference: CB2
+    pin: S17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.2246
+    y: 31.3706
+  - reference: CB2
+    pin: S18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.2246
+    y: 27.0526
+  - reference: CB2
+    pin: S19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.7646
+    y: 31.3706
+  - reference: CB2
+    pin: S20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.7646
+    y: 27.0526
+  - reference: CB2
+    pin: S21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.3046
+    y: 31.3706
+  - reference: CB2
+    pin: S22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.3046
+    y: 27.0526
+  - reference: CB2
+    pin: S23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.8446
+    y: 31.3706
+  - reference: CB2
+    pin: S24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.8446
+    y: 27.0526
+  - reference: CB2
+    pin: S25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 31.3706
+  - reference: CB2
+    pin: S26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3846
+    y: 27.0526
+  - reference: CB2
+    pin: S27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.9246
+    y: 31.3706
+  - reference: CB2
+    pin: S28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.9246
+    y: 27.0526
+  - reference: CB2
+    pin: S29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.4646
+    y: 31.3706
+  - reference: CB2
+    pin: S30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.4646
+    y: 27.0526
+  - reference: CB2
+    pin: S31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.0046
+    y: 31.3706
+  - reference: CB2
+    pin: S32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.0046
+    y: 27.0526
+  - reference: CB2
+    pin: S33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.5446
+    y: 31.3706
+  - reference: CB2
+    pin: S34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.5446
+    y: 27.0526
+  - reference: CB2
+    pin: S35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 31.3706
+  - reference: CB2
+    pin: S36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0846
+    y: 27.0526
+  - reference: CB2
+    pin: S37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.6246
+    y: 31.8786
+  - reference: CB2
+    pin: S38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.6246
+    y: 26.5446
+  - reference: CB2
+    pin: S39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.1646
+    y: 31.8786
+  - reference: CB2
+    pin: S40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.1646
+    y: 26.5446
+  - reference: CB2
+    pin: S41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.1654
+    y: 6.2214
+  - reference: CB2
+    pin: S42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.1654
+    y: 11.5554
+  - reference: CB2
+    pin: S43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.6254
+    y: 6.2214
+  - reference: CB2
+    pin: S44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.6254
+    y: 11.5554
+  - reference: CB2
+    pin: S45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 11.0474
+  - reference: CB2
+    pin: S46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.0854
+    y: 6.7294
+  - reference: CB2
+    pin: S47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.5454
+    y: 11.0474
+  - reference: CB2
+    pin: S48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.5454
+    y: 6.7294
+  - reference: CB2
+    pin: S49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.0054
+    y: 11.0474
+  - reference: CB2
+    pin: S50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.0054
+    y: 6.7294
+  - reference: CB2
+    pin: S51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.4654
+    y: 11.0474
+  - reference: CB2
+    pin: S52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.4654
+    y: 6.7294
+  - reference: CB2
+    pin: S53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.9254
+    y: 11.0474
+  - reference: CB2
+    pin: S54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.9254
+    y: 6.7294
+  - reference: CB2
+    pin: S55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 11.0474
+  - reference: CB2
+    pin: S56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.3854
+    y: 6.7294
+  - reference: CB2
+    pin: S57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.8454
+    y: 11.0474
+  - reference: CB2
+    pin: S58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.8454
+    y: 6.7294
+  - reference: CB2
+    pin: S59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.3054
+    y: 11.0474
+  - reference: CB2
+    pin: S60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.3054
+    y: 6.7294
+  - reference: CB2
+    pin: S61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 11.0474
+  - reference: CB2
+    pin: S62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.7654
+    y: 6.7294
+  - reference: CB2
+    pin: S63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 11.0474
+  - reference: CB2
+    pin: S64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.2254
+    y: 6.7294
+  - reference: CB2
+    pin: S65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 11.0474
+  - reference: CB2
+    pin: S66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.6854
+    y: 6.7294
+  - reference: CB2
+    pin: S67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 11.0474
+  - reference: CB2
+    pin: S68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.1454
+    y: 6.7294
+  - reference: CB2
+    pin: S69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 11.0474
+  - reference: CB2
+    pin: S70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.6054
+    y: 6.7294
+  - reference: CB2
+    pin: S71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 11.0474
+  - reference: CB2
+    pin: S72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.0654
+    y: 6.7294
+  - reference: CB2
+    pin: S73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.5254
+    y: 11.0474
+  - reference: CB2
+    pin: S74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.5254
+    y: 6.7294
+  - reference: CB2
+    pin: S75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 11.0474
+  - reference: CB2
+    pin: S76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.9854
+    y: 6.7294
+  - reference: CB2
+    pin: S77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.4454
+    y: 11.5554
+  - reference: CB2
+    pin: S78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.4454
+    y: 6.2214
+  - reference: CB2
+    pin: S79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 11.5554
+  - reference: CB2
+    pin: S80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.9054
+    y: 6.2214
+  - reference: CB2
+    pin: T1
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.905
+    y: 30.48
+  - reference: CB2
+    pin: T2
+    name: IO0
+    net: IO0
+    description: Host GPIO0, net IO0 to CB1.S1
+    side: front
+    x: 1.905
+    y: 27.94
+  - reference: CB2
+    pin: T3
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.445
+    y: 30.48
+  - reference: CB2
+    pin: T4
+    name: IO1
+    net: IO1
+    description: Host GPIO1, net IO1 to CB1.S3
+    side: front
+    x: 4.445
+    y: 27.94
+  - reference: CB2
+    pin: T5
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 30.48
+  - reference: CB2
+    pin: T6
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 27.94
+  - reference: CB2
+    pin: T7
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.525
+    y: 30.48
+  - reference: CB2
+    pin: T8
+    name: IO2
+    net: IO2
+    description: Host GPIO2, net IO2 to CB1.S7
+    side: front
+    x: 9.525
+    y: 27.94
+  - reference: CB2
+    pin: T9
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.065
+    y: 30.48
+  - reference: CB2
+    pin: T10
+    name: IO3
+    net: IO3
+    description: Host GPIO3, net IO3 to CB1.S10
+    side: front
+    x: 12.065
+    y: 27.94
+  - reference: CB2
+    pin: T11
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.605
+    y: 30.48
+  - reference: CB2
+    pin: T12
+    name: IO4
+    net: IO4
+    description: Host GPIO4, net IO4 to CB1.S11
+    side: front
+    x: 14.605
+    y: 27.94
+  - reference: CB2
+    pin: T13
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.145
+    y: 30.48
+  - reference: CB2
+    pin: T14
+    name: IO5
+    net: IO5
+    description: Host GPIO5, net IO5 to CB1.S13
+    side: front
+    x: 17.145
+    y: 27.94
+  - reference: CB2
+    pin: T15
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 30.48
+  - reference: CB2
+    pin: T16
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 27.94
+  - reference: CB2
+    pin: T17
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.225
+    y: 30.48
+  - reference: CB2
+    pin: T18
+    name: IO6
+    net: IO6
+    description: Host GPIO6, net IO6 to CB1.S17
+    side: front
+    x: 22.225
+    y: 27.94
+  - reference: CB2
+    pin: T19
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.765
+    y: 30.48
+  - reference: CB2
+    pin: T20
+    name: IO7
+    net: IO7
+    description: Host GPIO7, net IO7 to CB1.S19
+    side: front
+    x: 24.765
+    y: 27.94
+  - reference: CB2
+    pin: T21
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.305
+    y: 30.48
+  - reference: CB2
+    pin: T22
+    name: IO8
+    net: IO8
+    description: Host GPIO8, net IO8 to CB1.S21
+    side: front
+    x: 27.305
+    y: 27.94
+  - reference: CB2
+    pin: T23
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.845
+    y: 30.48
+  - reference: CB2
+    pin: T24
+    name: IO9
+    net: IO9
+    description: Host GPIO9, net IO9 to CB1.S23
+    side: front
+    x: 29.845
+    y: 27.94
+  - reference: CB2
+    pin: T25
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 30.48
+  - reference: CB2
+    pin: T26
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 27.94
+  - reference: CB2
+    pin: T27
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.925
+    y: 30.48
+  - reference: CB2
+    pin: T28
+    name: IO10
+    net: IO10
+    description: Host GPIO10, net IO10 to CB1.S27
+    side: front
+    x: 34.925
+    y: 27.94
+  - reference: CB2
+    pin: T29
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.465
+    y: 30.48
+  - reference: CB2
+    pin: T30
+    name: IO11
+    net: IO11
+    description: Host GPIO11, net IO11 to CB1.S29
+    side: front
+    x: 37.465
+    y: 27.94
+  - reference: CB2
+    pin: T31
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.005
+    y: 30.48
+  - reference: CB2
+    pin: T32
+    name: IO12
+    net: IO12
+    description: Host GPIO12, net IO12 to CB1.S31
+    side: front
+    x: 40.005
+    y: 27.94
+  - reference: CB2
+    pin: T33
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.545
+    y: 30.48
+  - reference: CB2
+    pin: T34
+    name: IO13
+    net: IO13
+    description: Host GPIO13, net IO13 to CB1.S33
+    side: front
+    x: 42.545
+    y: 27.94
+  - reference: CB2
+    pin: T35
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 30.48
+  - reference: CB2
+    pin: T36
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 27.94
+  - reference: CB2
+    pin: T37
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.625
+    y: 30.48
+  - reference: CB2
+    pin: T38
+    name: IO14
+    net: IO14
+    description: Host GPIO14, net IO14 to CB1.S37
+    side: front
+    x: 47.625
+    y: 27.94
+  - reference: CB2
+    pin: T39
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.165
+    y: 30.48
+  - reference: CB2
+    pin: T40
+    name: IO15
+    net: IO15
+    description: Host GPIO15, net IO15 to CB1.S39
+    side: front
+    x: 50.165
+    y: 27.94
+  - reference: CB2
+    pin: T41
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.165
+    y: 7.62
+  - reference: CB2
+    pin: T42
+    name: IO16
+    net: IO16
+    description: Host GPIO16, net IO16 to CB1.S41
+    side: front
+    x: 50.165
+    y: 10.16
+  - reference: CB2
+    pin: T43
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.625
+    y: 7.62
+  - reference: CB2
+    pin: T44
+    name: IO17
+    net: IO17
+    description: Host GPIO17, net IO17 to CB1.S43
+    side: front
+    x: 47.625
+    y: 10.16
+  - reference: CB2
+    pin: T45
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 7.62
+  - reference: CB2
+    pin: T46
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 10.16
+  - reference: CB2
+    pin: T47
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.545
+    y: 7.62
+  - reference: CB2
+    pin: T48
+    name: IO18
+    net: IO18
+    description: Host GPIO18, net IO18 to CB1.S47
+    side: front
+    x: 42.545
+    y: 10.16
+  - reference: CB2
+    pin: T49
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.005
+    y: 7.62
+  - reference: CB2
+    pin: T50
+    name: IO19
+    net: IO19
+    description: Host GPIO19, net IO19 to CB1.S49
+    side: front
+    x: 40.005
+    y: 10.16
+  - reference: CB2
+    pin: T51
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.465
+    y: 7.62
+  - reference: CB2
+    pin: T52
+    name: IO20
+    net: IO20
+    description: Host GPIO20, net IO20 to CB1.S51
+    side: front
+    x: 37.465
+    y: 10.16
+  - reference: CB2
+    pin: T53
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.925
+    y: 7.62
+  - reference: CB2
+    pin: T54
+    name: IO21
+    net: IO21
+    description: Host GPIO21, net IO21 to CB1.S53
+    side: front
+    x: 34.925
+    y: 10.16
+  - reference: CB2
+    pin: T55
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 7.62
+  - reference: CB2
+    pin: T56
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 10.16
+  - reference: CB2
+    pin: T57
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.845
+    y: 7.62
+  - reference: CB2
+    pin: T58
+    name: IO22
+    net: IO22
+    description: Host GPIO22, net IO22 to CB1.S57
+    side: front
+    x: 29.845
+    y: 10.16
+  - reference: CB2
+    pin: T59
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.305
+    y: 7.62
+  - reference: CB2
+    pin: T60
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to CB1.S59
+    side: front
+    x: 27.305
+    y: 10.16
+  - reference: CB2
+    pin: T61
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 7.62
+  - reference: CB2
+    pin: T62
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 10.16
+  - reference: CB2
+    pin: T63
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 7.62
+  - reference: CB2
+    pin: T64
+    name: AD1
+    net: AD1
+    description: Host GPIO27/AD1, net AD1
+    side: front
+    x: 22.225
+    y: 10.16
+  - reference: CB2
+    pin: T65
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 7.62
+  - reference: CB2
+    pin: T66
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 10.16
+  - reference: CB2
+    pin: T67
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 7.62
+  - reference: CB2
+    pin: T68
+    name: AD2
+    net: AD2
+    description: Host GPIO28/AD2, net AD2
+    side: front
+    x: 17.145
+    y: 10.16
+  - reference: CB2
+    pin: T69
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 7.62
+  - reference: CB2
+    pin: T70
+    name: VREF
+    net: VREF
+    description: Host ADC_VREF, net VREF
+    side: front
+    x: 14.605
+    y: 10.16
+  - reference: CB2
+    pin: T71
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 7.62
+  - reference: CB2
+    pin: T72
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 10.16
+  - reference: CB2
+    pin: T73
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.525
+    y: 7.62
+  - reference: CB2
+    pin: T74
+    name: '!EN'
+    net: ~{EN}
+    description: Host 3.3V_EN, net !EN to CB1.S73
+    side: front
+    x: 9.525
+    y: 10.16
+  - reference: CB2
+    pin: T75
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 7.62
+  - reference: CB2
+    pin: T76
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 10.16
+  - reference: CB2
+    pin: T77
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.445
+    y: 7.62
+  - reference: CB2
+    pin: T78
+    name: VSYS
+    net: VSYS
+    description: VSYS to CB1.S77
+    side: front
+    x: 4.445
+    y: 10.16
+  - reference: CB2
+    pin: T79
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 7.62
+  - reference: CB2
+    pin: T80
+    name: VBUS
+    net: VBUS
+    description: VBUS to C1.1
+    side: front
+    x: 1.905
+    y: 10.16
+  - reference: JP8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 82.55
+  - reference: JP8
+    pin: '2'
+    name: IO13
+    net: IO13
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 82.55
+  - reference: JP8
+    pin: '3'
+    name: IO12
+    net: IO12
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 82.55
+  - reference: JP8
+    pin: '4'
+    name: IO11
+    net: IO11
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 82.55
+  - reference: JP8
+    pin: '5'
+    name: IO10
+    net: IO10
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 82.55
+  - reference: JP8
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 82.55
+  - reference: JP8
+    pin: '7'
+    name: IO9
+    net: IO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 82.55
+  - reference: JP8
+    pin: '8'
+    name: IO8
+    net: IO8
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 82.55
+  - reference: JP8
+    pin: '9'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 82.55
+  - reference: JP8
+    pin: '10'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 82.55
+  - reference: JP8
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 82.55
+  - reference: JP8
+    pin: '12'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 82.55
+  - reference: JP8
+    pin: '13'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 82.55
+  - reference: JP8
+    pin: '14'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 82.55
+  - reference: JP8
+    pin: '15'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 82.55
+  - reference: JP8
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 82.55
+  - reference: JP8
+    pin: '17'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 82.55
+  - reference: JP8
+    pin: '18'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 82.55
+# END generated CAD

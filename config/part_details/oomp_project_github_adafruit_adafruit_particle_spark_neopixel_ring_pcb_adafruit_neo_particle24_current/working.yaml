@@ -1,0 +1,657 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_particle_spark_neopixel_ring_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Particle-Spark-Neopixel-Ring-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Particle-Spark-Neopixel-Ring-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Particle-Spark-Neopixel-Ring-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit_NeoParticle24
+project_file_path: Adafruit_NeoParticle24
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_neo_particle24
+taxonomy_7: current
+project_board: adafruit_neo_particle24
+project_board_name: Adafruit Neo Particle24
+project_board_url: https://github.com/adafruit/Adafruit-Particle-Spark-Neopixel-Ring-PCB/blob/master/Adafruit_NeoParticle24.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '2268'
+  title: Adafruit Particle Spark Neopixel Ring
+  product_url: https://www.adafruit.com/product/2268
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f983e694f200ba513e82d8576967e8f074386b1bd4f9fb198d3a0ac7d4dba95c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eab59f818ad59e61d36ecd34606a0c611357727b9f635f9485f2348276f28c18
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED23
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED5
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED14
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C7
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C20
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED21
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: X1
+    value: JST-2PH
+    footprint: working-import-fps:JSTPH2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED20
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C8
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED17
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED6
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C10
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC1
+    value: 74AHC1G125DBV
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED22
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C17
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X01_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R1
+    value: 470 ohm
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470_ohm
+    candidate: null
+  - reference: C21
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED9
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED13
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C12
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X01-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C16
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED1
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED7
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED18
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED12
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED11
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED2
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: LED16
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED8
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED15
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED19
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED4
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: LED3
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C22
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C19
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED10
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  - reference: C14
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U$2
+    value: PHOTON
+    footprint: working-import-fps:SPARK_CORE_STACKABLE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED24
+    value: WS2812B5050
+    footprint: working-import-fps:WS2812B-NARROW
+    side: front
+    status: matched
+    oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+    candidate: null
+  status: ready
+  width: 65.532
+  height: 65.532
+  thickness: 1.6
+  origin:
+  - 177.2285
+  - 115.7351
+  outline:
+  - - - 0.0
+      - 32.766
+    - - 0.0
+      - 32.766
+    - - 0.1119
+      - 30.0602
+    - - 0.4469
+      - 27.3729
+    - - 1.0026
+      - 24.7224
+    - - 1.7754
+      - 22.1269
+    - - 2.7598
+      - 19.604
+    - - 3.9492
+      - 17.1711
+    - - 5.3354
+      - 14.8447
+    - - 6.909
+      - 12.6407
+    - - 8.6593
+      - 10.5742
+    - - 10.5742
+      - 8.6593
+    - - 12.6407
+      - 6.909
+    - - 14.8447
+      - 5.3354
+    - - 17.1711
+      - 3.9492
+    - - 19.604
+      - 2.7598
+    - - 22.1269
+      - 1.7754
+    - - 24.7224
+      - 1.0026
+    - - 27.3729
+      - 0.4469
+    - - 30.0602
+      - 0.1119
+    - - 32.766
+      - 0.0
+    - - 32.766
+      - 0.0
+  - - - 32.766
+      - 0.0
+    - - 32.766
+      - 0.0
+    - - 35.4718
+      - 0.1119
+    - - 38.1591
+      - 0.4469
+    - - 40.8096
+      - 1.0026
+    - - 43.4051
+      - 1.7754
+    - - 45.928
+      - 2.7598
+    - - 48.3609
+      - 3.9492
+    - - 50.6873
+      - 5.3354
+    - - 52.8913
+      - 6.909
+    - - 54.9578
+      - 8.6593
+    - - 56.8727
+      - 10.5742
+    - - 58.623
+      - 12.6407
+    - - 60.1966
+      - 14.8447
+    - - 61.5828
+      - 17.1711
+    - - 62.7722
+      - 19.604
+    - - 63.7566
+      - 22.1269
+    - - 64.5294
+      - 24.7224
+    - - 65.0851
+      - 27.3729
+    - - 65.4201
+      - 30.0602
+    - - 65.532
+      - 32.766
+    - - 65.532
+      - 32.766
+  - - - 32.766
+      - 65.532
+    - - 32.766
+      - 65.532
+    - - 30.0602
+      - 65.4201
+    - - 27.3729
+      - 65.0851
+    - - 24.7224
+      - 64.5294
+    - - 22.1269
+      - 63.7566
+    - - 19.604
+      - 62.7722
+    - - 17.1711
+      - 61.5828
+    - - 14.8447
+      - 60.1966
+    - - 12.6407
+      - 58.623
+    - - 10.5742
+      - 56.8727
+    - - 8.6593
+      - 54.9578
+    - - 6.909
+      - 52.8913
+    - - 5.3354
+      - 50.6873
+    - - 3.9492
+      - 48.3609
+    - - 2.7598
+      - 45.928
+    - - 1.7754
+      - 43.4051
+    - - 1.0026
+      - 40.8096
+    - - 0.4469
+      - 38.1591
+    - - 0.1119
+      - 35.4718
+    - - 0.0
+      - 32.766
+    - - 0.0
+      - 32.766
+  - - - 34.036
+      - 46.736
+    - - 42.926
+      - 46.736
+  - - - 34.036
+      - 55.626
+    - - 34.036
+      - 46.736
+  - - - 42.926
+      - 46.736
+    - - 42.926
+      - 55.626
+  - - - 42.926
+      - 55.626
+    - - 34.036
+      - 55.626
+  - - - 65.532
+      - 32.766
+    - - 65.532
+      - 32.766
+    - - 65.4201
+      - 35.4718
+    - - 65.0851
+      - 38.1591
+    - - 64.5294
+      - 40.8096
+    - - 63.7566
+      - 43.4051
+    - - 62.7722
+      - 45.928
+    - - 61.5828
+      - 48.3609
+    - - 60.1966
+      - 50.6873
+    - - 58.623
+      - 52.8913
+    - - 56.8727
+      - 54.9578
+    - - 54.9578
+      - 56.8727
+    - - 52.8913
+      - 58.623
+    - - 50.6873
+      - 60.1966
+    - - 48.3609
+      - 61.5828
+    - - 45.928
+      - 62.7722
+    - - 43.4051
+      - 63.7566
+    - - 40.8096
+      - 64.5294
+    - - 38.1591
+      - 65.0851
+    - - 35.4718
+      - 65.4201
+    - - 32.766
+      - 65.532
+    - - 32.766
+      - 65.532
+  holes:
+  - reference: U$4
+    role: mounting
+    x: 16.766
+    y: 16.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: U$5
+    role: mounting
+    x: 16.766
+    y: 48.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: U$9
+    role: mounting
+    x: 10.16
+    y: 32.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: U$10
+    role: mounting
+    x: 55.372
+    y: 32.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: U$6
+    role: mounting
+    x: 48.766
+    y: 48.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: U$3
+    role: mounting
+    x: 48.766
+    y: 16.766
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.166
+    y: 50.266
+  - reference: X1
+    pin: '2'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 25.166
+    y: 52.266
+  - reference: JP1
+    pin: '1'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 32.766
+    y: 8.382
+  - reference: JP2
+    pin: '1'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 3.556
+# END generated CAD

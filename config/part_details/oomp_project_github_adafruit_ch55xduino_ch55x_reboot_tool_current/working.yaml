@@ -1,0 +1,779 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: ch55xduino
+project_github_user: adafruit
+project_github_repository: ch55xduino
+project_github_url: https://github.com/adafruit/ch55xduino
+project_git_url: https://github.com/adafruit/ch55xduino.git
+project_git_ref: ch55xduino
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb/ch55xRebootTool
+project_file_basename: ch55xRebootTool
+project_file_path: pcb/ch55xRebootTool/ch55xRebootTool
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ch55x_reboot_tool
+taxonomy_7: current
+project_board: ch55x_reboot_tool
+project_board_name: ch55x Reboot Tool
+project_board_url: https://github.com/adafruit/ch55xduino/blob/ch55xduino/pcb/ch55xRebootTool/ch55xRebootTool.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3d79203dcc50428e11931f2e7ae2d44c31e79824bd864b81ef775f8312410c0f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eea7f7ee27a27be3135e4d9fb1237092a9095019b24082e36123216e0b2854a0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED1
+    value: PWR
+    footprint: working-import-fps:GHI-BASICCOMPONENTS_0805-LED
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: T3
+    value: ''
+    footprint: working-import-fps:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB1
+    value: ZX62-B-5PA
+    footprint: working-import-fps:MICRO-USB5+6P-SMD-0.65-AB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb
+    candidate: null
+  - reference: U2
+    value: CH552G
+    footprint: working-import-fps:MY_IC_SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: T1
+    value: ''
+    footprint: working-import-fps:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: LED2
+    value: P3.3
+    footprint: working-import-fps:GHI-BASICCOMPONENTS_0805-LED
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: USB5
+    value: 292303-1
+    footprint: working-import-fps:292303-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: IC3
+    value: 74AHCT1G08DCK
+    footprint: working-import-fps:SC70-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: F3
+    value: ''
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: S1
+    value: MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_6.2MM_TALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: IC2
+    value: CH443K
+    footprint: working-import-fps:DCK_R-PDSO-G6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: USB4
+    value: ZX62-B-5PA
+    footprint: working-import-fps:MICRO-USB5+6P-SMD-0.65-AB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb
+    candidate: null
+  - reference: R2
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: IC1
+    value: CH443K
+    footprint: working-import-fps:DCK_R-PDSO-G6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F2
+    value: ''
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: T2
+    value: ''
+    footprint: working-import-fps:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB2
+    value: ZX62-B-5PA
+    footprint: working-import-fps:MICRO-USB5+6P-SMD-0.65-AB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: USB3
+    value: 292303-1
+    footprint: working-import-fps:292303-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: R4
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: F1
+    value: ''
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  status: ready
+  width: 40.64
+  height: 33.02
+  thickness: 1.6
+  origin:
+  - 189.6745
+  - 131.9911
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 33.02
+  - - - 0.0
+      - 33.02
+    - - 40.64
+      - 33.02
+  - - - 40.64
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 40.64
+      - 33.02
+    - - 40.64
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.081
+    y: 32.1056
+  - reference: J1
+    pin: '2'
+    name: P1.1
+    net: P1.1
+    description: PCB net, function unverified
+    side: front
+    x: 15.621
+    y: 32.1056
+  - reference: J1
+    pin: '3'
+    name: P1.4
+    net: P1.4
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 32.1056
+  - reference: J1
+    pin: '4'
+    name: P1.5
+    net: P1.5
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 32.1056
+  - reference: J1
+    pin: '5'
+    name: P1.6
+    net: P1.6
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 32.1056
+  - reference: J1
+    pin: '6'
+    name: P1.7
+    net: P1.7
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 32.1056
+  - reference: J1
+    pin: '7'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 28.321
+    y: 32.1056
+  - reference: USB1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.653
+    y: 25.878
+  - reference: USB1
+    pin: '2'
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 4.653
+    y: 26.528
+  - reference: USB1
+    pin: '3'
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 4.653
+    y: 27.178
+  - reference: USB1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.653
+    y: 27.828
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.653
+    y: 28.478
+  - reference: USB1
+    pin: P1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 25.978
+  - reference: USB1
+    pin: P2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 28.378
+  - reference: USB1
+    pin: P3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 23.553
+  - reference: USB1
+    pin: P4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 30.803
+  - reference: USB1
+    pin: P5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.254
+    y: 24.753
+  - reference: USB1
+    pin: P6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.254
+    y: 29.603
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.081
+    y: 21.9456
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.621
+    y: 21.9456
+  - reference: J2
+    pin: '3'
+    name: P3.0
+    net: P3.0
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 21.9456
+  - reference: J2
+    pin: '4'
+    name: P3.1
+    net: P3.1
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 21.9456
+  - reference: J2
+    pin: '5'
+    name: P3.2
+    net: P3.2
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 21.9456
+  - reference: J2
+    pin: '6'
+    name: P3.3
+    net: P3.3
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 21.9456
+  - reference: J2
+    pin: '7'
+    name: P3.4
+    net: P3.4
+    description: PCB net, function unverified
+    side: front
+    x: 28.321
+    y: 21.9456
+  - reference: USB5
+    pin: '1'
+    name: VBUS_TAR
+    net: VBUS_TAR
+    description: PCB net, function unverified
+    side: front
+    x: 19.502
+    y: 11.6
+  - reference: USB5
+    pin: '2'
+    name: TAR_D-
+    net: TAR_D-
+    description: PCB net, function unverified
+    side: front
+    x: 17.002
+    y: 11.6
+  - reference: USB5
+    pin: '3'
+    name: TAR_D+
+    net: TAR_D+
+    description: PCB net, function unverified
+    side: front
+    x: 15.002
+    y: 11.6
+  - reference: USB5
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.502
+    y: 11.6
+  - reference: USB5
+    pin: SH1
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 22.572
+    y: 8.89
+  - reference: USB5
+    pin: SH2
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 9.432
+    y: 8.89
+  - reference: JP1
+    pin: '1'
+    name: P3.0
+    net: P3.0
+    description: PCB net, function unverified
+    side: front
+    x: 38.5572
+    y: 15.2908
+  - reference: JP1
+    pin: '2'
+    name: P3.1
+    net: P3.1
+    description: PCB net, function unverified
+    side: front
+    x: 38.5572
+    y: 17.8308
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.5572
+    y: 20.3708
+  - reference: USB4
+    pin: '1'
+    name: VBUS_TAR
+    net: VBUS_TAR
+    description: PCB net, function unverified
+    side: front
+    x: 6.38
+    y: 4.653
+  - reference: USB4
+    pin: '2'
+    name: TAR_D-
+    net: TAR_D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.73
+    y: 4.653
+  - reference: USB4
+    pin: '3'
+    name: TAR_D+
+    net: TAR_D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 4.653
+  - reference: USB4
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.43
+    y: 4.653
+  - reference: USB4
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.78
+    y: 4.653
+  - reference: USB4
+    pin: P1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.28
+    y: 1.524
+  - reference: USB4
+    pin: P2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.88
+    y: 1.524
+  - reference: USB4
+    pin: P3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.705
+    y: 1.524
+  - reference: USB4
+    pin: P4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.455
+    y: 1.524
+  - reference: USB4
+    pin: P5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.505
+    y: 4.254
+  - reference: USB4
+    pin: P6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.655
+    y: 4.254
+  - reference: USB2
+    pin: '1'
+    name: VBUS_COMP
+    net: VBUS_COMP
+    description: PCB net, function unverified
+    side: front
+    x: 4.653
+    y: 11.4
+  - reference: USB2
+    pin: '2'
+    name: TAR_COMP_D-
+    net: TAR_COMP_D-
+    description: PCB net, function unverified
+    side: front
+    x: 4.653
+    y: 12.05
+  - reference: USB2
+    pin: '3'
+    name: TAR_COMP_D+
+    net: TAR_COMP_D+
+    description: PCB net, function unverified
+    side: front
+    x: 4.653
+    y: 12.7
+  - reference: USB2
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.653
+    y: 13.35
+  - reference: USB2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.653
+    y: 14.0
+  - reference: USB2
+    pin: P1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 11.5
+  - reference: USB2
+    pin: P2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 13.9
+  - reference: USB2
+    pin: P3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 9.075
+  - reference: USB2
+    pin: P4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.524
+    y: 16.325
+  - reference: USB2
+    pin: P5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.254
+    y: 10.275
+  - reference: USB2
+    pin: P6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.254
+    y: 15.125
+  - reference: USB3
+    pin: '1'
+    name: V_USB_PERI
+    net: V_USB_PERI
+    description: PCB net, function unverified
+    side: front
+    x: 35.504
+    y: 11.6
+  - reference: USB3
+    pin: '2'
+    name: PERI_D-
+    net: PERI_D-
+    description: PCB net, function unverified
+    side: front
+    x: 33.004
+    y: 11.6
+  - reference: USB3
+    pin: '3'
+    name: PERI_D+
+    net: PERI_D+
+    description: PCB net, function unverified
+    side: front
+    x: 31.004
+    y: 11.6
+  - reference: USB3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.504
+    y: 11.6
+  - reference: USB3
+    pin: SH1
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 38.574
+    y: 8.89
+  - reference: USB3
+    pin: SH2
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 25.434
+    y: 8.89
+# END generated CAD

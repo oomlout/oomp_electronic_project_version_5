@@ -1,0 +1,228 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: micro_sd_sniffer
+project_github_user: sparkfun
+project_github_repository: MicroSD_Sniffer
+project_github_url: https://github.com/sparkfun/MicroSD_Sniffer
+project_git_url: https://github.com/sparkfun/MicroSD_Sniffer.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_MicroSD_Sniffer
+project_file_path: Hardware/SparkFun_MicroSD_Sniffer
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_micro_sd_sniffer
+taxonomy_7: current
+project_board: spark_fun_micro_sd_sniffer
+project_board_name: Spark Fun Micro SD Sniffer
+project_board_url: https://github.com/sparkfun/MicroSD_Sniffer/blob/master/Hardware/SparkFun_MicroSD_Sniffer.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7808073e56ba377d21f68802b54ab6ed466681393cea8aaa611820c7a9cb313b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8f3d194f63a36a7cd8b2db39415fd77fa365170d1e7071e6d01d2122fa6f8d70
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: microSD Socket
+    footprint: working-import-fps:MICROSD_1_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MICRO-SDCARD
+    footprint: working-import-fps:MICRO-SDCARD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 46.99
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 186.4995
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 26.67
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 21.59
+      - 0.0
+  - - - 1.27
+      - 27.94
+    - - 0.0
+      - 26.67
+  - - - 1.27
+      - 27.94
+    - - 21.59
+      - 27.94
+  - - - 21.59
+      - 0.0
+    - - 22.86
+      - 1.27
+  - - - 21.59
+      - 27.94
+    - - 22.86
+      - 26.67
+  - - - 22.86
+      - 1.27
+    - - 22.86
+      - 8.89
+  - - - 22.86
+      - 8.89
+    - - 24.003
+      - 10.033
+  - - - 22.86
+      - 21.971
+    - - 23.876
+      - 20.955
+  - - - 22.86
+      - 26.67
+    - - 22.86
+      - 21.971
+  - - - 37.211
+      - 20.955
+    - - 23.876
+      - 20.955
+  - - - 37.846
+      - 20.447
+    - - 37.338
+      - 20.955
+  - - - 39.624
+      - 20.447
+    - - 37.846
+      - 20.447
+  - - - 40.132
+      - 20.955
+    - - 39.624
+      - 20.447
+  - - - 40.894
+      - 20.955
+    - - 40.132
+      - 20.955
+  - - - 41.91
+      - 19.939
+    - - 40.894
+      - 20.955
+  - - - 46.863
+      - 19.939
+    - - 41.91
+      - 19.939
+  - - - 46.99
+      - 10.033
+    - - 24.003
+      - 10.033
+  - - - 46.99
+      - 10.033
+    - - 46.863
+      - 19.939
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: DAT2
+    net: DAT2
+    description: PCB net, function unverified
+    side: front
+    x: 2.5908
+    y: 26.3652
+  - reference: JP1
+    pin: '2'
+    name: CD/DAT3
+    net: CD/DAT3
+    description: PCB net, function unverified
+    side: front
+    x: 5.1308
+    y: 26.3652
+  - reference: JP1
+    pin: '3'
+    name: CMD
+    net: CMD
+    description: PCB net, function unverified
+    side: front
+    x: 7.6708
+    y: 26.3652
+  - reference: JP1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.2108
+    y: 26.3652
+  - reference: JP1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7508
+    y: 26.3652
+  - reference: JP1
+    pin: '6'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 15.2908
+    y: 26.3652
+  - reference: JP1
+    pin: '7'
+    name: DAT0
+    net: DAT0
+    description: PCB net, function unverified
+    side: front
+    x: 17.8308
+    y: 26.3652
+  - reference: JP1
+    pin: '8'
+    name: DAT1
+    net: DAT1
+    description: PCB net, function unverified
+    side: front
+    x: 20.3708
+    y: 26.3652
+# END generated CAD

@@ -1,0 +1,315 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: ch55xduino
+project_github_user: adafruit
+project_github_repository: ch55xduino
+project_github_url: https://github.com/adafruit/ch55xduino
+project_git_url: https://github.com/adafruit/ch55xduino.git
+project_git_ref: ch55xduino
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb
+project_file_basename: simpleCH552
+project_file_path: pcb/simpleCH552
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: simple_ch552
+taxonomy_7: current
+project_board: simple_ch552
+project_board_name: simple CH552
+project_board_url: https://github.com/adafruit/ch55xduino/blob/ch55xduino/pcb/simpleCH552.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bc99ae97e22f6f208d24a692c37e3c5f8aa62e2ec6545429a57ab97ce0852327
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e3514ee4a1a40a64f9f5c7f23a159c9874f8f8558e7ed6200d49b6849466998c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: CH552G
+    footprint: working-import-fps:MY_IC_SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: S1
+    value: MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_6.2MM_TALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 20K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: X1
+    value: USBPCB
+    footprint: working-import-fps:USB-A-PCB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: P3.3
+    footprint: working-import-fps:GHI-BASICCOMPONENTS_0805-LED
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: F1
+    value: ''
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: LED1
+    value: PWR
+    footprint: working-import-fps:GHI-BASICCOMPONENTS_0805-LED
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  status: ready
+  width: 40.64
+  height: 11.9888
+  thickness: 1.6
+  origin:
+  - 189.6745
+  - 142.5067
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 11.9888
+  - - - 0.0
+      - 11.9888
+    - - 40.64
+      - 11.9888
+  - - - 40.64
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 40.64
+      - 11.9888
+    - - 40.64
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.081
+    y: 11.0744
+  - reference: J1
+    pin: '2'
+    name: P1.1
+    net: P1.1
+    description: PCB net, function unverified
+    side: front
+    x: 15.621
+    y: 11.0744
+  - reference: J1
+    pin: '3'
+    name: P1.4
+    net: P1.4
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 11.0744
+  - reference: J1
+    pin: '4'
+    name: P1.5
+    net: P1.5
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 11.0744
+  - reference: J1
+    pin: '5'
+    name: P1.6
+    net: P1.6
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 11.0744
+  - reference: J1
+    pin: '6'
+    name: P1.7
+    net: P1.7
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 11.0744
+  - reference: J1
+    pin: '7'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 28.321
+    y: 11.0744
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.081
+    y: 0.9144
+  - reference: J2
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.621
+    y: 0.9144
+  - reference: J2
+    pin: '3'
+    name: P3.0
+    net: P3.0
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 0.9144
+  - reference: J2
+    pin: '4'
+    name: P3.1
+    net: P3.1
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 0.9144
+  - reference: J2
+    pin: '5'
+    name: P3.2
+    net: P3.2
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 0.9144
+  - reference: J2
+    pin: '6'
+    name: P3.3
+    net: P3.3
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 0.9144
+  - reference: J2
+    pin: '7'
+    name: P3.4
+    net: P3.4
+    description: PCB net, function unverified
+    side: front
+    x: 28.321
+    y: 0.9144
+  - reference: X1
+    pin: 5V
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.007
+    y: 9.4944
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.007
+    y: 2.4944
+  - reference: X1
+    pin: USB_M
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.507
+    y: 6.9944
+  - reference: X1
+    pin: USB_P
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.507
+    y: 4.9944
+# END generated CAD

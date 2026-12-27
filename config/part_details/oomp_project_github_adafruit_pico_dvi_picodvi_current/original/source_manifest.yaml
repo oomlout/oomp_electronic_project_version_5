@@ -1,0 +1,18 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/PicoDVI.git
+upstream_ref: master
+upstream_design: hardware/board/picodvi
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: f2188b1587d5aea8219354429db59c360a71fd4b887e9cb1b8bb0b6d77ec9b85
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: a00797d84a7e4888c010730e6c327d2d8482b363b10039b6099b9b20307d396b
+- archive_path: data/sym-lib-table
+  path: sym-lib-table
+  sha256: 92f8bf06f07ae1fcedb26fe6e450822250a4ad6d804cd32f6843212b918739a5
+warnings:
+- No saved schematic.
+- 'fp-lib-table: unavailable local dependency picodvi.pretty'
+- 'sym-lib-table: unavailable local dependency picodvi.lib'

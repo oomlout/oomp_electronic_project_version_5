@@ -1,0 +1,389 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_fram_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-FRAM-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-FRAM-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-FRAM-Breakout-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: SPI FRAM 2 and 4 Mbit
+project_file_path: SPI FRAM 2 and 4 Mbit
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spi_fram_2_and_4_mbit
+taxonomy_7: current
+project_board: spi_fram_2_and_4_mbit
+project_board_name: SPI FRAM 2 and 4 Mbit
+project_board_url: https://github.com/adafruit/Adafruit-FRAM-Breakout-PCB/blob/master/SPI%20FRAM%202%20and%204%20Mbit.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1eb3522ff9994d96b1e18478662f3709b67d605d58b8ad7b60aea45243f5a949
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 16e122a7d613d94740011388e31d785ada6abd0434af3020e4b4911f8b4ddff3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X09_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74HC4050D
+    footprint: working-import-fps:TSSOP16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: Generic SPI Flash
+    footprint: working-import-fps:SOIC8_208MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: AP2112K-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: Generic SPI Flash
+    footprint: working-import-fps:USON8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 2.54
+      - 17.78
+    - - 2.3302
+      - 17.7713
+    - - 2.1219
+      - 17.7454
+    - - 1.9165
+      - 17.7023
+    - - 1.7153
+      - 17.6424
+    - - 1.5197
+      - 17.5661
+    - - 1.3311
+      - 17.4739
+    - - 1.1508
+      - 17.3664
+    - - 0.9799
+      - 17.2444
+    - - 0.8197
+      - 17.1087
+    - - 0.6713
+      - 16.9603
+    - - 0.5356
+      - 16.8001
+    - - 0.4136
+      - 16.6292
+    - - 0.3061
+      - 16.4489
+    - - 0.2139
+      - 16.2603
+    - - 0.1376
+      - 16.0647
+    - - 0.0777
+      - 15.8635
+    - - 0.0346
+      - 15.6581
+    - - 0.0087
+      - 15.4498
+    - - 0.0
+      - 15.24
+  - - - 22.86
+      - 0.0
+    - - 23.0698
+      - 0.0087
+    - - 23.2781
+      - 0.0346
+    - - 23.4835
+      - 0.0777
+    - - 23.6847
+      - 0.1376
+    - - 23.8803
+      - 0.2139
+    - - 24.0689
+      - 0.3061
+    - - 24.2492
+      - 0.4136
+    - - 24.4201
+      - 0.5356
+    - - 24.5803
+      - 0.6713
+    - - 24.7287
+      - 0.8197
+    - - 24.8644
+      - 0.9799
+    - - 24.9864
+      - 1.1508
+    - - 25.0939
+      - 1.3311
+    - - 25.1861
+      - 1.5197
+    - - 25.2624
+      - 1.7153
+    - - 25.3223
+      - 1.9165
+    - - 25.3654
+      - 2.1219
+    - - 25.3913
+      - 2.3302
+    - - 25.4
+      - 2.54
+  - - - 22.86
+      - 17.78
+    - - 2.54
+      - 17.78
+  - - - 25.4
+      - 2.54
+    - - 25.4
+      - 15.24
+  - - - 25.4
+      - 15.24
+    - - 25.3913
+      - 15.4498
+    - - 25.3654
+      - 15.6581
+    - - 25.3223
+      - 15.8635
+    - - 25.2624
+      - 16.0647
+    - - 25.1861
+      - 16.2603
+    - - 25.0939
+      - 16.4489
+    - - 24.9864
+      - 16.6292
+    - - 24.8644
+      - 16.8001
+    - - 24.7287
+      - 16.9603
+    - - 24.5803
+      - 17.1087
+    - - 24.4201
+      - 17.2444
+    - - 24.2492
+      - 17.3664
+    - - 24.0689
+      - 17.4739
+    - - 23.8803
+      - 17.5661
+    - - 23.6847
+      - 17.6424
+    - - 23.4835
+      - 17.7023
+    - - 23.2781
+      - 17.7454
+    - - 23.0698
+      - 17.7713
+    - - 22.86
+      - 17.78
+  holes:
+  - reference: U$17
+    role: mounting
+    x: 22.86
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$16
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 15.24
+  - reference: JP1
+    pin: '2'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 15.24
+  - reference: JP1
+    pin: '3'
+    name: SS
+    net: SS
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 15.24
+  - reference: JP1
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 15.24
+    y: 15.24
+  - reference: JP1
+    pin: '5'
+    name: MISO_3.3V
+    net: MISO_3.3V
+    description: SPI controller data in (inferred)
+    side: front
+    x: 12.7
+    y: 15.24
+  - reference: JP1
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 10.16
+    y: 15.24
+  - reference: JP1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 15.24
+  - reference: JP1
+    pin: '8'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 15.24
+  - reference: JP1
+    pin: '9'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 15.24
+# END generated CAD

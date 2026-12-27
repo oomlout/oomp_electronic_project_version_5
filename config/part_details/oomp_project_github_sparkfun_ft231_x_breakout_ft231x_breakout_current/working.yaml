@@ -1,0 +1,450 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: ft231_x_breakout
+project_github_user: sparkfun
+project_github_repository: FT231X_Breakout
+project_github_url: https://github.com/sparkfun/FT231X_Breakout
+project_git_url: https://github.com/sparkfun/FT231X_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: ft231x-breakout
+project_file_path: hardware/ft231x-breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- SJ1 is a copper selector with VOUT on its centre pad and 3.3V and VCC on the outer pads.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ft231x_breakout
+taxonomy_7: current
+project_board: ft231x_breakout
+project_board_name: ft231x breakout
+project_board_url: https://github.com/sparkfun/FT231X_Breakout/blob/master/hardware/ft231x-breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11736'
+  title: FT231X Breakout
+  product_url: https://www.sparkfun.com/products/11736
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ee9e9c25152da5c50cfd05230bd0c254c86f4d1926e0324ebfcf55ebeddc3e84
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9bad99ef02664154f9c81cb2226a194f9a0c1d23055787180be411a38281af43
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 47pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_pico_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06_NS
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: Q1
+    value: 2N7002PW
+    footprint: working-import-fps:SOT323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: JP11
+    value: ''
+    footprint: working-import-fps:1X07_NS
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: X1
+    value: USB-MICROB
+    footprint: working-import-fps:USB-MICROB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 47pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_pico_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: '27'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: U1
+    value: FT231XS
+    footprint: working-import-fps:SSOP20_L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '27'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: LED1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: JP10
+    value: ''
+    footprint: working-import-fps:1X07_NS
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: LED2
+    value: YELLOW
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  status: ready
+  width: 24.13
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 197.9295
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.24
+  - - - 0.0
+      - 15.24
+    - - 24.13
+      - 15.24
+  - - - 24.13
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 24.13
+      - 15.24
+    - - 24.13
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.86
+    y: 13.97
+  - reference: JP1
+    pin: '2'
+    name: CTS
+    net: CTS
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 11.43
+  - reference: JP1
+    pin: '3'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.86
+    y: 8.89
+  - reference: JP1
+    pin: '4'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 6.35
+  - reference: JP1
+    pin: '5'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 3.81
+  - reference: JP1
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 22.86
+    y: 1.27
+  - reference: JP11
+    pin: '1'
+    name: CTS
+    net: CTS
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 13.97
+  - reference: JP11
+    pin: '2'
+    name: DCD
+    net: DCD
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 13.97
+  - reference: JP11
+    pin: '3'
+    name: DSR
+    net: DSR
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 13.97
+  - reference: JP11
+    pin: '4'
+    name: RI
+    net: RI
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 13.97
+  - reference: JP11
+    pin: '5'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 13.97
+  - reference: JP11
+    pin: '6'
+    name: RTS
+    net: RTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 13.97
+  - reference: JP11
+    pin: '7'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 13.97
+  - reference: X1
+    pin: D+
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 3.92
+    y: 7.62
+  - reference: X1
+    pin: D-
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 3.92
+    y: 6.97
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.92
+    y: 8.92
+  - reference: X1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.92
+    y: 8.27
+  - reference: X1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.62
+  - reference: X1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 11.62
+  - reference: X1
+    pin: P$1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: X1
+    pin: P$2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: X1
+    pin: VBUS
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.92
+    y: 6.32
+  - reference: JP10
+    pin: '1'
+    name: TXLED
+    net: TXLED
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 1.27
+  - reference: JP10
+    pin: '2'
+    name: RXLED
+    net: RXLED
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 1.27
+  - reference: JP10
+    pin: '3'
+    name: CBUS0
+    net: CBUS0
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 1.27
+  - reference: JP10
+    pin: '4'
+    name: CBUS3
+    net: CBUS3
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 1.27
+  - reference: JP10
+    pin: '5'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 1.27
+  - reference: JP10
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 1.27
+  - reference: JP10
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 1.27
+# END generated CAD

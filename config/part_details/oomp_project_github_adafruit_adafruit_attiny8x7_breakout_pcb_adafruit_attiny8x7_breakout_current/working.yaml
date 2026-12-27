@@ -1,0 +1,608 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_attiny8x7_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-ATtiny8x7-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-ATtiny8x7-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-ATtiny8x7-Breakout-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit ATtiny8x7 Breakout
+project_file_path: Adafruit ATtiny8x7 Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_attiny8x7_breakout
+taxonomy_7: current
+project_board: adafruit_attiny8x7_breakout
+project_board_name: Adafruit ATtiny8x7 Breakout
+project_board_url: https://github.com/adafruit/Adafruit-ATtiny8x7-Breakout-PCB/blob/main/Adafruit%20ATtiny8x7%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '5233'
+  title: Adafruit ATtiny8x7 Breakout
+  product_url: https://www.adafruit.com/product/5233
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 63c61e9152d39701758be8a19a3a25e219612fd20fe2d32a94b5ccb632b5149d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bfbd18f15cbced360c432025b028929abd9d03c73822813e675494c47d97abca
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: CONN3
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: U1
+    value: ap2112
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: D3
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: CONN4
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X12_ROUND_76MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805_10MGAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: D4
+    value: red
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: IC2
+    value: ATTINY8X7-MU
+    footprint: working-import-fps:QFN24_4MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 33.02
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 131.9911
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 31.75
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 1.27
+      - 33.02
+    - - 1.27
+      - 33.02
+    - - 1.1651
+      - 33.0157
+    - - 1.061
+      - 33.0027
+    - - 0.9582
+      - 32.9811
+    - - 0.8576
+      - 32.9512
+    - - 0.7598
+      - 32.913
+    - - 0.6655
+      - 32.8669
+    - - 0.5754
+      - 32.8132
+    - - 0.4899
+      - 32.7522
+    - - 0.4099
+      - 32.6844
+    - - 0.3356
+      - 32.6101
+    - - 0.2678
+      - 32.5301
+    - - 0.2068
+      - 32.4446
+    - - 0.1531
+      - 32.3545
+    - - 0.107
+      - 32.2602
+    - - 0.0688
+      - 32.1624
+    - - 0.0389
+      - 32.0618
+    - - 0.0173
+      - 31.959
+    - - 0.0043
+      - 31.8549
+    - - 0.0
+      - 31.75
+    - - 0.0
+      - 31.75
+  - - - 1.27
+      - 33.02
+    - - 11.43
+      - 33.02
+  - - - 11.43
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 11.43
+      - 0.0
+    - - 11.43
+      - 0.0
+    - - 11.5349
+      - 0.0043
+    - - 11.639
+      - 0.0173
+    - - 11.7418
+      - 0.0389
+    - - 11.8424
+      - 0.0688
+    - - 11.9402
+      - 0.107
+    - - 12.0345
+      - 0.1531
+    - - 12.1246
+      - 0.2068
+    - - 12.2101
+      - 0.2678
+    - - 12.2901
+      - 0.3356
+    - - 12.3644
+      - 0.4099
+    - - 12.4322
+      - 0.4899
+    - - 12.4932
+      - 0.5754
+    - - 12.5469
+      - 0.6655
+    - - 12.593
+      - 0.7598
+    - - 12.6312
+      - 0.8576
+    - - 12.6611
+      - 0.9582
+    - - 12.6827
+      - 1.061
+    - - 12.6957
+      - 1.1651
+    - - 12.7
+      - 1.27
+    - - 12.7
+      - 1.27
+  - - - 12.7
+      - 31.75
+    - - 12.7
+      - 31.75
+    - - 12.6957
+      - 31.8549
+    - - 12.6827
+      - 31.959
+    - - 12.6611
+      - 32.0618
+    - - 12.6312
+      - 32.1624
+    - - 12.593
+      - 32.2602
+    - - 12.5469
+      - 32.3545
+    - - 12.4932
+      - 32.4446
+    - - 12.4322
+      - 32.5301
+    - - 12.3644
+      - 32.6101
+    - - 12.2901
+      - 32.6844
+    - - 12.2101
+      - 32.7522
+    - - 12.1246
+      - 32.8132
+    - - 12.0345
+      - 32.8669
+    - - 11.9402
+      - 32.913
+    - - 11.8424
+      - 32.9512
+    - - 11.7418
+      - 32.9811
+    - - 11.639
+      - 33.0027
+    - - 11.5349
+      - 33.0157
+    - - 11.43
+      - 33.02
+    - - 11.43
+      - 33.02
+  - - - 12.7
+      - 31.75
+    - - 12.7
+      - 1.27
+  holes: []
+  pins:
+  - reference: CONN3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.85
+    y: 5.054
+  - reference: CONN3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.85
+    y: 5.054
+  - reference: CONN3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.85
+    y: 5.054
+  - reference: CONN3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 4.85
+    y: 5.054
+  - reference: JP3
+    pin: '1'
+    name: '0'
+    net: '0'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 2.54
+  - reference: JP3
+    pin: '2'
+    name: '1'
+    net: '1'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: JP3
+    pin: '3'
+    name: '2'
+    net: '2'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: JP3
+    pin: '4'
+    name: '3'
+    net: '3'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP3
+    pin: '5'
+    name: '20'
+    net: '20'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: JP3
+    pin: '6'
+    name: '5'
+    net: '5'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: JP3
+    pin: '7'
+    name: '6'
+    net: '6'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 17.78
+  - reference: JP3
+    pin: '8'
+    name: '7'
+    net: '7'
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 20.32
+  - reference: JP3
+    pin: '9'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 22.86
+  - reference: JP3
+    pin: '10'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 25.4
+  - reference: JP3
+    pin: '11'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.27
+    y: 27.94
+  - reference: JP3
+    pin: '12'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.27
+    y: 30.48
+  - reference: CONN4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.85
+    y: 27.966
+  - reference: CONN4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.85
+    y: 27.966
+  - reference: CONN4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 6.85
+    y: 27.966
+  - reference: CONN4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.85
+    y: 27.966
+  - reference: JP1
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.43
+    y: 2.54
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 5.08
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: '19'
+    net: '19'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 10.16
+  - reference: JP1
+    pin: '5'
+    name: '18'
+    net: '18'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 12.7
+  - reference: JP1
+    pin: '6'
+    name: UPDI
+    net: UPDI
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 15.24
+  - reference: JP1
+    pin: '7'
+    name: '17'
+    net: '17'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 17.78
+  - reference: JP1
+    pin: '8'
+    name: '16'
+    net: '16'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 20.32
+  - reference: JP1
+    pin: '9'
+    name: '15'
+    net: '15'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 22.86
+  - reference: JP1
+    pin: '10'
+    name: '14'
+    net: '14'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 25.4
+  - reference: JP1
+    pin: '11'
+    name: '13'
+    net: '13'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 27.94
+  - reference: JP1
+    pin: '12'
+    name: '12'
+    net: '12'
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 30.48
+# END generated CAD

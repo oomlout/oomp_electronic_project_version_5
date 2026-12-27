@@ -1,0 +1,17 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/Adafruit_Learning_System_Guides.git
+upstream_ref: main
+upstream_design: CircuitPython_KeyPad_Calculator/design-files/pcb/calculator2/calculator2
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: 882328c749931e5fe3ac60f95505cb586bf8a791df04073bdf8743734df8717f
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: 197ffc60853c94d8b3723f437e956285bc5f2991dd8480fa8f5c1fbef303e06f
+- archive_path: data/sym-lib-table
+  path: sym-lib-table
+  sha256: 9614e5c9a7a0dc1668191616d4d51315eac033110d2fb9767b3d4ed5ef592abb
+warnings:
+- No saved schematic.
+- 'sym-lib-table: unavailable local dependency calculator2-rescue.lib'

@@ -1,0 +1,1106 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lu_mini_1_inch
+project_github_user: sparkfun
+project_github_repository: LuMini_1_Inch
+project_github_url: https://github.com/sparkfun/LuMini_1_Inch
+project_git_url: https://github.com/sparkfun/LuMini_1_Inch.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LuMini_1Inch
+project_file_path: Hardware/LuMini_1Inch
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- J1 supplies the ring. J2 feeds data and clock to D1. Both chains run in numerical order to D20, which drives J4.
+  All three pairs are solder pads on the PCB.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lu_mini_1_inch
+taxonomy_7: current
+project_board: lu_mini_1_inch
+project_board_name: Lu Mini 1 Inch
+project_board_url: https://github.com/sparkfun/LuMini_1_Inch/blob/master/Hardware/LuMini_1Inch.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '14967'
+  title: SparkFun LuMini 1 Inch Ring
+  product_url: https://www.sparkfun.com/products/14967
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      P$1:
+        name: GND
+        description: Ground return
+      P$2:
+        name: 5V
+        description: 5 V supply
+  J2:
+    include: true
+    pins:
+      P$1:
+        name: DI
+        description: Data input to D1
+      P$2:
+        name: CI
+        description: Clock input to D1
+  J4:
+    include: true
+    pins:
+      P$1:
+        name: DO
+        description: Data output from D20
+      P$2:
+        name: CO
+        description: Clock output from D20
+project_board_features:
+- references:
+  - J1
+  - J2
+  - J4
+  reason: Solder pads for direct wire connection.
+  footprint: working-import-fps:SOLDER_PAD_2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fd2f99ee9c94558924bbc5e28418ab58bd54a816edf004873cd19c8367fee944
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c546c418cddb160f842779be4c1bfeaa72e5489e2bdea9df2a8fe8898a1342a6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D12
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D16
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D20
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D19
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D13
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D11
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D9
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D18
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D10
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D14
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D17
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D8
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D15
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D7
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: APA102-2020
+    footprint: working-import-fps:APA102-2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.7155
+  height: 43.18
+  thickness: 1.6
+  origin:
+  - 195.6368
+  - 126.9111
+  outline:
+  - - - 5.4677
+      - 17.78
+    - - 5.8006
+      - 17.0761
+    - - 6.1891
+      - 16.4013
+    - - 6.6308
+      - 15.76
+    - - 7.1226
+      - 15.1563
+    - - 7.6615
+      - 14.5943
+    - - 8.2439
+      - 14.0775
+    - - 8.866
+      - 13.6092
+    - - 9.5238
+      - 13.1926
+    - - 10.2131
+      - 12.8304
+    - - 10.9293
+      - 12.5249
+    - - 11.6678
+      - 12.278
+    - - 12.4238
+      - 12.0915
+    - - 13.1923
+      - 11.9664
+    - - 13.9684
+      - 11.9037
+    - - 14.3577
+      - 11.8958
+    - - 14.7471
+      - 11.9037
+    - - 15.5232
+      - 11.9664
+    - - 16.2917
+      - 12.0915
+    - - 17.0477
+      - 12.278
+    - - 17.7862
+      - 12.5249
+    - - 18.5024
+      - 12.8304
+    - - 19.1916
+      - 13.1926
+    - - 19.8495
+      - 13.6092
+    - - 20.4716
+      - 14.0775
+    - - 21.054
+      - 14.5943
+    - - 21.5929
+      - 15.1563
+    - - 22.0847
+      - 15.76
+    - - 22.5263
+      - 16.4013
+    - - 22.9149
+      - 17.0761
+    - - 23.2477
+      - 17.78
+  - - - 5.4677
+      - 25.4
+    - - 8.0077
+      - 25.4
+  - - - 8.0077
+      - 17.78
+    - - 5.4677
+      - 17.78
+  - - - 8.0077
+      - 17.78
+    - - 8.0077
+      - 17.78
+    - - 8.3224
+      - 17.793
+    - - 8.6348
+      - 17.832
+    - - 8.943
+      - 17.8966
+    - - 9.2448
+      - 17.9864
+    - - 9.5382
+      - 18.1009
+    - - 9.8211
+      - 18.2392
+    - - 10.0916
+      - 18.4004
+    - - 10.3479
+      - 18.5834
+    - - 10.5882
+      - 18.7869
+    - - 10.8109
+      - 19.0096
+    - - 11.0144
+      - 19.2498
+    - - 11.1973
+      - 19.5061
+    - - 11.3585
+      - 19.7766
+    - - 11.4968
+      - 20.0595
+    - - 11.6113
+      - 20.3529
+    - - 11.7012
+      - 20.6547
+    - - 11.7658
+      - 20.9629
+    - - 11.8047
+      - 21.2754
+    - - 11.8177
+      - 21.59
+    - - 11.8177
+      - 21.59
+  - - - 10.5477
+      - 3.81
+    - - 10.5477
+      - 7.747
+  - - - 10.5477
+      - 3.81
+    - - 10.5477
+      - 3.81
+    - - 10.5608
+      - 3.4954
+    - - 10.5997
+      - 3.1829
+    - - 10.6643
+      - 2.8747
+    - - 10.7542
+      - 2.5729
+    - - 10.8686
+      - 2.2795
+    - - 11.0069
+      - 1.9966
+    - - 11.1681
+      - 1.7261
+    - - 11.3511
+      - 1.4698
+    - - 11.5546
+      - 1.2296
+    - - 11.7773
+      - 1.0069
+    - - 12.0176
+      - 0.8034
+    - - 12.2739
+      - 0.6204
+    - - 12.5444
+      - 0.4592
+    - - 12.8273
+      - 0.3209
+    - - 13.1206
+      - 0.2064
+    - - 13.4224
+      - 0.1166
+    - - 13.7306
+      - 0.052
+    - - 14.0431
+      - 0.013
+    - - 14.3577
+      - 0.0
+    - - 14.3577
+      - 0.0
+  - - - 10.5477
+      - 35.433
+    - - 9.4349
+      - 35.0774
+    - - 8.3547
+      - 34.6326
+    - - 7.3142
+      - 34.1014
+    - - 6.3204
+      - 33.4873
+    - - 5.3798
+      - 32.7945
+    - - 4.4986
+      - 32.0275
+    - - 3.6827
+      - 31.1914
+    - - 2.9374
+      - 30.2918
+    - - 2.2678
+      - 29.3345
+    - - 1.6782
+      - 28.326
+    - - 1.1725
+      - 27.2728
+    - - 0.7542
+      - 26.1821
+    - - 0.4259
+      - 25.0609
+    - - 0.1898
+      - 23.9168
+    - - 0.0475
+      - 22.7573
+    - - 0.0
+      - 21.59
+    - - 0.0
+      - 21.59
+    - - 0.0475
+      - 20.4227
+    - - 0.1898
+      - 19.2632
+    - - 0.4259
+      - 18.1191
+    - - 0.7542
+      - 16.9979
+    - - 1.1725
+      - 15.9072
+    - - 1.6782
+      - 14.854
+    - - 2.2678
+      - 13.8455
+    - - 2.9374
+      - 12.8882
+    - - 3.6827
+      - 11.9886
+    - - 4.4986
+      - 11.1525
+    - - 5.3798
+      - 10.3855
+    - - 6.3204
+      - 9.6927
+    - - 7.3142
+      - 9.0786
+    - - 8.3547
+      - 8.5474
+    - - 9.4349
+      - 8.1026
+    - - 10.5477
+      - 7.747
+  - - - 10.5477
+      - 35.433
+    - - 10.5477
+      - 39.37
+  - - - 11.8177
+      - 21.59
+    - - 11.8177
+      - 21.59
+    - - 11.8047
+      - 21.9046
+    - - 11.7658
+      - 22.2171
+    - - 11.7012
+      - 22.5253
+    - - 11.6113
+      - 22.8271
+    - - 11.4968
+      - 23.1205
+    - - 11.3585
+      - 23.4034
+    - - 11.1973
+      - 23.6739
+    - - 11.0144
+      - 23.9302
+    - - 10.8109
+      - 24.1704
+    - - 10.5882
+      - 24.3931
+    - - 10.3479
+      - 24.5966
+    - - 10.0916
+      - 24.7796
+    - - 9.8211
+      - 24.9408
+    - - 9.5382
+      - 25.0791
+    - - 9.2448
+      - 25.1936
+    - - 8.943
+      - 25.2834
+    - - 8.6348
+      - 25.348
+    - - 8.3224
+      - 25.387
+    - - 8.0077
+      - 25.4
+    - - 8.0077
+      - 25.4
+  - - - 14.3577
+      - 0.0
+    - - 14.3577
+      - 0.0
+    - - 14.6724
+      - 0.013
+    - - 14.9848
+      - 0.052
+    - - 15.293
+      - 0.1166
+    - - 15.5948
+      - 0.2064
+    - - 15.8882
+      - 0.3209
+    - - 16.1711
+      - 0.4592
+    - - 16.4416
+      - 0.6204
+    - - 16.6979
+      - 0.8034
+    - - 16.9382
+      - 1.0069
+    - - 17.1609
+      - 1.2296
+    - - 17.3644
+      - 1.4698
+    - - 17.5473
+      - 1.7261
+    - - 17.7085
+      - 1.9966
+    - - 17.8468
+      - 2.2795
+    - - 17.9613
+      - 2.5729
+    - - 18.0512
+      - 2.8747
+    - - 18.1158
+      - 3.1829
+    - - 18.1547
+      - 3.4954
+    - - 18.1677
+      - 3.81
+    - - 18.1677
+      - 3.81
+  - - - 14.3577
+      - 43.18
+    - - 14.3577
+      - 43.18
+    - - 14.0431
+      - 43.167
+    - - 13.7306
+      - 43.128
+    - - 13.4224
+      - 43.0634
+    - - 13.1206
+      - 42.9736
+    - - 12.8273
+      - 42.8591
+    - - 12.5444
+      - 42.7208
+    - - 12.2739
+      - 42.5596
+    - - 12.0176
+      - 42.3766
+    - - 11.7773
+      - 42.1731
+    - - 11.5546
+      - 41.9504
+    - - 11.3511
+      - 41.7102
+    - - 11.1681
+      - 41.4539
+    - - 11.0069
+      - 41.1834
+    - - 10.8686
+      - 40.9005
+    - - 10.7542
+      - 40.6071
+    - - 10.6643
+      - 40.3053
+    - - 10.5997
+      - 39.9971
+    - - 10.5608
+      - 39.6846
+    - - 10.5477
+      - 39.37
+    - - 10.5477
+      - 39.37
+  - - - 16.8977
+      - 21.59
+    - - 16.8977
+      - 21.59
+    - - 16.9108
+      - 21.2754
+    - - 16.9497
+      - 20.9629
+    - - 17.0143
+      - 20.6547
+    - - 17.1042
+      - 20.3529
+    - - 17.2186
+      - 20.0595
+    - - 17.3569
+      - 19.7766
+    - - 17.5181
+      - 19.5061
+    - - 17.7011
+      - 19.2498
+    - - 17.9046
+      - 19.0096
+    - - 18.1273
+      - 18.7869
+    - - 18.3676
+      - 18.5834
+    - - 18.6239
+      - 18.4004
+    - - 18.8944
+      - 18.2392
+    - - 19.1773
+      - 18.1009
+    - - 19.4706
+      - 17.9864
+    - - 19.7724
+      - 17.8966
+    - - 20.0806
+      - 17.832
+    - - 20.3931
+      - 17.793
+    - - 20.7077
+      - 17.78
+    - - 20.7077
+      - 17.78
+  - - - 18.1677
+      - 7.747
+    - - 18.1677
+      - 3.81
+  - - - 18.1677
+      - 7.747
+    - - 19.2805
+      - 8.1026
+    - - 20.3608
+      - 8.5474
+    - - 21.4012
+      - 9.0786
+    - - 22.3951
+      - 9.6927
+    - - 23.3357
+      - 10.3855
+    - - 24.2169
+      - 11.1525
+    - - 25.0328
+      - 11.9886
+    - - 25.7781
+      - 12.8882
+    - - 26.4477
+      - 13.8455
+    - - 27.0373
+      - 14.854
+    - - 27.543
+      - 15.9072
+    - - 27.9613
+      - 16.9979
+    - - 28.2896
+      - 18.1191
+    - - 28.5257
+      - 19.2632
+    - - 28.668
+      - 20.4227
+    - - 28.7155
+      - 21.59
+    - - 28.7155
+      - 21.59
+    - - 28.668
+      - 22.7573
+    - - 28.5257
+      - 23.9168
+    - - 28.2896
+      - 25.0609
+    - - 27.9613
+      - 26.1821
+    - - 27.543
+      - 27.2728
+    - - 27.0373
+      - 28.326
+    - - 26.4477
+      - 29.3345
+    - - 25.7781
+      - 30.2918
+    - - 25.0328
+      - 31.1914
+    - - 24.2169
+      - 32.0275
+    - - 23.3357
+      - 32.7945
+    - - 22.3951
+      - 33.4873
+    - - 21.4012
+      - 34.1014
+    - - 20.3608
+      - 34.6326
+    - - 19.2805
+      - 35.0774
+    - - 18.1677
+      - 35.433
+  - - - 18.1677
+      - 39.37
+    - - 18.1677
+      - 39.37
+    - - 18.1547
+      - 39.6846
+    - - 18.1158
+      - 39.9971
+    - - 18.0512
+      - 40.3053
+    - - 17.9613
+      - 40.6071
+    - - 17.8468
+      - 40.9005
+    - - 17.7085
+      - 41.1834
+    - - 17.5473
+      - 41.4539
+    - - 17.3644
+      - 41.7102
+    - - 17.1609
+      - 41.9504
+    - - 16.9382
+      - 42.1731
+    - - 16.6979
+      - 42.3766
+    - - 16.4416
+      - 42.5596
+    - - 16.1711
+      - 42.7208
+    - - 15.8882
+      - 42.8591
+    - - 15.5948
+      - 42.9736
+    - - 15.293
+      - 43.0634
+    - - 14.9848
+      - 43.128
+    - - 14.6724
+      - 43.167
+    - - 14.3577
+      - 43.18
+    - - 14.3577
+      - 43.18
+  - - - 18.1677
+      - 39.37
+    - - 18.1677
+      - 35.433
+  - - - 20.7077
+      - 25.4
+    - - 20.7077
+      - 25.4
+    - - 20.3931
+      - 25.387
+    - - 20.0806
+      - 25.348
+    - - 19.7724
+      - 25.2834
+    - - 19.4706
+      - 25.1936
+    - - 19.1773
+      - 25.0791
+    - - 18.8944
+      - 24.9408
+    - - 18.6239
+      - 24.7796
+    - - 18.3676
+      - 24.5966
+    - - 18.1273
+      - 24.3931
+    - - 17.9046
+      - 24.1704
+    - - 17.7011
+      - 23.9302
+    - - 17.5181
+      - 23.6739
+    - - 17.3569
+      - 23.4034
+    - - 17.2186
+      - 23.1205
+    - - 17.1042
+      - 22.8271
+    - - 17.0143
+      - 22.5253
+    - - 16.9497
+      - 22.2171
+    - - 16.9108
+      - 21.9046
+    - - 16.8977
+      - 21.59
+    - - 16.8977
+      - 21.59
+  - - - 20.7077
+      - 25.4
+    - - 23.2477
+      - 25.4
+  - - - 23.2477
+      - 17.78
+    - - 20.7077
+      - 17.78
+  - - - 23.2477
+      - 25.4
+    - - 22.9149
+      - 26.1039
+    - - 22.5263
+      - 26.7787
+    - - 22.0847
+      - 27.42
+    - - 21.5929
+      - 28.0237
+    - - 21.054
+      - 28.5857
+    - - 20.4716
+      - 29.1025
+    - - 19.8495
+      - 29.5708
+    - - 19.1916
+      - 29.9874
+    - - 18.5024
+      - 30.3496
+    - - 17.7862
+      - 30.6551
+    - - 17.0477
+      - 30.902
+    - - 16.2917
+      - 31.0885
+    - - 15.5232
+      - 31.2136
+    - - 14.7471
+      - 31.2763
+    - - 14.3577
+      - 31.2842
+    - - 13.9684
+      - 31.2763
+    - - 13.1923
+      - 31.2136
+    - - 12.4238
+      - 31.0885
+    - - 11.6678
+      - 30.902
+    - - 10.9293
+      - 30.6551
+    - - 10.2131
+      - 30.3496
+    - - 9.5238
+      - 29.9874
+    - - 8.866
+      - 29.5708
+    - - 8.2439
+      - 29.1025
+    - - 7.6615
+      - 28.5857
+    - - 7.1226
+      - 28.0237
+    - - 6.6308
+      - 27.42
+    - - 6.1891
+      - 26.7787
+    - - 5.8006
+      - 26.1039
+    - - 5.4677
+      - 25.4
+  holes:
+  - reference: UNK_HOLE_20
+    role: mounting
+    x: 14.9927
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_13
+    role: mounting
+    x: 16.2627
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 5.3407
+    y: 19.685
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 5.3407
+    y: 24.765
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_17
+    role: mounting
+    x: 11.1827
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_6
+    role: mounting
+    x: 23.3747
+    y: 24.765
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 5.3407
+    y: 18.415
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_16
+    role: mounting
+    x: 12.4527
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_23
+    role: mounting
+    x: 11.1827
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_21
+    role: mounting
+    x: 13.7227
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_9
+    role: mounting
+    x: 23.3747
+    y: 20.955
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 5.3407
+    y: 22.225
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_10
+    role: mounting
+    x: 23.3747
+    y: 19.685
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_8
+    role: mounting
+    x: 23.3747
+    y: 22.225
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_18
+    role: mounting
+    x: 17.5327
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_11
+    role: mounting
+    x: 23.3747
+    y: 18.415
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 5.3407
+    y: 23.495
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_15
+    role: mounting
+    x: 13.7227
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_12
+    role: mounting
+    x: 17.5327
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_19
+    role: mounting
+    x: 16.2627
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_22
+    role: mounting
+    x: 12.4527
+    y: 7.112
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 5.3407
+    y: 20.955
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_14
+    role: mounting
+    x: 14.9927
+    y: 36.195
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  - reference: UNK_HOLE_7
+    role: mounting
+    x: 23.3747
+    y: 23.495
+    drill_x: 0.508
+    drill_y: 0.508
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: P$1
+    name: DI
+    net: DI
+    description: Data input to D1
+    side: back
+    x: 26.6767
+    y: 20.5613
+  - reference: J2
+    pin: P$2
+    name: CI
+    net: CI
+    description: Clock input to D1
+    side: back
+    x: 26.6767
+    y: 22.5933
+  - reference: J4
+    pin: P$1
+    name: DO
+    net: DO
+    description: Data output from D20
+    side: back
+    x: 25.7913
+    y: 26.5187
+  - reference: J4
+    pin: P$2
+    name: CO
+    net: CO
+    description: Clock output from D20
+    side: back
+    x: 26.4192
+    y: 24.5861
+  - reference: J1
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 25.8802
+    y: 16.7629
+  - reference: J1
+    pin: P$2
+    name: 5V
+    net: 5V
+    description: 5 V supply
+    side: back
+    x: 26.5081
+    y: 18.6955
+# END generated CAD

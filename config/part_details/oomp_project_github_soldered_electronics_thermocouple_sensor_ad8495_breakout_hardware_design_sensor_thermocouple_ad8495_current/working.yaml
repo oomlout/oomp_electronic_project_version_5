@@ -1,0 +1,416 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: soldered_electronics
+taxonomy_5: thermocouple_sensor_ad8495_breakout_hardware_design
+project_github_user: soldered_electronics
+project_github_repository: Thermocouple-sensor-AD8495-breakout-hardware-design
+project_github_url: https://github.com/SolderedElectronics/Thermocouple-sensor-AD8495-breakout-hardware-design
+project_git_url: https://github.com/SolderedElectronics/Thermocouple-sensor-AD8495-breakout-hardware-design.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: CAD/V1.0.0
+project_file_basename: K-pair-adapter
+project_file_path: CAD/V1.0.0/K-pair-adapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensor_thermocouple_ad8495
+taxonomy_7: current
+project_board: sensor_thermocouple_ad8495
+project_board_name: AD8495 Breakout
+project_board_url: https://github.com/SolderedElectronics/Thermocouple-sensor-AD8495-breakout-hardware-design
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a9f2553d8490c05b6d93de091584b426ac765070aa377a47858fd3b8d775330d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ad75f580fcfad31e7ad8e0669a412a6907913af382df8b85fc36d4fdff82eb11
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 0.01uF
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: L1
+    value: Ferrite bead
+    footprint: e-radionica.com footprinti:0603L
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: R3
+    value: 100R
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 100R
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: K1
+    value: TERMINAL_KF235-5.0-2P
+    footprint: e-radionica.com footprinti:TERMINAL_KF235-5.0-2P
+    side: front
+    status: matched
+    oomp_id: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_kf235_5_0_2p
+    candidate: null
+  - reference: U1
+    value: TL431ACDBZ
+    footprint: e-radionica.com footprinti:SOT-23-3
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_shunt_regulator_sot_23_3_texas_instruments_tl431acdbz
+    candidate: null
+  - reference: C1
+    value: 0.01uF
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: U2
+    value: AD8495ARMZ
+    footprint: e-radionica.com footprinti:TP4056M-MSOP8
+    side: front
+    status: matched
+    oomp_id: electronic_ic_amplifier_thermocouple_amplifier_msop_8_texas_instruments_ad8495armz
+    candidate: null
+  - reference: R1
+    value: 1M
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: K2
+    value: HEADER_MALE_3X1
+    footprint: e-radionica.com footprinti:HEADER_MALE_3X1
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 22.0
+  height: 38.0
+  thickness: 1.6
+  origin:
+  - 88.0
+  - 94.0
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 21.0
+      - 0.0
+    - - 21.0
+      - 0.0
+    - - 21.0826
+      - 0.0034
+    - - 21.1646
+      - 0.0136
+    - - 21.2455
+      - 0.0306
+    - - 21.3247
+      - 0.0542
+    - - 21.4017
+      - 0.0842
+    - - 21.4759
+      - 0.1205
+    - - 21.5469
+      - 0.1628
+    - - 21.6142
+      - 0.2109
+    - - 21.6773
+      - 0.2643
+    - - 21.7357
+      - 0.3227
+    - - 21.7891
+      - 0.3858
+    - - 21.8372
+      - 0.4531
+    - - 21.8795
+      - 0.5241
+    - - 21.9158
+      - 0.5983
+    - - 21.9458
+      - 0.6753
+    - - 21.9694
+      - 0.7545
+    - - 21.9864
+      - 0.8354
+    - - 21.9966
+      - 0.9174
+    - - 22.0
+      - 1.0
+    - - 22.0
+      - 1.0
+  - - - 1.0
+      - 38.0
+    - - 21.0
+      - 38.0
+  - - - 22.0
+      - 37.0
+    - - 22.0
+      - 1.0
+  - - - 22.0
+      - 37.0
+    - - 22.0
+      - 37.0
+    - - 21.9966
+      - 37.0826
+    - - 21.9864
+      - 37.1646
+    - - 21.9694
+      - 37.2455
+    - - 21.9458
+      - 37.3247
+    - - 21.9158
+      - 37.4017
+    - - 21.8795
+      - 37.4759
+    - - 21.8372
+      - 37.5469
+    - - 21.7891
+      - 37.6142
+    - - 21.7357
+      - 37.6773
+    - - 21.6773
+      - 37.7357
+    - - 21.6142
+      - 37.7891
+    - - 21.5469
+      - 37.8372
+    - - 21.4759
+      - 37.8795
+    - - 21.4017
+      - 37.9158
+    - - 21.3247
+      - 37.9458
+    - - 21.2455
+      - 37.9694
+    - - 21.1646
+      - 37.9864
+    - - 21.0826
+      - 37.9966
+    - - 21.0
+      - 38.0
+    - - 21.0
+      - 38.0
+  - - - 21.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 37.0
+  - - - 1.0
+      - 38.0
+    - - 1.0
+      - 38.0
+    - - 0.9174
+      - 37.9966
+    - - 0.8354
+      - 37.9864
+    - - 0.7545
+      - 37.9694
+    - - 0.6753
+      - 37.9458
+    - - 0.5983
+      - 37.9158
+    - - 0.5241
+      - 37.8795
+    - - 0.4531
+      - 37.8372
+    - - 0.3858
+      - 37.7891
+    - - 0.3227
+      - 37.7357
+    - - 0.2643
+      - 37.6773
+    - - 0.2109
+      - 37.6142
+    - - 0.1628
+      - 37.5469
+    - - 0.1205
+      - 37.4759
+    - - 0.0842
+      - 37.4017
+    - - 0.0542
+      - 37.3247
+    - - 0.0306
+      - 37.2455
+    - - 0.0136
+      - 37.1646
+    - - 0.0034
+      - 37.0826
+    - - 0.0
+      - 37.0
+    - - 0.0
+      - 37.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 3.0
+    y: 35.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 3.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: K1
+    pin: '1'
+    name: Net-(K1-Pad1)
+    net: Net-(K1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.9
+    y: 9.8
+  - reference: K1
+    pin: '1'
+    name: Net-(K1-Pad1)
+    net: Net-(K1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.9
+    y: 4.8
+  - reference: K1
+    pin: '2'
+    name: Net-(K1-Pad2)
+    net: Net-(K1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 13.9
+    y: 9.8
+  - reference: K1
+    pin: '2'
+    name: Net-(K1-Pad2)
+    net: Net-(K1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 13.9
+    y: 4.8
+  - reference: K2
+    pin: '1'
+    name: Net-(K2-Pad1)
+    net: Net-(K2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 8.46
+    y: 36.5
+  - reference: K2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.0
+    y: 36.5
+  - reference: K2
+    pin: '3'
+    name: Net-(K2-Pad3)
+    net: Net-(K2-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 13.54
+    y: 36.5
+# END generated CAD

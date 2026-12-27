@@ -1,0 +1,676 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ultimate_gps
+project_github_user: adafruit
+project_github_repository: Adafruit-Ultimate-GPS
+project_github_url: https://github.com/adafruit/Adafruit-Ultimate-GPS
+project_git_url: https://github.com/adafruit/Adafruit-Ultimate-GPS.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Ultimate GPS Featherwing
+project_file_path: Adafruit Ultimate GPS Featherwing
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ultimate_gps_featherwing
+taxonomy_7: current
+project_board: adafruit_ultimate_gps_featherwing
+project_board_name: Adafruit Ultimate GPS Featherwing
+project_board_url: https://github.com/adafruit/Adafruit-Ultimate-GPS/blob/master/Adafruit%20Ultimate%20GPS%20Featherwing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7d570efd1fce36bdf4b21bbbe8f58d858a2be945d0e7cf0877d55f83181bc6be
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 13a94dfe0d3bfecf8572651b91041f5e94b439d51f0717491783411989c5fe1e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: MS1
+    value: FEATHERWING
+    footprint: working-import-fps:FEATHERWING
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X02_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: FGPMMOPA6H
+    footprint: working-import-fps:FGPMMOPA6H
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: X1
+    value: uFL
+    footprint: working-import-fps:U.FL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB1
+    value: Ferrite
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 470 ohm
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: B1
+    value: CR1220
+    footprint: working-import-fps:CR1220-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: Q1
+    value: 'DMG3415U-7 '
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X10_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 184.5945
+  - 137.0711
+  outline:
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 2.54
+    - - 50.8
+      - 20.32
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 2.54
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  holes:
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U1
+    role: locating
+    x: 37.123
+    y: 10.93
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 6.533
+    y: 10.033
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 13.983
+    y: 10.033
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 18.288
+    y: 3.81
+  - reference: JP2
+    pin: '2'
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 20.828
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: N
+    net: N
+    description: PCB net, function unverified
+    side: front
+    x: 23.368
+    y: 3.81
+  - reference: JP2
+    pin: '4'
+    name: M
+    net: M
+    description: PCB net, function unverified
+    side: front
+    x: 25.908
+    y: 3.81
+  - reference: JP2
+    pin: '5'
+    name: L
+    net: L
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 3.81
+  - reference: JP3
+    pin: '1'
+    name: GPS_RX
+    net: GPS_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 49.657
+    y: 15.875
+  - reference: JP3
+    pin: '2'
+    name: GPS_TX
+    net: GPS_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 47.117
+    y: 15.875
+  - reference: X1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.514
+    y: 8.233
+  - reference: X1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.514
+    y: 5.483
+  - reference: X1
+    pin: '3'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 46.989
+    y: 6.858
+  - reference: JP4
+    pin: '1'
+    name: F
+    net: F
+    description: PCB net, function unverified
+    side: front
+    x: 28.575
+    y: 19.05
+  - reference: JP4
+    pin: '2'
+    name: E
+    net: E
+    description: PCB net, function unverified
+    side: front
+    x: 26.035
+    y: 19.05
+  - reference: JP4
+    pin: '3'
+    name: D
+    net: D
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 19.05
+  - reference: JP4
+    pin: '4'
+    name: C
+    net: C
+    description: PCB net, function unverified
+    side: front
+    x: 20.955
+    y: 19.05
+  - reference: JP4
+    pin: '5'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 18.415
+    y: 19.05
+  - reference: JP4
+    pin: '6'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 15.875
+    y: 19.05
+  - reference: JP4
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.335
+    y: 19.05
+  - reference: JP4
+    pin: '8'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 10.795
+    y: 19.05
+  - reference: JP4
+    pin: '9'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.255
+    y: 19.05
+  - reference: JP4
+    pin: '10'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 5.715
+    y: 19.05
+  - reference: JP1
+    pin: '1'
+    name: GPS_RESET
+    net: GPS_RESET
+    description: Reset (inferred)
+    side: front
+    x: 28.448
+    y: 6.35
+  - reference: JP1
+    pin: '2'
+    name: FIX
+    net: FIX
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 8.89
+  - reference: JP1
+    pin: '3'
+    name: 1PPS
+    net: 1PPS
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 11.43
+  - reference: JP1
+    pin: '4'
+    name: ENABLE
+    net: ENABLE
+    description: PCB net, function unverified
+    side: front
+    x: 28.448
+    y: 13.97
+# END generated CAD

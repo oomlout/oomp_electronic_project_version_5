@@ -1,0 +1,570 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: open_pir
+project_github_user: sparkfun
+project_github_repository: OpenPIR
+project_github_url: https://github.com/sparkfun/OpenPIR
+project_git_url: https://github.com/sparkfun/OpenPIR.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun-OpenPIR-NCS36000
+project_file_path: Hardware/SparkFun-OpenPIR-NCS36000
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_open_pir_ncs36000
+taxonomy_7: current
+project_board: spark_fun_open_pir_ncs36000
+project_board_name: Spark Fun Open PIR NCS36000
+project_board_url: https://github.com/sparkfun/OpenPIR/blob/master/Hardware/SparkFun-OpenPIR-NCS36000.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 98d5053ea40295e8d5766edc8ade0cd7fcf606485ec89004e5e1d49d938a0b70
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 12f8f02a86b1cacce7cf785566538e0c76d6a842d95081e61fcbb42f84d024f0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: NCS36000
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: R7
+    value: 1M
+    footprint: working-import-fps:TRIMPOT-TC33X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: Green
+    footprint: working-import-fps:LED-1206-BOTTOM
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_bottom_green
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:SWITCH-SPST-SMD-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SJ1
+    value: LED-EN
+    footprint: working-import-fps:SJ_2S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 22uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J8
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK_ALL_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 43k
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_43000_ohm
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:JST-4-PTH-VERT-NS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: R2
+    value: 560k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_560000_ohm
+    candidate: null
+  - reference: R4
+    value: 1M
+    footprint: working-import-fps:TRIMPOT-TC33X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 22uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: R6
+    value: 51k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_51000_ohm
+    candidate: null
+  - reference: U2
+    value: PIR
+    footprint: working-import-fps:PIR
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 27.94
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 196.0245
+  - 130.7211
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 33.02
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 35.56
+    - - 2.3302
+      - 35.5513
+    - - 2.1219
+      - 35.5254
+    - - 1.9165
+      - 35.4823
+    - - 1.7153
+      - 35.4224
+    - - 1.5197
+      - 35.3461
+    - - 1.3311
+      - 35.2539
+    - - 1.1508
+      - 35.1464
+    - - 0.9799
+      - 35.0244
+    - - 0.8197
+      - 34.8887
+    - - 0.6713
+      - 34.7403
+    - - 0.5356
+      - 34.5801
+    - - 0.4136
+      - 34.4092
+    - - 0.3061
+      - 34.2289
+    - - 0.2139
+      - 34.0403
+    - - 0.1376
+      - 33.8447
+    - - 0.0777
+      - 33.6435
+    - - 0.0346
+      - 33.4381
+    - - 0.0087
+      - 33.2298
+    - - 0.0
+      - 33.02
+  - - - 2.54
+      - 35.56
+    - - 25.4
+      - 35.56
+  - - - 25.4
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 25.4
+      - 0.0
+    - - 25.6098
+      - 0.0087
+    - - 25.8181
+      - 0.0346
+    - - 26.0235
+      - 0.0777
+    - - 26.2247
+      - 0.1376
+    - - 26.4203
+      - 0.2139
+    - - 26.6089
+      - 0.3061
+    - - 26.7892
+      - 0.4136
+    - - 26.9601
+      - 0.5356
+    - - 27.1203
+      - 0.6713
+    - - 27.2687
+      - 0.8197
+    - - 27.4044
+      - 0.9799
+    - - 27.5264
+      - 1.1508
+    - - 27.6339
+      - 1.3311
+    - - 27.7261
+      - 1.5197
+    - - 27.8024
+      - 1.7153
+    - - 27.8623
+      - 1.9165
+    - - 27.9054
+      - 2.1219
+    - - 27.9313
+      - 2.3302
+    - - 27.94
+      - 2.54
+  - - - 27.94
+      - 33.02
+    - - 27.9313
+      - 33.2298
+    - - 27.9054
+      - 33.4381
+    - - 27.8623
+      - 33.6435
+    - - 27.8024
+      - 33.8447
+    - - 27.7261
+      - 34.0403
+    - - 27.6339
+      - 34.2289
+    - - 27.5264
+      - 34.4092
+    - - 27.4044
+      - 34.5801
+    - - 27.2687
+      - 34.7403
+    - - 27.1203
+      - 34.8887
+    - - 26.9601
+      - 35.0244
+    - - 26.7892
+      - 35.1464
+    - - 26.6089
+      - 35.2539
+    - - 26.4203
+      - 35.3461
+    - - 26.2247
+      - 35.4224
+    - - 26.0235
+      - 35.4823
+    - - 25.8181
+      - 35.5254
+    - - 25.6098
+      - 35.5513
+    - - 25.4
+      - 35.56
+  - - - 27.94
+      - 33.02
+    - - 27.94
+      - 2.54
+  - - - 26.02
+      - 16.08
+    - - 26.02
+      - 19.48
+  - - - 26.02
+      - 16.08
+    - - 24.42
+      - 16.08
+  - - - 24.42
+      - 19.48
+    - - 26.02
+      - 19.48
+  - - - 24.42
+      - 16.08
+    - - 24.42
+      - 19.48
+  - - - 15.67
+      - 29.83
+    - - 15.67
+      - 28.23
+  - - - 15.67
+      - 29.83
+    - - 12.27
+      - 29.83
+  - - - 15.67
+      - 28.23
+    - - 12.27
+      - 28.23
+  - - - 15.67
+      - 7.33
+    - - 15.67
+      - 5.73
+  - - - 15.67
+      - 7.33
+    - - 12.27
+      - 7.33
+  - - - 15.67
+      - 5.73
+    - - 12.27
+      - 5.73
+  - - - 12.27
+      - 28.23
+    - - 12.27
+      - 29.83
+  - - - 12.27
+      - 5.73
+    - - 12.27
+      - 7.33
+  - - - 3.52
+      - 16.08
+    - - 3.52
+      - 19.48
+  - - - 3.52
+      - 16.08
+    - - 1.92
+      - 16.08
+  - - - 1.92
+      - 19.48
+    - - 3.52
+      - 19.48
+  - - - 1.92
+      - 16.08
+    - - 1.92
+      - 19.48
+  holes:
+  - reference: H2
+    role: locating
+    x: 25.4
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 2.54
+    y: 33.02
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 25.4
+    y: 33.02
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: D1
+    role: locating
+    x: 20.32
+    y: 31.75
+    drill_x: 2.3
+    drill_y: 2.3
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 8.0504
+    y: 2.921
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 11.0504
+    y: 2.921
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J8
+    pin: '1'
+    name: A_OUT
+    net: A_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 34.29
+  - reference: J8
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 34.29
+  - reference: J8
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.7
+    y: 34.29
+  - reference: J8
+    pin: '4'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 34.29
+  - reference: J2
+    pin: '1'
+    name: A_OUT
+    net: A_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 16.97
+    y: 32.216
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.97
+    y: 32.216
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.97
+    y: 32.216
+  - reference: J2
+    pin: '4'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 10.97
+    y: 32.216
+# END generated CAD

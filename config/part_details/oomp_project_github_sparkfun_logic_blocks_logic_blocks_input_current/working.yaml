@@ -1,0 +1,173 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: logic_blocks
+project_github_user: sparkfun
+project_github_repository: LogicBlocks
+project_github_url: https://github.com/sparkfun/LogicBlocks
+project_git_url: https://github.com/sparkfun/LogicBlocks.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/Input
+project_file_basename: logicBlocks-Input
+project_file_path: hardware/Input/logicBlocks-Input
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: logic_blocks_input
+taxonomy_7: current
+project_board: logic_blocks_input
+project_board_name: logic Blocks Input
+project_board_url: https://github.com/sparkfun/LogicBlocks/blob/master/hardware/Input/logicBlocks-Input.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d94121e73e9cd1b367d40c2743514d851def1565bd722d44ab95979ddfd6fc9b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 77c0eac83616df9e0bc77214d00f667aceceb773beae28db269f541b47ab048b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 499k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_499000_ohm
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '200'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200_ohm
+    candidate: null
+  - reference: LED1
+    value: GREEN
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_green
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X03_SMD_RA_MALE_POST
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.16
+  height: 16.51
+  thickness: 1.6
+  origin:
+  - 204.9145
+  - 140.2461
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.16
+      - 0.0
+  - - - 0.0
+      - 16.51
+    - - 0.0
+      - 0.0
+  - - - 10.16
+      - 0.0
+    - - 10.16
+      - 16.51
+  - - - 10.16
+      - 16.51
+    - - 0.0
+      - 16.51
+  holes:
+  - reference: S1
+    role: locating
+    x: 6.58
+    y: 10.16
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 3.58
+    y: 10.16
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: JP7
+    role: locating
+    x: 3.81
+    y: 1.27
+    drill_x: 1.6
+    drill_y: 1.6
+    plating: unplated
+  - reference: JP7
+    role: locating
+    x: 6.35
+    y: 1.27
+    drill_x: 1.6
+    drill_y: 1.6
+    plating: unplated
+  pins:
+  - reference: JP7
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.54
+    y: 6.34
+  - reference: JP7
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: back
+    x: 5.08
+    y: 6.34
+  - reference: JP7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.62
+    y: 6.34
+# END generated CAD

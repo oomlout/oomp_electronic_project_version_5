@@ -1,0 +1,483 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: micro_sd_breakout_board
+project_github_user: adafruit
+project_github_repository: MicroSD-breakout-board
+project_github_url: https://github.com/adafruit/MicroSD-breakout-board
+project_git_url: https://github.com/adafruit/MicroSD-breakout-board.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: microsd
+project_file_path: microsd
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: microsd
+taxonomy_7: current
+project_board: microsd
+project_board_name: MicroSD Breakout
+project_board_url: https://github.com/adafruit/MicroSD-breakout-board/blob/master/microsd.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 22a8ff0aac4003b62ed2737e83d0065851cedd5801f7135ce7af320b22d1260e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: edfbec1369561ed054ca7e5d27d4a768a45d6157e8334120839677ffbc68be4f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10uF/10V
+    footprint: working-import-fps:A_3216-18R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_10_micro_farad
+  - reference: IC2
+    value: LP298XS
+    footprint: working-import-fps:SOT23-5L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: MICROSD
+    footprint: working-import-fps:MICROSD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: 4050D
+    footprint: working-import-fps:SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: ACT0
+    value: RED
+    footprint: working-import-fps:CHIP-LED0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X08-BIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 194.1195
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 1.905
+    - - 0.0065
+      - 1.7477
+    - - 0.026
+      - 1.5914
+    - - 0.0583
+      - 1.4374
+    - - 0.1032
+      - 1.2864
+    - - 0.1605
+      - 1.1398
+    - - 0.2296
+      - 0.9983
+    - - 0.3102
+      - 0.8631
+    - - 0.4017
+      - 0.7349
+    - - 0.5034
+      - 0.6148
+    - - 0.6148
+      - 0.5034
+    - - 0.7349
+      - 0.4017
+    - - 0.8631
+      - 0.3102
+    - - 0.9983
+      - 0.2296
+    - - 1.1398
+      - 0.1605
+    - - 1.2864
+      - 0.1032
+    - - 1.4374
+      - 0.0583
+    - - 1.5914
+      - 0.026
+    - - 1.7477
+      - 0.0065
+    - - 1.905
+      - 0.0
+  - - - 0.0
+      - 23.495
+    - - 0.0
+      - 1.905
+  - - - 1.905
+      - 0.0
+    - - 29.845
+      - 0.0
+  - - - 1.905
+      - 25.4
+    - - 1.7477
+      - 25.3935
+    - - 1.5914
+      - 25.374
+    - - 1.4374
+      - 25.3417
+    - - 1.2864
+      - 25.2968
+    - - 1.1398
+      - 25.2395
+    - - 0.9983
+      - 25.1704
+    - - 0.8631
+      - 25.0898
+    - - 0.7349
+      - 24.9983
+    - - 0.6148
+      - 24.8966
+    - - 0.5034
+      - 24.7852
+    - - 0.4017
+      - 24.6651
+    - - 0.3102
+      - 24.5369
+    - - 0.2296
+      - 24.4017
+    - - 0.1605
+      - 24.2602
+    - - 0.1032
+      - 24.1136
+    - - 0.0583
+      - 23.9626
+    - - 0.026
+      - 23.8086
+    - - 0.0065
+      - 23.6523
+    - - 0.0
+      - 23.495
+  - - - 29.845
+      - 0.0
+    - - 30.0023
+      - 0.0065
+    - - 30.1586
+      - 0.026
+    - - 30.3126
+      - 0.0583
+    - - 30.4636
+      - 0.1032
+    - - 30.6102
+      - 0.1605
+    - - 30.7517
+      - 0.2296
+    - - 30.8869
+      - 0.3102
+    - - 31.0151
+      - 0.4017
+    - - 31.1352
+      - 0.5034
+    - - 31.2466
+      - 0.6148
+    - - 31.3483
+      - 0.7349
+    - - 31.4398
+      - 0.8631
+    - - 31.5204
+      - 0.9983
+    - - 31.5895
+      - 1.1398
+    - - 31.6468
+      - 1.2864
+    - - 31.6917
+      - 1.4374
+    - - 31.724
+      - 1.5914
+    - - 31.7435
+      - 1.7477
+    - - 31.75
+      - 1.905
+  - - - 29.845
+      - 25.4
+    - - 1.905
+      - 25.4
+  - - - 31.75
+      - 1.905
+    - - 31.75
+      - 23.495
+  - - - 31.75
+      - 23.495
+    - - 31.7435
+      - 23.6523
+    - - 31.724
+      - 23.8086
+    - - 31.6917
+      - 23.9626
+    - - 31.6468
+      - 24.1136
+    - - 31.5895
+      - 24.2602
+    - - 31.5204
+      - 24.4017
+    - - 31.4398
+      - 24.5369
+    - - 31.3483
+      - 24.6651
+    - - 31.2466
+      - 24.7852
+    - - 31.1352
+      - 24.8966
+    - - 31.0151
+      - 24.9983
+    - - 30.8869
+      - 25.0898
+    - - 30.7517
+      - 25.1704
+    - - 30.6102
+      - 25.2395
+    - - 30.4636
+      - 25.2968
+    - - 30.3126
+      - 25.3417
+    - - 30.1586
+      - 25.374
+    - - 30.0023
+      - 25.3935
+    - - 29.845
+      - 25.4
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 22.86
+    y: 2.54
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.54
+    y: 22.86
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 22.86
+    y: 22.86
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.108
+    y: 14.842
+  - reference: X1
+    pin: '2'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 5.508
+    y: 13.742
+  - reference: X1
+    pin: '3'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 5.108
+    y: 12.642
+  - reference: X1
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.708
+    y: 11.542
+  - reference: X1
+    pin: '5'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 5.108
+    y: 10.442
+  - reference: X1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.708
+    y: 9.342
+  - reference: X1
+    pin: '7'
+    name: DO
+    net: DO
+    description: PCB net, function unverified
+    side: front
+    x: 5.108
+    y: 8.242
+  - reference: X1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.108
+    y: 7.142
+  - reference: X1
+    pin: CD1
+    name: CD
+    net: CD
+    description: PCB net, function unverified
+    side: front
+    x: 15.308
+    y: 7.842
+  - reference: X1
+    pin: CD2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.308
+    y: 13.842
+  - reference: X1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.208
+    y: 6.242
+  - reference: X1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.308
+    y: 19.442
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 21.717
+  - reference: JP1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 19.177
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 16.637
+  - reference: JP1
+    pin: '4'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 14.097
+  - reference: JP1
+    pin: '5'
+    name: DO
+    net: DO
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 11.557
+  - reference: JP1
+    pin: '6'
+    name: DI
+    net: DI
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 9.017
+  - reference: JP1
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 30.48
+    y: 6.477
+  - reference: JP1
+    pin: '8'
+    name: CD
+    net: CD
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 3.937
+# END generated CAD

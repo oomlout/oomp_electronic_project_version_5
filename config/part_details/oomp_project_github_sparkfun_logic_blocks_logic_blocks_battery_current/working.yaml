@@ -1,0 +1,133 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: logic_blocks
+project_github_user: sparkfun
+project_github_repository: LogicBlocks
+project_github_url: https://github.com/sparkfun/LogicBlocks
+project_git_url: https://github.com/sparkfun/LogicBlocks.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/Battery
+project_file_basename: logicBlocks-Battery
+project_file_path: hardware/Battery/logicBlocks-Battery
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: logic_blocks_battery
+taxonomy_7: current
+project_board: logic_blocks_battery
+project_board_name: logic Blocks Battery
+project_board_url: https://github.com/sparkfun/LogicBlocks/blob/master/hardware/Battery/logicBlocks-Battery.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 99fb2529dee1a72e896ae415ff174f3a0602edba90a982ea20dee48c34c0c914
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9df4e0e2a9aedd49d57dd94e27cef423a1dc5aca036ff414b2a962a718cddfb9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: GND0
+    value: ''
+    footprint: working-import-fps:BATTCON_20MM_4LEGS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: INPUT
+    footprint: working-import-fps:1X03-SMD-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 23.368
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 136.8171
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 11.43
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 8.763
+      - 23.368
+    - - 0.0
+      - 11.43
+  - - - 16.637
+      - 23.368
+    - - 8.763
+      - 23.368
+  - - - 22.86
+      - 0.0
+    - - 25.4
+      - 2.54
+  - - - 25.4
+      - 2.54
+    - - 25.4
+      - 11.43
+  - - - 25.4
+      - 11.43
+    - - 16.637
+      - 23.368
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.16
+    y: 11.825
+  - reference: JP1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 12.7
+    y: 11.825
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.24
+    y: 11.825
+# END generated CAD

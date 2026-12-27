@@ -1,0 +1,347 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_smt_breakout_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-SMT-Breakout-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: 0.5mm 4-pin
+project_file_path: 0.5mm 4-pin
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: 0_5mm_4_pin
+taxonomy_7: current
+project_board: 0_5mm_4_pin
+project_board_name: 0.5mm 4 pin
+project_board_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs/blob/master/0.5mm%204-pin.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6497ade90eacefef974ef02a1b1181aa5d3d7408af3929fc9eb6525e7e15738b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 52363f1e1ac519632652d77628b433a38ec7593a2439f5c0327e9d217d9b5f7d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CN1
+    value: 1X4FPC0.5
+    footprint: working-import-fps:FPC_0.5MM-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 142.1511
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 12.7
+    - - 2.3302
+      - 12.6913
+    - - 2.1219
+      - 12.6654
+    - - 1.9165
+      - 12.6223
+    - - 1.7153
+      - 12.5624
+    - - 1.5197
+      - 12.4861
+    - - 1.3311
+      - 12.3939
+    - - 1.1508
+      - 12.2864
+    - - 0.9799
+      - 12.1644
+    - - 0.8197
+      - 12.0287
+    - - 0.6713
+      - 11.8803
+    - - 0.5356
+      - 11.7201
+    - - 0.4136
+      - 11.5492
+    - - 0.3061
+      - 11.3689
+    - - 0.2139
+      - 11.1803
+    - - 0.1376
+      - 10.9847
+    - - 0.0777
+      - 10.7835
+    - - 0.0346
+      - 10.5781
+    - - 0.0087
+      - 10.3698
+    - - 0.0
+      - 10.16
+  - - - 2.54
+      - 12.7
+    - - 10.16
+      - 12.7
+  - - - 10.16
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 10.16
+      - 0.0
+    - - 10.3698
+      - 0.0087
+    - - 10.5781
+      - 0.0346
+    - - 10.7835
+      - 0.0777
+    - - 10.9847
+      - 0.1376
+    - - 11.1803
+      - 0.2139
+    - - 11.3689
+      - 0.3061
+    - - 11.5492
+      - 0.4136
+    - - 11.7201
+      - 0.5356
+    - - 11.8803
+      - 0.6713
+    - - 12.0287
+      - 0.8197
+    - - 12.1644
+      - 0.9799
+    - - 12.2864
+      - 1.1508
+    - - 12.3939
+      - 1.3311
+    - - 12.4861
+      - 1.5197
+    - - 12.5624
+      - 1.7153
+    - - 12.6223
+      - 1.9165
+    - - 12.6654
+      - 2.1219
+    - - 12.6913
+      - 2.3302
+    - - 12.7
+      - 2.54
+  - - - 12.7
+      - 10.16
+    - - 12.6913
+      - 10.3698
+    - - 12.6654
+      - 10.5781
+    - - 12.6223
+      - 10.7835
+    - - 12.5624
+      - 10.9847
+    - - 12.4861
+      - 11.1803
+    - - 12.3939
+      - 11.3689
+    - - 12.2864
+      - 11.5492
+    - - 12.1644
+      - 11.7201
+    - - 12.0287
+      - 11.8803
+    - - 11.8803
+      - 12.0287
+    - - 11.7201
+      - 12.1644
+    - - 11.5492
+      - 12.2864
+    - - 11.3689
+      - 12.3939
+    - - 11.1803
+      - 12.4861
+    - - 10.9847
+      - 12.5624
+    - - 10.7835
+      - 12.6223
+    - - 10.5781
+      - 12.6654
+    - - 10.3698
+      - 12.6913
+    - - 10.16
+      - 12.7
+  - - - 12.7
+      - 10.16
+    - - 12.7
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 10.668
+    y: 6.858
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.286
+    y: 6.858
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 7.1
+    y: 5.392
+  - reference: CN1
+    pin: '2'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 6.6
+    y: 5.392
+  - reference: CN1
+    pin: '3'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 6.1
+    y: 5.392
+  - reference: CN1
+    pin: '4'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 5.6
+    y: 5.392
+  - reference: CN1
+    pin: MT
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.05
+    y: 3.742
+  - reference: CN1
+    pin: MT2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.65
+    y: 3.742
+  - reference: JP1
+    pin: '1'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.922
+  - reference: JP1
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 10.922
+  - reference: JP1
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 10.922
+  - reference: JP1
+    pin: '4'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 10.922
+# END generated CAD

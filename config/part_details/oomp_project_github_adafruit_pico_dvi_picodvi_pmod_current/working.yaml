@@ -1,0 +1,460 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: pico_dvi
+project_github_user: adafruit
+project_github_repository: PicoDVI
+project_github_url: https://github.com/adafruit/PicoDVI
+project_git_url: https://github.com/adafruit/PicoDVI.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/pmod_hdmi
+project_file_basename: picodvi_pmod
+project_file_path: hardware/pmod_hdmi/picodvi_pmod
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: picodvi_pmod
+taxonomy_7: current
+project_board: picodvi_pmod
+project_board_name: picodvi pmod
+project_board_url: https://github.com/adafruit/PicoDVI/blob/master/hardware/pmod_hdmi/picodvi_pmod.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  - sym-lib-table
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency ../board/picodvi.pretty'
+  - 'sym-lib-table: unavailable local dependency ../board/picodvi.lib'
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8602fe818966f5b737c8775680e1cda8e6b2c0f1b7b74601eb48b68d36b98e9c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f34ab06beea5540476677e2674cf30f4db9f5cdecbfbafe31b3bfba5c14e9c21
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C2
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C3
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C4
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C5
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C6
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C7
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C8
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C9
+    value: 220n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: J1
+    value: 02x06
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J3
+    value: HDMI_A
+    footprint: picodvi:HDMI-SS-53000
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.0
+  height: 18.5
+  thickness: 1.6
+  origin:
+  - 127.0
+  - 67.5
+  outline:
+  - - - 25.0
+      - 18.5
+    - - 25.0
+      - 0.0
+  - - - 0.0
+      - 18.5
+    - - 25.0
+      - 18.5
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 18.5
+  - - - 25.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /PMOD_D2+
+    net: /PMOD_D2+
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 2.5
+  - reference: J1
+    pin: '2'
+    name: /PMOD_D1+
+    net: /PMOD_D1+
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 2.5
+  - reference: J1
+    pin: '3'
+    name: /PMOD_D2-
+    net: /PMOD_D2-
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 5.04
+  - reference: J1
+    pin: '4'
+    name: /PMOD_D1-
+    net: /PMOD_D1-
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 5.04
+  - reference: J1
+    pin: '5'
+    name: /PMOD_D0+
+    net: /PMOD_D0+
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 7.58
+  - reference: J1
+    pin: '6'
+    name: /PMOD_CK+
+    net: /PMOD_CK+
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 7.58
+  - reference: J1
+    pin: '7'
+    name: /PMOD_D0-
+    net: /PMOD_D0-
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 10.12
+  - reference: J1
+    pin: '8'
+    name: /PMOD_CK-
+    net: /PMOD_CK-
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 10.12
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.445
+    y: 12.66
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.905
+    y: 12.66
+  - reference: J1
+    pin: '11'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.445
+    y: 15.2
+  - reference: J1
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 15.2
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.0
+    y: 15.5
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.46
+    y: 15.5
+  - reference: J3
+    pin: '1'
+    name: /D2+
+    net: /D2+
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 5.0
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.6
+    y: 5.5
+  - reference: J3
+    pin: '3'
+    name: /D2-
+    net: /D2-
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 6.0
+  - reference: J3
+    pin: '4'
+    name: /D1+
+    net: /D1+
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 6.5
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.6
+    y: 7.0
+  - reference: J3
+    pin: '6'
+    name: /D1-
+    net: /D1-
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 7.5
+  - reference: J3
+    pin: '7'
+    name: /D0+
+    net: /D0+
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 8.0
+  - reference: J3
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.6
+    y: 8.5
+  - reference: J3
+    pin: '9'
+    name: /D0-
+    net: /D0-
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 9.0
+  - reference: J3
+    pin: '10'
+    name: /CK+
+    net: /CK+
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 9.5
+  - reference: J3
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.6
+    y: 10.0
+  - reference: J3
+    pin: '12'
+    name: /CK-
+    net: /CK-
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 10.5
+  - reference: J3
+    pin: '13'
+    name: Net-(J3-Pad13)
+    net: Net-(J3-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 11.0
+  - reference: J3
+    pin: '14'
+    name: Net-(J3-Pad14)
+    net: Net-(J3-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 11.5
+  - reference: J3
+    pin: '15'
+    name: Net-(J3-Pad15)
+    net: Net-(J3-Pad15)
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 12.0
+  - reference: J3
+    pin: '16'
+    name: Net-(J3-Pad16)
+    net: Net-(J3-Pad16)
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 12.5
+  - reference: J3
+    pin: '17'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.6
+    y: 13.0
+  - reference: J3
+    pin: '18'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.6
+    y: 13.5
+  - reference: J3
+    pin: '19'
+    name: Net-(J3-Pad19)
+    net: Net-(J3-Pad19)
+    description: PCB net, function unverified
+    side: front
+    x: 16.6
+    y: 14.0
+  - reference: J3
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.5
+    y: 16.5
+  - reference: J3
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.5
+    y: 2.0
+  - reference: J3
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.4
+    y: 17.1
+  - reference: J3
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.4
+    y: 1.4
+# END generated CAD

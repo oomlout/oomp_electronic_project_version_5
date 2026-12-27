@@ -1,0 +1,454 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_arduino_simple
+project_github_user: sparkfun
+project_github_repository: LilyPad_Arduino_Simple
+project_github_url: https://github.com/sparkfun/LilyPad_Arduino_Simple
+project_git_url: https://github.com/sparkfun/LilyPad_Arduino_Simple.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad-Simple-v25
+project_file_path: Hardware/LilyPad-Simple-v25
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_simple
+taxonomy_7: current
+project_board: lily_pad_simple
+project_board_name: Lily Pad Simple
+project_board_url: https://github.com/sparkfun/LilyPad_Arduino_Simple/blob/master/Hardware/LilyPad-Simple-v25.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10274'
+  title: LilyPad Arduino Simple
+  product_url: https://www.sparkfun.com/products/10274
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8f62e072ed1b963f517a20d1c249cd35d405c2d8de38f874cbc391b1fc5e25ac
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 279ccfec5ff6d698d299c3d786b2bc84b311f7884b50c34258ecf6a61c3e0038
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S3
+    value: Reset
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: D4
+    value: Yellow
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: U1
+    value: ATMEGA328
+    footprint: working-import-fps:TQFP32-08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: 4.7uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: S2
+    value: On/Off
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: Status
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: LiPo
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 4.7uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 8MHz
+    footprint: working-import-fps:RESONATOR-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: U2
+    value: MCP73831
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 50.0
+  thickness: 1.6
+  origin:
+  - 184.9945
+  - 123.5011
+  outline:
+  - - - 50.0
+      - 25.0
+    - - 49.9146
+      - 27.0645
+    - - 49.659
+      - 29.1149
+    - - 49.235
+      - 31.1371
+    - - 48.6454
+      - 33.1175
+    - - 47.8943
+      - 35.0424
+    - - 46.9868
+      - 36.8987
+    - - 45.9292
+      - 38.6737
+    - - 44.7285
+      - 40.3553
+    - - 43.3931
+      - 41.932
+    - - 41.932
+      - 43.3931
+    - - 40.3553
+      - 44.7285
+    - - 38.6737
+      - 45.9292
+    - - 36.8987
+      - 46.9868
+    - - 35.0424
+      - 47.8943
+    - - 33.1175
+      - 48.6454
+    - - 31.1371
+      - 49.235
+    - - 29.1149
+      - 49.659
+    - - 27.0645
+      - 49.9146
+    - - 25.0
+      - 50.0
+    - - 25.0
+      - 50.0
+    - - 22.9355
+      - 49.9146
+    - - 20.8851
+      - 49.659
+    - - 18.8629
+      - 49.235
+    - - 16.8825
+      - 48.6454
+    - - 14.9576
+      - 47.8943
+    - - 13.1013
+      - 46.9868
+    - - 11.3263
+      - 45.9292
+    - - 9.6447
+      - 44.7285
+    - - 8.068
+      - 43.3931
+    - - 6.6069
+      - 41.932
+    - - 5.2715
+      - 40.3553
+    - - 4.0708
+      - 38.6737
+    - - 3.0132
+      - 36.8987
+    - - 2.1057
+      - 35.0424
+    - - 1.3546
+      - 33.1175
+    - - 0.765
+      - 31.1371
+    - - 0.341
+      - 29.1149
+    - - 0.0854
+      - 27.0645
+    - - 0.0
+      - 25.0
+    - - 0.0
+      - 25.0
+    - - 0.0854
+      - 22.9355
+    - - 0.341
+      - 20.8851
+    - - 0.765
+      - 18.8629
+    - - 1.3546
+      - 16.8825
+    - - 2.1057
+      - 14.9576
+    - - 3.0132
+      - 13.1013
+    - - 4.0708
+      - 11.3263
+    - - 5.2715
+      - 9.6447
+    - - 6.6069
+      - 8.068
+    - - 8.068
+      - 6.6069
+    - - 9.6447
+      - 5.2715
+    - - 11.3263
+      - 4.0708
+    - - 13.1013
+      - 3.0132
+    - - 14.9576
+      - 2.1057
+    - - 16.8825
+      - 1.3546
+    - - 18.8629
+      - 0.765
+    - - 20.8851
+      - 0.341
+    - - 22.9355
+      - 0.0854
+    - - 25.0
+      - 0.0
+    - - 25.0
+      - 0.0
+    - - 27.0645
+      - 0.0854
+    - - 29.1149
+      - 0.341
+    - - 31.1371
+      - 0.765
+    - - 33.1175
+      - 1.3546
+    - - 35.0424
+      - 2.1057
+    - - 36.8987
+      - 3.0132
+    - - 38.6737
+      - 4.0708
+    - - 40.3553
+      - 5.2715
+    - - 41.932
+      - 6.6069
+    - - 43.3931
+      - 8.068
+    - - 44.7285
+      - 9.6447
+    - - 45.9292
+      - 11.3263
+    - - 46.9868
+      - 13.1013
+    - - 47.8943
+      - 14.9576
+    - - 48.6454
+      - 16.8825
+    - - 49.235
+      - 18.8629
+    - - 49.659
+      - 20.8851
+    - - 49.9146
+      - 22.9355
+    - - 50.0
+      - 25.0
+  holes:
+  - reference: S2
+    role: locating
+    x: 23.5
+    y: 33.7
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 26.5
+    y: 33.7
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 30.08
+    y: 13.0
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 19.92
+    y: 13.0
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.7
+    y: 26.0
+  - reference: JP1
+    pin: '2'
+    name: VBATT
+    net: VBATT
+    description: PCB net, function unverified
+    side: front
+    x: 14.7
+    y: 24.0
+  - reference: JP2
+    pin: '1'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 31.35
+    y: 18.0
+  - reference: JP2
+    pin: '2'
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: front
+    x: 28.81
+    y: 18.0
+  - reference: JP2
+    pin: '3'
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: front
+    x: 26.27
+    y: 18.0
+  - reference: JP2
+    pin: '4'
+    name: FTDI_VCC
+    net: FTDI_VCC
+    description: PCB net, function unverified
+    side: front
+    x: 23.73
+    y: 18.0
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.19
+    y: 18.0
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.65
+    y: 18.0
+# END generated CAD

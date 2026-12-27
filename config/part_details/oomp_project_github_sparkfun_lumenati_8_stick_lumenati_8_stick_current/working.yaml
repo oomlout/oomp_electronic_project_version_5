@@ -1,0 +1,473 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lumenati_8_stick
+project_github_user: sparkfun
+project_github_repository: Lumenati_8-Stick
+project_github_url: https://github.com/sparkfun/Lumenati_8-Stick
+project_git_url: https://github.com/sparkfun/Lumenati_8-Stick.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Lumenati_8-Stick
+project_file_path: Hardware/Lumenati_8-Stick
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The 8 APA102 devices run from U1 to U8. J1 is the input and J2 the output. The supply and ground positions reverse
+  between the two headers. Check JP1 and JP2 for continuity on the clock and data outputs.
+- At 8c03af864436f72b5dc840d408fc9ade7fc2567c the legacy sheet agrees on reference, value and path for all 20 non-power
+  records. Footprint identifiers differ for FD2, FD1, JP1, JP2. Check pin mapping and connectivity before conversion.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lumenati_8_stick
+taxonomy_7: current
+project_board: lumenati_8_stick
+project_board_name: Lumenati 8 Stick
+project_board_url: https://github.com/sparkfun/Lumenati_8-Stick/blob/master/Hardware/Lumenati_8-Stick.kicad_pcb
+project_legacy_kicad_sources:
+- Hardware/Lumenati_8-Stick.pro
+- Hardware/Lumenati_8-Stick.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/Lumenati_8-Stick.pro
+  - legacy_kicad/Lumenati_8-Stick.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+project_products:
+- provider: sparkfun
+  product_id: '14359'
+  title: SparkFun Lumenati 8-stick
+  product_url: https://www.sparkfun.com/products/14359
+project_board_features:
+- references:
+  - JP1
+  - JP2
+  footprint: Pete:SMT-JUMPER_2_NC_TRACE_SILK
+  reason: Normally closed trace links for the clock and data outputs.
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground return
+      '2':
+        name: DI
+        description: LED data input to U1 pad 1
+      '3':
+        name: CI
+        description: Clock input to U1 pad 2
+      '4':
+        name: +5V
+        description: 5 V supply shared with J2
+  J2:
+    include: true
+    pins:
+      '1':
+        name: +5V
+        description: 5 V supply shared with J1
+      '2':
+        name: CO
+        description: Clock from U8 via JP1
+      '3':
+        name: DO
+        description: Data from U8 via JP2
+      '4':
+        name: GND
+        description: Ground return
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 21648e4fffa6903ad169933f0e80ea356d6f6c8ff2c65d22657a263995503cf6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 11cb0d6d0761de63267a48c81993b85f05d310dae56c7da25c1dfd9f205ac510
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U6
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U7
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U8
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: CONN_041X04_NO_SILK
+    footprint: SFE_Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_041X04_NO_SILK
+    footprint: SFE_Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 56.515
+  height: 14.6304
+  thickness: 1.6
+  origin:
+  - 120.65
+  - 93.3196
+  outline:
+  - - - 56.515
+      - 4.4704
+    - - 56.515
+      - 14.6304
+  - - - 0.0
+      - 4.4704
+    - - 0.0
+      - 14.6304
+  - - - 0.0
+      - 4.4704
+    - - 2.7432
+      - 4.4704
+  - - - 0.0
+      - 14.6304
+    - - 56.515
+      - 14.6304
+  - - - 53.5432
+      - 4.4704
+    - - 56.515
+      - 4.4704
+  - - - 11.6586
+      - 4.445
+    - - 44.6532
+      - 4.4704
+  - - - 44.6532
+      - 4.4704
+    - - 44.6684
+      - 4.1033
+    - - 44.7138
+      - 3.7388
+    - - 44.7892
+      - 3.3792
+    - - 44.894
+      - 3.0271
+    - - 45.0276
+      - 2.6849
+    - - 45.1889
+      - 2.3548
+    - - 45.377
+      - 2.0392
+    - - 45.5905
+      - 1.7402
+    - - 45.8279
+      - 1.4599
+    - - 46.0877
+      - 1.2001
+    - - 46.368
+      - 0.9627
+    - - 46.667
+      - 0.7492
+    - - 46.9826
+      - 0.5611
+    - - 47.3127
+      - 0.3998
+    - - 47.6549
+      - 0.2662
+    - - 48.007
+      - 0.1614
+    - - 48.3666
+      - 0.086
+    - - 48.7311
+      - 0.0406
+    - - 49.0982
+      - 0.0254
+  - - - 49.0982
+      - 0.0254
+    - - 49.4653
+      - 0.0406
+    - - 49.8298
+      - 0.086
+    - - 50.1894
+      - 0.1614
+    - - 50.5415
+      - 0.2662
+    - - 50.8837
+      - 0.3998
+    - - 51.2138
+      - 0.5611
+    - - 51.5294
+      - 0.7492
+    - - 51.8284
+      - 0.9627
+    - - 52.1087
+      - 1.2001
+    - - 52.3685
+      - 1.4599
+    - - 52.6059
+      - 1.7402
+    - - 52.8194
+      - 2.0392
+    - - 53.0075
+      - 2.3548
+    - - 53.1688
+      - 2.6849
+    - - 53.3024
+      - 3.0271
+    - - 53.4072
+      - 3.3792
+    - - 53.4826
+      - 3.7388
+    - - 53.528
+      - 4.1033
+    - - 53.5432
+      - 4.4704
+  - - - 2.7432
+      - 4.4704
+    - - 2.7585
+      - 4.1012
+    - - 2.8042
+      - 3.7346
+    - - 2.88
+      - 3.373
+    - - 2.9854
+      - 3.0189
+    - - 3.1197
+      - 2.6747
+    - - 3.282
+      - 2.3427
+    - - 3.4711
+      - 2.0253
+    - - 3.6858
+      - 1.7246
+    - - 3.9246
+      - 1.4427
+    - - 4.1859
+      - 1.1814
+    - - 4.4678
+      - 0.9426
+    - - 4.7685
+      - 0.7279
+    - - 5.0859
+      - 0.5388
+    - - 5.4179
+      - 0.3765
+    - - 5.7621
+      - 0.2422
+    - - 6.1162
+      - 0.1368
+    - - 6.4778
+      - 0.061
+    - - 6.8444
+      - 0.0153
+    - - 7.2136
+      - 0.0
+  - - - 7.2136
+      - 0.0
+    - - 7.5807
+      - 0.0152
+    - - 7.9452
+      - 0.0606
+    - - 8.3048
+      - 0.136
+    - - 8.6569
+      - 0.2408
+    - - 8.9991
+      - 0.3744
+    - - 9.3292
+      - 0.5357
+    - - 9.6448
+      - 0.7238
+    - - 9.9438
+      - 0.9373
+    - - 10.2241
+      - 1.1747
+    - - 10.4839
+      - 1.4345
+    - - 10.7213
+      - 1.7148
+    - - 10.9348
+      - 2.0138
+    - - 11.1229
+      - 2.3294
+    - - 11.2842
+      - 2.6595
+    - - 11.4178
+      - 3.0017
+    - - 11.5226
+      - 3.3538
+    - - 11.598
+      - 3.7134
+    - - 11.6434
+      - 4.0779
+    - - 11.6586
+      - 4.445
+  holes:
+  - reference: Ref**
+    role: locating
+    x: 49.0982
+    y: 2.8194
+    drill_x: 2.921
+    drill_y: 2.921
+    plating: unplated
+  - reference: Ref**
+    role: locating
+    x: 7.2136
+    y: 2.8194
+    drill_x: 2.921
+    drill_y: 2.921
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 0.0
+    y: 5.7404
+  - reference: J1
+    pin: '2'
+    name: DI
+    net: /DI
+    description: LED data input to U1 pad 1
+    side: front
+    x: 0.0
+    y: 8.2804
+  - reference: J1
+    pin: '3'
+    name: CI
+    net: /CI
+    description: Clock input to U1 pad 2
+    side: front
+    x: 0.0
+    y: 10.8204
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J2
+    side: front
+    x: 0.0
+    y: 13.3604
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 56.515
+    y: 5.7404
+  - reference: J2
+    pin: '3'
+    name: DO
+    net: /DO
+    description: Data from U8 via JP2
+    side: front
+    x: 56.515
+    y: 8.2804
+  - reference: J2
+    pin: '2'
+    name: CO
+    net: /CO
+    description: Clock from U8 via JP1
+    side: front
+    x: 56.515
+    y: 10.8204
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J1
+    side: front
+    x: 56.515
+    y: 13.3604
+# END generated CAD

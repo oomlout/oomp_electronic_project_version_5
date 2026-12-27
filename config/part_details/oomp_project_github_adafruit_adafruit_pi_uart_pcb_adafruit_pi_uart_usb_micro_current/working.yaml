@@ -1,0 +1,894 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pi_uart_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-PiUART-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PiUART-PCB
+project_git_url: https://github.com/adafruit/Adafruit-PiUART-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit PiUART USB Micro
+project_file_path: Adafruit PiUART USB Micro
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U$9 uses the RASPBERRYPI_2X5_THMSMT footprint. The Eagle board and schematic agree on 20 mapped lands. Numbered
+  and primed pads share the same host signals.
+- Host TXD and RXD reach U1 pads 20 and 21. Positions 1, 3, 5 and 7 only connect locally to their paired lands.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pi_uart_usb_micro
+taxonomy_7: current
+project_board: adafruit_pi_uart_usb_micro
+project_board_name: Adafruit Pi UART USB Micro
+project_board_url: https://github.com/adafruit/Adafruit-PiUART-PCB/blob/master/Adafruit%20PiUART%20USB%20Micro.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+connector_overrides:
+  U$9:
+    include: true
+    pins:
+      '1':
+        name: Unused
+        description: No external PCB connection
+      '2':
+        name: +5V
+        description: +5V to R3.2 and others
+      '3':
+        name: Unused
+        description: No external PCB connection
+      '4':
+        name: +5V
+        description: +5V to R3.2 and others
+      '5':
+        name: Unused
+        description: No external PCB connection
+      '6':
+        name: GND
+        description: Ground return
+      2':
+        name: +5V
+        description: +5V to R3.2 and others
+      4':
+        name: +5V
+        description: +5V to R3.2 and others
+      6':
+        name: GND
+        description: Ground return
+      1':
+        name: Unused
+        description: No external PCB connection
+      3':
+        name: Unused
+        description: No external PCB connection
+      5':
+        name: Unused
+        description: No external PCB connection
+      7':
+        name: Unused
+        description: No external PCB connection
+      8':
+        name: TXD
+        description: TXD to U1.20
+      10':
+        name: RXD
+        description: RXD to U1.21
+      9':
+        name: GND
+        description: Ground return
+      '7':
+        name: Unused
+        description: No external PCB connection
+      '8':
+        name: TXD
+        description: TXD to U1.20
+      '9':
+        name: GND
+        description: Ground return
+      '10':
+        name: RXD
+        description: RXD to U1.21
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6a539af6af212cec84d03831344bbf88b76a35502e476739ccb9bc95b699aa5f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 90285aca355fed7c1fffbed2f72596f48dbe0d9618d13a2a89e80da331859120
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$9
+    value: RASPBERRYPI_2X5
+    footprint: working-import-fps:RASPBERRYPI_2X5_THMSMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: CP2104
+    footprint: working-import-fps:QFN24_4MM_SMSC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: T2
+    value: DMG3415U
+    footprint: working-import-fps:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: ON/OFF0
+    value: EG1390
+    footprint: working-import-fps:EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: X1
+    value: '20329'
+    footprint: working-import-fps:4UCONN_20329_V2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: D2
+    value: YELLOW
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D3
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  status: ready
+  width: 19.9898
+  height: 20.066
+  thickness: 1.6
+  origin:
+  - 199.9996
+  - 138.7096
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 17.1958
+      - 0.0
+  - - - 0.0
+      - 20.066
+    - - 0.0
+      - 0.0
+  - - - 4.445
+      - 0.127
+    - - 9.525
+      - 0.127
+  - - - 17.1958
+      - 0.0
+    - - 17.4265
+      - 0.0095
+    - - 17.6557
+      - 0.0381
+    - - 17.8817
+      - 0.0855
+    - - 18.103
+      - 0.1514
+    - - 18.3181
+      - 0.2353
+    - - 18.5256
+      - 0.3368
+    - - 18.724
+      - 0.455
+    - - 18.9119
+      - 0.5891
+    - - 19.0881
+      - 0.7384
+    - - 19.2514
+      - 0.9017
+    - - 19.4007
+      - 1.0779
+    - - 19.5348
+      - 1.2658
+    - - 19.653
+      - 1.4642
+    - - 19.7545
+      - 1.6717
+    - - 19.8384
+      - 1.8868
+    - - 19.9043
+      - 2.1081
+    - - 19.9517
+      - 2.3341
+    - - 19.9803
+      - 2.5633
+    - - 19.9898
+      - 2.794
+  - - - 19.9898
+      - 2.794
+    - - 19.9898
+      - 20.066
+  - - - 19.9898
+      - 20.066
+    - - 0.0
+      - 20.066
+  - - - 11.035
+      - 2.041
+    - - 11.035
+      - 2.591
+  - - - 10.685
+      - 2.941
+    - - 10.485
+      - 2.941
+  - - - 10.485
+      - 1.641
+    - - 10.685
+      - 1.641
+  - - - 10.135
+      - 2.591
+    - - 10.135
+      - 2.041
+  - - - 3.835
+      - 1.991
+    - - 3.835
+      - 2.591
+  - - - 2.935
+      - 2.591
+    - - 2.935
+      - 1.991
+  - - - 11.035
+      - 2.591
+    - - 11.0338
+      - 2.6199
+    - - 11.0302
+      - 2.6486
+    - - 11.0243
+      - 2.6769
+    - - 11.016
+      - 2.7046
+    - - 11.0055
+      - 2.7316
+    - - 10.9928
+      - 2.7576
+    - - 10.978
+      - 2.7824
+    - - 10.9612
+      - 2.806
+    - - 10.9425
+      - 2.828
+    - - 10.922
+      - 2.8485
+    - - 10.9
+      - 2.8672
+    - - 10.8764
+      - 2.884
+    - - 10.8516
+      - 2.8988
+    - - 10.8256
+      - 2.9115
+    - - 10.7986
+      - 2.922
+    - - 10.7709
+      - 2.9303
+    - - 10.7426
+      - 2.9362
+    - - 10.7139
+      - 2.9398
+    - - 10.685
+      - 2.941
+  - - - 10.685
+      - 1.641
+    - - 10.7159
+      - 1.6443
+    - - 10.7464
+      - 1.6502
+    - - 10.7763
+      - 1.6586
+    - - 10.8054
+      - 1.6694
+    - - 10.8335
+      - 1.6826
+    - - 10.8605
+      - 1.6981
+    - - 10.886
+      - 1.7157
+    - - 10.9101
+      - 1.7354
+    - - 10.9324
+      - 1.757
+    - - 10.9528
+      - 1.7804
+    - - 10.9713
+      - 1.8054
+    - - 10.9876
+      - 1.8318
+    - - 11.0017
+      - 1.8595
+    - - 11.0135
+      - 1.8883
+    - - 11.0228
+      - 1.9179
+    - - 11.0297
+      - 1.9482
+    - - 11.034
+      - 1.9789
+    - - 11.0358
+      - 2.0099
+    - - 11.0358
+      - 2.016
+    - - 11.035
+      - 2.041
+  - - - 10.485
+      - 2.941
+    - - 10.4561
+      - 2.9398
+    - - 10.4274
+      - 2.9362
+    - - 10.3991
+      - 2.9303
+    - - 10.3714
+      - 2.922
+    - - 10.3444
+      - 2.9115
+    - - 10.3184
+      - 2.8988
+    - - 10.2936
+      - 2.884
+    - - 10.27
+      - 2.8672
+    - - 10.248
+      - 2.8485
+    - - 10.2275
+      - 2.828
+    - - 10.2088
+      - 2.806
+    - - 10.192
+      - 2.7824
+    - - 10.1772
+      - 2.7576
+    - - 10.1645
+      - 2.7316
+    - - 10.154
+      - 2.7046
+    - - 10.1457
+      - 2.6769
+    - - 10.1398
+      - 2.6486
+    - - 10.1362
+      - 2.6199
+    - - 10.135
+      - 2.591
+  - - - 10.135
+      - 2.041
+    - - 10.1342
+      - 2.016
+    - - 10.1342
+      - 2.0099
+    - - 10.136
+      - 1.9789
+    - - 10.1403
+      - 1.9482
+    - - 10.1472
+      - 1.9179
+    - - 10.1565
+      - 1.8883
+    - - 10.1683
+      - 1.8595
+    - - 10.1824
+      - 1.8318
+    - - 10.1987
+      - 1.8054
+    - - 10.2172
+      - 1.7804
+    - - 10.2376
+      - 1.757
+    - - 10.2599
+      - 1.7354
+    - - 10.284
+      - 1.7157
+    - - 10.3095
+      - 1.6981
+    - - 10.3365
+      - 1.6826
+    - - 10.3646
+      - 1.6694
+    - - 10.3937
+      - 1.6586
+    - - 10.4236
+      - 1.6502
+    - - 10.4541
+      - 1.6443
+    - - 10.485
+      - 1.641
+  - - - 3.835
+      - 2.591
+    - - 3.8295
+      - 2.6239
+    - - 3.8213
+      - 2.6562
+    - - 3.8105
+      - 2.6877
+    - - 3.7971
+      - 2.7182
+    - - 3.7812
+      - 2.7475
+    - - 3.763
+      - 2.7754
+    - - 3.7425
+      - 2.8016
+    - - 3.7199
+      - 2.8261
+    - - 3.6954
+      - 2.8487
+    - - 3.6691
+      - 2.8692
+    - - 3.6412
+      - 2.8874
+    - - 3.6119
+      - 2.9032
+    - - 3.5814
+      - 2.9166
+    - - 3.5499
+      - 2.9274
+    - - 3.5176
+      - 2.9356
+    - - 3.4847
+      - 2.941
+    - - 3.4515
+      - 2.9438
+    - - 3.435
+      - 2.9441
+    - - 3.4182
+      - 2.9438
+    - - 3.385
+      - 2.941
+  - - - 3.385
+      - 2.941
+    - - 3.3518
+      - 2.9438
+    - - 3.335
+      - 2.9441
+    - - 3.3185
+      - 2.9438
+    - - 3.2853
+      - 2.941
+    - - 3.2524
+      - 2.9356
+    - - 3.2201
+      - 2.9274
+    - - 3.1886
+      - 2.9166
+    - - 3.1581
+      - 2.9032
+    - - 3.1288
+      - 2.8874
+    - - 3.1009
+      - 2.8692
+    - - 3.0746
+      - 2.8487
+    - - 3.0501
+      - 2.8261
+    - - 3.0275
+      - 2.8016
+    - - 3.007
+      - 2.7754
+    - - 2.9888
+      - 2.7475
+    - - 2.9729
+      - 2.7182
+    - - 2.9595
+      - 2.6877
+    - - 2.9487
+      - 2.6562
+    - - 2.9405
+      - 2.6239
+    - - 2.935
+      - 2.591
+  - - - 3.385
+      - 1.641
+    - - 3.4182
+      - 1.6382
+    - - 3.435
+      - 1.6379
+    - - 3.4515
+      - 1.6382
+    - - 3.4847
+      - 1.641
+    - - 3.5176
+      - 1.6464
+    - - 3.5499
+      - 1.6546
+    - - 3.5814
+      - 1.6654
+    - - 3.6119
+      - 1.6788
+    - - 3.6412
+      - 1.6946
+    - - 3.6691
+      - 1.7128
+    - - 3.6954
+      - 1.7333
+    - - 3.7199
+      - 1.7559
+    - - 3.7425
+      - 1.7804
+    - - 3.763
+      - 1.8066
+    - - 3.7812
+      - 1.8345
+    - - 3.7971
+      - 1.8638
+    - - 3.8105
+      - 1.8943
+    - - 3.8213
+      - 1.9258
+    - - 3.8295
+      - 1.9581
+    - - 3.835
+      - 1.991
+  - - - 2.935
+      - 1.991
+    - - 2.9405
+      - 1.9581
+    - - 2.9487
+      - 1.9258
+    - - 2.9595
+      - 1.8943
+    - - 2.9729
+      - 1.8638
+    - - 2.9888
+      - 1.8345
+    - - 3.007
+      - 1.8066
+    - - 3.0275
+      - 1.7804
+    - - 3.0501
+      - 1.7559
+    - - 3.0746
+      - 1.7333
+    - - 3.1009
+      - 1.7128
+    - - 3.1288
+      - 1.6946
+    - - 3.1581
+      - 1.6788
+    - - 3.1886
+      - 1.6654
+    - - 3.2201
+      - 1.6546
+    - - 3.2524
+      - 1.6464
+    - - 3.2853
+      - 1.641
+    - - 3.3185
+      - 1.6382
+    - - 3.335
+      - 1.6379
+    - - 3.3518
+      - 1.6382
+    - - 3.385
+      - 1.641
+  holes:
+  - reference: ON/OFF0
+    role: locating
+    x: 7.723
+    y: 9.652
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: ON/OFF0
+    role: locating
+    x: 4.723
+    y: 9.652
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 8.935
+    y: 4.191
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 5.035
+    y: 4.191
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: U$18
+    role: mounting
+    x: 16.002
+    y: 3.5052
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  pins:
+  - reference: U$9
+    pin: '1'
+    name: Unused
+    net: N$8
+    description: No external PCB connection
+    side: front
+    x: 14.732
+    y: 8.382
+  - reference: U$9
+    pin: 1'
+    name: Unused
+    net: N$8
+    description: No external PCB connection
+    side: back
+    x: 13.208
+    y: 8.382
+  - reference: U$9
+    pin: '2'
+    name: +5V
+    net: N$12
+    description: +5V to R3.2 and others
+    side: front
+    x: 17.272
+    y: 8.382
+  - reference: U$9
+    pin: 2'
+    name: +5V
+    net: N$12
+    description: +5V to R3.2 and others
+    side: back
+    x: 18.796
+    y: 8.382
+  - reference: U$9
+    pin: '3'
+    name: Unused
+    net: N$9
+    description: No external PCB connection
+    side: front
+    x: 14.732
+    y: 10.922
+  - reference: U$9
+    pin: 3'
+    name: Unused
+    net: N$9
+    description: No external PCB connection
+    side: back
+    x: 13.208
+    y: 10.922
+  - reference: U$9
+    pin: '4'
+    name: +5V
+    net: N$12
+    description: +5V to R3.2 and others
+    side: front
+    x: 17.272
+    y: 10.922
+  - reference: U$9
+    pin: 4'
+    name: +5V
+    net: N$12
+    description: +5V to R3.2 and others
+    side: back
+    x: 18.796
+    y: 10.922
+  - reference: U$9
+    pin: '5'
+    name: Unused
+    net: N$11
+    description: No external PCB connection
+    side: front
+    x: 14.732
+    y: 13.462
+  - reference: U$9
+    pin: 5'
+    name: Unused
+    net: N$11
+    description: No external PCB connection
+    side: back
+    x: 13.208
+    y: 13.462
+  - reference: U$9
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 17.272
+    y: 13.462
+  - reference: U$9
+    pin: 6'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 18.796
+    y: 13.462
+  - reference: U$9
+    pin: '7'
+    name: Unused
+    net: N$10
+    description: No external PCB connection
+    side: front
+    x: 14.732
+    y: 16.002
+  - reference: U$9
+    pin: 7'
+    name: Unused
+    net: N$10
+    description: No external PCB connection
+    side: back
+    x: 13.208
+    y: 16.002
+  - reference: U$9
+    pin: '8'
+    name: TXD
+    net: TXD
+    description: TXD to U1.20
+    side: front
+    x: 17.272
+    y: 16.002
+  - reference: U$9
+    pin: 8'
+    name: TXD
+    net: TXD
+    description: TXD to U1.20
+    side: back
+    x: 18.796
+    y: 16.002
+  - reference: U$9
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 14.732
+    y: 18.542
+  - reference: U$9
+    pin: 9'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 13.208
+    y: 18.542
+  - reference: U$9
+    pin: '10'
+    name: RXD
+    net: RXD
+    description: RXD to U1.21
+    side: front
+    x: 17.272
+    y: 18.542
+  - reference: U$9
+    pin: 10'
+    name: RXD
+    net: RXD
+    description: RXD to U1.21
+    side: back
+    x: 18.796
+    y: 18.542
+  - reference: X1
+    pin: D+
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 6.985
+    y: 4.966
+  - reference: X1
+    pin: D-
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 7.635
+    y: 4.966
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.685
+    y: 4.966
+  - reference: X1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.335
+    y: 4.966
+  - reference: X1
+    pin: VBUS
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.285
+    y: 4.966
+# END generated CAD

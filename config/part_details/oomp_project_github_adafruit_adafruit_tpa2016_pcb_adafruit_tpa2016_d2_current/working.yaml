@@ -1,0 +1,497 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_tpa2016_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-TPA2016-PCB
+project_github_url: https://github.com/adafruit/Adafruit-TPA2016-PCB
+project_git_url: https://github.com/adafruit/Adafruit-TPA2016-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit TPA2016D2
+project_file_path: Adafruit TPA2016D2
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_tpa2016_d2
+taxonomy_7: current
+project_board: adafruit_tpa2016_d2
+project_board_name: Adafruit TPA2016 D2
+project_board_url: https://github.com/adafruit/Adafruit-TPA2016-PCB/blob/master/Adafruit%20TPA2016D2.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '1712'
+  title: Adafruit Stereo 2.8W Class D Audio Amplifier TPA2016
+  product_url: https://www.adafruit.com/product/1712
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a457a86360f758635f8c5ded23cb4484aba916f1dc1062f60903e5ed73c17438
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6803fb536853b02cddd5f8b4589e2e2b6db8fa4ef29db96e75506e8841adc069
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: FB2
+    value: ferrite
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C5
+    value: 1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: IC1
+    value: TPA2016D2QFN
+    footprint: working-import-fps:QFN20_4MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C7
+    value: 1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: FB1
+    value: ferrite
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 0.1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X10_ROUND70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: C6
+    value: 1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 21.59
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 199.1995
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 19.05
+      - 0.0
+  - - - 2.54
+      - 27.94
+    - - 2.3302
+      - 27.9313
+    - - 2.1219
+      - 27.9054
+    - - 1.9165
+      - 27.8623
+    - - 1.7153
+      - 27.8024
+    - - 1.5197
+      - 27.7261
+    - - 1.3311
+      - 27.6339
+    - - 1.1508
+      - 27.5264
+    - - 0.9799
+      - 27.4044
+    - - 0.8197
+      - 27.2687
+    - - 0.6713
+      - 27.1203
+    - - 0.5356
+      - 26.9601
+    - - 0.4136
+      - 26.7892
+    - - 0.3061
+      - 26.6089
+    - - 0.2139
+      - 26.4203
+    - - 0.1376
+      - 26.2247
+    - - 0.0777
+      - 26.0235
+    - - 0.0346
+      - 25.8181
+    - - 0.0087
+      - 25.6098
+    - - 0.0
+      - 25.4
+  - - - 19.05
+      - 0.0
+    - - 19.2598
+      - 0.0087
+    - - 19.4681
+      - 0.0346
+    - - 19.6735
+      - 0.0777
+    - - 19.8747
+      - 0.1376
+    - - 20.0703
+      - 0.2139
+    - - 20.2589
+      - 0.3061
+    - - 20.4392
+      - 0.4136
+    - - 20.6101
+      - 0.5356
+    - - 20.7703
+      - 0.6713
+    - - 20.9187
+      - 0.8197
+    - - 21.0544
+      - 0.9799
+    - - 21.1764
+      - 1.1508
+    - - 21.2839
+      - 1.3311
+    - - 21.3761
+      - 1.5197
+    - - 21.4524
+      - 1.7153
+    - - 21.5123
+      - 1.9165
+    - - 21.5554
+      - 2.1219
+    - - 21.5813
+      - 2.3302
+    - - 21.59
+      - 2.54
+  - - - 19.05
+      - 27.94
+    - - 2.54
+      - 27.94
+  - - - 21.59
+      - 2.54
+    - - 21.59
+      - 25.4
+  - - - 21.59
+      - 25.4
+    - - 21.5813
+      - 25.6098
+    - - 21.5554
+      - 25.8181
+    - - 21.5123
+      - 26.0235
+    - - 21.4524
+      - 26.2247
+    - - 21.3761
+      - 26.4203
+    - - 21.2839
+      - 26.6089
+    - - 21.1764
+      - 26.7892
+    - - 21.0544
+      - 26.9601
+    - - 20.9187
+      - 27.1203
+    - - 20.7703
+      - 27.2687
+    - - 20.6101
+      - 27.4044
+    - - 20.4392
+      - 27.5264
+    - - 20.2589
+      - 27.6339
+    - - 20.0703
+      - 27.7261
+    - - 19.8747
+      - 27.8024
+    - - 19.6735
+      - 27.8623
+    - - 19.4681
+      - 27.9054
+    - - 19.2598
+      - 27.9313
+    - - 19.05
+      - 27.94
+  holes:
+  - reference: U$20
+    role: mounting
+    x: 19.05
+    y: 25.4
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$21
+    role: mounting
+    x: 19.05
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: OUT_L_N
+    net: OUT_L_N
+    description: PCB net, function unverified
+    side: front
+    x: 18.034
+    y: 15.98
+  - reference: J1
+    pin: '2'
+    name: OUT_L_P
+    net: OUT_L_P
+    description: PCB net, function unverified
+    side: front
+    x: 18.034
+    y: 19.48
+  - reference: J2
+    pin: '1'
+    name: OUT_R_P
+    net: OUT_R_P
+    description: PCB net, function unverified
+    side: front
+    x: 18.034
+    y: 8.36
+  - reference: J2
+    pin: '2'
+    name: OUT_R_N
+    net: OUT_R_N
+    description: PCB net, function unverified
+    side: front
+    x: 18.034
+    y: 11.86
+  - reference: JP1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.524
+    y: 2.54
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.524
+    y: 5.08
+  - reference: JP1
+    pin: '3'
+    name: SHUTDOWN
+    net: SHUTDOWN
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: IN_R_N
+    net: IN_R_N
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 10.16
+  - reference: JP1
+    pin: '5'
+    name: IN_R_P
+    net: IN_R_P
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 12.7
+  - reference: JP1
+    pin: '6'
+    name: IN_L_P
+    net: IN_L_P
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 15.24
+  - reference: JP1
+    pin: '7'
+    name: IN_L_N
+    net: IN_L_N
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 17.78
+  - reference: JP1
+    pin: '8'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.524
+    y: 20.32
+  - reference: JP1
+    pin: '9'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.524
+    y: 22.86
+  - reference: JP1
+    pin: '10'
+    name: I2C_VCC
+    net: I2C_VCC
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 25.4
+# END generated CAD

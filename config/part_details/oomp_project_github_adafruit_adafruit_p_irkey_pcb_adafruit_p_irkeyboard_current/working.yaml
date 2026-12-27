@@ -1,0 +1,354 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_p_irkey_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-pIRKey-PCB
+project_github_url: https://github.com/adafruit/Adafruit-pIRKey-PCB
+project_git_url: https://github.com/adafruit/Adafruit-pIRKey-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit pIRkeyboard
+project_file_path: Adafruit pIRkeyboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_p_irkeyboard
+taxonomy_7: current
+project_board: adafruit_p_irkeyboard
+project_board_name: Adafruit p IRkeyboard
+project_board_url: https://github.com/adafruit/Adafruit-pIRKey-PCB/blob/master/Adafruit%20pIRkeyboard.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 489325bcd4c41935f9467623f6e82ddb24bb80676a04593bc79df1a09b71a9e0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0d8a4a216e9c1b16ac7f655d1ecd76d46d52918c51e7b7ef154c97b05504be6a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: IC2
+    value: TSOP75XYY
+    footprint: working-import-fps:TSOP75XYY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AP2112K-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: Q2
+    value: reset
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC3
+    value: ATSAMD21E
+    footprint: working-import-fps:QFN32_5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: AP102-2020
+    footprint: working-import-fps:APA102_2020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R4
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: CN1
+    value: ''
+    footprint: working-import-fps:USBA_PCB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 29.159
+  height: 12.0651
+  thickness: 1.6
+  origin:
+  - 195.415
+  - 142.4686
+  outline:
+  - - - 0.0
+      - 1.2701
+    - - 0.0056
+      - 1.164
+    - - 0.02
+      - 1.0588
+    - - 0.043
+      - 0.9551
+    - - 0.0745
+      - 0.8537
+    - - 0.1143
+      - 0.7552
+    - - 0.162
+      - 0.6603
+    - - 0.2174
+      - 0.5697
+    - - 0.2802
+      - 0.484
+    - - 0.3498
+      - 0.4037
+    - - 0.4257
+      - 0.3295
+    - - 0.5076
+      - 0.2618
+    - - 0.5947
+      - 0.2011
+    - - 0.6866
+      - 0.1478
+    - - 0.7826
+      - 0.1023
+    - - 0.8819
+      - 0.0648
+    - - 0.9841
+      - 0.0357
+    - - 1.0883
+      - 0.0151
+    - - 1.1938
+      - 0.0032
+    - - 1.285
+      - 0.0
+    - - 1.3
+      - 0.0001
+  - - - 0.0
+      - 10.7951
+    - - 0.0
+      - 1.2701
+  - - - 1.27
+      - 12.0651
+    - - 1.27
+      - 12.0651
+    - - 1.1651
+      - 12.0607
+    - - 1.061
+      - 12.0478
+    - - 0.9582
+      - 12.0262
+    - - 0.8576
+      - 11.9963
+    - - 0.7598
+      - 11.9581
+    - - 0.6655
+      - 11.912
+    - - 0.5754
+      - 11.8583
+    - - 0.4899
+      - 11.7973
+    - - 0.4099
+      - 11.7295
+    - - 0.3356
+      - 11.6552
+    - - 0.2678
+      - 11.5751
+    - - 0.2068
+      - 11.4897
+    - - 0.1531
+      - 11.3995
+    - - 0.107
+      - 11.3052
+    - - 0.0688
+      - 11.2075
+    - - 0.0389
+      - 11.1069
+    - - 0.0173
+      - 11.0041
+    - - 0.0043
+      - 10.9
+    - - 0.0
+      - 10.7951
+    - - 0.0
+      - 10.7951
+  - - - 1.3
+      - 0.0001
+    - - 27.8089
+      - 0.0001
+  - - - 27.8089
+      - 0.0001
+    - - 27.9204
+      - 0.0047
+    - - 28.0311
+      - 0.0185
+    - - 28.1403
+      - 0.0414
+    - - 28.2473
+      - 0.0732
+    - - 28.3512
+      - 0.1138
+    - - 28.4515
+      - 0.1628
+    - - 28.5473
+      - 0.2199
+    - - 28.6382
+      - 0.2848
+    - - 28.7233
+      - 0.3569
+    - - 28.8022
+      - 0.4358
+    - - 28.8743
+      - 0.5209
+    - - 28.9392
+      - 0.6117
+    - - 28.9963
+      - 0.7076
+    - - 29.0453
+      - 0.8078
+    - - 29.0858
+      - 0.9118
+    - - 29.1177
+      - 1.0187
+    - - 29.1406
+      - 1.128
+    - - 29.1544
+      - 1.2387
+    - - 29.159
+      - 1.3502
+  - - - 27.809
+      - 12.0651
+    - - 1.27
+      - 12.0651
+  - - - 29.159
+      - 1.3502
+    - - 29.159
+      - 10.7151
+  - - - 29.159
+      - 10.7151
+    - - 29.1544
+      - 10.8266
+    - - 29.1406
+      - 10.9373
+    - - 29.1177
+      - 11.0465
+    - - 29.0859
+      - 11.1534
+    - - 29.0453
+      - 11.2574
+    - - 28.9963
+      - 11.3576
+    - - 28.9392
+      - 11.4535
+    - - 28.8743
+      - 11.5443
+    - - 28.8022
+      - 11.6294
+    - - 28.7233
+      - 11.7083
+    - - 28.6382
+      - 11.7804
+    - - 28.5474
+      - 11.8453
+    - - 28.4515
+      - 11.9024
+    - - 28.3513
+      - 11.9514
+    - - 28.2473
+      - 11.9919
+    - - 28.1404
+      - 12.0238
+    - - 28.0312
+      - 12.0467
+    - - 27.9205
+      - 12.0605
+    - - 27.809
+      - 12.0651
+  holes: []
+  pins:
+  - reference: CN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.753
+    y: 2.5326
+  - reference: CN1
+    pin: USB_NEG
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.253
+    y: 7.0326
+  - reference: CN1
+    pin: USB_PLUS
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.253
+    y: 5.0326
+  - reference: CN1
+    pin: VCC
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.753
+    y: 9.5326
+# END generated CAD

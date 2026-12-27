@@ -1,0 +1,429 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_push_button_power_switch_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Push-Button-Power-Switch-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Push-Button-Power-Switch-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Push-Button-Power-Switch-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Power Switch
+project_file_path: Adafruit Power Switch
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_power_switch
+taxonomy_7: current
+project_board: adafruit_power_switch
+project_board_name: Adafruit Power Switch
+project_board_url: https://github.com/adafruit/Adafruit-Push-Button-Power-Switch-PCB/blob/master/Adafruit%20Power%20Switch.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9d959ad8c847c9382966182f74778e98d9a746aee23be9c6ee97163273beba83
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c8479e070f5a398f0f2fb4940ee6bf4748e26359ef69540ccd9a6f9e8ac208b0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q2
+    value: POWER PFET
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: IC1
+    value: 4093DT
+    footprint: working-import-fps:MC14093B-TSSOP14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: LED0
+    value: RED
+    footprint: working-import-fps:CHIP-LED0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: working-import-fps:R0805_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: Q1
+    value: 2N2222
+    footprint: working-import-fps:SOT23-BEC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: CN1
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: CN2
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:B3F-40XX-ROUND
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 1.905
+    - - 0.0065
+      - 1.7477
+    - - 0.026
+      - 1.5914
+    - - 0.0583
+      - 1.4374
+    - - 0.1032
+      - 1.2864
+    - - 0.1605
+      - 1.1398
+    - - 0.2296
+      - 0.9983
+    - - 0.3102
+      - 0.8631
+    - - 0.4017
+      - 0.7349
+    - - 0.5034
+      - 0.6148
+    - - 0.6148
+      - 0.5034
+    - - 0.7349
+      - 0.4017
+    - - 0.8631
+      - 0.3102
+    - - 0.9983
+      - 0.2296
+    - - 1.1398
+      - 0.1605
+    - - 1.2864
+      - 0.1032
+    - - 1.4374
+      - 0.0583
+    - - 1.5914
+      - 0.026
+    - - 1.7477
+      - 0.0065
+    - - 1.905
+      - 0.0
+  - - - 0.0
+      - 15.875
+    - - 0.0
+      - 1.905
+  - - - 1.905
+      - 0.0
+    - - 18.415
+      - 0.0
+  - - - 1.905
+      - 17.78
+    - - 1.7477
+      - 17.7735
+    - - 1.5914
+      - 17.754
+    - - 1.4374
+      - 17.7217
+    - - 1.2864
+      - 17.6768
+    - - 1.1398
+      - 17.6195
+    - - 0.9983
+      - 17.5504
+    - - 0.8631
+      - 17.4698
+    - - 0.7349
+      - 17.3783
+    - - 0.6148
+      - 17.2766
+    - - 0.5034
+      - 17.1652
+    - - 0.4017
+      - 17.0451
+    - - 0.3102
+      - 16.9169
+    - - 0.2296
+      - 16.7817
+    - - 0.1605
+      - 16.6402
+    - - 0.1032
+      - 16.4936
+    - - 0.0583
+      - 16.3426
+    - - 0.026
+      - 16.1886
+    - - 0.0065
+      - 16.0323
+    - - 0.0
+      - 15.875
+  - - - 18.415
+      - 0.0
+    - - 18.5723
+      - 0.0065
+    - - 18.7286
+      - 0.026
+    - - 18.8826
+      - 0.0583
+    - - 19.0336
+      - 0.1032
+    - - 19.1802
+      - 0.1605
+    - - 19.3217
+      - 0.2296
+    - - 19.4569
+      - 0.3102
+    - - 19.5851
+      - 0.4017
+    - - 19.7052
+      - 0.5034
+    - - 19.8166
+      - 0.6148
+    - - 19.9183
+      - 0.7349
+    - - 20.0098
+      - 0.8631
+    - - 20.0904
+      - 0.9983
+    - - 20.1595
+      - 1.1398
+    - - 20.2168
+      - 1.2864
+    - - 20.2617
+      - 1.4374
+    - - 20.294
+      - 1.5914
+    - - 20.3135
+      - 1.7477
+    - - 20.32
+      - 1.905
+  - - - 18.415
+      - 17.78
+    - - 1.905
+      - 17.78
+  - - - 20.32
+      - 1.905
+    - - 20.32
+      - 15.875
+  - - - 20.32
+      - 15.875
+    - - 20.3135
+      - 16.0323
+    - - 20.294
+      - 16.1886
+    - - 20.2617
+      - 16.3426
+    - - 20.2168
+      - 16.4936
+    - - 20.1595
+      - 16.6402
+    - - 20.0904
+      - 16.7817
+    - - 20.0098
+      - 16.9169
+    - - 19.9183
+      - 17.0451
+    - - 19.8166
+      - 17.1652
+    - - 19.7052
+      - 17.2766
+    - - 19.5851
+      - 17.3783
+    - - 19.4569
+      - 17.4698
+    - - 19.3217
+      - 17.5504
+    - - 19.1802
+      - 17.6195
+    - - 19.0336
+      - 17.6768
+    - - 18.8826
+      - 17.7217
+    - - 18.7286
+      - 17.754
+    - - 18.5723
+      - 17.7735
+    - - 18.415
+      - 17.78
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.032
+    y: 15.748
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 18.288
+    y: 2.032
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 18.288
+    y: 15.748
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.032
+    y: 2.032
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 5.6642
+    y: 8.89
+    drill_x: 1.8034
+    drill_y: 1.8034
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 14.6558
+    y: 8.89
+    drill_x: 1.8034
+    drill_y: 1.8034
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: KILL
+    net: KILL
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 12.7
+  - reference: CN1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 10.16
+  - reference: CN1
+    pin: '3'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 7.62
+  - reference: CN1
+    pin: '4'
+    name: +18V
+    net: +18V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.27
+    y: 5.08
+  - reference: CN2
+    pin: '1'
+    name: KILL
+    net: KILL
+    description: PCB net, function unverified
+    side: back
+    x: 19.05
+    y: 12.7
+  - reference: CN2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.05
+    y: 10.16
+  - reference: CN2
+    pin: '3'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 19.05
+    y: 7.62
+  - reference: CN2
+    pin: '4'
+    name: +18V
+    net: +18V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.05
+    y: 5.08
+# END generated CAD

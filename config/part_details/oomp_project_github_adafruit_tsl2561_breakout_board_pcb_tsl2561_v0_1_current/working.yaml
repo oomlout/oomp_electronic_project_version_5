@@ -1,0 +1,336 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: tsl2561_breakout_board_pcb
+project_github_user: adafruit
+project_github_repository: TSL2561-breakout-board-PCB
+project_github_url: https://github.com/adafruit/TSL2561-breakout-board-PCB
+project_git_url: https://github.com/adafruit/TSL2561-breakout-board-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: TSL2561_v0.1
+project_file_path: TSL2561_v0.1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: tsl2561_v0_1
+taxonomy_7: current
+project_board: tsl2561_v0_1
+project_board_name: TSL2561 v0.1
+project_board_url: https://github.com/adafruit/TSL2561-breakout-board-PCB/blob/master/TSL2561_v0.1.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 560c1779a62d3d6cea2aa0d0f66e4395f9ced111fd44ebd1e567fcf0d2feef58
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 650e77e4fcc1c27f38691fe600dbf3c8cd90dd0c787bd7470d3ed4cb3e3d132c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: TSL2561
+    footprint: working-import-fps:TSL2561_FN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 17.018
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 139.9921
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 14.478
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 2.54
+      - 17.018
+    - - 2.3302
+      - 17.0093
+    - - 2.1219
+      - 16.9834
+    - - 1.9165
+      - 16.9403
+    - - 1.7153
+      - 16.8804
+    - - 1.5197
+      - 16.8041
+    - - 1.3311
+      - 16.7119
+    - - 1.1508
+      - 16.6044
+    - - 0.9799
+      - 16.4824
+    - - 0.8197
+      - 16.3467
+    - - 0.6713
+      - 16.1983
+    - - 0.5356
+      - 16.0381
+    - - 0.4136
+      - 15.8672
+    - - 0.3061
+      - 15.6869
+    - - 0.2139
+      - 15.4983
+    - - 0.1376
+      - 15.3027
+    - - 0.0777
+      - 15.1015
+    - - 0.0346
+      - 14.8961
+    - - 0.0087
+      - 14.6878
+    - - 0.0
+      - 14.478
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 15.24
+      - 17.018
+    - - 2.54
+      - 17.018
+  - - - 17.78
+      - 2.54
+    - - 17.78
+      - 14.478
+  - - - 17.78
+      - 14.478
+    - - 17.7713
+      - 14.6878
+    - - 17.7454
+      - 14.8961
+    - - 17.7023
+      - 15.1015
+    - - 17.6424
+      - 15.3027
+    - - 17.5661
+      - 15.4983
+    - - 17.4739
+      - 15.6869
+    - - 17.3664
+      - 15.8672
+    - - 17.2444
+      - 16.0381
+    - - 17.1087
+      - 16.1983
+    - - 16.9603
+      - 16.3467
+    - - 16.8001
+      - 16.4824
+    - - 16.6292
+      - 16.6044
+    - - 16.4489
+      - 16.7119
+    - - 16.2603
+      - 16.8041
+    - - 16.0647
+      - 16.8804
+    - - 15.8635
+      - 16.9403
+    - - 15.6581
+      - 16.9834
+    - - 15.4498
+      - 17.0093
+    - - 15.24
+      - 17.018
+  holes:
+  - reference: U$5
+    role: mounting
+    x: 15.24
+    y: 2.54
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: plated
+  - reference: U$6
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: plated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 14.478
+  - reference: JP1
+    pin: '2'
+    name: ADDR
+    net: ADDR
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 14.478
+  - reference: JP1
+    pin: '3'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 7.62
+    y: 14.478
+  - reference: JP1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 10.16
+    y: 14.478
+  - reference: JP1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.7
+    y: 14.478
+  - reference: JP1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 14.478
+# END generated CAD

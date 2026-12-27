@@ -1,0 +1,72 @@
+format: kicad
+upstream_repository: https://github.com/DangerousPrototypes/BusPirate5-hardware.git
+upstream_ref: main
+upstream_design: bus_pirate_pcb/5-REV10A/REV10a
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: 468b22398253083c00acd322aae056c7951cbb94c2fbb7bc9a79a5d4851c17c6
+- archive_path: data/kicad_file.kicad_sch
+  path: working.kicad_sch
+  sha256: e67ee5a7a0151fda2dd8b99bed579ca230f5e4cefd92d0b46cf4c9fa285f8318
+- archive_path: data/kicad_file.kicad_pro
+  path: working.kicad_pro
+  sha256: f476b71c32a3f2cd5c21a483446d1cb126165fcef78b7e75acfcdf6a2824cfd0
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: 1ab092eb759faca64c6a423a19df6805c7ce632309cfa8fd207babf62b1a734b
+- archive_path: data/sym-lib-table
+  path: sym-lib-table
+  sha256: 27fe7d2001d52ac994dbf0bee1b2897b18387b0b1869eb47fa15c3cead9c870e
+- archive_path: data/kicad_file_sheets/bpu-current_limiter.kicad_sch
+  path: bpu-current_limiter.kicad_sch
+  sha256: aadbe4910912dbc4a72b57712b03a3509b33865febf002d4900f0a27beff8ac9
+- archive_path: data/kicad_file_sheets/bpu-iobufffer.kicad_sch
+  path: bpu-iobufffer.kicad_sch
+  sha256: c2dc595b132165bfadfdadc9bf5932413b693062438b39745fd7299a6bf82f80
+- archive_path: data/kicad_file_sheets/IO-expand-595-mux.kicad_sch
+  path: IO-expand-595-mux.kicad_sch
+  sha256: 0e3804a057019e62606efc1ef5c5732bef1e5cd33bb48a9efe3b58aca775854e
+- archive_path: data/kicad_file_sheets/leds.kicad_sch
+  path: leds.kicad_sch
+  sha256: c8753a2aabd59efe5e7a092f81681d7610980000f7f9332ca88b9e19bd2cee44
+- archive_path: data/kicad_file_sheets/micro-rp2040.kicad_sch
+  path: micro-rp2040.kicad_sch
+  sha256: fbb0edabd4babf957dee1b6dfeec0368f072176ac4b4a521f6d83980252201a7
+warnings:
+- Legacy source acquisition recorded an error; see archived data/error.txt.
+- 'fp-lib-table: unavailable local dependency library/1-1734592-4'
+- 'fp-lib-table: unavailable local dependency library/Connector_Card.pretty'
+- 'fp-lib-table: unavailable local dependency library/DP_logo_kicad.pretty'
+- 'fp-lib-table: unavailable local dependency library/MountingHole.pretty'
+- 'fp-lib-table: unavailable local dependency library/RP_Silicon_KiCad-main/KiCadLibraries/MCU_RaspberryPi_and_Boards.pretty'
+- 'fp-lib-table: unavailable local dependency library/Symbol.pretty'
+- 'fp-lib-table: unavailable local dependency library/TYPE-C-31-M-12'
+- 'fp-lib-table: unavailable local dependency library/dp-LED/dp-LED.pretty'
+- 'fp-lib-table: unavailable local dependency library/dp-lcd/dp-lcd.pretty'
+- 'fp-lib-table: unavailable local dependency library/dp-memory/dp-memory.pretty'
+- 'fp-lib-table: unavailable local dependency library/dp-microsd/dp-microsd.pretty'
+- 'fp-lib-table: unavailable local dependency library/dp-switch/dp-switch.pretty'
+- 'fp-lib-table: unavailable local dependency library/dp-usb/dp-usb.pretty'
+- 'fp-lib-table: unavailable local dependency library/manuf.pretty'
+- 'sym-lib-table: unavailable local dependency BusPirate-5-rev10-rescue.kicad_sym'
+- 'sym-lib-table: unavailable local dependency library/1-1734592-4/1-1734592-4.lib'
+- 'sym-lib-table: unavailable local dependency library/DP_logo_kicad.pretty/DP_logo_kicad.lib'
+- 'sym-lib-table: unavailable local dependency library/FPGA_Lattice/FPGA_Lattice.lib'
+- 'sym-lib-table: unavailable local dependency library/RP_Silicon_KiCad-main/KiCadLibraries/MCU_RaspberryPi_and_Boards.lib'
+- 'sym-lib-table: unavailable local dependency library/TYPE-C-31-M-12/TYPE-C-31-M-12.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-LED/dp-LED.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-bjt/dp-bjt.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-dac/dp-dac.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-diode-special/dp-diode-special.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-lcd/dp-lcd.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-memory/dp-memory.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-microcontroller/dp-microcontroller.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-microsd/dp-microsd.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-power/dp-power.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-rarray/r_network04_split.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-sram/dp-sram.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-switch/dp-switch.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-usb/dp-usb.lib'
+- 'sym-lib-table: unavailable local dependency library/dp-vreg/dp-vreg.lib'
+- 'sym-lib-table: unavailable local dependency library/kicad5_device/kicad5_device.lib'

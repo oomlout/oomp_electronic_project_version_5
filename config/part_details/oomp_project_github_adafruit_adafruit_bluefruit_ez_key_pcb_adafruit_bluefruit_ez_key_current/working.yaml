@@ -1,0 +1,625 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_bluefruit_ez_key_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Bluefruit-EZ-Key-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Bluefruit-EZ-Key-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Bluefruit-EZ-Key-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Bluefruit EZ Key
+project_file_path: Adafruit Bluefruit EZ Key
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_bluefruit_ez_key
+taxonomy_7: current
+project_board: adafruit_bluefruit_ez_key
+project_board_name: Adafruit Bluefruit EZ Key
+project_board_url: https://github.com/adafruit/Adafruit-Bluefruit-EZ-Key-PCB/blob/master/Adafruit%20Bluefruit%20EZ%20Key.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '1535'
+  title: Adafruit Bluefruit EZ Key PCB (Discontinued)
+  product_url: https://www.adafruit.com/product/1535
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4a4b90703eb29456777d6886f8c74476fa0be7b09f5d0b6dece320fea0f14a31
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 41ea85d5eb9cbc40b3a6597ce2c3b0dac6796e48dd536c62466a7d79abbfabd9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X06-BIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: U2
+    value: MIC5225
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X12-CB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED2
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R5
+    value: 2.2K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2200_ohm
+    candidate: null
+  - reference: U1
+    value: BlueFruit
+    footprint: working-import-fps:BLUETOOTH_MODULE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SPST_TACT-KMR2
+    footprint: working-import-fps:KMR2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X12-CB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: LED1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 39.37
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 128.8161
+  outline:
+  - - - 0.0
+      - 1.905
+    - - 0.0
+      - 37.465
+  - - - 0.0
+      - 1.905
+    - - 0.0065
+      - 1.7477
+    - - 0.026
+      - 1.5914
+    - - 0.0583
+      - 1.4374
+    - - 0.1032
+      - 1.2864
+    - - 0.1605
+      - 1.1398
+    - - 0.2296
+      - 0.9983
+    - - 0.3102
+      - 0.8631
+    - - 0.4017
+      - 0.7349
+    - - 0.5034
+      - 0.6148
+    - - 0.6148
+      - 0.5034
+    - - 0.7349
+      - 0.4017
+    - - 0.8631
+      - 0.3102
+    - - 0.9983
+      - 0.2296
+    - - 1.1398
+      - 0.1605
+    - - 1.2864
+      - 0.1032
+    - - 1.4374
+      - 0.0583
+    - - 1.5914
+      - 0.026
+    - - 1.7477
+      - 0.0065
+    - - 1.905
+      - 0.0
+  - - - 1.905
+      - 39.37
+    - - 1.7477
+      - 39.3635
+    - - 1.5914
+      - 39.344
+    - - 1.4374
+      - 39.3117
+    - - 1.2864
+      - 39.2668
+    - - 1.1398
+      - 39.2095
+    - - 0.9983
+      - 39.1404
+    - - 0.8631
+      - 39.0598
+    - - 0.7349
+      - 38.9683
+    - - 0.6148
+      - 38.8666
+    - - 0.5034
+      - 38.7552
+    - - 0.4017
+      - 38.6351
+    - - 0.3102
+      - 38.5069
+    - - 0.2296
+      - 38.3717
+    - - 0.1605
+      - 38.2302
+    - - 0.1032
+      - 38.0836
+    - - 0.0583
+      - 37.9326
+    - - 0.026
+      - 37.7786
+    - - 0.0065
+      - 37.6223
+    - - 0.0
+      - 37.465
+  - - - 1.905
+      - 39.37
+    - - 20.955
+      - 39.37
+  - - - 20.955
+      - 0.0
+    - - 1.905
+      - 0.0
+  - - - 20.955
+      - 0.0
+    - - 21.1123
+      - 0.0065
+    - - 21.2686
+      - 0.026
+    - - 21.4226
+      - 0.0583
+    - - 21.5736
+      - 0.1032
+    - - 21.7202
+      - 0.1605
+    - - 21.8617
+      - 0.2296
+    - - 21.9969
+      - 0.3102
+    - - 22.1251
+      - 0.4017
+    - - 22.2452
+      - 0.5034
+    - - 22.3566
+      - 0.6148
+    - - 22.4583
+      - 0.7349
+    - - 22.5498
+      - 0.8631
+    - - 22.6304
+      - 0.9983
+    - - 22.6995
+      - 1.1398
+    - - 22.7568
+      - 1.2864
+    - - 22.8017
+      - 1.4374
+    - - 22.834
+      - 1.5914
+    - - 22.8535
+      - 1.7477
+    - - 22.86
+      - 1.905
+  - - - 22.86
+      - 37.465
+    - - 22.8535
+      - 37.6223
+    - - 22.834
+      - 37.7786
+    - - 22.8017
+      - 37.9326
+    - - 22.7568
+      - 38.0836
+    - - 22.6995
+      - 38.2302
+    - - 22.6304
+      - 38.3717
+    - - 22.5498
+      - 38.5069
+    - - 22.4583
+      - 38.6351
+    - - 22.3566
+      - 38.7552
+    - - 22.2452
+      - 38.8666
+    - - 22.1251
+      - 38.9683
+    - - 21.9969
+      - 39.0598
+    - - 21.8617
+      - 39.1404
+    - - 21.7202
+      - 39.2095
+    - - 21.5736
+      - 39.2668
+    - - 21.4226
+      - 39.3117
+    - - 21.2686
+      - 39.344
+    - - 21.1123
+      - 39.3635
+    - - 20.955
+      - 39.37
+  - - - 22.86
+      - 37.465
+    - - 22.86
+      - 1.905
+  holes:
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 1.905
+    y: 37.465
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 20.955
+    y: 37.465
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 1.905
+    y: 1.905
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 20.955
+    y: 1.905
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 38.1
+  - reference: JP3
+    pin: '2'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 38.1
+  - reference: JP3
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 12.7
+    y: 38.1
+  - reference: JP3
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 10.16
+    y: 38.1
+  - reference: JP3
+    pin: '5'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 7.62
+    y: 38.1
+  - reference: JP3
+    pin: '6'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 38.1
+  - reference: JP1
+    pin: '1'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP1
+    pin: '2'
+    name: RXD_5V
+    net: RXD_5V
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP1
+    pin: '3'
+    name: RTS
+    net: RTS
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP1
+    pin: '4'
+    name: PAIR_2
+    net: PAIR_2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP1
+    pin: '5'
+    name: ACT_LED
+    net: ACT_LED
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP1
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP1
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: JP1
+    pin: '9'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 26.67
+  - reference: JP1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 29.21
+  - reference: JP1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 31.75
+  - reference: JP1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 34.29
+  - reference: JP2
+    pin: '1'
+    name: N$34
+    net: N$34
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 6.35
+  - reference: JP2
+    pin: '2'
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 8.89
+  - reference: JP2
+    pin: '3'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 11.43
+  - reference: JP2
+    pin: '4'
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 13.97
+  - reference: JP2
+    pin: '5'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: JP2
+    pin: '6'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 19.05
+  - reference: JP2
+    pin: '7'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: JP2
+    pin: '8'
+    name: N$27
+    net: N$27
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 24.13
+  - reference: JP2
+    pin: '9'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 26.67
+  - reference: JP2
+    pin: '10'
+    name: N$25
+    net: N$25
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 29.21
+  - reference: JP2
+    pin: '11'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 31.75
+  - reference: JP2
+    pin: '12'
+    name: N$23
+    net: N$23
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 34.29
+# END generated CAD

@@ -1,0 +1,462 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_neo_key_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-NeoKey-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-NeoKey-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-NeoKey-Breakout-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit NeoKey Breakout
+project_file_path: Adafruit NeoKey Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_neo_key_breakout
+taxonomy_7: current
+project_board: adafruit_neo_key_breakout
+project_board_name: Adafruit Neo Key Breakout
+project_board_url: https://github.com/adafruit/Adafruit-NeoKey-Breakout-PCB/blob/main/Adafruit%20NeoKey%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '4978'
+  title: Adafruit NeoKey Breakout with NeoPixel
+  product_url: https://www.adafruit.com/product/4978
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 08427056869fd2282b14b7fe22d23c92ec699c7ae7b874459c1ed3e4bf8c4388
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 014a6ca5f78395dff46d58c24f2e8ab39fb1ae1ecaceddf6031ea818e32db4ba
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED1
+    value: WS2812B_SK6812E
+    footprint: working-import-fps:NEO3535_REVERSE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: ''
+    footprint: working-import-fps:KAILH_SOCKET
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_70
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X02_ROUND
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_70
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X02_ROUND
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 200.4695
+  - 137.7061
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 19.05
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 16.51
+      - 0.0
+  - - - 2.54
+      - 21.59
+    - - 2.3302
+      - 21.5813
+    - - 2.1219
+      - 21.5554
+    - - 1.9165
+      - 21.5123
+    - - 1.7153
+      - 21.4524
+    - - 1.5197
+      - 21.3761
+    - - 1.3311
+      - 21.2839
+    - - 1.1508
+      - 21.1764
+    - - 0.9799
+      - 21.0544
+    - - 0.8197
+      - 20.9187
+    - - 0.6713
+      - 20.7703
+    - - 0.5356
+      - 20.6101
+    - - 0.4136
+      - 20.4392
+    - - 0.3061
+      - 20.2589
+    - - 0.2139
+      - 20.0703
+    - - 0.1376
+      - 19.8747
+    - - 0.0777
+      - 19.6735
+    - - 0.0346
+      - 19.4681
+    - - 0.0087
+      - 19.2598
+    - - 0.0
+      - 19.05
+  - - - 16.51
+      - 0.0
+    - - 16.7198
+      - 0.0087
+    - - 16.9281
+      - 0.0346
+    - - 17.1335
+      - 0.0777
+    - - 17.3347
+      - 0.1376
+    - - 17.5303
+      - 0.2139
+    - - 17.7189
+      - 0.3061
+    - - 17.8992
+      - 0.4136
+    - - 18.0701
+      - 0.5356
+    - - 18.2303
+      - 0.6713
+    - - 18.3787
+      - 0.8197
+    - - 18.5144
+      - 0.9799
+    - - 18.6364
+      - 1.1508
+    - - 18.7439
+      - 1.3311
+    - - 18.8361
+      - 1.5197
+    - - 18.9124
+      - 1.7153
+    - - 18.9723
+      - 1.9165
+    - - 19.0154
+      - 2.1219
+    - - 19.0413
+      - 2.3302
+    - - 19.05
+      - 2.54
+  - - - 16.51
+      - 21.59
+    - - 2.54
+      - 21.59
+  - - - 19.05
+      - 2.54
+    - - 19.05
+      - 19.05
+  - - - 19.05
+      - 19.05
+    - - 19.0413
+      - 19.2598
+    - - 19.0154
+      - 19.4681
+    - - 18.9723
+      - 19.6735
+    - - 18.9124
+      - 19.8747
+    - - 18.8361
+      - 20.0703
+    - - 18.7439
+      - 20.2589
+    - - 18.6364
+      - 20.4392
+    - - 18.5144
+      - 20.6101
+    - - 18.3787
+      - 20.7703
+    - - 18.2303
+      - 20.9187
+    - - 18.0701
+      - 21.0544
+    - - 17.8992
+      - 21.1764
+    - - 17.7189
+      - 21.2839
+    - - 17.5303
+      - 21.3761
+    - - 17.3347
+      - 21.4524
+    - - 17.1335
+      - 21.5123
+    - - 16.9281
+      - 21.5554
+    - - 16.7198
+      - 21.5813
+    - - 16.51
+      - 21.59
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 1.905
+    y: 16.51
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 17.145
+    y: 5.08
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 14.605
+    y: 10.795
+    drill_x: 1.8135
+    drill_y: 1.8135
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 13.335
+    y: 8.255
+    drill_x: 3.0635
+    drill_y: 3.0635
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 9.525
+    y: 10.795
+    drill_x: 3.9
+    drill_y: 3.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 6.985
+    y: 5.715
+    drill_x: 3.0635
+    drill_y: 3.0635
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 4.445
+    y: 10.795
+    drill_x: 1.8135
+    drill_y: 1.8135
+    plating: unplated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.605
+    y: 19.685
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.065
+    y: 19.685
+  - reference: JP3
+    pin: '3'
+    name: NEO_IN
+    net: NEO_IN
+    description: PCB net, function unverified
+    side: back
+    x: 9.525
+    y: 19.685
+  - reference: JP3
+    pin: '4'
+    name: SWITCHA
+    net: SWITCHA
+    description: PCB net, function unverified
+    side: back
+    x: 6.985
+    y: 19.685
+  - reference: JP3
+    pin: '5'
+    name: SWITCHC
+    net: SWITCHC
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 19.685
+  - reference: JP4
+    pin: '1'
+    name: NEO_OUT
+    net: NEO_OUT
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 13.335
+  - reference: JP4
+    pin: '2'
+    name: SWITCHC
+    net: SWITCHC
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 10.795
+  - reference: JP1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.605
+    y: 1.905
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.065
+    y: 1.905
+  - reference: JP1
+    pin: '3'
+    name: NEO_OUT
+    net: NEO_OUT
+    description: PCB net, function unverified
+    side: back
+    x: 9.525
+    y: 1.905
+  - reference: JP1
+    pin: '4'
+    name: SWITCHA
+    net: SWITCHA
+    description: PCB net, function unverified
+    side: back
+    x: 6.985
+    y: 1.905
+  - reference: JP1
+    pin: '5'
+    name: SWITCHC
+    net: SWITCHC
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 1.905
+  - reference: JP2
+    pin: '1'
+    name: NEO_IN
+    net: NEO_IN
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 13.335
+  - reference: JP2
+    pin: '2'
+    name: SWITCHC
+    net: SWITCHC
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 10.795
+# END generated CAD

@@ -1,0 +1,976 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_circuit_playground_bluefruit_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Circuit-Playground-Bluefruit-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Circuit-Playground-Bluefruit-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Circuit-Playground-Bluefruit-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Circuit Playground Bluefruit
+project_file_path: Adafruit Circuit Playground Bluefruit
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_circuit_playground_bluefruit
+taxonomy_7: current
+project_board: adafruit_circuit_playground_bluefruit
+project_board_name: Adafruit Circuit Playground Bluefruit
+project_board_url: https://github.com/adafruit/Adafruit-Circuit-Playground-Bluefruit-PCB/blob/master/Adafruit%20Circuit%20Playground%20Bluefruit.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '4333'
+  title: Adafruit Adafruit Circuit Playground Bluefruit
+  product_url: https://www.adafruit.com/product/4333
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d7e76ef957c579823f8029e12171f583250c5d9c58f8355c75cf45fbfa26b6a2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ccfe842474402147d9fadcd9b0aec2fa2cbca0019f73258766b7c38550cc66fb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C16
+    value: 0.1uF X7R 10%
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: THM1
+    value: THERM
+    footprint: _0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED7
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: LED9
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: LED6
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: AP2112K-3.3
+    footprint: SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C11
+    value: 1pF NP0
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_pico_farad
+    candidate: null
+  - reference: C10
+    value: 1pF NP0
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_pico_farad
+    candidate: null
+  - reference: IC2
+    value: PAM8301
+    footprint: SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U4
+    value: NRF52840
+    footprint: AQFN50P700X800X85_HS-74N_SMALLCENTER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C13
+    value: 12pF
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_12_pico_farad
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 1pF NP0
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_pico_farad
+    candidate: null
+  - reference: SP1
+    value: 7.5mm SPK
+    footprint: BUZZER_SMT_7.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C21
+    value: 0.1uF X7R 10%
+    footprint: RESC0603_L
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C17
+    value: 1pF NP0
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_pico_farad
+    candidate: null
+  - reference: LED1
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 32MHz
+    footprint: CRYSTAL_2X1.6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: EVQQ
+    footprint: EVQ-Q2_SMALLER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C19
+    value: 10uF X5R
+    footprint: RESC0805_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R11
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: Q1
+    value: DMG3405
+    footprint: SOT23-R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C20
+    value: 0.1uF X7R 10%
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: ALS-PT19-315C
+    footprint: ALS-PT19-315C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C12
+    value: 12pF
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_12_pico_farad
+    candidate: null
+  - reference: BATT0
+    value: 3-6VDC
+    footprint: JSTPH2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: IC3
+    value: GD25Q16
+    footprint: USON8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: 2450AT18B100
+    footprint: ANT_2450AT18B100
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 0.1uF X7R 10%
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: SWITCH0
+    value: EG1390
+    footprint: EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: LED4
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C23
+    value: 10uF X5R
+    footprint: RESC0805_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R15
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R10
+    value: 100K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: LED3
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC4
+    value: LIS3DH
+    footprint: LGA16_3X3MM
+    side: front
+    status: matched
+    oomp_id: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
+    candidate: null
+  - reference: R5
+    value: 4.7K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: CN1
+    value: MicroB USB
+    footprint: 4UCONN_20329_V2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R16
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: L1
+    value: 3.9nH
+    footprint: RESC0402_N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_3_9_nano_henry
+  - reference: C18
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C26
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: PWR0
+    value: GREEN
+    footprint: CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: C24
+    value: 1uF X7R 10%
+    footprint: RESC0603_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R12
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: IC1
+    value: MIC_PDM
+    footprint: SPK0415HM4H
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L2
+    value: 3.9nH
+    footprint: RESC0402_N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_3_9_nano_henry
+  - reference: LED8
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 47K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R9
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: RESET0
+    value: KMR2
+    footprint: BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED5
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C22
+    value: 4.7uF X7S 10%
+    footprint: RESC0805_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: SW2
+    value: EVQQ
+    footprint: EVQ-Q2_SMALLER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R17
+    value: 100K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C15
+    value: 820pF NP0 5%
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_820_pico_farad
+    candidate: null
+  - reference: C27
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C25
+    value: 1uF X7R 10%
+    footprint: RESC0603_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R8
+    value: 1M
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: L0
+    value: RED
+    footprint: CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: F1
+    value: 6V+ 500mA
+    footprint: R1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED10
+    value: WS2812B3535
+    footprint: LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: MBR120
+    footprint: SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R3
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C14
+    value: 100pF NP0 5%
+    footprint: RESC0402_N
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_pico_farad
+    candidate: null
+  status: ready
+  width: 50.8205
+  height: 50.5793
+  thickness: 1.6
+  origin:
+  - 184.5843
+  - 123.2176
+  outline:
+  - - - 21.9177
+      - 0.0
+    - - 28.9027
+      - 0.0
+  - - - 28.9027
+      - 0.0
+    - - 30.9598
+      - 0.3723
+    - - 32.9794
+      - 0.9124
+    - - 34.9477
+      - 1.6166
+    - - 36.8514
+      - 2.4803
+    - - 38.6777
+      - 3.4976
+    - - 40.4143
+      - 4.6615
+    - - 42.0492
+      - 5.9643
+    - - 43.5716
+      - 7.397
+    - - 44.971
+      - 8.95
+    - - 46.238
+      - 10.6128
+    - - 47.364
+      - 12.3741
+    - - 48.3415
+      - 14.222
+    - - 49.1638
+      - 16.144
+    - - 49.8252
+      - 18.1271
+    - - 50.3215
+      - 20.1579
+    - - 50.6491
+      - 22.2226
+    - - 50.8059
+      - 24.3072
+    - - 50.8205
+      - 25.1691
+    - - 50.7908
+      - 26.3976
+    - - 50.6039
+      - 28.4798
+    - - 50.2465
+      - 30.5395
+    - - 49.721
+      - 32.5629
+    - - 49.031
+      - 34.5362
+    - - 48.181
+      - 36.4462
+    - - 47.177
+      - 38.2798
+    - - 46.0256
+      - 40.0246
+    - - 44.7347
+      - 41.669
+    - - 43.313
+      - 43.2016
+    - - 41.7702
+      - 44.6122
+    - - 40.1166
+      - 45.8912
+    - - 38.3634
+      - 47.0299
+    - - 36.5226
+      - 48.0207
+    - - 34.6066
+      - 48.8568
+    - - 32.6283
+      - 49.5326
+    - - 30.6012
+      - 50.0435
+    - - 28.5389
+      - 50.386
+    - - 26.4555
+      - 50.5578
+    - - 25.4102
+      - 50.5793
+    - - 24.365
+      - 50.5578
+    - - 22.2816
+      - 50.386
+    - - 20.2193
+      - 50.0435
+    - - 18.1922
+      - 49.5326
+    - - 16.2139
+      - 48.8568
+    - - 14.2979
+      - 48.0207
+    - - 12.4571
+      - 47.0299
+    - - 10.7039
+      - 45.8912
+    - - 9.0503
+      - 44.6122
+    - - 7.5075
+      - 43.2016
+    - - 6.0858
+      - 41.669
+    - - 4.7949
+      - 40.0246
+    - - 3.6435
+      - 38.2798
+    - - 2.6395
+      - 36.4462
+    - - 1.7895
+      - 34.5362
+    - - 1.0995
+      - 32.5629
+    - - 0.574
+      - 30.5395
+    - - 0.2166
+      - 28.4798
+    - - 0.0297
+      - 26.3976
+    - - 0.0
+      - 25.1691
+    - - 0.0146
+      - 24.3072
+    - - 0.1714
+      - 22.2226
+    - - 0.499
+      - 20.1579
+    - - 0.9953
+      - 18.1271
+    - - 1.6567
+      - 16.144
+    - - 2.479
+      - 14.222
+    - - 3.4565
+      - 12.3741
+    - - 4.5825
+      - 10.6128
+    - - 5.8495
+      - 8.95
+    - - 7.2489
+      - 7.397
+    - - 8.7713
+      - 5.9643
+    - - 10.4062
+      - 4.6615
+    - - 12.1428
+      - 3.4976
+    - - 13.9691
+      - 2.4803
+    - - 15.8728
+      - 1.6166
+    - - 17.8411
+      - 0.9124
+    - - 19.8607
+      - 0.3723
+    - - 21.9177
+      - 0.0
+  holes:
+  - reference: SWITCH0
+    role: locating
+    x: 23.9102
+    y: 34.163
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SWITCH0
+    role: locating
+    x: 26.9102
+    y: 34.163
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 27.3602
+    y: 4.318
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 23.4602
+    y: 4.318
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  pins:
+  - reference: UNK3.3VTAP0
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.2327
+    y: 25.146
+  - reference: VCC2
+    pin: P$1
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.9672
+    y: 45.2709
+  - reference: UNK3V3TAP2
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 36.9672
+    y: 5.0211
+  - reference: GND3TAP0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.7897
+    y: 5.0846
+  - reference: BATT0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.4102
+    y: 43.036
+  - reference: BATT0
+    pin: '2'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 24.4102
+    y: 43.036
+  - reference: IO10
+    pin: P$1
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 43.1984
+    y: 10.2145
+  - reference: TX0
+    pin: P$1
+    name: D1/TX
+    net: D1/TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 7.8761
+    y: 40.3315
+  - reference: SCL0
+    pin: P$1
+    name: A4/SCL
+    net: A4/SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.6221
+    y: 10.278
+  - reference: GNDTAP2
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.8532
+    y: 45.2709
+  - reference: GNDTAP0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.5877
+    y: 25.146
+  - reference: CN1
+    pin: D+
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 25.4102
+    y: 5.093
+  - reference: CN1
+    pin: D-
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 26.0602
+    y: 5.093
+  - reference: CN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.1102
+    y: 5.093
+  - reference: CN1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.7602
+    y: 5.093
+  - reference: CN1
+    pin: VBUS
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.7102
+    y: 5.093
+  - reference: RX0
+    pin: P$1
+    name: D0/A6/RX
+    net: D0/A6/RX
+    description: Serial receive (inferred)
+    side: front
+    x: 3.6604
+    y: 33.3207
+  - reference: IO9
+    pin: P$1
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 47.2236
+    y: 17.2253
+  - reference: D6
+    pin: P$1
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 47.2236
+    y: 33.0667
+  - reference: SDA0
+    pin: P$1
+    name: A5/SDA
+    net: A5/SDA
+    description: I2C data (inferred)
+    side: front
+    x: 3.5969
+    y: 17.2253
+  - reference: IO12
+    pin: P$1
+    name: D12/SPEAKER
+    net: D12/SPEAKER
+    description: PCB net, function unverified
+    side: front
+    x: 43.1984
+    y: 40.0775
+# END generated CAD

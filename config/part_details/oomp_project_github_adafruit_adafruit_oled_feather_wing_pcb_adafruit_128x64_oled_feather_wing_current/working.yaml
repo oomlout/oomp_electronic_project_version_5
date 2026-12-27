@@ -1,0 +1,844 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_oled_feather_wing_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-OLED-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-OLED-FeatherWing-PCB
+project_git_url: https://github.com/adafruit/Adafruit-OLED-FeatherWing-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 128x64 OLED FeatherWing
+project_file_path: Adafruit 128x64 OLED FeatherWing
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the net for each pad. P$1 and P$2
+  are mechanical holes.
+- The OLED and CONN1 share the I2C lines. D5, D6 and D9 connect to SW3, SW4 and SW2.
+- CONN1 has four contacts and two grounded retaining tabs. SJ1 links host reset to the OLED1 reset input on pad
+  8 and is closed in the layout.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_128x64_oled_feather_wing
+taxonomy_7: current
+project_board: adafruit_128x64_oled_feather_wing
+project_board_name: Adafruit 128x64 OLED Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-OLED-FeatherWing-PCB/blob/master/Adafruit%20128x64%20OLED%20FeatherWing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Active-low reset via SW1
+      '2':
+        name: 3V
+        description: Supply rail on 3.3V
+      '3':
+        name: AREF
+        description: No other PCB contact
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: No other PCB contact
+      '6':
+        name: A1
+        description: No other PCB contact
+      '7':
+        name: A2
+        description: No other PCB contact
+      '8':
+        name: A3
+        description: No other PCB contact
+      '9':
+        name: A4
+        description: No other PCB contact
+      '10':
+        name: A5
+        description: No other PCB contact
+      '11':
+        name: SCK
+        description: No other PCB contact
+      '12':
+        name: MOSI
+        description: No other PCB contact
+      '13':
+        name: MISO
+        description: No other PCB contact
+      '14':
+        name: RX
+        description: No other PCB contact
+      '15':
+        name: TX
+        description: No other PCB contact
+      '16':
+        name: NC
+        description: No other PCB contact
+      '17':
+        name: SDA
+        description: I2C data to OLED and CONN1
+      '18':
+        name: SCL
+        description: I2C clock to OLED and CONN1
+      '19':
+        name: D5
+        description: Button SW3 input
+      '20':
+        name: D6
+        description: Button SW4 input
+      '21':
+        name: D9
+        description: Button SW2 input
+      '22':
+        name: D10
+        description: No other PCB contact
+      '23':
+        name: D11
+        description: No other PCB contact
+      '24':
+        name: D12
+        description: No other PCB contact
+      '25':
+        name: D13
+        description: No other PCB contact
+      '26':
+        name: USB
+        description: No other PCB contact
+      '27':
+        name: EN
+        description: No other PCB contact
+      '28':
+        name: VBAT
+        description: No other PCB contact
+  CONN1:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: I2C ground return
+      '2':
+        name: 3V3
+        description: Feather 3.3 V supply
+      '3':
+        name: SDA
+        description: I2C data shared with OLED1
+      '4':
+        name: SCL
+        description: I2C clock shared with OLED1
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: abb6d476b90efb857d49c414b8944450a5b9829bfdf0f264972702b68b8bb105
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ade2cdba5fb9525ce98b014ee0d748e92eec1906f692ff51e40a9681649e1d25
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW2
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MS1
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_NODIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: OLED1
+    value: OLED_128X64_SH1107
+    footprint: working-import-fps:QT1107P11A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW4
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R8
+    value: 12K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_12000_ohm
+    candidate: null
+  - reference: C3
+    value: 10uF/16V
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: L1
+    value: 10uH
+    footprint: working-import-fps:INDUCTOR_1007
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 100K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 12K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_12000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: working-import-fps:SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R3
+    value: 680K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_680000_ohm
+    candidate: null
+  - reference: R5
+    value: 100K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C7
+    value: 10uF/16V
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: IC5
+    value: APX803
+    footprint: working-import-fps:SOT23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: FAN5331SX
+    footprint: working-import-fps:SOT23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: back
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R7
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R6
+    value: 12K
+    footprint: working-import-fps:0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_12000_ohm
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 184.5945
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 47.371
+      - 6.096
+    - - 50.8
+      - 6.096
+  - - - 47.371
+      - 16.383
+    - - 47.371
+      - 6.096
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 6.096
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 16.383
+    - - 47.371
+      - 16.383
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 16.383
+  holes:
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: OLED1
+    role: locating
+    x: 43.72
+    y: 6.23
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: OLED1
+    role: locating
+    x: 43.72
+    y: 16.63
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: MS1
+    pin: '1'
+    name: '!RESET'
+    net: ~{RESET}
+    description: Active-low reset via SW1
+    side: front
+    x: 6.35
+    y: 21.59
+  - reference: MS1
+    pin: '2'
+    name: 3V
+    net: 3.3V
+    description: Supply rail on 3.3V
+    side: front
+    x: 8.89
+    y: 21.59
+  - reference: MS1
+    pin: '3'
+    name: AREF
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 11.43
+    y: 21.59
+  - reference: MS1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.97
+    y: 21.59
+  - reference: MS1
+    pin: '5'
+    name: A0
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 16.51
+    y: 21.59
+  - reference: MS1
+    pin: '6'
+    name: A1
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: MS1
+    pin: '7'
+    name: A2
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: MS1
+    pin: '8'
+    name: A3
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 24.13
+    y: 21.59
+  - reference: MS1
+    pin: '9'
+    name: A4
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 26.67
+    y: 21.59
+  - reference: MS1
+    pin: '10'
+    name: A5
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 29.21
+    y: 21.59
+  - reference: MS1
+    pin: '11'
+    name: SCK
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 31.75
+    y: 21.59
+  - reference: MS1
+    pin: '12'
+    name: MOSI
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 34.29
+    y: 21.59
+  - reference: MS1
+    pin: '13'
+    name: MISO
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 36.83
+    y: 21.59
+  - reference: MS1
+    pin: '14'
+    name: RX
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 39.37
+    y: 21.59
+  - reference: MS1
+    pin: '15'
+    name: TX
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 41.91
+    y: 21.59
+  - reference: MS1
+    pin: '16'
+    name: NC
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 44.45
+    y: 21.59
+  - reference: MS1
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data to OLED and CONN1
+    side: front
+    x: 44.45
+    y: 1.27
+  - reference: MS1
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock to OLED and CONN1
+    side: front
+    x: 41.91
+    y: 1.27
+  - reference: MS1
+    pin: '19'
+    name: D5
+    net: H
+    description: Button SW3 input
+    side: front
+    x: 39.37
+    y: 1.27
+  - reference: MS1
+    pin: '20'
+    name: D6
+    net: I
+    description: Button SW4 input
+    side: front
+    x: 36.83
+    y: 1.27
+  - reference: MS1
+    pin: '21'
+    name: D9
+    net: J
+    description: Button SW2 input
+    side: front
+    x: 34.29
+    y: 1.27
+  - reference: MS1
+    pin: '22'
+    name: D10
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 31.75
+    y: 1.27
+  - reference: MS1
+    pin: '23'
+    name: D11
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 29.21
+    y: 1.27
+  - reference: MS1
+    pin: '24'
+    name: D12
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: MS1
+    pin: '25'
+    name: D13
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: MS1
+    pin: '26'
+    name: USB
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: MS1
+    pin: '27'
+    name: EN
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: MS1
+    pin: '28'
+    name: VBAT
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 16.51
+    y: 1.27
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: I2C ground return
+    side: back
+    x: 5.689
+    y: 12.93
+  - reference: CONN1
+    pin: '2'
+    name: 3V3
+    net: 3.3V
+    description: Feather 3.3 V supply
+    side: back
+    x: 5.689
+    y: 11.93
+  - reference: CONN1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data shared with OLED1
+    side: back
+    x: 5.689
+    y: 10.93
+  - reference: CONN1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock shared with OLED1
+    side: back
+    x: 5.689
+    y: 9.93
+# END generated CAD

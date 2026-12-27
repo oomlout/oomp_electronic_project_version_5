@@ -1,0 +1,391 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_led_backpacks
+project_github_user: adafruit
+project_github_repository: Adafruit-LED-Backpacks
+project_github_url: https://github.com/adafruit/Adafruit-LED-Backpacks
+project_git_url: https://github.com/adafruit/Adafruit-LED-Backpacks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 1.2in 7-segment
+project_file_path: Adafruit 1.2in 7-segment
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_1_2in_7_segment
+taxonomy_7: current
+project_board: adafruit_1_2in_7_segment
+project_board_name: Adafruit 1.2in 7 segment
+project_board_url: https://github.com/adafruit/Adafruit-LED-Backpacks/blob/master/Adafruit%201.2in%207-segment.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e20a9932c28986ce6edbb39bfc0f7c2c2625c98812d32b6128f70ca34dc251f3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 981c98727f6735ad9a64b055769bd2a33b19ab6d6fe6336a7afe6b6d3a657f74
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U2
+    value: ''
+    footprint: working-import-fps:SOP28_300MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R4
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: R3
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED1
+    value: BL-Q120X-41
+    footprint: working-import-fps:SEGMENT_BL-Q120A
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 119.634
+  height: 50.8
+  thickness: 1.6
+  origin:
+  - 150.1775
+  - 123.1011
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 48.26
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 50.8
+    - - 2.3302
+      - 50.7913
+    - - 2.1219
+      - 50.7654
+    - - 1.9165
+      - 50.7223
+    - - 1.7153
+      - 50.6624
+    - - 1.5197
+      - 50.5861
+    - - 1.3311
+      - 50.4939
+    - - 1.1508
+      - 50.3864
+    - - 0.9799
+      - 50.2644
+    - - 0.8197
+      - 50.1287
+    - - 0.6713
+      - 49.9803
+    - - 0.5356
+      - 49.8201
+    - - 0.4136
+      - 49.6492
+    - - 0.3061
+      - 49.4689
+    - - 0.2139
+      - 49.2803
+    - - 0.1376
+      - 49.0847
+    - - 0.0777
+      - 48.8835
+    - - 0.0346
+      - 48.6781
+    - - 0.0087
+      - 48.4698
+    - - 0.0
+      - 48.26
+  - - - 2.54
+      - 50.8
+    - - 117.094
+      - 50.8
+  - - - 117.094
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 117.094
+      - 0.0
+    - - 117.3038
+      - 0.0087
+    - - 117.5121
+      - 0.0346
+    - - 117.7175
+      - 0.0777
+    - - 117.9187
+      - 0.1376
+    - - 118.1143
+      - 0.2139
+    - - 118.3029
+      - 0.3061
+    - - 118.4832
+      - 0.4136
+    - - 118.6541
+      - 0.5356
+    - - 118.8143
+      - 0.6713
+    - - 118.9627
+      - 0.8197
+    - - 119.0984
+      - 0.9799
+    - - 119.2204
+      - 1.1508
+    - - 119.3279
+      - 1.3311
+    - - 119.4201
+      - 1.5197
+    - - 119.4964
+      - 1.7153
+    - - 119.5563
+      - 1.9165
+    - - 119.5994
+      - 2.1219
+    - - 119.6253
+      - 2.3302
+    - - 119.634
+      - 2.54
+  - - - 119.634
+      - 48.26
+    - - 119.6253
+      - 48.4698
+    - - 119.5994
+      - 48.6781
+    - - 119.5563
+      - 48.8835
+    - - 119.4964
+      - 49.0847
+    - - 119.4201
+      - 49.2803
+    - - 119.3279
+      - 49.4689
+    - - 119.2204
+      - 49.6492
+    - - 119.0984
+      - 49.8201
+    - - 118.9627
+      - 49.9803
+    - - 118.8143
+      - 50.1287
+    - - 118.6541
+      - 50.2644
+    - - 118.4832
+      - 50.3864
+    - - 118.3029
+      - 50.4939
+    - - 118.1143
+      - 50.5861
+    - - 117.9187
+      - 50.6624
+    - - 117.7175
+      - 50.7223
+    - - 117.5121
+      - 50.7654
+    - - 117.3038
+      - 50.7913
+    - - 117.094
+      - 50.8
+  - - - 119.634
+      - 48.26
+    - - 119.634
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 3.429
+    y: 2.54
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 116.205
+    y: 48.26
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 116.205
+    y: 2.54
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.429
+    y: 48.26
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 54.737
+    y: 2.54
+  - reference: JP1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 57.277
+    y: 2.54
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.817
+    y: 2.54
+  - reference: JP1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 62.357
+    y: 2.54
+  - reference: JP1
+    pin: '5'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 64.897
+    y: 2.54
+# END generated CAD

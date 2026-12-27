@@ -1,0 +1,418 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lumenati_90_r
+project_github_user: sparkfun
+project_github_repository: Lumenati_90R
+project_github_url: https://github.com/sparkfun/Lumenati_90R
+project_git_url: https://github.com/sparkfun/Lumenati_90R.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Lumenati_90R
+project_file_path: Hardware/Lumenati_90R
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The 3 APA102 devices run from U1 to U3. J1 is the input and J2 the output. The supply and ground positions reverse
+  between the two headers. Check JP1 and JP2 for continuity on the clock and data outputs.
+- At a6feea0020a168ff8686f5dd5cdf0f7a252b982b the legacy sheet agrees on reference, value and path for all 14 non-power
+  records. Footprint identifiers differ for JP1, JP2. Check pin mapping and connectivity before conversion.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lumenati_90_r
+taxonomy_7: current
+project_board: lumenati_90_r
+project_board_name: Lumenati 90 R
+project_board_url: https://github.com/sparkfun/Lumenati_90R/blob/master/Hardware/Lumenati_90R.kicad_pcb
+project_legacy_kicad_sources:
+- Hardware/Lumenati_90R.pro
+- Hardware/Lumenati_90R.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/Lumenati_90R.pro
+  - legacy_kicad/Lumenati_90R.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+project_products:
+- provider: sparkfun
+  product_id: '14358'
+  title: SparkFun Lumenati 90R
+  product_url: https://www.sparkfun.com/products/14358
+project_board_features:
+- references:
+  - JP1
+  - JP2
+  footprint: Pete:SMT-JUMPER_2_NC_TRACE_SILK
+  reason: Normally closed trace links for the clock and data outputs.
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground return
+      '2':
+        name: DI
+        description: LED data input to U1 pad 1
+      '3':
+        name: CI
+        description: Clock input to U1 pad 2
+      '4':
+        name: +5V
+        description: 5 V supply shared with J2
+  J2:
+    include: true
+    pins:
+      '1':
+        name: +5V
+        description: 5 V supply shared with J1
+      '2':
+        name: CO
+        description: Clock from U3 via JP1
+      '3':
+        name: DO
+        description: Data from U3 via JP2
+      '4':
+        name: GND
+        description: Ground return
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 443e7e303eec2c49455776b2dc1c523dda7d5ebdcd72d130caee24708f592c58
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 26eca7d7a76d89ae26cc8be0b1585577eea03f9598999c560ce6c91222504bdb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Pete:0603_revised
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: CONN_041X04_NO_SILK
+    footprint: SFE_Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_041X04_NO_SILK
+    footprint: SFE_Connectors:1X04_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: APA102
+    footprint: Pete:APA102_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4133
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 134.8232
+  - 90.9828
+  outline:
+  - - - 5.0648
+      - 10.1829
+    - - 5.0825
+      - 10.1625
+  - - - 10.1702
+      - 5.0724
+    - - 10.16
+      - 5.08
+  - - - 10.16
+      - 5.08
+    - - 11.8434
+      - 3.9203
+    - - 13.6146
+      - 2.8997
+    - - 15.4622
+      - 2.0248
+    - - 17.3741
+      - 1.3013
+    - - 19.3381
+      - 0.734
+    - - 21.3413
+      - 0.3264
+    - - 23.3707
+      - 0.0812
+    - - 25.4
+      - 0.0
+    - - 25.4133
+      - 0.0
+  - - - 0.0
+      - 25.4
+    - - 0.0818
+      - 23.3629
+    - - 0.3267
+      - 21.339
+    - - 0.7332
+      - 19.3413
+    - - 1.2985
+      - 17.3825
+    - - 2.0192
+      - 15.4754
+    - - 2.8904
+      - 13.6323
+    - - 3.9067
+      - 11.8649
+    - - 5.0614
+      - 10.1848
+  - - - 5.08
+      - 5.08
+    - - 5.2984
+      - 4.8789
+    - - 5.5327
+      - 4.6966
+    - - 5.7813
+      - 4.5342
+    - - 6.0424
+      - 4.3929
+    - - 6.3142
+      - 4.2736
+    - - 6.595
+      - 4.1772
+    - - 6.8828
+      - 4.1043
+    - - 7.1757
+      - 4.0555
+    - - 7.4716
+      - 4.031
+    - - 7.62
+      - 4.0279
+    - - 7.7684
+      - 4.031
+    - - 8.0643
+      - 4.0555
+    - - 8.3572
+      - 4.1043
+    - - 8.645
+      - 4.1772
+    - - 8.9258
+      - 4.2736
+    - - 9.1976
+      - 4.3929
+    - - 9.4587
+      - 4.5342
+    - - 9.7073
+      - 4.6966
+    - - 9.9416
+      - 4.8789
+    - - 10.16
+      - 5.08
+  - - - 5.08
+      - 10.16
+    - - 4.8789
+      - 9.9416
+    - - 4.6966
+      - 9.7073
+    - - 4.5342
+      - 9.4587
+    - - 4.3929
+      - 9.1976
+    - - 4.2736
+      - 8.9258
+    - - 4.1772
+      - 8.645
+    - - 4.1043
+      - 8.3572
+    - - 4.0555
+      - 8.0643
+    - - 4.031
+      - 7.7684
+    - - 4.0279
+      - 7.62
+    - - 4.031
+      - 7.4716
+    - - 4.0555
+      - 7.1757
+    - - 4.1043
+      - 6.8828
+    - - 4.1772
+      - 6.595
+    - - 4.2736
+      - 6.3142
+    - - 4.3929
+      - 6.0424
+    - - 4.5342
+      - 5.7813
+    - - 4.6966
+      - 5.5327
+    - - 4.8789
+      - 5.2984
+    - - 5.08
+      - 5.08
+  - - - 10.16
+      - 25.4
+    - - 10.2121
+      - 24.1415
+    - - 10.3679
+      - 22.8916
+    - - 10.6263
+      - 21.6588
+    - - 10.9857
+      - 20.4516
+    - - 11.4436
+      - 19.2782
+    - - 11.9968
+      - 18.1466
+    - - 12.6416
+      - 17.0645
+    - - 13.3735
+      - 16.0394
+    - - 14.1876
+      - 15.0782
+    - - 15.0782
+      - 14.1876
+    - - 16.0394
+      - 13.3735
+    - - 17.0645
+      - 12.6416
+    - - 18.1466
+      - 11.9968
+    - - 19.2782
+      - 11.4436
+    - - 20.4516
+      - 10.9857
+    - - 21.6588
+      - 10.6263
+    - - 22.8916
+      - 10.3679
+    - - 24.1415
+      - 10.2121
+    - - 25.4
+      - 10.16
+  - - - 25.4
+      - 10.16
+    - - 25.4
+      - 0.0
+  - - - 10.16
+      - 25.4
+    - - 0.0
+      - 25.4
+  holes:
+  - reference: Ref**
+    role: locating
+    x: 6.985
+    y: 6.985
+    drill_x: 2.921
+    drill_y: 2.921
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 1.27
+    y: 25.4
+  - reference: J1
+    pin: '2'
+    name: DI
+    net: /DI
+    description: LED data input to U1 pad 1
+    side: front
+    x: 3.81
+    y: 25.4
+  - reference: J1
+    pin: '3'
+    name: CI
+    net: /CI
+    description: Clock input to U1 pad 2
+    side: front
+    x: 6.35
+    y: 25.4
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J2
+    side: front
+    x: 8.89
+    y: 25.4
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 25.4
+    y: 1.27
+  - reference: J2
+    pin: '3'
+    name: DO
+    net: /DO
+    description: Data from U3 via JP2
+    side: front
+    x: 25.4
+    y: 3.81
+  - reference: J2
+    pin: '2'
+    name: CO
+    net: /CO
+    description: Clock from U3 via JP1
+    side: front
+    x: 25.4
+    y: 6.35
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: 5 V supply shared with J1
+    side: front
+    x: 25.4
+    y: 8.89
+# END generated CAD

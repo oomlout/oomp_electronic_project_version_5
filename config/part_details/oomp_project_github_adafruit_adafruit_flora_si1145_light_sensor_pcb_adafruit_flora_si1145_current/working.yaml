@@ -1,0 +1,300 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_flora_si1145_light_sensor_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Flora-Si1145-Light-Sensor-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Flora-Si1145-Light-Sensor-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Flora-Si1145-Light-Sensor-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Flora Si1145
+project_file_path: Adafruit Flora Si1145
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_flora_si1145
+taxonomy_7: current
+project_board: adafruit_flora_si1145
+project_board_name: Adafruit Flora Si1145
+project_board_url: https://github.com/adafruit/Adafruit-Flora-Si1145-Light-Sensor-PCB/blob/master/Adafruit%20Flora%20Si1145.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 92f226a58abe3c8a5d8fd7777af9dae336d11741e12cbb3ad0ed2e9e2e00f534
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 782a68ce6dd5c257046601eb9467922770f5b3c0100593382415d69a486ad5a7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: SI1145
+    footprint: working-import-fps:SI114X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.97
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 203.0095
+  - 141.5161
+  outline:
+  - - - 13.97
+      - 6.985
+    - - 13.9461
+      - 7.5618
+    - - 13.8747
+      - 8.1347
+    - - 13.7563
+      - 8.6997
+    - - 13.5915
+      - 9.253
+    - - 13.3817
+      - 9.7908
+    - - 13.1281
+      - 10.3095
+    - - 12.8326
+      - 10.8054
+    - - 12.4971
+      - 11.2753
+    - - 12.124
+      - 11.7158
+    - - 11.7158
+      - 12.124
+    - - 11.2753
+      - 12.4971
+    - - 10.8054
+      - 12.8326
+    - - 10.3095
+      - 13.1281
+    - - 9.7908
+      - 13.3817
+    - - 9.253
+      - 13.5915
+    - - 8.6997
+      - 13.7563
+    - - 8.1347
+      - 13.8747
+    - - 7.5618
+      - 13.9461
+    - - 6.985
+      - 13.97
+    - - 6.985
+      - 13.97
+    - - 6.4082
+      - 13.9461
+    - - 5.8353
+      - 13.8747
+    - - 5.2703
+      - 13.7563
+    - - 4.717
+      - 13.5915
+    - - 4.1792
+      - 13.3817
+    - - 3.6605
+      - 13.1281
+    - - 3.1646
+      - 12.8326
+    - - 2.6947
+      - 12.4971
+    - - 2.2542
+      - 12.124
+    - - 1.846
+      - 11.7158
+    - - 1.4729
+      - 11.2753
+    - - 1.1374
+      - 10.8054
+    - - 0.8419
+      - 10.3095
+    - - 0.5883
+      - 9.7908
+    - - 0.3785
+      - 9.253
+    - - 0.2137
+      - 8.6997
+    - - 0.0953
+      - 8.1347
+    - - 0.0239
+      - 7.5618
+    - - 0.0
+      - 6.985
+    - - 0.0
+      - 6.985
+    - - 0.0239
+      - 6.4082
+    - - 0.0953
+      - 5.8353
+    - - 0.2137
+      - 5.2703
+    - - 0.3785
+      - 4.717
+    - - 0.5883
+      - 4.1792
+    - - 0.8419
+      - 3.6605
+    - - 1.1374
+      - 3.1646
+    - - 1.4729
+      - 2.6947
+    - - 1.846
+      - 2.2542
+    - - 2.2542
+      - 1.846
+    - - 2.6947
+      - 1.4729
+    - - 3.1646
+      - 1.1374
+    - - 3.6605
+      - 0.8419
+    - - 4.1792
+      - 0.5883
+    - - 4.717
+      - 0.3785
+    - - 5.2703
+      - 0.2137
+    - - 5.8353
+      - 0.0953
+    - - 6.4082
+      - 0.0239
+    - - 6.985
+      - 0.0
+    - - 6.985
+      - 0.0
+    - - 7.5618
+      - 0.0239
+    - - 8.1347
+      - 0.0953
+    - - 8.6997
+      - 0.2137
+    - - 9.253
+      - 0.3785
+    - - 9.7908
+      - 0.5883
+    - - 10.3095
+      - 0.8419
+    - - 10.8054
+      - 1.1374
+    - - 11.2753
+      - 1.4729
+    - - 11.7158
+      - 1.846
+    - - 12.124
+      - 2.2542
+    - - 12.4971
+      - 2.6947
+    - - 12.8326
+      - 3.1646
+    - - 13.1281
+      - 3.6605
+    - - 13.3817
+      - 4.1792
+    - - 13.5915
+      - 4.717
+    - - 13.7563
+      - 5.2703
+    - - 13.8747
+      - 5.8353
+    - - 13.9461
+      - 6.4082
+    - - 13.97
+      - 6.985
+  holes: []
+  pins:
+  - reference: SCL2
+    pin: TAP
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 2.032
+    y: 4.064
+  - reference: SDA2
+    pin: TAP
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 2.032
+    y: 9.906
+  - reference: SDA1
+    pin: TAP
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 11.938
+    y: 9.906
+  - reference: VCC0
+    pin: TAP
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 6.985
+    y: 12.827
+  - reference: SCL1
+    pin: TAP
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.938
+    y: 4.064
+  - reference: GND0
+    pin: TAP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 1.27
+# END generated CAD

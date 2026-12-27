@@ -1,0 +1,302 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: i2_c_expander_breakout_pcf8575
+project_github_user: sparkfun
+project_github_repository: I2C_Expander_Breakout-PCF8575
+project_github_url: https://github.com/sparkfun/I2C_Expander_Breakout-PCF8575
+project_git_url: https://github.com/sparkfun/I2C_Expander_Breakout-PCF8575.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_I2C_Expander-PCF8575
+project_file_path: Hardware/SparkFun_I2C_Expander-PCF8575
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_i2_c_expander_pcf8575
+taxonomy_7: current
+project_board: spark_fun_i2_c_expander_pcf8575
+project_board_name: Spark Fun I2 C Expander PCF8575
+project_board_url: https://github.com/sparkfun/I2C_Expander_Breakout-PCF8575/blob/master/Hardware/SparkFun_I2C_Expander-PCF8575.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '8130'
+  title: SparkFun I2C Expander Breakout - PCF8575
+  product_url: https://www.sparkfun.com/products/8130
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 25249741bf1448c554c95d49b075cf47f075863c2953ed04ed0efa8f2b3c9ec1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1970948daafbe28d616a7d19718cc75aa92ff9a169fd7d8667ac977fd2786e9e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X05
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: U1
+    value: PCF8575C
+    footprint: working-import-fps:SO-24DW
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: ''
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R3
+    value: ''
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 26.67
+  height: 26.67
+  thickness: 1.6
+  origin:
+  - 196.6595
+  - 135.1661
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 26.67
+  - - - 0.0
+      - 26.67
+    - - 26.67
+      - 26.67
+  - - - 26.67
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 26.67
+      - 26.67
+    - - 26.67
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.4
+    y: 7.62
+  - reference: JP1
+    pin: '2'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 25.4
+    y: 10.16
+  - reference: JP1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 25.4
+    y: 12.7
+  - reference: JP1
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 25.4
+    y: 15.24
+  - reference: JP1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.4
+    y: 17.78
+  - reference: JP3
+    pin: '1'
+    name: PO7
+    net: PO7
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 24.13
+  - reference: JP3
+    pin: '2'
+    name: PO6
+    net: PO6
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 24.13
+  - reference: JP3
+    pin: '3'
+    name: PO5
+    net: PO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 24.13
+  - reference: JP3
+    pin: '4'
+    name: PO4
+    net: PO4
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 24.13
+  - reference: JP3
+    pin: '5'
+    name: PO3
+    net: PO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 24.13
+  - reference: JP3
+    pin: '6'
+    name: PO2
+    net: PO2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 24.13
+  - reference: JP3
+    pin: '7'
+    name: PO1
+    net: PO1
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 24.13
+  - reference: JP3
+    pin: '8'
+    name: PO0
+    net: PO0
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 24.13
+  - reference: JP4
+    pin: '1'
+    name: P17
+    net: P17
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 2.54
+  - reference: JP4
+    pin: '2'
+    name: P16
+    net: P16
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 2.54
+  - reference: JP4
+    pin: '3'
+    name: P15
+    net: P15
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: JP4
+    pin: '4'
+    name: P14
+    net: P14
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.54
+  - reference: JP4
+    pin: '5'
+    name: P13
+    net: P13
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.54
+  - reference: JP4
+    pin: '6'
+    name: P12
+    net: P12
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 2.54
+  - reference: JP4
+    pin: '7'
+    name: P11
+    net: P11
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 2.54
+  - reference: JP4
+    pin: '8'
+    name: P10
+    net: P10
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 2.54
+# END generated CAD

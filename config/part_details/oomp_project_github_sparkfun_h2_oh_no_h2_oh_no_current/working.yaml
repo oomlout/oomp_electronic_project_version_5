@@ -1,0 +1,269 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: h2_oh_no
+project_github_user: sparkfun
+project_github_repository: H2OhNo
+project_github_url: https://github.com/sparkfun/H2OhNo
+project_git_url: https://github.com/sparkfun/H2OhNo.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: H2OhNo
+project_file_path: hardware/H2OhNo
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: h2_oh_no
+taxonomy_7: current
+project_board: h2_oh_no
+project_board_name: H2 Oh No
+project_board_url: https://github.com/sparkfun/H2OhNo/blob/master/hardware/H2OhNo.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 46db35f73665f9c5b3792e2069192d8a31c41b856ac7913608d134ee34e931db
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cd911f9f3a4832f13b15f38b126391244be90bbee06e8fc7bb20e7864c404de0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:LED5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: Water Sensor
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: SG1
+    value: Buzzer
+    footprint: working-import-fps:BUZZER-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: Power
+    footprint: working-import-fps:SWITCH-SPDT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: TINY85-20-DIP
+    footprint: working-import-fps:DIP08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT1
+    value: ''
+    footprint: working-import-fps:BATTCOM_20MM_PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:CAP-PTH-SMALL2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ISP
+    footprint: working-import-fps:1X06
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 52.07
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 183.9595
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 22.86
+  - - - 0.0
+      - 22.86
+    - - 52.07
+      - 22.86
+  - - - 52.07
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 52.07
+      - 22.86
+    - - 52.07
+      - 0.0
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 49.53
+    y: 6.35
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 49.53
+    y: 8.89
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 49.53
+    y: 16.51
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 2.54
+    y: 20.32
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF3
+    role: locating
+    x: 49.53
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 28.194
+    y: 19.685
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 49.53
+    y: 13.97
+    drill_x: 2.032
+    drill_y: 2.032
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 28.194
+    y: 2.54
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: STANDOFF4
+    role: locating
+    x: 49.53
+    y: 20.32
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 6.35
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 46.99
+    y: 8.89
+  - reference: JP4
+    pin: '1'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: back
+    x: 17.78
+    y: 5.08
+  - reference: JP4
+    pin: '2'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 7.62
+  - reference: JP4
+    pin: '3'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 10.16
+  - reference: JP4
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 17.78
+    y: 12.7
+  - reference: JP4
+    pin: '5'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 15.24
+  - reference: JP4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.78
+    y: 17.78
+# END generated CAD

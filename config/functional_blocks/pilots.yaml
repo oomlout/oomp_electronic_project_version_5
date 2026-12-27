@@ -1,0 +1,113 @@
+# Ordered left to right, signal row first, supply and support row second.
+# Block = path, short drawing title, member order, detail, optional role values.
+# Links = zero-based node pair, label, exact source net(s). No implicit direction.
+dac161:
+  title: Serial Basic CH340G
+  family: serial_basic
+  note: A 12 MHz crystal clocks U2. U4 buffers RXI for the receive light.
+  check: The JP1 paste bridge selects VCC. Confirm the fitted state before use.
+  nodes:
+  - [connector/usb/micro_b, Micro-B, J1, USB input]
+  - [communication/usb_uart/ch340g, CH340G, U2 C6 C3, V3 and VCC bypass]
+  - [connector/header/uart_six, Serial header, J2, Six contacts]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U1 C1 C2, 1 uF on each rail, [AP2112K-3.3, 1uF, 1uF]]
+  - [power_supply/rail_selector/three_pad/paste, VCC select, JP1, Paste bridge]
+  - [indicator/activity/dual/buffered_rx, Activity, D1 R3 D2 R2 U4, Buffered receive LED]
+  - [clock/crystal/12_mhz, 12 MHz clock, Y2 C4 C5, Two 10 pF caps]
+  edges:
+  - [0, 1, D+ / D-, Net-(U2-UD+), Net-(U2-UD-)]
+  - [1, 2, UART, RXI, TXO, '~{CTS}', '~{DTR}']
+  - [0, 3, 5 V, 5V]
+  - [3, 4, 3.3 V, 3.3V]
+  - [1, 4, VCC, VCC]
+  - [2, 5, TX / RX, TXO, RXI]
+  - [4, 5, VCC, VCC]
+  - [1, 6, XI / XO, Net-(U2-XI), Net-(U2-XO)]
+d44969:
+  title: Serial Basic CH340C
+  family: serial_basic
+  note: Two 5.1 kOhm resistors terminate CC1 and CC2. The activity LEDs connect directly to TXO and RXI.
+  check: U1 is marked 3.3V in the BOM. Its symbol identifies AP2112K. Check the JP1 trace before use.
+  nodes:
+  - [connector/usb/type_c/dual_rd, USB-C, J2 R4 R1, Two CC pull-downs]
+  - [communication/usb_uart/ch340c, CH340C, U5 C9 C5, V3 and 5 V bypass]
+  - [connector/header/uart_six, Serial header, J1, Six contacts]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U1 C1 C2, 1 uF on each rail, [AP2112K-3.3, 1uF, 1uF]]
+  - [power_supply/rail_selector/three_pad/trace, VCC select, JP1, Trace bridge]
+  - [indicator/activity/dual/direct, Activity, LED2 R5 LED1 R6, Direct LED drive]
+  edges:
+  - [0, 1, D+ / D-, D+, D-]
+  - [1, 2, UART, RXI, TXO, '~{CTS}', '~{DTR}']
+  - [0, 3, 5 V, 5V]
+  - [3, 4, 3.3 V, 3.3V]
+  - [1, 4, VCC, VCC]
+  - [2, 5, TX / RX, TXO, RXI]
+  - [4, 5, 3.3 V, 3.3V]
+ab2406:
+  title: XBee Explorer USB
+  family: xbee_explorer
+  note: Both USB data lines have 27 ohm series resistors and 47 pF shunts. SJ2 to SJ4 gate the handshake lines.
+  check: SJ2 and SJ3 labels disagree with their nets. Use pin membership to trace CTS and RTS.
+  nodes:
+  - [connector/usb/mini_b, Mini-B, X1, USB input]
+  - [communication/usb_filter/dual_rc, Data filter, R5 C3 R2 C4, 27 ohm and 47 pF]
+  - [communication/usb_uart/ft231xs, FT231XS, U4 C5 C6, USB to serial]
+  - [communication/radio/xbee, XBee socket, U2 S2, Module and reset]
+  - [power_supply/linear_regulator/3_3_volt/mic5219, MIC5219, U3 C1 C7, 10 uF and 100 nF]
+  - [indicator/status/xbee, Indicators, D1 R4 D3 R8 D2 R6 D4 R7 SJ1, TX RX power RSSI]
+  - [communication/handshake/xbee, Control links, SJ2 SJ3 SJ4, RTS CTS DTR]
+  - [connector/header/xbee, Breakout, JP5 JP6, Two 11-pin rows]
+  edges:
+  - [0, 1, USB, Net-(C3-Pad1), Net-(C4-Pad1)]
+  - [1, 2, D+/-, Net-(U4-USBDP), Net-(U4-USBDM)]
+  - [2, 3, UART, DIN, DOUT]
+  - [0, 4, 5 V, 5V]
+  - [4, 5, 3.3 V, 3.3V]
+  - [2, 6, Control, RTS, CTS, DTR]
+  - [6, 7, Links, RTS_XBEE, CTS_XBEE, DTR_XBEE]
+  - [3, 7, GPIO, DIO0, DIO1, DIO2, DIO3]
+cd881f:
+  title: XBee Explorer Dongle
+  family: xbee_explorer
+  note: Both USB data lines have 27 ohm series resistors and 47 pF shunts. SJ2 to SJ4 gate the handshake lines.
+  check: U4 value FTS31XS-U conflicts with symbol FT231XS. SJ2 to SJ4 also carry misleading RSSI values.
+  nodes:
+  - [connector/usb/type_a, USB-A, JP4, USB input]
+  - [communication/usb_filter/dual_rc, Data filter, R5 C3 R2 C4, 27 ohm and 47 pF]
+  - [communication/usb_uart/ft231xs_unresolved, FT231XS ?, U4 C14 C11, USB to serial]
+  - [communication/radio/xbee, XBee socket, U2 S2, Module and reset]
+  - [power_supply/linear_regulator/3_3_volt/mic5219, MIC5219, U3 C1 C2, 10 uF and 100 nF]
+  - [indicator/status/xbee, Indicators, D1 R1 D2 R3 D4 R11 D3 R4 SJ1, TX RX power RSSI]
+  - [communication/handshake/xbee, Control links, SJ2 SJ3 SJ4, RTS CTS DTR]
+  - [connector/header/xbee, Breakout, JP2 JP3, Two 11-pin rows]
+  edges:
+  - [0, 1, USB, Net-(C3-Pad1), Net-(C4-Pad1)]
+  - [1, 2, D+/-, Net-(U4-USBDP), Net-(U4-USBDM)]
+  - [2, 3, UART, DIN, DOUT]
+  - [0, 4, 5 V, 5V]
+  - [4, 5, 3.3 V, 3.3V]
+  - [2, 6, Control, RTS, CTS, DTR]
+  - [6, 7, Links, RTS_XBEE, CTS_XBEE, DTR_XBEE]
+  - [3, 7, GPIO, DIO0, DIO1, DIO2, DIO3]
+6afc22:
+  title: ADXL345 STEMMA QT
+  family: stemma_qt
+  note: Q2 translates two bus lines. R3 supplies pull-ups on both sides. The LED and mode pins share R1.
+  check: The board title says ADXL345. Both the schematic and BOM identify U1 as ADXL343. Verify the fitted sensor.
+  nodes:
+  - [connector/i2c/stemma_qt, Bus access, CONN3 CONN4 JP1, Two QT ports and JP1]
+  - [level_translation/mosfet/dual_i2c, Level shift, Q2 R3, Dual FET and pull-ups]
+  - [sensor/motion/accelerometer/adxl343, ADXL343, U1 C1, Sensor and bypass]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U2 C2 C3, 10 uF on each rail, [AP2112K-3.3, 10uF, 10uF]]
+  - [indicator/status/power, Power light, D1 SJ1 R1, R1 unit A and SJ1]
+  - [connector/header/mode, Mode pins, JP2 D2 R1, CS and SDO bias]
+  units:
+    4: {R1: [A]}
+    5: {R1: [B, C, D]}
+  edges:
+  - [0, 1, SDA / SCL, SDA/SDIO, SCL]
+  - [1, 2, Bus, SDA/SDIO_3V, SCL_3V]
+  - [0, 3, VCC, VCC]
+  - [3, 4, 3.3 V, 3.3V]
+  - [1, 4, 3.3 V, 3.3V]
+  - [2, 5, CS / SDO, CS_3V, SDO, INT2]

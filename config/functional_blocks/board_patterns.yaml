@@ -1,0 +1,65 @@
+# The path is the ID source. A child inherits all roles from its parent.
+- path: [board_pattern]
+  title: Board patterns
+  description: Reusable arrangements of functional blocks for a complete board.
+- path: [board_pattern, mcu_breakout]
+  title: MCU breakout
+  description: Exposes a microcontroller's I/O for use in another circuit.
+  examples:
+    - board: 59779d
+      title: SparkFun Arduino Pro Mini 328
+      note: U1 is marked ATMEGA328. JP6 exposes A0 to A3 and JP7 exposes D2 to D9.
+      components: {U1: ATMEGA328, JP6: M12PTH, JP7: M12PTH}
+      connections: {A0: [U1, JP6], D2: [U1, JP7]}
+  required: [functional_block_controller_microcontroller, functional_block_connector]
+  optional: [functional_block_power_supply, functional_block_programming, functional_block_clock, functional_block_indicator, functional_block_communication_usb_uart]
+- path: [board_pattern, sensor_breakout]
+  title: Sensor breakout
+  description: Makes a sensor accessible to a host through an external connection.
+  required: [functional_block_sensor, functional_block_connector]
+  optional: [functional_block_power_supply, functional_block_level_translation, functional_block_indicator]
+- path: [board_pattern, sensor_breakout, i2c]
+  title: I²C sensor breakout
+  description: Exposes the sensor over SDA and SCL. Check pull-ups, supply levels and address selection against the schematic.
+  interface: i2c
+  optional: [functional_block_connector_i2c]
+- path: [board_pattern, sensor_breakout, i2c, sparkfun]
+  title: SparkFun I²C sensor breakout
+  description: Compare SparkFun designs for bus access, including Qwiic connectors where fitted.
+  vendor: sparkfun
+  examples:
+    - board: a1aca7
+      title: SparkFun BME680
+      note: U1 shares clock and data with J5 and J7. J2 exposes chip select. Check the pull-up jumpers before chaining boards.
+      components: {U1: BME680 Air Quality Sensor, J5: QWIIC, J7: QWIIC}
+      connections: {SCK/SCL: [U1, J5, J7], SDI/SDA: [U1, J5, J7], '~{CS}': [U1, J2, R5]}
+    - board: 0c4fe4
+      title: SparkFun BMP384
+      note: Both Qwiic sockets share the bus. J3 exposes interrupt, address and chip select.
+      components: {U1: BMP384, J1: QWIIC_RIGHT_ANGLE, J2: QWIIC_RIGHT_ANGLE}
+      connections: {SCK/SCL: [U1, J1, J2], SDI/SDA: [U1, J1, J2], '~{CSB}': [U1, J3], INT: [U1, J3]}
+    - board: fc6419
+      title: SparkFun Micro BMP384
+      note: A single Qwiic socket carries the bus. Chip select is tied to VDD and J2 exposes the interrupt.
+      components: {U1: BMP384, J1: QWIIC_RIGHT_ANGLE}
+      connections: {SCK/SCL: [U1, J1, TP4], SDI/SDA: [U1, J1, TP3], INT: [U1, J2]}
+    - board: 655b72
+      title: SparkFun Qwiic BME280
+      note: U1 shares both bus lines with J1 and J2. The same signals also reach J3.
+      components: {U1: BME280, J1: QWIIC, J2: QWIIC}
+      connections: {SCK/SCL: [U1, J1, J2, J3], SDI/SDA: [U1, J1, J2, J3]}
+- path: [board_pattern, sensor_breakout, i2c, adafruit]
+  title: Adafruit I²C sensor breakout
+  description: Compare Adafruit designs for bus access, including STEMMA QT connectors where fitted.
+  vendor: adafruit
+  examples:
+    - board: d42e21
+      title: Adafruit BME680
+      note: U2 regulates the sensor rail. Q2 connects the two QT sockets to the sensor bus on the 3.3 V side.
+      components: {IC1: BME680, Q2: BSS138, U2: AP2112K-3.3}
+      connections: {SCK/SCL: [CONN3, CONN4, Q2], SDI/SDA: [CONN3, CONN4, Q2], SCK_3V: [Q2, IC1], SDI_3V: [Q2, IC1]}
+    - board: 6afc22
+      title: Adafruit ADXL345 STEMMA QT
+      note: Both QT sockets connect through Q2. The board name says ADXL345 while the schematic and BOM identify U1 as ADXL343. Verify the fitted device.
+      components: {U1: ADXL343, CONN3: STEMMA_I2C_QT, CONN4: STEMMA_I2C_QT}
+      connections: {SCL: [CONN3, CONN4, Q2], SDA/SDIO: [CONN3, CONN4, Q2], SCL_3V: [Q2, U1], SDA/SDIO_3V: [Q2, U1]}

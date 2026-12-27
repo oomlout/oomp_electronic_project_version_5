@@ -1,0 +1,695 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_neo_pxl8_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-NeoPXL8-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-NeoPXL8-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-NeoPXL8-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit NeoPXL8 Friend
+project_file_path: Adafruit NeoPXL8 Friend
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_neo_pxl8_friend
+taxonomy_7: current
+project_board: adafruit_neo_pxl8_friend
+project_board_name: Adafruit Neo PXL8 Friend
+project_board_url: https://github.com/adafruit/Adafruit-NeoPXL8-PCBs/blob/master/Adafruit%20NeoPXL8%20Friend.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cf1bb8ad13898d5f2a4b6dbc4884e54b8f0632bf131b0ac840944643e5aa560e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b30785aba2eeedc1833d9e3f2e1ccd634111c25b07471629fa8efb37f2659371
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U1
+    value: 74HCT245
+    footprint: working-import-fps:TSSOP20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC3
+    value: AP3602
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X10_ROUND70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: CN2
+    value: RJ45_V_UNSH
+    footprint: working-import-fps:RJ45_VERTICAL_UNSHIELDED
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: NEO_OUT2
+    value: ''
+    footprint: working-import-fps:2X08
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN1
+    value: RJ45_V_UNSH
+    footprint: working-import-fps:RJ45_VERTICAL_UNSHIELDED
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.575
+  height: 31.75
+  thickness: 1.6
+  origin:
+  - 195.707
+  - 132.6261
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 29.21
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 31.75
+    - - 2.3302
+      - 31.7413
+    - - 2.1219
+      - 31.7154
+    - - 1.9165
+      - 31.6723
+    - - 1.7153
+      - 31.6124
+    - - 1.5197
+      - 31.5361
+    - - 1.3311
+      - 31.4439
+    - - 1.1508
+      - 31.3364
+    - - 0.9799
+      - 31.2144
+    - - 0.8197
+      - 31.0787
+    - - 0.6713
+      - 30.9303
+    - - 0.5356
+      - 30.7701
+    - - 0.4136
+      - 30.5992
+    - - 0.3061
+      - 30.4189
+    - - 0.2139
+      - 30.2303
+    - - 0.1376
+      - 30.0347
+    - - 0.0777
+      - 29.8335
+    - - 0.0346
+      - 29.6281
+    - - 0.0087
+      - 29.4198
+    - - 0.0
+      - 29.21
+  - - - 2.54
+      - 31.75
+    - - 26.035
+      - 31.75
+  - - - 26.035
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 26.035
+      - 0.0
+    - - 26.2448
+      - 0.0087
+    - - 26.4531
+      - 0.0346
+    - - 26.6585
+      - 0.0777
+    - - 26.8597
+      - 0.1376
+    - - 27.0553
+      - 0.2139
+    - - 27.2439
+      - 0.3061
+    - - 27.4242
+      - 0.4136
+    - - 27.5951
+      - 0.5356
+    - - 27.7553
+      - 0.6713
+    - - 27.9037
+      - 0.8197
+    - - 28.0394
+      - 0.9799
+    - - 28.1614
+      - 1.1508
+    - - 28.2689
+      - 1.3311
+    - - 28.3611
+      - 1.5197
+    - - 28.4374
+      - 1.7153
+    - - 28.4973
+      - 1.9165
+    - - 28.5404
+      - 2.1219
+    - - 28.5663
+      - 2.3302
+    - - 28.575
+      - 2.54
+  - - - 28.575
+      - 29.21
+    - - 28.5663
+      - 29.4198
+    - - 28.5404
+      - 29.6281
+    - - 28.4973
+      - 29.8335
+    - - 28.4374
+      - 30.0347
+    - - 28.3611
+      - 30.2303
+    - - 28.2689
+      - 30.4189
+    - - 28.1614
+      - 30.5992
+    - - 28.0394
+      - 30.7701
+    - - 27.9037
+      - 30.9303
+    - - 27.7553
+      - 31.0787
+    - - 27.5951
+      - 31.2144
+    - - 27.4242
+      - 31.3364
+    - - 27.2439
+      - 31.4439
+    - - 27.0553
+      - 31.5361
+    - - 26.8597
+      - 31.6124
+    - - 26.6585
+      - 31.6723
+    - - 26.4531
+      - 31.7154
+    - - 26.2448
+      - 31.7413
+    - - 26.035
+      - 31.75
+  - - - 28.575
+      - 29.21
+    - - 28.575
+      - 2.54
+  holes:
+  - reference: U$7
+    role: mounting
+    x: 26.035
+    y: 29.21
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$3
+    role: mounting
+    x: 26.035
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: CN2
+    role: locating
+    x: 11.176
+    y: 13.589
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: CN2
+    role: locating
+    x: 11.276
+    y: 2.159
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 11.176
+    y: 29.591
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 11.276
+    y: 18.161
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: NEO_IN7
+    net: NEO_IN7
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 27.305
+  - reference: JP1
+    pin: '2'
+    name: NEO_IN6
+    net: NEO_IN6
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 24.765
+  - reference: JP1
+    pin: '3'
+    name: NEO_IN5
+    net: NEO_IN5
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 22.225
+  - reference: JP1
+    pin: '4'
+    name: NEO_IN4
+    net: NEO_IN4
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 19.685
+  - reference: JP1
+    pin: '5'
+    name: NEO_IN3
+    net: NEO_IN3
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.145
+  - reference: JP1
+    pin: '6'
+    name: NEO_IN2
+    net: NEO_IN2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 14.605
+  - reference: JP1
+    pin: '7'
+    name: NEO_IN1
+    net: NEO_IN1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 12.065
+  - reference: JP1
+    pin: '8'
+    name: NEO_IN0
+    net: NEO_IN0
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 9.525
+  - reference: JP1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 6.985
+  - reference: JP1
+    pin: '10'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 4.445
+  - reference: CN2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 12.314
+  - reference: CN2
+    pin: '2'
+    name: NEO_OUT3
+    net: NEO_OUT3
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 11.044
+  - reference: CN2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 9.774
+  - reference: CN2
+    pin: '4'
+    name: NEO_OUT2
+    net: NEO_OUT2
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 8.504
+  - reference: CN2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 7.234
+  - reference: CN2
+    pin: '6'
+    name: NEO_OUT1
+    net: NEO_OUT1
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 5.964
+  - reference: CN2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 4.694
+  - reference: CN2
+    pin: '8'
+    name: NEO_OUT0
+    net: NEO_OUT0
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 3.424
+  - reference: NEO_OUT2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 24.765
+  - reference: NEO_OUT2
+    pin: '2'
+    name: NEO_OUT7
+    net: NEO_OUT7
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 24.765
+  - reference: NEO_OUT2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 22.225
+  - reference: NEO_OUT2
+    pin: '4'
+    name: NEO_OUT6
+    net: NEO_OUT6
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 22.225
+  - reference: NEO_OUT2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 19.685
+  - reference: NEO_OUT2
+    pin: '6'
+    name: NEO_OUT5
+    net: NEO_OUT5
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 19.685
+  - reference: NEO_OUT2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 17.145
+  - reference: NEO_OUT2
+    pin: '8'
+    name: NEO_OUT4
+    net: NEO_OUT4
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 17.145
+  - reference: NEO_OUT2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 14.605
+  - reference: NEO_OUT2
+    pin: '10'
+    name: NEO_OUT3
+    net: NEO_OUT3
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 14.605
+  - reference: NEO_OUT2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 12.065
+  - reference: NEO_OUT2
+    pin: '12'
+    name: NEO_OUT2
+    net: NEO_OUT2
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 12.065
+  - reference: NEO_OUT2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 9.525
+  - reference: NEO_OUT2
+    pin: '14'
+    name: NEO_OUT1
+    net: NEO_OUT1
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 9.525
+  - reference: NEO_OUT2
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 6.985
+  - reference: NEO_OUT2
+    pin: '16'
+    name: NEO_OUT0
+    net: NEO_OUT0
+    description: PCB net, function unverified
+    side: back
+    x: 25.4
+    y: 6.985
+  - reference: CN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 28.316
+  - reference: CN1
+    pin: '2'
+    name: NEO_OUT7
+    net: NEO_OUT7
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 27.046
+  - reference: CN1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 25.776
+  - reference: CN1
+    pin: '4'
+    name: NEO_OUT6
+    net: NEO_OUT6
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 24.506
+  - reference: CN1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 23.236
+  - reference: CN1
+    pin: '6'
+    name: NEO_OUT5
+    net: NEO_OUT5
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 21.966
+  - reference: CN1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.526
+    y: 20.696
+  - reference: CN1
+    pin: '8'
+    name: NEO_OUT4
+    net: NEO_OUT4
+    description: PCB net, function unverified
+    side: back
+    x: 20.066
+    y: 19.426
+# END generated CAD

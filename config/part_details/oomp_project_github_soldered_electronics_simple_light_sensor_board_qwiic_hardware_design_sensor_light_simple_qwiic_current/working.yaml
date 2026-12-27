@@ -1,0 +1,533 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: soldered_electronics
+taxonomy_5: simple_light_sensor_board_qwiic_hardware_design
+project_github_user: soldered_electronics
+project_github_repository: Simple-light-sensor-board-qwiic-hardware-design
+project_github_url: https://github.com/SolderedElectronics/Simple-light-sensor-board-qwiic-hardware-design
+project_git_url: https://github.com/SolderedElectronics/Simple-light-sensor-board-qwiic-hardware-design.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: CAD/V1.1.2
+project_file_basename: Simple_sensor_easyC
+project_file_path: CAD/V1.1.2/Simple_sensor_easyC
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensor_light_simple_qwiic
+taxonomy_7: current
+project_board: sensor_light_simple_qwiic
+project_board_name: Simple Light Sensor qwiic
+project_board_url: https://github.com/SolderedElectronics/Simple-light-sensor-board-qwiic-hardware-design
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 60479faf367c9b6e93e7c172f53d02f093adbae9e0b6fadb84336660280b9fd7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6273cc25b6dcf5f9daac4a16a06d1f2c6c4c56595f7686f93d3e54f31a8cc46c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: K3
+    value: easyC-SMD
+    footprint: e-radionica.com footprinti:easyC-connector
+    side: front
+    status: matched
+    oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: K4
+    value: HEADER-UPDI
+    footprint: e-radionica.com footprinti:HEADER-UPDI
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D1
+    value: purple
+    footprint: e-radionica.com footprinti:0402LED
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402
+    candidate: null
+  - reference: K1
+    value: JST-SH_2pin_1mm_C145954
+    footprint: e-radionica.com footprinti:JST-SH_2pin_1mm_C145954
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_2_pin_jst_sm02b_srss_tb
+    candidate: null
+  - reference: R2
+    value: 2k2
+    footprint: e-radionica.com footprinti:0402R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: U1
+    value: ATTINY404-SSNR
+    footprint: e-radionica.com footprinti:SOIC-14
+    side: front
+    status: matched
+    oomp_id: electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr
+    candidate: null
+  - reference: K5
+    value: easyC-SMD
+    footprint: e-radionica.com footprinti:easyC-connector
+    side: front
+    status: matched
+    oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
+    candidate: null
+  - reference: K2
+    value: HEADER_MALE_2X1
+    footprint: e-radionica.com footprinti:HEADER_MALE_2X1
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: e-radionica.com footprinti:0603R
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: e-radionica.com footprinti:0603C
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: K6
+    value: DSHP03TS-S
+    footprint: e-radionica.com footprinti:DSHP03TS-S
+    side: front
+    status: matched
+    oomp_id: electronic_switch_slide_surface_mount_dpdt_ck_dshp03ts_s
+    candidate: null
+  status: ready
+  width: 22.0
+  height: 38.0
+  thickness: 1.6
+  origin:
+  - 108.8
+  - 108.8
+  outline:
+  - - - 22.0
+      - 1.0
+    - - 22.0
+      - 37.0
+  - - - 21.0
+      - 0.0
+    - - 21.0
+      - 0.0
+    - - 21.0826
+      - 0.0034
+    - - 21.1646
+      - 0.0136
+    - - 21.2455
+      - 0.0306
+    - - 21.3247
+      - 0.0542
+    - - 21.4017
+      - 0.0842
+    - - 21.4759
+      - 0.1205
+    - - 21.5469
+      - 0.1628
+    - - 21.6142
+      - 0.2109
+    - - 21.6773
+      - 0.2643
+    - - 21.7357
+      - 0.3227
+    - - 21.7891
+      - 0.3858
+    - - 21.8372
+      - 0.4531
+    - - 21.8795
+      - 0.5241
+    - - 21.9158
+      - 0.5983
+    - - 21.9458
+      - 0.6753
+    - - 21.9694
+      - 0.7545
+    - - 21.9864
+      - 0.8354
+    - - 21.9966
+      - 0.9174
+    - - 22.0
+      - 1.0
+    - - 22.0
+      - 1.0
+  - - - 22.0
+      - 37.0
+    - - 22.0
+      - 37.0
+    - - 21.9966
+      - 37.0826
+    - - 21.9864
+      - 37.1646
+    - - 21.9694
+      - 37.2455
+    - - 21.9458
+      - 37.3247
+    - - 21.9158
+      - 37.4017
+    - - 21.8795
+      - 37.4759
+    - - 21.8372
+      - 37.5469
+    - - 21.7891
+      - 37.6142
+    - - 21.7357
+      - 37.6773
+    - - 21.6773
+      - 37.7357
+    - - 21.6142
+      - 37.7891
+    - - 21.5469
+      - 37.8372
+    - - 21.4759
+      - 37.8795
+    - - 21.4017
+      - 37.9158
+    - - 21.3247
+      - 37.9458
+    - - 21.2455
+      - 37.9694
+    - - 21.1646
+      - 37.9864
+    - - 21.0826
+      - 37.9966
+    - - 21.0
+      - 38.0
+    - - 21.0
+      - 38.0
+  - - - 1.0
+      - 0.0
+    - - 21.0
+      - 0.0
+  - - - 21.0
+      - 38.0
+    - - 1.0
+      - 38.0
+  - - - 1.0
+      - 38.0
+    - - 1.0
+      - 38.0
+    - - 0.9174
+      - 37.9966
+    - - 0.8354
+      - 37.9864
+    - - 0.7545
+      - 37.9694
+    - - 0.6753
+      - 37.9458
+    - - 0.5983
+      - 37.9158
+    - - 0.5241
+      - 37.8795
+    - - 0.4531
+      - 37.8372
+    - - 0.3858
+      - 37.7891
+    - - 0.3227
+      - 37.7357
+    - - 0.2643
+      - 37.6773
+    - - 0.2109
+      - 37.6142
+    - - 0.1628
+      - 37.5469
+    - - 0.1205
+      - 37.4759
+    - - 0.0842
+      - 37.4017
+    - - 0.0542
+      - 37.3247
+    - - 0.0306
+      - 37.2455
+    - - 0.0136
+      - 37.1646
+    - - 0.0034
+      - 37.0826
+    - - 0.0
+      - 37.0
+    - - 0.0
+      - 37.0
+  - - - 0.0
+      - 37.0
+    - - 0.0
+      - 1.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  holes:
+  - reference: H2
+    role: locating
+    x: 3.0
+    y: 35.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 19.0
+    y: 35.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 19.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 3.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: K3
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.45
+    y: 20.5
+  - reference: K3
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.45
+    y: 19.5
+  - reference: K3
+    pin: '3'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.45
+    y: 18.5
+  - reference: K3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.45
+    y: 17.5
+  - reference: K3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.15
+    y: 21.6
+  - reference: K3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.15
+    y: 16.4
+  - reference: K4
+    pin: '1'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.46
+    y: 1.5
+  - reference: K4
+    pin: '2'
+    name: UPDI
+    net: UPDI
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 1.5
+  - reference: K4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.54
+    y: 1.5
+  - reference: K1
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 11.5
+    y: 33.5
+  - reference: K1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.5
+    y: 33.5
+  - reference: K5
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 16.55
+    y: 17.5
+  - reference: K5
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.55
+    y: 18.5
+  - reference: K5
+    pin: '3'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.55
+    y: 19.5
+  - reference: K5
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.55
+    y: 20.5
+  - reference: K5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.85
+    y: 16.4
+  - reference: K5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.85
+    y: 21.6
+  - reference: K2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.73
+    y: 31.5
+  - reference: K2
+    pin: '2'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 12.27
+    y: 31.5
+# END generated CAD

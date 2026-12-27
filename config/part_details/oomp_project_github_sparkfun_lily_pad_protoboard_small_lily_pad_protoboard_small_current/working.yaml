@@ -1,0 +1,317 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_protoboard_small
+project_github_user: sparkfun
+project_github_repository: LilyPad_Protoboard_Small
+project_github_url: https://github.com/sparkfun/LilyPad_Protoboard_Small
+project_git_url: https://github.com/sparkfun/LilyPad_Protoboard_Small.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad_Protoboard_Small
+project_file_path: Hardware/LilyPad_Protoboard_Small
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The Eagle design assigns ALLNET to these holes. Check copper continuity before cutting or relying on individual
+  links.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets and uses the converted references.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_protoboard_small
+taxonomy_7: current
+project_board: lily_pad_protoboard_small
+project_board_name: Lily Pad Protoboard Small
+project_board_url: https://github.com/sparkfun/LilyPad_Protoboard_Small/blob/master/Hardware/LilyPad_Protoboard_Small.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9102'
+  title: LilyPad Protoboard Small
+  product_url: https://www.sparkfun.com/products/9102
+connector_overrides:
+  U$8:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+  U$9:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+  U$10:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+  U$3:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+  U$4:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+  U$5:
+    include: true
+    pins:
+      '1':
+        name: ALLNET
+        description: Shared prototyping net
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a8d376df549166ce7220b01a6c9b2240530dd95dee70611d4717e7846573a54f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4bb63348fecdb974afb792ae6e5c17b297396a546f509eb5f6e37a0d75186b89
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components: []
+  status: ready
+  width: 20.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 199.9945
+  - 138.5011
+  outline:
+  - - - 20.0
+      - 10.0
+    - - 19.9658
+      - 10.8258
+    - - 19.8636
+      - 11.6459
+    - - 19.694
+      - 12.4549
+    - - 19.4582
+      - 13.247
+    - - 19.1577
+      - 14.017
+    - - 18.7947
+      - 14.7595
+    - - 18.3717
+      - 15.4695
+    - - 17.8914
+      - 16.1421
+    - - 17.3572
+      - 16.7728
+    - - 16.7728
+      - 17.3572
+    - - 16.1421
+      - 17.8914
+    - - 15.4695
+      - 18.3717
+    - - 14.7595
+      - 18.7947
+    - - 14.017
+      - 19.1577
+    - - 13.247
+      - 19.4582
+    - - 12.4549
+      - 19.694
+    - - 11.6459
+      - 19.8636
+    - - 10.8258
+      - 19.9658
+    - - 10.0
+      - 20.0
+    - - 10.0
+      - 20.0
+    - - 9.1742
+      - 19.9658
+    - - 8.3541
+      - 19.8636
+    - - 7.5451
+      - 19.694
+    - - 6.753
+      - 19.4582
+    - - 5.983
+      - 19.1577
+    - - 5.2405
+      - 18.7947
+    - - 4.5305
+      - 18.3717
+    - - 3.8579
+      - 17.8914
+    - - 3.2272
+      - 17.3572
+    - - 2.6428
+      - 16.7728
+    - - 2.1086
+      - 16.1421
+    - - 1.6283
+      - 15.4695
+    - - 1.2053
+      - 14.7595
+    - - 0.8423
+      - 14.017
+    - - 0.5418
+      - 13.247
+    - - 0.306
+      - 12.4549
+    - - 0.1364
+      - 11.6459
+    - - 0.0342
+      - 10.8258
+    - - 0.0
+      - 10.0
+    - - 0.0
+      - 10.0
+    - - 0.0342
+      - 9.1742
+    - - 0.1364
+      - 8.3541
+    - - 0.306
+      - 7.5451
+    - - 0.5418
+      - 6.753
+    - - 0.8423
+      - 5.983
+    - - 1.2053
+      - 5.2405
+    - - 1.6283
+      - 4.5305
+    - - 2.1086
+      - 3.8579
+    - - 2.6428
+      - 3.2272
+    - - 3.2272
+      - 2.6428
+    - - 3.8579
+      - 2.1086
+    - - 4.5305
+      - 1.6283
+    - - 5.2405
+      - 1.2053
+    - - 5.983
+      - 0.8423
+    - - 6.753
+      - 0.5418
+    - - 7.5451
+      - 0.306
+    - - 8.3541
+      - 0.1364
+    - - 9.1742
+      - 0.0342
+    - - 10.0
+      - 0.0
+    - - 10.0
+      - 0.0
+    - - 10.8258
+      - 0.0342
+    - - 11.6459
+      - 0.1364
+    - - 12.4549
+      - 0.306
+    - - 13.247
+      - 0.5418
+    - - 14.017
+      - 0.8423
+    - - 14.7595
+      - 1.2053
+    - - 15.4695
+      - 1.6283
+    - - 16.1421
+      - 2.1086
+    - - 16.7728
+      - 2.6428
+    - - 17.3572
+      - 3.2272
+    - - 17.8914
+      - 3.8579
+    - - 18.3717
+      - 4.5305
+    - - 18.7947
+      - 5.2405
+    - - 19.1577
+      - 5.983
+    - - 19.4582
+      - 6.753
+    - - 19.694
+      - 7.5451
+    - - 19.8636
+      - 8.3541
+    - - 19.9658
+      - 9.1742
+    - - 20.0
+      - 10.0
+  holes: []
+  pins:
+  - reference: U$10
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 10.0
+    y: 2.4
+  - reference: U$4
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 16.604
+    y: 6.19
+  - reference: U$9
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 16.6
+    y: 13.8
+  - reference: U$3
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 3.396
+    y: 6.19
+  - reference: U$8
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 3.4
+    y: 13.8
+  - reference: U$5
+    pin: '1'
+    name: ALLNET
+    net: ALLNET
+    description: Shared prototyping net
+    side: front
+    x: 10.0
+    y: 17.62
+# END generated CAD

@@ -1,0 +1,183 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: adxl335_breakout
+project_github_user: sparkfun
+project_github_repository: ADXL335_Breakout
+project_github_url: https://github.com/sparkfun/ADXL335_Breakout
+project_git_url: https://github.com/sparkfun/ADXL335_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: ADXL335_Breakout
+project_file_path: Hardware/ADXL335_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adxl335_breakout
+taxonomy_7: current
+project_board: adxl335_breakout
+project_board_name: ADXL335 Breakout
+project_board_url: https://github.com/sparkfun/ADXL335_Breakout/blob/master/Hardware/ADXL335_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9a9a655408245db6cbeef378960b40afc39fd7f351f6b86397c21de66fa40fa9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e298a2af524f4e7d9e25f5ceb5e9f5a764af2dda66975d66bc670976f613b35f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U$4
+    value: ADXL335-PATRICK""
+    footprint: working-import-fps:ADXL335-P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SL1
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.24
+  - - - 0.0
+      - 15.24
+    - - 17.76
+      - 15.24
+  - - - 17.76
+      - 15.24
+    - - 17.78
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: U$7
+    role: locating
+    x: 15.24
+    y: 2.54
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 15.24
+    y: 12.7
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: SL1
+    pin: '1'
+    name: ST
+    net: ST
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: SL1
+    pin: '2'
+    name: ZOUT
+    net: ZOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: SL1
+    pin: '3'
+    name: YOUT
+    net: YOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: SL1
+    pin: '4'
+    name: XOUT
+    net: XOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: SL1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: SL1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 13.97
+# END generated CAD

@@ -1,0 +1,1054 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_midi_feather_wing_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-MIDI-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB
+project_git_url: https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit MIDI FeatherWing
+project_file_path: Adafruit MIDI FeatherWing
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the net for each pad. P$1 and P$2
+  are mechanical holes.
+- The host uses MIDI_RX and MIDI_TX. The mirrored header preserves the Eagle pad numbering. MT contacts on the DIN
+  sockets are shell lugs.
+- KiCad names MIDIIN and MIDIOUT as MIDIIN0 and MIDIOUT0. Each DIN footprint shares its centre with a 3.5 mm alternative,
+  X1 for input and X2 for output. Choose one footprint per port. The two pairs of jack contacts share the source
+  and sink nets. Of the two jack pad 1 contacts, X2 pad 1 is grounded and X1 pad 1 is isolated.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_midi_feather_wing
+taxonomy_7: current
+project_board: adafruit_midi_feather_wing
+project_board_name: Adafruit MIDI Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-MIDI-FeatherWing-PCB/blob/master/Adafruit%20MIDI%20FeatherWing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: No other PCB contact
+      '2':
+        name: 3V
+        description: Supply rail on 3.3V
+      '3':
+        name: AREF
+        description: No other PCB contact
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: No other PCB contact
+      '6':
+        name: A1
+        description: No other PCB contact
+      '7':
+        name: A2
+        description: No other PCB contact
+      '8':
+        name: A3
+        description: No other PCB contact
+      '9':
+        name: A4
+        description: No other PCB contact
+      '10':
+        name: A5
+        description: No other PCB contact
+      '11':
+        name: SCK
+        description: No other PCB contact
+      '12':
+        name: MOSI
+        description: No other PCB contact
+      '13':
+        name: MISO
+        description: No other PCB contact
+      '14':
+        name: RX
+        description: Receive MIDI via OK2
+      '15':
+        name: TX
+        description: Transmit MIDI via R4
+      '16':
+        name: NC
+        description: No other PCB contact
+      '17':
+        name: SDA
+        description: No other PCB contact
+      '18':
+        name: SCL
+        description: No other PCB contact
+      '19':
+        name: D5
+        description: No other PCB contact
+      '20':
+        name: D6
+        description: No other PCB contact
+      '21':
+        name: D9
+        description: No other PCB contact
+      '22':
+        name: D10
+        description: No other PCB contact
+      '23':
+        name: D11
+        description: No other PCB contact
+      '24':
+        name: D12
+        description: No other PCB contact
+      '25':
+        name: D13
+        description: No other PCB contact
+      '26':
+        name: USB
+        description: No other PCB contact
+      '27':
+        name: EN
+        description: No other PCB contact
+      '28':
+        name: VBAT
+        description: No other PCB contact
+  MIDIIN0:
+    include: true
+    pins:
+      '1':
+        name: NC
+        description: Unused DIN contact
+      '2':
+        name: NC
+        description: Unused DIN contact
+      '3':
+        name: NC
+        description: Unused DIN contact
+      '4':
+        name: IN_SOURCE
+        description: MIDI IN current source
+      '5':
+        name: IN_SINK
+        description: MIDI IN current sink
+      PE:
+        name: Mount
+        description: Isolated shell lug
+      PE1:
+        name: Mount
+        description: Isolated shell lug
+      PE2:
+        name: Mount
+        description: Isolated shell lug
+      PE@:
+        name: Mount
+        description: Isolated shell lug
+  MIDIOUT0:
+    include: true
+    pins:
+      '1':
+        name: NC
+        description: Unused DIN contact
+      '2':
+        name: GND
+        description: Ground connection
+      '3':
+        name: NC
+        description: Unused DIN contact
+      '4':
+        name: OUT_SOURCE
+        description: MIDI OUT current source
+      '5':
+        name: OUT_SINK
+        description: MIDI OUT current sink
+      PE:
+        name: GND
+        description: Grounded shell lug
+      PE1:
+        name: Mount
+        description: Isolated shell lug
+      PE2:
+        name: Mount
+        description: Isolated shell lug
+      PE@:
+        name: GND
+        description: Grounded shell lug
+  X1:
+    include: true
+    pins:
+      '1':
+        name: NC
+        description: Isolated input contact
+      '3':
+        name: IN_SOURCE
+        description: 3.5 mm MIDI IN current source
+      '4':
+        name: IN_SINK
+        description: 3.5 mm MIDI IN current sink
+      '5':
+        name: IN_SINK
+        description: 3.5 mm MIDI IN current sink
+      '2':
+        name: IN_SOURCE
+        description: 3.5 mm MIDI IN current source
+  X2:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Output ground
+      '3':
+        name: OUT_SOURCE
+        description: 3.5 mm MIDI OUT current source
+      '4':
+        name: OUT_SINK
+        description: 3.5 mm MIDI OUT current sink
+      '5':
+        name: OUT_SINK
+        description: 3.5 mm MIDI OUT current sink
+      '2':
+        name: OUT_SOURCE
+        description: 3.5 mm MIDI OUT current source
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 82c927966ea1e92e4225b6d95e019664545ee57322d621d081376904ae758c6c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3289785bcf0a7221843cea8f6d2ac134ad0cea87158c0feafd51ed0558efe83e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: '220'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: R4
+    value: '10'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: D3
+    value: BLUE
+    footprint: working-import-fps:CHIPLED_0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: D2
+    value: BLUE
+    footprint: working-import-fps:CHIPLED_0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: R5
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R1
+    value: '33'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33_ohm
+    candidate: null
+  - reference: R3
+    value: '470'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470_ohm
+    candidate: null
+  - reference: OK2
+    value: H11L1MS
+    footprint: working-import-fps:DIL6-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R6
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: MS1
+    value: FEATHERWING_NODIM
+    footprint: working-import-fps:FEATHERWING_NODIM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MIDIOUT0
+    value: DIN_5
+    footprint: working-import-fps:CP-2350
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: 3.5mm
+    footprint: working-import-fps:STX3100
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X2
+    value: 3.5mm
+    footprint: working-import-fps:STX3100
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MIDIIN0
+    value: DIN_5
+    footprint: working-import-fps:CP-2350
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 184.5945
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 2.54
+  holes:
+  - reference: MS1
+    role: locating
+    x: 2.54
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 48.26
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 48.26
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: X1
+    role: locating
+    x: 41.168
+    y: 8.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 31.168
+    y: 8.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 36.168
+    y: 13.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: X2
+    role: locating
+    x: 19.832
+    y: 8.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: X2
+    role: locating
+    x: 9.832
+    y: 8.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: X2
+    role: locating
+    x: 14.832
+    y: 13.415
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  pins:
+  - reference: MS1
+    pin: '1'
+    name: '!RESET'
+    net: RESET
+    description: No other PCB contact
+    side: back
+    x: 44.45
+    y: 21.59
+  - reference: MS1
+    pin: '2'
+    name: 3V
+    net: 3.3V
+    description: Supply rail on 3.3V
+    side: back
+    x: 41.91
+    y: 21.59
+  - reference: MS1
+    pin: '3'
+    name: AREF
+    net: AREF
+    description: No other PCB contact
+    side: back
+    x: 39.37
+    y: 21.59
+  - reference: MS1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 36.83
+    y: 21.59
+  - reference: MS1
+    pin: '5'
+    name: A0
+    net: A
+    description: No other PCB contact
+    side: back
+    x: 34.29
+    y: 21.59
+  - reference: MS1
+    pin: '6'
+    name: A1
+    net: B
+    description: No other PCB contact
+    side: back
+    x: 31.75
+    y: 21.59
+  - reference: MS1
+    pin: '7'
+    name: A2
+    net: C
+    description: No other PCB contact
+    side: back
+    x: 29.21
+    y: 21.59
+  - reference: MS1
+    pin: '8'
+    name: A3
+    net: D
+    description: No other PCB contact
+    side: back
+    x: 26.67
+    y: 21.59
+  - reference: MS1
+    pin: '9'
+    name: A4
+    net: E
+    description: No other PCB contact
+    side: back
+    x: 24.13
+    y: 21.59
+  - reference: MS1
+    pin: '10'
+    name: A5
+    net: F
+    description: No other PCB contact
+    side: back
+    x: 21.59
+    y: 21.59
+  - reference: MS1
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: No other PCB contact
+    side: back
+    x: 19.05
+    y: 21.59
+  - reference: MS1
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: No other PCB contact
+    side: back
+    x: 16.51
+    y: 21.59
+  - reference: MS1
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: No other PCB contact
+    side: back
+    x: 13.97
+    y: 21.59
+  - reference: MS1
+    pin: '14'
+    name: RX
+    net: MIDI_RX
+    description: Receive MIDI via OK2
+    side: back
+    x: 11.43
+    y: 21.59
+  - reference: MS1
+    pin: '15'
+    name: TX
+    net: MIDI_TX
+    description: Transmit MIDI via R4
+    side: back
+    x: 8.89
+    y: 21.59
+  - reference: MS1
+    pin: '16'
+    name: NC
+    net: G
+    description: No other PCB contact
+    side: back
+    x: 6.35
+    y: 21.59
+  - reference: MS1
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: No other PCB contact
+    side: back
+    x: 6.35
+    y: 1.27
+  - reference: MS1
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: No other PCB contact
+    side: back
+    x: 8.89
+    y: 1.27
+  - reference: MS1
+    pin: '19'
+    name: D5
+    net: H
+    description: No other PCB contact
+    side: back
+    x: 11.43
+    y: 1.27
+  - reference: MS1
+    pin: '20'
+    name: D6
+    net: I
+    description: No other PCB contact
+    side: back
+    x: 13.97
+    y: 1.27
+  - reference: MS1
+    pin: '21'
+    name: D9
+    net: J
+    description: No other PCB contact
+    side: back
+    x: 16.51
+    y: 1.27
+  - reference: MS1
+    pin: '22'
+    name: D10
+    net: K
+    description: No other PCB contact
+    side: back
+    x: 19.05
+    y: 1.27
+  - reference: MS1
+    pin: '23'
+    name: D11
+    net: L
+    description: No other PCB contact
+    side: back
+    x: 21.59
+    y: 1.27
+  - reference: MS1
+    pin: '24'
+    name: D12
+    net: M
+    description: No other PCB contact
+    side: back
+    x: 24.13
+    y: 1.27
+  - reference: MS1
+    pin: '25'
+    name: D13
+    net: N
+    description: No other PCB contact
+    side: back
+    x: 26.67
+    y: 1.27
+  - reference: MS1
+    pin: '26'
+    name: USB
+    net: USB
+    description: No other PCB contact
+    side: back
+    x: 29.21
+    y: 1.27
+  - reference: MS1
+    pin: '27'
+    name: EN
+    net: EN
+    description: No other PCB contact
+    side: back
+    x: 31.75
+    y: 1.27
+  - reference: MS1
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: No other PCB contact
+    side: back
+    x: 34.29
+    y: 1.27
+  - reference: MIDIOUT0
+    pin: '1'
+    name: NC
+    net: ''
+    description: Unused DIN contact
+    side: back
+    x: 22.232
+    y: 15.715
+  - reference: MIDIOUT0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground connection
+    side: back
+    x: 14.732
+    y: 15.715
+  - reference: MIDIOUT0
+    pin: '3'
+    name: NC
+    net: ''
+    description: Unused DIN contact
+    side: back
+    x: 7.232
+    y: 15.715
+  - reference: MIDIOUT0
+    pin: '4'
+    name: OUT_SOURCE
+    net: OUT_SOURCE
+    description: MIDI OUT current source
+    side: back
+    x: 19.732
+    y: 18.215
+  - reference: MIDIOUT0
+    pin: '5'
+    name: OUT_SINK
+    net: OUT_SINK
+    description: MIDI OUT current sink
+    side: back
+    x: 9.732
+    y: 18.215
+  - reference: MIDIOUT0
+    pin: PE
+    name: GND
+    net: GND
+    description: Grounded shell lug
+    side: back
+    x: 12.232
+    y: 5.715
+  - reference: MIDIOUT0
+    pin: PE1
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 9.732
+    y: 5.715
+  - reference: MIDIOUT0
+    pin: PE2
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 19.732
+    y: 5.715
+  - reference: MIDIOUT0
+    pin: PE@
+    name: GND
+    net: GND
+    description: Grounded shell lug
+    side: back
+    x: 17.232
+    y: 5.715
+  - reference: X1
+    pin: '1'
+    name: NC
+    net: ''
+    description: Isolated input contact
+    side: back
+    x: 36.168
+    y: 8.415
+  - reference: X1
+    pin: '2'
+    name: IN_SOURCE
+    net: IN_SOURCE
+    description: 3.5 mm MIDI IN current source
+    side: back
+    x: 31.068
+    y: 13.415
+  - reference: X1
+    pin: '3'
+    name: IN_SOURCE
+    net: IN_SOURCE
+    description: 3.5 mm MIDI IN current source
+    side: back
+    x: 33.768
+    y: 13.415
+  - reference: X1
+    pin: '4'
+    name: IN_SINK
+    net: IN_SINK
+    description: 3.5 mm MIDI IN current sink
+    side: back
+    x: 38.568
+    y: 13.415
+  - reference: X1
+    pin: '5'
+    name: IN_SINK
+    net: IN_SINK
+    description: 3.5 mm MIDI IN current sink
+    side: back
+    x: 41.268
+    y: 13.415
+  - reference: X2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Output ground
+    side: back
+    x: 14.832
+    y: 8.415
+  - reference: X2
+    pin: '2'
+    name: OUT_SOURCE
+    net: OUT_SOURCE
+    description: 3.5 mm MIDI OUT current source
+    side: back
+    x: 9.732
+    y: 13.415
+  - reference: X2
+    pin: '3'
+    name: OUT_SOURCE
+    net: OUT_SOURCE
+    description: 3.5 mm MIDI OUT current source
+    side: back
+    x: 12.432
+    y: 13.415
+  - reference: X2
+    pin: '4'
+    name: OUT_SINK
+    net: OUT_SINK
+    description: 3.5 mm MIDI OUT current sink
+    side: back
+    x: 17.232
+    y: 13.415
+  - reference: X2
+    pin: '5'
+    name: OUT_SINK
+    net: OUT_SINK
+    description: 3.5 mm MIDI OUT current sink
+    side: back
+    x: 19.932
+    y: 13.415
+  - reference: MIDIIN0
+    pin: '1'
+    name: NC
+    net: ''
+    description: Unused DIN contact
+    side: back
+    x: 43.568
+    y: 15.715
+  - reference: MIDIIN0
+    pin: '2'
+    name: NC
+    net: ''
+    description: Unused DIN contact
+    side: back
+    x: 36.068
+    y: 15.715
+  - reference: MIDIIN0
+    pin: '3'
+    name: NC
+    net: ''
+    description: Unused DIN contact
+    side: back
+    x: 28.568
+    y: 15.715
+  - reference: MIDIIN0
+    pin: '4'
+    name: IN_SOURCE
+    net: IN_SOURCE
+    description: MIDI IN current source
+    side: back
+    x: 41.068
+    y: 18.215
+  - reference: MIDIIN0
+    pin: '5'
+    name: IN_SINK
+    net: IN_SINK
+    description: MIDI IN current sink
+    side: back
+    x: 31.068
+    y: 18.215
+  - reference: MIDIIN0
+    pin: PE
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 33.568
+    y: 5.715
+  - reference: MIDIIN0
+    pin: PE1
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 31.068
+    y: 5.715
+  - reference: MIDIIN0
+    pin: PE2
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 41.068
+    y: 5.715
+  - reference: MIDIIN0
+    pin: PE@
+    name: Mount
+    net: ''
+    description: Isolated shell lug
+    side: back
+    x: 38.568
+    y: 5.715
+# END generated CAD

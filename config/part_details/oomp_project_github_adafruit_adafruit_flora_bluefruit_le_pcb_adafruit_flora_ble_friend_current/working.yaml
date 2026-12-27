@@ -1,0 +1,374 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_flora_bluefruit_le_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Flora-Bluefruit-LE-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Flora-Bluefruit-LE-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Flora-Bluefruit-LE-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Flora BLE Friend
+project_file_path: Adafruit Flora BLE Friend
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_flora_ble_friend
+taxonomy_7: current
+project_board: adafruit_flora_ble_friend
+project_board_name: Adafruit Flora BLE Friend
+project_board_url: https://github.com/adafruit/Adafruit-Flora-Bluefruit-LE-PCB/blob/master/Adafruit%20Flora%20BLE%20Friend.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '2487'
+  title: Adafruit Flora Bluefruit LE
+  product_url: https://www.adafruit.com/product/2487
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fd9aab270934797100e9ce64cdcc96dc866df99c58e4903e80135166a3d31533
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4a4cd12033a6284c387d3507b1f4f0c61ee645ab24fd78ba95b4e34640061f6f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 2K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: R4
+    value: 2K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: U1
+    value: MBT40
+    footprint: working-import-fps:BLE_MODULE_RAYTAC_MDBT40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: EG1319
+    footprint: working-import-fps:EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: DFU0
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: BLUE
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_blue
+    candidate: null
+  - reference: R1
+    value: 2K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 32.768kHz (535-9166-2-ND)
+    footprint: working-import-fps:CRYSTAL_CYL_2X6MM_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 194.7545
+  - 133.2611
+  outline:
+  - - - 0.0
+      - 15.24
+    - - 0.0521
+      - 13.9815
+    - - 0.2079
+      - 12.7316
+    - - 0.4663
+      - 11.4988
+    - - 0.8257
+      - 10.2916
+    - - 1.2836
+      - 9.1182
+    - - 1.8368
+      - 7.9866
+    - - 2.4816
+      - 6.9045
+    - - 3.2135
+      - 5.8794
+    - - 4.0276
+      - 4.9182
+    - - 4.9182
+      - 4.0276
+    - - 5.8794
+      - 3.2135
+    - - 6.9045
+      - 2.4816
+    - - 7.9866
+      - 1.8368
+    - - 9.1182
+      - 1.2836
+    - - 10.2916
+      - 0.8257
+    - - 11.4988
+      - 0.4663
+    - - 12.7316
+      - 0.2079
+    - - 13.9815
+      - 0.0521
+    - - 15.24
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 16.4985
+      - 0.0521
+    - - 17.7484
+      - 0.2079
+    - - 18.9812
+      - 0.4663
+    - - 20.1884
+      - 0.8257
+    - - 21.3618
+      - 1.2836
+    - - 22.4934
+      - 1.8368
+    - - 23.5755
+      - 2.4816
+    - - 24.6006
+      - 3.2135
+    - - 25.5618
+      - 4.0276
+    - - 26.4524
+      - 4.9182
+    - - 27.2665
+      - 5.8794
+    - - 27.9984
+      - 6.9045
+    - - 28.6432
+      - 7.9866
+    - - 29.1964
+      - 9.1182
+    - - 29.6543
+      - 10.2916
+    - - 30.0137
+      - 11.4988
+    - - 30.2721
+      - 12.7316
+    - - 30.4279
+      - 13.9815
+    - - 30.48
+      - 15.24
+  - - - 15.24
+      - 30.48
+    - - 13.9815
+      - 30.4279
+    - - 12.7316
+      - 30.2721
+    - - 11.4988
+      - 30.0137
+    - - 10.2916
+      - 29.6543
+    - - 9.1182
+      - 29.1964
+    - - 7.9866
+      - 28.6432
+    - - 6.9045
+      - 27.9984
+    - - 5.8794
+      - 27.2665
+    - - 4.9182
+      - 26.4524
+    - - 4.0276
+      - 25.5618
+    - - 3.2135
+      - 24.6006
+    - - 2.4816
+      - 23.5755
+    - - 1.8368
+      - 22.4934
+    - - 1.2836
+      - 21.3618
+    - - 0.8257
+      - 20.1884
+    - - 0.4663
+      - 18.9812
+    - - 0.2079
+      - 17.7484
+    - - 0.0521
+      - 16.4985
+    - - 0.0
+      - 15.24
+  - - - 30.48
+      - 15.24
+    - - 30.4279
+      - 16.4985
+    - - 30.2721
+      - 17.7484
+    - - 30.0137
+      - 18.9812
+    - - 29.6543
+      - 20.1884
+    - - 29.1964
+      - 21.3618
+    - - 28.6432
+      - 22.4934
+    - - 27.9984
+      - 23.5755
+    - - 27.2665
+      - 24.6006
+    - - 26.4524
+      - 25.5618
+    - - 25.5618
+      - 26.4524
+    - - 24.6006
+      - 27.2665
+    - - 23.5755
+      - 27.9984
+    - - 22.4934
+      - 28.6432
+    - - 21.3618
+      - 29.1964
+    - - 20.1884
+      - 29.6543
+    - - 18.9812
+      - 30.0137
+    - - 17.7484
+      - 30.2721
+    - - 16.4985
+      - 30.4279
+    - - 15.24
+      - 30.48
+  holes:
+  - reference: U1
+    role: locating
+    x: 17.44
+    y: 6.345
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 25.273
+    y: 14.2
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 25.273
+    y: 11.2
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: RX0
+    pin: P$1
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: front
+    x: 10.414
+    y: 26.797
+  - reference: GND0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.556
+    y: 19.939
+  - reference: UNK3V3IN0
+    pin: P$1
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 26.924
+    y: 19.939
+  - reference: TX0
+    pin: P$1
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: front
+    x: 20.066
+    y: 26.797
+  - reference: TP1
+    pin: P$1
+    name: MODE
+    net: MODE
+    description: PCB net, function unverified
+    side: front
+    x: 3.556
+    y: 10.541
+# END generated CAD

@@ -1,0 +1,476 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: femto_buck
+project_github_user: sparkfun
+project_github_repository: FemtoBuck
+project_github_url: https://github.com/sparkfun/FemtoBuck
+project_git_url: https://github.com/sparkfun/FemtoBuck.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: femtobuck
+project_file_path: hardware/femtobuck
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: femtobuck
+taxonomy_7: current
+project_board: femtobuck
+project_board_name: femtobuck
+project_board_url: https://github.com/sparkfun/FemtoBuck/blob/master/hardware/femtobuck.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c8091656719cbe7258f72d8e8be34251ec6c6c0587a085f214475b3778277ecb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1696375e433a6bdfbde329a7428449d26e6c89279b3682edb9600a4e8c465f78
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: M02PTH
+    footprint: working-import-fps:1X02@1
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: CH1
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: L1
+    value: 33µH/±20%/1.4A
+    footprint: working-import-fps:SRN6045
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:1206-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 2.2uF
+    footprint: working-import-fps:1206-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_2_2_micro_farad
+    candidate: null
+  - reference: R1
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: D1
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SJ2
+    value: NO Jumper
+    footprint: working-import-fps:SMT-JUMPER_2_NO_NO-SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AL8860
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.16
+  height: 37.455
+  thickness: 1.6
+  origin:
+  - 204.9145
+  - 129.7736
+  outline:
+  - - - 0.0
+      - 1.26
+    - - 0.0
+      - 1.895
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 1.895
+    - - 0.254
+      - 2.149
+  - - - 0.0
+      - 5.705
+    - - 0.0
+      - 31.105
+  - - - 0.0
+      - 31.105
+    - - 0.254
+      - 31.359
+  - - - 0.0
+      - 34.915
+    - - 0.0
+      - 36.185
+  - - - 0.254
+      - 2.149
+    - - 1.27
+      - 2.149
+  - - - 0.254
+      - 5.451
+    - - 0.0
+      - 5.705
+  - - - 0.254
+      - 31.359
+    - - 1.27
+      - 31.359
+  - - - 0.254
+      - 34.661
+    - - 0.0
+      - 34.915
+  - - - 1.27
+      - 2.149
+    - - 1.27
+      - 5.451
+  - - - 1.27
+      - 5.451
+    - - 0.254
+      - 5.451
+  - - - 1.27
+      - 31.359
+    - - 1.27
+      - 34.661
+  - - - 1.27
+      - 34.661
+    - - 0.254
+      - 34.661
+  - - - 1.27
+      - 37.455
+    - - 1.27
+      - 37.455
+    - - 1.1651
+      - 37.4507
+    - - 1.061
+      - 37.4377
+    - - 0.9582
+      - 37.4161
+    - - 0.8576
+      - 37.3862
+    - - 0.7598
+      - 37.348
+    - - 0.6655
+      - 37.3019
+    - - 0.5754
+      - 37.2482
+    - - 0.4899
+      - 37.1872
+    - - 0.4099
+      - 37.1194
+    - - 0.3356
+      - 37.0451
+    - - 0.2678
+      - 36.9651
+    - - 0.2068
+      - 36.8796
+    - - 0.1531
+      - 36.7895
+    - - 0.107
+      - 36.6952
+    - - 0.0688
+      - 36.5974
+    - - 0.0389
+      - 36.4968
+    - - 0.0173
+      - 36.394
+    - - 0.0043
+      - 36.2899
+    - - 0.0
+      - 36.185
+    - - 0.0
+      - 36.185
+  - - - 1.27
+      - 37.455
+    - - 8.8775
+      - 37.455
+  - - - 8.8775
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 8.8775
+      - 0.0
+    - - 8.8775
+      - 0.0
+    - - 8.9824
+      - 0.0043
+    - - 9.0865
+      - 0.0173
+    - - 9.1893
+      - 0.0389
+    - - 9.2899
+      - 0.0688
+    - - 9.3877
+      - 0.107
+    - - 9.482
+      - 0.1531
+    - - 9.5721
+      - 0.2068
+    - - 9.6576
+      - 0.2678
+    - - 9.7376
+      - 0.3356
+    - - 9.8119
+      - 0.4099
+    - - 9.8797
+      - 0.4899
+    - - 9.9407
+      - 0.5754
+    - - 9.9944
+      - 0.6655
+    - - 10.0405
+      - 0.7598
+    - - 10.0787
+      - 0.8576
+    - - 10.1086
+      - 0.9582
+    - - 10.1302
+      - 1.061
+    - - 10.1432
+      - 1.1651
+    - - 10.1475
+      - 1.27
+    - - 10.1475
+      - 1.27
+  - - - 8.89
+      - 2.149
+    - - 8.89
+      - 5.451
+  - - - 8.89
+      - 5.451
+    - - 9.906
+      - 5.451
+  - - - 8.89
+      - 31.359
+    - - 8.89
+      - 34.661
+  - - - 8.89
+      - 34.661
+    - - 9.906
+      - 34.661
+  - - - 9.906
+      - 2.149
+    - - 8.89
+      - 2.149
+  - - - 9.906
+      - 5.451
+    - - 10.16
+      - 5.705
+  - - - 9.906
+      - 31.359
+    - - 8.89
+      - 31.359
+  - - - 9.906
+      - 34.661
+    - - 10.16
+      - 34.915
+  - - - 10.1475
+      - 36.185
+    - - 10.1475
+      - 36.185
+    - - 10.1432
+      - 36.2899
+    - - 10.1302
+      - 36.394
+    - - 10.1086
+      - 36.4968
+    - - 10.0787
+      - 36.5974
+    - - 10.0405
+      - 36.6952
+    - - 9.9944
+      - 36.7895
+    - - 9.9407
+      - 36.8796
+    - - 9.8797
+      - 36.9651
+    - - 9.8119
+      - 37.0451
+    - - 9.7376
+      - 37.1194
+    - - 9.6576
+      - 37.1872
+    - - 9.5721
+      - 37.2482
+    - - 9.482
+      - 37.3019
+    - - 9.3877
+      - 37.348
+    - - 9.2899
+      - 37.3862
+    - - 9.1893
+      - 37.4161
+    - - 9.0865
+      - 37.4377
+    - - 8.9824
+      - 37.4507
+    - - 8.8775
+      - 37.455
+    - - 8.8775
+      - 37.455
+  - - - 10.16
+      - 1.26
+    - - 10.16
+      - 1.895
+  - - - 10.16
+      - 1.895
+    - - 9.906
+      - 2.149
+  - - - 10.16
+      - 5.705
+    - - 10.16
+      - 31.105
+  - - - 10.16
+      - 31.105
+    - - 9.906
+      - 31.359
+  - - - 10.16
+      - 34.915
+    - - 10.16
+      - 36.185
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: OUT+
+    net: OUT+
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 32.375
+  - reference: JP2
+    pin: '2'
+    name: OUT-
+    net: OUT-
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 32.375
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 6.975
+  - reference: JP1
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 6.975
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 6.975
+  - reference: JP1
+    pin: '4'
+    name: CTRL_CH1
+    net: CTRL_CH1
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 6.975
+# END generated CAD

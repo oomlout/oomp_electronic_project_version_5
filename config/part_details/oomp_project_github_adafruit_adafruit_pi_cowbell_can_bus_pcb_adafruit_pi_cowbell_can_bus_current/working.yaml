@@ -1,0 +1,689 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pi_cowbell_can_bus_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-PiCowbell-CAN-Bus-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PiCowbell-CAN-Bus-PCB
+project_git_url: https://github.com/adafruit/Adafruit-PiCowbell-CAN-Bus-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit PiCowbell CAN Bus
+project_file_path: Adafruit PiCowbell CAN Bus
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pi_cowbell_can_bus
+taxonomy_7: current
+project_board: adafruit_pi_cowbell_can_bus
+project_board_name: Adafruit Pi Cowbell CAN Bus
+project_board_url: https://github.com/adafruit/Adafruit-PiCowbell-CAN-Bus-PCB/blob/main/Adafruit%20PiCowbell%20CAN%20Bus.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d51f660a853731f93e88e13a7b0b6d5b4da6e66637b473b81ee2e7b632fd43d1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dfc8ede6538f77fb7dd1a579756198e9a9d47aa45df610700fbb87ad277d5226
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: RKB2
+    footprint: working-import-fps:BTN_RKB2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C6
+    value: 47pF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_pico_farad
+    candidate: null
+  - reference: IC2
+    value: MCP2515/ST
+    footprint: working-import-fps:SSOP20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X20_ROUND_70MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: IC1
+    value: TJA1051T/3
+    footprint: working-import-fps:SOIC8_150MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X04_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: CB1
+    value: PICOWBELL_THM
+    footprint: working-import-fps:PICOWBELL_THM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X20_ROUND_70MIL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: PESD1CAN
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C14
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C8
+    value: 15pF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_15_pico_farad
+    candidate: null
+  - reference: U1
+    value: AP3602
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 15pF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_15_pico_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C5
+    value: 47pF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_pico_farad
+    candidate: null
+  - reference: R4
+    value: '120'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120_ohm
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 16MHz 9pF
+    footprint: working-import-fps:CRYSTAL_3.2X2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CAN0
+    value: 3.5mm
+    footprint: working-import-fps:TERMBLOCK_1X3-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 52.07
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 183.9595
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 52.07
+      - 0.0
+  - - - 0.0
+      - 20.32
+    - - 0.0
+      - 0.0
+  - - - 52.07
+      - 0.0
+    - - 52.07
+      - 20.32
+  - - - 52.07
+      - 20.32
+    - - 0.0
+      - 20.32
+  holes:
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.175
+    y: 5.715
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 43.18
+    y: 12.7
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 43.18
+    y: 7.62
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 3.175
+    y: 14.605
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 3.81
+  - reference: JP2
+    pin: '2'
+    name: VSYS
+    net: VSYS
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 3.81
+  - reference: JP2
+    pin: '4'
+    name: ~{EN}
+    net: ~{EN}
+    description: Enable (inferred)
+    side: front
+    x: 9.525
+    y: 3.81
+  - reference: JP2
+    pin: '5'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 3.81
+  - reference: JP2
+    pin: '6'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 3.81
+  - reference: JP2
+    pin: '7'
+    name: AD2
+    net: AD2
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 3.81
+  - reference: JP2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 3.81
+  - reference: JP2
+    pin: '9'
+    name: AD1
+    net: AD1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 3.81
+  - reference: JP2
+    pin: '10'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 3.81
+  - reference: JP2
+    pin: '11'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 27.305
+    y: 3.81
+  - reference: JP2
+    pin: '12'
+    name: IO22
+    net: IO22
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 3.81
+  - reference: JP2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 3.81
+  - reference: JP2
+    pin: '14'
+    name: CAN_INT_DEFAULT
+    net: CAN_INT_DEFAULT
+    description: Interrupt (inferred)
+    side: front
+    x: 34.925
+    y: 3.81
+  - reference: JP2
+    pin: '15'
+    name: CAN_CS_DEFAULT
+    net: CAN_CS_DEFAULT
+    description: Chip select (inferred)
+    side: front
+    x: 37.465
+    y: 3.81
+  - reference: JP2
+    pin: '16'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 40.005
+    y: 3.81
+  - reference: JP2
+    pin: '17'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 42.545
+    y: 3.81
+  - reference: JP2
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 3.81
+  - reference: JP2
+    pin: '19'
+    name: IO17
+    net: IO17
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 3.81
+  - reference: JP2
+    pin: '20'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 50.165
+    y: 3.81
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.054
+    y: 8.66
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.054
+    y: 9.66
+  - reference: CONN1
+    pin: '3'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 5.054
+    y: 10.66
+  - reference: CONN1
+    pin: '4'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 5.054
+    y: 11.66
+  - reference: CONN1
+    pin: MT1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.154
+    y: 7.36
+  - reference: CONN1
+    pin: MT2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.154
+    y: 12.96
+  - reference: JP5
+    pin: '1'
+    name: ~{CAN_INT}
+    net: ~{CAN_INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 12.192
+    y: 6.35
+  - reference: JP5
+    pin: '2'
+    name: CAN_CS
+    net: CAN_CS
+    description: Chip select (inferred)
+    side: front
+    x: 12.192
+    y: 8.89
+  - reference: JP5
+    pin: '3'
+    name: CAN_RESET
+    net: CAN_RESET
+    description: Reset (inferred)
+    side: front
+    x: 12.192
+    y: 11.43
+  - reference: JP5
+    pin: '4'
+    name: SILENT
+    net: SILENT
+    description: PCB net, function unverified
+    side: front
+    x: 12.192
+    y: 13.97
+  - reference: JP1
+    pin: '1'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 16.51
+  - reference: JP1
+    pin: '2'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 4.445
+    y: 16.51
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 16.51
+  - reference: JP1
+    pin: '4'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 16.51
+  - reference: JP1
+    pin: '5'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 16.51
+  - reference: JP1
+    pin: '6'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 16.51
+  - reference: JP1
+    pin: '7'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 17.145
+    y: 16.51
+  - reference: JP1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 16.51
+  - reference: JP1
+    pin: '9'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 16.51
+  - reference: JP1
+    pin: '10'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 16.51
+  - reference: JP1
+    pin: '11'
+    name: IO8
+    net: IO8
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 16.51
+  - reference: JP1
+    pin: '12'
+    name: IO9
+    net: IO9
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 16.51
+  - reference: JP1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 16.51
+  - reference: JP1
+    pin: '14'
+    name: IO10
+    net: IO10
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 16.51
+  - reference: JP1
+    pin: '15'
+    name: IO11
+    net: IO11
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 16.51
+  - reference: JP1
+    pin: '16'
+    name: IO12
+    net: IO12
+    description: PCB net, function unverified
+    side: front
+    x: 40.005
+    y: 16.51
+  - reference: JP1
+    pin: '17'
+    name: IO13
+    net: IO13
+    description: PCB net, function unverified
+    side: front
+    x: 42.545
+    y: 16.51
+  - reference: JP1
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.085
+    y: 16.51
+  - reference: JP1
+    pin: '19'
+    name: IO14
+    net: IO14
+    description: PCB net, function unverified
+    side: front
+    x: 47.625
+    y: 16.51
+  - reference: JP1
+    pin: '20'
+    name: IO15
+    net: IO15
+    description: PCB net, function unverified
+    side: front
+    x: 50.165
+    y: 16.51
+# END generated CAD

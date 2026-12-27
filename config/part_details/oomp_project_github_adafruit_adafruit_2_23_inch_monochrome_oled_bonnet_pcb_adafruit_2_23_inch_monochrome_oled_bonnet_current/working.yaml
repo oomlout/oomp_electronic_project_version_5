@@ -1,0 +1,886 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_2_23_inch_monochrome_oled_bonnet_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-2.23-inch-Monochrome-OLED-Bonnet-PCB
+project_github_url: https://github.com/adafruit/Adafruit-2.23-inch-Monochrome-OLED-Bonnet-PCB
+project_git_url: https://github.com/adafruit/Adafruit-2.23-inch-Monochrome-OLED-Bonnet-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 2.23-inch Monochrome OLED Bonnet
+project_file_path: Adafruit 2.23-inch Monochrome OLED Bonnet
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- RPI1 uses the PI_BONNET_SMT footprint. The Eagle board and schematic agree on 40 mapped lands. Pads 41 and 42
+  are isolated round copper marks without schematic pins.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_2_23_inch_monochrome_oled_bonnet
+taxonomy_7: current
+project_board: adafruit_2_23_inch_monochrome_oled_bonnet
+project_board_name: Adafruit 2.23 inch Monochrome OLED Bonnet
+project_board_url: https://github.com/adafruit/Adafruit-2.23-inch-Monochrome-OLED-Bonnet-PCB/blob/master/Adafruit%202.23-inch%20Monochrome%20OLED%20Bonnet.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        name: 3.3V
+        description: 3.3 V supply
+      '2':
+        name: 5.0V
+        description: Local header pads only
+      '3':
+        name: SDA
+        description: SDA to CONN1.3
+      '4':
+        name: 5.0V
+        description: Local header pads only
+      '6':
+        name: GND
+        description: Ground return
+      '5':
+        name: SCL
+        description: SCL to CONN1.4
+      '8':
+        name: TXD
+        description: No PCB connection
+      '7':
+        name: RST
+        description: Host GPIO4, net RST to IC1.2
+      '10':
+        name: RXD
+        description: No PCB connection
+      '9':
+        name: GND
+        description: Ground return
+      '12':
+        name: GPIO18
+        description: No PCB connection
+      '11':
+        name: GPIO17
+        description: No PCB connection
+      '14':
+        name: GND
+        description: Ground return
+      '13':
+        name: GPIO27
+        description: No PCB connection
+      '16':
+        name: GPIO23
+        description: No PCB connection
+      '15':
+        name: GPIO22
+        description: No PCB connection
+      '18':
+        name: GPIO24
+        description: No PCB connection
+      '17':
+        name: 3.3V
+        description: 3.3 V supply
+      '20':
+        name: GND
+        description: Ground return
+      '19':
+        name: MOSI
+        description: No PCB connection
+      '22':
+        name: GPIO25
+        description: No PCB connection
+      '21':
+        name: MISO
+        description: No PCB connection
+      '24':
+        name: CE0
+        description: No PCB connection
+      '23':
+        name: SCLK
+        description: No PCB connection
+      '26':
+        name: CE1
+        description: No PCB connection
+      '25':
+        name: GND
+        description: Ground return
+      '28':
+        name: EECLK
+        description: No PCB connection
+      '27':
+        name: EEDATA
+        description: No PCB connection
+      '30':
+        name: GND
+        description: Ground return
+      '29':
+        name: GPIO5
+        description: No PCB connection
+      '32':
+        name: GPIO12
+        description: No PCB connection
+      '31':
+        name: GPIO6
+        description: No PCB connection
+      '34':
+        name: GND
+        description: Ground return
+      '33':
+        name: GPIO13
+        description: No PCB connection
+      '36':
+        name: GPIO16
+        description: No PCB connection
+      '35':
+        name: GPIO19
+        description: No PCB connection
+      '38':
+        name: GPIO20
+        description: No PCB connection
+      '37':
+        name: GPIO26
+        description: No PCB connection
+      '40':
+        name: GPIO21
+        description: No PCB connection
+      '39':
+        name: GND
+        description: Ground return
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 250c32c23cd1a265d112ffca87d9208a58c49960ec7df1f2899a16ab1a885ebd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dd67d8d47e1e304193071d7ced817f470ece513889b4d96efbca7ef89363af06
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$33
+    value: 2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED
+    footprint: 2.23OLED_BOTTOM_CONTACT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI1
+    value: RASPBERRYPI_BPLUS_BONNETSMT
+    footprint: PI_BONNET_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D4
+    value: MBR120
+    footprint: SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: JST_SH4
+    side: back
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: IC1
+    value: APX803S-29SA
+    footprint: SOT23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: FAN5331
+    footprint: SOT23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 100K
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C7
+    value: 2.2uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: R3
+    value: 910K
+    footprint: 0805-NO
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_910000_ohm
+  - reference: L1
+    value: 10uH
+    footprint: INDUCTOR_1007
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: 0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: 0603-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 30.6604
+  thickness: 1.6
+  origin:
+  - 177.4945
+  - 133.1709
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 27.6604
+  - - - 3.0
+      - 30.6604
+    - - 62.0
+      - 30.6604
+  - - - 62.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 65.0
+      - 27.6604
+    - - 65.0
+      - 3.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 30.6604
+    - - 2.7523
+      - 30.6502
+    - - 2.5062
+      - 30.6195
+    - - 2.2635
+      - 30.5686
+    - - 2.0259
+      - 30.4979
+    - - 1.7949
+      - 30.4077
+    - - 1.5722
+      - 30.2988
+    - - 1.3592
+      - 30.1719
+    - - 1.1574
+      - 30.0278
+    - - 0.9682
+      - 29.8676
+    - - 0.7928
+      - 29.6922
+    - - 0.6326
+      - 29.503
+    - - 0.4885
+      - 29.3012
+    - - 0.3616
+      - 29.0882
+    - - 0.2527
+      - 28.8655
+    - - 0.1625
+      - 28.6345
+    - - 0.0918
+      - 28.3969
+    - - 0.0409
+      - 28.1542
+    - - 0.0102
+      - 27.9081
+    - - 0.0
+      - 27.6604
+  - - - 62.0
+      - 0.0
+    - - 62.2477
+      - 0.0102
+    - - 62.4938
+      - 0.0409
+    - - 62.7365
+      - 0.0918
+    - - 62.9741
+      - 0.1625
+    - - 63.2051
+      - 0.2527
+    - - 63.4278
+      - 0.3616
+    - - 63.6408
+      - 0.4885
+    - - 63.8426
+      - 0.6326
+    - - 64.0318
+      - 0.7928
+    - - 64.2072
+      - 0.9682
+    - - 64.3674
+      - 1.1574
+    - - 64.5115
+      - 1.3592
+    - - 64.6384
+      - 1.5722
+    - - 64.7473
+      - 1.7949
+    - - 64.8375
+      - 2.0259
+    - - 64.9082
+      - 2.2635
+    - - 64.9591
+      - 2.5062
+    - - 64.9898
+      - 2.7523
+    - - 65.0
+      - 3.0
+  - - - 65.0
+      - 27.6604
+    - - 64.9898
+      - 27.9081
+    - - 64.9591
+      - 28.1542
+    - - 64.9082
+      - 28.3969
+    - - 64.8375
+      - 28.6345
+    - - 64.7473
+      - 28.8655
+    - - 64.6384
+      - 29.0882
+    - - 64.5115
+      - 29.3012
+    - - 64.3674
+      - 29.503
+    - - 64.2072
+      - 29.6922
+    - - 64.0318
+      - 29.8676
+    - - 63.8426
+      - 30.0278
+    - - 63.6408
+      - 30.1719
+    - - 63.4278
+      - 30.2988
+    - - 63.2051
+      - 30.4077
+    - - 62.9741
+      - 30.4979
+    - - 62.7365
+      - 30.5686
+    - - 62.4938
+      - 30.6195
+    - - 62.2477
+      - 30.6502
+    - - 62.0
+      - 30.6604
+  holes:
+  - reference: RPI1
+    role: locating
+    x: 3.5
+    y: 4.1604
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI1
+    role: locating
+    x: 3.5
+    y: 27.1604
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI1
+    role: locating
+    x: 61.5
+    y: 4.1604
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI1
+    role: locating
+    x: 61.5
+    y: 27.1604
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins:
+  - reference: RPI1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: back
+    x: 8.3696
+    y: 6.321
+  - reference: RPI1
+    pin: '2'
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: back
+    x: 8.3696
+    y: 2.003
+  - reference: RPI1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: SDA to CONN1.3
+    side: back
+    x: 10.9096
+    y: 6.321
+  - reference: RPI1
+    pin: '4'
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: back
+    x: 10.9096
+    y: 2.003
+  - reference: RPI1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: SCL to CONN1.4
+    side: back
+    x: 13.4496
+    y: 6.321
+  - reference: RPI1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 13.4496
+    y: 2.003
+  - reference: RPI1
+    pin: '7'
+    name: RST
+    net: RST
+    description: Host GPIO4, net RST to IC1.2
+    side: back
+    x: 15.9896
+    y: 6.321
+  - reference: RPI1
+    pin: '8'
+    name: TXD
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 15.9896
+    y: 2.003
+  - reference: RPI1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 18.5296
+    y: 6.321
+  - reference: RPI1
+    pin: '10'
+    name: RXD
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 18.5296
+    y: 2.003
+  - reference: RPI1
+    pin: '11'
+    name: GPIO17
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 21.0696
+    y: 6.321
+  - reference: RPI1
+    pin: '12'
+    name: GPIO18
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 21.0696
+    y: 2.003
+  - reference: RPI1
+    pin: '13'
+    name: GPIO27
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 23.6096
+    y: 6.321
+  - reference: RPI1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 23.6096
+    y: 2.003
+  - reference: RPI1
+    pin: '15'
+    name: GPIO22
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 26.1496
+    y: 6.321
+  - reference: RPI1
+    pin: '16'
+    name: GPIO23
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 26.1496
+    y: 2.003
+  - reference: RPI1
+    pin: '17'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: back
+    x: 28.6896
+    y: 6.321
+  - reference: RPI1
+    pin: '18'
+    name: GPIO24
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 28.6896
+    y: 2.003
+  - reference: RPI1
+    pin: '19'
+    name: MOSI
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 31.2296
+    y: 6.321
+  - reference: RPI1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 31.2296
+    y: 2.003
+  - reference: RPI1
+    pin: '21'
+    name: MISO
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 33.7696
+    y: 6.321
+  - reference: RPI1
+    pin: '22'
+    name: GPIO25
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 33.7696
+    y: 2.003
+  - reference: RPI1
+    pin: '23'
+    name: SCLK
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 36.3096
+    y: 6.321
+  - reference: RPI1
+    pin: '24'
+    name: CE0
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 36.3096
+    y: 2.003
+  - reference: RPI1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 38.8496
+    y: 6.321
+  - reference: RPI1
+    pin: '26'
+    name: CE1
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 38.8496
+    y: 2.003
+  - reference: RPI1
+    pin: '27'
+    name: EEDATA
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 41.3896
+    y: 6.321
+  - reference: RPI1
+    pin: '28'
+    name: EECLK
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 41.3896
+    y: 2.003
+  - reference: RPI1
+    pin: '29'
+    name: GPIO5
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 43.9296
+    y: 6.321
+  - reference: RPI1
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 43.9296
+    y: 2.003
+  - reference: RPI1
+    pin: '31'
+    name: GPIO6
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 46.4696
+    y: 6.321
+  - reference: RPI1
+    pin: '32'
+    name: GPIO12
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 46.4696
+    y: 2.003
+  - reference: RPI1
+    pin: '33'
+    name: GPIO13
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 49.0096
+    y: 6.321
+  - reference: RPI1
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 49.0096
+    y: 2.003
+  - reference: RPI1
+    pin: '35'
+    name: GPIO19
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 51.5496
+    y: 6.321
+  - reference: RPI1
+    pin: '36'
+    name: GPIO16
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 51.5496
+    y: 2.003
+  - reference: RPI1
+    pin: '37'
+    name: GPIO26
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 54.0896
+    y: 6.321
+  - reference: RPI1
+    pin: '38'
+    name: GPIO20
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 54.0896
+    y: 2.003
+  - reference: RPI1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 56.6296
+    y: 6.321
+  - reference: RPI1
+    pin: '40'
+    name: GPIO21
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 56.6296
+    y: 2.003
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.1746
+    y: 24.9714
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 13.1746
+    y: 24.9714
+  - reference: CONN1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 12.1746
+    y: 24.9714
+  - reference: CONN1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 11.1746
+    y: 24.9714
+# END generated CAD

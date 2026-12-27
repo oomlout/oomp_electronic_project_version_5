@@ -1,0 +1,123 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: humidity_sensor_breakout_hih_4030
+project_github_user: sparkfun
+project_github_repository: Humidity_Sensor_Breakout-HIH-4030
+project_github_url: https://github.com/sparkfun/Humidity_Sensor_Breakout-HIH-4030
+project_git_url: https://github.com/sparkfun/Humidity_Sensor_Breakout-HIH-4030.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Humidity_Sensor_Breakout-HIH-4030
+project_file_path: Hardware/SparkFun_Humidity_Sensor_Breakout-HIH-4030
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_humidity_sensor_breakout_hih_4030
+taxonomy_7: current
+project_board: spark_fun_humidity_sensor_breakout_hih_4030
+project_board_name: Spark Fun Humidity Sensor Breakout HIH 4030
+project_board_url: https://github.com/sparkfun/Humidity_Sensor_Breakout-HIH-4030/blob/master/Hardware/SparkFun_Humidity_Sensor_Breakout-HIH-4030.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9569'
+  title: SparkFun Humidity Sensor Breakout - HIH-4030
+  product_url: https://www.sparkfun.com/products/9569
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9f47598b663896df55aaafc8ed85729447fc9df12c1653c18db7d434b7bc5cba
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ee40fc60b64056e017e8ae5a44b49baa90c83ea201d11773d4beb76ed7acb2df
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: HIH-4030SMD
+    footprint: working-import-fps:HIH-4030
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 7.62
+  thickness: 1.6
+  origin:
+  - 200.4695
+  - 144.6911
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 7.62
+  - - - 0.0
+      - 7.62
+    - - 19.05
+      - 7.62
+  - - - 19.05
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 19.05
+      - 7.62
+    - - 19.05
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP1
+    pin: '2'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 6.35
+# END generated CAD

@@ -1,0 +1,737 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_cupcade_adapter_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Cupcade-Adapter-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Cupcade-Adapter-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Cupcade-Adapter-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Cupcade
+project_file_path: Adafruit Cupcade
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_cupcade
+taxonomy_7: current
+project_board: adafruit_cupcade
+project_board_name: Adafruit Cupcade
+project_board_url: https://github.com/adafruit/Adafruit-Cupcade-Adapter-PCB/blob/master/Adafruit%20Cupcade.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '1916'
+  title: Adafruit Cupcade Arcade Adapter V1
+  product_url: https://www.adafruit.com/product/1916
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 73090916dfab0dcd242e91a8ea5ec39222b195fcbe497068a15db89dda68fffe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2b2eaf8cf11a10de4eaeafc611bb78892c8b732f81b6138f60cfbbc997a690ee
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: IC2
+    value: TS922
+    footprint: working-import-fps:SO08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BUTTON_START0
+    value: ''
+    footprint: working-import-fps:1X02_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:RASBERRYPI_IDC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BUTTON_CREDIT0
+    value: ''
+    footprint: working-import-fps:1X02_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: AUDIO0
+    value: ''
+    footprint: working-import-fps:1X03_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: IC1
+    value: LM339D
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100uF
+    footprint: working-import-fps:PANASONIC_C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JOYSTICK0
+    value: ''
+    footprint: working-import-fps:1X05_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: BUTTON_A0
+    value: ''
+    footprint: working-import-fps:1X02_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: BUTTON_B0
+    value: ''
+    footprint: working-import-fps:1X02_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: SPEAKER0
+    value: 8Ohm
+    footprint: working-import-fps:1X02_OVAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 31.115
+  height: 40.64
+  thickness: 1.6
+  origin:
+  - 194.437
+  - 128.1811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 38.1
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 28.575
+      - 0.0
+  - - - 2.54
+      - 40.64
+    - - 2.3302
+      - 40.6313
+    - - 2.1219
+      - 40.6054
+    - - 1.9165
+      - 40.5623
+    - - 1.7153
+      - 40.5024
+    - - 1.5197
+      - 40.4261
+    - - 1.3311
+      - 40.3339
+    - - 1.1508
+      - 40.2264
+    - - 0.9799
+      - 40.1044
+    - - 0.8197
+      - 39.9687
+    - - 0.6713
+      - 39.8203
+    - - 0.5356
+      - 39.6601
+    - - 0.4136
+      - 39.4892
+    - - 0.3061
+      - 39.3089
+    - - 0.2139
+      - 39.1203
+    - - 0.1376
+      - 38.9247
+    - - 0.0777
+      - 38.7235
+    - - 0.0346
+      - 38.5181
+    - - 0.0087
+      - 38.3098
+    - - 0.0
+      - 38.1
+  - - - 28.575
+      - 0.0
+    - - 28.7848
+      - 0.0087
+    - - 28.9931
+      - 0.0346
+    - - 29.1985
+      - 0.0777
+    - - 29.3997
+      - 0.1376
+    - - 29.5953
+      - 0.2139
+    - - 29.7839
+      - 0.3061
+    - - 29.9642
+      - 0.4136
+    - - 30.1351
+      - 0.5356
+    - - 30.2953
+      - 0.6713
+    - - 30.4437
+      - 0.8197
+    - - 30.5794
+      - 0.9799
+    - - 30.7014
+      - 1.1508
+    - - 30.8089
+      - 1.3311
+    - - 30.9011
+      - 1.5197
+    - - 30.9774
+      - 1.7153
+    - - 31.0373
+      - 1.9165
+    - - 31.0804
+      - 2.1219
+    - - 31.1063
+      - 2.3302
+    - - 31.115
+      - 2.54
+  - - - 28.575
+      - 40.64
+    - - 2.54
+      - 40.64
+  - - - 31.115
+      - 2.54
+    - - 31.115
+      - 38.1
+  - - - 31.115
+      - 38.1
+    - - 31.1063
+      - 38.3098
+    - - 31.0804
+      - 38.5181
+    - - 31.0373
+      - 38.7235
+    - - 30.9774
+      - 38.9247
+    - - 30.9011
+      - 39.1203
+    - - 30.8089
+      - 39.3089
+    - - 30.7014
+      - 39.4892
+    - - 30.5794
+      - 39.6601
+    - - 30.4437
+      - 39.8203
+    - - 30.2953
+      - 39.9687
+    - - 30.1351
+      - 40.1044
+    - - 29.9642
+      - 40.2264
+    - - 29.7839
+      - 40.3339
+    - - 29.5953
+      - 40.4261
+    - - 29.3997
+      - 40.5024
+    - - 29.1985
+      - 40.5623
+    - - 28.9931
+      - 40.6054
+    - - 28.7848
+      - 40.6313
+    - - 28.575
+      - 40.64
+  holes:
+  - reference: U$3
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$2
+    role: mounting
+    x: 2.54
+    y: 38.1
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: BUTTON_START0
+    pin: '1'
+    name: START
+    net: START
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 33.02
+  - reference: BUTTON_START0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 35.56
+  - reference: JP1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 5.08
+  - reference: JP1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 5.08
+  - reference: JP1
+    pin: '3'
+    name: LEFT
+    net: LEFT
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 7.62
+  - reference: JP1
+    pin: '5'
+    name: RIGHT
+    net: RIGHT
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 10.16
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.94
+    y: 10.16
+  - reference: JP1
+    pin: '7'
+    name: DOWN
+    net: DOWN
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 12.7
+  - reference: JP1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 12.7
+  - reference: JP1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.4
+    y: 15.24
+  - reference: JP1
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 15.24
+  - reference: JP1
+    pin: '11'
+    name: UP
+    net: UP
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 17.78
+  - reference: JP1
+    pin: '12'
+    name: START
+    net: START
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 17.78
+  - reference: JP1
+    pin: '13'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 20.32
+  - reference: JP1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.94
+    y: 20.32
+  - reference: JP1
+    pin: '15'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 22.86
+  - reference: JP1
+    pin: '16'
+    name: CREDIT
+    net: CREDIT
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 22.86
+  - reference: JP1
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 25.4
+  - reference: JP1
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 25.4
+  - reference: JP1
+    pin: '19'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 27.94
+  - reference: JP1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.94
+    y: 27.94
+  - reference: JP1
+    pin: '21'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 30.48
+  - reference: JP1
+    pin: '22'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 30.48
+  - reference: JP1
+    pin: '23'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 33.02
+  - reference: JP1
+    pin: '24'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 33.02
+  - reference: JP1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.4
+    y: 35.56
+  - reference: JP1
+    pin: '26'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 35.56
+  - reference: BUTTON_CREDIT0
+    pin: '1'
+    name: CREDIT
+    net: CREDIT
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 33.02
+  - reference: BUTTON_CREDIT0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 35.56
+  - reference: AUDIO0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.477
+    y: 21.59
+  - reference: AUDIO0
+    pin: '2'
+    name: 1/2
+    net: 1/2
+    description: PCB net, function unverified
+    side: front
+    x: 6.477
+    y: 19.05
+  - reference: AUDIO0
+    pin: '3'
+    name: 1/2
+    net: 1/2
+    description: PCB net, function unverified
+    side: front
+    x: 6.477
+    y: 16.51
+  - reference: JOYSTICK0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 17.78
+  - reference: JOYSTICK0
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.7
+    y: 17.78
+  - reference: JOYSTICK0
+    pin: '3'
+    name: YOUT
+    net: YOUT
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 17.78
+  - reference: JOYSTICK0
+    pin: '4'
+    name: XOUT
+    net: XOUT
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 17.78
+  - reference: JOYSTICK0
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.32
+    y: 17.78
+  - reference: BUTTON_A0
+    pin: '1'
+    name: A
+    net: A
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 23.495
+  - reference: BUTTON_A0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 26.035
+  - reference: BUTTON_B0
+    pin: '1'
+    name: B
+    net: B
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 23.495
+  - reference: BUTTON_B0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 26.035
+  - reference: SPEAKER0
+    pin: '1'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 3.048
+    y: 33.655
+  - reference: SPEAKER0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.588
+    y: 33.655
+# END generated CAD

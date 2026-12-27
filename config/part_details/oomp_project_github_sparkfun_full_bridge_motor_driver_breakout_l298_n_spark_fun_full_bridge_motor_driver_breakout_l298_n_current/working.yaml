@@ -1,0 +1,247 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: full_bridge_motor_driver_breakout_l298_n
+project_github_user: sparkfun
+project_github_repository: Full_Bridge_Motor_Driver_Breakout-L298N
+project_github_url: https://github.com/sparkfun/Full_Bridge_Motor_Driver_Breakout-L298N
+project_git_url: https://github.com/sparkfun/Full_Bridge_Motor_Driver_Breakout-L298N.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Full_Bridge_Motor_Driver_Breakout-L298N
+project_file_path: Hardware/SparkFun_Full_Bridge_Motor_Driver_Breakout-L298N
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_full_bridge_motor_driver_breakout_l298_n
+taxonomy_7: current
+project_board: spark_fun_full_bridge_motor_driver_breakout_l298_n
+project_board_name: Spark Fun Full Bridge Motor Driver Breakout L298 N
+project_board_url: https://github.com/sparkfun/Full_Bridge_Motor_Driver_Breakout-L298N/blob/master/Hardware/SparkFun_Full_Bridge_Motor_Driver_Breakout-L298N.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9540'
+  title: SparkFun Breakout Board for L298N Full-Bridge Motor Driver
+  product_url: https://www.sparkfun.com/products/9540
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9747bb7ee46ac857c4279bb873c74431b945f47bd72afcedac007da6624b4846
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eb9e2758da06b076375f724ca3da077cec680f57f99122baa455dfd12770e71c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: L298N0
+    value: L298HEATSINK
+    footprint: working-import-fps:MULTIWATT15_6400BGHEATSINK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: M15
+    footprint: working-import-fps:1X15
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    candidate: null
+  status: ready
+  width: 40.64
+  height: 24.13
+  thickness: 1.6
+  origin:
+  - 189.6745
+  - 136.4361
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.64
+      - 0.0
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 0.0
+  - - - 40.64
+      - 0.0
+    - - 40.64
+      - 24.13
+  - - - 40.64
+      - 24.13
+    - - 0.0
+      - 24.13
+  holes:
+  - reference: JP3
+    role: locating
+    x: 38.1
+    y: 5.08
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: L298N0
+    role: locating
+    x: 7.62
+    y: 2.921
+    drill_x: 2.9972
+    drill_y: 2.9972
+    plating: unplated
+  - reference: L298N0
+    role: locating
+    x: 33.02
+    y: 2.921
+    drill_x: 2.9972
+    drill_y: 2.9972
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 2.54
+    y: 5.08
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 22.86
+  - reference: JP1
+    pin: '2'
+    name: IN4
+    net: IN4
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 22.86
+  - reference: JP1
+    pin: '3'
+    name: IN3
+    net: IN3
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 22.86
+  - reference: JP1
+    pin: '4'
+    name: CSB
+    net: CSB
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 22.86
+  - reference: JP1
+    pin: '5'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 22.86
+  - reference: JP1
+    pin: '6'
+    name: ENB
+    net: ENB
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 22.86
+  - reference: JP1
+    pin: '7'
+    name: VLS
+    net: VLS
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 22.86
+  - reference: JP1
+    pin: '8'
+    name: IN2
+    net: IN2
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 22.86
+  - reference: JP1
+    pin: '9'
+    name: IN1
+    net: IN1
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 22.86
+  - reference: JP1
+    pin: '10'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 22.86
+  - reference: JP1
+    pin: '11'
+    name: CSA
+    net: CSA
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 22.86
+  - reference: JP1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 22.86
+  - reference: JP1
+    pin: '13'
+    name: ENA
+    net: ENA
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 22.86
+  - reference: JP1
+    pin: '14'
+    name: VS
+    net: VS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 22.86
+  - reference: JP1
+    pin: '15'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 22.86
+# END generated CAD

@@ -1,0 +1,1442 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_eyespi_pi_beret_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-EYESPI-Pi-Beret-PCB
+project_github_url: https://github.com/adafruit/Adafruit-EYESPI-Pi-Beret-PCB
+project_git_url: https://github.com/adafruit/Adafruit-EYESPI-Pi-Beret-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit EYESPI Pi Beret
+project_file_path: Adafruit EYESPI Pi Beret
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- RPI2 uses the RASPI_2X20_THMSMT footprint. The Eagle board and schematic agree on 80 mapped lands. Each host position
+  has two lands. Both positions are shown.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_eyespi_pi_beret
+taxonomy_7: current
+project_board: adafruit_eyespi_pi_beret
+project_board_name: Adafruit EYESPI Pi Beret
+project_board_url: https://github.com/adafruit/Adafruit-EYESPI-Pi-Beret-PCB/blob/main/Adafruit%20EYESPI%20Pi%20Beret.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '5783'
+  title: Adafruit EYESPI Pi Beret
+  product_url: https://www.adafruit.com/product/5783
+connector_overrides:
+  RPI2:
+    include: true
+    pins:
+      S1:
+        name: 3.3V
+        description: 3.3 V supply
+      S2:
+        name: 5.0V
+        description: Local header pads only
+      S3:
+        name: SDA
+        description: SDA to CONN2.3
+      S4:
+        name: 5.0V
+        description: Local header pads only
+      S6:
+        name: GND
+        description: Ground return
+      S5:
+        name: SCL
+        description: SCL to CONN2.4
+      S8:
+        name: TXD
+        description: No PCB connection
+      S7:
+        name: GPIO4
+        description: No PCB connection
+      S10:
+        name: RXD
+        description: No PCB connection
+      S9:
+        name: GND
+        description: Ground return
+      S12:
+        name: BACKLITE
+        description: Host GPIO18, net BACKLITE
+      S11:
+        name: BUSY
+        description: Host GPIO17, net BUSY to X1.16
+      S14:
+        name: GND
+        description: Ground return
+      S13:
+        name: RESET
+        description: Host GPIO27, net RESET to R1.1
+      S16:
+        name: GPIO23
+        description: No PCB connection
+      S15:
+        name: GPIO22
+        description: No PCB connection
+      S18:
+        name: IRQ
+        description: Host GPIO24, net IRQ to R4.4
+      S17:
+        name: 3.3V
+        description: 3.3 V supply
+      S20:
+        name: GND
+        description: Ground return
+      S19:
+        name: MOSI
+        description: MOSI to X1.5
+      S22:
+        name: TFT_DC
+        description: Host GPIO25, net TFT_DC to X1.7
+      S21:
+        name: MISO
+        description: MISO to X1.6
+      S24:
+        name: TFT_CS
+        description: Host CE0, net TFT_CS to R1.4
+      S23:
+        name: SCLK
+        description: SCLK to X1.4
+      S26:
+        name: TOUCH_CS
+        description: Host CE1, net TOUCH_CS to R4.3
+      S25:
+        name: GND
+        description: Ground return
+      S28:
+        name: EECLK
+        description: No PCB connection
+      S27:
+        name: EEDATA
+        description: No PCB connection
+      S30:
+        name: GND
+        description: Ground return
+      S29:
+        name: GPIO5
+        description: GPIO5 to R2.2
+      S32:
+        name: GPIO12
+        description: No PCB connection
+      S31:
+        name: GPIO6
+        description: GPIO6 to R2.3
+      S34:
+        name: GND
+        description: Ground return
+      S33:
+        name: GPIO13
+        description: GPIO13 to SW3.P1
+      S36:
+        name: GPIO16
+        description: No PCB connection
+      S35:
+        name: GPIO19
+        description: No PCB connection
+      S38:
+        name: GPIO20
+        description: No PCB connection
+      S37:
+        name: GPIO26
+        description: No PCB connection
+      S40:
+        name: GPIO21
+        description: No PCB connection
+      S39:
+        name: GND
+        description: Ground return
+      '1':
+        name: 3.3V
+        description: 3.3 V supply
+      '2':
+        name: 5.0V
+        description: Local header pads only
+      '3':
+        name: SDA
+        description: SDA to CONN2.3
+      '4':
+        name: 5.0V
+        description: Local header pads only
+      '5':
+        name: SCL
+        description: SCL to CONN2.4
+      '6':
+        name: GND
+        description: Ground return
+      '7':
+        name: GPIO4
+        description: No PCB connection
+      '8':
+        name: TXD
+        description: No PCB connection
+      '9':
+        name: GND
+        description: Ground return
+      '10':
+        name: RXD
+        description: No PCB connection
+      '11':
+        name: BUSY
+        description: Host GPIO17, net BUSY to X1.16
+      '12':
+        name: BACKLITE
+        description: Host GPIO18, net BACKLITE
+      '13':
+        name: RESET
+        description: Host GPIO27, net RESET to R1.1
+      '14':
+        name: GND
+        description: Ground return
+      '15':
+        name: GPIO22
+        description: No PCB connection
+      '16':
+        name: GPIO23
+        description: No PCB connection
+      '17':
+        name: 3.3V
+        description: 3.3 V supply
+      '18':
+        name: IRQ
+        description: Host GPIO24, net IRQ to R4.4
+      '19':
+        name: MOSI
+        description: MOSI to X1.5
+      '20':
+        name: GND
+        description: Ground return
+      '21':
+        name: MISO
+        description: MISO to X1.6
+      '22':
+        name: TFT_DC
+        description: Host GPIO25, net TFT_DC to X1.7
+      '23':
+        name: SCLK
+        description: SCLK to X1.4
+      '24':
+        name: TFT_CS
+        description: Host CE0, net TFT_CS to R1.4
+      '25':
+        name: GND
+        description: Ground return
+      '26':
+        name: TOUCH_CS
+        description: Host CE1, net TOUCH_CS to R4.3
+      '27':
+        name: EEDATA
+        description: No PCB connection
+      '28':
+        name: EECLK
+        description: No PCB connection
+      '29':
+        name: GPIO5
+        description: GPIO5 to R2.2
+      '30':
+        name: GND
+        description: Ground return
+      '31':
+        name: GPIO6
+        description: GPIO6 to R2.3
+      '32':
+        name: GPIO12
+        description: No PCB connection
+      '33':
+        name: GPIO13
+        description: GPIO13 to SW3.P1
+      '34':
+        name: GND
+        description: Ground return
+      '35':
+        name: GPIO19
+        description: No PCB connection
+      '36':
+        name: GPIO16
+        description: No PCB connection
+      '37':
+        name: GPIO26
+        description: No PCB connection
+      '38':
+        name: GPIO20
+        description: No PCB connection
+      '39':
+        name: GND
+        description: Ground return
+      '40':
+        name: GPIO21
+        description: No PCB connection
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3179249173d1d80cda55d1d79d524c19047f4be692b1dc37df81aa072044e1ae
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 98798f411f1fae6a27a30d157d6a84031d0409596b12365f3163d4cb9dbf0d19
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10K Pack
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: SW2
+    value: SWITCH_SPST_NOMNT_3X6
+    footprint: working-import-fps:TACTILE_3X6MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: SLIDE
+    footprint: working-import-fps:EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI2
+    value: RASPBERRYPI_BPLUS_2X20_THMSMT
+    footprint: working-import-fps:RASPI_2X20_THMSMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C21
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: X1
+    value: EYE_SPI_DISPLAY_FLIP
+    footprint: working-import-fps:EYE_SPI_DISPLAY_BOTCONTACT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K Pack
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN2
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R4
+    value: 10K Pack
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: SW1
+    value: SWITCH_SPST_NOMNT_3X6
+    footprint: working-import-fps:TACTILE_3X6MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 15.0
+  thickness: 1.6
+  origin:
+  - 177.4945
+  - 141.0011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 12.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 15.0
+    - - 2.7523
+      - 14.9898
+    - - 2.5062
+      - 14.9591
+    - - 2.2635
+      - 14.9082
+    - - 2.0259
+      - 14.8375
+    - - 1.7949
+      - 14.7473
+    - - 1.5722
+      - 14.6384
+    - - 1.3592
+      - 14.5115
+    - - 1.1574
+      - 14.3674
+    - - 0.9682
+      - 14.2072
+    - - 0.7928
+      - 14.0318
+    - - 0.6326
+      - 13.8426
+    - - 0.4885
+      - 13.6408
+    - - 0.3616
+      - 13.4278
+    - - 0.2527
+      - 13.2051
+    - - 0.1625
+      - 12.9741
+    - - 0.0918
+      - 12.7365
+    - - 0.0409
+      - 12.4938
+    - - 0.0102
+      - 12.2477
+    - - 0.0
+      - 12.0
+  - - - 3.0
+      - 15.0
+    - - 62.0
+      - 15.0
+  - - - 62.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 62.0
+      - 0.0
+    - - 62.2477
+      - 0.0102
+    - - 62.4938
+      - 0.0409
+    - - 62.7365
+      - 0.0918
+    - - 62.9741
+      - 0.1625
+    - - 63.2051
+      - 0.2527
+    - - 63.4278
+      - 0.3616
+    - - 63.6408
+      - 0.4885
+    - - 63.8426
+      - 0.6326
+    - - 64.0318
+      - 0.7928
+    - - 64.2072
+      - 0.9682
+    - - 64.3674
+      - 1.1574
+    - - 64.5115
+      - 1.3592
+    - - 64.6384
+      - 1.5722
+    - - 64.7473
+      - 1.7949
+    - - 64.8375
+      - 2.0259
+    - - 64.9082
+      - 2.2635
+    - - 64.9591
+      - 2.5062
+    - - 64.9898
+      - 2.7523
+    - - 65.0
+      - 3.0
+  - - - 65.0
+      - 12.0
+    - - 64.9898
+      - 12.2477
+    - - 64.9591
+      - 12.4938
+    - - 64.9082
+      - 12.7365
+    - - 64.8375
+      - 12.9741
+    - - 64.7473
+      - 13.2051
+    - - 64.6384
+      - 13.4278
+    - - 64.5115
+      - 13.6408
+    - - 64.3674
+      - 13.8426
+    - - 64.2072
+      - 14.0318
+    - - 64.0318
+      - 14.2072
+    - - 63.8426
+      - 14.3674
+    - - 63.6408
+      - 14.5115
+    - - 63.4278
+      - 14.6384
+    - - 63.2051
+      - 14.7473
+    - - 62.9741
+      - 14.8375
+    - - 62.7365
+      - 14.9082
+    - - 62.4938
+      - 14.9591
+    - - 62.2477
+      - 14.9898
+    - - 62.0
+      - 15.0
+  - - - 65.0
+      - 12.0
+    - - 65.0
+      - 3.0
+  holes:
+  - reference: SW3
+    role: locating
+    x: 37.06
+    y: 10.842
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 34.06
+    y: 10.842
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: RPI2
+    role: locating
+    x: 9.652
+    y: 4.124
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: RPI2
+    role: locating
+    x: 55.372
+    y: 4.124
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.556
+    y: 4.124
+    drill_x: 2.794
+    drill_y: 2.794
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 61.5315
+    y: 4.124
+    drill_x: 2.794
+    drill_y: 2.794
+    plating: unplated
+  pins:
+  - reference: RPI2
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 8.382
+    y: 5.394
+  - reference: RPI2
+    pin: '2'
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: front
+    x: 8.382
+    y: 2.854
+  - reference: RPI2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: SDA to CONN2.3
+    side: front
+    x: 10.922
+    y: 5.394
+  - reference: RPI2
+    pin: '4'
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: front
+    x: 10.922
+    y: 2.854
+  - reference: RPI2
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: SCL to CONN2.4
+    side: front
+    x: 13.462
+    y: 5.394
+  - reference: RPI2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.462
+    y: 2.854
+  - reference: RPI2
+    pin: '7'
+    name: GPIO4
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 16.002
+    y: 5.394
+  - reference: RPI2
+    pin: '8'
+    name: TXD
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 16.002
+    y: 2.854
+  - reference: RPI2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 18.542
+    y: 5.394
+  - reference: RPI2
+    pin: '10'
+    name: RXD
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 18.542
+    y: 2.854
+  - reference: RPI2
+    pin: '11'
+    name: BUSY
+    net: BUSY
+    description: Host GPIO17, net BUSY to X1.16
+    side: front
+    x: 21.082
+    y: 5.394
+  - reference: RPI2
+    pin: '12'
+    name: BACKLITE
+    net: BACKLITE
+    description: Host GPIO18, net BACKLITE
+    side: front
+    x: 21.082
+    y: 2.854
+  - reference: RPI2
+    pin: '13'
+    name: RESET
+    net: RESET
+    description: Host GPIO27, net RESET to R1.1
+    side: front
+    x: 23.622
+    y: 5.394
+  - reference: RPI2
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 23.622
+    y: 2.854
+  - reference: RPI2
+    pin: '15'
+    name: GPIO22
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 26.162
+    y: 5.394
+  - reference: RPI2
+    pin: '16'
+    name: GPIO23
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 26.162
+    y: 2.854
+  - reference: RPI2
+    pin: '17'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 28.702
+    y: 5.394
+  - reference: RPI2
+    pin: '18'
+    name: IRQ
+    net: IRQ
+    description: Host GPIO24, net IRQ to R4.4
+    side: front
+    x: 28.702
+    y: 2.854
+  - reference: RPI2
+    pin: '19'
+    name: MOSI
+    net: MOSI
+    description: MOSI to X1.5
+    side: front
+    x: 31.242
+    y: 5.394
+  - reference: RPI2
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 31.242
+    y: 2.854
+  - reference: RPI2
+    pin: '21'
+    name: MISO
+    net: MISO
+    description: MISO to X1.6
+    side: front
+    x: 33.782
+    y: 5.394
+  - reference: RPI2
+    pin: '22'
+    name: TFT_DC
+    net: TFT_DC
+    description: Host GPIO25, net TFT_DC to X1.7
+    side: front
+    x: 33.782
+    y: 2.854
+  - reference: RPI2
+    pin: '23'
+    name: SCLK
+    net: SCLK
+    description: SCLK to X1.4
+    side: front
+    x: 36.322
+    y: 5.394
+  - reference: RPI2
+    pin: '24'
+    name: TFT_CS
+    net: TFT_CS
+    description: Host CE0, net TFT_CS to R1.4
+    side: front
+    x: 36.322
+    y: 2.854
+  - reference: RPI2
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 38.862
+    y: 5.394
+  - reference: RPI2
+    pin: '26'
+    name: TOUCH_CS
+    net: TOUCH_CS
+    description: Host CE1, net TOUCH_CS to R4.3
+    side: front
+    x: 38.862
+    y: 2.854
+  - reference: RPI2
+    pin: '27'
+    name: EEDATA
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 41.402
+    y: 5.394
+  - reference: RPI2
+    pin: '28'
+    name: EECLK
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 41.402
+    y: 2.854
+  - reference: RPI2
+    pin: '29'
+    name: GPIO5
+    net: GPIO5
+    description: GPIO5 to R2.2
+    side: front
+    x: 43.942
+    y: 5.394
+  - reference: RPI2
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 43.942
+    y: 2.854
+  - reference: RPI2
+    pin: '31'
+    name: GPIO6
+    net: GPIO6
+    description: GPIO6 to R2.3
+    side: front
+    x: 46.482
+    y: 5.394
+  - reference: RPI2
+    pin: '32'
+    name: GPIO12
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 46.482
+    y: 2.854
+  - reference: RPI2
+    pin: '33'
+    name: GPIO13
+    net: GPIO13
+    description: GPIO13 to SW3.P1
+    side: front
+    x: 49.022
+    y: 5.394
+  - reference: RPI2
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 49.022
+    y: 2.854
+  - reference: RPI2
+    pin: '35'
+    name: GPIO19
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 51.562
+    y: 5.394
+  - reference: RPI2
+    pin: '36'
+    name: GPIO16
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 51.562
+    y: 2.854
+  - reference: RPI2
+    pin: '37'
+    name: GPIO26
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 54.102
+    y: 5.394
+  - reference: RPI2
+    pin: '38'
+    name: GPIO20
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 54.102
+    y: 2.854
+  - reference: RPI2
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 56.642
+    y: 5.394
+  - reference: RPI2
+    pin: '40'
+    name: GPIO21
+    net: ''
+    description: No PCB connection
+    side: front
+    x: 56.642
+    y: 2.854
+  - reference: RPI2
+    pin: S1
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: back
+    x: 8.3816
+    y: 6.6656
+  - reference: RPI2
+    pin: S2
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: back
+    x: 8.3816
+    y: 1.5856
+  - reference: RPI2
+    pin: S3
+    name: SDA
+    net: SDA
+    description: SDA to CONN2.3
+    side: back
+    x: 10.9216
+    y: 6.6656
+  - reference: RPI2
+    pin: S4
+    name: 5.0V
+    net: 5.0V
+    description: Local header pads only
+    side: back
+    x: 10.9216
+    y: 1.5856
+  - reference: RPI2
+    pin: S5
+    name: SCL
+    net: SCL
+    description: SCL to CONN2.4
+    side: back
+    x: 13.4616
+    y: 6.2846
+  - reference: RPI2
+    pin: S6
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 13.4616
+    y: 1.9666
+  - reference: RPI2
+    pin: S7
+    name: GPIO4
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 16.0016
+    y: 6.2846
+  - reference: RPI2
+    pin: S8
+    name: TXD
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 16.0016
+    y: 1.9666
+  - reference: RPI2
+    pin: S9
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 18.5416
+    y: 6.2846
+  - reference: RPI2
+    pin: S10
+    name: RXD
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 18.5416
+    y: 1.9666
+  - reference: RPI2
+    pin: S11
+    name: BUSY
+    net: BUSY
+    description: Host GPIO17, net BUSY to X1.16
+    side: back
+    x: 21.0816
+    y: 6.2846
+  - reference: RPI2
+    pin: S12
+    name: BACKLITE
+    net: BACKLITE
+    description: Host GPIO18, net BACKLITE
+    side: back
+    x: 21.0816
+    y: 1.9666
+  - reference: RPI2
+    pin: S13
+    name: RESET
+    net: RESET
+    description: Host GPIO27, net RESET to R1.1
+    side: back
+    x: 23.6216
+    y: 6.2846
+  - reference: RPI2
+    pin: S14
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 23.6216
+    y: 1.9666
+  - reference: RPI2
+    pin: S15
+    name: GPIO22
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 26.1616
+    y: 6.2846
+  - reference: RPI2
+    pin: S16
+    name: GPIO23
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 26.1616
+    y: 1.9666
+  - reference: RPI2
+    pin: S17
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: back
+    x: 28.7016
+    y: 6.2846
+  - reference: RPI2
+    pin: S18
+    name: IRQ
+    net: IRQ
+    description: Host GPIO24, net IRQ to R4.4
+    side: back
+    x: 28.7016
+    y: 1.9666
+  - reference: RPI2
+    pin: S19
+    name: MOSI
+    net: MOSI
+    description: MOSI to X1.5
+    side: back
+    x: 31.2416
+    y: 6.2846
+  - reference: RPI2
+    pin: S20
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 31.2416
+    y: 1.9666
+  - reference: RPI2
+    pin: S21
+    name: MISO
+    net: MISO
+    description: MISO to X1.6
+    side: back
+    x: 33.7816
+    y: 6.2846
+  - reference: RPI2
+    pin: S22
+    name: TFT_DC
+    net: TFT_DC
+    description: Host GPIO25, net TFT_DC to X1.7
+    side: back
+    x: 33.7816
+    y: 1.9666
+  - reference: RPI2
+    pin: S23
+    name: SCLK
+    net: SCLK
+    description: SCLK to X1.4
+    side: back
+    x: 36.3216
+    y: 6.2846
+  - reference: RPI2
+    pin: S24
+    name: TFT_CS
+    net: TFT_CS
+    description: Host CE0, net TFT_CS to R1.4
+    side: back
+    x: 36.3216
+    y: 1.9666
+  - reference: RPI2
+    pin: S25
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 38.8616
+    y: 6.2846
+  - reference: RPI2
+    pin: S26
+    name: TOUCH_CS
+    net: TOUCH_CS
+    description: Host CE1, net TOUCH_CS to R4.3
+    side: back
+    x: 38.8616
+    y: 1.9666
+  - reference: RPI2
+    pin: S27
+    name: EEDATA
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 41.4016
+    y: 6.2846
+  - reference: RPI2
+    pin: S28
+    name: EECLK
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 41.4016
+    y: 1.9666
+  - reference: RPI2
+    pin: S29
+    name: GPIO5
+    net: GPIO5
+    description: GPIO5 to R2.2
+    side: back
+    x: 43.9416
+    y: 6.2846
+  - reference: RPI2
+    pin: S30
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 43.9416
+    y: 1.9666
+  - reference: RPI2
+    pin: S31
+    name: GPIO6
+    net: GPIO6
+    description: GPIO6 to R2.3
+    side: back
+    x: 46.4816
+    y: 6.2846
+  - reference: RPI2
+    pin: S32
+    name: GPIO12
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 46.4816
+    y: 1.9666
+  - reference: RPI2
+    pin: S33
+    name: GPIO13
+    net: GPIO13
+    description: GPIO13 to SW3.P1
+    side: back
+    x: 49.0216
+    y: 6.2846
+  - reference: RPI2
+    pin: S34
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 49.0216
+    y: 1.9666
+  - reference: RPI2
+    pin: S35
+    name: GPIO19
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 51.5616
+    y: 6.2846
+  - reference: RPI2
+    pin: S36
+    name: GPIO16
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 51.5616
+    y: 1.9666
+  - reference: RPI2
+    pin: S37
+    name: GPIO26
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 54.1016
+    y: 6.6656
+  - reference: RPI2
+    pin: S38
+    name: GPIO20
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 54.1016
+    y: 1.5856
+  - reference: RPI2
+    pin: S39
+    name: GND
+    net: GND
+    description: Ground return
+    side: back
+    x: 56.6416
+    y: 6.6656
+  - reference: RPI2
+    pin: S40
+    name: GPIO21
+    net: ''
+    description: No PCB connection
+    side: back
+    x: 56.6416
+    y: 1.5856
+  - reference: X1
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 27.11
+    y: 10.036
+  - reference: X1
+    pin: '2'
+    name: BACKLITE
+    net: BACKLITE
+    description: PCB net, function unverified
+    side: front
+    x: 26.61
+    y: 10.036
+  - reference: X1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.11
+    y: 10.036
+  - reference: X1
+    pin: '4'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 25.61
+    y: 10.036
+  - reference: X1
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 25.11
+    y: 10.036
+  - reference: X1
+    pin: '6'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 24.61
+    y: 10.036
+  - reference: X1
+    pin: '7'
+    name: TFT_DC
+    net: TFT_DC
+    description: PCB net, function unverified
+    side: front
+    x: 24.11
+    y: 10.036
+  - reference: X1
+    pin: '8'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 23.61
+    y: 10.036
+  - reference: X1
+    pin: '9'
+    name: TFT_CS
+    net: TFT_CS
+    description: Chip select (inferred)
+    side: front
+    x: 23.11
+    y: 10.036
+  - reference: X1
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.61
+    y: 10.036
+  - reference: X1
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.11
+    y: 10.036
+  - reference: X1
+    pin: '12'
+    name: TOUCH_CS
+    net: TOUCH_CS
+    description: Chip select (inferred)
+    side: front
+    x: 21.61
+    y: 10.036
+  - reference: X1
+    pin: '13'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 21.11
+    y: 10.036
+  - reference: X1
+    pin: '14'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.61
+    y: 10.036
+  - reference: X1
+    pin: '15'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 20.11
+    y: 10.036
+  - reference: X1
+    pin: '16'
+    name: BUSY
+    net: BUSY
+    description: PCB net, function unverified
+    side: front
+    x: 19.61
+    y: 10.036
+  - reference: X1
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.11
+    y: 10.036
+  - reference: X1
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 18.61
+    y: 10.036
+  - reference: X1
+    pin: SUPPORT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.06
+    y: 12.342
+  - reference: X1
+    pin: SUPPORT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.66
+    y: 12.342
+  - reference: CONN2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.85
+    y: 9.819
+  - reference: CONN2
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.85
+    y: 9.819
+  - reference: CONN2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 6.85
+    y: 9.819
+  - reference: CONN2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.85
+    y: 9.819
+# END generated CAD

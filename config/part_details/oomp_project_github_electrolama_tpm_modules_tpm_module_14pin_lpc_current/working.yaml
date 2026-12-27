@@ -1,0 +1,261 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: electrolama
+taxonomy_5: tpm_modules
+project_github_user: electrolama
+project_github_repository: tpm-modules
+project_github_url: https://github.com/electrolama/tpm-modules
+project_git_url: https://github.com/electrolama/tpm-modules.git
+project_git_ref: main
+project_sparse_checkout: true
+project_version: current
+project_file_folder: tpm-module-14pin-lpc/Revision A1
+project_file_basename: tpm-module-14pin-lpc-RevA1
+project_file_path: tpm-module-14pin-lpc/Revision A1/tpm-module-14pin-lpc-RevA1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: tpm_module_14pin_lpc
+taxonomy_7: current
+project_board: tpm_module_14pin_lpc
+project_board_name: TPM Module 14 Pin LPC
+project_board_url: https://github.com/electrolama/tpm-modules/tree/main/tpm-module-14pin-lpc/Revision%20A1
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2ac734484a2c02c0f182347650022b07e14221033d5e2f871aa6912166c8742e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6f3c3bb72ac6d8adde1a36883a22520c5ffeeb40277b20b9570a1a8b0dedced0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C5
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 4u7
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C6
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: IC1
+    value: Infineon-SLB9665
+    footprint: Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm
+    side: front
+    status: matched
+    oomp_id: electronic_ic_trusted_platform_module_trusted_platform_module_qfn_32_5_mm_x_5_mm_infineon_slb9665
+    candidate: null
+  - reference: J1
+    value: Conn_02x07
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x07_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin
+    candidate: null
+  status: ready
+  width: 19.25
+  height: 21.0
+  thickness: 1.6
+  origin:
+  - 122.75
+  - 80.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 21.0
+  - - - 19.25
+      - 21.0
+    - - 19.25
+      - 0.0
+  - - - 0.0
+      - 21.0
+    - - 19.25
+      - 21.0
+  - - - 19.25
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: LPC_CLK
+    net: LPC_CLK
+    description: PCB net, function unverified
+    side: back
+    x: 17.25
+    y: 15.0
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pad2)
+    net: unconnected-(J1-Pad2)
+    description: No named connection in PCB
+    side: back
+    x: 17.25
+    y: 17.54
+  - reference: J1
+    pin: '3'
+    name: LPC_RESET
+    net: LPC_RESET
+    description: Reset (inferred)
+    side: back
+    x: 14.71
+    y: 15.0
+  - reference: J1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.71
+    y: 17.54
+  - reference: J1
+    pin: '5'
+    name: LAD0
+    net: LAD0
+    description: PCB net, function unverified
+    side: back
+    x: 12.17
+    y: 15.0
+  - reference: J1
+    pin: '6'
+    name: SERIRQ
+    net: SERIRQ
+    description: PCB net, function unverified
+    side: back
+    x: 12.17
+    y: 17.54
+  - reference: J1
+    pin: '7'
+    name: LAD1
+    net: LAD1
+    description: PCB net, function unverified
+    side: back
+    x: 9.63
+    y: 15.0
+  - reference: J1
+    pin: '8'
+    name: unconnected-(J1-Pad8)
+    net: unconnected-(J1-Pad8)
+    description: No named connection in PCB
+    side: back
+    x: 9.63
+    y: 17.54
+  - reference: J1
+    pin: '9'
+    name: LAD2
+    net: LAD2
+    description: PCB net, function unverified
+    side: back
+    x: 7.09
+    y: 15.0
+  - reference: J1
+    pin: '10'
+    name: unconnected-(J1-Pad10)
+    net: unconnected-(J1-Pad10)
+    description: No named connection in PCB
+    side: back
+    x: 7.09
+    y: 17.54
+  - reference: J1
+    pin: '11'
+    name: LAD3
+    net: LAD3
+    description: PCB net, function unverified
+    side: back
+    x: 4.55
+    y: 15.0
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 4.55
+    y: 17.54
+  - reference: J1
+    pin: '13'
+    name: LPC_FRAME
+    net: LPC_FRAME
+    description: PCB net, function unverified
+    side: back
+    x: 2.01
+    y: 15.0
+  - reference: J1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.01
+    y: 17.54
+# END generated CAD

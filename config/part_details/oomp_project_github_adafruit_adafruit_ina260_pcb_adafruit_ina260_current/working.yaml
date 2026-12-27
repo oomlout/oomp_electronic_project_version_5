@@ -1,0 +1,388 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ina260_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-INA260-PCB
+project_github_url: https://github.com/adafruit/Adafruit-INA260-PCB
+project_git_url: https://github.com/adafruit/Adafruit-INA260-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit INA260
+project_file_path: Adafruit INA260
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ina260
+taxonomy_7: current
+project_board: adafruit_ina260
+project_board_name: Adafruit INA260
+project_board_url: https://github.com/adafruit/Adafruit-INA260-PCB/blob/master/Adafruit%20INA260.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 038ecf88d546cc1a2eccc5fe663ddd99e91d0d40b9dd4fc3639ade4d79870ebe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8d7724d451a1b0265e740a7ebd2239111a00ea92b27e7110434f723ff8491757
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC1
+    value: INA260
+    footprint: working-import-fps:TSSOP16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X08_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 22.8687
+  height: 22.8603
+  thickness: 1.6
+  origin:
+  - 198.5602
+  - 137.071
+  outline:
+  - - - 0.003
+      - 2.7178
+    - - 0.003
+      - 20.066
+  - - - 0.003
+      - 2.7178
+    - - 0.0005
+      - 2.6035
+    - - 0.0025
+      - 2.5024
+    - - 0.0197
+      - 2.2877
+    - - 0.0546
+      - 2.0752
+    - - 0.107
+      - 1.8663
+    - - 0.1764
+      - 1.6624
+    - - 0.2624
+      - 1.4649
+    - - 0.3644
+      - 1.2752
+    - - 0.4818
+      - 1.0946
+    - - 0.6137
+      - 0.9243
+    - - 0.7591
+      - 0.7655
+    - - 0.9172
+      - 0.6192
+    - - 1.0869
+      - 0.4865
+    - - 1.2669
+      - 0.3682
+    - - 1.456
+      - 0.2652
+    - - 1.6531
+      - 0.1782
+    - - 1.8566
+      - 0.1077
+    - - 2.0653
+      - 0.0543
+    - - 2.2776
+      - 0.0183
+    - - 2.4922
+      - 0.0
+  - - - 2.543
+      - 22.86
+    - - 2.3232
+      - 22.8404
+    - - 2.1058
+      - 22.8027
+    - - 1.8922
+      - 22.7472
+    - - 1.6839
+      - 22.6743
+    - - 1.4824
+      - 22.5844
+    - - 1.289
+      - 22.4781
+    - - 1.105
+      - 22.3563
+    - - 0.9317
+      - 22.2196
+    - - 0.7703
+      - 22.0692
+    - - 0.6218
+      - 21.9059
+    - - 0.4874
+      - 21.7309
+    - - 0.3678
+      - 21.5454
+    - - 0.264
+      - 21.3507
+    - - 0.1766
+      - 21.148
+    - - 0.1063
+      - 20.9389
+    - - 0.0535
+      - 20.7246
+    - - 0.0185
+      - 20.5067
+    - - 0.0016
+      - 20.2867
+    - - 0.0
+      - 20.193
+    - - 0.003
+      - 20.066
+  - - - 2.543
+      - 22.86
+    - - 20.2214
+      - 22.86
+  - - - 20.2468
+      - 0.0
+    - - 2.4922
+      - 0.0
+  - - - 20.2468
+      - 0.0
+    - - 20.4769
+      - 0.0242
+    - - 20.7043
+      - 0.0674
+    - - 20.9273
+      - 0.1291
+    - - 21.1444
+      - 0.2091
+    - - 21.3542
+      - 0.3068
+    - - 21.5552
+      - 0.4214
+    - - 21.746
+      - 0.5522
+    - - 21.9254
+      - 0.6983
+    - - 22.0922
+      - 0.8588
+    - - 22.2451
+      - 1.0325
+    - - 22.3831
+      - 1.2182
+    - - 22.5053
+      - 1.4147
+    - - 22.6109
+      - 1.6206
+    - - 22.6991
+      - 1.8345
+    - - 22.7694
+      - 2.055
+    - - 22.8212
+      - 2.2805
+    - - 22.8542
+      - 2.5095
+    - - 22.8682
+      - 2.7405
+    - - 22.8687
+      - 2.794
+    - - 22.863
+      - 2.9718
+  - - - 22.863
+      - 20.2946
+    - - 22.851
+      - 20.5095
+    - - 22.8212
+      - 20.7226
+    - - 22.774
+      - 20.9326
+    - - 22.7096
+      - 21.1379
+    - - 22.6284
+      - 21.3372
+    - - 22.5311
+      - 21.5291
+    - - 22.4182
+      - 21.7124
+    - - 22.2906
+      - 21.8857
+    - - 22.1492
+      - 22.0478
+    - - 21.9948
+      - 22.1978
+    - - 21.8286
+      - 22.3344
+    - - 21.6516
+      - 22.4569
+    - - 21.4651
+      - 22.5643
+    - - 21.2704
+      - 22.656
+    - - 21.0688
+      - 22.7313
+    - - 20.8617
+      - 22.7897
+    - - 20.6505
+      - 22.8308
+    - - 20.4365
+      - 22.8543
+    - - 20.2595
+      - 22.8603
+    - - 20.2214
+      - 22.86
+  - - - 22.863
+      - 20.2946
+    - - 22.863
+      - 2.9718
+  holes:
+  - reference: U$7
+    role: mounting
+    x: 20.323
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$8
+    role: mounting
+    x: 2.543
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: X1
+    role: shield_mount
+    x: 8.893
+    y: 3.81
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: plated
+  - reference: X1
+    role: shield_mount
+    x: 13.973
+    y: 3.81
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: plated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.543
+    y: 20.32
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.083
+    y: 20.32
+  - reference: JP2
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.623
+    y: 20.32
+  - reference: JP2
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.163
+    y: 20.32
+  - reference: JP2
+    pin: '5'
+    name: ALERT
+    net: ALERT
+    description: PCB net, function unverified
+    side: front
+    x: 12.703
+    y: 20.32
+  - reference: JP2
+    pin: '6'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.243
+    y: 20.32
+  - reference: JP2
+    pin: '7'
+    name: IN+
+    net: IN+
+    description: PCB net, function unverified
+    side: front
+    x: 17.783
+    y: 20.32
+  - reference: JP2
+    pin: '8'
+    name: IN-
+    net: IN-
+    description: PCB net, function unverified
+    side: front
+    x: 20.323
+    y: 20.32
+# END generated CAD

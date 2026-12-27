@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/Adafruit_CircuitPython_JTAG.git
+upstream_ref: main
+upstream_design: board/TinyFPGA-A-Programmer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/board/TinyFPGA-A-Programmer.kicad_pcb
+  sha256: 08a4e193d23fbbf455d6afe8138fe39a4c142d9cf433e1f367d1e5bb72025d1b
+- path: legacy_kicad/TinyFPGA-A-Programmer-cache.lib
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/board/TinyFPGA-A-Programmer-cache.lib
+  sha256: f6105b2e376154be408adcc7f72e53cc8d840af8e4f94ed08475931b89d583d2
+- path: legacy_kicad/TinyFPGA-A-Programmer.pro
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/board/TinyFPGA-A-Programmer.pro
+  sha256: 27ffcd785c4c4327e5ab25563c9ad4310ad1f7b313c933b6801d93f1ece95d98
+- path: legacy_kicad/TinyFPGA-A-Programmer.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/board/TinyFPGA-A-Programmer.sch
+  sha256: 76bf98731b296b7a05e4ee2412b0e5b4046a8d55c15760ccc481276a44b7070d
+  role: root
+  symbol_records: 26
+  sheet_references: 0
+- path: LICENSE
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_JTAG/5b5dea36851d35875de9edec2523eaacf0cae461/README.md
+  sha256: d47b7482a882c9d2e2ee58e697241c6e612a5ffdf3163f2e6de6dd779b5d3475
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: 5b5dea36851d35875de9edec2523eaacf0cae461

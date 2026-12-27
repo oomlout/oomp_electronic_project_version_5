@@ -1,0 +1,609 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_color_newxie_tft_display_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Color-Newxie-TFT-Display-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Color-Newxie-TFT-Display-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Color-Newxie-TFT-Display-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Color Newxie TFT Display
+project_file_path: Adafruit Color Newxie TFT Display
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_color_newxie_tft_display
+taxonomy_7: current
+project_board: adafruit_color_newxie_tft_display
+project_board_name: Adafruit Color Newxie TFT Display
+project_board_url: https://github.com/adafruit/Adafruit-Color-Newxie-TFT-Display-PCB/blob/main/Adafruit%20Color%20Newxie%20TFT%20Display.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9172fe68dc49e757f6912fbd2c910dceba7874b2b419a75f13d2827158536864
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f463e23e58367947e85416cb6ffe7c3b04b41d611ef6d2035084d782db2f32f9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q1
+    value: AO3401 (generic)
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: 2x7 RA
+    footprint: working-import-fps:2X07_ROUND_70MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: APX80X_SA
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U3
+    value: 74HC4050D
+    footprint: working-import-fps:TSSOP16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: '22'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: AP2127K-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
+    candidate: null
+  - reference: Q2
+    value: BSS138
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: DISP2
+    value: DISP_LCD_GENERIC_SPI_NOLEDA_1.14_240X135_FPC
+    footprint: working-import-fps:TFT_1.14IN_240X135_FPC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.526
+  height: 41.91
+  thickness: 1.6
+  origin:
+  - 201.2315
+  - 127.5461
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 41.91
+    - - 0.0
+      - 1.27
+  - - - 0.0
+      - 41.91
+    - - 17.526
+      - 41.8465
+  - - - 1.27
+      - 0.0
+    - - 3.683
+      - 0.0
+  - - - 2.032
+      - 29.972
+    - - 15.875
+      - 29.972
+  - - - 2.032
+      - 33.909
+    - - 2.032
+      - 29.972
+  - - - 3.683
+      - 0.0
+    - - 3.683
+      - 0.0
+    - - 3.7879
+      - 0.0043
+    - - 3.892
+      - 0.0173
+    - - 3.9948
+      - 0.0389
+    - - 4.0954
+      - 0.0688
+    - - 4.1932
+      - 0.107
+    - - 4.2875
+      - 0.1531
+    - - 4.3776
+      - 0.2068
+    - - 4.4631
+      - 0.2678
+    - - 4.5431
+      - 0.3356
+    - - 4.6174
+      - 0.4099
+    - - 4.6852
+      - 0.4899
+    - - 4.7462
+      - 0.5754
+    - - 4.7999
+      - 0.6655
+    - - 4.846
+      - 0.7598
+    - - 4.8842
+      - 0.8576
+    - - 4.9141
+      - 0.9582
+    - - 4.9357
+      - 1.061
+    - - 4.9487
+      - 1.1651
+    - - 4.953
+      - 1.27
+    - - 4.953
+      - 1.27
+  - - - 4.953
+      - 1.27
+    - - 4.953
+      - 5.08
+  - - - 12.573
+      - 1.27
+    - - 12.573
+      - 1.27
+    - - 12.5773
+      - 1.1651
+    - - 12.5903
+      - 1.061
+    - - 12.6119
+      - 0.9582
+    - - 12.6418
+      - 0.8576
+    - - 12.68
+      - 0.7598
+    - - 12.7261
+      - 0.6655
+    - - 12.7798
+      - 0.5754
+    - - 12.8408
+      - 0.4899
+    - - 12.9086
+      - 0.4099
+    - - 12.9829
+      - 0.3356
+    - - 13.0629
+      - 0.2678
+    - - 13.1484
+      - 0.2068
+    - - 13.2385
+      - 0.1531
+    - - 13.3328
+      - 0.107
+    - - 13.4306
+      - 0.0688
+    - - 13.5312
+      - 0.0389
+    - - 13.634
+      - 0.0173
+    - - 13.7381
+      - 0.0043
+    - - 13.843
+      - 0.0
+    - - 13.843
+      - 0.0
+  - - - 12.573
+      - 5.08
+    - - 4.953
+      - 5.08
+  - - - 12.573
+      - 5.08
+    - - 12.573
+      - 1.27
+  - - - 13.843
+      - 0.0
+    - - 16.256
+      - 0.0
+  - - - 15.875
+      - 29.972
+    - - 15.875
+      - 33.909
+  - - - 15.875
+      - 33.909
+    - - 2.032
+      - 33.909
+  - - - 16.256
+      - 0.0
+    - - 16.256
+      - 0.0
+    - - 16.3609
+      - 0.0043
+    - - 16.465
+      - 0.0173
+    - - 16.5678
+      - 0.0389
+    - - 16.6684
+      - 0.0688
+    - - 16.7662
+      - 0.107
+    - - 16.8605
+      - 0.1531
+    - - 16.9506
+      - 0.2068
+    - - 17.0361
+      - 0.2678
+    - - 17.1161
+      - 0.3356
+    - - 17.1904
+      - 0.4099
+    - - 17.2582
+      - 0.4899
+    - - 17.3192
+      - 0.5754
+    - - 17.3729
+      - 0.6655
+    - - 17.419
+      - 0.7598
+    - - 17.4572
+      - 0.8576
+    - - 17.4871
+      - 0.9582
+    - - 17.5087
+      - 1.061
+    - - 17.5217
+      - 1.1651
+    - - 17.526
+      - 1.27
+    - - 17.526
+      - 1.27
+  - - - 17.526
+      - 1.27
+    - - 17.526
+      - 41.8465
+  holes:
+  - reference: UNK_HOLE_9
+    role: mounting
+    x: 14.4145
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_12
+    role: mounting
+    x: 16.51
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: U$9
+    role: mounting
+    x: 2.413
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$10
+    role: mounting
+    x: 15.113
+    y: 2.6035
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 3.81
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_6
+    role: mounting
+    x: 4.5085
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 1.7145
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 1.016
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 3.1115
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_8
+    role: mounting
+    x: 13.716
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_11
+    role: mounting
+    x: 15.8115
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 2.413
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_13
+    role: mounting
+    x: 17.2085
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_10
+    role: mounting
+    x: 15.113
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 0.3175
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  - reference: UNK_HOLE_7
+    role: mounting
+    x: 13.0175
+    y: 5.0165
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.383
+    y: 38.1
+  - reference: JP2
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.383
+    y: 40.64
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.843
+    y: 38.1
+  - reference: JP2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.843
+    y: 40.64
+  - reference: JP2
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 11.303
+    y: 38.1
+  - reference: JP2
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 11.303
+    y: 40.64
+  - reference: JP2
+    pin: '7'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 8.763
+    y: 38.1
+  - reference: JP2
+    pin: '8'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 8.763
+    y: 40.64
+  - reference: JP2
+    pin: '9'
+    name: TFTCS
+    net: TFTCS
+    description: PCB net, function unverified
+    side: front
+    x: 6.223
+    y: 38.1
+  - reference: JP2
+    pin: '10'
+    name: TFTCS
+    net: TFTCS
+    description: PCB net, function unverified
+    side: front
+    x: 6.223
+    y: 40.64
+  - reference: JP2
+    pin: '11'
+    name: DC
+    net: DC
+    description: PCB net, function unverified
+    side: front
+    x: 3.683
+    y: 38.1
+  - reference: JP2
+    pin: '12'
+    name: DC
+    net: DC
+    description: PCB net, function unverified
+    side: front
+    x: 3.683
+    y: 40.64
+  - reference: JP2
+    pin: '13'
+    name: BACKLIGHT
+    net: BACKLIGHT
+    description: PCB net, function unverified
+    side: front
+    x: 1.143
+    y: 38.1
+  - reference: JP2
+    pin: '14'
+    name: BACKLIGHT
+    net: BACKLIGHT
+    description: PCB net, function unverified
+    side: front
+    x: 1.143
+    y: 40.64
+# END generated CAD

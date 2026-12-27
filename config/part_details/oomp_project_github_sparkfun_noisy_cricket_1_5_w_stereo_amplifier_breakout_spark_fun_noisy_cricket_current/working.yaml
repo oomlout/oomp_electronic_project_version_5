@@ -1,0 +1,298 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: noisy_cricket_1_5_w_stereo_amplifier_breakout
+project_github_user: sparkfun
+project_github_repository: Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout
+project_github_url: https://github.com/sparkfun/Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout
+project_git_url: https://github.com/sparkfun/Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Noisy_Cricket
+project_file_path: Hardware/SparkFun_Noisy_Cricket
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_noisy_cricket
+taxonomy_7: current
+project_board: spark_fun_noisy_cricket
+project_board_name: Spark Fun Noisy Cricket
+project_board_url: https://github.com/sparkfun/Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout/blob/master/Hardware/SparkFun_Noisy_Cricket.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '14475'
+  title: SparkFun Noisy Cricket Stereo Amplifier - 1.5W
+  product_url: https://www.sparkfun.com/products/14475
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cb46ae52b8cb61e58896a8fcaad6f8572b618fa89ce692ae93ae9909e9db349e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5f10c4bdab182fcce4fef6598f9d75ded4070195d70290eb16986c6a83c58773
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C6
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 100uF
+    footprint: working-import-fps:PANASONIC_D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 100uF
+    footprint: working-import-fps:PANASONIC_D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R6
+    value: 100k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R8
+    value: ' '
+    footprint: working-import-fps:AXIAL-0.3-KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R7
+    value: ' '
+    footprint: working-import-fps:AXIAL-0.3-KIT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: 100k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: POT1
+    value: 20k
+    footprint: working-import-fps:POT-DUAL-SWITCH-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:1X10_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: U1
+    value: LM4853
+    footprint: working-import-fps:TFSOP-10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 194.1195
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 31.75
+      - 25.4
+  - - - 31.75
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 31.75
+      - 25.4
+    - - 31.75
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 27.94
+    y: 3.81
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 27.94
+    y: 21.59
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: MONO_OUT
+    net: MONO_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: J1
+    pin: '3'
+    name: LOUT
+    net: LOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: J1
+    pin: '4'
+    name: ROUT
+    net: ROUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: J1
+    pin: '6'
+    name: RIN
+    net: RIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: J1
+    pin: '7'
+    name: LIN
+    net: LIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: J1
+    pin: '9'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: J1
+    pin: '10'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.27
+# END generated CAD

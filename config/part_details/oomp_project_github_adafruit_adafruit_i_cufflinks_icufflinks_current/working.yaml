@@ -1,0 +1,116 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_i_cufflinks
+project_github_user: adafruit
+project_github_repository: Adafruit_iCufflinks
+project_github_url: https://github.com/adafruit/Adafruit_iCufflinks
+project_git_url: https://github.com/adafruit/Adafruit_iCufflinks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: PCB
+project_file_basename: cuff
+project_file_path: PCB/cuff
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: icufflinks
+taxonomy_7: current
+project_board: icufflinks
+project_board_name: iCufflinks
+project_board_url: https://github.com/adafruit/Adafruit_iCufflinks/blob/master/PCB/cuff.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0c4b7bea035b59de12fb4a387329f23b6331e4017b645c0910dde30bdf2f86f6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 356e21e487ca1d5d3e9f57a15a17cb6e2f1f1629a8deaf58ab3b1bef313438ad
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC1
+    value: ATTINY10-MAHR
+    footprint: working-import-fps:UDFN-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:SMLK34
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: working-import-fps:R0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 0.76
+  height: 6.096
+  thickness: 1.6
+  origin:
+  - 209.6145
+  - 145.4531
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 6.096
+  - - - 0.0
+      - 0.0
+    - - 0.229
+      - 0.4765
+    - - 0.4184
+      - 0.97
+    - - 0.5671
+      - 1.4773
+    - - 0.674
+      - 1.9951
+    - - 0.7384
+      - 2.5198
+    - - 0.76
+      - 3.048
+    - - 0.76
+      - 3.048
+    - - 0.7384
+      - 3.5762
+    - - 0.674
+      - 4.1009
+    - - 0.5671
+      - 4.6187
+    - - 0.4184
+      - 5.126
+    - - 0.229
+      - 5.6195
+    - - 0.0
+      - 6.096
+  holes: []
+  pins: []
+# END generated CAD

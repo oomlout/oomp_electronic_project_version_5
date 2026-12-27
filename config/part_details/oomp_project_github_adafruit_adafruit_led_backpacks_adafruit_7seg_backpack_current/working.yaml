@@ -1,0 +1,460 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_led_backpacks
+project_github_user: adafruit
+project_github_repository: Adafruit-LED-Backpacks
+project_github_url: https://github.com/adafruit/Adafruit-LED-Backpacks
+project_git_url: https://github.com/adafruit/Adafruit-LED-Backpacks.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 7seg backpack
+project_file_path: Adafruit 7seg backpack
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_7seg_backpack
+taxonomy_7: current
+project_board: adafruit_7seg_backpack
+project_board_name: Adafruit 7seg backpack
+project_board_url: https://github.com/adafruit/Adafruit-LED-Backpacks/blob/master/Adafruit%207seg%20backpack.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d13c7b12b511e9f633c4246ad41264c999e625adec44b3642de4d41933e8cd78
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 41b94246fd326ba626c6e4f44108d33a0115e4d334b2f9dd3cc995662de9b476
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CN1
+    value: 1X4-CLEANBIG
+    footprint: working-import-fps:1X04-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: U2
+    value: ''
+    footprint: working-import-fps:SOP28_300MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  status: ready
+  width: 50.038
+  height: 26.67
+  thickness: 1.6
+  origin:
+  - 184.9755
+  - 135.1661
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 24.13
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 26.67
+    - - 2.3302
+      - 26.6613
+    - - 2.1219
+      - 26.6354
+    - - 1.9165
+      - 26.5923
+    - - 1.7153
+      - 26.5324
+    - - 1.5197
+      - 26.4561
+    - - 1.3311
+      - 26.3639
+    - - 1.1508
+      - 26.2564
+    - - 0.9799
+      - 26.1344
+    - - 0.8197
+      - 25.9987
+    - - 0.6713
+      - 25.8503
+    - - 0.5356
+      - 25.6901
+    - - 0.4136
+      - 25.5192
+    - - 0.3061
+      - 25.3389
+    - - 0.2139
+      - 25.1503
+    - - 0.1376
+      - 24.9547
+    - - 0.0777
+      - 24.7535
+    - - 0.0346
+      - 24.5481
+    - - 0.0087
+      - 24.3398
+    - - 0.0
+      - 24.13
+  - - - 2.54
+      - 26.67
+    - - 47.498
+      - 26.67
+  - - - 47.498
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 47.498
+      - 0.0
+    - - 47.7078
+      - 0.0087
+    - - 47.9161
+      - 0.0346
+    - - 48.1215
+      - 0.0777
+    - - 48.3227
+      - 0.1376
+    - - 48.5183
+      - 0.2139
+    - - 48.7069
+      - 0.3061
+    - - 48.8872
+      - 0.4136
+    - - 49.0581
+      - 0.5356
+    - - 49.2183
+      - 0.6713
+    - - 49.3667
+      - 0.8197
+    - - 49.5024
+      - 0.9799
+    - - 49.6244
+      - 1.1508
+    - - 49.7319
+      - 1.3311
+    - - 49.8241
+      - 1.5197
+    - - 49.9004
+      - 1.7153
+    - - 49.9603
+      - 1.9165
+    - - 50.0034
+      - 2.1219
+    - - 50.0293
+      - 2.3302
+    - - 50.038
+      - 2.54
+  - - - 50.038
+      - 24.13
+    - - 50.0293
+      - 24.3398
+    - - 50.0034
+      - 24.5481
+    - - 49.9603
+      - 24.7535
+    - - 49.9004
+      - 24.9547
+    - - 49.8241
+      - 25.1503
+    - - 49.7319
+      - 25.3389
+    - - 49.6244
+      - 25.5192
+    - - 49.5024
+      - 25.6901
+    - - 49.3667
+      - 25.8503
+    - - 49.2183
+      - 25.9987
+    - - 49.0581
+      - 26.1344
+    - - 48.8872
+      - 26.2564
+    - - 48.7069
+      - 26.3639
+    - - 48.5183
+      - 26.4561
+    - - 48.3227
+      - 26.5324
+    - - 48.1215
+      - 26.5923
+    - - 47.9161
+      - 26.6354
+    - - 47.7078
+      - 26.6613
+    - - 47.498
+      - 26.67
+  - - - 50.038
+      - 24.13
+    - - 50.038
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 3.175
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 46.863
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 46.863
+    y: 24.765
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.175
+    y: 24.765
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: LED2
+    role: shield_mount
+    x: 32.639
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 30.099
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 27.559
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 25.019
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 22.479
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 19.939
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 17.399
+    y: 20.955
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 17.399
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 19.939
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 22.479
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 25.019
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 27.559
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 30.099
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  - reference: LED2
+    role: shield_mount
+    x: 32.639
+    y: 5.715
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: plated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 21.463
+    y: 1.905
+  - reference: CN1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 24.003
+    y: 1.905
+  - reference: CN1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.543
+    y: 1.905
+  - reference: CN1
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.083
+    y: 1.905
+# END generated CAD

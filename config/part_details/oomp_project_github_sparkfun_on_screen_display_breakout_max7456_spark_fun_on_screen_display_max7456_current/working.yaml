@@ -1,0 +1,376 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: on_screen_display_breakout_max7456
+project_github_user: sparkfun
+project_github_repository: On_Screen_Display_Breakout-MAX7456
+project_github_url: https://github.com/sparkfun/On_Screen_Display_Breakout-MAX7456
+project_git_url: https://github.com/sparkfun/On_Screen_Display_Breakout-MAX7456.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_On_Screen_Display-MAX7456
+project_file_path: Hardware/SparkFun_On_Screen_Display-MAX7456
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_on_screen_display_max7456
+taxonomy_7: current
+project_board: spark_fun_on_screen_display_max7456
+project_board_name: Spark Fun On Screen Display MAX7456
+project_board_url: https://github.com/sparkfun/On_Screen_Display_Breakout-MAX7456/blob/master/Hardware/SparkFun_On_Screen_Display-MAX7456.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b66dc1fb00cc4070a7082085d00782fa696da993c25a3ff6ad423ab118b13270
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a8f66302c33a3f35727761357ac4f2ecbe736ba2954fce59020fa09be33b0664
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: '75'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_75_ohm
+    candidate: null
+  - reference: JP1
+    value: M11PTH
+    footprint: working-import-fps:1X11
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: R1
+    value: '75'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_75_ohm
+    candidate: null
+  - reference: U3
+    value: MAX7456
+    footprint: working-import-fps:TSSOP28
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 22pf
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C5
+    value: 22pf
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C8
+    value: 0.1uF
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: POWER_JACKRCA_LOCK
+    footprint: working-import-fps:RCA_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: POWER_JACKRCA_LOCK
+    footprint: working-import-fps:RCA_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y2
+    value: 27MHz
+    footprint: working-import-fps:CRYSTAL-SMD-5X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 45.72
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 125.6411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 0.0
+      - 45.72
+    - - 0.0
+      - 0.0
+  - - - 22.86
+      - 0.0
+    - - 22.86
+      - 45.72
+  - - - 22.86
+      - 45.72
+    - - 0.0
+      - 45.72
+  holes:
+  - reference: U$12
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$2
+    role: locating
+    x: 20.32
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 20.32
+    y: 43.18
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 7.18
+    y: 43.74
+    drill_x: 2.1336
+    drill_y: 2.1336
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 15.68
+    y: 43.74
+    drill_x: 2.1336
+    drill_y: 2.1336
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 2.54
+    y: 43.18
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 15.68
+    y: 1.98
+    drill_x: 2.1336
+    drill_y: 2.1336
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 7.18
+    y: 1.98
+    drill_x: 2.1336
+    drill_y: 2.1336
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP1
+    pin: '2'
+    name: CLKOUT
+    net: CLKOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: JP1
+    pin: '3'
+    name: ~{CS}
+    net: ~{CS}
+    description: Chip select (inferred)
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: JP1
+    pin: '4'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 17.78
+  - reference: JP1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 20.32
+  - reference: JP1
+    pin: '6'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 22.86
+  - reference: JP1
+    pin: '7'
+    name: LOS
+    net: LOS
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 25.4
+  - reference: JP1
+    pin: '8'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 27.94
+  - reference: JP1
+    pin: '9'
+    name: ~{HSYNC}
+    net: ~{HSYNC}
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 30.48
+  - reference: JP1
+    pin: '10'
+    name: ~{VSYNC}
+    net: ~{VSYNC}
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 33.02
+  - reference: JP1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 35.56
+  - reference: J2
+    pin: BARREL
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 40.4368
+  - reference: J2
+    pin: BREAK
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 7.6284
+    y: 36.6098
+  - reference: J2
+    pin: SPRING
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.257
+    y: 36.6098
+  - reference: J1
+    pin: BARREL
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 5.2832
+  - reference: J1
+    pin: BREAK
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 15.2316
+    y: 9.1102
+  - reference: J1
+    pin: SPRING
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.603
+    y: 9.1102
+# END generated CAD

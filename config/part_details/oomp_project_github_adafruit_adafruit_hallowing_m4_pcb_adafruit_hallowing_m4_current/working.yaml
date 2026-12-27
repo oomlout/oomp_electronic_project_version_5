@@ -1,0 +1,1830 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_hallowing_m4_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Hallowing-M4-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Hallowing-M4-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Hallowing-M4-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Hallowing M4
+project_file_path: Adafruit Hallowing M4
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The plated alligator clip contacts are part of the PCB. The Eagle schematic and layout agree on TP28 on A3, TP29
+  on A2, TP3 on A5, TP4 on A4.
+- MS2 position 16 is called NC by the header symbol but is wired to D4 on this board.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS2. Each signal uses two distinct surface
+  lands. Both appear in the pin table.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_hallowing_m4
+taxonomy_7: current
+project_board: adafruit_hallowing_m4
+project_board_name: Adafruit Hallowing M4
+project_board_url: https://github.com/adafruit/Adafruit-Hallowing-M4-PCB/blob/master/Adafruit%20Hallowing%20M4.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '4300'
+  title: Adafruit Hallowing M4
+  product_url: https://www.adafruit.com/product/4300
+connector_overrides:
+  TP4:
+    include: true
+    pins:
+      P$1:
+        name: A4
+        description: Alligator contact on A4
+  TP28:
+    include: true
+    pins:
+      P$1:
+        name: A3
+        description: Alligator contact on A3
+  TP3:
+    include: true
+    pins:
+      P$1:
+        name: A5
+        description: Alligator contact on A5
+  TP29:
+    include: true
+    pins:
+      P$1:
+        name: A2
+        description: Alligator contact on A2
+  MS2:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Feather reset
+      1B:
+        name: '!RESET'
+        description: Feather reset
+      '2':
+        name: 3V3
+        description: 3.3 V rail
+      2B:
+        name: 3V3
+        description: 3.3 V rail
+      '3':
+        name: AREF
+        description: Board net AVCC
+      3B:
+        name: AREF
+        description: Board net AVCC
+      '4':
+        name: GND
+        description: Ground return
+      4B:
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Board net A0
+      5B:
+        name: A0
+        description: Board net A0
+      '6':
+        name: A1
+        description: Board net A1
+      6B:
+        name: A1
+        description: Board net A1
+      '7':
+        name: A2
+        description: Board net A2
+      7B:
+        name: A2
+        description: Board net A2
+      '8':
+        name: A3
+        description: Board net A3
+      8B:
+        name: A3
+        description: Board net A3
+      '9':
+        name: A4
+        description: Board net A4
+      9B:
+        name: A4
+        description: Board net A4
+      '10':
+        name: A5
+        description: Board net A5
+      10B:
+        name: A5
+        description: Board net A5
+      '11':
+        name: SCK
+        description: SPI clock
+      11B:
+        name: SCK
+        description: SPI clock
+      '12':
+        name: MOSI
+        description: SPI data from host
+      12B:
+        name: MOSI
+        description: SPI data from host
+      '13':
+        name: MISO
+        description: SPI data to host
+      13B:
+        name: MISO
+        description: SPI data to host
+      '14':
+        name: RX
+        description: Board net RX
+      14B:
+        name: RX
+        description: Board net RX
+      '15':
+        name: TX
+        description: Board net TX
+      15B:
+        name: TX
+        description: Board net TX
+      '16':
+        name: D4
+        description: Host position wired to D4
+      16B:
+        name: D4
+        description: Host position wired to D4
+      '17':
+        name: SDA
+        description: Board net SDA_3V
+      17B:
+        name: SDA
+        description: Board net SDA_3V
+      '18':
+        name: SCL
+        description: Board net SCL_3V
+      18B:
+        name: SCL
+        description: Board net SCL_3V
+      '19':
+        name: D5
+        description: Board net D5
+      19B:
+        name: D5
+        description: Board net D5
+      '20':
+        name: D6
+        description: Board net D6
+      20B:
+        name: D6
+        description: Board net D6
+      '21':
+        name: D9
+        description: Board net D9
+      21B:
+        name: D9
+        description: Board net D9
+      '22':
+        name: D10
+        description: Board net D10
+      22B:
+        name: D10
+        description: Board net D10
+      '23':
+        name: D11
+        description: Board net D11
+      23B:
+        name: D11
+        description: Board net D11
+      '24':
+        name: D12
+        description: Board net D12
+      24B:
+        name: D12
+        description: Board net D12
+      '25':
+        name: D13
+        description: Board net D13_JACDAC
+      25B:
+        name: D13
+        description: Board net D13_JACDAC
+      '26':
+        name: USB
+        description: USB supply
+      26B:
+        name: USB
+        description: USB supply
+      '27':
+        name: EN
+        description: Regulator enable
+      27B:
+        name: EN
+        description: Regulator enable
+      '28':
+        name: VBAT
+        description: Feather battery rail
+      28B:
+        name: VBAT
+        description: Feather battery rail
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9c4e00bd0817ab9900eb59d4a0310593eedfe90df1bc760f2367ebe6a97a9257
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b811ef655ce445ae113ab695c14d426daedcbfc0e4d9c64ee192d488d7c53439
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC3
+    value: PAM8301
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C24
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C22
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C29
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R10
+    value: 2.2K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R24
+    value: 47K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: Q5
+    value: DMG3405
+    footprint: working-import-fps:SOT23-R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: WS2812B_4020
+    footprint: working-import-fps:WS2812B_4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R11
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: SW1
+    value: ''
+    footprint: working-import-fps:EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C17
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 1M
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: C32
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C26
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C16
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: I2C1
+    value: JST PH 4
+    footprint: working-import-fps:JSTPH4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R20
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C27
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U$63
+    value: ATSAMD51J19
+    footprint: working-import-fps:PQFN64-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R15
+    value: 100K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin
+    candidate: null
+  - reference: C33
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C12
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: Q4
+    value: BSS138
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: C30
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CHG1
+    value: ORANGE
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: L1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R25
+    value: 100K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R4
+    value: 1M
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: Q6
+    value: DMG3405
+    footprint: working-import-fps:SOT23-R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SENSE1
+    value: JST PH 3
+    footprint: working-import-fps:JSTPH3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R23
+    value: '10'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: U6
+    value: AP2112-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: X4
+    value: JSTPH
+    footprint: working-import-fps:JSTPH2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: 4.7K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: U9
+    value: GD25Q64
+    footprint: working-import-fps:SOIC8_208MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: NEOPIX1
+    value: JST PH 3
+    footprint: working-import-fps:JSTPH3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: WS2812B_4020
+    footprint: working-import-fps:WS2812B_4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X2
+    value: microUSB
+    footprint: working-import-fps:4UCONN_20329_V2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C23
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C18
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: FB1
+    value: Ferrite
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1M
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: U4
+    value: ALS-PT21
+    footprint: working-import-fps:ALS-PT26-21C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MS2
+    value: FEATHERWING_SMTDUALNOHOLES
+    footprint: working-import-fps:FEATHERWING_SMT_NOHOLES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U7
+    value: MCP73831T-2ACI/OT
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C25
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D3
+    value: MBR0540
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R27
+    value: 10K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: R17
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: LED2
+    value: WS2812B_4020
+    footprint: working-import-fps:WS2812B_4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: 3.6V
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: LED4
+    value: WS2812B_4020
+    footprint: working-import-fps:WS2812B_4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: MSA301
+    footprint: working-import-fps:LGA12_2X2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$59
+    value: CON_MOLEX_2P
+    footprint: working-import-fps:53398-0271
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C31
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R26
+    value: 100K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C21
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C19
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: 1M
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: R19
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: Q7
+    value: BSS138
+    footprint: working-import-fps:SOT363
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    candidate: null
+  - reference: C28
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: SW3
+    value: SPST_TACT-EVQQ2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: 3.6V
+    footprint: working-import-fps:SOD-323_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: TFT1
+    value: DISP_LCD_GENERIC_SPITFT_VDDIO_1.54_240X240_HANDSOLDER
+    footprint: working-import-fps:TFT_1.54IN_240X240_HANDSOLDER
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8001
+  height: 60.0968
+  thickness: 1.6
+  origin:
+  - 184.5944
+  - 118.4527
+  outline:
+  - - - 0.0001
+      - 43.0355
+    - - 0.0001
+      - 13.0565
+  - - - 1.0877
+      - 10.3654
+    - - 9.1973
+      - 2.2378
+  - - - 9.5808
+      - 46.6098
+    - - 1.6113
+      - 45.0287
+  - - - 12.6493
+      - 55.0926
+    - - 12.6493
+      - 50.347
+  - - - 14.5914
+      - 0.0
+    - - 22.8601
+      - 0.0
+  - - - 22.8601
+      - 0.0
+    - - 23.3681
+      - 0.508
+  - - - 23.3681
+      - 0.508
+    - - 27.4321
+      - 0.508
+  - - - 27.4321
+      - 0.508
+    - - 27.9401
+      - 0.0
+  - - - 27.9401
+      - 0.0
+    - - 36.1172
+      - 0.0
+  - - - 33.0201
+      - 60.0964
+    - - 17.7801
+      - 60.0964
+  - - - 38.1509
+      - 50.3437
+    - - 38.1509
+      - 55.0926
+  - - - 41.4993
+      - 2.2259
+    - - 49.6304
+      - 10.339
+  - - - 49.1166
+      - 45.0312
+    - - 41.2156
+      - 46.6073
+  - - - 50.8001
+      - 13.036
+    - - 50.8001
+      - 43.0388
+  - - - 0.0001
+      - 13.0565
+    - - 0.0
+      - 13.0258
+    - - 0.0094
+      - 12.7589
+    - - 0.0419
+      - 12.4629
+    - - 0.0976
+      - 12.1704
+    - - 0.176
+      - 11.8832
+    - - 0.2766
+      - 11.6029
+    - - 0.3989
+      - 11.3315
+    - - 0.5421
+      - 11.0704
+    - - 0.7053
+      - 10.8214
+    - - 0.8876
+      - 10.5859
+    - - 1.0877
+      - 10.3654
+  - - - 1.6113
+      - 45.0287
+    - - 1.4528
+      - 44.9893
+    - - 1.2981
+      - 44.9371
+    - - 1.1481
+      - 44.8727
+    - - 1.0038
+      - 44.7963
+    - - 0.8661
+      - 44.7086
+    - - 0.7359
+      - 44.61
+    - - 0.6142
+      - 44.5012
+    - - 0.5016
+      - 44.3829
+    - - 0.3989
+      - 44.2559
+    - - 0.3069
+      - 44.1211
+    - - 0.226
+      - 43.9792
+    - - 0.1569
+      - 43.8313
+    - - 0.1
+      - 43.6783
+    - - 0.0556
+      - 43.5212
+    - - 0.024
+      - 43.361
+    - - 0.0055
+      - 43.1987
+    - - 0.0001
+      - 43.051
+    - - 0.0001
+      - 43.0355
+  - - - 9.1973
+      - 2.2378
+    - - 9.6368
+      - 1.8306
+    - - 10.107
+      - 1.4593
+    - - 10.6049
+      - 1.126
+    - - 11.1275
+      - 0.8328
+    - - 11.6714
+      - 0.5817
+    - - 12.2335
+      - 0.374
+    - - 12.8101
+      - 0.2111
+    - - 13.3977
+      - 0.0941
+    - - 13.9927
+      - 0.0236
+    - - 14.5914
+      - 0.0
+    - - 14.5914
+      - 0.0
+  - - - 9.5808
+      - 46.6098
+    - - 9.8803
+      - 46.6819
+    - - 10.173
+      - 46.778
+    - - 10.4569
+      - 46.8974
+    - - 10.7304
+      - 47.0394
+    - - 10.9914
+      - 47.203
+    - - 11.2384
+      - 47.3871
+    - - 11.4697
+      - 47.5906
+    - - 11.6837
+      - 47.8121
+    - - 11.8792
+      - 48.0502
+    - - 12.0549
+      - 48.3033
+    - - 12.2094
+      - 48.5698
+    - - 12.342
+      - 48.8479
+    - - 12.4517
+      - 49.1358
+    - - 12.5377
+      - 49.4316
+    - - 12.5996
+      - 49.7334
+    - - 12.6369
+      - 50.0392
+    - - 12.6493
+      - 50.347
+  - - - 17.7801
+      - 60.0964
+    - - 17.7166
+      - 60.0968
+    - - 17.3615
+      - 60.0843
+    - - 16.9452
+      - 60.0377
+    - - 16.5342
+      - 59.9569
+    - - 16.1313
+      - 59.8425
+    - - 15.7393
+      - 59.6951
+    - - 15.3607
+      - 59.5159
+    - - 14.9982
+      - 59.306
+    - - 14.6543
+      - 59.0669
+    - - 14.3314
+      - 58.8002
+    - - 14.0315
+      - 58.5078
+    - - 13.7568
+      - 58.1916
+    - - 13.5092
+      - 57.8538
+    - - 13.2903
+      - 57.4967
+    - - 13.1016
+      - 57.1228
+    - - 12.9445
+      - 56.7345
+    - - 12.82
+      - 56.3346
+    - - 12.7289
+      - 55.9258
+    - - 12.6719
+      - 55.5108
+    - - 12.6493
+      - 55.0926
+  - - - 36.1172
+      - 0.0
+    - - 36.1172
+      - 0.0
+    - - 36.7142
+      - 0.0234
+    - - 37.3075
+      - 0.0936
+    - - 37.8936
+      - 0.21
+    - - 38.4687
+      - 0.3719
+    - - 39.0293
+      - 0.5784
+    - - 39.5721
+      - 0.8282
+    - - 40.0936
+      - 1.1198
+    - - 40.5906
+      - 1.4513
+    - - 41.0602
+      - 1.8208
+    - - 41.4993
+      - 2.2259
+  - - - 38.1509
+      - 50.3437
+    - - 38.1509
+      - 50.3437
+    - - 38.1634
+      - 50.0361
+    - - 38.2006
+      - 49.7305
+    - - 38.2624
+      - 49.4289
+    - - 38.3483
+      - 49.1333
+    - - 38.4578
+      - 48.8456
+    - - 38.5901
+      - 48.5677
+    - - 38.7445
+      - 48.3014
+    - - 38.9199
+      - 48.0484
+    - - 39.1151
+      - 47.8104
+    - - 39.3289
+      - 47.5889
+    - - 39.5599
+      - 47.3854
+    - - 39.8066
+      - 47.2012
+    - - 40.0673
+      - 47.0376
+    - - 40.3404
+      - 46.8955
+    - - 40.624
+      - 46.7759
+    - - 40.9164
+      - 46.6796
+    - - 41.2156
+      - 46.6073
+  - - - 38.1509
+      - 55.0926
+    - - 38.1284
+      - 55.5108
+    - - 38.0714
+      - 55.9258
+    - - 37.9803
+      - 56.3346
+    - - 37.8557
+      - 56.7345
+    - - 37.6986
+      - 57.1228
+    - - 37.51
+      - 57.4967
+    - - 37.2911
+      - 57.8538
+    - - 37.0434
+      - 58.1916
+    - - 36.7688
+      - 58.5078
+    - - 36.4689
+      - 58.8002
+    - - 36.1459
+      - 59.0669
+    - - 35.802
+      - 59.306
+    - - 35.4395
+      - 59.5159
+    - - 35.061
+      - 59.6951
+    - - 34.6689
+      - 59.8425
+    - - 34.266
+      - 59.9569
+    - - 33.855
+      - 60.0377
+    - - 33.4388
+      - 60.0843
+    - - 33.0836
+      - 60.0968
+    - - 33.0201
+      - 60.0964
+  - - - 49.6304
+      - 10.339
+    - - 49.8389
+      - 10.5569
+    - - 50.0296
+      - 10.7906
+    - - 50.2014
+      - 11.0385
+    - - 50.3531
+      - 11.2992
+    - - 50.4839
+      - 11.571
+    - - 50.5929
+      - 11.8522
+    - - 50.6795
+      - 12.1411
+    - - 50.7432
+      - 12.436
+    - - 50.7835
+      - 12.7349
+    - - 50.8001
+      - 13.036
+  - - - 50.8001
+      - 43.0388
+    - - 50.7909
+      - 43.2047
+    - - 50.7684
+      - 43.3693
+    - - 50.7326
+      - 43.5316
+    - - 50.6839
+      - 43.6904
+    - - 50.6225
+      - 43.8448
+    - - 50.5488
+      - 43.9937
+    - - 50.4634
+      - 44.1362
+    - - 50.3667
+      - 44.2713
+    - - 50.2595
+      - 44.3982
+    - - 50.1424
+      - 44.5161
+    - - 50.0162
+      - 44.6241
+    - - 49.8816
+      - 44.7215
+    - - 49.7396
+      - 44.8078
+    - - 49.5912
+      - 44.8824
+    - - 49.4372
+      - 44.9447
+    - - 49.2786
+      - 44.9945
+    - - 49.1166
+      - 45.0312
+  holes:
+  - reference: SW1
+    role: locating
+    x: 20.9791
+    y: 47.8409
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 23.9791
+    y: 47.8409
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 8.3186
+    y: 7.2644
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: U$31
+    role: mounting
+    x: 34.2901
+    y: 2.3114
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 16.5101
+    y: 48.0314
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: X2
+    role: locating
+    x: 27.3501
+    y: 4.4704
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: X2
+    role: locating
+    x: 23.4501
+    y: 4.4704
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 34.2901
+    y: 48.0314
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 11.7269
+    y: 2.6212
+    drill_x: 2.4
+    drill_y: 2.4
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 42.6086
+    y: 7.2644
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: U$32
+    role: mounting
+    x: 16.5101
+    y: 2.3114
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: TP3
+    pin: P$1
+    name: A5
+    net: A5
+    description: Alligator contact on A5
+    side: front
+    x: 15.4306
+    y: 54.0639
+  - reference: TP29
+    pin: P$1
+    name: A2
+    net: A2
+    description: Alligator contact on A2
+    side: front
+    x: 35.4331
+    y: 54.0639
+  - reference: I2C1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.5441
+    y: 33.8554
+  - reference: I2C1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 43.5441
+    y: 35.8554
+  - reference: I2C1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 43.5441
+    y: 37.8554
+  - reference: I2C1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 43.5441
+    y: 39.8554
+  - reference: I2C1
+    pin: NC1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.7441
+    y: 31.1554
+  - reference: I2C1
+    pin: NC2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.7441
+    y: 42.5554
+  - reference: SENSE1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.5916
+    y: 18.0914
+  - reference: SENSE1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 43.5916
+    y: 20.0914
+  - reference: SENSE1
+    pin: '3'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 43.5916
+    y: 22.0914
+  - reference: TP4
+    pin: P$1
+    name: A4
+    net: A4
+    description: Alligator contact on A4
+    side: front
+    x: 22.2251
+    y: 57.4929
+  - reference: X4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.3046
+    y: 9.6934
+  - reference: X4
+    pin: '2'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 32.3046
+    y: 11.6934
+  - reference: NEOPIX1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.2086
+    y: 40.0619
+  - reference: NEOPIX1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.2086
+    y: 38.0619
+  - reference: NEOPIX1
+    pin: '3'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 7.2086
+    y: 36.0619
+  - reference: X2
+    pin: D+
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 25.4001
+    y: 5.2454
+  - reference: X2
+    pin: D-
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 26.0501
+    y: 5.2454
+  - reference: X2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.1001
+    y: 5.2454
+  - reference: X2
+    pin: ID
+    name: D13_JACDAC
+    net: D13_JACDAC
+    description: PCB net, function unverified
+    side: front
+    x: 24.7501
+    y: 5.2454
+  - reference: X2
+    pin: VBUS
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.7001
+    y: 5.2454
+  - reference: MS2
+    pin: '1'
+    name: '!RESET'
+    net: ~{RESET}
+    description: Feather reset
+    side: front
+    x: 16.3831
+    y: 6.6294
+  - reference: MS2
+    pin: 1B
+    name: '!RESET'
+    net: ~{RESET}
+    description: Feather reset
+    side: front
+    x: 11.5571
+    y: 6.6294
+  - reference: MS2
+    pin: '2'
+    name: 3V3
+    net: +3V3
+    description: 3.3 V rail
+    side: front
+    x: 16.3831
+    y: 9.1694
+  - reference: MS2
+    pin: 2B
+    name: 3V3
+    net: +3V3
+    description: 3.3 V rail
+    side: front
+    x: 11.5571
+    y: 9.1694
+  - reference: MS2
+    pin: '3'
+    name: AREF
+    net: AVCC
+    description: Board net AVCC
+    side: front
+    x: 16.1291
+    y: 11.7094
+  - reference: MS2
+    pin: 3B
+    name: AREF
+    net: AVCC
+    description: Board net AVCC
+    side: front
+    x: 11.8111
+    y: 11.7094
+  - reference: MS2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 16.1291
+    y: 14.2494
+  - reference: MS2
+    pin: 4B
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 11.8111
+    y: 14.2494
+  - reference: MS2
+    pin: '5'
+    name: A0
+    net: A0
+    description: Board net A0
+    side: front
+    x: 16.1291
+    y: 16.7894
+  - reference: MS2
+    pin: 5B
+    name: A0
+    net: A0
+    description: Board net A0
+    side: front
+    x: 11.8111
+    y: 16.7894
+  - reference: MS2
+    pin: '6'
+    name: A1
+    net: A1
+    description: Board net A1
+    side: front
+    x: 16.1291
+    y: 19.3294
+  - reference: MS2
+    pin: 6B
+    name: A1
+    net: A1
+    description: Board net A1
+    side: front
+    x: 11.8111
+    y: 19.3294
+  - reference: MS2
+    pin: '7'
+    name: A2
+    net: A2
+    description: Board net A2
+    side: front
+    x: 16.1291
+    y: 21.8694
+  - reference: MS2
+    pin: 7B
+    name: A2
+    net: A2
+    description: Board net A2
+    side: front
+    x: 11.8111
+    y: 21.8694
+  - reference: MS2
+    pin: '8'
+    name: A3
+    net: A3
+    description: Board net A3
+    side: front
+    x: 16.1291
+    y: 24.4094
+  - reference: MS2
+    pin: 8B
+    name: A3
+    net: A3
+    description: Board net A3
+    side: front
+    x: 11.8111
+    y: 24.4094
+  - reference: MS2
+    pin: '9'
+    name: A4
+    net: A4
+    description: Board net A4
+    side: front
+    x: 16.1291
+    y: 26.9494
+  - reference: MS2
+    pin: 9B
+    name: A4
+    net: A4
+    description: Board net A4
+    side: front
+    x: 11.8111
+    y: 26.9494
+  - reference: MS2
+    pin: '10'
+    name: A5
+    net: A5
+    description: Board net A5
+    side: front
+    x: 16.1291
+    y: 29.4894
+  - reference: MS2
+    pin: 10B
+    name: A5
+    net: A5
+    description: Board net A5
+    side: front
+    x: 11.8111
+    y: 29.4894
+  - reference: MS2
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 16.1291
+    y: 32.0294
+  - reference: MS2
+    pin: 11B
+    name: SCK
+    net: SCK
+    description: SPI clock
+    side: front
+    x: 11.8111
+    y: 32.0294
+  - reference: MS2
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 16.1291
+    y: 34.5694
+  - reference: MS2
+    pin: 12B
+    name: MOSI
+    net: MOSI
+    description: SPI data from host
+    side: front
+    x: 11.8111
+    y: 34.5694
+  - reference: MS2
+    pin: '13'
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 16.1291
+    y: 37.1094
+  - reference: MS2
+    pin: 13B
+    name: MISO
+    net: MISO
+    description: SPI data to host
+    side: front
+    x: 11.8111
+    y: 37.1094
+  - reference: MS2
+    pin: '14'
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 16.1291
+    y: 39.6494
+  - reference: MS2
+    pin: 14B
+    name: RX
+    net: RX
+    description: Board net RX
+    side: front
+    x: 11.8111
+    y: 39.6494
+  - reference: MS2
+    pin: '15'
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 16.3831
+    y: 42.1894
+  - reference: MS2
+    pin: 15B
+    name: TX
+    net: TX
+    description: Board net TX
+    side: front
+    x: 11.5571
+    y: 42.1894
+  - reference: MS2
+    pin: '16'
+    name: D4
+    net: D4
+    description: Host position wired to D4
+    side: front
+    x: 16.3831
+    y: 44.7294
+  - reference: MS2
+    pin: 16B
+    name: D4
+    net: D4
+    description: Host position wired to D4
+    side: front
+    x: 11.5571
+    y: 44.7294
+  - reference: MS2
+    pin: '17'
+    name: SDA
+    net: SDA_3V
+    description: Board net SDA_3V
+    side: front
+    x: 34.4171
+    y: 44.7294
+  - reference: MS2
+    pin: 17B
+    name: SDA
+    net: SDA_3V
+    description: Board net SDA_3V
+    side: front
+    x: 39.2431
+    y: 44.7294
+  - reference: MS2
+    pin: '18'
+    name: SCL
+    net: SCL_3V
+    description: Board net SCL_3V
+    side: front
+    x: 34.4171
+    y: 42.1894
+  - reference: MS2
+    pin: 18B
+    name: SCL
+    net: SCL_3V
+    description: Board net SCL_3V
+    side: front
+    x: 39.2431
+    y: 42.1894
+  - reference: MS2
+    pin: '19'
+    name: D5
+    net: D5
+    description: Board net D5
+    side: front
+    x: 34.6711
+    y: 39.6494
+  - reference: MS2
+    pin: 19B
+    name: D5
+    net: D5
+    description: Board net D5
+    side: front
+    x: 38.9891
+    y: 39.6494
+  - reference: MS2
+    pin: '20'
+    name: D6
+    net: D6
+    description: Board net D6
+    side: front
+    x: 34.6711
+    y: 37.1094
+  - reference: MS2
+    pin: 20B
+    name: D6
+    net: D6
+    description: Board net D6
+    side: front
+    x: 38.9891
+    y: 37.1094
+  - reference: MS2
+    pin: '21'
+    name: D9
+    net: D9
+    description: Board net D9
+    side: front
+    x: 34.6711
+    y: 34.5694
+  - reference: MS2
+    pin: 21B
+    name: D9
+    net: D9
+    description: Board net D9
+    side: front
+    x: 38.9891
+    y: 34.5694
+  - reference: MS2
+    pin: '22'
+    name: D10
+    net: D10
+    description: Board net D10
+    side: front
+    x: 34.6711
+    y: 32.0294
+  - reference: MS2
+    pin: 22B
+    name: D10
+    net: D10
+    description: Board net D10
+    side: front
+    x: 38.9891
+    y: 32.0294
+  - reference: MS2
+    pin: '23'
+    name: D11
+    net: D11
+    description: Board net D11
+    side: front
+    x: 34.6711
+    y: 29.4894
+  - reference: MS2
+    pin: 23B
+    name: D11
+    net: D11
+    description: Board net D11
+    side: front
+    x: 38.9891
+    y: 29.4894
+  - reference: MS2
+    pin: '24'
+    name: D12
+    net: D12
+    description: Board net D12
+    side: front
+    x: 34.6711
+    y: 26.9494
+  - reference: MS2
+    pin: 24B
+    name: D12
+    net: D12
+    description: Board net D12
+    side: front
+    x: 38.9891
+    y: 26.9494
+  - reference: MS2
+    pin: '25'
+    name: D13
+    net: D13_JACDAC
+    description: Board net D13_JACDAC
+    side: front
+    x: 34.6711
+    y: 24.4094
+  - reference: MS2
+    pin: 25B
+    name: D13
+    net: D13_JACDAC
+    description: Board net D13_JACDAC
+    side: front
+    x: 38.9891
+    y: 24.4094
+  - reference: MS2
+    pin: '26'
+    name: USB
+    net: VBUS
+    description: USB supply
+    side: front
+    x: 34.6711
+    y: 21.8694
+  - reference: MS2
+    pin: 26B
+    name: USB
+    net: VBUS
+    description: USB supply
+    side: front
+    x: 38.9891
+    y: 21.8694
+  - reference: MS2
+    pin: '27'
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 34.4171
+    y: 19.3294
+  - reference: MS2
+    pin: 27B
+    name: EN
+    net: EN
+    description: Regulator enable
+    side: front
+    x: 39.2431
+    y: 19.3294
+  - reference: MS2
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 34.4171
+    y: 16.7894
+  - reference: MS2
+    pin: 28B
+    name: VBAT
+    net: VBAT
+    description: Feather battery rail
+    side: front
+    x: 39.2431
+    y: 16.7894
+  - reference: TP28
+    pin: P$1
+    name: A3
+    net: A3
+    description: Alligator contact on A3
+    side: front
+    x: 28.7021
+    y: 57.5564
+# END generated CAD

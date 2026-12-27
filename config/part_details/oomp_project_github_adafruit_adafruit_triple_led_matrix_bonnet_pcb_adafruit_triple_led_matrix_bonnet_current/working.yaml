@@ -1,0 +1,828 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_triple_led_matrix_bonnet_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Triple-LED-Matrix-Bonnet-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Triple-LED-Matrix-Bonnet-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Triple-LED-Matrix-Bonnet-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Triple LED Matrix Bonnet
+project_file_path: Adafruit Triple LED Matrix Bonnet
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_triple_led_matrix_bonnet
+taxonomy_7: current
+project_board: adafruit_triple_led_matrix_bonnet
+project_board_name: Adafruit Triple LED Matrix Bonnet
+project_board_url: https://github.com/adafruit/Adafruit-Triple-LED-Matrix-Bonnet-PCB/blob/main/Adafruit%20Triple%20LED%20Matrix%20Bonnet.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 23122d40ce6938b443c554b28d87eb2ffe035fe91f59543e6fe2bcda8f2ced91
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6adad420188309fb7514af6bbea38d94e8014a65b9e39c1fb78f44be7de3657e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: M1
+    value: 2x8 IDC
+    footprint: working-import-fps:2X08_SHROUDED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI1
+    value: RASPBERRYPI_BPLUS_2X20_THMSMT
+    footprint: working-import-fps:RASPI_2X20_THMSMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: SW1
+    value: SPDT
+    footprint: working-import-fps:EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M2
+    value: 2x8 IDC
+    footprint: working-import-fps:2X08_SHROUDED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M3
+    value: 2x8 IDC
+    footprint: working-import-fps:2X08_SHROUDED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74AHCT245
+    footprint: working-import-fps:TSSOP20
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 74AHCT245
+    footprint: working-import-fps:TSSOP20
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: 74AHCT245
+    footprint: working-import-fps:TSSOP20
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74AHCT245
+    footprint: working-import-fps:TSSOP20
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 30.7
+  thickness: 1.6
+  origin:
+  - 177.4945
+  - 133.1511
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 27.7
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 30.7
+    - - 2.7523
+      - 30.6898
+    - - 2.5062
+      - 30.6591
+    - - 2.2635
+      - 30.6082
+    - - 2.0259
+      - 30.5375
+    - - 1.7949
+      - 30.4473
+    - - 1.5722
+      - 30.3384
+    - - 1.3592
+      - 30.2115
+    - - 1.1574
+      - 30.0674
+    - - 0.9682
+      - 29.9072
+    - - 0.7928
+      - 29.7318
+    - - 0.6326
+      - 29.5426
+    - - 0.4885
+      - 29.3408
+    - - 0.3616
+      - 29.1278
+    - - 0.2527
+      - 28.9051
+    - - 0.1625
+      - 28.6741
+    - - 0.0918
+      - 28.4365
+    - - 0.0409
+      - 28.1938
+    - - 0.0102
+      - 27.9477
+    - - 0.0
+      - 27.7
+  - - - 3.0
+      - 30.7
+    - - 62.0
+      - 30.7
+  - - - 62.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 62.0
+      - 0.0
+    - - 62.2477
+      - 0.0102
+    - - 62.4938
+      - 0.0409
+    - - 62.7365
+      - 0.0918
+    - - 62.9741
+      - 0.1625
+    - - 63.2051
+      - 0.2527
+    - - 63.4278
+      - 0.3616
+    - - 63.6408
+      - 0.4885
+    - - 63.8426
+      - 0.6326
+    - - 64.0318
+      - 0.7928
+    - - 64.2072
+      - 0.9682
+    - - 64.3674
+      - 1.1574
+    - - 64.5115
+      - 1.3592
+    - - 64.6384
+      - 1.5722
+    - - 64.7473
+      - 1.7949
+    - - 64.8375
+      - 2.0259
+    - - 64.9082
+      - 2.2635
+    - - 64.9591
+      - 2.5062
+    - - 64.9898
+      - 2.7523
+    - - 65.0
+      - 3.0
+  - - - 65.0
+      - 27.7
+    - - 64.9898
+      - 27.9477
+    - - 64.9591
+      - 28.1938
+    - - 64.9082
+      - 28.4365
+    - - 64.8375
+      - 28.6741
+    - - 64.7473
+      - 28.9051
+    - - 64.6384
+      - 29.1278
+    - - 64.5115
+      - 29.3408
+    - - 64.3674
+      - 29.5426
+    - - 64.2072
+      - 29.7318
+    - - 64.0318
+      - 29.9072
+    - - 63.8426
+      - 30.0674
+    - - 63.6408
+      - 30.2115
+    - - 63.4278
+      - 30.3384
+    - - 63.2051
+      - 30.4473
+    - - 62.9741
+      - 30.5375
+    - - 62.7365
+      - 30.6082
+    - - 62.4938
+      - 30.6591
+    - - 62.2477
+      - 30.6898
+    - - 62.0
+      - 30.7
+  - - - 65.0
+      - 27.7
+    - - 65.0
+      - 3.0
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 61.5
+    y: 27.2
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: RPI1
+    role: locating
+    x: 9.64
+    y: 4.2
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: RPI1
+    role: locating
+    x: 55.36
+    y: 4.2
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 61.5
+    y: 4.2
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 3.5
+    y: 27.2
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 6.247
+    y: 21.81
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 9.247
+    y: 21.81
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.5
+    y: 4.2
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: M1
+    pin: '1'
+    name: M1_R1
+    net: M1_R1
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 27.398
+  - reference: M1
+    pin: '2'
+    name: M1_G1
+    net: M1_G1
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 24.858
+  - reference: M1
+    pin: '3'
+    name: M1_B1
+    net: M1_B1
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 27.398
+  - reference: M1
+    pin: '4'
+    name: ADDR_E_4
+    net: ADDR_E_4
+    description: PCB net, function unverified
+    side: front
+    x: 25.781
+    y: 24.858
+  - reference: M1
+    pin: '5'
+    name: M1_R2
+    net: M1_R2
+    description: PCB net, function unverified
+    side: front
+    x: 28.321
+    y: 27.398
+  - reference: M1
+    pin: '6'
+    name: M1_G2
+    net: M1_G2
+    description: PCB net, function unverified
+    side: front
+    x: 28.321
+    y: 24.858
+  - reference: M1
+    pin: '7'
+    name: M1_B2
+    net: M1_B2
+    description: PCB net, function unverified
+    side: front
+    x: 30.861
+    y: 27.398
+  - reference: M1
+    pin: '8'
+    name: ADDR_E_8
+    net: ADDR_E_8
+    description: PCB net, function unverified
+    side: front
+    x: 30.861
+    y: 24.858
+  - reference: M1
+    pin: '9'
+    name: ADDR_A
+    net: ADDR_A
+    description: PCB net, function unverified
+    side: front
+    x: 33.401
+    y: 27.398
+  - reference: M1
+    pin: '10'
+    name: ADDR_B
+    net: ADDR_B
+    description: PCB net, function unverified
+    side: front
+    x: 33.401
+    y: 24.858
+  - reference: M1
+    pin: '11'
+    name: ADDR_C
+    net: ADDR_C
+    description: PCB net, function unverified
+    side: front
+    x: 35.941
+    y: 27.398
+  - reference: M1
+    pin: '12'
+    name: ADDR_D
+    net: ADDR_D
+    description: PCB net, function unverified
+    side: front
+    x: 35.941
+    y: 24.858
+  - reference: M1
+    pin: '13'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 38.481
+    y: 27.398
+  - reference: M1
+    pin: '14'
+    name: LAT
+    net: LAT
+    description: PCB net, function unverified
+    side: front
+    x: 38.481
+    y: 24.858
+  - reference: M1
+    pin: '15'
+    name: OE
+    net: OE
+    description: PCB net, function unverified
+    side: front
+    x: 41.021
+    y: 27.398
+  - reference: M1
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 41.021
+    y: 24.858
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.47
+    y: 25.392
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 13.47
+    y: 25.392
+  - reference: CONN1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.47
+    y: 25.392
+  - reference: CONN1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.47
+    y: 25.392
+  - reference: CONN1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.17
+    y: 29.292
+  - reference: CONN1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.77
+    y: 29.292
+  - reference: JP1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 19.143
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 21.683
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.905
+    y: 24.223
+  - reference: M2
+    pin: '1'
+    name: M3_R1
+    net: M3_R1
+    description: PCB net, function unverified
+    side: front
+    x: 5.461
+    y: 14.6345
+  - reference: M2
+    pin: '2'
+    name: M3_G1
+    net: M3_G1
+    description: PCB net, function unverified
+    side: front
+    x: 5.461
+    y: 12.0945
+  - reference: M2
+    pin: '3'
+    name: M3_B1
+    net: M3_B1
+    description: PCB net, function unverified
+    side: front
+    x: 8.001
+    y: 14.6345
+  - reference: M2
+    pin: '4'
+    name: ADDR_E_4
+    net: ADDR_E_4
+    description: PCB net, function unverified
+    side: front
+    x: 8.001
+    y: 12.0945
+  - reference: M2
+    pin: '5'
+    name: M3_R2
+    net: M3_R2
+    description: PCB net, function unverified
+    side: front
+    x: 10.541
+    y: 14.6345
+  - reference: M2
+    pin: '6'
+    name: M3_G2
+    net: M3_G2
+    description: PCB net, function unverified
+    side: front
+    x: 10.541
+    y: 12.0945
+  - reference: M2
+    pin: '7'
+    name: M3_B2
+    net: M3_B2
+    description: PCB net, function unverified
+    side: front
+    x: 13.081
+    y: 14.6345
+  - reference: M2
+    pin: '8'
+    name: ADDR_E_8
+    net: ADDR_E_8
+    description: PCB net, function unverified
+    side: front
+    x: 13.081
+    y: 12.0945
+  - reference: M2
+    pin: '9'
+    name: ADDR_A
+    net: ADDR_A
+    description: PCB net, function unverified
+    side: front
+    x: 15.621
+    y: 14.6345
+  - reference: M2
+    pin: '10'
+    name: ADDR_B
+    net: ADDR_B
+    description: PCB net, function unverified
+    side: front
+    x: 15.621
+    y: 12.0945
+  - reference: M2
+    pin: '11'
+    name: ADDR_C
+    net: ADDR_C
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 14.6345
+  - reference: M2
+    pin: '12'
+    name: ADDR_D
+    net: ADDR_D
+    description: PCB net, function unverified
+    side: front
+    x: 18.161
+    y: 12.0945
+  - reference: M2
+    pin: '13'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 14.6345
+  - reference: M2
+    pin: '14'
+    name: LAT
+    net: LAT
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 12.0945
+  - reference: M2
+    pin: '15'
+    name: OE
+    net: OE
+    description: PCB net, function unverified
+    side: front
+    x: 23.241
+    y: 14.6345
+  - reference: M2
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.241
+    y: 12.0945
+  - reference: M3
+    pin: '1'
+    name: M2_R1
+    net: M2_R1
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 14.698
+  - reference: M3
+    pin: '2'
+    name: M2_G1
+    net: M2_G1
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 12.158
+  - reference: M3
+    pin: '3'
+    name: M2_B1
+    net: M2_B1
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 14.698
+  - reference: M3
+    pin: '4'
+    name: ADDR_E_4
+    net: ADDR_E_4
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 12.158
+  - reference: M3
+    pin: '5'
+    name: M2_R2
+    net: M2_R2
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 14.698
+  - reference: M3
+    pin: '6'
+    name: M2_G2
+    net: M2_G2
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 12.158
+  - reference: M3
+    pin: '7'
+    name: M2_B2
+    net: M2_B2
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 14.698
+  - reference: M3
+    pin: '8'
+    name: ADDR_E_8
+    net: ADDR_E_8
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 12.158
+  - reference: M3
+    pin: '9'
+    name: ADDR_A
+    net: ADDR_A
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 14.698
+  - reference: M3
+    pin: '10'
+    name: ADDR_B
+    net: ADDR_B
+    description: PCB net, function unverified
+    side: front
+    x: 52.07
+    y: 12.158
+  - reference: M3
+    pin: '11'
+    name: ADDR_C
+    net: ADDR_C
+    description: PCB net, function unverified
+    side: front
+    x: 54.61
+    y: 14.698
+  - reference: M3
+    pin: '12'
+    name: ADDR_D
+    net: ADDR_D
+    description: PCB net, function unverified
+    side: front
+    x: 54.61
+    y: 12.158
+  - reference: M3
+    pin: '13'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 57.15
+    y: 14.698
+  - reference: M3
+    pin: '14'
+    name: LAT
+    net: LAT
+    description: PCB net, function unverified
+    side: front
+    x: 57.15
+    y: 12.158
+  - reference: M3
+    pin: '15'
+    name: OE
+    net: OE
+    description: PCB net, function unverified
+    side: front
+    x: 59.69
+    y: 14.698
+  - reference: M3
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.69
+    y: 12.158
+# END generated CAD

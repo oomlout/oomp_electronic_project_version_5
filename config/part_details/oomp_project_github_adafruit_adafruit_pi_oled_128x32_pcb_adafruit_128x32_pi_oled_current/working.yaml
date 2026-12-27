@@ -1,0 +1,288 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pi_oled_128x32_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-PiOLED-128x32-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PiOLED-128x32-PCB
+project_git_url: https://github.com/adafruit/Adafruit-PiOLED-128x32-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 128x32 Pi OLED
+project_file_path: Adafruit 128x32 Pi OLED
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_128x32_pi_oled
+taxonomy_7: current
+project_board: adafruit_128x32_pi_oled
+project_board_name: Adafruit 128x32 Pi OLED
+project_board_url: https://github.com/adafruit/Adafruit-PiOLED-128x32-PCB/blob/master/Adafruit%20128x32%20Pi%20OLED.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9e3c87c1b2efa893e8462f498d45fb16980f81f83be2a34660bad7f04bc4fd5c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 26d363975dcca332ba8ca0070b4d02108793b76983b15ef330d7b33f224cdd35
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LCD1
+    value: OLED 128x32
+    footprint: working-import-fps:UG-2832HSWEG02_WRAPUNDER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI1
+    value: RASPBERRYPI_2X3
+    footprint: working-import-fps:RASPBERRYPI_2X3_THMSMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC5
+    value: APX803
+    footprint: working-import-fps:SOT23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 390K
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_390000_ohm
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 20.0661
+  height: 34.5292
+  thickness: 1.6
+  origin:
+  - 199.9614
+  - 131.2365
+  outline:
+  - - - 0.0001
+      - 0.0106
+    - - 16.7641
+      - 0.0106
+  - - - 0.0001
+      - 32.1162
+    - - 0.0001
+      - 0.0106
+  - - - 2.3623
+      - 34.5292
+    - - 2.1653
+      - 34.5189
+    - - 1.9697
+      - 34.4924
+    - - 1.777
+      - 34.4499
+    - - 1.5885
+      - 34.3916
+    - - 1.4054
+      - 34.3179
+    - - 1.229
+      - 34.2293
+    - - 1.0606
+      - 34.1265
+    - - 0.9012
+      - 34.0101
+    - - 0.752
+      - 33.881
+    - - 0.6139
+      - 33.74
+    - - 0.488
+      - 33.588
+    - - 0.375
+      - 33.4262
+    - - 0.2758
+      - 33.2556
+    - - 0.191
+      - 33.0774
+    - - 0.1213
+      - 32.8928
+    - - 0.067
+      - 32.7031
+    - - 0.0285
+      - 32.5095
+    - - 0.0062
+      - 32.3134
+    - - 0.0
+      - 32.1416
+    - - 0.0001
+      - 32.1162
+  - - - 10.5411
+      - 34.5292
+    - - 2.3623
+      - 34.5292
+  - - - 13.0811
+      - 14.8442
+    - - 13.0811
+      - 31.9892
+  - - - 13.0811
+      - 31.9892
+    - - 13.0725
+      - 32.1989
+    - - 13.0465
+      - 32.4072
+    - - 13.0034
+      - 32.6127
+    - - 12.9435
+      - 32.8139
+    - - 12.8672
+      - 33.0095
+    - - 12.775
+      - 33.1981
+    - - 12.6675
+      - 33.3784
+    - - 12.5456
+      - 33.5493
+    - - 12.4099
+      - 33.7095
+    - - 12.2614
+      - 33.8579
+    - - 12.1012
+      - 33.9936
+    - - 11.9304
+      - 34.1156
+    - - 11.75
+      - 34.223
+    - - 11.5614
+      - 34.3152
+    - - 11.3659
+      - 34.3915
+    - - 11.1647
+      - 34.4514
+    - - 10.9592
+      - 34.4945
+    - - 10.7509
+      - 34.5205
+    - - 10.5411
+      - 34.5292
+  - - - 16.7641
+      - 0.0106
+    - - 17.0167
+      - 0.0
+    - - 17.0181
+      - 0.0
+    - - 17.2693
+      - 0.0103
+    - - 17.5201
+      - 0.0415
+    - - 17.7676
+      - 0.0932
+    - - 18.0099
+      - 0.1653
+    - - 18.2454
+      - 0.257
+    - - 18.4726
+      - 0.368
+    - - 18.6898
+      - 0.4973
+    - - 18.8956
+      - 0.644
+    - - 19.0886
+      - 0.8073
+    - - 19.2674
+      - 0.986
+    - - 19.4309
+      - 1.1788
+    - - 19.5779
+      - 1.3845
+    - - 19.7074
+      - 1.6016
+    - - 19.8185
+      - 1.8286
+    - - 19.9105
+      - 2.0641
+    - - 19.9828
+      - 2.3063
+    - - 20.0347
+      - 2.5537
+    - - 20.0661
+      - 2.8046
+  - - - 20.0661
+      - 2.8046
+    - - 20.0661
+      - 14.8442
+  - - - 20.0661
+      - 14.8442
+    - - 13.0811
+      - 14.8442
+  holes:
+  - reference: U$4
+    role: mounting
+    x: 16.0783
+    y: 3.4904
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  pins: []
+# END generated CAD

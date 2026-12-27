@@ -1,0 +1,570 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_switchable_usb_type_a_to_c_breakout_board_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Switchable-USB-Type-A-to-C-Breakout-Board-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Switchable-USB-Type-A-to-C-Breakout-Board-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Switchable-USB-Type-A-to-C-Breakout-Board-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Switchable USB Type A to C Breakout Board
+project_file_path: Adafruit Switchable USB Type A to C Breakout Board
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_switchable_usb_type_a_to_c_breakout_board
+taxonomy_7: current
+project_board: adafruit_switchable_usb_type_a_to_c_breakout_board
+project_board_name: Adafruit Switchable USB Type A to C Breakout Board
+project_board_url: https://github.com/adafruit/Adafruit-Switchable-USB-Type-A-to-C-Breakout-Board-PCB/blob/main/Adafruit%20Switchable%20USB%20Type%20A%20to%20C%20Breakout%20Board.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cd0d723850fbc6cedd6de6fbad252fc73cc2804b83713e26969cdb00e569f2a3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4272105fbeb01b414760260bfbf8f1473bb2061cbedc7a25a2ca563585b3e697
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 5.1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: X1
+    value: USB Type C
+    footprint: USB_C_CUSB31-CFM2AX-01-X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: JP1
+    value: ''
+    footprint: 1X04_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: 1X04_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: X2
+    value: USB A Host
+    footprint: USB_HOST-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5.1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: SW1
+    value: SDA04H1SBD
+    footprint: DIPSWITCH_4PIN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 194.7545
+  - 138.9761
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 16.51
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 27.94
+      - 0.0
+  - - - 2.54
+      - 19.05
+    - - 2.3302
+      - 19.0413
+    - - 2.1219
+      - 19.0154
+    - - 1.9165
+      - 18.9723
+    - - 1.7153
+      - 18.9124
+    - - 1.5197
+      - 18.8361
+    - - 1.3311
+      - 18.7439
+    - - 1.1508
+      - 18.6364
+    - - 0.9799
+      - 18.5144
+    - - 0.8197
+      - 18.3787
+    - - 0.6713
+      - 18.2303
+    - - 0.5356
+      - 18.0701
+    - - 0.4136
+      - 17.8992
+    - - 0.3061
+      - 17.7189
+    - - 0.2139
+      - 17.5303
+    - - 0.1376
+      - 17.3347
+    - - 0.0777
+      - 17.1335
+    - - 0.0346
+      - 16.9281
+    - - 0.0087
+      - 16.7198
+    - - 0.0
+      - 16.51
+  - - - 27.94
+      - 0.0
+    - - 28.1498
+      - 0.0087
+    - - 28.3581
+      - 0.0346
+    - - 28.5635
+      - 0.0777
+    - - 28.7647
+      - 0.1376
+    - - 28.9603
+      - 0.2139
+    - - 29.1489
+      - 0.3061
+    - - 29.3292
+      - 0.4136
+    - - 29.5001
+      - 0.5356
+    - - 29.6603
+      - 0.6713
+    - - 29.8087
+      - 0.8197
+    - - 29.9444
+      - 0.9799
+    - - 30.0664
+      - 1.1508
+    - - 30.1739
+      - 1.3311
+    - - 30.2661
+      - 1.5197
+    - - 30.3424
+      - 1.7153
+    - - 30.4023
+      - 1.9165
+    - - 30.4454
+      - 2.1219
+    - - 30.4713
+      - 2.3302
+    - - 30.48
+      - 2.54
+  - - - 27.94
+      - 19.05
+    - - 2.54
+      - 19.05
+  - - - 30.48
+      - 2.54
+    - - 30.48
+      - 16.51
+  - - - 30.48
+      - 16.51
+    - - 30.4713
+      - 16.7198
+    - - 30.4454
+      - 16.9281
+    - - 30.4023
+      - 17.1335
+    - - 30.3424
+      - 17.3347
+    - - 30.2661
+      - 17.5303
+    - - 30.1739
+      - 17.7189
+    - - 30.0664
+      - 17.8992
+    - - 29.9444
+      - 18.0701
+    - - 29.8087
+      - 18.2303
+    - - 29.6603
+      - 18.3787
+    - - 29.5001
+      - 18.5144
+    - - 29.3292
+      - 18.6364
+    - - 29.1489
+      - 18.7439
+    - - 28.9603
+      - 18.8361
+    - - 28.7647
+      - 18.9124
+    - - 28.5635
+      - 18.9723
+    - - 28.3581
+      - 19.0154
+    - - 28.1498
+      - 19.0413
+    - - 27.94
+      - 19.05
+  holes:
+  - reference: U$4
+    role: mounting
+    x: 21.59
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: X1
+    role: locating
+    x: 5.264
+    y: 6.635
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 5.264
+    y: 12.415
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: U$2
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$1
+    role: mounting
+    x: 2.54
+    y: 16.51
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$3
+    role: mounting
+    x: 21.59
+    y: 16.51
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: X1
+    pin: A1B12
+    name: G_F
+    net: G_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 6.325
+  - reference: X1
+    pin: A4B9
+    name: V_F
+    net: V_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 7.125
+  - reference: X1
+    pin: A5
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 8.275
+  - reference: X1
+    pin: A6
+    name: P_F
+    net: P_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 9.275
+  - reference: X1
+    pin: A7
+    name: N_F
+    net: N_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 9.775
+  - reference: X1
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.339
+    y: 10.775
+  - reference: X1
+    pin: B1A12
+    name: G_F
+    net: G_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 12.725
+  - reference: X1
+    pin: B4A9
+    name: V_F
+    net: V_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 11.925
+  - reference: X1
+    pin: B5
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 11.275
+  - reference: X1
+    pin: B6
+    name: P_F
+    net: P_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 10.275
+  - reference: X1
+    pin: B7
+    name: N_F
+    net: N_F
+    description: PCB net, function unverified
+    side: front
+    x: 6.339
+    y: 8.775
+  - reference: X1
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.339
+    y: 7.775
+  - reference: X1
+    pin: M1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.764
+    y: 5.205
+  - reference: X1
+    pin: M2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.764
+    y: 13.845
+  - reference: X1
+    pin: M3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.584
+    y: 5.205
+  - reference: X1
+    pin: M4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.584
+    y: 13.845
+  - reference: JP1
+    pin: '1'
+    name: V_M
+    net: V_M
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 2.54
+  - reference: JP1
+    pin: '2'
+    name: N_M
+    net: N_M
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.54
+  - reference: JP1
+    pin: '3'
+    name: P_M
+    net: P_M
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.54
+  - reference: JP1
+    pin: '4'
+    name: G_M
+    net: G_M
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: JP2
+    pin: '1'
+    name: V_F
+    net: V_F
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 16.51
+  - reference: JP2
+    pin: '2'
+    name: N_F
+    net: N_F
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 16.51
+  - reference: JP2
+    pin: '3'
+    name: P_F
+    net: P_F
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 16.51
+  - reference: JP2
+    pin: '4'
+    name: G_F
+    net: G_F
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 16.51
+  - reference: X2
+    pin: D+
+    name: P_M
+    net: P_M
+    description: PCB net, function unverified
+    side: front
+    x: 25.23
+    y: 8.525
+  - reference: X2
+    pin: D-
+    name: N_M
+    net: N_M
+    description: PCB net, function unverified
+    side: front
+    x: 25.23
+    y: 10.525
+  - reference: X2
+    pin: GND
+    name: G_M
+    net: G_M
+    description: PCB net, function unverified
+    side: front
+    x: 25.23
+    y: 6.025
+  - reference: X2
+    pin: S1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 16.095
+  - reference: X2
+    pin: S2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.94
+    y: 2.955
+  - reference: X2
+    pin: VBUS
+    name: V_M
+    net: V_M
+    description: PCB net, function unverified
+    side: front
+    x: 25.23
+    y: 13.025
+# END generated CAD

@@ -1,0 +1,311 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_stemma_soil_sensor_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-STEMMA-Soil-Sensor-PCB
+project_github_url: https://github.com/adafruit/Adafruit-STEMMA-Soil-Sensor-PCB
+project_git_url: https://github.com/adafruit/Adafruit-STEMMA-Soil-Sensor-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit STEMMA Soil Sensor
+project_file_path: Adafruit STEMMA Soil Sensor
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_stemma_soil_sensor
+taxonomy_7: current
+project_board: adafruit_stemma_soil_sensor
+project_board_name: Adafruit STEMMA Soil Sensor
+project_board_url: https://github.com/adafruit/Adafruit-STEMMA-Soil-Sensor-PCB/blob/master/Adafruit%20STEMMA%20Soil%20Sensor.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 973211076b816c4b0131207c4b360caba4cd097c12a043ed0d9da991cf381482
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5992885631741f644886dc6c6844c0afed7f86e3a86ae05acd6a4bdc01069123
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U2
+    value: MIC5225-3.3
+    footprint: SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: Q3
+    value: 2N7002D
+    footprint: SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: IC1
+    value: ATSAMD10D14A
+    footprint: QFN24_4MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: STEMMA_I2C_RASMT
+    footprint: JSTPH4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 76.2
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 171.8945
+  - 141.5161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.97
+  - - - 0.0
+      - 13.97
+    - - 63.0108
+      - 13.97
+  - - - 63.0108
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 63.0108
+      - 0.0
+    - - 63.2117
+      - 0.0579
+    - - 63.4076
+      - 0.1308
+    - - 63.5973
+      - 0.2185
+    - - 63.7799
+      - 0.3203
+    - - 63.9542
+      - 0.4357
+  - - - 63.9542
+      - 13.7883
+    - - 63.7721
+      - 13.8532
+    - - 63.5857
+      - 13.9041
+    - - 63.3959
+      - 13.9406
+    - - 63.204
+      - 13.9626
+    - - 63.0108
+      - 13.97
+    - - 63.0108
+      - 13.97
+  - - - 63.9542
+      - 13.7883
+    - - 74.6033
+      - 9.5287
+  - - - 74.6033
+      - 4.6953
+    - - 63.9542
+      - 0.4357
+  - - - 74.6033
+      - 4.6953
+    - - 74.7873
+      - 4.7775
+    - - 74.9642
+      - 4.8741
+    - - 75.1329
+      - 4.9843
+    - - 75.2923
+      - 5.1076
+    - - 75.4414
+      - 5.2431
+    - - 75.5793
+      - 5.39
+    - - 75.7052
+      - 5.5474
+    - - 75.8181
+      - 5.7142
+    - - 75.9175
+      - 5.8895
+    - - 76.0027
+      - 6.0721
+    - - 76.0731
+      - 6.2609
+    - - 76.1284
+      - 6.4547
+    - - 76.1681
+      - 6.6522
+    - - 76.192
+      - 6.8523
+    - - 76.2
+      - 7.0537
+  - - - 76.2
+      - 7.1703
+    - - 76.2
+      - 7.1703
+    - - 76.192
+      - 7.3717
+    - - 76.1681
+      - 7.5718
+    - - 76.1284
+      - 7.7693
+    - - 76.0731
+      - 7.9631
+    - - 76.0027
+      - 8.1519
+    - - 75.9175
+      - 8.3345
+    - - 75.8181
+      - 8.5098
+    - - 75.7052
+      - 8.6766
+    - - 75.5793
+      - 8.834
+    - - 75.4414
+      - 8.9809
+    - - 75.2923
+      - 9.1164
+    - - 75.1329
+      - 9.2397
+    - - 74.9642
+      - 9.3499
+    - - 74.7873
+      - 9.4465
+    - - 74.6033
+      - 9.5287
+  - - - 76.2
+      - 7.1703
+    - - 76.2
+      - 7.0537
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 22.86
+    y: 11.43
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 22.86
+    y: 2.794
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.256
+    y: 9.985
+  - reference: X1
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.256
+    y: 7.985
+  - reference: X1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 7.256
+    y: 5.985
+  - reference: X1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.256
+    y: 3.985
+  - reference: X1
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.056
+    y: 12.685
+  - reference: X1
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.056
+    y: 1.285
+# END generated CAD

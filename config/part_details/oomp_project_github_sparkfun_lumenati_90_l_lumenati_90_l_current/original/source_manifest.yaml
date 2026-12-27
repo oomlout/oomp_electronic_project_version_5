@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/Lumenati_90L.git
+upstream_ref: master
+upstream_design: Hardware/Lumenati_90L
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_90L/ef5dddc4e1c84b8cc1fac6350173901c796a175a/Hardware/Lumenati_90L.kicad_pcb
+  sha256: d0650db10581726f9b456d0a34b9e9230bf4048cf21305b8973ab3040a08b818
+- path: legacy_kicad/Lumenati_90L.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_90L/ef5dddc4e1c84b8cc1fac6350173901c796a175a/Hardware/Lumenati_90L.pro
+  sha256: 469346a779cab84f10ec41db2cbd74b37aec89806b9d635ba5ad102d29a53937
+- path: legacy_kicad/Lumenati_90L.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_90L/ef5dddc4e1c84b8cc1fac6350173901c796a175a/Hardware/Lumenati_90L.sch
+  sha256: 294d74d3c9c6b54edf597ad5983b8f2f089ddb886ba85f64e8cf0c23c12494f2
+  role: root
+  symbol_records: 30
+  sheet_references: 0
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_90L/ef5dddc4e1c84b8cc1fac6350173901c796a175a/LICENSE.md
+  sha256: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_90L/ef5dddc4e1c84b8cc1fac6350173901c796a175a/README.md
+  sha256: e2207a36536da4778e899a911c16c9a19c2bafbd2a14aa908fc82efe30ce8418
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: ef5dddc4e1c84b8cc1fac6350173901c796a175a

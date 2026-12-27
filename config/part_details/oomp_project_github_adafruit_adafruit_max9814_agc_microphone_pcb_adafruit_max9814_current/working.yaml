@@ -1,0 +1,384 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_max9814_agc_microphone_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-MAX9814-AGC-Microphone-PCB
+project_github_url: https://github.com/adafruit/Adafruit-MAX9814-AGC-Microphone-PCB
+project_git_url: https://github.com/adafruit/Adafruit-MAX9814-AGC-Microphone-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit MAX9814
+project_file_path: Adafruit MAX9814
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_max9814
+taxonomy_7: current
+project_board: adafruit_max9814
+project_board_name: Adafruit MAX9814
+project_board_url: https://github.com/adafruit/Adafruit-MAX9814-AGC-Microphone-PCB/blob/master/Adafruit%20MAX9814.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7fe568509fccff4f65ee940a1ee231ce9c47565abe11a7182274661708bac863
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e59dcfa8b7d57fcbd7264ee08828696850ab255bfa94f331ac209d7e2777ee0f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$1
+    value: MAX9814TDFN14
+    footprint: working-import-fps:TDFN14_3X3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 2.2uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R1
+    value: 150k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_150000_ohm
+    candidate: null
+  - reference: R2
+    value: 100k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 0.47uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: FB2
+    value: FERRITE
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB1
+    value: FERRITE
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 2.2K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 2.2uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: Q1
+    value: CMA-4544PF-W
+    footprint: working-import-fps:9.7ELECTRET
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 14.097
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 141.4526
+  outline:
+  - - - 0.0
+      - 1.905
+    - - 0.0
+      - 12.192
+  - - - 0.0
+      - 1.905
+    - - 0.0065
+      - 1.7477
+    - - 0.026
+      - 1.5914
+    - - 0.0583
+      - 1.4374
+    - - 0.1032
+      - 1.2864
+    - - 0.1605
+      - 1.1398
+    - - 0.2296
+      - 0.9983
+    - - 0.3102
+      - 0.8631
+    - - 0.4017
+      - 0.7349
+    - - 0.5034
+      - 0.6148
+    - - 0.6148
+      - 0.5034
+    - - 0.7349
+      - 0.4017
+    - - 0.8631
+      - 0.3102
+    - - 0.9983
+      - 0.2296
+    - - 1.1398
+      - 0.1605
+    - - 1.2864
+      - 0.1032
+    - - 1.4374
+      - 0.0583
+    - - 1.5914
+      - 0.026
+    - - 1.7477
+      - 0.0065
+    - - 1.905
+      - 0.0
+  - - - 1.905
+      - 14.097
+    - - 1.7477
+      - 14.0905
+    - - 1.5914
+      - 14.071
+    - - 1.4374
+      - 14.0387
+    - - 1.2864
+      - 13.9938
+    - - 1.1398
+      - 13.9365
+    - - 0.9983
+      - 13.8674
+    - - 0.8631
+      - 13.7868
+    - - 0.7349
+      - 13.6953
+    - - 0.6148
+      - 13.5936
+    - - 0.5034
+      - 13.4822
+    - - 0.4017
+      - 13.3621
+    - - 0.3102
+      - 13.2339
+    - - 0.2296
+      - 13.0987
+    - - 0.1605
+      - 12.9572
+    - - 0.1032
+      - 12.8106
+    - - 0.0583
+      - 12.6596
+    - - 0.026
+      - 12.5056
+    - - 0.0065
+      - 12.3493
+    - - 0.0
+      - 12.192
+  - - - 1.905
+      - 14.097
+    - - 23.495
+      - 14.097
+  - - - 23.495
+      - 0.0
+    - - 1.905
+      - 0.0
+  - - - 23.495
+      - 0.0
+    - - 23.6523
+      - 0.0065
+    - - 23.8086
+      - 0.026
+    - - 23.9626
+      - 0.0583
+    - - 24.1136
+      - 0.1032
+    - - 24.2602
+      - 0.1605
+    - - 24.4017
+      - 0.2296
+    - - 24.5369
+      - 0.3102
+    - - 24.6651
+      - 0.4017
+    - - 24.7852
+      - 0.5034
+    - - 24.8966
+      - 0.6148
+    - - 24.9983
+      - 0.7349
+    - - 25.0898
+      - 0.8631
+    - - 25.1704
+      - 0.9983
+    - - 25.2395
+      - 1.1398
+    - - 25.2968
+      - 1.2864
+    - - 25.3417
+      - 1.4374
+    - - 25.374
+      - 1.5914
+    - - 25.3935
+      - 1.7477
+    - - 25.4
+      - 1.905
+  - - - 25.4
+      - 12.192
+    - - 25.3935
+      - 12.3493
+    - - 25.374
+      - 12.5056
+    - - 25.3417
+      - 12.6596
+    - - 25.2968
+      - 12.8106
+    - - 25.2395
+      - 12.9572
+    - - 25.1704
+      - 13.0987
+    - - 25.0898
+      - 13.2339
+    - - 24.9983
+      - 13.3621
+    - - 24.8966
+      - 13.4822
+    - - 24.7852
+      - 13.5936
+    - - 24.6651
+      - 13.6953
+    - - 24.5369
+      - 13.7868
+    - - 24.4017
+      - 13.8674
+    - - 24.2602
+      - 13.9365
+    - - 24.1136
+      - 13.9938
+    - - 23.9626
+      - 14.0387
+    - - 23.8086
+      - 14.071
+    - - 23.6523
+      - 14.0905
+    - - 23.495
+      - 14.097
+  - - - 25.4
+      - 12.192
+    - - 25.4
+      - 1.905
+  holes:
+  - reference: U$4
+    role: mounting
+    x: 23.368
+    y: 2.032
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: U$5
+    role: mounting
+    x: 23.368
+    y: 12.065
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 1.397
+    y: 2.159
+  - reference: J2
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 1.397
+    y: 4.699
+  - reference: J2
+    pin: '3'
+    name: GAIN
+    net: GAIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.397
+    y: 7.239
+  - reference: J2
+    pin: '4'
+    name: OUTPUT
+    net: OUTPUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.397
+    y: 9.779
+  - reference: J2
+    pin: '5'
+    name: A/R
+    net: A/R
+    description: PCB net, function unverified
+    side: front
+    x: 1.397
+    y: 12.319
+# END generated CAD

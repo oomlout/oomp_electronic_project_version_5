@@ -1,0 +1,964 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: pixie_3_w_smart_led_pcb
+project_github_user: adafruit
+project_github_repository: Pixie-3W-Smart-LED-PCB
+project_github_url: https://github.com/adafruit/Pixie-3W-Smart-LED-PCB
+project_git_url: https://github.com/adafruit/Pixie-3W-Smart-LED-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Pixie
+project_file_path: Pixie
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pixie
+taxonomy_7: current
+project_board: pixie
+project_board_name: Pixie
+project_board_url: https://github.com/adafruit/Pixie-3W-Smart-LED-PCB/blob/master/Pixie.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5e02d77760932a02d5dc6a9f4f956dded39a6a03ac60b0fd948f6cb0e4b43440
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8123c3f05ebbbe0e156b6b1159949d7f59312e840e97ba8fd8f8bf7a66952eba
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 22uF,6.3V
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: R9
+    value: '100'
+    footprint: working-import-fps:_0603MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R7
+    value: '100'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: IC1
+    value: PIC12(L)F157X
+    footprint: working-import-fps:MSOP-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 47k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R5
+    value: 1.74 0.25W
+    footprint: working-import-fps:1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_1_74_ohm
+  - reference: R2
+    value: 47k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: Q3
+    value: IRLML2060TRPBF
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q6
+    value: MMBT2222A
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: IRLML2060TRPBF
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 22uF,6.3V
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: R4
+    value: 47k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R1
+    value: 1.74 0.25W
+    footprint: working-import-fps:1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_1_74_ohm
+  - reference: Q5
+    value: IRLML2060TRPBF
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q4
+    value: MMBT2222A
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1.74 0.25W
+    footprint: working-import-fps:1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_1_74_ohm
+  - reference: Q2
+    value: MMBT2222A
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: '33'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33_ohm
+    candidate: null
+  - reference: LED1
+    value: RGBLED_CA
+    footprint: working-import-fps:RGBLED3W4PIN
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 24.13
+  height: 19.685
+  thickness: 1.6
+  origin:
+  - 197.9295
+  - 138.6586
+  outline:
+  - - - 2.2225
+      - 5.08
+    - - 2.2225
+      - 7.62
+  - - - 2.2225
+      - 5.08
+    - - 2.2312
+      - 4.8702
+    - - 2.2571
+      - 4.6619
+    - - 2.3002
+      - 4.4565
+    - - 2.3601
+      - 4.2553
+    - - 2.4364
+      - 4.0597
+    - - 2.5286
+      - 3.8711
+    - - 2.6361
+      - 3.6908
+    - - 2.7581
+      - 3.5199
+    - - 2.8938
+      - 3.3597
+    - - 3.0422
+      - 3.2113
+    - - 3.2024
+      - 3.0756
+    - - 3.3733
+      - 2.9536
+    - - 3.5536
+      - 2.8461
+    - - 3.7422
+      - 2.7539
+    - - 3.9378
+      - 2.6776
+    - - 4.139
+      - 2.6177
+    - - 4.3444
+      - 2.5746
+    - - 4.5527
+      - 2.5487
+    - - 4.7625
+      - 2.54
+  - - - 2.2225
+      - 12.065
+    - - 2.039
+      - 12.0574
+    - - 1.8567
+      - 12.0347
+    - - 1.6769
+      - 11.997
+    - - 1.5009
+      - 11.9446
+    - - 1.3297
+      - 11.8778
+    - - 1.1647
+      - 11.7971
+    - - 1.0069
+      - 11.7031
+    - - 0.8574
+      - 11.5964
+    - - 0.7172
+      - 11.4776
+    - - 0.5874
+      - 11.3478
+    - - 0.4686
+      - 11.2076
+    - - 0.3619
+      - 11.0581
+    - - 0.2679
+      - 10.9003
+    - - 0.1872
+      - 10.7353
+    - - 0.1204
+      - 10.5641
+    - - 0.068
+      - 10.3881
+    - - 0.0303
+      - 10.2083
+    - - 0.0076
+      - 10.026
+    - - 0.0
+      - 9.8425
+    - - 0.0
+      - 9.8425
+    - - 0.0076
+      - 9.659
+    - - 0.0303
+      - 9.4767
+    - - 0.068
+      - 9.2969
+    - - 0.1204
+      - 9.1209
+    - - 0.1872
+      - 8.9497
+    - - 0.2679
+      - 8.7847
+    - - 0.3619
+      - 8.6269
+    - - 0.4686
+      - 8.4774
+    - - 0.5874
+      - 8.3372
+    - - 0.7172
+      - 8.2074
+    - - 0.8574
+      - 8.0886
+    - - 1.0069
+      - 7.9819
+    - - 1.1647
+      - 7.8879
+    - - 1.3297
+      - 7.8072
+    - - 1.5009
+      - 7.7404
+    - - 1.6769
+      - 7.688
+    - - 1.8567
+      - 7.6503
+    - - 2.039
+      - 7.6276
+    - - 2.2225
+      - 7.62
+  - - - 2.2225
+      - 12.065
+    - - 2.2225
+      - 14.605
+  - - - 4.7625
+      - 2.54
+    - - 6.0325
+      - 2.54
+  - - - 4.7625
+      - 17.145
+    - - 4.5527
+      - 17.1363
+    - - 4.3444
+      - 17.1104
+    - - 4.139
+      - 17.0673
+    - - 3.9378
+      - 17.0074
+    - - 3.7422
+      - 16.9311
+    - - 3.5536
+      - 16.8389
+    - - 3.3733
+      - 16.7314
+    - - 3.2024
+      - 16.6094
+    - - 3.0422
+      - 16.4737
+    - - 2.8938
+      - 16.3253
+    - - 2.7581
+      - 16.1651
+    - - 2.6361
+      - 15.9942
+    - - 2.5286
+      - 15.8139
+    - - 2.4364
+      - 15.6253
+    - - 2.3601
+      - 15.4297
+    - - 2.3002
+      - 15.2285
+    - - 2.2571
+      - 15.0231
+    - - 2.2312
+      - 14.8148
+    - - 2.2225
+      - 14.605
+  - - - 4.7625
+      - 17.145
+    - - 6.0325
+      - 17.145
+  - - - 6.0325
+      - 17.145
+    - - 6.0325
+      - 17.145
+    - - 6.1374
+      - 17.1493
+    - - 6.2415
+      - 17.1623
+    - - 6.3443
+      - 17.1839
+    - - 6.4449
+      - 17.2138
+    - - 6.5427
+      - 17.252
+    - - 6.637
+      - 17.2981
+    - - 6.7271
+      - 17.3518
+    - - 6.8126
+      - 17.4128
+    - - 6.8926
+      - 17.4806
+    - - 6.9669
+      - 17.5549
+    - - 7.0347
+      - 17.6349
+    - - 7.0957
+      - 17.7204
+    - - 7.1494
+      - 17.8105
+    - - 7.1955
+      - 17.9048
+    - - 7.2337
+      - 18.0026
+    - - 7.2636
+      - 18.1032
+    - - 7.2852
+      - 18.206
+    - - 7.2982
+      - 18.3101
+    - - 7.3025
+      - 18.415
+    - - 7.3025
+      - 18.415
+  - - - 7.3025
+      - 1.27
+    - - 7.3025
+      - 1.27
+    - - 7.2982
+      - 1.3749
+    - - 7.2852
+      - 1.479
+    - - 7.2636
+      - 1.5818
+    - - 7.2337
+      - 1.6824
+    - - 7.1955
+      - 1.7802
+    - - 7.1494
+      - 1.8745
+    - - 7.0957
+      - 1.9646
+    - - 7.0347
+      - 2.0501
+    - - 6.9669
+      - 2.1301
+    - - 6.8926
+      - 2.2044
+    - - 6.8126
+      - 2.2722
+    - - 6.7271
+      - 2.3332
+    - - 6.637
+      - 2.3869
+    - - 6.5427
+      - 2.433
+    - - 6.4449
+      - 2.4712
+    - - 6.3443
+      - 2.5011
+    - - 6.2415
+      - 2.5227
+    - - 6.1374
+      - 2.5357
+    - - 6.0325
+      - 2.54
+    - - 6.0325
+      - 2.54
+  - - - 7.3025
+      - 1.27
+    - - 7.3025
+      - 1.27
+    - - 7.3068
+      - 1.1651
+    - - 7.3198
+      - 1.061
+    - - 7.3414
+      - 0.9582
+    - - 7.3713
+      - 0.8576
+    - - 7.4095
+      - 0.7598
+    - - 7.4556
+      - 0.6655
+    - - 7.5093
+      - 0.5754
+    - - 7.5703
+      - 0.4899
+    - - 7.6381
+      - 0.4099
+    - - 7.7124
+      - 0.3356
+    - - 7.7924
+      - 0.2678
+    - - 7.8779
+      - 0.2068
+    - - 7.968
+      - 0.1531
+    - - 8.0623
+      - 0.107
+    - - 8.1601
+      - 0.0688
+    - - 8.2607
+      - 0.0389
+    - - 8.3635
+      - 0.0173
+    - - 8.4676
+      - 0.0043
+    - - 8.5725
+      - 0.0
+    - - 8.5725
+      - 0.0
+  - - - 8.5725
+      - 0.0
+    - - 15.5575
+      - 0.0
+  - - - 8.5725
+      - 19.685
+    - - 8.5725
+      - 19.685
+    - - 8.4676
+      - 19.6807
+    - - 8.3635
+      - 19.6677
+    - - 8.2607
+      - 19.6461
+    - - 8.1601
+      - 19.6162
+    - - 8.0623
+      - 19.578
+    - - 7.968
+      - 19.5319
+    - - 7.8779
+      - 19.4782
+    - - 7.7924
+      - 19.4172
+    - - 7.7124
+      - 19.3494
+    - - 7.6381
+      - 19.2751
+    - - 7.5703
+      - 19.1951
+    - - 7.5093
+      - 19.1096
+    - - 7.4556
+      - 19.0195
+    - - 7.4095
+      - 18.9252
+    - - 7.3713
+      - 18.8274
+    - - 7.3414
+      - 18.7268
+    - - 7.3198
+      - 18.624
+    - - 7.3068
+      - 18.5199
+    - - 7.3025
+      - 18.415
+    - - 7.3025
+      - 18.415
+  - - - 8.5725
+      - 19.685
+    - - 15.5575
+      - 19.685
+  - - - 15.5575
+      - 0.0
+    - - 15.5575
+      - 0.0
+    - - 15.6624
+      - 0.0043
+    - - 15.7665
+      - 0.0173
+    - - 15.8693
+      - 0.0389
+    - - 15.9699
+      - 0.0688
+    - - 16.0677
+      - 0.107
+    - - 16.162
+      - 0.1531
+    - - 16.2521
+      - 0.2068
+    - - 16.3376
+      - 0.2678
+    - - 16.4176
+      - 0.3356
+    - - 16.4919
+      - 0.4099
+    - - 16.5597
+      - 0.4899
+    - - 16.6207
+      - 0.5754
+    - - 16.6744
+      - 0.6655
+    - - 16.7205
+      - 0.7598
+    - - 16.7587
+      - 0.8576
+    - - 16.7886
+      - 0.9582
+    - - 16.8102
+      - 1.061
+    - - 16.8232
+      - 1.1651
+    - - 16.8275
+      - 1.27
+    - - 16.8275
+      - 1.27
+  - - - 16.8275
+      - 18.415
+    - - 16.8275
+      - 18.415
+    - - 16.8232
+      - 18.5199
+    - - 16.8102
+      - 18.624
+    - - 16.7886
+      - 18.7268
+    - - 16.7587
+      - 18.8274
+    - - 16.7205
+      - 18.9252
+    - - 16.6744
+      - 19.0195
+    - - 16.6207
+      - 19.1096
+    - - 16.5597
+      - 19.1951
+    - - 16.4919
+      - 19.2751
+    - - 16.4176
+      - 19.3494
+    - - 16.3376
+      - 19.4172
+    - - 16.2521
+      - 19.4782
+    - - 16.162
+      - 19.5319
+    - - 16.0677
+      - 19.578
+    - - 15.9699
+      - 19.6162
+    - - 15.8693
+      - 19.6461
+    - - 15.7665
+      - 19.6677
+    - - 15.6624
+      - 19.6807
+    - - 15.5575
+      - 19.685
+    - - 15.5575
+      - 19.685
+  - - - 16.8275
+      - 18.415
+    - - 16.8275
+      - 18.415
+    - - 16.8318
+      - 18.3101
+    - - 16.8448
+      - 18.206
+    - - 16.8664
+      - 18.1032
+    - - 16.8963
+      - 18.0026
+    - - 16.9345
+      - 17.9048
+    - - 16.9806
+      - 17.8105
+    - - 17.0343
+      - 17.7204
+    - - 17.0953
+      - 17.6349
+    - - 17.1631
+      - 17.5549
+    - - 17.2374
+      - 17.4806
+    - - 17.3174
+      - 17.4128
+    - - 17.4029
+      - 17.3518
+    - - 17.493
+      - 17.2981
+    - - 17.5873
+      - 17.252
+    - - 17.6851
+      - 17.2138
+    - - 17.7857
+      - 17.1839
+    - - 17.8885
+      - 17.1623
+    - - 17.9926
+      - 17.1493
+    - - 18.0975
+      - 17.145
+    - - 18.0975
+      - 17.145
+  - - - 18.0975
+      - 2.54
+    - - 18.0975
+      - 2.54
+    - - 17.9926
+      - 2.5357
+    - - 17.8885
+      - 2.5227
+    - - 17.7857
+      - 2.5011
+    - - 17.6851
+      - 2.4712
+    - - 17.5873
+      - 2.433
+    - - 17.493
+      - 2.3869
+    - - 17.4029
+      - 2.3332
+    - - 17.3174
+      - 2.2722
+    - - 17.2374
+      - 2.2044
+    - - 17.1631
+      - 2.1301
+    - - 17.0953
+      - 2.0501
+    - - 17.0343
+      - 1.9646
+    - - 16.9806
+      - 1.8745
+    - - 16.9345
+      - 1.7802
+    - - 16.8963
+      - 1.6824
+    - - 16.8664
+      - 1.5818
+    - - 16.8448
+      - 1.479
+    - - 16.8318
+      - 1.3749
+    - - 16.8275
+      - 1.27
+    - - 16.8275
+      - 1.27
+  - - - 19.3675
+      - 2.54
+    - - 18.0975
+      - 2.54
+  - - - 19.3675
+      - 2.54
+    - - 19.5773
+      - 2.5487
+    - - 19.7856
+      - 2.5746
+    - - 19.991
+      - 2.6177
+    - - 20.1922
+      - 2.6776
+    - - 20.3878
+      - 2.7539
+    - - 20.5764
+      - 2.8461
+    - - 20.7567
+      - 2.9536
+    - - 20.9276
+      - 3.0756
+    - - 21.0878
+      - 3.2113
+    - - 21.2362
+      - 3.3597
+    - - 21.3719
+      - 3.5199
+    - - 21.4939
+      - 3.6908
+    - - 21.6014
+      - 3.8711
+    - - 21.6936
+      - 4.0597
+    - - 21.7699
+      - 4.2553
+    - - 21.8298
+      - 4.4565
+    - - 21.8729
+      - 4.6619
+    - - 21.8988
+      - 4.8702
+    - - 21.9075
+      - 5.08
+  - - - 19.3675
+      - 17.145
+    - - 18.0975
+      - 17.145
+  - - - 21.9075
+      - 7.62
+    - - 21.9075
+      - 5.08
+  - - - 21.9075
+      - 7.62
+    - - 22.091
+      - 7.6276
+    - - 22.2733
+      - 7.6503
+    - - 22.4531
+      - 7.688
+    - - 22.6291
+      - 7.7404
+    - - 22.8003
+      - 7.8072
+    - - 22.9653
+      - 7.8879
+    - - 23.1231
+      - 7.9819
+    - - 23.2726
+      - 8.0886
+    - - 23.4128
+      - 8.2074
+    - - 23.5426
+      - 8.3372
+    - - 23.6614
+      - 8.4774
+    - - 23.7681
+      - 8.6269
+    - - 23.8621
+      - 8.7847
+    - - 23.9428
+      - 8.9497
+    - - 24.0096
+      - 9.1209
+    - - 24.062
+      - 9.2969
+    - - 24.0997
+      - 9.4767
+    - - 24.1224
+      - 9.659
+    - - 24.13
+      - 9.8425
+    - - 24.13
+      - 9.8425
+    - - 24.1224
+      - 10.026
+    - - 24.0997
+      - 10.2083
+    - - 24.062
+      - 10.3881
+    - - 24.0096
+      - 10.5641
+    - - 23.9428
+      - 10.7353
+    - - 23.8621
+      - 10.9003
+    - - 23.7681
+      - 11.0581
+    - - 23.6614
+      - 11.2076
+    - - 23.5426
+      - 11.3478
+    - - 23.4128
+      - 11.4776
+    - - 23.2726
+      - 11.5964
+    - - 23.1231
+      - 11.7031
+    - - 22.9653
+      - 11.7971
+    - - 22.8003
+      - 11.8778
+    - - 22.6291
+      - 11.9446
+    - - 22.4531
+      - 11.997
+    - - 22.2733
+      - 12.0347
+    - - 22.091
+      - 12.0574
+    - - 21.9075
+      - 12.065
+  - - - 21.9075
+      - 14.605
+    - - 21.8988
+      - 14.8148
+    - - 21.8729
+      - 15.0231
+    - - 21.8298
+      - 15.2285
+    - - 21.7699
+      - 15.4297
+    - - 21.6936
+      - 15.6253
+    - - 21.6014
+      - 15.8139
+    - - 21.4939
+      - 15.9942
+    - - 21.3719
+      - 16.1651
+    - - 21.2362
+      - 16.3253
+    - - 21.0878
+      - 16.4737
+    - - 20.9276
+      - 16.6094
+    - - 20.7567
+      - 16.7314
+    - - 20.5764
+      - 16.8389
+    - - 20.3878
+      - 16.9311
+    - - 20.1922
+      - 17.0074
+    - - 19.991
+      - 17.0673
+    - - 19.7856
+      - 17.1104
+    - - 19.5773
+      - 17.1363
+    - - 19.3675
+      - 17.145
+  - - - 21.9075
+      - 14.605
+    - - 21.9075
+      - 12.065
+  holes:
+  - reference: IN0
+    role: shield_mount
+    x: 14.605
+    y: 17.4625
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: plated
+  - reference: IN0
+    role: shield_mount
+    x: 12.065
+    y: 17.4625
+    drill_x: 1.016
+    drill_y: 1.016
+    plating: plated
+  - reference: IN0
+    role: shield_mount
+    x: 9.525
+    y: 17.4625
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: plated
+  - reference: OUT0
+    role: shield_mount
+    x: 14.605
+    y: 2.2225
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: plated
+  - reference: OUT0
+    role: shield_mount
+    x: 12.065
+    y: 2.2225
+    drill_x: 1.016
+    drill_y: 1.016
+    plating: plated
+  - reference: OUT0
+    role: shield_mount
+    x: 9.525
+    y: 2.2225
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: plated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 1.905
+    y: 9.8425
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 22.225
+    y: 9.8425
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins: []
+# END generated CAD

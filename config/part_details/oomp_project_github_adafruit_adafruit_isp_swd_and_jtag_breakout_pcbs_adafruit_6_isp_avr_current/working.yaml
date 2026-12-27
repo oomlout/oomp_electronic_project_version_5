@@ -1,0 +1,309 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_isp_swd_and_jtag_breakout_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 6-ISP AVR
+project_file_path: Adafruit 6-ISP AVR
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_6_isp_avr
+taxonomy_7: current
+project_board: adafruit_6_isp_avr
+project_board_name: Adafruit 6 ISP AVR
+project_board_url: https://github.com/adafruit/Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs/blob/master/Adafruit%206-ISP%20AVR.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8916705160ec4f7e7e527311f8858ec5b5ba77920bc89a711dbd0b23107227b3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c542cff8970d75826a8d227be889bd2ca9dc2aec91b7ddafd48c4e91205fd945
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X03-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: ISP1
+    value: AVRISP-BOX
+    footprint: working-import-fps:AVRISP-BOX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 12.7
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 15.24
+    - - 2.3302
+      - 15.2313
+    - - 2.1219
+      - 15.2054
+    - - 1.9165
+      - 15.1623
+    - - 1.7153
+      - 15.1024
+    - - 1.5197
+      - 15.0261
+    - - 1.3311
+      - 14.9339
+    - - 1.1508
+      - 14.8264
+    - - 0.9799
+      - 14.7044
+    - - 0.8197
+      - 14.5687
+    - - 0.6713
+      - 14.4203
+    - - 0.5356
+      - 14.2601
+    - - 0.4136
+      - 14.0892
+    - - 0.3061
+      - 13.9089
+    - - 0.2139
+      - 13.7203
+    - - 0.1376
+      - 13.5247
+    - - 0.0777
+      - 13.3235
+    - - 0.0346
+      - 13.1181
+    - - 0.0087
+      - 12.9098
+    - - 0.0
+      - 12.7
+  - - - 2.54
+      - 15.24
+    - - 15.24
+      - 15.24
+  - - - 15.24
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 17.78
+      - 12.7
+    - - 17.7713
+      - 12.9098
+    - - 17.7454
+      - 13.1181
+    - - 17.7023
+      - 13.3235
+    - - 17.6424
+      - 13.5247
+    - - 17.5661
+      - 13.7203
+    - - 17.4739
+      - 13.9089
+    - - 17.3664
+      - 14.0892
+    - - 17.2444
+      - 14.2601
+    - - 17.1087
+      - 14.4203
+    - - 16.9603
+      - 14.5687
+    - - 16.8001
+      - 14.7044
+    - - 16.6292
+      - 14.8264
+    - - 16.4489
+      - 14.9339
+    - - 16.2603
+      - 15.0261
+    - - 16.0647
+      - 15.1024
+    - - 15.8635
+      - 15.1623
+    - - 15.6581
+      - 15.2054
+    - - 15.4498
+      - 15.2313
+    - - 15.24
+      - 15.24
+  - - - 17.78
+      - 12.7
+    - - 17.78
+      - 2.54
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP1
+    pin: '2'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: JP1
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: JP2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 5.08
+  - reference: JP2
+    pin: '2'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 16.51
+    y: 7.62
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 10.16
+# END generated CAD

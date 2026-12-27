@@ -1,0 +1,504 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_bluefruit_le_usb_friend_and_sniffer_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Bluefruit-LE-USB-Friend-and-Sniffer-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-USB-Friend-and-Sniffer-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-USB-Friend-and-Sniffer-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafrruit Bluefruit LE USB Friend CP2102N
+project_file_path: Adafrruit Bluefruit LE USB Friend CP2102N
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafrruit_bluefruit_le_usb_friend_cp2102_n
+taxonomy_7: current
+project_board: adafrruit_bluefruit_le_usb_friend_cp2102_n
+project_board_name: Adafrruit Bluefruit LE USB Friend CP2102 N
+project_board_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-USB-Friend-and-Sniffer-PCB/blob/master/Adafrruit%20Bluefruit%20LE%20USB%20Friend%20CP2102N.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 40b47a9a40a7f85679fa2d918c94bc33bb0053345fa2bcdcd01ac5c497b1b27f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f671c72ef162769a002b84ed8dbaec7096c5735df045f4c1ad60d075d85234fe
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U3
+    value: CP210x
+    footprint: QFN24_4MM_SMSC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: RED
+    footprint: CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: U2
+    value: AP2112K-3.3
+    footprint: SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D4
+    value: YELLOW
+    footprint: CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_yellow
+    candidate: null
+  - reference: LED4
+    value: BLUE
+    footprint: CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_blue
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: MDBT40
+    footprint: BLE_MODULE_RAYTAC_MDBT40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R8
+    value: 20K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: SW2
+    value: EG1213
+    footprint: EG1390
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: USB-A
+    footprint: USB_A-THM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: SW1
+    value: KMR2
+    footprint: BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: YELLOW
+    footprint: CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_yellow
+    candidate: null
+  - reference: C8
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R7
+    value: 1K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: Y1
+    value: DNC
+    footprint: CRYSTAL_CYL_2X6MM_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 40.894
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 128.0541
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 38.354
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 40.894
+    - - 2.3302
+      - 40.8853
+    - - 2.1219
+      - 40.8594
+    - - 1.9165
+      - 40.8163
+    - - 1.7153
+      - 40.7564
+    - - 1.5197
+      - 40.6801
+    - - 1.3311
+      - 40.5879
+    - - 1.1508
+      - 40.4804
+    - - 0.9799
+      - 40.3584
+    - - 0.8197
+      - 40.2227
+    - - 0.6713
+      - 40.0743
+    - - 0.5356
+      - 39.9141
+    - - 0.4136
+      - 39.7432
+    - - 0.3061
+      - 39.5629
+    - - 0.2139
+      - 39.3743
+    - - 0.1376
+      - 39.1787
+    - - 0.0777
+      - 38.9775
+    - - 0.0346
+      - 38.7721
+    - - 0.0087
+      - 38.5638
+    - - 0.0
+      - 38.354
+  - - - 2.54
+      - 40.894
+    - - 15.24
+      - 40.894
+  - - - 15.24
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 17.78
+      - 38.354
+    - - 17.7713
+      - 38.5638
+    - - 17.7454
+      - 38.7721
+    - - 17.7023
+      - 38.9775
+    - - 17.6424
+      - 39.1787
+    - - 17.5661
+      - 39.3743
+    - - 17.4739
+      - 39.5629
+    - - 17.3664
+      - 39.7432
+    - - 17.2444
+      - 39.9141
+    - - 17.1087
+      - 40.0743
+    - - 16.9603
+      - 40.2227
+    - - 16.8001
+      - 40.3584
+    - - 16.6292
+      - 40.4804
+    - - 16.4489
+      - 40.5879
+    - - 16.2603
+      - 40.6801
+    - - 16.0647
+      - 40.7564
+    - - 15.8635
+      - 40.8163
+    - - 15.6581
+      - 40.8594
+    - - 15.4498
+      - 40.8853
+    - - 15.24
+      - 40.894
+  - - - 17.78
+      - 38.354
+    - - 17.78
+      - 2.54
+  holes:
+  - reference: U1
+    role: locating
+    x: 8.55
+    y: 5.71
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 4.0005
+    y: 25.932
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 4.0005
+    y: 28.932
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 11.14
+    y: 38.376
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 6.64
+    y: 38.376
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: D+
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 7.89
+    y: 36.254
+  - reference: X1
+    pin: D-
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 9.89
+    y: 36.254
+  - reference: X1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.39
+    y: 36.254
+  - reference: X1
+    pin: MNT1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.74
+    y: 38.334
+  - reference: X1
+    pin: MNT2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.04
+    y: 38.334
+  - reference: X1
+    pin: VBUS
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.39
+    y: 36.254
+# END generated CAD

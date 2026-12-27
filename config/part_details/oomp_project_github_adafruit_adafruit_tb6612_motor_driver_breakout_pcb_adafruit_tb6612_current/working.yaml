@@ -1,0 +1,454 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_tb6612_motor_driver_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-TB6612-Motor-Driver-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit TB6612
+project_file_path: Adafruit TB6612
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_tb6612
+taxonomy_7: current
+project_board: adafruit_tb6612
+project_board_name: Adafruit TB6612
+project_board_url: https://github.com/adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB/blob/master/Adafruit%20TB6612.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0a6439ee305be9ef7376b32cc064b8ac8941e3aadd00db8d876f52c3ba9a14ef
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6a3244dab3937f25595f5870e3130ee0caf313b145be79243943f2d4735572bc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: TB6612 SSOP
+    footprint: working-import-fps:SSOP24
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: DMG3415
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: VMOTORIN
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X06-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X10_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: C2
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 26.67
+  thickness: 1.6
+  origin:
+  - 200.4695
+  - 135.1661
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 16.51
+      - 0.0
+  - - - 2.54
+      - 26.67
+    - - 2.3302
+      - 26.6613
+    - - 2.1219
+      - 26.6354
+    - - 1.9165
+      - 26.5923
+    - - 1.7153
+      - 26.5324
+    - - 1.5197
+      - 26.4561
+    - - 1.3311
+      - 26.3639
+    - - 1.1508
+      - 26.2564
+    - - 0.9799
+      - 26.1344
+    - - 0.8197
+      - 25.9987
+    - - 0.6713
+      - 25.8503
+    - - 0.5356
+      - 25.6901
+    - - 0.4136
+      - 25.5192
+    - - 0.3061
+      - 25.3389
+    - - 0.2139
+      - 25.1503
+    - - 0.1376
+      - 24.9547
+    - - 0.0777
+      - 24.7535
+    - - 0.0346
+      - 24.5481
+    - - 0.0087
+      - 24.3398
+    - - 0.0
+      - 24.13
+  - - - 16.51
+      - 0.0
+    - - 16.7198
+      - 0.0087
+    - - 16.9281
+      - 0.0346
+    - - 17.1335
+      - 0.0777
+    - - 17.3347
+      - 0.1376
+    - - 17.5303
+      - 0.2139
+    - - 17.7189
+      - 0.3061
+    - - 17.8992
+      - 0.4136
+    - - 18.0701
+      - 0.5356
+    - - 18.2303
+      - 0.6713
+    - - 18.3787
+      - 0.8197
+    - - 18.5144
+      - 0.9799
+    - - 18.6364
+      - 1.1508
+    - - 18.7439
+      - 1.3311
+    - - 18.8361
+      - 1.5197
+    - - 18.9124
+      - 1.7153
+    - - 18.9723
+      - 1.9165
+    - - 19.0154
+      - 2.1219
+    - - 19.0413
+      - 2.3302
+    - - 19.05
+      - 2.54
+  - - - 16.51
+      - 26.67
+    - - 2.54
+      - 26.67
+  - - - 19.05
+      - 2.54
+    - - 19.05
+      - 24.13
+  - - - 19.05
+      - 24.13
+    - - 19.0413
+      - 24.3398
+    - - 19.0154
+      - 24.5481
+    - - 18.9723
+      - 24.7535
+    - - 18.9124
+      - 24.9547
+    - - 18.8361
+      - 25.1503
+    - - 18.7439
+      - 25.3389
+    - - 18.6364
+      - 25.5192
+    - - 18.5144
+      - 25.6901
+    - - 18.3787
+      - 25.8503
+    - - 18.2303
+      - 25.9987
+    - - 18.0701
+      - 26.1344
+    - - 17.8992
+      - 26.2564
+    - - 17.7189
+      - 26.3639
+    - - 17.5303
+      - 26.4561
+    - - 17.3347
+      - 26.5324
+    - - 17.1335
+      - 26.5923
+    - - 16.9281
+      - 26.6354
+    - - 16.7198
+      - 26.6613
+    - - 16.51
+      - 26.67
+  holes:
+  - reference: U$13
+    role: mounting
+    x: 16.51
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$14
+    role: mounting
+    x: 16.51
+    y: 24.13
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: PWRIN
+    net: PWRIN
+    description: PCB net, function unverified
+    side: front
+    x: 7.598
+    y: 3.556
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.098
+    y: 3.556
+  - reference: JP3
+    pin: '1'
+    name: MA1
+    net: MA1
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 19.685
+  - reference: JP3
+    pin: '2'
+    name: MA2
+    net: MA2
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 17.145
+  - reference: JP3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 14.605
+  - reference: JP3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 12.065
+  - reference: JP3
+    pin: '5'
+    name: MB2
+    net: MB2
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 9.525
+  - reference: JP3
+    pin: '6'
+    name: MB1
+    net: MB1
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 6.985
+  - reference: JP1
+    pin: '1'
+    name: PWRIN
+    net: PWRIN
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 1.905
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 4.445
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 6.985
+  - reference: JP1
+    pin: '4'
+    name: PWMB
+    net: PWMB
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 9.525
+  - reference: JP1
+    pin: '5'
+    name: BIN2
+    net: BIN2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 12.065
+  - reference: JP1
+    pin: '6'
+    name: BIN1
+    net: BIN1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 14.605
+  - reference: JP1
+    pin: '7'
+    name: STBY
+    net: STBY
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.145
+  - reference: JP1
+    pin: '8'
+    name: AIN1
+    net: AIN1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 19.685
+  - reference: JP1
+    pin: '9'
+    name: AIN2
+    net: AIN2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 22.225
+  - reference: JP1
+    pin: '10'
+    name: PWMA
+    net: PWMA
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 24.765
+# END generated CAD

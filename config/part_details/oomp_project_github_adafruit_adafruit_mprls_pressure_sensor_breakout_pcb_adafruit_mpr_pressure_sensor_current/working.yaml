@@ -1,0 +1,397 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_mprls_pressure_sensor_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-MPRLS-Pressure-Sensor-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-MPRLS-Pressure-Sensor-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-MPRLS-Pressure-Sensor-Breakout-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit MPR pressure sensor
+project_file_path: Adafruit MPR pressure sensor
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_mpr_pressure_sensor
+taxonomy_7: current
+project_board: adafruit_mpr_pressure_sensor
+project_board_name: Adafruit MPR pressure sensor
+project_board_url: https://github.com/adafruit/Adafruit-MPRLS-Pressure-Sensor-Breakout-PCB/blob/master/Adafruit%20MPR%20pressure%20sensor.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3ff792df1428ea6698c1d1cfc3c2ba600477ba5544c594af46276f90f1038529
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 568113170bc6699e4b9ccd44ee8e9b4f6fbcf151b7dbfccebe552538b6d25d59
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1000pF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X07_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U$18
+    value: MPR_SERIES_I2C_PRESSURE
+    footprint: working-import-fps:MPR_SERIES_I2C_PRESSURE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: U2
+    value: MIC5225-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: Q2
+    value: 2N7002D
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 16.5116
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 140.2453
+  outline:
+  - - - 0.0
+      - 2.5408
+    - - 0.0087
+      - 2.3311
+    - - 0.0346
+      - 2.1227
+    - - 0.0777
+      - 1.9173
+    - - 0.1376
+      - 1.7161
+    - - 0.2139
+      - 1.5205
+    - - 0.3061
+      - 1.3319
+    - - 0.4136
+      - 1.1516
+    - - 0.5356
+      - 0.9807
+    - - 0.6713
+      - 0.8205
+    - - 0.8197
+      - 0.6721
+    - - 0.9799
+      - 0.5364
+    - - 1.1508
+      - 0.4144
+    - - 1.3311
+      - 0.307
+    - - 1.5197
+      - 0.2147
+    - - 1.7153
+      - 0.1384
+    - - 1.9165
+      - 0.0785
+    - - 2.1219
+      - 0.0355
+    - - 2.3302
+      - 0.0095
+    - - 2.54
+      - 0.0008
+  - - - 0.0
+      - 13.9708
+    - - 0.0
+      - 2.5408
+  - - - 2.54
+      - 0.0008
+    - - 15.24
+      - 0.0008
+  - - - 2.54
+      - 16.5108
+    - - 2.3302
+      - 16.5021
+    - - 2.1219
+      - 16.4762
+    - - 1.9165
+      - 16.4331
+    - - 1.7153
+      - 16.3732
+    - - 1.5197
+      - 16.2969
+    - - 1.3311
+      - 16.2047
+    - - 1.1508
+      - 16.0972
+    - - 0.9799
+      - 15.9752
+    - - 0.8197
+      - 15.8396
+    - - 0.6713
+      - 15.6911
+    - - 0.5356
+      - 15.5309
+    - - 0.4136
+      - 15.3601
+    - - 0.3061
+      - 15.1797
+    - - 0.2139
+      - 14.9911
+    - - 0.1376
+      - 14.7956
+    - - 0.0777
+      - 14.5943
+    - - 0.0346
+      - 14.3889
+    - - 0.0087
+      - 14.1806
+    - - 0.0
+      - 13.9708
+  - - - 15.24
+      - 0.0008
+    - - 15.3035
+      - 0.0
+    - - 15.4447
+      - 0.004
+    - - 15.6485
+      - 0.0241
+    - - 15.8499
+      - 0.061
+    - - 16.0476
+      - 0.1144
+    - - 16.2401
+      - 0.1839
+    - - 16.4263
+      - 0.2691
+    - - 16.6049
+      - 0.3693
+    - - 16.7745
+      - 0.484
+    - - 16.9341
+      - 0.6123
+    - - 17.0825
+      - 0.7533
+    - - 17.2188
+      - 0.9061
+    - - 17.342
+      - 1.0696
+    - - 17.4513
+      - 1.2428
+    - - 17.5459
+      - 1.4244
+    - - 17.6252
+      - 1.6131
+    - - 17.6886
+      - 1.8078
+    - - 17.7358
+      - 2.0071
+    - - 17.7663
+      - 2.2095
+    - - 17.78
+      - 2.4138
+  - - - 15.24
+      - 16.5108
+    - - 2.54
+      - 16.5108
+  - - - 17.78
+      - 2.4138
+    - - 17.78
+      - 14.0978
+  - - - 17.78
+      - 14.0978
+    - - 17.7663
+      - 14.3021
+    - - 17.7358
+      - 14.5046
+    - - 17.6886
+      - 14.7038
+    - - 17.6252
+      - 14.8985
+    - - 17.5459
+      - 15.0873
+    - - 17.4513
+      - 15.2688
+    - - 17.342
+      - 15.442
+    - - 17.2188
+      - 15.6055
+    - - 17.0825
+      - 15.7583
+    - - 16.9341
+      - 15.8993
+    - - 16.7745
+      - 16.0276
+    - - 16.6049
+      - 16.1423
+    - - 16.4263
+      - 16.2426
+    - - 16.2401
+      - 16.3277
+    - - 16.0476
+      - 16.3972
+    - - 15.8499
+      - 16.4506
+    - - 15.6485
+      - 16.4875
+    - - 15.4447
+      - 16.5076
+    - - 15.3035
+      - 16.5116
+    - - 15.24
+      - 16.5108
+  holes:
+  - reference: U$3
+    role: mounting
+    x: 2.54
+    y: 2.5408
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$18
+    role: locating
+    x: 8.899
+    y: 8.4308
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: U$4
+    role: mounting
+    x: 15.24
+    y: 2.5408
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 13.9708
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 13.9708
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 13.9708
+  - reference: JP1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 8.89
+    y: 13.9708
+  - reference: JP1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 11.43
+    y: 13.9708
+  - reference: JP1
+    pin: '6'
+    name: EOC
+    net: EOC
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 13.9708
+  - reference: JP1
+    pin: '7'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 16.51
+    y: 13.9708
+# END generated CAD

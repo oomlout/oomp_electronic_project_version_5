@@ -1,0 +1,2133 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: edison_uart_block
+project_github_user: sparkfun
+project_github_repository: Edison_UART_Block
+project_github_url: https://github.com/sparkfun/Edison_UART_Block
+project_git_url: https://github.com/sparkfun/Edison_UART_Block.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: UART_Block
+project_file_path: Hardware/UART_Block
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- E1 on the back and U$3 on the front share the same projected positions for contacts 1 through 70. The 66 wired
+  positions have the same net on each face. Positions 29, 38, 40 and 49 have no device connection. U$3 also has
+  four extra end pads NC1 through NC4 with no net.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: uart_block
+taxonomy_7: current
+project_board: uart_block
+project_board_name: UART Block
+project_board_url: https://github.com/sparkfun/Edison_UART_Block/blob/master/Hardware/UART_Block.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13040'
+  title: SparkFun Edison UART Block
+  product_url: https://www.sparkfun.com/products/13040
+connector_overrides:
+  E1:
+    include: true
+    pins:
+      '69':
+        name: FW_RCVR
+        description: Back / To U$3.69
+      '70':
+        name: GP81_SD_0_DAT1
+        description: Back / To U$3.70
+      '67':
+        name: OSC_CLK_OUT
+        description: Back / To U$3.67
+      '68':
+        name: GP83_SD_0_DAT3
+        description: Back / To U$3.68
+      '65':
+        name: GP128_UART_1_CTS
+        description: Back / To U$3.65
+      '66':
+        name: GP80_SD_0_DAT0
+        description: Back / To U$3.66
+      '63':
+        name: GP129_UART_1_RTS
+        description: Back / To U$3.63
+      '64':
+        name: GP82_SD_0_DAT2
+        description: Back / To U$3.64
+      '61':
+        name: GP130_UART_1_RX
+        description: Back / To U$3.61 and U1.5
+      '62':
+        name: GP79_SD_0_CMD
+        description: Back / To U$3.62
+      '59':
+        name: GP114_SPI_2_RXD
+        description: Back / To U$3.59
+      '60':
+        name: GP77_SD_0_CD#
+        description: Back / To U$3.60
+      '57':
+        name: GP115_SPI_2_TXD
+        description: Back / To U$3.57
+      '58':
+        name: GP78_SD_0_CLK
+        description: Back / To U$3.58
+      '55':
+        name: GP109_SPI_2_CLK
+        description: Back / To U$3.55
+      '56':
+        name: GP43_I2S_2_TXD
+        description: Back / To U$3.56
+      '53':
+        name: GP110_SPI_2_FS0
+        description: Back / To U$3.53
+      '54':
+        name: GP41_I2S_2_FS
+        description: Back / To U$3.54
+      '51':
+        name: GP111_SPI_2_FS1
+        description: Back / To U$3.51
+      '52':
+        name: GP40_I2S_2_CLK
+        description: Back / To U$3.52
+      '49':
+        name: NC
+        description: Back / No symbol pin or board net
+      '50':
+        name: GP42_I2S_2_RXD
+        description: Back / To U$3.50
+      '47':
+        name: GP28_I2C_6_SDA
+        description: Back / To U$3.47
+      '48':
+        name: GP14
+        description: Back / To U$3.48
+      '45':
+        name: GP27_I2C_6_SCL
+        description: Back / To U$3.45
+      '46':
+        name: GP131_UART_1_TX
+        description: Back / To U$3.46 and U1.4
+      '43':
+        name: GP20_I2C_1_SDA
+        description: Back / To U$3.43
+      '44':
+        name: GP84_SD_CLK_FB
+        description: Back / To U$3.44
+      '41':
+        name: GP19_I2C_1_SCL
+        description: Back / To U$3.41
+      '42':
+        name: GP15
+        description: Back / To U$3.42
+      '39':
+        name: GP183_PWM3
+        description: Back / To U$3.39
+      '40':
+        name: NC
+        description: Back / No symbol pin or board net
+      '37':
+        name: GP182_PWM2
+        description: Back / To U$3.37
+      '38':
+        name: NC
+        description: Back / No symbol pin or board net
+      '35':
+        name: GP12_PWM0
+        description: Back / To U$3.35
+      '36':
+        name: RESET_OUT#
+        description: Back / To U$3.36
+      '33':
+        name: GP13_PWM1
+        description: Back / To U$3.33
+      '34':
+        name: GP49
+        description: Back / To U$3.34
+      '31':
+        name: RCVR_MODE
+        description: Back / To U$3.31
+      '32':
+        name: GP48
+        description: Back / To U$3.32
+      '29':
+        name: NC
+        description: Back / No symbol pin or board net
+      '30':
+        name: GP47
+        description: Back / To U$3.30
+      '27':
+        name: GP135_UART_2_TX
+        description: Back / To U$3.27 and U1.2
+      '28':
+        name: GP46
+        description: Back / To U$3.28
+      '25':
+        name: GP165
+        description: Back / To U$3.25
+      '26':
+        name: GP45
+        description: Back / To U$3.26
+      '23':
+        name: V_BAT_BKUP
+        description: Back / To U$3.23
+      '24':
+        name: GP44
+        description: Back / To U$3.24
+      '21':
+        name: PSW
+        description: Back / To U$3.21
+      '22':
+        name: GP134_UART_2_RX
+        description: Back / To U$3.22 and U1.3
+      '19':
+        name: FAULT
+        description: Back / To U$3.19
+      '20':
+        name: USB_VBUS
+        description: Back / To U$3.20
+      '17':
+        name: PWRBTN#
+        description: Back / To U$3.17 and R9.1
+      '18':
+        name: USB_DN
+        description: Back / To U$3.18
+      '15':
+        name: GND
+        description: Back / Ground return
+      '16':
+        name: USB_DP
+        description: Back / To U$3.16
+      '13':
+        name: GND
+        description: Back / Ground return
+      '14':
+        name: DCIN
+        description: Back / To U$3.14 and Q1.2
+      '11':
+        name: GND
+        description: Back / Ground return
+      '12':
+        name: 1.8V
+        description: Back / 1.8V supply rail
+      '9':
+        name: GND
+        description: Back / Ground return
+      '10':
+        name: 3.3V
+        description: Back / 3.3V supply rail
+      '7':
+        name: MSIC_SLP_CLK
+        description: Back / To U$3.7
+      '8':
+        name: 3.3V
+        description: Back / 3.3V supply rail
+      '5':
+        name: GND
+        description: Back / Ground return
+      '6':
+        name: VSYS
+        description: Back / VSYS supply rail
+      '3':
+        name: USB_ID
+        description: Back / To U$3.3
+      '4':
+        name: VSYS
+        description: Back / VSYS supply rail
+      '1':
+        name: GND
+        description: Back / Ground return
+      '2':
+        name: VSYS
+        description: Back / VSYS supply rail
+  U$3:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Front / Ground return
+      '2':
+        name: VSYS
+        description: Front / VSYS supply rail
+      '3':
+        name: USB_ID
+        description: Front / To E1.3
+      '4':
+        name: VSYS
+        description: Front / VSYS supply rail
+      '5':
+        name: GND
+        description: Front / Ground return
+      '6':
+        name: VSYS
+        description: Front / VSYS supply rail
+      '7':
+        name: MSIC_SLP_CLK
+        description: Front / To E1.7
+      '8':
+        name: 3.3V
+        description: Front / 3.3V supply rail
+      '9':
+        name: GND
+        description: Front / Ground return
+      '10':
+        name: 3.3V
+        description: Front / 3.3V supply rail
+      '11':
+        name: GND
+        description: Front / Ground return
+      '12':
+        name: 1.8V
+        description: Front / 1.8V supply rail
+      '13':
+        name: GND
+        description: Front / Ground return
+      '14':
+        name: DCIN
+        description: Front / To E1.14 and Q1.2
+      '15':
+        name: GND
+        description: Front / Ground return
+      '16':
+        name: USB_DP
+        description: Front / To E1.16
+      '17':
+        name: PWRBTN#
+        description: Front / To E1.17 and R9.1
+      '18':
+        name: USB_DN
+        description: Front / To E1.18
+      '19':
+        name: FAULT
+        description: Front / To E1.19
+      '20':
+        name: USB_VBUS
+        description: Front / To E1.20
+      '21':
+        name: PSW
+        description: Front / To E1.21
+      '22':
+        name: GP134_UART_2_RX
+        description: Front / To E1.22 and U1.3
+      '23':
+        name: V_BAT_BKUP
+        description: Front / To E1.23
+      '24':
+        name: GP44
+        description: Front / To E1.24
+      '25':
+        name: GP165
+        description: Front / To E1.25
+      '26':
+        name: GP45
+        description: Front / To E1.26
+      '27':
+        name: GP135_UART_2_TX
+        description: Front / To E1.27 and U1.2
+      '28':
+        name: GP46
+        description: Front / To E1.28
+      '29':
+        name: NC
+        description: Front / No symbol pin or board net
+      '30':
+        name: GP47
+        description: Front / To E1.30
+      '31':
+        name: RCVR_MODE
+        description: Front / To E1.31
+      '32':
+        name: GP48
+        description: Front / To E1.32
+      '33':
+        name: GP13_PWM1
+        description: Front / To E1.33
+      '34':
+        name: GP49
+        description: Front / To E1.34
+      '35':
+        name: GP12_PWM0
+        description: Front / To E1.35
+      '36':
+        name: RESET_OUT#
+        description: Front / To E1.36
+      '37':
+        name: GP182_PWM2
+        description: Front / To E1.37
+      '38':
+        name: NC
+        description: Front / No symbol pin or board net
+      '39':
+        name: GP183_PWM3
+        description: Front / To E1.39
+      '40':
+        name: NC
+        description: Front / No symbol pin or board net
+      '41':
+        name: GP19_I2C_1_SCL
+        description: Front / To E1.41
+      '42':
+        name: GP15
+        description: Front / To E1.42
+      '43':
+        name: GP20_I2C_1_SDA
+        description: Front / To E1.43
+      '44':
+        name: GP84_SD_CLK_FB
+        description: Front / To E1.44
+      '45':
+        name: GP27_I2C_6_SCL
+        description: Front / To E1.45
+      '46':
+        name: GP131_UART_1_TX
+        description: Front / To E1.46 and U1.4
+      '47':
+        name: GP28_I2C_6_SDA
+        description: Front / To E1.47
+      '48':
+        name: GP14
+        description: Front / To E1.48
+      '49':
+        name: NC
+        description: Front / No symbol pin or board net
+      '50':
+        name: GP42_I2S_2_RXD
+        description: Front / To E1.50
+      '51':
+        name: GP111_SPI_2_FS1
+        description: Front / To E1.51
+      '52':
+        name: GP40_I2S_2_CLK
+        description: Front / To E1.52
+      '53':
+        name: GP110_SPI_2_FS0
+        description: Front / To E1.53
+      '54':
+        name: GP41_I2S_2_FS
+        description: Front / To E1.54
+      '55':
+        name: GP109_SPI_2_CLK
+        description: Front / To E1.55
+      '56':
+        name: GP43_I2S_2_TXD
+        description: Front / To E1.56
+      '57':
+        name: GP115_SPI_2_TXD
+        description: Front / To E1.57
+      '58':
+        name: GP78_SD_0_CLK
+        description: Front / To E1.58
+      '59':
+        name: GP114_SPI_2_RXD
+        description: Front / To E1.59
+      '60':
+        name: GP77_SD_0_CD#
+        description: Front / To E1.60
+      '61':
+        name: GP130_UART_1_RX
+        description: Front / To E1.61 and U1.5
+      '62':
+        name: GP79_SD_0_CMD
+        description: Front / To E1.62
+      '63':
+        name: GP129_UART_1_RTS
+        description: Front / To E1.63
+      '64':
+        name: GP82_SD_0_DAT2
+        description: Front / To E1.64
+      '65':
+        name: GP128_UART_1_CTS
+        description: Front / To E1.65
+      '66':
+        name: GP80_SD_0_DAT0
+        description: Front / To E1.66
+      '67':
+        name: OSC_CLK_OUT
+        description: Front / To E1.67
+      '68':
+        name: GP83_SD_0_DAT3
+        description: Front / To E1.68
+      '69':
+        name: FW_RCVR
+        description: Front / To E1.69
+      '70':
+        name: GP81_SD_0_DAT1
+        description: Front / To E1.70
+      NC4:
+        name: NC4
+        description: Front / Unmapped end pad, no net
+      NC3:
+        name: NC3
+        description: Front / Unmapped end pad, no net
+      NC1:
+        name: NC1
+        description: Front / Unmapped end pad, no net
+      NC2:
+        name: NC2
+        description: Front / Unmapped end pad, no net
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b6ee9d1e3668f652722b1b6055b5ec8ab07a5b696dd8b9c85de918b9e5d071df
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a6d1ed5b674a5cb45aae790428a5618be4ee96f740bbc7615072d0114b205c68
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: L1
+    value: ''
+    footprint: working-import-fps:INDUCTOR-SRP4020
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 47pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_pico_farad
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: Q1
+    value: BSS138
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: R14
+    value: 120k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120000_ohm
+    candidate: null
+  - reference: R5
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: S2
+    value: DPDT
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: U4
+    value: TPS62065
+    footprint: working-import-fps:WSON-8-PAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '22'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: R15
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: S1
+    value: POWER
+    footprint: working-import-fps:TACTILE_SWITCH-SMD-RIGHT-ANGLE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 680k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_680000_ohm
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C10
+    value: 4.7uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U$3
+    value: EDISON_CONNECTOR_FULLHEADER
+    footprint: working-import-fps:DF40C-70DP-0.4(51)
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: E1
+    value: EDISON_CONNECTOR_FULLMOUNTING_HOLES
+    footprint: working-import-fps:EDISON_DAUGHTER
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 44.45
+  thickness: 1.6
+  origin:
+  - 194.7545
+  - 126.2761
+  outline:
+  - - - 0.0
+      - 1.778
+    - - 0.0
+      - 1.778
+    - - 0.0061
+      - 1.6312
+    - - 0.0242
+      - 1.4854
+    - - 0.0544
+      - 1.3415
+    - - 0.0963
+      - 1.2007
+    - - 0.1498
+      - 1.0638
+    - - 0.2143
+      - 0.9318
+    - - 0.2895
+      - 0.8055
+    - - 0.3749
+      - 0.6859
+    - - 0.4699
+      - 0.5738
+    - - 0.5738
+      - 0.4699
+    - - 0.6859
+      - 0.3749
+    - - 0.8055
+      - 0.2895
+    - - 0.9318
+      - 0.2143
+    - - 1.0638
+      - 0.1498
+    - - 1.2007
+      - 0.0963
+    - - 1.3415
+      - 0.0544
+    - - 1.4854
+      - 0.0242
+    - - 1.6312
+      - 0.0061
+    - - 1.778
+      - 0.0
+    - - 1.778
+      - 0.0
+  - - - 0.0
+      - 42.672
+    - - 0.0
+      - 1.778
+  - - - 1.778
+      - 0.0
+    - - 28.702
+      - 0.0
+  - - - 1.778
+      - 44.45
+    - - 1.778
+      - 44.45
+    - - 1.6312
+      - 44.4439
+    - - 1.4854
+      - 44.4258
+    - - 1.3415
+      - 44.3956
+    - - 1.2007
+      - 44.3537
+    - - 1.0638
+      - 44.3002
+    - - 0.9318
+      - 44.2357
+    - - 0.8055
+      - 44.1605
+    - - 0.6859
+      - 44.0751
+    - - 0.5738
+      - 43.9801
+    - - 0.4699
+      - 43.8762
+    - - 0.3749
+      - 43.7641
+    - - 0.2895
+      - 43.6445
+    - - 0.2143
+      - 43.5182
+    - - 0.1498
+      - 43.3862
+    - - 0.0963
+      - 43.2493
+    - - 0.0544
+      - 43.1085
+    - - 0.0242
+      - 42.9646
+    - - 0.0061
+      - 42.8188
+    - - 0.0
+      - 42.672
+    - - 0.0
+      - 42.672
+  - - - 28.702
+      - 0.0
+    - - 28.702
+      - 0.0
+    - - 28.8488
+      - 0.0061
+    - - 28.9946
+      - 0.0242
+    - - 29.1385
+      - 0.0544
+    - - 29.2793
+      - 0.0963
+    - - 29.4162
+      - 0.1498
+    - - 29.5482
+      - 0.2143
+    - - 29.6745
+      - 0.2895
+    - - 29.7941
+      - 0.3749
+    - - 29.9062
+      - 0.4699
+    - - 30.0101
+      - 0.5738
+    - - 30.1051
+      - 0.6859
+    - - 30.1905
+      - 0.8055
+    - - 30.2657
+      - 0.9318
+    - - 30.3302
+      - 1.0638
+    - - 30.3837
+      - 1.2007
+    - - 30.4256
+      - 1.3415
+    - - 30.4558
+      - 1.4854
+    - - 30.4739
+      - 1.6312
+    - - 30.48
+      - 1.778
+    - - 30.48
+      - 1.778
+  - - - 28.702
+      - 44.45
+    - - 1.778
+      - 44.45
+  - - - 30.48
+      - 1.778
+    - - 30.48
+      - 42.672
+  - - - 30.48
+      - 42.672
+    - - 30.48
+      - 42.672
+    - - 30.4739
+      - 42.8188
+    - - 30.4558
+      - 42.9646
+    - - 30.4256
+      - 43.1085
+    - - 30.3837
+      - 43.2493
+    - - 30.3302
+      - 43.3862
+    - - 30.2657
+      - 43.5182
+    - - 30.1905
+      - 43.6445
+    - - 30.1051
+      - 43.7641
+    - - 30.0101
+      - 43.8762
+    - - 29.9062
+      - 43.9801
+    - - 29.7941
+      - 44.0751
+    - - 29.6745
+      - 44.1605
+    - - 29.5482
+      - 44.2357
+    - - 29.4162
+      - 44.3002
+    - - 29.2793
+      - 44.3537
+    - - 29.1385
+      - 44.3956
+    - - 28.9946
+      - 44.4258
+    - - 28.8488
+      - 44.4439
+    - - 28.702
+      - 44.45
+    - - 28.702
+      - 44.45
+  holes:
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 28.575
+    y: 42.545
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 1.905
+    y: 42.545
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 1.905
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 13.74
+    y: 16.764
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 16.74
+    y: 16.764
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 2.678
+    y: 15.748
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 0.878
+    y: 15.748
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 28.575
+    y: 1.905
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 20.32
+    y: 6.096
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 10.16
+    y: 6.096
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: E1
+    role: locating
+    x: 25.01
+    y: 38.66
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: E1
+    role: locating
+    x: 4.41
+    y: 9.97
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 11.096
+  - reference: JP2
+    pin: '2'
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.096
+  - reference: JP2
+    pin: '3'
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 11.096
+  - reference: JP2
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 11.096
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 11.096
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 11.096
+  - reference: U$3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 21.4702
+  - reference: U$3
+    pin: '2'
+    name: VSYS
+    net: VSYS
+    description: Front / VSYS supply rail
+    side: front
+    x: 23.32
+    y: 21.4702
+  - reference: U$3
+    pin: '3'
+    name: USB_ID
+    net: USB_ID
+    description: Front / To E1.3
+    side: front
+    x: 25.96
+    y: 21.8702
+  - reference: U$3
+    pin: '4'
+    name: VSYS
+    net: VSYS
+    description: Front / VSYS supply rail
+    side: front
+    x: 23.32
+    y: 21.8702
+  - reference: U$3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 22.2702
+  - reference: U$3
+    pin: '6'
+    name: VSYS
+    net: VSYS
+    description: Front / VSYS supply rail
+    side: front
+    x: 23.32
+    y: 22.2702
+  - reference: U$3
+    pin: '7'
+    name: MSIC_SLP_CLK
+    net: MSIC_SLP_CLK
+    description: Front / To E1.7
+    side: front
+    x: 25.96
+    y: 22.6702
+  - reference: U$3
+    pin: '8'
+    name: 3.3V
+    net: 3.3V
+    description: Front / 3.3V supply rail
+    side: front
+    x: 23.32
+    y: 22.6702
+  - reference: U$3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 23.0702
+  - reference: U$3
+    pin: '10'
+    name: 3.3V
+    net: 3.3V
+    description: Front / 3.3V supply rail
+    side: front
+    x: 23.32
+    y: 23.0702
+  - reference: U$3
+    pin: '11'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 23.4702
+  - reference: U$3
+    pin: '12'
+    name: 1.8V
+    net: 1.8V
+    description: Front / 1.8V supply rail
+    side: front
+    x: 23.32
+    y: 23.4702
+  - reference: U$3
+    pin: '13'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 23.8702
+  - reference: U$3
+    pin: '14'
+    name: DCIN
+    net: DCIN
+    description: Front / To E1.14 and Q1.2
+    side: front
+    x: 23.32
+    y: 23.8702
+  - reference: U$3
+    pin: '15'
+    name: GND
+    net: GND
+    description: Front / Ground return
+    side: front
+    x: 25.96
+    y: 24.2702
+  - reference: U$3
+    pin: '16'
+    name: USB_DP
+    net: USB_DP
+    description: Front / To E1.16
+    side: front
+    x: 23.32
+    y: 24.2702
+  - reference: U$3
+    pin: '17'
+    name: PWRBTN#
+    net: PWRBTN#
+    description: Front / To E1.17 and R9.1
+    side: front
+    x: 25.96
+    y: 24.6702
+  - reference: U$3
+    pin: '18'
+    name: USB_DN
+    net: USB_DN
+    description: Front / To E1.18
+    side: front
+    x: 23.32
+    y: 24.6702
+  - reference: U$3
+    pin: '19'
+    name: FAULT
+    net: FAULT
+    description: Front / To E1.19
+    side: front
+    x: 25.96
+    y: 25.0702
+  - reference: U$3
+    pin: '20'
+    name: USB_VBUS
+    net: USB_VBUS
+    description: Front / To E1.20
+    side: front
+    x: 23.32
+    y: 25.0702
+  - reference: U$3
+    pin: '21'
+    name: PSW
+    net: PSW
+    description: Front / To E1.21
+    side: front
+    x: 25.96
+    y: 25.4702
+  - reference: U$3
+    pin: '22'
+    name: GP134_UART_2_RX
+    net: GP134_UART_2_RX
+    description: Front / To E1.22 and U1.3
+    side: front
+    x: 23.32
+    y: 25.4702
+  - reference: U$3
+    pin: '23'
+    name: V_BAT_BKUP
+    net: V_BAT_BKUP
+    description: Front / To E1.23
+    side: front
+    x: 25.96
+    y: 25.8702
+  - reference: U$3
+    pin: '24'
+    name: GP44
+    net: GP44
+    description: Front / To E1.24
+    side: front
+    x: 23.32
+    y: 25.8702
+  - reference: U$3
+    pin: '25'
+    name: GP165
+    net: GP165
+    description: Front / To E1.25
+    side: front
+    x: 25.96
+    y: 26.2702
+  - reference: U$3
+    pin: '26'
+    name: GP45
+    net: GP45
+    description: Front / To E1.26
+    side: front
+    x: 23.32
+    y: 26.2702
+  - reference: U$3
+    pin: '27'
+    name: GP135_UART_2_TX
+    net: GP135_UART_2_TX
+    description: Front / To E1.27 and U1.2
+    side: front
+    x: 25.96
+    y: 26.6702
+  - reference: U$3
+    pin: '28'
+    name: GP46
+    net: GP46
+    description: Front / To E1.28
+    side: front
+    x: 23.32
+    y: 26.6702
+  - reference: U$3
+    pin: '29'
+    name: NC
+    net: ''
+    description: Front / No symbol pin or board net
+    side: front
+    x: 25.96
+    y: 27.0702
+  - reference: U$3
+    pin: '30'
+    name: GP47
+    net: GP47
+    description: Front / To E1.30
+    side: front
+    x: 23.32
+    y: 27.0702
+  - reference: U$3
+    pin: '31'
+    name: RCVR_MODE
+    net: RCVR_MODE
+    description: Front / To E1.31
+    side: front
+    x: 25.96
+    y: 27.4702
+  - reference: U$3
+    pin: '32'
+    name: GP48
+    net: GP48
+    description: Front / To E1.32
+    side: front
+    x: 23.32
+    y: 27.4702
+  - reference: U$3
+    pin: '33'
+    name: GP13_PWM1
+    net: GP13_PWM1
+    description: Front / To E1.33
+    side: front
+    x: 25.96
+    y: 27.8702
+  - reference: U$3
+    pin: '34'
+    name: GP49
+    net: GP49
+    description: Front / To E1.34
+    side: front
+    x: 23.32
+    y: 27.8702
+  - reference: U$3
+    pin: '35'
+    name: GP12_PWM0
+    net: GP12_PWM0
+    description: Front / To E1.35
+    side: front
+    x: 25.96
+    y: 28.2702
+  - reference: U$3
+    pin: '36'
+    name: RESET_OUT#
+    net: RESET_OUT#
+    description: Front / To E1.36
+    side: front
+    x: 23.32
+    y: 28.2702
+  - reference: U$3
+    pin: '37'
+    name: GP182_PWM2
+    net: GP182_PWM2
+    description: Front / To E1.37
+    side: front
+    x: 25.96
+    y: 28.6702
+  - reference: U$3
+    pin: '38'
+    name: NC
+    net: ''
+    description: Front / No symbol pin or board net
+    side: front
+    x: 23.32
+    y: 28.6702
+  - reference: U$3
+    pin: '39'
+    name: GP183_PWM3
+    net: GP183_PWM3
+    description: Front / To E1.39
+    side: front
+    x: 25.96
+    y: 29.0702
+  - reference: U$3
+    pin: '40'
+    name: NC
+    net: ''
+    description: Front / No symbol pin or board net
+    side: front
+    x: 23.32
+    y: 29.0702
+  - reference: U$3
+    pin: '41'
+    name: GP19_I2C_1_SCL
+    net: GP19_I2C_1_SCL
+    description: Front / To E1.41
+    side: front
+    x: 25.96
+    y: 29.4702
+  - reference: U$3
+    pin: '42'
+    name: GP15
+    net: GP15
+    description: Front / To E1.42
+    side: front
+    x: 23.32
+    y: 29.4702
+  - reference: U$3
+    pin: '43'
+    name: GP20_I2C_1_SDA
+    net: GP20_I2C_1_SDA
+    description: Front / To E1.43
+    side: front
+    x: 25.96
+    y: 29.8702
+  - reference: U$3
+    pin: '44'
+    name: GP84_SD_CLK_FB
+    net: GP84_SD_CLK_FB
+    description: Front / To E1.44
+    side: front
+    x: 23.32
+    y: 29.8702
+  - reference: U$3
+    pin: '45'
+    name: GP27_I2C_6_SCL
+    net: GP27_I2C_6_SCL
+    description: Front / To E1.45
+    side: front
+    x: 25.96
+    y: 30.2702
+  - reference: U$3
+    pin: '46'
+    name: GP131_UART_1_TX
+    net: GP131_UART_1_TX
+    description: Front / To E1.46 and U1.4
+    side: front
+    x: 23.32
+    y: 30.2702
+  - reference: U$3
+    pin: '47'
+    name: GP28_I2C_6_SDA
+    net: GP28_I2C_6_SDA
+    description: Front / To E1.47
+    side: front
+    x: 25.96
+    y: 30.6702
+  - reference: U$3
+    pin: '48'
+    name: GP14
+    net: GP14
+    description: Front / To E1.48
+    side: front
+    x: 23.32
+    y: 30.6702
+  - reference: U$3
+    pin: '49'
+    name: NC
+    net: ''
+    description: Front / No symbol pin or board net
+    side: front
+    x: 25.96
+    y: 31.0702
+  - reference: U$3
+    pin: '50'
+    name: GP42_I2S_2_RXD
+    net: GP42_I2S_2_RXD
+    description: Front / To E1.50
+    side: front
+    x: 23.32
+    y: 31.0702
+  - reference: U$3
+    pin: '51'
+    name: GP111_SPI_2_FS1
+    net: GP111_SPI_2_FS1
+    description: Front / To E1.51
+    side: front
+    x: 25.96
+    y: 31.4702
+  - reference: U$3
+    pin: '52'
+    name: GP40_I2S_2_CLK
+    net: GP40_I2S_2_CLK
+    description: Front / To E1.52
+    side: front
+    x: 23.32
+    y: 31.4702
+  - reference: U$3
+    pin: '53'
+    name: GP110_SPI_2_FS0
+    net: GP110_SPI_2_FS0
+    description: Front / To E1.53
+    side: front
+    x: 25.96
+    y: 31.8702
+  - reference: U$3
+    pin: '54'
+    name: GP41_I2S_2_FS
+    net: GP41_I2S_2_FS
+    description: Front / To E1.54
+    side: front
+    x: 23.32
+    y: 31.8702
+  - reference: U$3
+    pin: '55'
+    name: GP109_SPI_2_CLK
+    net: GP109_SPI_2_CLK
+    description: Front / To E1.55
+    side: front
+    x: 25.96
+    y: 32.2702
+  - reference: U$3
+    pin: '56'
+    name: GP43_I2S_2_TXD
+    net: GP43_I2S_2_TXD
+    description: Front / To E1.56
+    side: front
+    x: 23.32
+    y: 32.2702
+  - reference: U$3
+    pin: '57'
+    name: GP115_SPI_2_TXD
+    net: GP115_SPI_2_TXD
+    description: Front / To E1.57
+    side: front
+    x: 25.96
+    y: 32.6702
+  - reference: U$3
+    pin: '58'
+    name: GP78_SD_0_CLK
+    net: GP78_SD_0_CLK
+    description: Front / To E1.58
+    side: front
+    x: 23.32
+    y: 32.6702
+  - reference: U$3
+    pin: '59'
+    name: GP114_SPI_2_RXD
+    net: GP114_SPI_2_RXD
+    description: Front / To E1.59
+    side: front
+    x: 25.96
+    y: 33.0702
+  - reference: U$3
+    pin: '60'
+    name: GP77_SD_0_CD#
+    net: GP77_SD_0_CD#
+    description: Front / To E1.60
+    side: front
+    x: 23.32
+    y: 33.0702
+  - reference: U$3
+    pin: '61'
+    name: GP130_UART_1_RX
+    net: GP130_UART_1_RX
+    description: Front / To E1.61 and U1.5
+    side: front
+    x: 25.96
+    y: 33.4702
+  - reference: U$3
+    pin: '62'
+    name: GP79_SD_0_CMD
+    net: GP79_SD_0_CMD
+    description: Front / To E1.62
+    side: front
+    x: 23.32
+    y: 33.4702
+  - reference: U$3
+    pin: '63'
+    name: GP129_UART_1_RTS
+    net: GP129_UART_1_RTS
+    description: Front / To E1.63
+    side: front
+    x: 25.96
+    y: 33.8702
+  - reference: U$3
+    pin: '64'
+    name: GP82_SD_0_DAT2
+    net: GP82_SD_0_DAT2
+    description: Front / To E1.64
+    side: front
+    x: 23.32
+    y: 33.8702
+  - reference: U$3
+    pin: '65'
+    name: GP128_UART_1_CTS
+    net: GP128_UART_1_CTS
+    description: Front / To E1.65
+    side: front
+    x: 25.96
+    y: 34.2702
+  - reference: U$3
+    pin: '66'
+    name: GP80_SD_0_DAT0
+    net: GP80_SD_0_DAT0
+    description: Front / To E1.66
+    side: front
+    x: 23.32
+    y: 34.2702
+  - reference: U$3
+    pin: '67'
+    name: OSC_CLK_OUT
+    net: OSC_CLK_OUT
+    description: Front / To E1.67
+    side: front
+    x: 25.96
+    y: 34.6702
+  - reference: U$3
+    pin: '68'
+    name: GP83_SD_0_DAT3
+    net: GP83_SD_0_DAT3
+    description: Front / To E1.68
+    side: front
+    x: 23.32
+    y: 34.6702
+  - reference: U$3
+    pin: '69'
+    name: FW_RCVR
+    net: FW_RCVR
+    description: Front / To E1.69
+    side: front
+    x: 25.96
+    y: 35.0702
+  - reference: U$3
+    pin: '70'
+    name: GP81_SD_0_DAT1
+    net: GP81_SD_0_DAT1
+    description: Front / To E1.70
+    side: front
+    x: 23.32
+    y: 35.0702
+  - reference: U$3
+    pin: NC1
+    name: NC1
+    net: ''
+    description: Front / Unmapped end pad, no net
+    side: front
+    x: 25.96
+    y: 21.0702
+  - reference: U$3
+    pin: NC2
+    name: NC2
+    net: ''
+    description: Front / Unmapped end pad, no net
+    side: front
+    x: 23.32
+    y: 21.0702
+  - reference: U$3
+    pin: NC3
+    name: NC3
+    net: ''
+    description: Front / Unmapped end pad, no net
+    side: front
+    x: 23.32
+    y: 35.4702
+  - reference: U$3
+    pin: NC4
+    name: NC4
+    net: ''
+    description: Front / Unmapped end pad, no net
+    side: front
+    x: 25.96
+    y: 35.4702
+  - reference: E1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 21.47
+  - reference: E1
+    pin: '2'
+    name: VSYS
+    net: VSYS
+    description: Back / VSYS supply rail
+    side: back
+    x: 23.32
+    y: 21.47
+  - reference: E1
+    pin: '3'
+    name: USB_ID
+    net: USB_ID
+    description: Back / To U$3.3
+    side: back
+    x: 25.96
+    y: 21.87
+  - reference: E1
+    pin: '4'
+    name: VSYS
+    net: VSYS
+    description: Back / VSYS supply rail
+    side: back
+    x: 23.32
+    y: 21.87
+  - reference: E1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 22.27
+  - reference: E1
+    pin: '6'
+    name: VSYS
+    net: VSYS
+    description: Back / VSYS supply rail
+    side: back
+    x: 23.32
+    y: 22.27
+  - reference: E1
+    pin: '7'
+    name: MSIC_SLP_CLK
+    net: MSIC_SLP_CLK
+    description: Back / To U$3.7
+    side: back
+    x: 25.96
+    y: 22.67
+  - reference: E1
+    pin: '8'
+    name: 3.3V
+    net: 3.3V
+    description: Back / 3.3V supply rail
+    side: back
+    x: 23.32
+    y: 22.67
+  - reference: E1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 23.07
+  - reference: E1
+    pin: '10'
+    name: 3.3V
+    net: 3.3V
+    description: Back / 3.3V supply rail
+    side: back
+    x: 23.32
+    y: 23.07
+  - reference: E1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 23.47
+  - reference: E1
+    pin: '12'
+    name: 1.8V
+    net: 1.8V
+    description: Back / 1.8V supply rail
+    side: back
+    x: 23.32
+    y: 23.47
+  - reference: E1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 23.87
+  - reference: E1
+    pin: '14'
+    name: DCIN
+    net: DCIN
+    description: Back / To U$3.14 and Q1.2
+    side: back
+    x: 23.32
+    y: 23.87
+  - reference: E1
+    pin: '15'
+    name: GND
+    net: GND
+    description: Back / Ground return
+    side: back
+    x: 25.96
+    y: 24.27
+  - reference: E1
+    pin: '16'
+    name: USB_DP
+    net: USB_DP
+    description: Back / To U$3.16
+    side: back
+    x: 23.32
+    y: 24.27
+  - reference: E1
+    pin: '17'
+    name: PWRBTN#
+    net: PWRBTN#
+    description: Back / To U$3.17 and R9.1
+    side: back
+    x: 25.96
+    y: 24.67
+  - reference: E1
+    pin: '18'
+    name: USB_DN
+    net: USB_DN
+    description: Back / To U$3.18
+    side: back
+    x: 23.32
+    y: 24.67
+  - reference: E1
+    pin: '19'
+    name: FAULT
+    net: FAULT
+    description: Back / To U$3.19
+    side: back
+    x: 25.96
+    y: 25.07
+  - reference: E1
+    pin: '20'
+    name: USB_VBUS
+    net: USB_VBUS
+    description: Back / To U$3.20
+    side: back
+    x: 23.32
+    y: 25.07
+  - reference: E1
+    pin: '21'
+    name: PSW
+    net: PSW
+    description: Back / To U$3.21
+    side: back
+    x: 25.96
+    y: 25.47
+  - reference: E1
+    pin: '22'
+    name: GP134_UART_2_RX
+    net: GP134_UART_2_RX
+    description: Back / To U$3.22 and U1.3
+    side: back
+    x: 23.32
+    y: 25.47
+  - reference: E1
+    pin: '23'
+    name: V_BAT_BKUP
+    net: V_BAT_BKUP
+    description: Back / To U$3.23
+    side: back
+    x: 25.96
+    y: 25.87
+  - reference: E1
+    pin: '24'
+    name: GP44
+    net: GP44
+    description: Back / To U$3.24
+    side: back
+    x: 23.32
+    y: 25.87
+  - reference: E1
+    pin: '25'
+    name: GP165
+    net: GP165
+    description: Back / To U$3.25
+    side: back
+    x: 25.96
+    y: 26.27
+  - reference: E1
+    pin: '26'
+    name: GP45
+    net: GP45
+    description: Back / To U$3.26
+    side: back
+    x: 23.32
+    y: 26.27
+  - reference: E1
+    pin: '27'
+    name: GP135_UART_2_TX
+    net: GP135_UART_2_TX
+    description: Back / To U$3.27 and U1.2
+    side: back
+    x: 25.96
+    y: 26.67
+  - reference: E1
+    pin: '28'
+    name: GP46
+    net: GP46
+    description: Back / To U$3.28
+    side: back
+    x: 23.32
+    y: 26.67
+  - reference: E1
+    pin: '29'
+    name: NC
+    net: ''
+    description: Back / No symbol pin or board net
+    side: back
+    x: 25.96
+    y: 27.07
+  - reference: E1
+    pin: '30'
+    name: GP47
+    net: GP47
+    description: Back / To U$3.30
+    side: back
+    x: 23.32
+    y: 27.07
+  - reference: E1
+    pin: '31'
+    name: RCVR_MODE
+    net: RCVR_MODE
+    description: Back / To U$3.31
+    side: back
+    x: 25.96
+    y: 27.47
+  - reference: E1
+    pin: '32'
+    name: GP48
+    net: GP48
+    description: Back / To U$3.32
+    side: back
+    x: 23.32
+    y: 27.47
+  - reference: E1
+    pin: '33'
+    name: GP13_PWM1
+    net: GP13_PWM1
+    description: Back / To U$3.33
+    side: back
+    x: 25.96
+    y: 27.87
+  - reference: E1
+    pin: '34'
+    name: GP49
+    net: GP49
+    description: Back / To U$3.34
+    side: back
+    x: 23.32
+    y: 27.87
+  - reference: E1
+    pin: '35'
+    name: GP12_PWM0
+    net: GP12_PWM0
+    description: Back / To U$3.35
+    side: back
+    x: 25.96
+    y: 28.27
+  - reference: E1
+    pin: '36'
+    name: RESET_OUT#
+    net: RESET_OUT#
+    description: Back / To U$3.36
+    side: back
+    x: 23.32
+    y: 28.27
+  - reference: E1
+    pin: '37'
+    name: GP182_PWM2
+    net: GP182_PWM2
+    description: Back / To U$3.37
+    side: back
+    x: 25.96
+    y: 28.67
+  - reference: E1
+    pin: '38'
+    name: NC
+    net: ''
+    description: Back / No symbol pin or board net
+    side: back
+    x: 23.32
+    y: 28.67
+  - reference: E1
+    pin: '39'
+    name: GP183_PWM3
+    net: GP183_PWM3
+    description: Back / To U$3.39
+    side: back
+    x: 25.96
+    y: 29.07
+  - reference: E1
+    pin: '40'
+    name: NC
+    net: ''
+    description: Back / No symbol pin or board net
+    side: back
+    x: 23.32
+    y: 29.07
+  - reference: E1
+    pin: '41'
+    name: GP19_I2C_1_SCL
+    net: GP19_I2C_1_SCL
+    description: Back / To U$3.41
+    side: back
+    x: 25.96
+    y: 29.47
+  - reference: E1
+    pin: '42'
+    name: GP15
+    net: GP15
+    description: Back / To U$3.42
+    side: back
+    x: 23.32
+    y: 29.47
+  - reference: E1
+    pin: '43'
+    name: GP20_I2C_1_SDA
+    net: GP20_I2C_1_SDA
+    description: Back / To U$3.43
+    side: back
+    x: 25.96
+    y: 29.87
+  - reference: E1
+    pin: '44'
+    name: GP84_SD_CLK_FB
+    net: GP84_SD_CLK_FB
+    description: Back / To U$3.44
+    side: back
+    x: 23.32
+    y: 29.87
+  - reference: E1
+    pin: '45'
+    name: GP27_I2C_6_SCL
+    net: GP27_I2C_6_SCL
+    description: Back / To U$3.45
+    side: back
+    x: 25.96
+    y: 30.27
+  - reference: E1
+    pin: '46'
+    name: GP131_UART_1_TX
+    net: GP131_UART_1_TX
+    description: Back / To U$3.46 and U1.4
+    side: back
+    x: 23.32
+    y: 30.27
+  - reference: E1
+    pin: '47'
+    name: GP28_I2C_6_SDA
+    net: GP28_I2C_6_SDA
+    description: Back / To U$3.47
+    side: back
+    x: 25.96
+    y: 30.67
+  - reference: E1
+    pin: '48'
+    name: GP14
+    net: GP14
+    description: Back / To U$3.48
+    side: back
+    x: 23.32
+    y: 30.67
+  - reference: E1
+    pin: '49'
+    name: NC
+    net: ''
+    description: Back / No symbol pin or board net
+    side: back
+    x: 25.96
+    y: 31.07
+  - reference: E1
+    pin: '50'
+    name: GP42_I2S_2_RXD
+    net: GP42_I2S_2_RXD
+    description: Back / To U$3.50
+    side: back
+    x: 23.32
+    y: 31.07
+  - reference: E1
+    pin: '51'
+    name: GP111_SPI_2_FS1
+    net: GP111_SPI_2_FS1
+    description: Back / To U$3.51
+    side: back
+    x: 25.96
+    y: 31.47
+  - reference: E1
+    pin: '52'
+    name: GP40_I2S_2_CLK
+    net: GP40_I2S_2_CLK
+    description: Back / To U$3.52
+    side: back
+    x: 23.32
+    y: 31.47
+  - reference: E1
+    pin: '53'
+    name: GP110_SPI_2_FS0
+    net: GP110_SPI_2_FS0
+    description: Back / To U$3.53
+    side: back
+    x: 25.96
+    y: 31.87
+  - reference: E1
+    pin: '54'
+    name: GP41_I2S_2_FS
+    net: GP41_I2S_2_FS
+    description: Back / To U$3.54
+    side: back
+    x: 23.32
+    y: 31.87
+  - reference: E1
+    pin: '55'
+    name: GP109_SPI_2_CLK
+    net: GP109_SPI_2_CLK
+    description: Back / To U$3.55
+    side: back
+    x: 25.96
+    y: 32.27
+  - reference: E1
+    pin: '56'
+    name: GP43_I2S_2_TXD
+    net: GP43_I2S_2_TXD
+    description: Back / To U$3.56
+    side: back
+    x: 23.32
+    y: 32.27
+  - reference: E1
+    pin: '57'
+    name: GP115_SPI_2_TXD
+    net: GP115_SPI_2_TXD
+    description: Back / To U$3.57
+    side: back
+    x: 25.96
+    y: 32.67
+  - reference: E1
+    pin: '58'
+    name: GP78_SD_0_CLK
+    net: GP78_SD_0_CLK
+    description: Back / To U$3.58
+    side: back
+    x: 23.32
+    y: 32.67
+  - reference: E1
+    pin: '59'
+    name: GP114_SPI_2_RXD
+    net: GP114_SPI_2_RXD
+    description: Back / To U$3.59
+    side: back
+    x: 25.96
+    y: 33.07
+  - reference: E1
+    pin: '60'
+    name: GP77_SD_0_CD#
+    net: GP77_SD_0_CD#
+    description: Back / To U$3.60
+    side: back
+    x: 23.32
+    y: 33.07
+  - reference: E1
+    pin: '61'
+    name: GP130_UART_1_RX
+    net: GP130_UART_1_RX
+    description: Back / To U$3.61 and U1.5
+    side: back
+    x: 25.96
+    y: 33.47
+  - reference: E1
+    pin: '62'
+    name: GP79_SD_0_CMD
+    net: GP79_SD_0_CMD
+    description: Back / To U$3.62
+    side: back
+    x: 23.32
+    y: 33.47
+  - reference: E1
+    pin: '63'
+    name: GP129_UART_1_RTS
+    net: GP129_UART_1_RTS
+    description: Back / To U$3.63
+    side: back
+    x: 25.96
+    y: 33.87
+  - reference: E1
+    pin: '64'
+    name: GP82_SD_0_DAT2
+    net: GP82_SD_0_DAT2
+    description: Back / To U$3.64
+    side: back
+    x: 23.32
+    y: 33.87
+  - reference: E1
+    pin: '65'
+    name: GP128_UART_1_CTS
+    net: GP128_UART_1_CTS
+    description: Back / To U$3.65
+    side: back
+    x: 25.96
+    y: 34.27
+  - reference: E1
+    pin: '66'
+    name: GP80_SD_0_DAT0
+    net: GP80_SD_0_DAT0
+    description: Back / To U$3.66
+    side: back
+    x: 23.32
+    y: 34.27
+  - reference: E1
+    pin: '67'
+    name: OSC_CLK_OUT
+    net: OSC_CLK_OUT
+    description: Back / To U$3.67
+    side: back
+    x: 25.96
+    y: 34.67
+  - reference: E1
+    pin: '68'
+    name: GP83_SD_0_DAT3
+    net: GP83_SD_0_DAT3
+    description: Back / To U$3.68
+    side: back
+    x: 23.32
+    y: 34.67
+  - reference: E1
+    pin: '69'
+    name: FW_RCVR
+    net: FW_RCVR
+    description: Back / To U$3.69
+    side: back
+    x: 25.96
+    y: 35.07
+  - reference: E1
+    pin: '70'
+    name: GP81_SD_0_DAT1
+    net: GP81_SD_0_DAT1
+    description: Back / To U$3.70
+    side: back
+    x: 23.32
+    y: 35.07
+# END generated CAD

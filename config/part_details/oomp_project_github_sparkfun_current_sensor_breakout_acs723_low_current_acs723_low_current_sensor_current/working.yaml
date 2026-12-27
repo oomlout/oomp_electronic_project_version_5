@@ -1,0 +1,259 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: current_sensor_breakout_acs723_low_current
+project_github_user: sparkfun
+project_github_repository: Current_Sensor_Breakout-ACS723-Low_Current
+project_github_url: https://github.com/sparkfun/Current_Sensor_Breakout-ACS723-Low_Current
+project_git_url: https://github.com/sparkfun/Current_Sensor_Breakout-ACS723-Low_Current.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: ACS723_Low_Current_Sensor
+project_file_path: Hardware/ACS723_Low_Current_Sensor
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: acs723_low_current_sensor
+taxonomy_7: current
+project_board: acs723_low_current_sensor
+project_board_name: ACS723 Low Current Sensor
+project_board_url: https://github.com/sparkfun/Current_Sensor_Breakout-ACS723-Low_Current/blob/master/Hardware/ACS723_Low_Current_Sensor.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '14544'
+  title: SparkFun Low Current Sensor Breakout Board - ACS723
+  product_url: https://www.sparkfun.com/products/14544
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 75fccd8634d46ca58e656e552779c841cff23c8cb267bf22dde88e25fde5af22
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7ce002c37566412c30a84c8ad34bd7907055639598aaeda2d93d6482e361fc3b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C5
+    value: 1nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:SMTSO-256-ET-0.165DIA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X02_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: ACS723
+    footprint: working-import-fps:SO08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:SMTSO-256-ET-0.165DIA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 22k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: C1
+    value: 100pF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: VR1
+    value: 10k
+    footprint: working-import-fps:TRIMPOT-SMD-TC33X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 4.7k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: VR2
+    value: 10k
+    footprint: working-import-fps:TRIMPOT-SMD-TC33X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U2
+    value: OPA344
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_amplifier_operational_amplifier_sot_23_5_texas_instruments_opa344
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 194.1195
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 31.75
+      - 0.0
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 0.0
+  - - - 31.75
+      - 0.0
+    - - 31.75
+      - 15.24
+  - - - 31.75
+      - 15.24
+    - - 0.0
+      - 15.24
+  holes:
+  - reference: H1
+    role: locating
+    x: 29.21
+    y: 12.7
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: P$1
+    name: IP+
+    net: IP+
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 3.81
+  - reference: JP3
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 3.81
+  - reference: JP3
+    pin: '2'
+    name: VO
+    net: VO
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 6.35
+  - reference: JP3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 8.89
+  - reference: J3
+    pin: '1'
+    name: IP-
+    net: IP-
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 8.89
+  - reference: J3
+    pin: '2'
+    name: IP+
+    net: IP+
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 6.35
+  - reference: J2
+    pin: P$1
+    name: IP-
+    net: IP-
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 11.43
+# END generated CAD

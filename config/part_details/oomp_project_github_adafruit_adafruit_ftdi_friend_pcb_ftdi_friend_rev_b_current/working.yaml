@@ -1,0 +1,315 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ftdi_friend_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit_FTDI-Friend-PCB
+project_github_url: https://github.com/adafruit/Adafruit_FTDI-Friend-PCB
+project_git_url: https://github.com/adafruit/Adafruit_FTDI-Friend-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit FTDI Friend Rev B
+project_file_path: Adafruit FTDI Friend Rev B
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ftdi_friend_rev_b
+taxonomy_7: current
+project_board: ftdi_friend_rev_b
+project_board_name: FTDI Friend Rev B
+project_board_url: https://github.com/adafruit/Adafruit_FTDI-Friend-PCB/blob/master/Adafruit%20FTDI%20Friend%20Rev%20B.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 14bb03427fd98e6198becd5625338b3f96566fbaa67122bc80d3dceddf26fd27
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4342a602161c1d652ac4c2a4dfc3747ca15fb06edaf9c2c281a2f0b196dfca30
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RX0
+    value: Green
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: CN1
+    value: MicroB
+    footprint: working-import-fps:SHOU_MICROXNJ073
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: IC1
+    value: FT232RL
+    footprint: working-import-fps:SSOP28
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: '22'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: FTDI0
+    value: 1x6F
+    footprint: working-import-fps:1X06-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: '22'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: TX0
+    value: Red
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 17.78
+      - 25.4
+  - - - 5.08
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 5.461
+      - 0.381
+    - - 5.08
+      - 0.0
+  - - - 12.573
+      - 0.381
+    - - 5.461
+      - 0.381
+  - - - 12.954
+      - 0.0
+    - - 12.573
+      - 0.381
+  - - - 17.78
+      - 0.0
+    - - 12.954
+      - 0.0
+  - - - 17.78
+      - 25.4
+    - - 17.78
+      - 0.0
+  holes: []
+  pins:
+  - reference: CN1
+    pin: BASE@1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.8806
+    y: 1.7082
+  - reference: CN1
+    pin: BASE@2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.1026
+    y: 1.7082
+  - reference: CN1
+    pin: D+
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 8.9916
+    y: 5.289
+  - reference: CN1
+    pin: D-
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 9.6416
+    y: 5.289
+  - reference: CN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.6916
+    y: 5.289
+  - reference: CN1
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.3416
+    y: 5.289
+  - reference: CN1
+    pin: SPRT@1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.4166
+    y: 4.839
+  - reference: CN1
+    pin: SPRT@2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.5416
+    y: 4.839
+  - reference: CN1
+    pin: SPRT@3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.5916
+    y: 2.164
+  - reference: CN1
+    pin: SPRT@4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.3666
+    y: 2.164
+  - reference: CN1
+    pin: VBUS
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.2916
+    y: 5.289
+  - reference: FTDI0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.5146
+    y: 22.987
+  - reference: FTDI0
+    pin: '2'
+    name: CTS
+    net: CTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.0546
+    y: 22.987
+  - reference: FTDI0
+    pin: '3'
+    name: VCCOUT
+    net: VCCOUT
+    description: PCB net, function unverified
+    side: front
+    x: 7.5946
+    y: 22.987
+  - reference: FTDI0
+    pin: '4'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 10.1346
+    y: 22.987
+  - reference: FTDI0
+    pin: '5'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 12.6746
+    y: 22.987
+  - reference: FTDI0
+    pin: '6'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 15.2146
+    y: 22.987
+# END generated CAD

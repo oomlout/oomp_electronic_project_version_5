@@ -1,0 +1,481 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_neo_key_trinkey_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-NeoKey-Trinkey-PCB
+project_github_url: https://github.com/adafruit/Adafruit-NeoKey-Trinkey-PCB
+project_git_url: https://github.com/adafruit/Adafruit-NeoKey-Trinkey-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit NeoKey Trinkey
+project_file_path: Adafruit NeoKey Trinkey
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_neo_key_trinkey
+taxonomy_7: current
+project_board: adafruit_neo_key_trinkey
+project_board_name: Adafruit Neo Key Trinkey
+project_board_url: https://github.com/adafruit/Adafruit-NeoKey-Trinkey-PCB/blob/main/Adafruit%20NeoKey%20Trinkey.brd
+project_source_format: eagle
+project_products:
+- provider: adafruit
+  product_id: '5020'
+  title: Adafruit NeoKey Trinkey - USB NeoPixel Mechanical Key Switch
+  product_url: https://www.adafruit.com/product/5020
+  board_type: development
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2a88af100d05c5b53c5d13e90729f5c74f18aec0e80b81e3671e9ea9f9e91ac2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5d8d20bdc2b43711c1fe38f0156fbbfc198098d3863efb30d870fdf5d7c13618
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RST0
+    value: RST
+    footprint: working-import-fps:TP16R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SWC0
+    value: SWC
+    footprint: working-import-fps:TP15R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SWD0
+    value: SWD
+    footprint: working-import-fps:TP15R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC3
+    value: ATSAMD21E
+    footprint: working-import-fps:QFN32_5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: RESET0
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AP2112K-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: SW1
+    value: MX
+    footprint: working-import-fps:KAILH_BOX_MX_NOSTABILIZERS
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN1
+    value: ''
+    footprint: working-import-fps:USBA_PCB
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: WS2812B_SK6812E
+    footprint: working-import-fps:NEO3535_REVERSE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.623
+  height: 16.51
+  thickness: 1.6
+  origin:
+  - 194.183
+  - 140.2461
+  outline:
+  - - - 0.0
+      - 3.4925
+    - - 0.0
+      - 13.0175
+  - - - 0.0
+      - 3.4925
+    - - 0.0
+      - 3.4925
+    - - 0.0043
+      - 3.3876
+    - - 0.0173
+      - 3.2835
+    - - 0.0389
+      - 3.1807
+    - - 0.0688
+      - 3.0801
+    - - 0.107
+      - 2.9823
+    - - 0.1531
+      - 2.888
+    - - 0.2068
+      - 2.7979
+    - - 0.2678
+      - 2.7124
+    - - 0.3356
+      - 2.6324
+    - - 0.4099
+      - 2.5581
+    - - 0.4899
+      - 2.4903
+    - - 0.5754
+      - 2.4293
+    - - 0.6655
+      - 2.3756
+    - - 0.7598
+      - 2.3295
+    - - 0.8576
+      - 2.2913
+    - - 0.9582
+      - 2.2614
+    - - 1.061
+      - 2.2398
+    - - 1.1651
+      - 2.2268
+    - - 1.27
+      - 2.2225
+    - - 1.27
+      - 2.2225
+  - - - 1.3
+      - 14.2875
+    - - 1.285
+      - 14.2876
+    - - 1.1938
+      - 14.2843
+    - - 1.0883
+      - 14.2724
+    - - 0.9841
+      - 14.2519
+    - - 0.8819
+      - 14.2227
+    - - 0.7826
+      - 14.1853
+    - - 0.6866
+      - 14.1398
+    - - 0.5947
+      - 14.0865
+    - - 0.5076
+      - 14.0258
+    - - 0.4257
+      - 13.9581
+    - - 0.3498
+      - 13.8838
+    - - 0.2802
+      - 13.8036
+    - - 0.2174
+      - 13.7179
+    - - 0.162
+      - 13.6273
+    - - 0.1143
+      - 13.5324
+    - - 0.0745
+      - 13.4339
+    - - 0.043
+      - 13.3325
+    - - 0.02
+      - 13.2288
+    - - 0.0056
+      - 13.1236
+    - - 0.0
+      - 13.0175
+  - - - 1.3
+      - 14.2875
+    - - 12.7
+      - 14.2875
+  - - - 12.7
+      - 2.2225
+    - - 1.27
+      - 2.2225
+  - - - 12.7
+      - 2.2225
+    - - 12.7
+      - 2.2225
+    - - 12.7076
+      - 2.039
+    - - 12.7303
+      - 1.8567
+    - - 12.768
+      - 1.6769
+    - - 12.8204
+      - 1.5009
+    - - 12.8872
+      - 1.3297
+    - - 12.9679
+      - 1.1647
+    - - 13.0619
+      - 1.0069
+    - - 13.1686
+      - 0.8574
+    - - 13.2874
+      - 0.7172
+    - - 13.4172
+      - 0.5874
+    - - 13.5574
+      - 0.4686
+    - - 13.7069
+      - 0.3619
+    - - 13.8647
+      - 0.2679
+    - - 14.0297
+      - 0.1872
+    - - 14.2009
+      - 0.1204
+    - - 14.3769
+      - 0.068
+    - - 14.5567
+      - 0.0303
+    - - 14.739
+      - 0.0076
+    - - 14.9225
+      - 0.0
+    - - 14.9225
+      - 0.0
+  - - - 14.9225
+      - 16.51
+    - - 14.9225
+      - 16.51
+    - - 14.739
+      - 16.5024
+    - - 14.5567
+      - 16.4797
+    - - 14.3769
+      - 16.442
+    - - 14.2009
+      - 16.3896
+    - - 14.0297
+      - 16.3228
+    - - 13.8647
+      - 16.2421
+    - - 13.7069
+      - 16.1481
+    - - 13.5574
+      - 16.0414
+    - - 13.4172
+      - 15.9226
+    - - 13.2874
+      - 15.7928
+    - - 13.1686
+      - 15.6526
+    - - 13.0619
+      - 15.5031
+    - - 12.9679
+      - 15.3453
+    - - 12.8872
+      - 15.1803
+    - - 12.8204
+      - 15.0091
+    - - 12.768
+      - 14.8331
+    - - 12.7303
+      - 14.6533
+    - - 12.7076
+      - 14.471
+    - - 12.7
+      - 14.2875
+    - - 12.7
+      - 14.2875
+  - - - 14.9225
+      - 16.51
+    - - 29.083
+      - 16.51
+  - - - 29.083
+      - 0.0
+    - - 14.9225
+      - 0.0
+  - - - 29.083
+      - 0.0
+    - - 29.2928
+      - 0.0087
+    - - 29.5011
+      - 0.0346
+    - - 29.7065
+      - 0.0777
+    - - 29.9077
+      - 0.1376
+    - - 30.1033
+      - 0.2139
+    - - 30.2919
+      - 0.3061
+    - - 30.4722
+      - 0.4136
+    - - 30.6431
+      - 0.5356
+    - - 30.8033
+      - 0.6713
+    - - 30.9517
+      - 0.8197
+    - - 31.0874
+      - 0.9799
+    - - 31.2094
+      - 1.1508
+    - - 31.3169
+      - 1.3311
+    - - 31.4091
+      - 1.5197
+    - - 31.4854
+      - 1.7153
+    - - 31.5453
+      - 1.9165
+    - - 31.5884
+      - 2.1219
+    - - 31.6143
+      - 2.3302
+    - - 31.623
+      - 2.54
+  - - - 31.623
+      - 12.7
+    - - 31.623
+      - 2.54
+  - - - 31.623
+      - 13.97
+    - - 31.6143
+      - 14.1798
+    - - 31.5884
+      - 14.3881
+    - - 31.5453
+      - 14.5935
+    - - 31.4854
+      - 14.7947
+    - - 31.4091
+      - 14.9903
+    - - 31.3169
+      - 15.1789
+    - - 31.2094
+      - 15.3592
+    - - 31.0874
+      - 15.5301
+    - - 30.9517
+      - 15.6903
+    - - 30.8033
+      - 15.8387
+    - - 30.6431
+      - 15.9744
+    - - 30.4722
+      - 16.0964
+    - - 30.2919
+      - 16.2039
+    - - 30.1033
+      - 16.2961
+    - - 29.9077
+      - 16.3724
+    - - 29.7065
+      - 16.4323
+    - - 29.5011
+      - 16.4754
+    - - 29.2928
+      - 16.5013
+    - - 29.083
+      - 16.51
+  - - - 31.623
+      - 13.97
+    - - 31.623
+      - 12.319
+  holes:
+  - reference: SW1
+    role: locating
+    x: 20.955
+    y: 8.255
+    drill_x: 3.9
+    drill_y: 3.9
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 4.753
+    y: 11.755
+  - reference: CN1
+    pin: USB_NEG
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: back
+    x: 5.253
+    y: 7.255
+  - reference: CN1
+    pin: USB_PLUS
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: back
+    x: 5.253
+    y: 9.255
+  - reference: CN1
+    pin: VCC
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 4.753
+    y: 4.755
+# END generated CAD

@@ -1,0 +1,382 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_qwiic_stemma_qt_breakout_board_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Qwiic-Stemma-QT-Breakout-Board-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Qwiic-Stemma-QT-Breakout-Board-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Qwiic-Stemma-QT-Breakout-Board-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Qwiic Stemma QT Breakout
+project_file_path: Adafruit Qwiic Stemma QT Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_qwiic_stemma_qt_breakout
+taxonomy_7: current
+project_board: adafruit_qwiic_stemma_qt_breakout
+project_board_name: Adafruit Qwiic Stemma QT Breakout
+project_board_url: https://github.com/adafruit/Adafruit-Qwiic-Stemma-QT-Breakout-Board-PCB/blob/main/Adafruit%20Qwiic%20Stemma%20QT%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cc8f80326cb1a0d480fa5d55e1743d45591685d718f89f06ed81f8aa9140f8ef
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: be3fcaaa4ebf59701a88e39580dea0bbcd1a3a057ca77bdd811d7d961879ed00
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CONN5
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 22K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 142.1511
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 12.7
+    - - 2.3302
+      - 12.6913
+    - - 2.1219
+      - 12.6654
+    - - 1.9165
+      - 12.6223
+    - - 1.7153
+      - 12.5624
+    - - 1.5197
+      - 12.4861
+    - - 1.3311
+      - 12.3939
+    - - 1.1508
+      - 12.2864
+    - - 0.9799
+      - 12.1644
+    - - 0.8197
+      - 12.0287
+    - - 0.6713
+      - 11.8803
+    - - 0.5356
+      - 11.7201
+    - - 0.4136
+      - 11.5492
+    - - 0.3061
+      - 11.3689
+    - - 0.2139
+      - 11.1803
+    - - 0.1376
+      - 10.9847
+    - - 0.0777
+      - 10.7835
+    - - 0.0346
+      - 10.5781
+    - - 0.0087
+      - 10.3698
+    - - 0.0
+      - 10.16
+  - - - 2.54
+      - 12.7
+    - - 15.24
+      - 12.7
+  - - - 15.24
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 17.78
+      - 10.16
+    - - 17.7713
+      - 10.3698
+    - - 17.7454
+      - 10.5781
+    - - 17.7023
+      - 10.7835
+    - - 17.6424
+      - 10.9847
+    - - 17.5661
+      - 11.1803
+    - - 17.4739
+      - 11.3689
+    - - 17.3664
+      - 11.5492
+    - - 17.2444
+      - 11.7201
+    - - 17.1087
+      - 11.8803
+    - - 16.9603
+      - 12.0287
+    - - 16.8001
+      - 12.1644
+    - - 16.6292
+      - 12.2864
+    - - 16.4489
+      - 12.3939
+    - - 16.2603
+      - 12.4861
+    - - 16.0647
+      - 12.5624
+    - - 15.8635
+      - 12.6223
+    - - 15.6581
+      - 12.6654
+    - - 15.4498
+      - 12.6913
+    - - 15.24
+      - 12.7
+  - - - 17.78
+      - 10.16
+    - - 17.78
+      - 2.54
+  holes:
+  - reference: U$17
+    role: mounting
+    x: 15.113
+    y: 2.667
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$1
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: CONN5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.39
+    y: 5.054
+  - reference: CONN5
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.39
+    y: 5.054
+  - reference: CONN5
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 8.39
+    y: 5.054
+  - reference: CONN5
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.39
+    y: 5.054
+  - reference: CONN5
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.69
+    y: 1.154
+  - reference: CONN5
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.09
+    y: 1.154
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 10.16
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 10.16
+  - reference: JP1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 10.16
+    y: 10.16
+  - reference: JP1
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.7
+    y: 10.16
+# END generated CAD

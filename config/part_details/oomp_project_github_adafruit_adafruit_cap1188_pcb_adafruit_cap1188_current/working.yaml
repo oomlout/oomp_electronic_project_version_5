@@ -1,0 +1,628 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_cap1188_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-CAP1188-PCB
+project_github_url: https://github.com/adafruit/Adafruit-CAP1188-PCB
+project_git_url: https://github.com/adafruit/Adafruit-CAP1188-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit CAP1188
+project_file_path: Adafruit CAP1188
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_cap1188
+taxonomy_7: current
+project_board: adafruit_cap1188
+project_board_name: Adafruit CAP1188
+project_board_url: https://github.com/adafruit/Adafruit-CAP1188-PCB/blob/master/Adafruit%20CAP1188.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '1602'
+  title: Adafruit CAP1188 I2C/SPI capacitive touch breakout
+  product_url: https://www.adafruit.com/product/1602
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7761b8d54f22bebbecba9c8c8be24afa89919fc368f6b6b92d2b7fa5ac21baca
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f57608c448f265e9b08fbdefff0ff9937c901bc7ecb70ddd84cb0dad274d5eb1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED6
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R11
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X13_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_13_pin
+    candidate: null
+  - reference: LED4
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R10
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: LED7
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X13_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_13_pin
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED3
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: LED5
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:QFN24_4MM_SMSC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 150K
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_150000_ohm
+    candidate: null
+  - reference: R2
+    value: '470'
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_array_4_x_0603_convex_470_ohm_8_pin
+  - reference: R1
+    value: '470'
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_array_4_x_0603_convex_470_ohm_8_pin
+  - reference: U2
+    value: MIC5225-3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: LED2
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R9
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: LED8
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 41.91
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 127.5461
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 39.37
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 41.91
+    - - 2.3302
+      - 41.9013
+    - - 2.1219
+      - 41.8754
+    - - 1.9165
+      - 41.8323
+    - - 1.7153
+      - 41.7724
+    - - 1.5197
+      - 41.6961
+    - - 1.3311
+      - 41.6039
+    - - 1.1508
+      - 41.4964
+    - - 0.9799
+      - 41.3744
+    - - 0.8197
+      - 41.2387
+    - - 0.6713
+      - 41.0903
+    - - 0.5356
+      - 40.9301
+    - - 0.4136
+      - 40.7592
+    - - 0.3061
+      - 40.5789
+    - - 0.2139
+      - 40.3903
+    - - 0.1376
+      - 40.1947
+    - - 0.0777
+      - 39.9935
+    - - 0.0346
+      - 39.7881
+    - - 0.0087
+      - 39.5798
+    - - 0.0
+      - 39.37
+  - - - 2.54
+      - 41.91
+    - - 15.24
+      - 41.91
+  - - - 15.24
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 17.78
+      - 39.37
+    - - 17.7713
+      - 39.5798
+    - - 17.7454
+      - 39.7881
+    - - 17.7023
+      - 39.9935
+    - - 17.6424
+      - 40.1947
+    - - 17.5661
+      - 40.3903
+    - - 17.4739
+      - 40.5789
+    - - 17.3664
+      - 40.7592
+    - - 17.2444
+      - 40.9301
+    - - 17.1087
+      - 41.0903
+    - - 16.9603
+      - 41.2387
+    - - 16.8001
+      - 41.3744
+    - - 16.6292
+      - 41.4964
+    - - 16.4489
+      - 41.6039
+    - - 16.2603
+      - 41.6961
+    - - 16.0647
+      - 41.7724
+    - - 15.8635
+      - 41.8323
+    - - 15.6581
+      - 41.8754
+    - - 15.4498
+      - 41.9013
+    - - 15.24
+      - 41.91
+  - - - 17.78
+      - 39.37
+    - - 17.78
+      - 2.54
+  holes:
+  - reference: U$9
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: U$8
+    role: mounting
+    x: 15.24
+    y: 39.37
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: U$7
+    role: mounting
+    x: 2.54
+    y: 39.37
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: U$10
+    role: mounting
+    x: 15.24
+    y: 2.54
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: WAKE/MOSI
+    net: WAKE/MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 16.51
+    y: 5.715
+  - reference: JP3
+    pin: '2'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 16.51
+    y: 8.255
+  - reference: JP3
+    pin: '3'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 16.51
+    y: 10.795
+  - reference: JP3
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 13.335
+  - reference: JP3
+    pin: '5'
+    name: CS1
+    net: CS1
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 15.875
+  - reference: JP3
+    pin: '6'
+    name: CS2
+    net: CS2
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 18.415
+  - reference: JP3
+    pin: '7'
+    name: CS3
+    net: CS3
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 20.955
+  - reference: JP3
+    pin: '8'
+    name: CS4
+    net: CS4
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 23.495
+  - reference: JP3
+    pin: '9'
+    name: CS5
+    net: CS5
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 26.035
+  - reference: JP3
+    pin: '10'
+    name: CS6
+    net: CS6
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 28.575
+  - reference: JP3
+    pin: '11'
+    name: CS7
+    net: CS7
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 31.115
+  - reference: JP3
+    pin: '12'
+    name: CS8
+    net: CS8
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 33.655
+  - reference: JP3
+    pin: '13'
+    name: ADDR
+    net: ADDR
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 36.195
+  - reference: JP4
+    pin: '1'
+    name: SDA/MISO
+    net: SDA/MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.27
+    y: 5.715
+  - reference: JP4
+    pin: '2'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.27
+    y: 8.255
+  - reference: JP4
+    pin: '3'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 10.795
+  - reference: JP4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 13.335
+  - reference: JP4
+    pin: '5'
+    name: LED1
+    net: LED1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 15.875
+  - reference: JP4
+    pin: '6'
+    name: LED2
+    net: LED2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 18.415
+  - reference: JP4
+    pin: '7'
+    name: LED3
+    net: LED3
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 20.955
+  - reference: JP4
+    pin: '8'
+    name: LED4
+    net: LED4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 23.495
+  - reference: JP4
+    pin: '9'
+    name: LED5
+    net: LED5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 26.035
+  - reference: JP4
+    pin: '10'
+    name: LED6
+    net: LED6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 28.575
+  - reference: JP4
+    pin: '11'
+    name: LED7
+    net: LED7
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 31.115
+  - reference: JP4
+    pin: '12'
+    name: LED8
+    net: LED8
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 33.655
+  - reference: JP4
+    pin: '13'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 36.195
+# END generated CAD

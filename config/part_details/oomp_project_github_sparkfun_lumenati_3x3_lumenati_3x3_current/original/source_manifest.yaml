@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/Lumenati_3x3.git
+upstream_ref: master
+upstream_design: Hardware/Lumenati_3x3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_3x3/a4dad3a09722d4af382b026b97553f3148f3ce49/Hardware/Lumenati_3x3.kicad_pcb
+  sha256: dceb748cecf12d2eef5af6c113e830e1375f02407df7cde67a4a4791722bfa20
+- path: legacy_kicad/Lumenati_3x3.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_3x3/a4dad3a09722d4af382b026b97553f3148f3ce49/Hardware/Lumenati_3x3.pro
+  sha256: 871caf1404b5825bb55daf16ae0a8fb057b34de6fc0fc2ad2cc02c673cf8dfa5
+- path: legacy_kicad/Lumenati_3x3.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_3x3/a4dad3a09722d4af382b026b97553f3148f3ce49/Hardware/Lumenati_3x3.sch
+  sha256: b266247ba70059a6580d7e73cec1272fd9a8cdd6d4aa7db14787ecf944b6d21b
+  role: root
+  symbol_records: 50
+  sheet_references: 0
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_3x3/a4dad3a09722d4af382b026b97553f3148f3ce49/LICENSE.md
+  sha256: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_3x3/a4dad3a09722d4af382b026b97553f3148f3ce49/README.md
+  sha256: b7fc2f4f4b24862c8ceb59a88d165cf6eeaf48a4f9ddc5c3479297ca2dd32b08
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: a4dad3a09722d4af382b026b97553f3148f3ce49

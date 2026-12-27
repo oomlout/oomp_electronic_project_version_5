@@ -1,0 +1,393 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: papilio_vga_wing
+project_github_user: sparkfun
+project_github_repository: Papilio_VGA_Wing
+project_github_url: https://github.com/sparkfun/Papilio_VGA_Wing
+project_git_url: https://github.com/sparkfun/Papilio_VGA_Wing.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Papilio-VGA_Wing
+project_file_path: Hardware/Papilio-VGA_Wing
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: papilio_vga_wing
+taxonomy_7: current
+project_board: papilio_vga_wing
+project_board_name: Papilio VGA Wing
+project_board_url: https://github.com/sparkfun/Papilio_VGA_Wing/blob/master/Hardware/Papilio-VGA_Wing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11569'
+  title: Papilio VGA Wing
+  product_url: https://www.sparkfun.com/products/11569
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bc8c55311f544331cf665f53fca4406333f6a2a3d35e3889c5f6909082510ba1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b51a9a02c741b72b496f0414476b18ed335a2276bf82b6d572b897750e772ccb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R1
+    value: '82.5'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_82_5_ohm
+  - reference: R2
+    value: '82.5'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_82_5_ohm
+  - reference: R3
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: JP3
+    value: DB15
+    footprint: working-import-fps:DB15
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R6
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: R4
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: R5
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: R8
+    value: '270'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 45.72
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 125.6411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 45.72
+  - - - 0.0
+      - 45.72
+    - - 20.3
+      - 45.72
+  - - - 20.3
+      - 45.72
+    - - 20.32
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: VSYNC
+    net: VSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 44.45
+  - reference: JP2
+    pin: '2'
+    name: HSYNC
+    net: HSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 44.45
+  - reference: JP2
+    pin: '3'
+    name: BLUE1
+    net: BLUE1
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 44.45
+  - reference: JP2
+    pin: '4'
+    name: BLUE2
+    net: BLUE2
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 44.45
+  - reference: JP2
+    pin: '5'
+    name: GREEN2
+    net: GREEN2
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 44.45
+  - reference: JP2
+    pin: '6'
+    name: RED2
+    net: RED2
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 44.45
+  - reference: JP2
+    pin: '7'
+    name: GREEN1
+    net: GREEN1
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 44.45
+  - reference: JP2
+    pin: '8'
+    name: RED1
+    net: RED1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 44.45
+  - reference: JP3
+    pin: '1'
+    name: RED
+    net: RED
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 20.83
+  - reference: JP3
+    pin: '2'
+    name: GREEN
+    net: GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 18.54
+  - reference: JP3
+    pin: '3'
+    name: BLUE
+    net: BLUE
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 16.25
+  - reference: JP3
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 13.96
+  - reference: JP3
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 11.67
+  - reference: JP3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 21.97
+  - reference: JP3
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 19.68
+  - reference: JP3
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 17.39
+  - reference: JP3
+    pin: '9'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 15.1
+  - reference: JP3
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 12.81
+  - reference: JP3
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 20.83
+  - reference: JP3
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.08
+    y: 18.54
+  - reference: JP3
+    pin: '13'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 16.25
+  - reference: JP3
+    pin: '14'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 13.96
+  - reference: JP3
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.08
+    y: 11.67
+  - reference: JP3
+    pin: G1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 29.01
+  - reference: JP3
+    pin: G2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 4.01
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 41.91
+  - reference: JP1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 41.91
+  - reference: JP1
+    pin: '3'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 41.91
+  - reference: JP1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.43
+    y: 41.91
+# END generated CAD

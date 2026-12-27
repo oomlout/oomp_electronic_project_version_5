@@ -1,0 +1,442 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_power_supply
+project_github_user: sparkfun
+project_github_repository: LilyPad_Power_Supply
+project_github_url: https://github.com/sparkfun/LilyPad_Power_Supply
+project_git_url: https://github.com/sparkfun/LilyPad_Power_Supply.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Lilypad_Power_Supply
+project_file_path: Hardware/Lilypad_Power_Supply
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U$1 is the protected output after F1. U$2, U$4 and U$5 are ground returns. TP1 is on the battery side of S1.
+- The sewing contacts are plated holes in the PCB. The guide keeps their Eagle nets and uses the converted references.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lilypad_power_supply
+taxonomy_7: current
+project_board: lilypad_power_supply
+project_board_name: Lilypad Power Supply
+project_board_url: https://github.com/sparkfun/LilyPad_Power_Supply/blob/master/Hardware/Lilypad_Power_Supply.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11259'
+  title: LilyPad Power Supply
+  product_url: https://www.sparkfun.com/products/11259
+connector_overrides:
+  U$1:
+    include: true
+    pins:
+      '1':
+        name: +5V
+        description: 5 V output via F1
+  U$2:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground sewing contact
+  U$4:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground sewing contact
+  U$5:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Ground sewing contact
+  TP1:
+    include: true
+    pins:
+      P$1:
+        name: BATT-INPUT
+        description: Battery input before S1
+project_board_features:
+- references:
+  - U$1
+  - U$2
+  - U$4
+  - U$5
+  footprint: working-import-fps:PETAL-LONG-2-2SIDE
+  reason: Plated sewing contacts in the board.
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d55b05810abdfde1b88cbb88a6e6581e7ea4707854a2b33f68d8d007ef00a3e7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fd0fce0290d9d9bef0ac940bb720a6974fb6b37a69c7f53afc90c463163609d5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: NCP1402-5V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 47uH
+    footprint: working-import-fps:CR54
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: AYZ0202
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: PTC 5V/500mA
+    footprint: working-import-fps:PTC-1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT1
+    value: AAA
+    footprint: working-import-fps:BATTERY-AAA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: LED1
+    value: Red
+    footprint: working-import-fps:LED-1206
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_red
+    candidate: null
+  - reference: C11
+    value: 10uF
+    footprint: working-import-fps:CPOL_1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C10
+    value: 68uF
+    footprint: working-import-fps:EIA3528-21
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 56.1108
+  height: 25.0
+  thickness: 1.6
+  origin:
+  - 181.9391
+  - 136.0011
+  outline:
+  - - - 0.0554
+      - 11.5
+    - - 0.0554
+      - 13.5
+  - - - 0.0554
+      - 11.5
+    - - 0.0035
+      - 10.7534
+    - - 0.0
+      - 10.4999
+    - - 0.0135
+      - 10.005
+    - - 0.0853
+      - 9.26
+    - - 0.2183
+      - 8.5235
+    - - 0.4117
+      - 7.8005
+    - - 0.6642
+      - 7.0959
+    - - 0.9739
+      - 6.4146
+    - - 1.3389
+      - 5.7612
+    - - 1.7566
+      - 5.1402
+    - - 2.2241
+      - 4.5557
+    - - 2.7383
+      - 4.0119
+    - - 3.2957
+      - 3.5124
+    - - 3.8924
+      - 3.0607
+    - - 4.5243
+      - 2.6597
+    - - 5.1873
+      - 2.3123
+    - - 5.8766
+      - 2.0209
+    - - 6.5877
+      - 1.7873
+    - - 7.3156
+      - 1.6133
+    - - 8.0554
+      - 1.5
+  - - - 8.0554
+      - 1.5
+    - - 18.0273
+      - 0.3755
+    - - 28.0554
+      - 0.0
+    - - 28.0554
+      - 0.0
+    - - 38.0835
+      - 0.3755
+    - - 48.0554
+      - 1.5
+  - - - 8.0554
+      - 23.5
+    - - 7.3156
+      - 23.3866
+    - - 6.5877
+      - 23.2126
+    - - 5.8767
+      - 22.979
+    - - 5.1874
+      - 22.6875
+    - - 4.5245
+      - 22.3401
+    - - 3.8925
+      - 21.9391
+    - - 3.2959
+      - 21.4874
+    - - 2.7385
+      - 20.9879
+    - - 2.2243
+      - 20.4441
+    - - 1.7568
+      - 19.8597
+    - - 1.3391
+      - 19.2386
+    - - 0.9742
+      - 18.5852
+    - - 0.6644
+      - 17.9039
+    - - 0.4119
+      - 17.1994
+    - - 0.2185
+      - 16.4764
+    - - 0.0854
+      - 15.7399
+    - - 0.0136
+      - 14.995
+    - - 0.0001
+      - 14.4994
+    - - 0.0036
+      - 14.2466
+    - - 0.0554
+      - 13.5
+  - - - 48.0554
+      - 1.5
+    - - 48.7952
+      - 1.6133
+    - - 49.5231
+      - 1.7874
+    - - 50.2341
+      - 2.0209
+    - - 50.9235
+      - 2.3124
+    - - 51.5864
+      - 2.6598
+    - - 52.2184
+      - 3.0607
+    - - 52.815
+      - 3.5125
+    - - 53.3724
+      - 4.012
+    - - 53.8866
+      - 4.5558
+    - - 54.3541
+      - 5.1402
+    - - 54.7718
+      - 5.7613
+    - - 55.1368
+      - 6.4147
+    - - 55.4465
+      - 7.096
+    - - 55.699
+      - 7.8005
+    - - 55.8924
+      - 8.5235
+    - - 56.0254
+      - 9.26
+    - - 56.0972
+      - 10.005
+    - - 56.1108
+      - 10.5002
+    - - 56.1072
+      - 10.7534
+    - - 56.0554
+      - 11.5
+  - - - 48.0554
+      - 23.5
+    - - 38.0835
+      - 24.6245
+    - - 28.0554
+      - 25.0
+    - - 28.0554
+      - 25.0
+    - - 18.0273
+      - 24.6245
+    - - 8.0554
+      - 23.5
+  - - - 56.0554
+      - 13.5
+    - - 56.1072
+      - 14.2466
+    - - 56.1107
+      - 14.4996
+    - - 56.0972
+      - 14.995
+    - - 56.0254
+      - 15.7399
+    - - 55.8923
+      - 16.4764
+    - - 55.6989
+      - 17.1994
+    - - 55.4465
+      - 17.904
+    - - 55.1367
+      - 18.5853
+    - - 54.7717
+      - 19.2387
+    - - 54.354
+      - 19.8597
+    - - 53.8865
+      - 20.4441
+    - - 53.3723
+      - 20.9879
+    - - 52.815
+      - 21.4874
+    - - 52.2183
+      - 21.9392
+    - - 51.5863
+      - 22.3401
+    - - 50.9234
+      - 22.6876
+    - - 50.2341
+      - 22.979
+    - - 49.5231
+      - 23.2126
+    - - 48.7952
+      - 23.3866
+    - - 48.0554
+      - 23.5
+  - - - 56.0554
+      - 13.5
+    - - 56.0554
+      - 11.5
+  holes:
+  - reference: S1
+    role: locating
+    x: 29.5554
+    y: 3.5
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 26.5554
+    y: 3.5
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  pins:
+  - reference: U$4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground sewing contact
+    side: front
+    x: 51.0554
+    y: 5.5
+  - reference: U$2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground sewing contact
+    side: front
+    x: 5.0554
+    y: 5.5
+  - reference: U$1
+    pin: '1'
+    name: +5V
+    net: +
+    description: 5 V output via F1
+    side: front
+    x: 51.0554
+    y: 19.5
+  - reference: U$5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground sewing contact
+    side: front
+    x: 5.0554
+    y: 19.5
+  - reference: TP1
+    pin: P$1
+    name: BATT-INPUT
+    net: BATT-INPUT
+    description: Battery input before S1
+    side: back
+    x: 45.8354
+    y: 12.5
+# END generated CAD

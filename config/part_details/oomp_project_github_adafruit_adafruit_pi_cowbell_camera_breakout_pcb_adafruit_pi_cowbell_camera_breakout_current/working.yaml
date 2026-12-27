@@ -1,0 +1,1108 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pi_cowbell_camera_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-PiCowbell-Camera-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PiCowbell-Camera-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-PiCowbell-Camera-Breakout-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit PiCowbell Camera Breakout
+project_file_path: Adafruit PiCowbell Camera Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- CB1 uses the PICOWBELL_THM footprint. The Eagle board and schematic agree on 40 mapped lands.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pi_cowbell_camera_breakout
+taxonomy_7: current
+project_board: adafruit_pi_cowbell_camera_breakout
+project_board_name: Adafruit Pi Cowbell Camera Breakout
+project_board_url: https://github.com/adafruit/Adafruit-PiCowbell-Camera-Breakout-PCB/blob/main/Adafruit%20PiCowbell%20Camera%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+connector_overrides:
+  CB1:
+    include: true
+    pins:
+      '1':
+        name: VSYNC
+        description: Host GPIO0, net VSYNC to X2.7
+      '2':
+        name: PWDN
+        description: Host GPIO1, net PWDN to R6.1
+      '3':
+        name: GND
+        description: Ground return
+      '4':
+        name: HSYNC
+        description: Host GPIO2, net HSYNC to X2.9
+      '5':
+        name: PCLK
+        description: Host GPIO3, net PCLK to C7.1
+      '6':
+        name: SDA
+        description: Host GPIO4, net SDA to CONN1.3
+      '7':
+        name: SCL
+        description: Host GPIO5, net SCL to CONN1.4
+      '8':
+        name: GND
+        description: Ground return
+      '9':
+        name: DATA2
+        description: Host GPIO6, net DATA2 to X2.19
+      '10':
+        name: DATA3
+        description: Host GPIO7, net DATA3 to X2.21
+      '11':
+        name: DATA4
+        description: Host GPIO8, net DATA4 to X2.22
+      '12':
+        name: DATA5
+        description: Host GPIO9, net DATA5 to X2.20
+      '13':
+        name: GND
+        description: Ground return
+      '14':
+        name: DATA6
+        description: Host GPIO10, net DATA6 to X2.18
+      '15':
+        name: DATA7
+        description: Host GPIO11, net DATA7 to X2.16
+      '16':
+        name: DATA8
+        description: Host GPIO12, net DATA8 to X2.14
+      '17':
+        name: DATA9
+        description: Host GPIO13, net DATA9 to X2.12
+      '18':
+        name: GND
+        description: Ground return
+      '19':
+        name: CAM_RST
+        description: Host GPIO14, net CAM_RST to C5.1
+      '20':
+        name: GPIO15
+        description: GPIO15 to SJ1.2
+      '21':
+        name: MISO
+        description: Host GPIO16, net MISO to X1.7
+      '22':
+        name: CARD_CS
+        description: Host GPIO17, net CARD_CS to R4.2
+      '23':
+        name: GND
+        description: Ground return
+      '24':
+        name: SCK
+        description: Host GPIO18, net SCK to X1.5
+      '25':
+        name: MOSI
+        description: Host GPIO19, net MOSI to X1.3
+      '26':
+        name: GPIO20
+        description: No external pad on this net
+      '27':
+        name: GPIO21
+        description: No external pad on this net
+      '28':
+        name: GND
+        description: Ground return
+      '29':
+        name: SHUTTER
+        description: Host GPIO22, net SHUTTER
+      '30':
+        name: '!RESET'
+        description: Host /RUN, net !RESET to SW2.A
+      '31':
+        name: AD0
+        description: Host GPIO26/AD0, net AD0
+      '32':
+        name: GPIO27/AD1
+        description: No external pad on this net
+      '33':
+        name: GND
+        description: Ground return
+      '34':
+        name: GPIO28/AD2
+        description: No external pad on this net
+      '35':
+        name: ADC_VREF
+        description: No external pad on this net
+      '36':
+        name: 3.3V
+        description: 3.3 V supply
+      '37':
+        name: 3.3V_EN
+        description: No external pad on this net
+      '38':
+        name: GND
+        description: Ground return
+      '39':
+        name: VSYS
+        description: No external pad on this net
+      '40':
+        name: VBUS
+        description: No external pad on this net
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d09dec0db3a3ba21d33d72002911860ebad81ef4e09e0b973eac665403066d31
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b80b19c596ab7699cdc144842747a6261f7c457a4aecd829581ffdd48fbb9420
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SPST_RA
+    footprint: working-import-fps:SPST_TACTILE_RA_2_4_3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: FB1
+    value: ferrite
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: SW2
+    value: tact
+    footprint: working-import-fps:BTN_RKB2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C10
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C9
+    value: 1.0uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C14
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: X2
+    value: CAMERA_OV2640_SLIM
+    footprint: working-import-fps:OV2640FSL_SLIM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 22pF
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: X1
+    value: MICROSD
+    footprint: working-import-fps:MOLEX_104031-0811
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C12
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: TLV74315
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 0.1uF
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C13
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CB1
+    value: PICOWBELL_THM
+    footprint: working-import-fps:PICOWBELL_THM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: OSC1
+    value: 16MHz 3.3V Oscillator
+    footprint: working-import-fps:OSC_3.2X2.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: TLV74328
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 52.07
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 183.9595
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 52.07
+      - 0.0
+  - - - 0.0
+      - 20.32
+    - - 0.0
+      - 0.0
+  - - - 52.07
+      - 0.0
+    - - 52.07
+      - 20.32
+  - - - 52.07
+      - 20.32
+    - - 0.0
+      - 20.32
+  holes:
+  - reference: SW1
+    role: locating
+    x: 1.143
+    y: 5.5
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 1.143
+    y: 7.2
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 6.985
+    y: 4.445
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 6.985
+    y: 15.875
+    drill_x: 2.286
+    drill_y: 2.286
+    plating: unplated
+  pins:
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.054
+    y: 11.454
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.054
+    y: 12.454
+  - reference: CONN1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.054
+    y: 13.454
+  - reference: CONN1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.054
+    y: 14.454
+  - reference: X2
+    pin: '1'
+    name: STROBE
+    net: STROBE
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 4.41
+  - reference: X2
+    pin: '2'
+    name: AGND
+    net: AGND
+    description: Ground reference
+    side: front
+    x: 16.102
+    y: 4.91
+  - reference: X2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.102
+    y: 5.41
+  - reference: X2
+    pin: '4'
+    name: 2.8V
+    net: 2.8V
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 5.91
+  - reference: X2
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 16.102
+    y: 6.41
+  - reference: X2
+    pin: '6'
+    name: CAM_RST
+    net: CAM_RST
+    description: Reset (inferred)
+    side: front
+    x: 16.102
+    y: 6.91
+  - reference: X2
+    pin: '7'
+    name: VSYNC
+    net: VSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 7.41
+  - reference: X2
+    pin: '8'
+    name: PWDN
+    net: PWDN
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 7.91
+  - reference: X2
+    pin: '9'
+    name: HSYNC
+    net: HSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 8.41
+  - reference: X2
+    pin: '10'
+    name: 1.5V
+    net: 1.5V
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 8.91
+  - reference: X2
+    pin: '11'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 9.41
+  - reference: X2
+    pin: '12'
+    name: DATA9
+    net: DATA9
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 9.91
+  - reference: X2
+    pin: '13'
+    name: XCLK
+    net: XCLK
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 10.41
+  - reference: X2
+    pin: '14'
+    name: DATA8
+    net: DATA8
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 10.91
+  - reference: X2
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.102
+    y: 11.41
+  - reference: X2
+    pin: '16'
+    name: DATA7
+    net: DATA7
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 11.91
+  - reference: X2
+    pin: '17'
+    name: PCLK
+    net: PCLK
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 12.41
+  - reference: X2
+    pin: '18'
+    name: DATA6
+    net: DATA6
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 12.91
+  - reference: X2
+    pin: '19'
+    name: DATA2
+    net: DATA2
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 13.41
+  - reference: X2
+    pin: '20'
+    name: DATA5
+    net: DATA5
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 13.91
+  - reference: X2
+    pin: '21'
+    name: DATA3
+    net: DATA3
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 14.41
+  - reference: X2
+    pin: '22'
+    name: DATA4
+    net: DATA4
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 14.91
+  - reference: X2
+    pin: '23'
+    name: DATA1
+    net: DATA1
+    description: PCB net, function unverified
+    side: front
+    x: 16.102
+    y: 15.41
+  - reference: X2
+    pin: '24'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.102
+    y: 15.91
+  - reference: X2
+    pin: SPRT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.28
+    y: 16.795
+  - reference: X2
+    pin: SPRT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.28
+    y: 3.525
+  - reference: X1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 50.789
+    y: 7.055
+  - reference: X1
+    pin: '2'
+    name: CARD_CS
+    net: CARD_CS
+    description: Chip select (inferred)
+    side: front
+    x: 50.789
+    y: 8.155
+  - reference: X1
+    pin: '3'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 50.789
+    y: 9.255
+  - reference: X1
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 50.789
+    y: 10.355
+  - reference: X1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 50.789
+    y: 11.455
+  - reference: X1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.789
+    y: 12.555
+  - reference: X1
+    pin: '7'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 50.789
+    y: 13.655
+  - reference: X1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 50.789
+    y: 14.705
+  - reference: X1
+    pin: '9'
+    name: CARD_DET
+    net: CARD_DET
+    description: PCB net, function unverified
+    side: front
+    x: 44.639
+    y: 4.42
+  - reference: X1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.939
+    y: 4.42
+  - reference: X1
+    pin: G1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.664
+    y: 4.595
+  - reference: X1
+    pin: G2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.439
+    y: 15.915
+  - reference: X1
+    pin: G3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.964
+    y: 13.89
+  - reference: X1
+    pin: G4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.964
+    y: 7.92
+  - reference: CB1
+    pin: '1'
+    name: VSYNC
+    net: VSYNC
+    description: Host GPIO0, net VSYNC to X2.7
+    side: front
+    x: 1.905
+    y: 19.05
+  - reference: CB1
+    pin: '2'
+    name: PWDN
+    net: PWDN
+    description: Host GPIO1, net PWDN to R6.1
+    side: front
+    x: 4.445
+    y: 19.05
+  - reference: CB1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 19.05
+  - reference: CB1
+    pin: '4'
+    name: HSYNC
+    net: HSYNC
+    description: Host GPIO2, net HSYNC to X2.9
+    side: front
+    x: 9.525
+    y: 19.05
+  - reference: CB1
+    pin: '5'
+    name: PCLK
+    net: PCLK
+    description: Host GPIO3, net PCLK to C7.1
+    side: front
+    x: 12.065
+    y: 19.05
+  - reference: CB1
+    pin: '6'
+    name: SDA
+    net: SDA
+    description: Host GPIO4, net SDA to CONN1.3
+    side: front
+    x: 14.605
+    y: 19.05
+  - reference: CB1
+    pin: '7'
+    name: SCL
+    net: SCL
+    description: Host GPIO5, net SCL to CONN1.4
+    side: front
+    x: 17.145
+    y: 19.05
+  - reference: CB1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 19.05
+  - reference: CB1
+    pin: '9'
+    name: DATA2
+    net: DATA2
+    description: Host GPIO6, net DATA2 to X2.19
+    side: front
+    x: 22.225
+    y: 19.05
+  - reference: CB1
+    pin: '10'
+    name: DATA3
+    net: DATA3
+    description: Host GPIO7, net DATA3 to X2.21
+    side: front
+    x: 24.765
+    y: 19.05
+  - reference: CB1
+    pin: '11'
+    name: DATA4
+    net: DATA4
+    description: Host GPIO8, net DATA4 to X2.22
+    side: front
+    x: 27.305
+    y: 19.05
+  - reference: CB1
+    pin: '12'
+    name: DATA5
+    net: DATA5
+    description: Host GPIO9, net DATA5 to X2.20
+    side: front
+    x: 29.845
+    y: 19.05
+  - reference: CB1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 19.05
+  - reference: CB1
+    pin: '14'
+    name: DATA6
+    net: DATA6
+    description: Host GPIO10, net DATA6 to X2.18
+    side: front
+    x: 34.925
+    y: 19.05
+  - reference: CB1
+    pin: '15'
+    name: DATA7
+    net: DATA7
+    description: Host GPIO11, net DATA7 to X2.16
+    side: front
+    x: 37.465
+    y: 19.05
+  - reference: CB1
+    pin: '16'
+    name: DATA8
+    net: DATA8
+    description: Host GPIO12, net DATA8 to X2.14
+    side: front
+    x: 40.005
+    y: 19.05
+  - reference: CB1
+    pin: '17'
+    name: DATA9
+    net: DATA9
+    description: Host GPIO13, net DATA9 to X2.12
+    side: front
+    x: 42.545
+    y: 19.05
+  - reference: CB1
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 19.05
+  - reference: CB1
+    pin: '19'
+    name: CAM_RST
+    net: CAM_RST
+    description: Host GPIO14, net CAM_RST to C5.1
+    side: front
+    x: 47.625
+    y: 19.05
+  - reference: CB1
+    pin: '20'
+    name: GPIO15
+    net: N$1
+    description: GPIO15 to SJ1.2
+    side: front
+    x: 50.165
+    y: 19.05
+  - reference: CB1
+    pin: '21'
+    name: MISO
+    net: MISO
+    description: Host GPIO16, net MISO to X1.7
+    side: front
+    x: 50.165
+    y: 1.27
+  - reference: CB1
+    pin: '22'
+    name: CARD_CS
+    net: CARD_CS
+    description: Host GPIO17, net CARD_CS to R4.2
+    side: front
+    x: 47.625
+    y: 1.27
+  - reference: CB1
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 45.085
+    y: 1.27
+  - reference: CB1
+    pin: '24'
+    name: SCK
+    net: SCK
+    description: Host GPIO18, net SCK to X1.5
+    side: front
+    x: 42.545
+    y: 1.27
+  - reference: CB1
+    pin: '25'
+    name: MOSI
+    net: MOSI
+    description: Host GPIO19, net MOSI to X1.3
+    side: front
+    x: 40.005
+    y: 1.27
+  - reference: CB1
+    pin: '26'
+    name: GPIO20
+    net: IO20
+    description: No external pad on this net
+    side: front
+    x: 37.465
+    y: 1.27
+  - reference: CB1
+    pin: '27'
+    name: GPIO21
+    net: IO21
+    description: No external pad on this net
+    side: front
+    x: 34.925
+    y: 1.27
+  - reference: CB1
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 32.385
+    y: 1.27
+  - reference: CB1
+    pin: '29'
+    name: SHUTTER
+    net: SHUTTER
+    description: Host GPIO22, net SHUTTER
+    side: front
+    x: 29.845
+    y: 1.27
+  - reference: CB1
+    pin: '30'
+    name: '!RESET'
+    net: ~{RESET}
+    description: Host /RUN, net !RESET to SW2.A
+    side: front
+    x: 27.305
+    y: 1.27
+  - reference: CB1
+    pin: '31'
+    name: AD0
+    net: AD0
+    description: Host GPIO26/AD0, net AD0
+    side: front
+    x: 24.765
+    y: 1.27
+  - reference: CB1
+    pin: '32'
+    name: GPIO27/AD1
+    net: AD1
+    description: No external pad on this net
+    side: front
+    x: 22.225
+    y: 1.27
+  - reference: CB1
+    pin: '33'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 19.685
+    y: 1.27
+  - reference: CB1
+    pin: '34'
+    name: GPIO28/AD2
+    net: AD2
+    description: No external pad on this net
+    side: front
+    x: 17.145
+    y: 1.27
+  - reference: CB1
+    pin: '35'
+    name: ADC_VREF
+    net: VREF
+    description: No external pad on this net
+    side: front
+    x: 14.605
+    y: 1.27
+  - reference: CB1
+    pin: '36'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V supply
+    side: front
+    x: 12.065
+    y: 1.27
+  - reference: CB1
+    pin: '37'
+    name: 3.3V_EN
+    net: ~{EN}
+    description: No external pad on this net
+    side: front
+    x: 9.525
+    y: 1.27
+  - reference: CB1
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 6.985
+    y: 1.27
+  - reference: CB1
+    pin: '39'
+    name: VSYS
+    net: VSYS
+    description: No external pad on this net
+    side: front
+    x: 4.445
+    y: 1.27
+  - reference: CB1
+    pin: '40'
+    name: VBUS
+    net: VBUS
+    description: No external pad on this net
+    side: front
+    x: 1.905
+    y: 1.27
+# END generated CAD

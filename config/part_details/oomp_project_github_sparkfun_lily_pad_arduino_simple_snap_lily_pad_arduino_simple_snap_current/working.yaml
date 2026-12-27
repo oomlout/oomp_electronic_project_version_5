@@ -1,0 +1,826 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: lily_pad_arduino_simple_snap
+project_github_user: sparkfun
+project_github_repository: LilyPad_Arduino_SimpleSnap
+project_github_url: https://github.com/sparkfun/LilyPad_Arduino_SimpleSnap
+project_git_url: https://github.com/sparkfun/LilyPad_Arduino_SimpleSnap.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: LilyPad_Arduino_SimpleSnap
+project_file_path: Hardware/LilyPad_Arduino_SimpleSnap
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- The 11 female snap positions are assembly hardware. The TP and PP pads are exposed copper for testing and programming.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lily_pad_arduino_simple_snap
+taxonomy_7: current
+project_board: lily_pad_arduino_simple_snap
+project_board_name: Lily Pad Arduino Simple Snap
+project_board_url: https://github.com/sparkfun/LilyPad_Arduino_SimpleSnap/blob/master/Hardware/LilyPad_Arduino_SimpleSnap.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10941'
+  title: LilyPad Arduino SimpleSnap
+  product_url: https://www.sparkfun.com/products/10941
+connector_overrides:
+  TP-TX0:
+    include: true
+    pins:
+      P$1:
+        name: TXO
+        description: Test pad on TXO
+  TP-RX0:
+    include: true
+    pins:
+      P$1:
+        name: RXI
+        description: Test pad on RXI
+  TP-DTR0:
+    include: true
+    pins:
+      P$1:
+        name: DTR
+        description: Test pad on DTR
+  PP-MISO0:
+    include: true
+    pins:
+      P$1:
+        name: MISO
+        description: Programming pad on D12
+  PP-SCK0:
+    include: true
+    pins:
+      P$1:
+        name: SCK
+        description: Programming pad on D13
+  PP-RST0:
+    include: true
+    pins:
+      P$1:
+        name: RST
+        description: Programming pad on RST
+  TP-FTDI_VCC0:
+    include: true
+    pins:
+      P$1:
+        name: FTDI_VCC
+        description: Test pad on FTDI_VCC
+  JP3:
+    include: true
+    pins:
+      '1':
+        name: A2
+        description: Metal snap on A2
+  JP4:
+    include: true
+    pins:
+      '1':
+        name: A3
+        description: Metal snap on A3
+  JP5:
+    include: true
+    pins:
+      '1':
+        name: A4
+        description: Metal snap on A4
+  JP6:
+    include: true
+    pins:
+      '1':
+        name: A5
+        description: Metal snap on A5
+  JP7:
+    include: true
+    pins:
+      '1':
+        name: D5
+        description: Metal snap on D5
+  JP8:
+    include: true
+    pins:
+      '1':
+        name: D6
+        description: Metal snap on D6
+  JP9:
+    include: true
+    pins:
+      '1':
+        name: D9
+        description: Metal snap on D9
+  JP10:
+    include: true
+    pins:
+      '1':
+        name: D10
+        description: Metal snap on D10
+  JP11:
+    include: true
+    pins:
+      '1':
+        name: D11
+        description: Metal snap on D11
+  JP12:
+    include: true
+    pins:
+      '1':
+        name: VCC
+        description: Metal snap on VCC
+  JP13:
+    include: true
+    pins:
+      '1':
+        name: GND
+        description: Metal snap on GND
+  PP-MOSI0:
+    include: true
+    pins:
+      P$1:
+        name: MOSI
+        description: Programming pad on D11
+  PP-VCC0:
+    include: true
+    pins:
+      P$1:
+        name: VCC
+        description: Programming pad on VCC
+  PP-GND0:
+    include: true
+    pins:
+      P$1:
+        name: GND
+        description: Programming pad on GND
+project_board_features:
+- references:
+  - TP-TX0
+  - TP-RX0
+  - TP-DTR0
+  - PP-MISO0
+  - PP-SCK0
+  - PP-RST0
+  - TP-FTDI_VCC0
+  - PP-MOSI0
+  - PP-VCC0
+  - PP-GND0
+  footprint: working-import-fps:PAD.03X.05
+  reason: Single test land without solder paste.
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e9e8344c57f7a6ff6aa6aec4fad42584fdf624c8982d0462df6d486cc45fb420
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5b4693560251c8a38f708e6e304d23b780a963e744f4916a02bcd444620236f2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S2
+    value: On/Off
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: Status
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: BAT1
+    value: ''
+    footprint: working-import-fps:LIPO-110-TABS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: Yellow
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: S3
+    value: Reset
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 4.7uF
+    footprint: working-import-fps:0402-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 8MHz
+    footprint: working-import-fps:RESONATOR-SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0402-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: JP7
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP9
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP6
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: JP11
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MCP73831
+    footprint: working-import-fps:SOT23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP13
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATMEGA328
+    footprint: working-import-fps:TQFP32-08
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP10
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 4.7uF
+    footprint: working-import-fps:0402-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R9
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: JP4
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP12
+    value: M01SNAP-FEMALE_LARGE
+    footprint: working-import-fps:SNAP-FEMALE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 50.0
+  thickness: 1.6
+  origin:
+  - 184.9945
+  - 123.5011
+  outline:
+  - - - 50.0
+      - 25.0
+    - - 49.9146
+      - 27.0645
+    - - 49.659
+      - 29.1149
+    - - 49.235
+      - 31.1371
+    - - 48.6454
+      - 33.1175
+    - - 47.8943
+      - 35.0424
+    - - 46.9868
+      - 36.8987
+    - - 45.9292
+      - 38.6737
+    - - 44.7285
+      - 40.3553
+    - - 43.3931
+      - 41.932
+    - - 41.932
+      - 43.3931
+    - - 40.3553
+      - 44.7285
+    - - 38.6737
+      - 45.9292
+    - - 36.8987
+      - 46.9868
+    - - 35.0424
+      - 47.8943
+    - - 33.1175
+      - 48.6454
+    - - 31.1371
+      - 49.235
+    - - 29.1149
+      - 49.659
+    - - 27.0645
+      - 49.9146
+    - - 25.0
+      - 50.0
+    - - 25.0
+      - 50.0
+    - - 22.9355
+      - 49.9146
+    - - 20.8851
+      - 49.659
+    - - 18.8629
+      - 49.235
+    - - 16.8825
+      - 48.6454
+    - - 14.9576
+      - 47.8943
+    - - 13.1013
+      - 46.9868
+    - - 11.3263
+      - 45.9292
+    - - 9.6447
+      - 44.7285
+    - - 8.068
+      - 43.3931
+    - - 6.6069
+      - 41.932
+    - - 5.2715
+      - 40.3553
+    - - 4.0708
+      - 38.6737
+    - - 3.0132
+      - 36.8987
+    - - 2.1057
+      - 35.0424
+    - - 1.3546
+      - 33.1175
+    - - 0.765
+      - 31.1371
+    - - 0.341
+      - 29.1149
+    - - 0.0854
+      - 27.0645
+    - - 0.0
+      - 25.0
+    - - 0.0
+      - 25.0
+    - - 0.0854
+      - 22.9355
+    - - 0.341
+      - 20.8851
+    - - 0.765
+      - 18.8629
+    - - 1.3546
+      - 16.8825
+    - - 2.1057
+      - 14.9576
+    - - 3.0132
+      - 13.1013
+    - - 4.0708
+      - 11.3263
+    - - 5.2715
+      - 9.6447
+    - - 6.6069
+      - 8.068
+    - - 8.068
+      - 6.6069
+    - - 9.6447
+      - 5.2715
+    - - 11.3263
+      - 4.0708
+    - - 13.1013
+      - 3.0132
+    - - 14.9576
+      - 2.1057
+    - - 16.8825
+      - 1.3546
+    - - 18.8629
+      - 0.765
+    - - 20.8851
+      - 0.341
+    - - 22.9355
+      - 0.0854
+    - - 25.0
+      - 0.0
+    - - 25.0
+      - 0.0
+    - - 27.0645
+      - 0.0854
+    - - 29.1149
+      - 0.341
+    - - 31.1371
+      - 0.765
+    - - 33.1175
+      - 1.3546
+    - - 35.0424
+      - 2.1057
+    - - 36.8987
+      - 3.0132
+    - - 38.6737
+      - 4.0708
+    - - 40.3553
+      - 5.2715
+    - - 41.932
+      - 6.6069
+    - - 43.3931
+      - 8.068
+    - - 44.7285
+      - 9.6447
+    - - 45.9292
+      - 11.3263
+    - - 46.9868
+      - 13.1013
+    - - 47.8943
+      - 14.9576
+    - - 48.6454
+      - 16.8825
+    - - 49.235
+      - 18.8629
+    - - 49.659
+      - 20.8851
+    - - 49.9146
+      - 22.9355
+    - - 50.0
+      - 25.0
+  holes:
+  - reference: S2
+    role: locating
+    x: 23.5
+    y: 36.24
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S2
+    role: locating
+    x: 26.5
+    y: 36.24
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 30.08
+    y: 11.73
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP2
+    role: locating
+    x: 19.92
+    y: 11.73
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 31.35
+    y: 16.73
+  - reference: JP2
+    pin: '2'
+    name: TXO
+    net: TXO
+    description: PCB net, function unverified
+    side: front
+    x: 28.81
+    y: 16.73
+  - reference: JP2
+    pin: '3'
+    name: RXI
+    net: RXI
+    description: PCB net, function unverified
+    side: front
+    x: 26.27
+    y: 16.73
+  - reference: JP2
+    pin: '4'
+    name: FTDI_VCC
+    net: FTDI_VCC
+    description: PCB net, function unverified
+    side: front
+    x: 23.73
+    y: 16.73
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.19
+    y: 16.73
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.65
+    y: 16.73
+  - reference: PP-MISO0
+    pin: P$1
+    name: MISO
+    net: D12
+    description: Programming pad on D12
+    side: back
+    x: 21.0074
+    y: 29.2926
+  - reference: TP-RX0
+    pin: P$1
+    name: RXI
+    net: RXI
+    description: Test pad on RXI
+    side: back
+    x: 26.3
+    y: 14.23
+  - reference: PP-VCC0
+    pin: P$1
+    name: VCC
+    net: VCC
+    description: Programming pad on VCC
+    side: back
+    x: 35.59
+    y: 22.41
+  - reference: JP7
+    pin: '1'
+    name: D5
+    net: D5
+    description: Metal snap on D5
+    side: back
+    x: 9.3552
+    y: 38.5563
+  - reference: PP-RST0
+    pin: P$1
+    name: RST
+    net: RST
+    description: Programming pad on RST
+    side: back
+    x: 34.32
+    y: 36.32
+  - reference: JP9
+    pin: '1'
+    name: D9
+    net: D9
+    description: Metal snap on D9
+    side: back
+    x: 30.8321
+    y: 44.8625
+  - reference: JP6
+    pin: '1'
+    name: A5
+    net: A5
+    description: Metal snap on A5
+    side: back
+    x: 13.8082
+    y: 7.5852
+  - reference: TP-FTDI_VCC0
+    pin: P$1
+    name: FTDI_VCC
+    net: FTDI_VCC
+    description: Test pad on FTDI_VCC
+    side: back
+    x: 23.7
+    y: 14.23
+  - reference: TP-TX0
+    pin: P$1
+    name: TXO
+    net: TXO
+    description: Test pad on TXO
+    side: back
+    x: 28.8
+    y: 14.23
+  - reference: PP-GND0
+    pin: P$1
+    name: GND
+    net: GND
+    description: Programming pad on GND
+    side: back
+    x: 19.9
+    y: 16.73
+  - reference: JP11
+    pin: '1'
+    name: D11
+    net: D11
+    description: Metal snap on D11
+    side: back
+    x: 45.4903
+    y: 27.9461
+  - reference: JP13
+    pin: '1'
+    name: GND
+    net: GND
+    description: Metal snap on GND
+    side: back
+    x: 6.1697
+    y: 16.4005
+  - reference: JP10
+    pin: '1'
+    name: D10
+    net: D10
+    description: Metal snap on D10
+    side: back
+    x: 40.6448
+    y: 38.5563
+  - reference: JP4
+    pin: '1'
+    name: A3
+    net: A3
+    description: Metal snap on A3
+    side: back
+    x: 36.1918
+    y: 7.5852
+  - reference: TP-DTR0
+    pin: P$1
+    name: DTR
+    net: DTR
+    description: Test pad on DTR
+    side: back
+    x: 31.4
+    y: 14.23
+  - reference: JP8
+    pin: '1'
+    name: D6
+    net: D6
+    description: Metal snap on D6
+    side: back
+    x: 19.1679
+    y: 44.8625
+  - reference: JP5
+    pin: '1'
+    name: A4
+    net: A4
+    description: Metal snap on A4
+    side: back
+    x: 25.0
+    y: 7.5852
+  - reference: PP-SCK0
+    pin: P$1
+    name: SCK
+    net: D13
+    description: Programming pad on D13
+    side: back
+    x: 16.474
+    y: 27.0
+  - reference: JP3
+    pin: '1'
+    name: A2
+    net: A2
+    description: Metal snap on A2
+    side: back
+    x: 43.8303
+    y: 16.4005
+  - reference: JP12
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Metal snap on VCC
+    side: back
+    x: 4.5097
+    y: 27.9461
+  - reference: PP-MOSI0
+    pin: P$1
+    name: MOSI
+    net: D11
+    description: Programming pad on D11
+    side: back
+    x: 34.6761
+    y: 27.9461
+# END generated CAD

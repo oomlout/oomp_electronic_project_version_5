@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/u2if.git
+upstream_ref: main
+upstream_design: board/pico-dev-v2/pico-dev
+files:
+- archive_path: data/kicad_file.kicad_pcb
+  path: working.kicad_pcb
+  sha256: da4c766116c14e5a262ed23779c9079eb1d78a2f1927ea9ee32da02c57a68ea7
+- archive_path: data/fp-lib-table
+  path: fp-lib-table
+  sha256: 96c85a6e1fbbb298aa7733f3080de171385d00a082fd1d387b4204b53824a2dd
+- archive_path: data/sym-lib-table
+  path: sym-lib-table
+  sha256: 3442f794bfd3f4b3bdcebda31ead03cec717bcf2fa13760eadb1478f0648407c
+warnings:
+- No saved schematic.
+- 'fp-lib-table: unavailable local dependency footprint/MCU_RaspberryPi_and_Boards.pretty'
+- 'fp-lib-table: unavailable local dependency footprint/oled_ssd1306.pretty'
+- 'sym-lib-table: unavailable local dependency lib/MCU_RaspberryPi_and_Boards.lib'
+- 'sym-lib-table: unavailable local dependency lib/oled_ssd1306.lib'

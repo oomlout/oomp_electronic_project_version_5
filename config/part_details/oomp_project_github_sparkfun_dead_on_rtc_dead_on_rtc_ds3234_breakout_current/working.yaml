@@ -1,0 +1,233 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: dead_on_rtc
+project_github_user: sparkfun
+project_github_repository: DeadOn_RTC
+project_github_url: https://github.com/sparkfun/DeadOn_RTC
+project_git_url: https://github.com/sparkfun/DeadOn_RTC.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: DeadOn RTC - DS3234 Breakout-v11
+project_file_path: Hardware/DeadOn RTC - DS3234 Breakout-v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: dead_on_rtc_ds3234_breakout
+taxonomy_7: current
+project_board: dead_on_rtc_ds3234_breakout
+project_board_name: Dead On RTC DS3234 Breakout
+project_board_url: https://github.com/sparkfun/DeadOn_RTC/blob/master/Hardware/DeadOn%20RTC%20-%20DS3234%20Breakout-v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10160'
+  title: DeadOn RTC-DS3234 Breakout Board
+  product_url: https://www.sparkfun.com/products/10160
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 84c07100b71b4ec5f94e4d69e18db4e0a6381a74018e495a3e9a01542165e5f0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7be9cece8cdf7bba691694f7a58e1d033cd70372e5905e94f31d1c7597098e2c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 22pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: U1
+    value: DS3234
+    footprint: working-import-fps:DS3234
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: BAT1
+    value: 3V
+    footprint: working-import-fps:BATTCON_12MM_CURVED
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 20.32
+    - - 20.32
+      - 20.32
+  - - - 5.08
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 14.9641
+      - 0.397
+    - - 14.6572
+      - 0.7706
+    - - 14.3214
+      - 1.1183
+    - - 13.9587
+      - 1.438
+    - - 13.5716
+      - 1.7276
+    - - 13.1625
+      - 1.9852
+    - - 12.7341
+      - 2.2092
+    - - 12.2891
+      - 2.3981
+    - - 11.8303
+      - 2.5507
+    - - 11.3608
+      - 2.666
+    - - 10.8836
+      - 2.7433
+    - - 10.4017
+      - 2.7821
+    - - 10.16
+      - 2.7869
+    - - 9.9183
+      - 2.7821
+    - - 9.4364
+      - 2.7433
+    - - 8.9592
+      - 2.666
+    - - 8.4897
+      - 2.5507
+    - - 8.0309
+      - 2.3981
+    - - 7.5859
+      - 2.2092
+    - - 7.1575
+      - 1.9852
+    - - 6.7484
+      - 1.7276
+    - - 6.3613
+      - 1.438
+    - - 5.9986
+      - 1.1183
+    - - 5.6628
+      - 0.7706
+    - - 5.3559
+      - 0.397
+    - - 5.08
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 20.32
+      - 20.32
+    - - 20.32
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SS
+    net: SS
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 19.05
+  - reference: JP1
+    pin: '2'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 5.08
+    y: 19.05
+  - reference: JP1
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 7.62
+    y: 19.05
+  - reference: JP1
+    pin: '4'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 19.05
+  - reference: JP1
+    pin: '5'
+    name: INT/SQW
+    net: INT/SQW
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 19.05
+  - reference: JP1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 19.05
+  - reference: JP1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 19.05
+# END generated CAD

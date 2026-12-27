@@ -1,0 +1,176 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: adxl362_breakout
+project_github_user: sparkfun
+project_github_repository: ADXL362_Breakout
+project_github_url: https://github.com/sparkfun/ADXL362_Breakout
+project_git_url: https://github.com/sparkfun/ADXL362_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: ADXL362_BOB
+project_file_path: Hardware/ADXL362_BOB
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adxl362_bob
+taxonomy_7: current
+project_board: adxl362_bob
+project_board_name: ADXL362 BOB
+project_board_url: https://github.com/sparkfun/ADXL362_Breakout/blob/master/Hardware/ADXL362_BOB.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11446'
+  title: ADXL362 Breakout Board
+  product_url: https://www.sparkfun.com/products/11446
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d6be2b5e396b4794eae93fc317fd8b91d5d3466ee44dd89640363e327d4aef89
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c240ce04118f3426024ba23b877d38c44b6308c2cdcc1e47aeed6bcf62dc2761
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:ADXL362-1_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: .1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 143.4211
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 10.16
+    - - 12.7
+      - 10.16
+  - - - 12.7
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 12.7
+      - 10.16
+    - - 12.7
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 6.35
+  - reference: JP2
+    pin: '4'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 8.89
+  - reference: JP1
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: JP1
+    pin: '2'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: JP1
+    pin: '3'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP1
+    pin: '4'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+# END generated CAD

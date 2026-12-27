@@ -1,0 +1,495 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_trrs_trinkey_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-TRRS-Trinkey-PCB
+project_github_url: https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB
+project_git_url: https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit TRRS Trinkey
+project_file_path: Adafruit TRRS Trinkey
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_trrs_trinkey
+taxonomy_7: current
+project_board: adafruit_trrs_trinkey
+project_board_name: Adafruit TRRS Trinkey
+project_board_url: https://github.com/adafruit/Adafruit-TRRS-Trinkey-PCB/blob/main/Adafruit%20TRRS%20Trinkey.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '5954'
+  title: Adafruit TRRS Trinkey - USB Key for Assistive Technology
+  product_url: https://www.adafruit.com/product/5954
+  board_type: development
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0051194f7208c12520ac1c7db7bc3300655d4f06f3fea9036d75bfb8bb57c73f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 40ee2f72842489eaed942f5a271177a64b491e448be995a702393779b32e8b45
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: X1
+    value: TRRS_2SWITCH_PJ332A
+    footprint: working-import-fps:PJ-332A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: AP2127K-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC3
+    value: ATSAMD21E
+    footprint: working-import-fps:QFN32_5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: STEMMA_I2C_QTRA
+    footprint: working-import-fps:JST_SH4_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET0
+    value: RKB
+    footprint: working-import-fps:BTN_RKB2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CN1
+    value: USB_A-UGO4DD
+    footprint: working-import-fps:USB_A-UGO4DD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: WS2812B_SK6805_1515
+    footprint: working-import-fps:SK6805_1515
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 2.54
+      - 15.24
+    - - 2.3302
+      - 15.2313
+    - - 2.1219
+      - 15.2054
+    - - 1.9165
+      - 15.1623
+    - - 1.7153
+      - 15.1024
+    - - 1.5197
+      - 15.0261
+    - - 1.3311
+      - 14.9339
+    - - 1.1508
+      - 14.8264
+    - - 0.9799
+      - 14.7044
+    - - 0.8197
+      - 14.5687
+    - - 0.6713
+      - 14.4203
+    - - 0.5356
+      - 14.2601
+    - - 0.4136
+      - 14.0892
+    - - 0.3061
+      - 13.9089
+    - - 0.2139
+      - 13.7203
+    - - 0.1376
+      - 13.5247
+    - - 0.0777
+      - 13.3235
+    - - 0.0346
+      - 13.1181
+    - - 0.0087
+      - 12.9098
+    - - 0.0
+      - 12.7
+  - - - 22.86
+      - 0.0
+    - - 23.0698
+      - 0.0087
+    - - 23.2781
+      - 0.0346
+    - - 23.4835
+      - 0.0777
+    - - 23.6847
+      - 0.1376
+    - - 23.8803
+      - 0.2139
+    - - 24.0689
+      - 0.3061
+    - - 24.2492
+      - 0.4136
+    - - 24.4201
+      - 0.5356
+    - - 24.5803
+      - 0.6713
+    - - 24.7287
+      - 0.8197
+    - - 24.8644
+      - 0.9799
+    - - 24.9864
+      - 1.1508
+    - - 25.0939
+      - 1.3311
+    - - 25.1861
+      - 1.5197
+    - - 25.2624
+      - 1.7153
+    - - 25.3223
+      - 1.9165
+    - - 25.3654
+      - 2.1219
+    - - 25.3913
+      - 2.3302
+    - - 25.4
+      - 2.54
+  - - - 22.86
+      - 15.24
+    - - 2.54
+      - 15.24
+  - - - 25.146
+      - 5.08
+    - - 25.146
+      - 10.16
+  - - - 25.146
+      - 10.16
+    - - 25.4
+      - 10.414
+  - - - 25.4
+      - 2.54
+    - - 25.4
+      - 4.826
+  - - - 25.4
+      - 4.826
+    - - 25.146
+      - 5.08
+  - - - 25.4
+      - 10.414
+    - - 25.4
+      - 12.7
+  - - - 25.4
+      - 12.7
+    - - 25.3913
+      - 12.9098
+    - - 25.3654
+      - 13.1181
+    - - 25.3223
+      - 13.3235
+    - - 25.2624
+      - 13.5247
+    - - 25.1861
+      - 13.7203
+    - - 25.0939
+      - 13.9089
+    - - 24.9864
+      - 14.0892
+    - - 24.8644
+      - 14.2601
+    - - 24.7287
+      - 14.4203
+    - - 24.5803
+      - 14.5687
+    - - 24.4201
+      - 14.7044
+    - - 24.2492
+      - 14.8264
+    - - 24.0689
+      - 14.9339
+    - - 23.8803
+      - 15.0261
+    - - 23.6847
+      - 15.1024
+    - - 23.4835
+      - 15.1623
+    - - 23.2781
+      - 15.2054
+    - - 23.0698
+      - 15.2313
+    - - 22.86
+      - 15.24
+  holes:
+  - reference: X1
+    role: locating
+    x: 22.657
+    y: 7.62
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 15.657
+    y: 7.72
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 3.048
+    y: 5.37
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: CN1
+    role: locating
+    x: 3.048
+    y: 9.87
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: SLEEVE
+    net: SLEEVE
+    description: PCB net, function unverified
+    side: front
+    x: 23.207
+    y: 4.62
+  - reference: X1
+    pin: '2'
+    name: RING2
+    net: RING2
+    description: PCB net, function unverified
+    side: front
+    x: 23.107
+    y: 10.07
+  - reference: X1
+    pin: '3'
+    name: RING1
+    net: RING1
+    description: PCB net, function unverified
+    side: front
+    x: 19.757
+    y: 3.97
+  - reference: X1
+    pin: '4'
+    name: TIP
+    net: TIP
+    description: PCB net, function unverified
+    side: front
+    x: 15.957
+    y: 11.17
+  - reference: X1
+    pin: '5'
+    name: RING_SW
+    net: RING_SW
+    description: PCB net, function unverified
+    side: front
+    x: 14.257
+    y: 3.97
+  - reference: X1
+    pin: '6'
+    name: TIP_SW
+    net: TIP_SW
+    description: PCB net, function unverified
+    side: front
+    x: 13.757
+    y: 11.17
+  - reference: CONN1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.312
+    y: 11.649
+  - reference: CONN1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.312
+    y: 11.649
+  - reference: CONN1
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 19.312
+    y: 11.649
+  - reference: CONN1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 18.312
+    y: 11.649
+  - reference: CONN1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.012
+    y: 14.1972
+  - reference: CONN1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.612
+    y: 14.1972
+  - reference: CN1
+    pin: D+
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.198
+    y: 6.62
+  - reference: CN1
+    pin: D-
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.198
+    y: 8.62
+  - reference: CN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.198
+    y: 4.12
+  - reference: CN1
+    pin: VBUS
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.198
+    y: 11.12
+# END generated CAD

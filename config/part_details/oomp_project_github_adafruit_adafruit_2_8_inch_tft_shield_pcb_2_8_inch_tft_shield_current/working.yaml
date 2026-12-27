@@ -1,0 +1,515 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_2_8_inch_tft_shield_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit_2.8_Inch_TFT_Shield_PCB
+project_github_url: https://github.com/adafruit/Adafruit_2.8_Inch_TFT_Shield_PCB
+project_git_url: https://github.com/adafruit/Adafruit_2.8_Inch_TFT_Shield_PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: tfttouchshield
+project_file_path: tfttouchshield
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: 2_8_inch_tft_shield
+taxonomy_7: current
+project_board: 2_8_inch_tft_shield
+project_board_name: 2.8 Inch TFT Shield
+project_board_url: https://github.com/adafruit/Adafruit_2.8_Inch_TFT_Shield_PCB/blob/master/tfttouchshield.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2e8e7d1427ba7453d62a2c67f745d35603a6d5634b6cec451949e5f33cef1562
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 771010c27a9c330d2d2a727a90719a18111af3bc5efd9feff92aadcc1612d15a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC5
+    value: ''
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '22'
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: IC3
+    value: 74ACT245DW
+    footprint: working-import-fps:SO20W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$3
+    value: MICROSD
+    footprint: working-import-fps:MICROSD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC4
+    value: ADP122
+    footprint: working-import-fps:SOT23-5L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R3
+    value: '22'
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: Q1
+    value: '2222'
+    footprint: working-import-fps:SOT23-BEC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: '22'
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: IC1
+    value: 74ACT245DW
+    footprint: working-import-fps:SO20W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '22'
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U$2
+    value: ARDUINO-NOHOLE
+    footprint: working-import-fps:ARDUINO-NOHOLE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN2
+    value: ILI9325_28TFT
+    footprint: working-import-fps:ILI9325_28INCH_TS
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 70.358
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 174.8155
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 53.34
+  - - - 0.0
+      - 53.34
+    - - 70.358
+      - 53.34
+  - - - 70.358
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 70.358
+      - 53.34
+    - - 70.358
+      - 0.0
+  holes:
+  - reference: CN2
+    role: locating
+    x: 43.104
+    y: 7.17
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: CN2
+    role: locating
+    x: 43.104
+    y: 46.17
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: CN2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 8.67
+  - reference: CN2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 9.67
+  - reference: CN2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 10.67
+  - reference: CN2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 11.67
+  - reference: CN2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 12.67
+  - reference: CN2
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 42.334
+    y: 13.67
+  - reference: CN2
+    pin: '7'
+    name: LCD_CS
+    net: LCD_CS
+    description: Chip select (inferred)
+    side: back
+    x: 42.334
+    y: 14.67
+  - reference: CN2
+    pin: '8'
+    name: LCD_RS
+    net: LCD_RS
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 15.67
+  - reference: CN2
+    pin: '9'
+    name: LCD_WR
+    net: LCD_WR
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 16.67
+  - reference: CN2
+    pin: '10'
+    name: LCD_RD
+    net: LCD_RD
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 17.67
+  - reference: CN2
+    pin: '11'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 42.334
+    y: 18.67
+  - reference: CN2
+    pin: '12'
+    name: LCD_DATA7_5V
+    net: LCD_DATA7_5V
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 19.67
+  - reference: CN2
+    pin: '13'
+    name: LCD_WR_5V
+    net: LCD_WR_5V
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 20.67
+  - reference: CN2
+    pin: '14'
+    name: LCD_RS_5V
+    net: LCD_RS_5V
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 21.67
+  - reference: CN2
+    pin: '15'
+    name: LCD_DATA8_5V
+    net: LCD_DATA8_5V
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 22.67
+  - reference: CN2
+    pin: '16'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 42.334
+    y: 23.67
+  - reference: CN2
+    pin: '17'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 24.67
+  - reference: CN2
+    pin: '18'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 25.67
+  - reference: CN2
+    pin: '19'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 26.67
+  - reference: CN2
+    pin: '20'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 27.67
+  - reference: CN2
+    pin: '21'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 28.67
+  - reference: CN2
+    pin: '22'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 29.67
+  - reference: CN2
+    pin: '23'
+    name: LCD_DATA1
+    net: LCD_DATA1
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 30.67
+  - reference: CN2
+    pin: '24'
+    name: LCD_DATA2
+    net: LCD_DATA2
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 31.67
+  - reference: CN2
+    pin: '25'
+    name: LCD_DATA3
+    net: LCD_DATA3
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 32.67
+  - reference: CN2
+    pin: '26'
+    name: LCD_DATA4
+    net: LCD_DATA4
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 33.67
+  - reference: CN2
+    pin: '27'
+    name: LCD_DATA5
+    net: LCD_DATA5
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 34.67
+  - reference: CN2
+    pin: '28'
+    name: LCD_DATA6
+    net: LCD_DATA6
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 35.67
+  - reference: CN2
+    pin: '29'
+    name: LCD_DATA7
+    net: LCD_DATA7
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 36.67
+  - reference: CN2
+    pin: '30'
+    name: LCD_DATA8
+    net: LCD_DATA8
+    description: PCB net, function unverified
+    side: back
+    x: 42.334
+    y: 37.67
+  - reference: CN2
+    pin: '31'
+    name: LCD_RST
+    net: LCD_RST
+    description: Reset (inferred)
+    side: back
+    x: 42.334
+    y: 38.67
+  - reference: CN2
+    pin: '32'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 42.334
+    y: 39.67
+  - reference: CN2
+    pin: '33'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 42.334
+    y: 40.67
+  - reference: CN2
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 41.67
+  - reference: CN2
+    pin: '35'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 42.67
+  - reference: CN2
+    pin: '36'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 43.67
+  - reference: CN2
+    pin: '37'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.334
+    y: 44.67
+# END generated CAD

@@ -1,0 +1,888 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: led_matrix_serial_interface_red_green
+project_github_user: sparkfun
+project_github_repository: LED_Matrix_Serial_Interface_RedGreen
+project_github_url: https://github.com/sparkfun/LED_Matrix_Serial_Interface_RedGreen
+project_git_url: https://github.com/sparkfun/LED_Matrix_Serial_Interface_RedGreen.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: RG_Medium_Matrix-v11
+project_file_path: Hardware/RG_Medium_Matrix-v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rg_medium_matrix
+taxonomy_7: current
+project_board: rg_medium_matrix
+project_board_name: RG Medium Matrix
+project_board_url: https://github.com/sparkfun/LED_Matrix_Serial_Interface_RedGreen/blob/master/Hardware/RG_Medium_Matrix-v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '759'
+  title: LED Matrix Serial Interface-Red/Green
+  product_url: https://www.sparkfun.com/products/759
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1252b118b8aa16042fc5656e7e1ff725337cfff295b751e131f9e8e165c4a3fe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a565474d1f32e8ac1de89b2eb8b7a5f3ad6e9a9c421ac42c15bf67dbb7c7dd7d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP2
+    value: M12PTH
+    footprint: working-import-fps:1X12
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: IC1
+    value: 74LS595D
+    footprint: working-import-fps:SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 16MHz
+    footprint: working-import-fps:RESONATOR-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: ULN1
+    value: uln2803
+    footprint: working-import-fps:SO18L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: .1uf
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: IC3
+    value: AVR-MEGA8-AI
+    footprint: working-import-fps:TQFP32-08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uf
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X06-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uf
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C7
+    value: 47uF
+    footprint: working-import-fps:EIA3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: AVR_SPI_PRG_6PTH
+    footprint: working-import-fps:2X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: 74LS595D
+    footprint: working-import-fps:SO16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: M12PTH
+    footprint: working-import-fps:1X12
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 45.72
+  height: 48.26
+  thickness: 1.6
+  origin:
+  - 187.1345
+  - 124.3711
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 3.429
+  - - - 0.0
+      - 6.731
+    - - 0.0
+      - 41.529
+  - - - 0.0
+      - 44.831
+    - - 0.0
+      - 48.26
+  - - - 0.0
+      - 48.26
+    - - 45.72
+      - 48.26
+  - - - 2.54
+      - 3.429
+    - - 0.0
+      - 3.429
+  - - - 2.54
+      - 3.429
+    - - 2.54
+      - 3.429
+    - - 2.6763
+      - 3.4346
+    - - 2.8117
+      - 3.4515
+    - - 2.9453
+      - 3.4795
+    - - 3.0761
+      - 3.5185
+    - - 3.2032
+      - 3.5681
+    - - 3.3258
+      - 3.628
+    - - 3.443
+      - 3.6978
+    - - 3.5541
+      - 3.7771
+    - - 3.6582
+      - 3.8653
+    - - 3.7547
+      - 3.9618
+    - - 3.8429
+      - 4.0659
+    - - 3.9222
+      - 4.177
+    - - 3.992
+      - 4.2942
+    - - 4.0519
+      - 4.4168
+    - - 4.1015
+      - 4.5439
+    - - 4.1405
+      - 4.6747
+    - - 4.1685
+      - 4.8083
+    - - 4.1854
+      - 4.9437
+    - - 4.191
+      - 5.08
+    - - 4.191
+      - 5.08
+    - - 4.1854
+      - 5.2163
+    - - 4.1685
+      - 5.3517
+    - - 4.1405
+      - 5.4853
+    - - 4.1015
+      - 5.6161
+    - - 4.0519
+      - 5.7432
+    - - 3.992
+      - 5.8658
+    - - 3.9222
+      - 5.983
+    - - 3.8429
+      - 6.0941
+    - - 3.7547
+      - 6.1982
+    - - 3.6582
+      - 6.2947
+    - - 3.5541
+      - 6.3829
+    - - 3.443
+      - 6.4622
+    - - 3.3258
+      - 6.532
+    - - 3.2032
+      - 6.5919
+    - - 3.0761
+      - 6.6415
+    - - 2.9453
+      - 6.6805
+    - - 2.8117
+      - 6.7085
+    - - 2.6763
+      - 6.7254
+    - - 2.54
+      - 6.731
+    - - 2.54
+      - 6.731
+  - - - 2.54
+      - 6.731
+    - - 0.0
+      - 6.731
+  - - - 2.54
+      - 41.529
+    - - 0.0
+      - 41.529
+  - - - 2.54
+      - 41.529
+    - - 2.6763
+      - 41.5346
+    - - 2.8117
+      - 41.5515
+    - - 2.9453
+      - 41.5795
+    - - 3.0761
+      - 41.6185
+    - - 3.2032
+      - 41.6681
+    - - 3.3258
+      - 41.728
+    - - 3.443
+      - 41.7978
+    - - 3.5541
+      - 41.8771
+    - - 3.6582
+      - 41.9653
+    - - 3.7547
+      - 42.0618
+    - - 3.8429
+      - 42.1659
+    - - 3.9222
+      - 42.277
+    - - 3.992
+      - 42.3942
+    - - 4.0519
+      - 42.5168
+    - - 4.1015
+      - 42.6439
+    - - 4.1405
+      - 42.7747
+    - - 4.1685
+      - 42.9083
+    - - 4.1854
+      - 43.0437
+    - - 4.191
+      - 43.18
+    - - 4.191
+      - 43.18
+    - - 4.1854
+      - 43.3163
+    - - 4.1685
+      - 43.4517
+    - - 4.1405
+      - 43.5853
+    - - 4.1015
+      - 43.7161
+    - - 4.0519
+      - 43.8432
+    - - 3.992
+      - 43.9658
+    - - 3.9222
+      - 44.083
+    - - 3.8429
+      - 44.1941
+    - - 3.7547
+      - 44.2982
+    - - 3.6582
+      - 44.3947
+    - - 3.5541
+      - 44.4829
+    - - 3.443
+      - 44.5622
+    - - 3.3258
+      - 44.632
+    - - 3.2032
+      - 44.6919
+    - - 3.0761
+      - 44.7415
+    - - 2.9453
+      - 44.7805
+    - - 2.8117
+      - 44.8085
+    - - 2.6763
+      - 44.8254
+    - - 2.54
+      - 44.831
+  - - - 2.54
+      - 44.831
+    - - 0.0
+      - 44.831
+  - - - 43.18
+      - 3.429
+    - - 45.72
+      - 3.429
+  - - - 43.18
+      - 6.731
+    - - 43.0437
+      - 6.7254
+    - - 42.9083
+      - 6.7085
+    - - 42.7747
+      - 6.6805
+    - - 42.6439
+      - 6.6415
+    - - 42.5168
+      - 6.5919
+    - - 42.3942
+      - 6.532
+    - - 42.277
+      - 6.4622
+    - - 42.1659
+      - 6.3829
+    - - 42.0618
+      - 6.2947
+    - - 41.9653
+      - 6.1982
+    - - 41.8771
+      - 6.0941
+    - - 41.7978
+      - 5.983
+    - - 41.728
+      - 5.8658
+    - - 41.6681
+      - 5.7432
+    - - 41.6185
+      - 5.6161
+    - - 41.5795
+      - 5.4853
+    - - 41.5515
+      - 5.3517
+    - - 41.5346
+      - 5.2163
+    - - 41.529
+      - 5.08
+    - - 41.529
+      - 5.08
+    - - 41.5346
+      - 4.9437
+    - - 41.5515
+      - 4.8083
+    - - 41.5795
+      - 4.6747
+    - - 41.6185
+      - 4.5439
+    - - 41.6681
+      - 4.4168
+    - - 41.728
+      - 4.2942
+    - - 41.7978
+      - 4.177
+    - - 41.8771
+      - 4.0659
+    - - 41.9653
+      - 3.9618
+    - - 42.0618
+      - 3.8653
+    - - 42.1659
+      - 3.7771
+    - - 42.277
+      - 3.6978
+    - - 42.3942
+      - 3.628
+    - - 42.5168
+      - 3.5681
+    - - 42.6439
+      - 3.5185
+    - - 42.7747
+      - 3.4795
+    - - 42.9083
+      - 3.4515
+    - - 43.0437
+      - 3.4346
+    - - 43.18
+      - 3.429
+  - - - 43.18
+      - 6.731
+    - - 45.72
+      - 6.731
+  - - - 43.18
+      - 41.529
+    - - 45.72
+      - 41.529
+  - - - 43.18
+      - 44.831
+    - - 43.18
+      - 44.831
+    - - 43.0437
+      - 44.8254
+    - - 42.9083
+      - 44.8085
+    - - 42.7747
+      - 44.7805
+    - - 42.6439
+      - 44.7415
+    - - 42.5168
+      - 44.6919
+    - - 42.3942
+      - 44.632
+    - - 42.277
+      - 44.5622
+    - - 42.1659
+      - 44.4829
+    - - 42.0618
+      - 44.3947
+    - - 41.9653
+      - 44.2982
+    - - 41.8771
+      - 44.1941
+    - - 41.7978
+      - 44.083
+    - - 41.728
+      - 43.9658
+    - - 41.6681
+      - 43.8432
+    - - 41.6185
+      - 43.7161
+    - - 41.5795
+      - 43.5853
+    - - 41.5515
+      - 43.4517
+    - - 41.5346
+      - 43.3163
+    - - 41.529
+      - 43.18
+    - - 41.529
+      - 43.18
+    - - 41.5346
+      - 43.0437
+    - - 41.5515
+      - 42.9083
+    - - 41.5795
+      - 42.7747
+    - - 41.6185
+      - 42.6439
+    - - 41.6681
+      - 42.5168
+    - - 41.728
+      - 42.3942
+    - - 41.7978
+      - 42.277
+    - - 41.8771
+      - 42.1659
+    - - 41.9653
+      - 42.0618
+    - - 42.0618
+      - 41.9653
+    - - 42.1659
+      - 41.8771
+    - - 42.277
+      - 41.7978
+    - - 42.3942
+      - 41.728
+    - - 42.5168
+      - 41.6681
+    - - 42.6439
+      - 41.6185
+    - - 42.7747
+      - 41.5795
+    - - 42.9083
+      - 41.5515
+    - - 43.0437
+      - 41.5346
+    - - 43.18
+      - 41.529
+    - - 43.18
+      - 41.529
+  - - - 43.18
+      - 44.831
+    - - 45.72
+      - 44.831
+  - - - 45.72
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 45.72
+      - 3.429
+    - - 45.72
+      - 0.0
+  - - - 45.72
+      - 41.529
+    - - 45.72
+      - 6.731
+  - - - 45.72
+      - 48.26
+    - - 45.72
+      - 44.831
+  holes:
+  - reference: JP3
+    role: locating
+    x: 27.94
+    y: 4.191
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: JP3
+    role: locating
+    x: 17.78
+    y: 4.191
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: R8
+    net: R8
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 38.1
+  - reference: JP2
+    pin: '2'
+    name: R7
+    net: R7
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 35.56
+  - reference: JP2
+    pin: '3'
+    name: R6
+    net: R6
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 33.02
+  - reference: JP2
+    pin: '4'
+    name: R5
+    net: R5
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 30.48
+  - reference: JP2
+    pin: '5'
+    name: R4
+    net: R4
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 27.94
+  - reference: JP2
+    pin: '6'
+    name: R3
+    net: R3
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 25.4
+  - reference: JP2
+    pin: '7'
+    name: R2
+    net: R2
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 22.86
+  - reference: JP2
+    pin: '8'
+    name: R1
+    net: R1
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 20.32
+  - reference: JP2
+    pin: '9'
+    name: ROW_5
+    net: ROW_5
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 17.78
+  - reference: JP2
+    pin: '10'
+    name: ROW_6
+    net: ROW_6
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 15.24
+  - reference: JP2
+    pin: '11'
+    name: ROW_7
+    net: ROW_7
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 12.7
+  - reference: JP2
+    pin: '12'
+    name: ROW_8
+    net: ROW_8
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 10.16
+  - reference: JP3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.21
+    y: 9.191
+  - reference: JP3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.67
+    y: 9.191
+  - reference: JP3
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 24.13
+    y: 9.191
+  - reference: JP3
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 21.59
+    y: 9.191
+  - reference: JP3
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 19.05
+    y: 9.191
+  - reference: JP3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 9.191
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 43.18
+  - reference: JP4
+    pin: '2'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 19.05
+    y: 43.18
+  - reference: JP4
+    pin: '3'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 21.59
+    y: 43.18
+  - reference: JP4
+    pin: '4'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 24.13
+    y: 43.18
+  - reference: JP4
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.67
+    y: 43.18
+  - reference: JP4
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.21
+    y: 43.18
+  - reference: JP1
+    pin: '1'
+    name: ROW_1
+    net: ROW_1
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 10.096
+  - reference: JP1
+    pin: '2'
+    name: ROW_2
+    net: ROW_2
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 12.636
+  - reference: JP1
+    pin: '3'
+    name: ROW_3
+    net: ROW_3
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 15.176
+  - reference: JP1
+    pin: '4'
+    name: ROW_4
+    net: ROW_4
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 17.716
+  - reference: JP1
+    pin: '5'
+    name: G1
+    net: G1
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 20.256
+  - reference: JP1
+    pin: '6'
+    name: G2
+    net: G2
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 22.796
+  - reference: JP1
+    pin: '7'
+    name: G3
+    net: G3
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 25.336
+  - reference: JP1
+    pin: '8'
+    name: G4
+    net: G4
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 27.876
+  - reference: JP1
+    pin: '9'
+    name: G5
+    net: G5
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 30.416
+  - reference: JP1
+    pin: '10'
+    name: G6
+    net: G6
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 32.956
+  - reference: JP1
+    pin: '11'
+    name: G7
+    net: G7
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 35.496
+  - reference: JP1
+    pin: '12'
+    name: G8
+    net: G8
+    description: PCB net, function unverified
+    side: front
+    x: 41.932
+    y: 38.036
+# END generated CAD

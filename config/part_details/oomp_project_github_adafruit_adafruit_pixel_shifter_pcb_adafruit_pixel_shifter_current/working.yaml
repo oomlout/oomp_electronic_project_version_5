@@ -1,0 +1,401 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pixel_shifter_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Pixel-Shifter-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Pixel-Shifter-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Pixel-Shifter-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Pixel Shifter
+project_file_path: Adafruit Pixel Shifter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pixel_shifter
+taxonomy_7: current
+project_board: adafruit_pixel_shifter
+project_board_name: Adafruit Pixel Shifter
+project_board_url: https://github.com/adafruit/Adafruit-Pixel-Shifter-PCB/blob/main/Adafruit%20Pixel%20Shifter.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5e032f47f5b470f0d9c18bcd5e248d8ac0af12bb0b27c9e849d55cdf4096d9e0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9b7358793b03b5928641f60ca8faf3ab78750d419a9c72af38c3631f76b93b67
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: '100'
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R3
+    value: '100'
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: IC1
+    value: AP3602
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: WS2812B_SK6805_1515
+    footprint: working-import-fps:SK6805_1515
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74LVC1G04
+    footprint: working-import-fps:SC70-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0603-NO_WIDE
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: JP4
+    value: 1x4_2.54mm
+    footprint: working-import-fps:1X04_2.54MMTERMINAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: JP1
+    value: 1x4_2.54mm
+    footprint: working-import-fps:1X04_2.54MMTERMINAL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: working-import-fps:_0402NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: IC2
+    value: 74HCT2G34
+    footprint: working-import-fps:SC70-6L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 22.86
+      - 0.0
+  - - - 2.54
+      - 15.24
+    - - 2.3302
+      - 15.2313
+    - - 2.1219
+      - 15.2054
+    - - 1.9165
+      - 15.1623
+    - - 1.7153
+      - 15.1024
+    - - 1.5197
+      - 15.0261
+    - - 1.3311
+      - 14.9339
+    - - 1.1508
+      - 14.8264
+    - - 0.9799
+      - 14.7044
+    - - 0.8197
+      - 14.5687
+    - - 0.6713
+      - 14.4203
+    - - 0.5356
+      - 14.2601
+    - - 0.4136
+      - 14.0892
+    - - 0.3061
+      - 13.9089
+    - - 0.2139
+      - 13.7203
+    - - 0.1376
+      - 13.5247
+    - - 0.0777
+      - 13.3235
+    - - 0.0346
+      - 13.1181
+    - - 0.0087
+      - 12.9098
+    - - 0.0
+      - 12.7
+  - - - 22.86
+      - 0.0
+    - - 23.0698
+      - 0.0087
+    - - 23.2781
+      - 0.0346
+    - - 23.4835
+      - 0.0777
+    - - 23.6847
+      - 0.1376
+    - - 23.8803
+      - 0.2139
+    - - 24.0689
+      - 0.3061
+    - - 24.2492
+      - 0.4136
+    - - 24.4201
+      - 0.5356
+    - - 24.5803
+      - 0.6713
+    - - 24.7287
+      - 0.8197
+    - - 24.8644
+      - 0.9799
+    - - 24.9864
+      - 1.1508
+    - - 25.0939
+      - 1.3311
+    - - 25.1861
+      - 1.5197
+    - - 25.2624
+      - 1.7153
+    - - 25.3223
+      - 1.9165
+    - - 25.3654
+      - 2.1219
+    - - 25.3913
+      - 2.3302
+    - - 25.4
+      - 2.54
+  - - - 22.86
+      - 15.24
+    - - 2.54
+      - 15.24
+  - - - 25.4
+      - 2.54
+    - - 25.4
+      - 12.7
+  - - - 25.4
+      - 12.7
+    - - 25.3913
+      - 12.9098
+    - - 25.3654
+      - 13.1181
+    - - 25.3223
+      - 13.3235
+    - - 25.2624
+      - 13.5247
+    - - 25.1861
+      - 13.7203
+    - - 25.0939
+      - 13.9089
+    - - 24.9864
+      - 14.0892
+    - - 24.8644
+      - 14.2601
+    - - 24.7287
+      - 14.4203
+    - - 24.5803
+      - 14.5687
+    - - 24.4201
+      - 14.7044
+    - - 24.2492
+      - 14.8264
+    - - 24.0689
+      - 14.9339
+    - - 23.8803
+      - 15.0261
+    - - 23.6847
+      - 15.1024
+    - - 23.4835
+      - 15.1623
+    - - 23.2781
+      - 15.2054
+    - - 23.0698
+      - 15.2313
+    - - 22.86
+      - 15.24
+  holes:
+  - reference: U$6
+    role: mounting
+    x: 12.7
+    y: 12.7
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$9
+    role: mounting
+    x: 12.7
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 3.81
+  - reference: JP4
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 6.35
+  - reference: JP4
+    pin: '3'
+    name: DAT_3V
+    net: DAT_3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 8.89
+  - reference: JP4
+    pin: '4'
+    name: CLK_3V
+    net: CLK_3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 11.43
+  - reference: JP1
+    pin: '1'
+    name: CLK_5V
+    net: CLK_5V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 11.43
+  - reference: JP1
+    pin: '2'
+    name: ~{DAT_5V}
+    net: ~{DAT_5V}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 8.89
+  - reference: JP1
+    pin: '3'
+    name: DAT_5V
+    net: DAT_5V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 6.35
+  - reference: JP1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 3.81
+# END generated CAD

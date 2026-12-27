@@ -1,0 +1,657 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ina3221_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-INA3221-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-INA3221-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-INA3221-Breakout-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit INA3221 Breakout
+project_file_path: Adafruit INA3221 Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ina3221_breakout
+taxonomy_7: current
+project_board: adafruit_ina3221_breakout
+project_board_name: Adafruit INA3221 Breakout
+project_board_url: https://github.com/adafruit/Adafruit-INA3221-Breakout-PCB/blob/main/Adafruit%20INA3221%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f3b97835b599b846de3d772b32c2b2bd191f14325df3386e61f003d5187ecc79
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4b2f1cc9e9ffba0808792bc816bd322b702ce4c5a91d74f61450571083254026
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R5
+    value: 0.05ohm
+    footprint: working-import-fps:_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_0_05_ohm
+  - reference: IC1
+    value: INA3221
+    footprint: working-import-fps:PVQFN-16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN4
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X15_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    candidate: null
+  - reference: J1
+    value: 3.5mm
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: 3.5mm
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 10K pack
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: D1
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: CONN3
+    value: STEMMA_I2C_QT
+    footprint: working-import-fps:JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: R3
+    value: 10K pack
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 0.05ohm
+    footprint: working-import-fps:_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_0_05_ohm
+  - reference: J3
+    value: 3.5mm
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 0.05ohm
+    footprint: working-import-fps:_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_0_05_ohm
+  status: ready
+  width: 38.354
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 190.8175
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 35.814
+      - 22.86
+  - - - 35.814
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 35.814
+      - 0.0
+    - - 36.0238
+      - 0.0087
+    - - 36.2321
+      - 0.0346
+    - - 36.4375
+      - 0.0777
+    - - 36.6387
+      - 0.1376
+    - - 36.8343
+      - 0.2139
+    - - 37.0229
+      - 0.3061
+    - - 37.2032
+      - 0.4136
+    - - 37.3741
+      - 0.5356
+    - - 37.5343
+      - 0.6713
+    - - 37.6827
+      - 0.8197
+    - - 37.8184
+      - 0.9799
+    - - 37.9404
+      - 1.1508
+    - - 38.0479
+      - 1.3311
+    - - 38.1401
+      - 1.5197
+    - - 38.2164
+      - 1.7153
+    - - 38.2763
+      - 1.9165
+    - - 38.3194
+      - 2.1219
+    - - 38.3453
+      - 2.3302
+    - - 38.354
+      - 2.54
+  - - - 38.354
+      - 20.32
+    - - 38.3453
+      - 20.5298
+    - - 38.3194
+      - 20.7381
+    - - 38.2763
+      - 20.9435
+    - - 38.2164
+      - 21.1447
+    - - 38.1401
+      - 21.3403
+    - - 38.0479
+      - 21.5289
+    - - 37.9404
+      - 21.7092
+    - - 37.8184
+      - 21.8801
+    - - 37.6827
+      - 22.0403
+    - - 37.5343
+      - 22.1887
+    - - 37.3741
+      - 22.3244
+    - - 37.2032
+      - 22.4464
+    - - 37.0229
+      - 22.5539
+    - - 36.8343
+      - 22.6461
+    - - 36.6387
+      - 22.7224
+    - - 36.4375
+      - 22.7823
+    - - 36.2321
+      - 22.8254
+    - - 36.0238
+      - 22.8513
+    - - 35.814
+      - 22.86
+  - - - 38.354
+      - 20.32
+    - - 38.354
+      - 2.54
+  holes:
+  - reference: U$20
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: IC1
+    role: shield_mount
+    x: 19.05
+    y: 15.113
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: plated
+  - reference: IC1
+    role: shield_mount
+    x: 18.15
+    y: 14.213
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: plated
+  - reference: IC1
+    role: shield_mount
+    x: 19.95
+    y: 14.213
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: plated
+  - reference: IC1
+    role: shield_mount
+    x: 19.95
+    y: 16.013
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: plated
+  - reference: IC1
+    role: shield_mount
+    x: 18.15
+    y: 16.013
+    drill_x: 0.4
+    drill_y: 0.4
+    plating: plated
+  - reference: U$21
+    role: mounting
+    x: 35.814
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: CONN4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.054
+    y: 9.93
+  - reference: CONN4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.054
+    y: 10.93
+  - reference: CONN4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.054
+    y: 11.93
+  - reference: CONN4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.054
+    y: 12.93
+  - reference: CONN4
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.154
+    y: 8.63
+  - reference: CONN4
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.154
+    y: 14.23
+  - reference: JP3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 20.32
+  - reference: JP3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 20.32
+  - reference: JP3
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 6.35
+    y: 20.32
+  - reference: JP3
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 8.89
+    y: 20.32
+  - reference: JP3
+    pin: '5'
+    name: VIN+3
+    net: VIN+3
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 20.32
+  - reference: JP3
+    pin: '6'
+    name: VIN-3
+    net: VIN-3
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 20.32
+  - reference: JP3
+    pin: '7'
+    name: VIN+2
+    net: VIN+2
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 20.32
+  - reference: JP3
+    pin: '8'
+    name: VIN-2
+    net: VIN-2
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 20.32
+  - reference: JP3
+    pin: '9'
+    name: VIN+1
+    net: VIN+1
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 20.32
+  - reference: JP3
+    pin: '10'
+    name: VIN-1
+    net: VIN-1
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 20.32
+  - reference: JP3
+    pin: '11'
+    name: WARNING
+    net: WARNING
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 20.32
+  - reference: JP3
+    pin: '12'
+    name: CRITICAL
+    net: CRITICAL
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 20.32
+  - reference: JP3
+    pin: '13'
+    name: TC
+    net: TC
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 20.32
+  - reference: JP3
+    pin: '14'
+    name: PVALID
+    net: PVALID
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 20.32
+  - reference: JP3
+    pin: '15'
+    name: VPU
+    net: VPU
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 20.32
+  - reference: J1
+    pin: '1'
+    name: VIN+1
+    net: VIN+1
+    description: PCB net, function unverified
+    side: front
+    x: 26.14
+    y: 5.715
+  - reference: J1
+    pin: '2'
+    name: VIN-1
+    net: VIN-1
+    description: PCB net, function unverified
+    side: front
+    x: 29.64
+    y: 5.715
+  - reference: J2
+    pin: '1'
+    name: VIN+2
+    net: VIN+2
+    description: PCB net, function unverified
+    side: front
+    x: 17.25
+    y: 5.715
+  - reference: J2
+    pin: '2'
+    name: VIN-2
+    net: VIN-2
+    description: PCB net, function unverified
+    side: front
+    x: 20.75
+    y: 5.715
+  - reference: CONN3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.3
+    y: 12.93
+  - reference: CONN3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.3
+    y: 11.93
+  - reference: CONN3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 33.3
+    y: 10.93
+  - reference: CONN3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 33.3
+    y: 9.93
+  - reference: CONN3
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.2
+    y: 14.23
+  - reference: CONN3
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.2
+    y: 8.63
+  - reference: J3
+    pin: '1'
+    name: VIN+3
+    net: VIN+3
+    description: PCB net, function unverified
+    side: front
+    x: 8.36
+    y: 5.715
+  - reference: J3
+    pin: '2'
+    name: VIN-3
+    net: VIN-3
+    description: PCB net, function unverified
+    side: front
+    x: 11.86
+    y: 5.715
+# END generated CAD

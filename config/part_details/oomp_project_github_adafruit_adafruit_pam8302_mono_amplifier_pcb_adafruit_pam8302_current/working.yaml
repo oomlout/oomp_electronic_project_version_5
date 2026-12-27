@@ -1,0 +1,407 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_pam8302_mono_amplifier_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-PAM8302-Mono-Amplifier-PCB
+project_github_url: https://github.com/adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB
+project_git_url: https://github.com/adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit PAM8302
+project_file_path: Adafruit PAM8302
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_pam8302
+taxonomy_7: current
+project_board: adafruit_pam8302
+project_board_name: Adafruit PAM8302
+project_board_url: https://github.com/adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB/blob/master/Adafruit%20PAM8302.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7a80d4b2bf7e23d25263453f8d04a2ebc60b464f2e66b5c15a8a073cebf5c2ce
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a11c90c0077ef90984dcaac963fd11a68c22cd4170e50d5861f024e76c2b64db
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: PAM8302AASCR
+    footprint: working-import-fps:MSOP8_0.65MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 220pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_220_pico_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: X1
+    value: ''
+    footprint: working-import-fps:TERMBLOCK_1X2-3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X05_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: C4
+    value: 220pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_220_pico_farad
+    candidate: null
+  - reference: VR1
+    value: 10K trim
+    footprint: working-import-fps:TRIMPOT_BOURNS_3303W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: FB2
+    value: Ferrite
+    footprint: working-import-fps:_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB1
+    value: Ferrite
+    footprint: working-import-fps:_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  status: ready
+  width: 24.13
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 197.9295
+  - 140.8811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 21.59
+      - 0.0
+  - - - 2.54
+      - 15.24
+    - - 2.3302
+      - 15.2313
+    - - 2.1219
+      - 15.2054
+    - - 1.9165
+      - 15.1623
+    - - 1.7153
+      - 15.1024
+    - - 1.5197
+      - 15.0261
+    - - 1.3311
+      - 14.9339
+    - - 1.1508
+      - 14.8264
+    - - 0.9799
+      - 14.7044
+    - - 0.8197
+      - 14.5687
+    - - 0.6713
+      - 14.4203
+    - - 0.5356
+      - 14.2601
+    - - 0.4136
+      - 14.0892
+    - - 0.3061
+      - 13.9089
+    - - 0.2139
+      - 13.7203
+    - - 0.1376
+      - 13.5247
+    - - 0.0777
+      - 13.3235
+    - - 0.0346
+      - 13.1181
+    - - 0.0087
+      - 12.9098
+    - - 0.0
+      - 12.7
+  - - - 21.59
+      - 0.0
+    - - 21.7998
+      - 0.0087
+    - - 22.0081
+      - 0.0346
+    - - 22.2135
+      - 0.0777
+    - - 22.4147
+      - 0.1376
+    - - 22.6103
+      - 0.2139
+    - - 22.7989
+      - 0.3061
+    - - 22.9792
+      - 0.4136
+    - - 23.1501
+      - 0.5356
+    - - 23.3103
+      - 0.6713
+    - - 23.4587
+      - 0.8197
+    - - 23.5944
+      - 0.9799
+    - - 23.7164
+      - 1.1508
+    - - 23.8239
+      - 1.3311
+    - - 23.9161
+      - 1.5197
+    - - 23.9924
+      - 1.7153
+    - - 24.0523
+      - 1.9165
+    - - 24.0954
+      - 2.1219
+    - - 24.1213
+      - 2.3302
+    - - 24.13
+      - 2.54
+  - - - 21.59
+      - 15.24
+    - - 2.54
+      - 15.24
+  - - - 24.13
+      - 2.54
+    - - 24.13
+      - 12.7
+  - - - 24.13
+      - 12.7
+    - - 24.1213
+      - 12.9098
+    - - 24.0954
+      - 13.1181
+    - - 24.0523
+      - 13.3235
+    - - 23.9924
+      - 13.5247
+    - - 23.9161
+      - 13.7203
+    - - 23.8239
+      - 13.9089
+    - - 23.7164
+      - 14.0892
+    - - 23.5944
+      - 14.2601
+    - - 23.4587
+      - 14.4203
+    - - 23.3103
+      - 14.5687
+    - - 23.1501
+      - 14.7044
+    - - 22.9792
+      - 14.8264
+    - - 22.7989
+      - 14.9339
+    - - 22.6103
+      - 15.0261
+    - - 22.4147
+      - 15.1024
+    - - 22.2135
+      - 15.1623
+    - - 22.0081
+      - 15.2054
+    - - 21.7998
+      - 15.2313
+    - - 21.59
+      - 15.24
+  holes:
+  - reference: U$10
+    role: mounting
+    x: 21.59
+    y: 2.286
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: U$11
+    role: mounting
+    x: 21.59
+    y: 12.954
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: VO+
+    net: VO+
+    description: PCB net, function unverified
+    side: front
+    x: 20.447
+    y: 5.947
+  - reference: X1
+    pin: '2'
+    name: VO-
+    net: VO-
+    description: PCB net, function unverified
+    side: front
+    x: 20.447
+    y: 9.447
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.048
+    y: 12.7
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.048
+    y: 10.16
+  - reference: JP1
+    pin: '3'
+    name: SD
+    net: SD
+    description: PCB net, function unverified
+    side: front
+    x: 3.048
+    y: 7.62
+  - reference: JP1
+    pin: '4'
+    name: AIN-
+    net: AIN-
+    description: PCB net, function unverified
+    side: front
+    x: 3.048
+    y: 5.08
+  - reference: JP1
+    pin: '5'
+    name: AIN+
+    net: AIN+
+    description: PCB net, function unverified
+    side: front
+    x: 3.048
+    y: 2.54
+# END generated CAD

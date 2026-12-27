@@ -1,0 +1,728 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: pico_dvi
+project_github_user: adafruit
+project_github_repository: PicoDVI
+project_github_url: https://github.com/adafruit/PicoDVI
+project_git_url: https://github.com/adafruit/PicoDVI.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/mini_board
+project_file_basename: picodvi
+project_file_path: hardware/mini_board/picodvi
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: mini_board_picodvi
+taxonomy_7: current
+project_board: mini_board_picodvi
+project_board_name: picodvi
+project_board_url: https://github.com/adafruit/PicoDVI/blob/master/hardware/mini_board/picodvi.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  warnings:
+  - 'fp-lib-table: unavailable local dependency picodvi.pretty'
+  - 'sym-lib-table: unavailable local dependency picodvi-rescue.lib'
+  - 'sym-lib-table: unavailable local dependency picodvi.lib'
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 831a054fba39a37afbba157e33b2238addff56040f5203747bccfdcd30c882c7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2ae82911b8906856e02a70a2adecf8ef99d11b21bc5df7fbb56dbdc1f87d82c8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R6
+    value: 2k2
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J5
+    value: NOT_HDMI_A
+    footprint: picodvi:HDMI-SS-53000
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB_A
+    footprint: picodvi:USB_A_PLUG_PCB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: RP2040
+    footprint: picodvi:QFN-56_EP_7x7_Pitch0.4mm
+    side: back
+    status: matched
+    oomp_id: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+    candidate: null
+  - reference: C13
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C7
+    value: 1u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R12
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: picodvi:SW_SPST_PTS815
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C3
+    value: 1u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R17
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: R16
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C8
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: Y1
+    value: 12 M
+    footprint: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 27R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C9
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: NCP115ASN330
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2k2
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: R19
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C10
+    value: 10p
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_pico_farad
+    candidate: null
+  - reference: C5
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C11
+    value: 1u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: 27R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R15
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: picodvi:SW_SPST_PTS815
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2k2
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: C12
+    value: 10p
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_pico_farad
+    candidate: null
+  - reference: R13
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C1
+    value: 1u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R14
+    value: '270'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: U3
+    value: W25Q16JV
+    footprint: Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.75
+  height: 18.75
+  thickness: 1.0
+  origin:
+  - 200.75
+  - 100.75
+  outline:
+  - - - 11.75
+      - 17.75
+    - - 11.75
+      - 15.25
+  - - - 0.0
+      - 15.25
+    - - 0.0
+      - 3.25
+  - - - 21.75
+      - 18.75
+    - - 12.75
+      - 18.75
+  - - - 11.75
+      - 15.25
+    - - 0.0
+      - 15.25
+  - - - 22.75
+      - 1.0
+    - - 22.7466
+      - 0.9174
+    - - 22.7364
+      - 0.8354
+    - - 22.7194
+      - 0.7545
+    - - 22.6958
+      - 0.6753
+    - - 22.6658
+      - 0.5983
+    - - 22.6295
+      - 0.5241
+    - - 22.5872
+      - 0.4531
+    - - 22.5391
+      - 0.3858
+    - - 22.4857
+      - 0.3227
+    - - 22.4273
+      - 0.2643
+    - - 22.3642
+      - 0.2109
+    - - 22.2969
+      - 0.1628
+    - - 22.2259
+      - 0.1205
+    - - 22.1517
+      - 0.0842
+    - - 22.0747
+      - 0.0542
+    - - 21.9955
+      - 0.0306
+    - - 21.9146
+      - 0.0136
+    - - 21.8326
+      - 0.0034
+    - - 21.75
+      - 0.0
+  - - - 11.75
+      - 3.25
+    - - 11.75
+      - 1.0
+  - - - 22.75
+      - 17.75
+    - - 22.7466
+      - 17.8326
+    - - 22.7364
+      - 17.9146
+    - - 22.7194
+      - 17.9955
+    - - 22.6958
+      - 18.0747
+    - - 22.6658
+      - 18.1517
+    - - 22.6295
+      - 18.2259
+    - - 22.5872
+      - 18.2969
+    - - 22.5391
+      - 18.3642
+    - - 22.4857
+      - 18.4273
+    - - 22.4273
+      - 18.4857
+    - - 22.3642
+      - 18.5391
+    - - 22.2969
+      - 18.5872
+    - - 22.2259
+      - 18.6295
+    - - 22.1517
+      - 18.6658
+    - - 22.0747
+      - 18.6958
+    - - 21.9955
+      - 18.7194
+    - - 21.9146
+      - 18.7364
+    - - 21.8326
+      - 18.7466
+    - - 21.75
+      - 18.75
+  - - - 0.0
+      - 3.25
+    - - 11.75
+      - 3.25
+  - - - 22.75
+      - 1.0
+    - - 22.75
+      - 17.75
+  - - - 11.75
+      - 1.0
+    - - 11.7534
+      - 0.9174
+    - - 11.7636
+      - 0.8354
+    - - 11.7806
+      - 0.7545
+    - - 11.8042
+      - 0.6753
+    - - 11.8342
+      - 0.5983
+    - - 11.8705
+      - 0.5241
+    - - 11.9128
+      - 0.4531
+    - - 11.9609
+      - 0.3858
+    - - 12.0143
+      - 0.3227
+    - - 12.0727
+      - 0.2643
+    - - 12.1358
+      - 0.2109
+    - - 12.2031
+      - 0.1628
+    - - 12.2741
+      - 0.1205
+    - - 12.3483
+      - 0.0842
+    - - 12.4253
+      - 0.0542
+    - - 12.5045
+      - 0.0306
+    - - 12.5854
+      - 0.0136
+    - - 12.6674
+      - 0.0034
+    - - 12.75
+      - 0.0
+  - - - 12.75
+      - 0.0
+    - - 21.75
+      - 0.0
+  - - - 11.75
+      - 17.75
+    - - 11.7534
+      - 17.8326
+    - - 11.7636
+      - 17.9146
+    - - 11.7806
+      - 17.9955
+    - - 11.8042
+      - 18.0747
+    - - 11.8342
+      - 18.1517
+    - - 11.8705
+      - 18.2259
+    - - 11.9128
+      - 18.2969
+    - - 11.9609
+      - 18.3642
+    - - 12.0143
+      - 18.4273
+    - - 12.0727
+      - 18.4857
+    - - 12.1358
+      - 18.5391
+    - - 12.2031
+      - 18.5872
+    - - 12.2741
+      - 18.6295
+    - - 12.3483
+      - 18.6658
+    - - 12.4253
+      - 18.6958
+    - - 12.5045
+      - 18.7194
+    - - 12.5854
+      - 18.7364
+    - - 12.6674
+      - 18.7466
+    - - 12.75
+      - 18.75
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: /DVI_D2+
+    net: /DVI_D2+
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 4.5
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.35
+    y: 5.0
+  - reference: J5
+    pin: '3'
+    name: /DVI_D2-
+    net: /DVI_D2-
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 5.5
+  - reference: J5
+    pin: '4'
+    name: /DVI_D1+
+    net: /DVI_D1+
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 6.0
+  - reference: J5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.35
+    y: 6.5
+  - reference: J5
+    pin: '6'
+    name: /DVI_D1-
+    net: /DVI_D1-
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 7.0
+  - reference: J5
+    pin: '7'
+    name: /DVI_D0+
+    net: /DVI_D0+
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 7.5
+  - reference: J5
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.35
+    y: 8.0
+  - reference: J5
+    pin: '9'
+    name: /DVI_D0-
+    net: /DVI_D0-
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 8.5
+  - reference: J5
+    pin: '10'
+    name: /DVI_CK+
+    net: /DVI_CK+
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 9.0
+  - reference: J5
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.35
+    y: 9.5
+  - reference: J5
+    pin: '12'
+    name: /DVI_CK-
+    net: /DVI_CK-
+    description: PCB net, function unverified
+    side: front
+    x: 14.35
+    y: 10.0
+  - reference: J5
+    pin: '13'
+    name: unconnected-(J5-Pad13)
+    net: unconnected-(J5-Pad13)
+    description: No named connection in PCB
+    side: front
+    x: 14.35
+    y: 10.5
+  - reference: J5
+    pin: '14'
+    name: unconnected-(J5-Pad14)
+    net: unconnected-(J5-Pad14)
+    description: No named connection in PCB
+    side: front
+    x: 14.35
+    y: 11.0
+  - reference: J5
+    pin: '15'
+    name: unconnected-(J5-Pad15)
+    net: unconnected-(J5-Pad15)
+    description: No named connection in PCB
+    side: front
+    x: 14.35
+    y: 11.5
+  - reference: J5
+    pin: '16'
+    name: unconnected-(J5-Pad16)
+    net: unconnected-(J5-Pad16)
+    description: No named connection in PCB
+    side: front
+    x: 14.35
+    y: 12.0
+  - reference: J5
+    pin: '17'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.35
+    y: 12.5
+  - reference: J5
+    pin: '18'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.35
+    y: 13.0
+  - reference: J5
+    pin: '19'
+    name: unconnected-(J5-Pad19)
+    net: unconnected-(J5-Pad19)
+    description: No named connection in PCB
+    side: front
+    x: 14.35
+    y: 13.5
+  - reference: J5
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.25
+    y: 16.5
+  - reference: J5
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.15
+    y: 1.4
+  - reference: J5
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.25
+    y: 2.0
+  - reference: J5
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.15
+    y: 17.1
+  - reference: J1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.95
+    y: 12.75
+  - reference: J1
+    pin: '2'
+    name: /USB_D-
+    net: /USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.45
+    y: 10.25
+  - reference: J1
+    pin: '3'
+    name: /USB_D+
+    net: /USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.45
+    y: 8.25
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.95
+    y: 5.75
+# END generated CAD

@@ -1,0 +1,558 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_bluefruit_le_n_rf8001_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Bluefruit-LE-nRF8001-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-nRF8001-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-nRF8001-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Bluefruit LE nRF8001 v2
+project_file_path: Adafruit Bluefruit LE nRF8001 v2
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_bluefruit_le_n_rf8001
+taxonomy_7: current
+project_board: adafruit_bluefruit_le_n_rf8001
+project_board_name: Adafruit Bluefruit LE n RF8001
+project_board_url: https://github.com/adafruit/Adafruit-Bluefruit-LE-nRF8001-PCB/blob/master/Adafruit%20Bluefruit%20LE%20nRF8001%20v2.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5ac94866410514967cd3b9cedf85e86c37aeb63d7fde66155a7deef61ca84b09
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0872ae309b1d809c77d7eb9b6504bb0fd44d5c61e531a12cc324f30131939807
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C8
+    value: 1nF
+    footprint: working-import-fps:_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: C2
+    value: 15pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_15_pico_farad
+    candidate: null
+  - reference: C5
+    value: 1.8pF
+    footprint: working-import-fps:_0402MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_8_pico_farad
+    candidate: null
+  - reference: C6
+    value: 1.2pF
+    footprint: working-import-fps:_0402MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_2_pico_farad
+    candidate: null
+  - reference: C1
+    value: 15pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_15_pico_farad
+    candidate: null
+  - reference: Y1
+    value: 16MHz
+    footprint: working-import-fps:CRYSTAL_3.2X2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 22K
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: C9
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: MIC5225-3.3v
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C14
+    value: 15pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_15_pico_farad
+    candidate: null
+  - reference: U1
+    value: nRF8001
+    footprint: working-import-fps:QFN32_5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y2
+    value: FC-255 32.7680K-A3
+    footprint: working-import-fps:CRYSTAL_8X3.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L2
+    value: 5.6nH
+    footprint: working-import-fps:_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_5_6_nano_henry
+  - reference: C4
+    value: 0.1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C17
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 2.2nF
+    footprint: working-import-fps:_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_nano_farad
+    candidate: null
+  - reference: U3
+    value: 74HC4050D
+    footprint: working-import-fps:TSSOP16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB1
+    value: MMZ1608B121C
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L4
+    value: 10µH
+    footprint: working-import-fps:_0603
+    side: front
+    status: matched
+    oomp_id: electronic_inductor_0603_10_micro_henry
+    candidate: null
+  - reference: L1
+    value: 8.2nH
+    footprint: working-import-fps:_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_8_2_nano_henry
+  - reference: C11
+    value: 33nF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_33_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X10_ROUND70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: L3
+    value: 3.9nH
+    footprint: working-import-fps:_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_3_9_nano_henry
+  - reference: U$28
+    value: ''
+    footprint: working-import-fps:ANT_PCB_2.4GHZ_NRF8001_1.6MM_1OZ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C12
+    value: 0.1µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C10
+    value: 0.1uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C15
+    value: 1.5pF
+    footprint: working-import-fps:_0402MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_5_pico_farad
+    candidate: null
+  - reference: C13
+    value: 15pF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_15_pico_farad
+    candidate: null
+  - reference: L5
+    value: 15nH
+    footprint: working-import-fps:_0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_nano_henry
+  - reference: C16
+    value: 10µF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 27.94
+  height: 29.21
+  thickness: 1.6
+  origin:
+  - 196.0245
+  - 133.8961
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 26.67
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 2.54
+      - 29.21
+    - - 2.3302
+      - 29.2013
+    - - 2.1219
+      - 29.1754
+    - - 1.9165
+      - 29.1323
+    - - 1.7153
+      - 29.0724
+    - - 1.5197
+      - 28.9961
+    - - 1.3311
+      - 28.9039
+    - - 1.1508
+      - 28.7964
+    - - 0.9799
+      - 28.6744
+    - - 0.8197
+      - 28.5387
+    - - 0.6713
+      - 28.3903
+    - - 0.5356
+      - 28.2301
+    - - 0.4136
+      - 28.0592
+    - - 0.3061
+      - 27.8789
+    - - 0.2139
+      - 27.6903
+    - - 0.1376
+      - 27.4947
+    - - 0.0777
+      - 27.2935
+    - - 0.0346
+      - 27.0881
+    - - 0.0087
+      - 26.8798
+    - - 0.0
+      - 26.67
+  - - - 25.4
+      - 0.0
+    - - 25.6098
+      - 0.0087
+    - - 25.8181
+      - 0.0346
+    - - 26.0235
+      - 0.0777
+    - - 26.2247
+      - 0.1376
+    - - 26.4203
+      - 0.2139
+    - - 26.6089
+      - 0.3061
+    - - 26.7892
+      - 0.4136
+    - - 26.9601
+      - 0.5356
+    - - 27.1203
+      - 0.6713
+    - - 27.2687
+      - 0.8197
+    - - 27.4044
+      - 0.9799
+    - - 27.5264
+      - 1.1508
+    - - 27.6339
+      - 1.3311
+    - - 27.7261
+      - 1.5197
+    - - 27.8024
+      - 1.7153
+    - - 27.8623
+      - 1.9165
+    - - 27.9054
+      - 2.1219
+    - - 27.9313
+      - 2.3302
+    - - 27.94
+      - 2.54
+  - - - 25.4
+      - 29.21
+    - - 2.54
+      - 29.21
+  - - - 27.94
+      - 2.54
+    - - 27.94
+      - 26.67
+  - - - 27.94
+      - 26.67
+    - - 27.9313
+      - 26.8798
+    - - 27.9054
+      - 27.0881
+    - - 27.8623
+      - 27.2935
+    - - 27.8024
+      - 27.4947
+    - - 27.7261
+      - 27.6903
+    - - 27.6339
+      - 27.8789
+    - - 27.5264
+      - 28.0592
+    - - 27.4044
+      - 28.2301
+    - - 27.2687
+      - 28.3903
+    - - 27.1203
+      - 28.5387
+    - - 26.9601
+      - 28.6744
+    - - 26.7892
+      - 28.7964
+    - - 26.6089
+      - 28.9039
+    - - 26.4203
+      - 28.9961
+    - - 26.2247
+      - 29.0724
+    - - 26.0235
+      - 29.1323
+    - - 25.8181
+      - 29.1754
+    - - 25.6098
+      - 29.2013
+    - - 25.4
+      - 29.21
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 25.4
+    y: 6.35
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.54
+    y: 6.35
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 2.54
+    y: 26.67
+  - reference: JP1
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 5.08
+    y: 26.67
+  - reference: JP1
+    pin: '3'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 7.62
+    y: 26.67
+  - reference: JP1
+    pin: '4'
+    name: REQN
+    net: REQN
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 26.67
+  - reference: JP1
+    pin: '5'
+    name: RDYN
+    net: RDYN
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 26.67
+  - reference: JP1
+    pin: '6'
+    name: ACTIVE
+    net: ACTIVE
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 26.67
+  - reference: JP1
+    pin: '7'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 17.78
+    y: 26.67
+  - reference: JP1
+    pin: '8'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 26.67
+  - reference: JP1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.86
+    y: 26.67
+  - reference: JP1
+    pin: '10'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.4
+    y: 26.67
+# END generated CAD

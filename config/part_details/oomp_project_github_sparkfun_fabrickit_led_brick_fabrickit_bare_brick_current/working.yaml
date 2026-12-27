@@ -1,0 +1,643 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: fabrickit_led_brick
+project_github_user: sparkfun
+project_github_repository: Fabrickit_LED_Brick
+project_github_url: https://github.com/sparkfun/Fabrickit_LED_Brick
+project_git_url: https://github.com/sparkfun/Fabrickit_LED_Brick.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: Fabrickit-Bare-Brick
+project_file_path: Hardware/Fabrickit-Bare-Brick
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: fabrickit_bare_brick
+taxonomy_7: current
+project_board: fabrickit_bare_brick
+project_board_name: Fabrickit Bare Brick
+project_board_url: https://github.com/sparkfun/Fabrickit_LED_Brick/blob/master/Hardware/Fabrickit-Bare-Brick.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10412'
+  title: Fabrickit LED Brick
+  product_url: https://www.sparkfun.com/products/10412
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4ba286262ac0c16380befedbe2ecdad07262034f93e8a5129bacf95ece83f44b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 680b4e103156426b1f3f2891f01fa1c7fbc396da11a43e969890233601857be0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: FKIT-RIBBON_CONNECTOR-2MM_L_REV2
+    footprint: working-import-fps:FKIT-RIBBON_CONNECTOR_03_2MM_L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: FKIT-RIBBON_CONNECTOR-2MM_R_REV2
+    footprint: working-import-fps:FKIT-RIBBON_CONNECTOR_03_2MM_R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: ''
+    footprint: working-import-fps:FKIT-LED-1206_NO_CREAM
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: J4
+    value: FKIT-RIBBON_CONNECTOR-2MM_R_REV2
+    footprint: working-import-fps:FKIT-RIBBON_CONNECTOR_03_2MM_R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: FKIT-RIBBON_CONNECTOR-2MM_L_REV2
+    footprint: working-import-fps:FKIT-RIBBON_CONNECTOR_03_2MM_L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: ''
+    footprint: working-import-fps:LED3MM-NS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 6.35
+    - - 4.572
+      - 6.35
+  - - - 0.0
+      - 13.97
+    - - 0.0
+      - 6.35
+  - - - 4.572
+      - 13.97
+    - - 0.0
+      - 13.97
+  - - - 4.572
+      - 13.97
+    - - 4.572
+      - 13.97
+    - - 4.7188
+      - 13.9761
+    - - 4.8646
+      - 13.9942
+    - - 5.0085
+      - 14.0244
+    - - 5.1493
+      - 14.0663
+    - - 5.2862
+      - 14.1198
+    - - 5.4182
+      - 14.1843
+    - - 5.5445
+      - 14.2595
+    - - 5.6641
+      - 14.3449
+    - - 5.7762
+      - 14.4399
+    - - 5.8801
+      - 14.5438
+    - - 5.9751
+      - 14.6559
+    - - 6.0605
+      - 14.7755
+    - - 6.1357
+      - 14.9018
+    - - 6.2002
+      - 15.0338
+    - - 6.2537
+      - 15.1707
+    - - 6.2956
+      - 15.3115
+    - - 6.3258
+      - 15.4554
+    - - 6.3439
+      - 15.6012
+    - - 6.35
+      - 15.748
+    - - 6.35
+      - 15.748
+  - - - 6.35
+      - 0.0
+    - - 13.97
+      - 0.0
+  - - - 6.35
+      - 4.572
+    - - 6.35
+      - 4.572
+    - - 6.3439
+      - 4.7188
+    - - 6.3258
+      - 4.8646
+    - - 6.2956
+      - 5.0085
+    - - 6.2537
+      - 5.1493
+    - - 6.2002
+      - 5.2862
+    - - 6.1357
+      - 5.4182
+    - - 6.0605
+      - 5.5445
+    - - 5.9751
+      - 5.6641
+    - - 5.8801
+      - 5.7762
+    - - 5.7762
+      - 5.8801
+    - - 5.6641
+      - 5.9751
+    - - 5.5445
+      - 6.0605
+    - - 5.4182
+      - 6.1357
+    - - 5.2862
+      - 6.2002
+    - - 5.1493
+      - 6.2537
+    - - 5.0085
+      - 6.2956
+    - - 4.8646
+      - 6.3258
+    - - 4.7188
+      - 6.3439
+    - - 4.572
+      - 6.35
+    - - 4.572
+      - 6.35
+  - - - 6.35
+      - 4.572
+    - - 6.35
+      - 0.0
+  - - - 6.35
+      - 20.32
+    - - 6.35
+      - 15.748
+  - - - 13.97
+      - 0.0
+    - - 13.97
+      - 4.572
+  - - - 13.97
+      - 15.748
+    - - 13.97
+      - 20.32
+  - - - 13.97
+      - 15.748
+    - - 13.97
+      - 15.748
+    - - 13.9761
+      - 15.6012
+    - - 13.9942
+      - 15.4554
+    - - 14.0244
+      - 15.3115
+    - - 14.0663
+      - 15.1707
+    - - 14.1198
+      - 15.0338
+    - - 14.1843
+      - 14.9018
+    - - 14.2595
+      - 14.7755
+    - - 14.3449
+      - 14.6559
+    - - 14.4399
+      - 14.5438
+    - - 14.5438
+      - 14.4399
+    - - 14.6559
+      - 14.3449
+    - - 14.7755
+      - 14.2595
+    - - 14.9018
+      - 14.1843
+    - - 15.0338
+      - 14.1198
+    - - 15.1707
+      - 14.0663
+    - - 15.3115
+      - 14.0244
+    - - 15.4554
+      - 13.9942
+    - - 15.6012
+      - 13.9761
+    - - 15.748
+      - 13.97
+    - - 15.748
+      - 13.97
+  - - - 13.97
+      - 20.32
+    - - 6.35
+      - 20.32
+  - - - 15.748
+      - 6.35
+    - - 15.748
+      - 6.35
+    - - 15.6012
+      - 6.3439
+    - - 15.4554
+      - 6.3258
+    - - 15.3115
+      - 6.2956
+    - - 15.1707
+      - 6.2537
+    - - 15.0338
+      - 6.2002
+    - - 14.9018
+      - 6.1357
+    - - 14.7755
+      - 6.0605
+    - - 14.6559
+      - 5.9751
+    - - 14.5438
+      - 5.8801
+    - - 14.4399
+      - 5.7762
+    - - 14.3449
+      - 5.6641
+    - - 14.2595
+      - 5.5445
+    - - 14.1843
+      - 5.4182
+    - - 14.1198
+      - 5.2862
+    - - 14.0663
+      - 5.1493
+    - - 14.0244
+      - 5.0085
+    - - 13.9942
+      - 4.8646
+    - - 13.9761
+      - 4.7188
+    - - 13.97
+      - 4.572
+    - - 13.97
+      - 4.572
+  - - - 15.748
+      - 6.35
+    - - 20.32
+      - 6.35
+  - - - 20.32
+      - 6.35
+    - - 20.32
+      - 13.97
+  - - - 20.32
+      - 13.97
+    - - 15.748
+      - 13.97
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 6.985
+    y: 13.335
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 13.335
+    y: 6.985
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: P1A
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.302
+    y: 8.16
+  - reference: J1
+    pin: P1B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.302
+    y: 8.16
+  - reference: J1
+    pin: P1C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.302
+    y: 8.16
+  - reference: J1
+    pin: P2A
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 5.302
+    y: 10.16
+  - reference: J1
+    pin: P2B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.302
+    y: 10.16
+  - reference: J1
+    pin: P2C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.302
+    y: 10.16
+  - reference: J1
+    pin: P3A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.302
+    y: 12.16
+  - reference: J1
+    pin: P3B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.302
+    y: 12.16
+  - reference: J1
+    pin: P3C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.302
+    y: 12.16
+  - reference: J3
+    pin: P1A
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.16
+    y: 15.018
+  - reference: J3
+    pin: P1B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.16
+    y: 17.018
+  - reference: J3
+    pin: P1C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.16
+    y: 19.018
+  - reference: J3
+    pin: P2A
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 15.018
+  - reference: J3
+    pin: P2B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 17.018
+  - reference: J3
+    pin: P2C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 19.018
+  - reference: J3
+    pin: P3A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.16
+    y: 15.018
+  - reference: J3
+    pin: P3B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.16
+    y: 17.018
+  - reference: J3
+    pin: P3C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.16
+    y: 19.018
+  - reference: J4
+    pin: P1A
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.16
+    y: 5.302
+  - reference: J4
+    pin: P1B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.16
+    y: 3.302
+  - reference: J4
+    pin: P1C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.16
+    y: 1.302
+  - reference: J4
+    pin: P2A
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 5.302
+  - reference: J4
+    pin: P2B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 3.302
+  - reference: J4
+    pin: P2C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 1.302
+  - reference: J4
+    pin: P3A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.16
+    y: 5.302
+  - reference: J4
+    pin: P3B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.16
+    y: 3.302
+  - reference: J4
+    pin: P3C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.16
+    y: 1.302
+  - reference: J2
+    pin: P1A
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.018
+    y: 12.16
+  - reference: J2
+    pin: P1B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.018
+    y: 12.16
+  - reference: J2
+    pin: P1C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.018
+    y: 12.16
+  - reference: J2
+    pin: P2A
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 15.018
+    y: 10.16
+  - reference: J2
+    pin: P2B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.018
+    y: 10.16
+  - reference: J2
+    pin: P2C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.018
+    y: 10.16
+  - reference: J2
+    pin: P3A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.018
+    y: 8.16
+  - reference: J2
+    pin: P3B
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.018
+    y: 8.16
+  - reference: J2
+    pin: P3C
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.018
+    y: 8.16
+# END generated CAD

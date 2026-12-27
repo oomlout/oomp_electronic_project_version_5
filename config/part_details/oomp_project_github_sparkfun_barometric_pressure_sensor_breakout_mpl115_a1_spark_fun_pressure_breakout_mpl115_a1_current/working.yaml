@@ -1,0 +1,163 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: barometric_pressure_sensor_breakout_mpl115_a1
+project_github_user: sparkfun
+project_github_repository: Barometric_Pressure_Sensor_Breakout-MPL115A1
+project_github_url: https://github.com/sparkfun/Barometric_Pressure_Sensor_Breakout-MPL115A1
+project_git_url: https://github.com/sparkfun/Barometric_Pressure_Sensor_Breakout-MPL115A1.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Pressure_Breakout-MPL115A1
+project_file_path: Hardware/SparkFun_Pressure_Breakout-MPL115A1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_pressure_breakout_mpl115_a1
+taxonomy_7: current
+project_board: spark_fun_pressure_breakout_mpl115_a1
+project_board_name: Spark Fun Pressure Breakout MPL115 A1
+project_board_url: https://github.com/sparkfun/Barometric_Pressure_Sensor_Breakout-MPL115A1/blob/master/Hardware/SparkFun_Pressure_Breakout-MPL115A1.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: de79753eaa1f96cf1fc91f810e3bb34ab352c65e80aa2314ec65f60b4643afe3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b6cf21d99c35f5f7d8c293e0b45eed68f034df31f15cf178ebcce93a3a6ae25b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 1uF
+    footprint: 0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: 0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: 1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: U1
+    value: MPL115A
+    footprint: LGA8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 142.1511
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 17.78
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 17.78
+      - 12.7
+  - - - 17.78
+      - 12.7
+    - - 0.0
+      - 12.7
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SHDN
+    net: SHDN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP1
+    pin: '2'
+    name: CSN
+    net: CSN
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 11.43
+  - reference: JP1
+    pin: '3'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 11.43
+  - reference: JP1
+    pin: '4'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 11.43
+  - reference: JP1
+    pin: '5'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 11.43
+  - reference: JP1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 11.43
+  - reference: JP1
+    pin: '7'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 11.43
+# END generated CAD

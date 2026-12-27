@@ -1,0 +1,744 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: music_instrument_shield
+project_github_user: sparkfun
+project_github_repository: Music_Instrument_Shield
+project_github_url: https://github.com/sparkfun/Music_Instrument_Shield
+project_git_url: https://github.com/sparkfun/Music_Instrument_Shield.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Music_Instrument_Shield
+project_file_path: Hardware/SparkFun_Music_Instrument_Shield
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U2 is the Arduino Duemilanove interface. 7 of its 28 positions have a board net.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_music_instrument_shield
+taxonomy_7: current
+project_board: spark_fun_music_instrument_shield
+project_board_name: Spark Fun Music Instrument Shield
+project_board_url: https://github.com/sparkfun/Music_Instrument_Shield/blob/master/Hardware/SparkFun_Music_Instrument_Shield.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '10587'
+  title: SparkFun Music Instrument Shield
+  product_url: https://www.sparkfun.com/products/10587
+connector_overrides:
+  U2:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: Board net ARST to S2.3
+      3.3V:
+        name: 3.3V
+        description: Unused on this board
+      5V:
+        name: 5V
+        description: Board net VCC
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Unused on this board
+      A0:
+        name: A0
+        description: Unused on this board
+      A1:
+        name: A1
+        description: Unused on this board
+      A2:
+        name: A2
+        description: Unused on this board
+      A3:
+        name: A3
+        description: Unused on this board
+      A4:
+        name: A4
+        description: Unused on this board
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: Unused on this board
+      TX:
+        name: TX
+        description: Unused on this board
+      D2:
+        name: D2
+        description: Unused on this board
+      D3:
+        name: D3
+        description: To SJ2.1 via N$13
+      D4:
+        name: D4
+        description: To SJ1.1 via N$7
+      D5:
+        name: D5
+        description: Unused on this board
+      D6:
+        name: D6
+        description: Unused on this board
+      D7:
+        name: D7
+        description: Unused on this board
+      D8:
+        name: D8
+        description: Unused on this board
+      D9:
+        name: D9
+        description: Unused on this board
+      D10:
+        name: D10
+        description: Unused on this board
+      D11:
+        name: D11
+        description: Unused on this board
+      D12:
+        name: D12
+        description: Unused on this board
+      D13:
+        name: D13
+        description: Unused on this board
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: Unused on this board
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4e6275cab07c889b9dbfbf6c66238a8e0bc2a243fdb59d447abf4356679e22bb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 81b8778416d0cda200fd5e69cdc152bfea6c00821b308f459db06157755abb86
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R4
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: U4
+    value: 1.8V
+    footprint: working-import-fps:SC70
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 10nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: C15
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C16
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: JP3
+    value: External Speaker
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C11
+    value: 10nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: Q1
+    value: 12.288MHz
+    footprint: working-import-fps:CRYSTAL-SMD-5X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '20'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C14
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C12
+    value: 47nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_nano_farad
+    candidate: null
+  - reference: R7
+    value: '20'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_20_ohm
+    candidate: null
+  - reference: C4
+    value: 470pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_470_pico_farad
+    candidate: null
+  - reference: U2
+    value: ARDUINO_SHIELD
+    footprint: working-import-fps:DUEMILANOVE_SHIELD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: U1
+    value: 3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R14
+    value: 1K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C13
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: S2
+    value: Reset
+    footprint: working-import-fps:TACTILE_SWITCH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: LED1
+    value: Power
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C9
+    value: 1.0uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 1M
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000000_ohm
+    candidate: null
+  - reference: R12
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: U5
+    value: ''
+    footprint: working-import-fps:AUDIO-JACK-3.5MM-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R13
+    value: 1K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C8
+    value: 22pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: R11
+    value: 100k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: U3
+    value: VS1053
+    footprint: working-import-fps:LQFP-48
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '10'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10_ohm
+    candidate: null
+  - reference: C3
+    value: 22pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: R8
+    value: '330'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  status: ready
+  width: 53.34
+  height: 59.69
+  thickness: 1.6
+  origin:
+  - 183.3245
+  - 118.6561
+  outline:
+  - - - 0.0
+      - 3.81
+    - - 1.27
+      - 2.54
+  - - - 0.0
+      - 57.15
+    - - 0.0
+      - 3.81
+  - - - 1.27
+      - 2.54
+    - - 12.7
+      - 2.54
+  - - - 2.54
+      - 59.69
+    - - 0.0
+      - 57.15
+  - - - 12.7
+      - 2.54
+    - - 15.24
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 48.26
+      - 0.0
+  - - - 48.26
+      - 0.0
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 2.54
+    - - 53.34
+      - 2.54
+  - - - 50.8
+      - 59.69
+    - - 2.54
+      - 59.69
+  - - - 53.34
+      - 2.54
+    - - 53.34
+      - 57.15
+  - - - 53.34
+      - 57.15
+    - - 50.8
+      - 59.69
+  holes:
+  - reference: U2
+    role: locating
+    x: 2.54
+    y: 53.34
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U2
+    role: locating
+    x: 45.72
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 26.67
+    y: 56.19
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 26.67
+    y: 49.19
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: GBUF
+    net: GBUF
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 58.42
+  - reference: JP3
+    pin: '2'
+    name: RIGHT
+    net: RIGHT
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 58.42
+  - reference: JP3
+    pin: '3'
+    name: LEFT
+    net: LEFT
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 58.42
+  - reference: U2
+    pin: 3.3V
+    name: 3.3V
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 33.02
+  - reference: U2
+    pin: 5V
+    name: 5V
+    net: VCC
+    description: Board net VCC
+    side: front
+    x: 50.8
+    y: 30.48
+  - reference: U2
+    pin: A0
+    name: A0
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 17.78
+  - reference: U2
+    pin: A1
+    name: A1
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 15.24
+  - reference: U2
+    pin: A2
+    name: A2
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 12.7
+  - reference: U2
+    pin: A3
+    name: A3
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 10.16
+  - reference: U2
+    pin: A4
+    name: A4
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 7.62
+  - reference: U2
+    pin: A5
+    name: A5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 5.08
+  - reference: U2
+    pin: AREF
+    name: AREF
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 44.45
+  - reference: U2
+    pin: D2
+    name: D2
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: U2
+    pin: D3
+    name: D3
+    net: N$13
+    description: To SJ2.1 via N$13
+    side: front
+    x: 2.54
+    y: 12.7
+  - reference: U2
+    pin: D4
+    name: D4
+    net: N$7
+    description: To SJ1.1 via N$7
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: U2
+    pin: D5
+    name: D5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: U2
+    pin: D6
+    name: D6
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 20.32
+  - reference: U2
+    pin: D7
+    name: D7
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 22.86
+  - reference: U2
+    pin: D8
+    name: D8
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 26.67
+  - reference: U2
+    pin: D9
+    name: D9
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 29.21
+  - reference: U2
+    pin: D10
+    name: D10
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 31.75
+  - reference: U2
+    pin: D11
+    name: D11
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 34.29
+  - reference: U2
+    pin: D12
+    name: D12
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 36.83
+  - reference: U2
+    pin: D13
+    name: D13
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 39.37
+  - reference: U2
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 50.8
+    y: 27.94
+  - reference: U2
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 50.8
+    y: 25.4
+  - reference: U2
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 2.54
+    y: 41.91
+  - reference: U2
+    pin: RES
+    name: RESET
+    net: ARST
+    description: Board net ARST to S2.3
+    side: front
+    x: 50.8
+    y: 35.56
+  - reference: U2
+    pin: RX
+    name: RX
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: U2
+    pin: TX
+    name: TX
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 2.54
+    y: 7.62
+  - reference: U2
+    pin: VIN
+    name: VIN
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 50.8
+    y: 22.86
+# END generated CAD

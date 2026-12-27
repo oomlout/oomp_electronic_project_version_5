@@ -1,0 +1,429 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: audio_sound_breakout_wtv020_sd
+project_github_user: sparkfun
+project_github_repository: Audio-Sound_Breakout-WTV020SD
+project_github_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD
+project_git_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: Audio-Sound_Breakout-v10
+project_file_path: hardware/Audio-Sound_Breakout-v10
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U1 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and MISO respectively. CD1 and CD2
+  are grounded shield contacts on this design.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: audio_sound_breakout
+taxonomy_7: current
+project_board: audio_sound_breakout
+project_board_name: Audio Sound Breakout
+project_board_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD/blob/master/hardware/Audio-Sound_Breakout-v10.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      CD2:
+        name: GND
+        description: Grounded shield pad
+      CD1:
+        name: GND
+        description: Grounded shield pad
+      GND3:
+        name: GND
+        description: Grounded shield pad
+      GND1:
+        name: GND
+        description: Grounded shield pad
+      '1':
+        name: NC
+        description: No connection on this board
+      '2':
+        name: CS
+        description: Card select
+      '3':
+        name: MOSI
+        description: SPI data into the card
+      '4':
+        name: 3V3
+        description: Card supply, 3.3 V
+      '5':
+        name: SCK
+        description: SPI clock to the card
+      '6':
+        name: GND
+        description: Card ground
+      '7':
+        name: MISO
+        description: SPI data out of the card
+      '8':
+        name: RSV
+        description: Reserved contact, unused
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e87246f7fc19c911b175e0dcb3aeda6c0179a31a2e0731490b731304983d930c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4402ed38588def54dcf799b4faf6e1ae96e717016bf5f72a6c646abf95386d0b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:JST-2-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: WTV020SD-20S
+    footprint: working-import-fps:SSOP_20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MIC5219-3.3YM5
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 15k
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_15000_ohm
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: microSD socket
+    footprint: working-import-fps:MICRO-SD-SOCKET-PP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: MMBT2222A
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R1
+    value: '150'
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_150_ohm
+    candidate: null
+  - reference: C3
+    value: 1nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 39.37
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 128.8161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 39.37
+  - - - 0.0
+      - 39.37
+    - - 20.32
+      - 39.37
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 39.37
+    - - 20.32
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.43
+    y: 31.86
+  - reference: JP3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.43
+    y: 31.86
+  - reference: U1
+    pin: '1'
+    name: NC
+    net: ''
+    description: No connection on this board
+    side: front
+    x: 7.57
+    y: 5.81
+  - reference: U1
+    pin: '2'
+    name: CS
+    net: SDCS
+    description: Card select
+    side: front
+    x: 8.67
+    y: 6.21
+  - reference: U1
+    pin: '3'
+    name: MOSI
+    net: SDDI
+    description: SPI data into the card
+    side: front
+    x: 9.77
+    y: 5.81
+  - reference: U1
+    pin: '4'
+    name: 3V3
+    net: 3.3V
+    description: Card supply, 3.3 V
+    side: front
+    x: 10.87
+    y: 5.61
+  - reference: U1
+    pin: '5'
+    name: SCK
+    net: SDCK
+    description: SPI clock to the card
+    side: front
+    x: 11.97
+    y: 5.81
+  - reference: U1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Card ground
+    side: front
+    x: 13.07
+    y: 5.61
+  - reference: U1
+    pin: '7'
+    name: MISO
+    net: SDDO
+    description: SPI data out of the card
+    side: front
+    x: 14.17
+    y: 5.81
+  - reference: U1
+    pin: '8'
+    name: RSV
+    net: ''
+    description: Reserved contact, unused
+    side: front
+    x: 15.27
+    y: 5.81
+  - reference: U1
+    pin: CD1
+    name: GND
+    net: GND
+    description: Grounded shield pad
+    side: front
+    x: 14.46
+    y: 16.11
+  - reference: U1
+    pin: CD2
+    name: GND
+    net: GND
+    description: Grounded shield pad
+    side: front
+    x: 8.76
+    y: 16.11
+  - reference: U1
+    pin: GND1
+    name: GND
+    net: GND
+    description: Grounded shield pad
+    side: front
+    x: 2.91
+    y: 1.96
+  - reference: U1
+    pin: GND3
+    name: GND
+    net: GND
+    description: Grounded shield pad
+    side: front
+    x: 16.06
+    y: 2.96
+  - reference: JP2
+    pin: '1'
+    name: PWM
+    net: PWM
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 17.78
+  - reference: JP2
+    pin: '2'
+    name: NC
+    net: NC
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 20.32
+  - reference: JP2
+    pin: '3'
+    name: SPK-
+    net: SPK-
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 22.86
+  - reference: JP2
+    pin: '4'
+    name: SPK+
+    net: SPK+
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 25.4
+  - reference: JP2
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 19.05
+    y: 27.94
+  - reference: JP2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 30.48
+  - reference: JP2
+    pin: '7'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 33.02
+  - reference: JP1
+    pin: '1'
+    name: PREV
+    net: PREV
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 17.78
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 20.32
+  - reference: JP1
+    pin: '3'
+    name: DCLK
+    net: DCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 22.86
+  - reference: JP1
+    pin: '4'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 25.4
+  - reference: JP1
+    pin: '5'
+    name: BUSY
+    net: BUSY
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 27.94
+  - reference: JP1
+    pin: '6'
+    name: PLAY
+    net: PLAY
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 30.48
+  - reference: JP1
+    pin: '7'
+    name: NEXT
+    net: NEXT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 33.02
+# END generated CAD

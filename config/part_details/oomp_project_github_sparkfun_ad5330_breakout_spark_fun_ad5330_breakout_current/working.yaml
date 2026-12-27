@@ -1,0 +1,285 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: ad5330_breakout
+project_github_user: sparkfun
+project_github_repository: AD5330_Breakout
+project_github_url: https://github.com/sparkfun/AD5330_Breakout
+project_git_url: https://github.com/sparkfun/AD5330_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_AD5330_Breakout
+project_file_path: Hardware/SparkFun_AD5330_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_ad5330_breakout
+taxonomy_7: current
+project_board: spark_fun_ad5330_breakout
+project_board_name: Spark Fun AD5330 Breakout
+project_board_url: https://github.com/sparkfun/AD5330_Breakout/blob/master/Hardware/SparkFun_AD5330_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '12082'
+  title: SparkFun AD5330 Breakout
+  product_url: https://www.sparkfun.com/products/12082
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d3fb7f14b86e07ac2a1cae664075878ca8ce768370a3934bf38e222e049a867b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: baff2d1c9fda79a57e245ed11ec097c27c4a28df2c5a9acab90fe3581eaa470d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+  - reference: JP9
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP6
+    value: ''
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: U1
+    value: AD5330
+    footprint: working-import-fps:TSSOP20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X07
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 27.94
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 134.5311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 0.0
+      - 27.94
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 27.94
+  - - - 20.32
+      - 27.94
+    - - 0.0
+      - 27.94
+  holes: []
+  pins:
+  - reference: JP9
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP9
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP6
+    pin: '1'
+    name: DB7
+    net: DB7
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: JP6
+    pin: '2'
+    name: DB6
+    net: DB6
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: JP6
+    pin: '3'
+    name: DB5
+    net: DB5
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: JP6
+    pin: '4'
+    name: DB4
+    net: DB4
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: JP6
+    pin: '5'
+    name: DB3
+    net: DB3
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: JP6
+    pin: '6'
+    name: DB2
+    net: DB2
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: JP6
+    pin: '7'
+    name: DB1
+    net: DB1
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: JP6
+    pin: '8'
+    name: DB0
+    net: DB0
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 26.67
+  - reference: JP8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: JP8
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: JP7
+    pin: '1'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: JP7
+    pin: '2'
+    name: WR
+    net: WR
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: JP7
+    pin: '3'
+    name: LDAC
+    net: LDAC
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: JP7
+    pin: '4'
+    name: CLR
+    net: CLR
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: JP7
+    pin: '5'
+    name: PD
+    net: PD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: JP7
+    pin: '6'
+    name: BUF
+    net: BUF
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: JP7
+    pin: '7'
+    name: GAIN
+    net: GAIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 26.67
+# END generated CAD

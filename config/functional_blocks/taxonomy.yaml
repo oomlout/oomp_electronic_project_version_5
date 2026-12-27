@@ -1,0 +1,62 @@
+# Family paths. Regexes screen BOM values, footprint names and symbol identifiers.
+power_supply:
+  linear_regulator: 'AP2112|MIC52\d\d|LM1117|AMS1117|MCP170[02]|XC62|LINEAR_VOLTAGE_REGULATOR|V_REG_LDO'
+  switching_converter: 'TPS6[12]|MT3608|LM2596|BUCK_CONVERTER|BOOST_CONVERTER'
+  rail_selector: 'JUMPER.*3[_-]|SOLDERJUMPER_3'
+  bypass: null
+protection:
+  transient_suppression: 'PRTR5|PESD|USBLC|ESD_PROTECTION|TVS_DIODE'
+  overcurrent: 'PPTC|PTC-|POLYFUSE|RESETTABLE_FUSE'
+  polarity: 'REVERSE_POLARITY|IDEAL_DIODE'
+battery:
+  charger: 'MCP738|BQ24|BQ25|TP4056|LIPO_CHARGER'
+  fuel_gauge: 'MAX1704|LC709203|BQ274'
+controller:
+  microcontroller: 'ATMEGA|ATTINY|ATSAM|RP2040|RP2350|STM32|ESP32|MICROCONTROLLER'
+  programmable_logic: 'FPGA|ICE40|XC95'
+programming:
+  debug_port: 'ICSP|AVR_SPI_PRG|JTAG|SWDIO|CORTEX_DEBUG|SWD_HEADER'
+  reset: 'RESET|RST_SWITCH'
+clock:
+  crystal: 'CRYSTAL|XTAL|RESONATOR'
+  realtime: 'DS3231|DS1307|PCF8523|REAL_TIME_CLOCK'
+communication:
+  usb_uart: 'FT23[12]|CH340|CP210|USB_TO_SERIAL'
+  radio: 'XBEE|RFM[69]|NRF24|SX127|LORA|ESP-WROOM'
+  ethernet: 'W5500|ENC28J60|LAN87'
+  can_bus: 'MCP25[15]|SN65HVD23'
+  usb_filter: null
+  handshake: null
+level_translation:
+  mosfet: 'BSS138|PCA9306'
+  integrated: 'TXB01|TXS01|74LVC[12]T|LEVEL_TRANSLATOR'
+sensor:
+  motion: 'ADXL|BNO0|LSM[69]|LIS[23]|MPU[69]|MMA8|ICM20'
+  environmental: 'BME[26]|BMP[1352]|SHT[34]|SI7021|AHT[12]|TMP10'
+  optical: 'VCNL|VEML|TSL25|APDS|VL53'
+  current: 'INA2[0-9]|ACS7'
+drive:
+  motor: 'TB6612|DRV88|L293|L298|A4988|MOTOR_DRIVER'
+  relay: 'RELAY|G5LE|G5V-'
+indicator:
+  activity: null
+  status: 'LED|NEOPIXEL|WS281|SK6812'
+connector:
+  usb: 'USB[_ -]?[CAB]|USB[_ -]?MICRO|MICRO[_ -]?USB|USB[_ -]?MINI|4UCONN_20329'
+  header: 'HEADER|1X0[45678]|2X0[345]|01X0[45678]'
+  i2c: 'STEMMA|QWIIC|JST_SH4'
+input:
+  switch: 'SWITCH|KMR2|EVQ-Q2|TACTILE'
+  touch: 'MPR121|CAP118|AT42QT'
+display:
+  panel: 'OLED|LCD|ILI93|ST77|SSD130|EPAPER'
+audio:
+  amplifier: 'PAM83|MAX983|AUDIO_AMPLIFIER'
+  microphone: 'MICROPHONE|ICS-43434|SPH064'
+memory:
+  flash: 'W25Q|GD25Q|AT25SF|FLASH_MEMORY'
+  removable: 'MICROSD|MICRO_SD|SDCARD'
+  eeprom: '24LC|24AA|EEPROM'
+analog:
+  converter: 'ADS1[01]|MCP3[02]|MCP47|ADC1[02]'
+  amplifier: 'LMV?358|MCP60|OP_AMP'

@@ -1,0 +1,441 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: atx_power_connector_breakout
+project_github_user: sparkfun
+project_github_repository: ATX_Power_Connector_Breakout
+project_github_url: https://github.com/sparkfun/ATX_Power_Connector_Breakout
+project_git_url: https://github.com/sparkfun/ATX_Power_Connector_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: ATX_Power_Connector_Breakout
+project_file_path: Hardware/ATX_Power_Connector_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: atx_power_connector_breakout
+taxonomy_7: current
+project_board: atx_power_connector_breakout
+project_board_name: ATX Power Connector Breakout
+project_board_url: https://github.com/sparkfun/ATX_Power_Connector_Breakout/blob/master/Hardware/ATX_Power_Connector_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d54ca75f0b9a2707e839c5e200bfa70d3f229add1244bdfcfc9444a9608ba01d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b30d6cc644c2fbe360fa0d5ef37fd57d31fb3aeab2b44eb9f46bc566478ed48d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: ATX_POWER_CONNECTOR0
+    value: COMPUTER_PERIPHERAL_POWERRA-VT
+    footprint: working-import-fps:COMPUTER-PERIPHERAL-POWER-RA-VT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:1X04_SMD_RA_MALE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X04
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 34.29
+  height: 33.655
+  thickness: 1.6
+  origin:
+  - 192.8495
+  - 131.6736
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 31.115
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 0.0
+    - - 31.75
+      - 0.0
+  - - - 2.54
+      - 33.655
+    - - 2.3302
+      - 33.6463
+    - - 2.1219
+      - 33.6204
+    - - 1.9165
+      - 33.5773
+    - - 1.7153
+      - 33.5174
+    - - 1.5197
+      - 33.4411
+    - - 1.3311
+      - 33.3489
+    - - 1.1508
+      - 33.2414
+    - - 0.9799
+      - 33.1194
+    - - 0.8197
+      - 32.9837
+    - - 0.6713
+      - 32.8353
+    - - 0.5356
+      - 32.6751
+    - - 0.4136
+      - 32.5042
+    - - 0.3061
+      - 32.3239
+    - - 0.2139
+      - 32.1353
+    - - 0.1376
+      - 31.9397
+    - - 0.0777
+      - 31.7385
+    - - 0.0346
+      - 31.5331
+    - - 0.0087
+      - 31.3248
+    - - 0.0
+      - 31.115
+  - - - 2.54
+      - 33.655
+    - - 31.75
+      - 33.655
+  - - - 31.75
+      - 0.0
+    - - 31.9598
+      - 0.0087
+    - - 32.1681
+      - 0.0346
+    - - 32.3735
+      - 0.0777
+    - - 32.5747
+      - 0.1376
+    - - 32.7703
+      - 0.2139
+    - - 32.9589
+      - 0.3061
+    - - 33.1392
+      - 0.4136
+    - - 33.3101
+      - 0.5356
+    - - 33.4703
+      - 0.6713
+    - - 33.6187
+      - 0.8197
+    - - 33.7544
+      - 0.9799
+    - - 33.8764
+      - 1.1508
+    - - 33.9839
+      - 1.3311
+    - - 34.0761
+      - 1.5197
+    - - 34.1524
+      - 1.7153
+    - - 34.2123
+      - 1.9165
+    - - 34.2554
+      - 2.1219
+    - - 34.2813
+      - 2.3302
+    - - 34.29
+      - 2.54
+  - - - 34.29
+      - 31.115
+    - - 34.2813
+      - 31.3248
+    - - 34.2554
+      - 31.5331
+    - - 34.2123
+      - 31.7385
+    - - 34.1524
+      - 31.9397
+    - - 34.0761
+      - 32.1353
+    - - 33.9839
+      - 32.3239
+    - - 33.8764
+      - 32.5042
+    - - 33.7544
+      - 32.6751
+    - - 33.6187
+      - 32.8353
+    - - 33.4703
+      - 32.9837
+    - - 33.3101
+      - 33.1194
+    - - 33.1392
+      - 33.2414
+    - - 32.9589
+      - 33.3489
+    - - 32.7703
+      - 33.4411
+    - - 32.5747
+      - 33.5174
+    - - 32.3735
+      - 33.5773
+    - - 32.1681
+      - 33.6204
+    - - 31.9598
+      - 33.6463
+    - - 31.75
+      - 33.655
+  - - - 34.29
+      - 31.115
+    - - 34.29
+      - 2.54
+  holes:
+  - reference: H2
+    role: locating
+    x: 4.445
+    y: 30.988
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 29.845
+    y: 30.988
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: ATX_POWER_CONNECTOR0
+    role: locating
+    x: 6.985
+    y: 10.541
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: ATX_POWER_CONNECTOR0
+    role: locating
+    x: 12.065
+    y: 2.921
+    drill_x: 3.9878
+    drill_y: 3.9878
+    plating: unplated
+  - reference: ATX_POWER_CONNECTOR0
+    role: locating
+    x: 22.225
+    y: 2.921
+    drill_x: 3.9878
+    drill_y: 3.9878
+    plating: unplated
+  - reference: ATX_POWER_CONNECTOR0
+    role: locating
+    x: 27.305
+    y: 10.541
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 31.75
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 2.54
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 14.605
+    y: 32.131
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 19.685
+    y: 32.131
+    drill_x: 1.4
+    drill_y: 1.4
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.525
+    y: 21.971
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.525
+    y: 21.971
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 21.971
+  - reference: J1
+    pin: '2'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.685
+    y: 21.971
+  - reference: J4
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.335
+    y: 27.131
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.875
+    y: 27.131
+  - reference: J4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.415
+    y: 27.131
+  - reference: J4
+    pin: '4'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.955
+    y: 27.131
+  - reference: J3
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 13.335
+    y: 29.972
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.875
+    y: 29.972
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 18.415
+    y: 29.972
+  - reference: J3
+    pin: '4'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 20.955
+    y: 29.972
+# END generated CAD

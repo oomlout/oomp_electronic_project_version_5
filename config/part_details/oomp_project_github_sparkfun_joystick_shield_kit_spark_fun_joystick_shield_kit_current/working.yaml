@@ -1,0 +1,490 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: joystick_shield_kit
+project_github_user: sparkfun
+project_github_repository: Joystick_Shield_Kit
+project_github_url: https://github.com/sparkfun/Joystick_Shield_Kit
+project_git_url: https://github.com/sparkfun/Joystick_Shield_Kit.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_Joystick_Shield_Kit
+project_file_path: Hardware/SparkFun_Joystick_Shield_Kit
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- U1 is the Duemilanove shield interface. The vendor schematic maps A0 and A1 to the joystick axes, D2 to select,
+  D3 through D6 to S1 through S4 and RES to S6.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_joystick_shield_kit
+taxonomy_7: current
+project_board: spark_fun_joystick_shield_kit
+project_board_name: Spark Fun Joystick Shield Kit
+project_board_url: https://github.com/sparkfun/Joystick_Shield_Kit/blob/master/Hardware/SparkFun_Joystick_Shield_Kit.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9760'
+  title: SparkFun Joystick Shield Kit
+  product_url: https://www.sparkfun.com/products/9760
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      A0:
+        name: VERTICAL
+        description: Vertical joystick wiper on U2
+      A1:
+        name: HORIZONTAL
+        description: Horizontal joystick wiper on U2
+      D2:
+        name: SEL
+        description: Joystick press connects D2 to ground
+      RES:
+        name: RESET
+        description: S6 connects the reset line to ground
+      5V:
+        name: 5V
+        description: Supplies both joystick potentiometers
+      3.3V:
+        name: 3.3V
+        description: Arduino 3.3 V rail, unused by the shield
+      VIN:
+        name: VIN
+        description: Arduino input rail, unused by the shield
+      AREF:
+        name: AREF
+        description: Analog reference, unused by the shield
+      RX:
+        name: RX
+        description: Serial receive, unused by the shield
+      TX:
+        name: TX
+        description: Serial transmit, unused by the shield
+      D3:
+        name: D3
+        description: S1 connects D3 to ground when pressed
+      D4:
+        name: D4
+        description: S2 connects D4 to ground when pressed
+      D5:
+        name: D5
+        description: S3 connects D5 to ground when pressed
+      D6:
+        name: D6
+        description: S4 connects D6 to ground when pressed
+      GND@0:
+        name: GND
+        description: Ground shared by joystick and switches
+      GND@1:
+        name: GND
+        description: Ground shared by joystick and switches
+      GND@2:
+        name: GND
+        description: Ground shared by joystick and switches
+      D7:
+        name: D7
+        description: Digital pin, unused by the shield
+      D8:
+        name: D8
+        description: Digital pin, unused by the shield
+      D9:
+        name: D9
+        description: Digital pin, unused by the shield
+      D10:
+        name: D10
+        description: Digital pin, unused by the shield
+      D11:
+        name: D11
+        description: Digital pin, unused by the shield
+      D12:
+        name: D12
+        description: Digital pin, unused by the shield
+      D13:
+        name: D13
+        description: Digital pin, unused by the shield
+      A2:
+        name: A2
+        description: Analog pin, unused by the shield
+      A3:
+        name: A3
+        description: Analog pin, unused by the shield
+      A4:
+        name: A4
+        description: Analog pin, unused by the shield
+      A5:
+        name: A5
+        description: Analog pin, unused by the shield
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ae5e5fab6a6da744b31ffeb04ab283c5a0d39beaeb23ad2d07fd4a1884a9a8cc
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e641bf176475b3be6313adb18fdc43f9df05bfd495baf6e86108fa4865593d9a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: S6
+    value: Reset
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: ''
+    footprint: working-import-fps:TACTILE-PTH-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ARDUINO_SHIELD
+    footprint: working-import-fps:DUEMILANOVE_SHIELD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S4
+    value: ''
+    footprint: working-import-fps:TACTILE-PTH-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:TACTILE-PTH-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: JOYSTICK
+    footprint: working-import-fps:JOYSTICK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S3
+    value: ''
+    footprint: working-import-fps:TACTILE-PTH-12MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 53.34
+  height: 85.09
+  thickness: 1.6
+  origin:
+  - 183.3245
+  - 105.9561
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 53.34
+      - 0.0
+  - - - 0.0
+      - 85.09
+    - - 0.0
+      - 0.0
+  - - - 53.34
+      - 0.0
+    - - 53.34
+      - 85.09
+  - - - 53.34
+      - 85.09
+    - - 0.0
+      - 85.09
+  holes:
+  - reference: U1
+    role: locating
+    x: 2.54
+    y: 78.74
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 45.72
+    y: 27.94
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U2
+    role: shield_mount
+    x: 19.05
+    y: 64.4525
+    drill_x: 1.397
+    drill_y: 1.397
+    plating: plated
+  - reference: U2
+    role: shield_mount
+    x: 19.05
+    y: 77.7875
+    drill_x: 1.397
+    drill_y: 1.397
+    plating: plated
+  - reference: U2
+    role: shield_mount
+    x: 34.29
+    y: 77.7875
+    drill_x: 1.397
+    drill_y: 1.397
+    plating: plated
+  - reference: U2
+    role: shield_mount
+    x: 34.29
+    y: 64.4525
+    drill_x: 1.397
+    drill_y: 1.397
+    plating: plated
+  pins:
+  - reference: U1
+    pin: 3.3V
+    name: 3.3V
+    net: 3.3V
+    description: Arduino 3.3 V rail, unused by the shield
+    side: front
+    x: 50.8
+    y: 58.42
+  - reference: U1
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supplies both joystick potentiometers
+    side: front
+    x: 50.8
+    y: 55.88
+  - reference: U1
+    pin: A0
+    name: VERTICAL
+    net: VERTICAL
+    description: Vertical joystick wiper on U2
+    side: front
+    x: 50.8
+    y: 43.18
+  - reference: U1
+    pin: A1
+    name: HORIZONTAL
+    net: HORIZONTAL
+    description: Horizontal joystick wiper on U2
+    side: front
+    x: 50.8
+    y: 40.64
+  - reference: U1
+    pin: A2
+    name: A2
+    net: A2
+    description: Analog pin, unused by the shield
+    side: front
+    x: 50.8
+    y: 38.1
+  - reference: U1
+    pin: A3
+    name: A3
+    net: A3
+    description: Analog pin, unused by the shield
+    side: front
+    x: 50.8
+    y: 35.56
+  - reference: U1
+    pin: A4
+    name: A4
+    net: A4
+    description: Analog pin, unused by the shield
+    side: front
+    x: 50.8
+    y: 33.02
+  - reference: U1
+    pin: A5
+    name: A5
+    net: A5
+    description: Analog pin, unused by the shield
+    side: front
+    x: 50.8
+    y: 30.48
+  - reference: U1
+    pin: AREF
+    name: AREF
+    net: AREF
+    description: Analog reference, unused by the shield
+    side: front
+    x: 2.54
+    y: 69.85
+  - reference: U1
+    pin: D2
+    name: SEL
+    net: SEL
+    description: Joystick press connects D2 to ground
+    side: front
+    x: 2.54
+    y: 35.56
+  - reference: U1
+    pin: D3
+    name: D3
+    net: D3
+    description: S1 connects D3 to ground when pressed
+    side: front
+    x: 2.54
+    y: 38.1
+  - reference: U1
+    pin: D4
+    name: D4
+    net: D4
+    description: S2 connects D4 to ground when pressed
+    side: front
+    x: 2.54
+    y: 40.64
+  - reference: U1
+    pin: D5
+    name: D5
+    net: D5
+    description: S3 connects D5 to ground when pressed
+    side: front
+    x: 2.54
+    y: 43.18
+  - reference: U1
+    pin: D6
+    name: D6
+    net: D6
+    description: S4 connects D6 to ground when pressed
+    side: front
+    x: 2.54
+    y: 45.72
+  - reference: U1
+    pin: D7
+    name: D7
+    net: D7
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 48.26
+  - reference: U1
+    pin: D8
+    name: D8
+    net: D8
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 52.07
+  - reference: U1
+    pin: D9
+    name: D9
+    net: D9
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 54.61
+  - reference: U1
+    pin: D10
+    name: D10
+    net: D10
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 57.15
+  - reference: U1
+    pin: D11
+    name: D11
+    net: D11
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 59.69
+  - reference: U1
+    pin: D12
+    name: D12
+    net: D12
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 62.23
+  - reference: U1
+    pin: D13
+    name: D13
+    net: D13
+    description: Digital pin, unused by the shield
+    side: front
+    x: 2.54
+    y: 64.77
+  - reference: U1
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground shared by joystick and switches
+    side: front
+    x: 50.8
+    y: 53.34
+  - reference: U1
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground shared by joystick and switches
+    side: front
+    x: 50.8
+    y: 50.8
+  - reference: U1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground shared by joystick and switches
+    side: front
+    x: 2.54
+    y: 67.31
+  - reference: U1
+    pin: RES
+    name: RESET
+    net: N$1
+    description: S6 connects the reset line to ground
+    side: front
+    x: 50.8
+    y: 60.96
+  - reference: U1
+    pin: RX
+    name: RX
+    net: RX
+    description: Serial receive, unused by the shield
+    side: front
+    x: 2.54
+    y: 30.48
+  - reference: U1
+    pin: TX
+    name: TX
+    net: TX
+    description: Serial transmit, unused by the shield
+    side: front
+    x: 2.54
+    y: 33.02
+  - reference: U1
+    pin: VIN
+    name: VIN
+    net: VIN
+    description: Arduino input rail, unused by the shield
+    side: front
+    x: 50.8
+    y: 48.26
+# END generated CAD

@@ -1,0 +1,529 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_cc3000_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-CC3000-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-CC3000-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-CC3000-Breakout-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit CC3000 Breakout
+project_file_path: Adafruit CC3000 Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_cc3000_breakout
+taxonomy_7: current
+project_board: adafruit_cc3000_breakout
+project_board_name: Adafruit CC3000 Breakout
+project_board_url: https://github.com/adafruit/Adafruit-CC3000-Breakout-PCB/blob/master/Adafruit%20CC3000%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b640135e69ac57d9885f2f5c7a6a3f48cef1c336844e928685311191d7f18260
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9ff85fc29e71bb165f555453d3b1b7bfe0ab514e9e5346815d705c4ca44ff878
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: CC3000MOD
+    footprint: working-import-fps:CC3000MOD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X09_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: L2
+    value: 2.2nH
+    footprint: working-import-fps:_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0402_2_2_nano_henry
+  - reference: FB1
+    value: ''
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10pF
+    footprint: working-import-fps:_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_pico_farad
+    candidate: null
+  - reference: C3
+    value: DNC_10pF
+    footprint: working-import-fps:_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: LED1
+    value: green
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: U2
+    value: ''
+    footprint: working-import-fps:SOT223-R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1µF
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: U3
+    value: 74HC4050D
+    footprint: working-import-fps:SOIC16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 10µF
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C8
+    value: 10µF
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: X1
+    value: 2500AT44M0400E
+    footprint: working-import-fps:ANT_2500AT44M0400
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10µF
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C5
+    value: 1µF
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: U$35
+    value: U.FL
+    footprint: working-import-fps:U.FL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
+    candidate: null
+  - reference: R1
+    value: '470'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 2.2pF
+    footprint: working-import-fps:_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_pico_farad
+    candidate: null
+  status: ready
+  width: 26.0
+  height: 40.0
+  thickness: 1.6
+  origin:
+  - 196.9945
+  - 128.5011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 37.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 40.0
+    - - 2.7523
+      - 39.9898
+    - - 2.5062
+      - 39.9591
+    - - 2.2635
+      - 39.9082
+    - - 2.0259
+      - 39.8375
+    - - 1.7949
+      - 39.7473
+    - - 1.5722
+      - 39.6384
+    - - 1.3592
+      - 39.5115
+    - - 1.1574
+      - 39.3674
+    - - 0.9682
+      - 39.2072
+    - - 0.7928
+      - 39.0318
+    - - 0.6326
+      - 38.8426
+    - - 0.4885
+      - 38.6408
+    - - 0.3616
+      - 38.4278
+    - - 0.2527
+      - 38.2051
+    - - 0.1625
+      - 37.9741
+    - - 0.0918
+      - 37.7365
+    - - 0.0409
+      - 37.4938
+    - - 0.0102
+      - 37.2477
+    - - 0.0
+      - 37.0
+  - - - 3.0
+      - 40.0
+    - - 23.0
+      - 40.0
+  - - - 23.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 23.0
+      - 0.0
+    - - 23.2477
+      - 0.0102
+    - - 23.4938
+      - 0.0409
+    - - 23.7365
+      - 0.0918
+    - - 23.9741
+      - 0.1625
+    - - 24.2051
+      - 0.2527
+    - - 24.4278
+      - 0.3616
+    - - 24.6408
+      - 0.4885
+    - - 24.8426
+      - 0.6326
+    - - 25.0318
+      - 0.7928
+    - - 25.2072
+      - 0.9682
+    - - 25.3674
+      - 1.1574
+    - - 25.5115
+      - 1.3592
+    - - 25.6384
+      - 1.5722
+    - - 25.7473
+      - 1.7949
+    - - 25.8375
+      - 2.0259
+    - - 25.9082
+      - 2.2635
+    - - 25.9591
+      - 2.5062
+    - - 25.9898
+      - 2.7523
+    - - 26.0
+      - 3.0
+  - - - 26.0
+      - 37.0
+    - - 25.9898
+      - 37.2477
+    - - 25.9591
+      - 37.4938
+    - - 25.9082
+      - 37.7365
+    - - 25.8375
+      - 37.9741
+    - - 25.7473
+      - 38.2051
+    - - 25.6384
+      - 38.4278
+    - - 25.5115
+      - 38.6408
+    - - 25.3674
+      - 38.8426
+    - - 25.2072
+      - 39.0318
+    - - 25.0318
+      - 39.2072
+    - - 24.8426
+      - 39.3674
+    - - 24.6408
+      - 39.5115
+    - - 24.4278
+      - 39.6384
+    - - 24.2051
+      - 39.7473
+    - - 23.9741
+      - 39.8375
+    - - 23.7365
+      - 39.9082
+    - - 23.4938
+      - 39.9591
+    - - 23.2477
+      - 39.9898
+    - - 23.0
+      - 40.0
+  - - - 26.0
+      - 37.0
+    - - 26.0
+      - 3.0
+  holes:
+  - reference: U$34
+    role: mounting
+    x: 23.5
+    y: 13.5
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$24
+    role: mounting
+    x: 2.5
+    y: 13.5
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: SPI_IRQ_3V
+    net: SPI_IRQ_3V
+    description: PCB net, function unverified
+    side: front
+    x: 23.16
+    y: 38.0
+  - reference: JP3
+    pin: '2'
+    name: VBAT_EN_5V
+    net: VBAT_EN_5V
+    description: Enable (inferred)
+    side: front
+    x: 20.62
+    y: 38.0
+  - reference: JP3
+    pin: '3'
+    name: SPI_CS_5V
+    net: SPI_CS_5V
+    description: Chip select (inferred)
+    side: front
+    x: 18.08
+    y: 38.0
+  - reference: JP3
+    pin: '4'
+    name: SPI_MOSI_5V
+    net: SPI_MOSI_5V
+    description: SPI controller data out (inferred)
+    side: front
+    x: 15.54
+    y: 38.0
+  - reference: JP3
+    pin: '5'
+    name: SPI_MISO_3V
+    net: SPI_MISO_3V
+    description: SPI controller data in (inferred)
+    side: front
+    x: 13.0
+    y: 38.0
+  - reference: JP3
+    pin: '6'
+    name: SPI_CLK_5V
+    net: SPI_CLK_5V
+    description: PCB net, function unverified
+    side: front
+    x: 10.46
+    y: 38.0
+  - reference: JP3
+    pin: '7'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.92
+    y: 38.0
+  - reference: JP3
+    pin: '8'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.38
+    y: 38.0
+  - reference: JP3
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.84
+    y: 38.0
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.286
+    y: 17.013
+  - reference: JP1
+    pin: '2'
+    name: TXD_3V
+    net: TXD_3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 19.553
+  - reference: JP1
+    pin: '3'
+    name: RXD_3V
+    net: RXD_3V
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 22.093
+  - reference: U$35
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.375
+    y: 4.0
+  - reference: U$35
+    pin: P$2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.625
+    y: 4.0
+  - reference: U$35
+    pin: P$3
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 5.0
+    y: 5.525
+  - reference: U$35
+    pin: P$4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.0
+    y: 2.475
+# END generated CAD

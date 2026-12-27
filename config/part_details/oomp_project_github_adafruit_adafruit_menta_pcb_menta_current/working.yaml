@@ -1,0 +1,2021 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_menta_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Menta-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Menta-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Menta-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: menta
+project_file_path: menta
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: menta
+taxonomy_7: current
+project_board: menta
+project_board_name: Menta
+project_board_url: https://github.com/adafruit/Adafruit-Menta-PCB/blob/master/menta.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fff237784a1979421c679b5769ce1e5847acdb723691f4ae2273fdf81de53592
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 71888914bdff0f8dd7d00480d8bba80e7ff6792d0f9b7fdacd80cc05413e876d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC3
+    value: 7805T
+    footprint: working-import-fps:TO220H
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: RESET
+    footprint: working-import-fps:B3F-10XX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:C025-025X050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0207_10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:1X08-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X06-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X08-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: D2
+    value: ''
+    footprint: working-import-fps:LED3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:2X03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$2
+    value: ARDUINO-NOHOLE
+    footprint: working-import-fps:ARDUINO-NOHOLE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C025-025X050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF/25V
+    footprint: working-import-fps:E2,5-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: Green
+    footprint: working-import-fps:LED3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ATMEGA168P
+    footprint: working-import-fps:DIL28_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PWR_SEL0
+    value: ''
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R3
+    value: 1.0 K
+    footprint: working-import-fps:0207_10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: ''
+    footprint: working-import-fps:TO92-INLINE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:C025-025X050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: 2.1MMJACK
+    footprint: working-import-fps:PJ-102A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1.0 K
+    footprint: working-import-fps:0207_10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4001
+    footprint: working-import-fps:DO41-10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C7
+    value: 100/6VuF
+    footprint: working-import-fps:E2,5-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X06-CLEAN
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:C025-025X050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100/6VuF
+    footprint: working-import-fps:E2,5-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 91.44
+  height: 56.896
+  thickness: 1.6
+  origin:
+  - 164.2745
+  - 120.0531
+  outline:
+  - - - 91.44
+      - 12.7
+    - - 91.44
+      - 44.196
+  - - - 78.74
+      - 56.896
+    - - 12.7
+      - 56.896
+  - - - 12.7
+      - 0.0
+    - - 78.74
+      - 0.0
+  - - - 0.0
+      - 44.196
+    - - 0.0
+      - 12.7
+  - - - 91.44
+      - 44.196
+    - - 91.3966
+      - 45.2448
+    - - 91.2668
+      - 46.2864
+    - - 91.0514
+      - 47.3137
+    - - 90.7519
+      - 48.3197
+    - - 90.3703
+      - 49.2975
+    - - 89.9093
+      - 50.2405
+    - - 89.372
+      - 51.1422
+    - - 88.7621
+      - 51.9965
+    - - 88.0837
+      - 52.7975
+    - - 87.3415
+      - 53.5397
+    - - 86.5405
+      - 54.2181
+    - - 85.6862
+      - 54.828
+    - - 84.7845
+      - 55.3653
+    - - 83.8415
+      - 55.8263
+    - - 82.8637
+      - 56.2079
+    - - 81.8577
+      - 56.5074
+    - - 80.8304
+      - 56.7228
+    - - 79.7888
+      - 56.8526
+    - - 78.74
+      - 56.896
+  - - - 78.74
+      - 0.0
+    - - 79.7888
+      - 0.0434
+    - - 80.8304
+      - 0.1732
+    - - 81.8577
+      - 0.3886
+    - - 82.8637
+      - 0.6881
+    - - 83.8415
+      - 1.0697
+    - - 84.7845
+      - 1.5307
+    - - 85.6862
+      - 2.068
+    - - 86.5405
+      - 2.6779
+    - - 87.3415
+      - 3.3563
+    - - 88.0837
+      - 4.0985
+    - - 88.7621
+      - 4.8995
+    - - 89.372
+      - 5.7538
+    - - 89.9093
+      - 6.6555
+    - - 90.3703
+      - 7.5985
+    - - 90.7519
+      - 8.5763
+    - - 91.0514
+      - 9.5823
+    - - 91.2668
+      - 10.6096
+    - - 91.3966
+      - 11.6512
+    - - 91.44
+      - 12.7
+  - - - 12.7
+      - 56.896
+    - - 11.6512
+      - 56.8526
+    - - 10.6096
+      - 56.7228
+    - - 9.5823
+      - 56.5074
+    - - 8.5763
+      - 56.2079
+    - - 7.5985
+      - 55.8263
+    - - 6.6555
+      - 55.3653
+    - - 5.7538
+      - 54.828
+    - - 4.8995
+      - 54.2181
+    - - 4.0985
+      - 53.5397
+    - - 3.3563
+      - 52.7975
+    - - 2.6779
+      - 51.9965
+    - - 2.068
+      - 51.1422
+    - - 1.5307
+      - 50.2405
+    - - 1.0697
+      - 49.2975
+    - - 0.6881
+      - 48.3197
+    - - 0.3886
+      - 47.3137
+    - - 0.1732
+      - 46.2864
+    - - 0.0434
+      - 45.2448
+    - - 0.0
+      - 44.196
+  - - - 0.0
+      - 12.7
+    - - 0.0434
+      - 11.6512
+    - - 0.1732
+      - 10.6096
+    - - 0.3886
+      - 9.5823
+    - - 0.6881
+      - 8.5763
+    - - 1.0697
+      - 7.5985
+    - - 1.5307
+      - 6.6555
+    - - 2.068
+      - 5.7538
+    - - 2.6779
+      - 4.8995
+    - - 3.3563
+      - 4.0985
+    - - 4.0985
+      - 3.3563
+    - - 4.8995
+      - 2.6779
+    - - 5.7538
+      - 2.068
+    - - 6.6555
+      - 1.5307
+    - - 7.5985
+      - 1.0697
+    - - 8.5763
+      - 0.6881
+    - - 9.5823
+      - 0.3886
+    - - 10.6096
+      - 0.1732
+    - - 11.6512
+      - 0.0434
+    - - 12.7
+      - 0.0
+  holes:
+  - reference: H2
+    role: locating
+    x: 83.566
+    y: 7.493
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: IC3
+    role: locating
+    x: 29.337
+    y: 6.35
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: U$27
+    role: locating
+    x: 58.166
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$27
+    role: locating
+    x: 58.166
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$27
+    role: locating
+    x: 58.166
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$27
+    role: locating
+    x: 58.166
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$27
+    role: locating
+    x: 58.166
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$30
+    role: locating
+    x: 65.786
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$30
+    role: locating
+    x: 65.786
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$30
+    role: locating
+    x: 65.786
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$30
+    role: locating
+    x: 65.786
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$30
+    role: locating
+    x: 65.786
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 83.566
+    y: 49.403
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: X1
+    role: shield_mount
+    x: 22.479
+    y: 38.354
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: plated
+  - reference: X1
+    role: shield_mount
+    x: 22.479
+    y: 35.814
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: plated
+  - reference: X1
+    role: shield_mount
+    x: 22.479
+    y: 33.274
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: plated
+  - reference: H3
+    role: locating
+    x: 7.366
+    y: 49.403
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 7.366
+    y: 7.493
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: U$19
+    role: locating
+    x: 37.846
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$19
+    role: locating
+    x: 37.846
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$19
+    role: locating
+    x: 37.846
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$19
+    role: locating
+    x: 37.846
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$19
+    role: locating
+    x: 37.846
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 37.846
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 40.386
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 42.926
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 45.466
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 48.006
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 50.546
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 53.086
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 55.626
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 58.166
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 60.706
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 63.246
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$6
+    role: locating
+    x: 65.786
+    y: 44.831
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$22
+    role: locating
+    x: 45.466
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$22
+    role: locating
+    x: 45.466
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$22
+    role: locating
+    x: 45.466
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$22
+    role: locating
+    x: 45.466
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$22
+    role: locating
+    x: 45.466
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$28
+    role: locating
+    x: 60.706
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$28
+    role: locating
+    x: 60.706
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$28
+    role: locating
+    x: 60.706
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$28
+    role: locating
+    x: 60.706
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$28
+    role: locating
+    x: 60.706
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$23
+    role: locating
+    x: 48.006
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$23
+    role: locating
+    x: 48.006
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$23
+    role: locating
+    x: 48.006
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$23
+    role: locating
+    x: 48.006
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$23
+    role: locating
+    x: 48.006
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$20
+    role: locating
+    x: 40.386
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$20
+    role: locating
+    x: 40.386
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$20
+    role: locating
+    x: 40.386
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$20
+    role: locating
+    x: 40.386
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$20
+    role: locating
+    x: 40.386
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 50.546
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 50.546
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 50.546
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 50.546
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$12
+    role: locating
+    x: 50.546
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 60.706
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 60.706
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 60.706
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 60.706
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$16
+    role: locating
+    x: 60.706
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 53.086
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 53.086
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 53.086
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 53.086
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$13
+    role: locating
+    x: 53.086
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 48.006
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 48.006
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 48.006
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 48.006
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$11
+    role: locating
+    x: 48.006
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$25
+    role: locating
+    x: 53.086
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$25
+    role: locating
+    x: 53.086
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$25
+    role: locating
+    x: 53.086
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$25
+    role: locating
+    x: 53.086
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$25
+    role: locating
+    x: 53.086
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 37.846
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 40.386
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 42.926
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 45.466
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 48.006
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 50.546
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 53.086
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 55.626
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 58.166
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 60.706
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 63.246
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$3
+    role: locating
+    x: 65.786
+    y: 27.051
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$18
+    role: locating
+    x: 65.786
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$18
+    role: locating
+    x: 65.786
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$18
+    role: locating
+    x: 65.786
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$18
+    role: locating
+    x: 65.786
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$18
+    role: locating
+    x: 65.786
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$21
+    role: locating
+    x: 42.926
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$21
+    role: locating
+    x: 42.926
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$21
+    role: locating
+    x: 42.926
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$21
+    role: locating
+    x: 42.926
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$21
+    role: locating
+    x: 42.926
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 55.626
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 55.626
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 55.626
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 55.626
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$14
+    role: locating
+    x: 55.626
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 45.466
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 45.466
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 45.466
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 45.466
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$10
+    role: locating
+    x: 45.466
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 42.926
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 42.926
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 42.926
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 42.926
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$9
+    role: locating
+    x: 42.926
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$17
+    role: locating
+    x: 63.246
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$17
+    role: locating
+    x: 63.246
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$17
+    role: locating
+    x: 63.246
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$17
+    role: locating
+    x: 63.246
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$17
+    role: locating
+    x: 63.246
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$26
+    role: locating
+    x: 55.626
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$26
+    role: locating
+    x: 55.626
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$26
+    role: locating
+    x: 55.626
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$26
+    role: locating
+    x: 55.626
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$26
+    role: locating
+    x: 55.626
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 37.846
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 37.846
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 37.846
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 37.846
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$7
+    role: locating
+    x: 37.846
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$8
+    role: locating
+    x: 40.386
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$8
+    role: locating
+    x: 40.386
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$8
+    role: locating
+    x: 40.386
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$8
+    role: locating
+    x: 40.386
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$8
+    role: locating
+    x: 40.386
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$24
+    role: locating
+    x: 50.546
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$24
+    role: locating
+    x: 50.546
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$24
+    role: locating
+    x: 50.546
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$24
+    role: locating
+    x: 50.546
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$24
+    role: locating
+    x: 50.546
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 37.846
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 40.386
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 42.926
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 45.466
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 48.006
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 50.546
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 53.086
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 55.626
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 58.166
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 60.706
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 63.246
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$5
+    role: locating
+    x: 65.786
+    y: 11.811
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 37.846
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 40.386
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 42.926
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 45.466
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 48.006
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 50.546
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 53.086
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 55.626
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 58.166
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 60.706
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 63.246
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$4
+    role: locating
+    x: 65.786
+    y: 29.591
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 58.166
+    y: 24.511
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 58.166
+    y: 21.971
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 58.166
+    y: 19.431
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 58.166
+    y: 16.891
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$15
+    role: locating
+    x: 58.166
+    y: 14.351
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$29
+    role: locating
+    x: 63.246
+    y: 42.291
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$29
+    role: locating
+    x: 63.246
+    y: 39.751
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$29
+    role: locating
+    x: 63.246
+    y: 37.211
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$29
+    role: locating
+    x: 63.246
+    y: 34.671
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: U$29
+    role: locating
+    x: 63.246
+    y: 32.131
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: JP5
+    pin: '1'
+    name: DIGITAL7
+    net: DIGITAL7
+    description: PCB net, function unverified
+    side: front
+    x: 57.404
+    y: 8.128
+  - reference: JP5
+    pin: '2'
+    name: DIGITAL6
+    net: DIGITAL6
+    description: PCB net, function unverified
+    side: front
+    x: 59.944
+    y: 8.128
+  - reference: JP5
+    pin: '3'
+    name: DIGITAL5
+    net: DIGITAL5
+    description: PCB net, function unverified
+    side: front
+    x: 62.484
+    y: 8.128
+  - reference: JP5
+    pin: '4'
+    name: DIGITAL4
+    net: DIGITAL4
+    description: PCB net, function unverified
+    side: front
+    x: 65.024
+    y: 8.128
+  - reference: JP5
+    pin: '5'
+    name: DIGITAL3
+    net: DIGITAL3
+    description: PCB net, function unverified
+    side: front
+    x: 67.564
+    y: 8.128
+  - reference: JP5
+    pin: '6'
+    name: DIGITAL2
+    net: DIGITAL2
+    description: PCB net, function unverified
+    side: front
+    x: 70.104
+    y: 8.128
+  - reference: JP5
+    pin: '7'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 72.644
+    y: 8.128
+  - reference: JP5
+    pin: '8'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 75.184
+    y: 8.128
+  - reference: JP2
+    pin: '1'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 44.704
+    y: 48.768
+  - reference: JP2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 47.244
+    y: 48.768
+  - reference: JP2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 49.784
+    y: 48.768
+  - reference: JP2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.324
+    y: 48.768
+  - reference: JP2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 54.864
+    y: 48.768
+  - reference: JP2
+    pin: '6'
+    name: +9V
+    net: +9V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 57.404
+    y: 48.768
+  - reference: JP4
+    pin: '1'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 8.128
+  - reference: JP4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.1
+    y: 8.128
+  - reference: JP4
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 40.64
+    y: 8.128
+  - reference: JP4
+    pin: '4'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 43.18
+    y: 8.128
+  - reference: JP4
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 45.72
+    y: 8.128
+  - reference: JP4
+    pin: '6'
+    name: DIGITAL10
+    net: DIGITAL10
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 8.128
+  - reference: JP4
+    pin: '7'
+    name: DIGITAL9
+    net: DIGITAL9
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 8.128
+  - reference: JP4
+    pin: '8'
+    name: DIGITAL8
+    net: DIGITAL8
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 8.128
+  - reference: JP3
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 17.145
+    y: 53.34
+  - reference: JP3
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.605
+    y: 53.34
+  - reference: JP3
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 17.145
+    y: 50.8
+  - reference: JP3
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 14.605
+    y: 50.8
+  - reference: JP3
+    pin: '5'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 17.145
+    y: 48.26
+  - reference: JP3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.605
+    y: 48.26
+  - reference: PWR_SEL0
+    pin: '1'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 8.763
+    y: 38.608
+  - reference: PWR_SEL0
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.763
+    y: 41.148
+  - reference: PWR_SEL0
+    pin: '3'
+    name: USB_5V
+    net: USB_5V
+    description: PCB net, function unverified
+    side: front
+    x: 8.763
+    y: 43.688
+  - reference: J1
+    pin: RING
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.835
+    y: 17.68
+  - reference: J1
+    pin: RING_SW
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.735
+    y: 22.38
+  - reference: J1
+    pin: TIP
+    name: N$17
+    net: N$17
+    description: PCB net, function unverified
+    side: front
+    x: 13.735
+    y: 17.68
+  - reference: JP1
+    pin: '1'
+    name: ANALOG0
+    net: ANALOG0
+    description: PCB net, function unverified
+    side: front
+    x: 62.484
+    y: 48.768
+  - reference: JP1
+    pin: '2'
+    name: ANALOG1
+    net: ANALOG1
+    description: PCB net, function unverified
+    side: front
+    x: 65.024
+    y: 48.768
+  - reference: JP1
+    pin: '3'
+    name: ANALOG2
+    net: ANALOG2
+    description: PCB net, function unverified
+    side: front
+    x: 67.564
+    y: 48.768
+  - reference: JP1
+    pin: '4'
+    name: ANALOG3
+    net: ANALOG3
+    description: PCB net, function unverified
+    side: front
+    x: 70.104
+    y: 48.768
+  - reference: JP1
+    pin: '5'
+    name: ANALOG4
+    net: ANALOG4
+    description: PCB net, function unverified
+    side: front
+    x: 72.644
+    y: 48.768
+  - reference: JP1
+    pin: '6'
+    name: ANALOG5
+    net: ANALOG5
+    description: PCB net, function unverified
+    side: front
+    x: 75.184
+    y: 48.768
+  - reference: JP7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.286
+    y: 43.053
+  - reference: JP7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.286
+    y: 40.513
+  - reference: JP7
+    pin: '3'
+    name: USB_5V
+    net: USB_5V
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 37.973
+  - reference: JP7
+    pin: '4'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 35.433
+  - reference: JP7
+    pin: '5'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 32.893
+  - reference: JP7
+    pin: '6'
+    name: RTS#
+    net: RTS#
+    description: PCB net, function unverified
+    side: front
+    x: 2.286
+    y: 30.353
+# END generated CAD

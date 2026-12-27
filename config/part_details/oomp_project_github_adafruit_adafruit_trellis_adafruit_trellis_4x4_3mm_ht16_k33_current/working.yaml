@@ -1,0 +1,596 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_trellis
+project_github_user: adafruit
+project_github_repository: Adafruit_Trellis
+project_github_url: https://github.com/adafruit/Adafruit_Trellis
+project_git_url: https://github.com/adafruit/Adafruit_Trellis.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Trellis 4x4 3mm HT16K33
+project_file_path: Adafruit Trellis 4x4 3mm HT16K33
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_trellis_4x4_3mm_ht16_k33
+taxonomy_7: current
+project_board: adafruit_trellis_4x4_3mm_ht16_k33
+project_board_name: Adafruit Trellis 4x4 3mm HT16 K33
+project_board_url: https://github.com/adafruit/Adafruit_Trellis/blob/master/Adafruit%20Trellis%204x4%203mm%20HT16K33.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a2aacab325c9b747fbc2a8da4bddfdfbcac522737d3aa1e693e7be69ea973b5c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cdf00869049f3998f137dabd53c33185cb7a7ca267bb806fcff0258d0214720e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: TP2
+    value: ''
+    footprint: working-import-fps:TESTPOINT_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP1
+    value: ''
+    footprint: working-import-fps:TESTPOINT_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: TBD
+    footprint: working-import-fps:LED3MM-4X4GRID
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP3
+    value: ''
+    footprint: working-import-fps:TESTPOINT_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP4
+    value: ''
+    footprint: working-import-fps:TESTPOINT_SMT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: ''
+    footprint: working-import-fps:ELAST_PAD_SQUARE_10MM_5.4MM_4X4GRID
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: C2
+    value: ''
+    footprint: working-import-fps:_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: 1N4148
+    footprint: working-import-fps:SOD-323F
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: D12
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X5_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: D10
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: D11
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: U1
+    value: HT16K33 28SOP
+    footprint: working-import-fps:SOP28_300MIL
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: D2
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: D6
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: C4
+    value: ''
+    footprint: working-import-fps:_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X5_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D8
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R5
+    value: 47K
+    footprint: working-import-fps:R0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_47000_ohm
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X5_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: D13
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: D9
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X5_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D7
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:_0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: ''
+    footprint: working-import-fps:_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: ''
+    footprint: working-import-fps:_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 60.0
+  height: 60.0
+  thickness: 1.6
+  origin:
+  - 179.9945
+  - 118.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 60.0
+  - - - 0.0
+      - 60.0
+    - - 60.0
+      - 60.0
+  - - - 60.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 60.0
+      - 60.0
+    - - 60.0
+      - 0.0
+  holes:
+  - reference: U$1
+    role: mounting
+    x: 14.986
+    y: 30.028
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$2
+    role: mounting
+    x: 44.958
+    y: 30.028
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: SW1
+    role: locating
+    x: 58.7
+    y: 58.7
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 58.7
+    y: 1.3
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 58.0
+    y: 45.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 58.0
+    y: 15.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 45.0
+    y: 45.0
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 45.0
+    y: 15.0
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 32.0
+    y: 45.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 32.0
+    y: 15.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 28.0
+    y: 45.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 28.0
+    y: 15.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 15.0
+    y: 45.0
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 15.0
+    y: 15.0
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 2.0
+    y: 45.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 2.0
+    y: 15.0
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 1.3
+    y: 58.7
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 1.3
+    y: 1.3
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 2.54
+    y: 35.108
+  - reference: JP2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.54
+    y: 32.568
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.54
+    y: 30.028
+  - reference: JP2
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 2.54
+    y: 27.488
+  - reference: JP2
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 2.54
+    y: 24.948
+  - reference: JP4
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 24.892
+    y: 2.596
+  - reference: JP4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 27.432
+    y: 2.596
+  - reference: JP4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 29.972
+    y: 2.596
+  - reference: JP4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 32.512
+    y: 2.596
+  - reference: JP4
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 35.052
+    y: 2.596
+  - reference: JP1
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 57.404
+    y: 35.108
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 57.404
+    y: 32.568
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 57.404
+    y: 30.028
+  - reference: JP1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 57.404
+    y: 27.488
+  - reference: JP1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 57.404
+    y: 24.948
+  - reference: JP3
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 24.892
+    y: 57.46
+  - reference: JP3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 27.432
+    y: 57.46
+  - reference: JP3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 29.972
+    y: 57.46
+  - reference: JP3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 32.512
+    y: 57.46
+  - reference: JP3
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 35.052
+    y: 57.46
+# END generated CAD

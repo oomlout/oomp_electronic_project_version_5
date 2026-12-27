@@ -1,0 +1,479 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_bluefruit_classic_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-Bluefruit-Classic-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-Bluefruit-Classic-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-Bluefruit-Classic-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit EZ-Link Breakout
+project_file_path: Adafruit EZ-Link Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ez_link_breakout
+taxonomy_7: current
+project_board: adafruit_ez_link_breakout
+project_board_name: Adafruit EZ Link Breakout
+project_board_url: https://github.com/adafruit/Adafruit-Bluefruit-Classic-PCBs/blob/master/Adafruit%20EZ-Link%20Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9f0bfcd519f0a04ba3b2b27bc6abd2e93d665f4bb3abc31efa8ba5cfdfabf5ec
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 39c470fbc53c3954e2113d37daa1490baf9d65457997dfd9152c992bd1920b03
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED4
+    value: Blue
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_blue
+    candidate: null
+  - reference: JP5
+    value: ''
+    footprint: working-import-fps:2X03_ROUND_70MIL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SPST_TACT-KMR2
+    footprint: working-import-fps:KMR2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R10
+    value: '220'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_220_ohm
+    candidate: null
+  - reference: D2
+    value: MBR120
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X01-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R5
+    value: 2.2K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2200_ohm
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:_0805MP
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R8
+    value: '220'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_220_ohm
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X01-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: U1
+    value: BlueFruit
+    footprint: working-import-fps:BLUETOOTH_MODULE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED3
+    value: Blue
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_blue
+    candidate: null
+  - reference: IC1
+    value: 74LVC2G34DBVR
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X06-BIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: U2
+    value: MIC5225-3.3
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '470'
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: VBAT0
+    value: JST-2PH
+    footprint: working-import-fps:JST-PH-2-SMT-RA
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 40.64
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 128.1811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 40.64
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 40.64
+    - - 20.32
+      - 40.64
+  - - - 17.78
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 17.78
+      - 0.0
+    - - 17.9898
+      - 0.0087
+    - - 18.1981
+      - 0.0346
+    - - 18.4035
+      - 0.0777
+    - - 18.6047
+      - 0.1376
+    - - 18.8003
+      - 0.2139
+    - - 18.9889
+      - 0.3061
+    - - 19.1692
+      - 0.4136
+    - - 19.3401
+      - 0.5356
+    - - 19.5003
+      - 0.6713
+    - - 19.6487
+      - 0.8197
+    - - 19.7844
+      - 0.9799
+    - - 19.9064
+      - 1.1508
+    - - 20.0139
+      - 1.3311
+    - - 20.1061
+      - 1.5197
+    - - 20.1824
+      - 1.7153
+    - - 20.2423
+      - 1.9165
+    - - 20.2854
+      - 2.1219
+    - - 20.3113
+      - 2.3302
+    - - 20.32
+      - 2.54
+  - - - 20.32
+      - 40.64
+    - - 20.32
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 18.415
+    y: 1.905
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 1.905
+    y: 35.56
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 1.905
+    y: 1.905
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 18.415
+    y: 35.56
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: JP5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.954
+    y: 22.606
+  - reference: JP5
+    pin: '2'
+    name: SPI_CLK
+    net: SPI_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 12.954
+    y: 25.146
+  - reference: JP5
+    pin: '3'
+    name: SPI_MISO
+    net: SPI_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 10.414
+    y: 22.606
+  - reference: JP5
+    pin: '4'
+    name: SPI_MOSI
+    net: SPI_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 10.414
+    y: 25.146
+  - reference: JP5
+    pin: '5'
+    name: SPI_CS
+    net: SPI_CS
+    description: Chip select (inferred)
+    side: front
+    x: 7.874
+    y: 22.606
+  - reference: JP5
+    pin: '6'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.874
+    y: 25.146
+  - reference: JP1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 39.37
+  - reference: JP2
+    pin: '1'
+    name: STATE
+    net: STATE
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 39.37
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 39.37
+  - reference: JP4
+    pin: '2'
+    name: DSR_5V
+    net: DSR_5V
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 39.37
+  - reference: JP4
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 39.37
+  - reference: JP4
+    pin: '4'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 39.37
+  - reference: JP4
+    pin: '5'
+    name: RXD_5V
+    net: RXD_5V
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 39.37
+  - reference: JP4
+    pin: '6'
+    name: RTS/DTR
+    net: RTS/DTR
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 39.37
+  - reference: VBAT0
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.16
+    y: 17.924
+  - reference: VBAT0
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.16
+    y: 17.924
+  - reference: VBAT0
+    pin: NC1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 13.56
+    y: 12.724
+  - reference: VBAT0
+    pin: NC2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 6.76
+    y: 12.724
+# END generated CAD

@@ -1,0 +1,767 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_bq25185_charger_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-bq25185-Charger-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-bq25185-Charger-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-bq25185-Charger-Breakout-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit bq25185 Breakout rev B1
+project_file_path: Adafruit bq25185 Breakout rev B1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_bq25185_breakout1
+taxonomy_7: current
+project_board: adafruit_bq25185_breakout1
+project_board_name: Adafruit bq25185 Breakout1
+project_board_url: https://github.com/adafruit/Adafruit-bq25185-Charger-Breakout-PCB/blob/main/Adafruit%20bq25185%20Breakout%20rev%20B1.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ac8ccfd7f900812c4030448aa882919baeb29fbc6146409b8c8b3a1997c85083
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ba690c0b42774a47e5f28ea3f875f8d02c32fd5e5074d8d4424e32bae2b1ecf2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CHG0
+    value: ORANGE
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R9
+    value: '600'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_600_ohm
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X06_OVALWAVE
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: D1
+    value: MBRX120
+    footprint: working-import-fps:SOD-123FL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R3
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: VBAT0
+    value: JST2PH
+    footprint: working-import-fps:JSTPH2_BATT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FAULT0
+    value: RED
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R11
+    value: '1200'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1200_ohm
+    candidate: null
+  - reference: VSYSOK0
+    value: GREEN
+    footprint: working-import-fps:CHIPLED_0805_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: R10
+    value: '300'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_300_ohm
+    candidate: null
+  - reference: X3
+    value: USBC
+    footprint: working-import-fps:USB_C_CUSB31-CFM2AX-01-X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 22uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C3
+    value: 22uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: C4
+    value: 22uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: D2
+    value: MBRX120
+    footprint: working-import-fps:SOD-123FL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R7
+    value: 5.1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R12
+    value: 5.1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: IC1
+    value: BQ25185
+    footprint: working-import-fps:WSON10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: ''
+    footprint: working-import-fps:1X06_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: VSYS0
+    value: JST2PH
+    footprint: working-import-fps:JSTPH2_BATT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 13K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_13000_ohm
+    candidate: null
+  - reference: R4
+    value: 5.1K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 194.1195
+  - 135.8011
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 22.86
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 29.21
+      - 0.0
+  - - - 2.54
+      - 25.4
+    - - 2.3302
+      - 25.3913
+    - - 2.1219
+      - 25.3654
+    - - 1.9165
+      - 25.3223
+    - - 1.7153
+      - 25.2624
+    - - 1.5197
+      - 25.1861
+    - - 1.3311
+      - 25.0939
+    - - 1.1508
+      - 24.9864
+    - - 0.9799
+      - 24.8644
+    - - 0.8197
+      - 24.7287
+    - - 0.6713
+      - 24.5803
+    - - 0.5356
+      - 24.4201
+    - - 0.4136
+      - 24.2492
+    - - 0.3061
+      - 24.0689
+    - - 0.2139
+      - 23.8803
+    - - 0.1376
+      - 23.6847
+    - - 0.0777
+      - 23.4835
+    - - 0.0346
+      - 23.2781
+    - - 0.0087
+      - 23.0698
+    - - 0.0
+      - 22.86
+  - - - 29.21
+      - 0.0
+    - - 29.4198
+      - 0.0087
+    - - 29.6281
+      - 0.0346
+    - - 29.8335
+      - 0.0777
+    - - 30.0347
+      - 0.1376
+    - - 30.2303
+      - 0.2139
+    - - 30.4189
+      - 0.3061
+    - - 30.5992
+      - 0.4136
+    - - 30.7701
+      - 0.5356
+    - - 30.9303
+      - 0.6713
+    - - 31.0787
+      - 0.8197
+    - - 31.2144
+      - 0.9799
+    - - 31.3364
+      - 1.1508
+    - - 31.4439
+      - 1.3311
+    - - 31.5361
+      - 1.5197
+    - - 31.6124
+      - 1.7153
+    - - 31.6723
+      - 1.9165
+    - - 31.7154
+      - 2.1219
+    - - 31.7413
+      - 2.3302
+    - - 31.75
+      - 2.54
+  - - - 29.21
+      - 25.4
+    - - 2.54
+      - 25.4
+  - - - 31.75
+      - 2.54
+    - - 31.75
+      - 22.86
+  - - - 31.75
+      - 22.86
+    - - 31.7413
+      - 23.0698
+    - - 31.7154
+      - 23.2781
+    - - 31.6723
+      - 23.4835
+    - - 31.6124
+      - 23.6847
+    - - 31.5361
+      - 23.8803
+    - - 31.4439
+      - 24.0689
+    - - 31.3364
+      - 24.2492
+    - - 31.2144
+      - 24.4201
+    - - 31.0787
+      - 24.5803
+    - - 30.9303
+      - 24.7287
+    - - 30.7701
+      - 24.8644
+    - - 30.5992
+      - 24.9864
+    - - 30.4189
+      - 25.0939
+    - - 30.2303
+      - 25.1861
+    - - 30.0347
+      - 25.2624
+    - - 29.8335
+      - 25.3223
+    - - 29.6281
+      - 25.3654
+    - - 29.4198
+      - 25.3913
+    - - 29.21
+      - 25.4
+  holes:
+  - reference: U$19
+    role: mounting
+    x: 2.54
+    y: 22.86
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$11
+    role: mounting
+    x: 29.21
+    y: 22.86
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: X3
+    role: locating
+    x: 18.765
+    y: 5.264
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: X3
+    role: locating
+    x: 12.985
+    y: 5.264
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: U$16
+    role: mounting
+    x: 29.21
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$18
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.526
+    y: 24.546
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.575
+    y: 6.35
+  - reference: JP1
+    pin: '2'
+    name: N$11
+    net: N$11
+    description: PCB net, function unverified
+    side: front
+    x: 28.575
+    y: 8.89
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.575
+    y: 11.43
+  - reference: JP1
+    pin: '4'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: front
+    x: 28.575
+    y: 13.97
+  - reference: JP1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.575
+    y: 16.51
+  - reference: JP1
+    pin: '6'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 28.575
+    y: 19.05
+  - reference: VBAT0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.43
+    y: 18.017
+  - reference: VBAT0
+    pin: '2'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.43
+    y: 18.017
+  - reference: VBAT0
+    pin: NC1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.83
+    y: 23.217
+  - reference: VBAT0
+    pin: NC2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.03
+    y: 23.217
+  - reference: JP4
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.285
+    y: 4.176
+  - reference: X3
+    pin: A1B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.075
+    y: 6.339
+  - reference: X3
+    pin: A4B9
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 18.275
+    y: 6.339
+  - reference: X3
+    pin: A5
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 17.125
+    y: 6.339
+  - reference: X3
+    pin: A6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.125
+    y: 6.339
+  - reference: X3
+    pin: A7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.625
+    y: 6.339
+  - reference: X3
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.625
+    y: 6.339
+  - reference: X3
+    pin: B1A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.675
+    y: 6.339
+  - reference: X3
+    pin: B4A9
+    name: USB
+    net: USB
+    description: PCB net, function unverified
+    side: front
+    x: 13.475
+    y: 6.339
+  - reference: X3
+    pin: B5
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 14.125
+    y: 6.339
+  - reference: X3
+    pin: B6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.125
+    y: 6.339
+  - reference: X3
+    pin: B7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.625
+    y: 6.339
+  - reference: X3
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.625
+    y: 6.339
+  - reference: X3
+    pin: M1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.195
+    y: 5.764
+  - reference: X3
+    pin: M2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.555
+    y: 5.764
+  - reference: X3
+    pin: M3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.195
+    y: 1.584
+  - reference: X3
+    pin: M4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.555
+    y: 1.584
+  - reference: JP7
+    pin: '1'
+    name: THERM
+    net: THERM
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 6.35
+  - reference: JP7
+    pin: '2'
+    name: VSET
+    net: VSET
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 8.89
+  - reference: JP7
+    pin: '3'
+    name: ISET
+    net: ISET
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 11.43
+  - reference: JP7
+    pin: '4'
+    name: STAT1
+    net: STAT1
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 13.97
+  - reference: JP7
+    pin: '5'
+    name: STAT2
+    net: STAT2
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 16.51
+  - reference: JP7
+    pin: '6'
+    name: /CE
+    net: /CE
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 19.05
+  - reference: VSYS0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.32
+    y: 18.017
+  - reference: VSYS0
+    pin: '2'
+    name: 5.0V
+    net: 5.0V
+    description: PCB net, function unverified
+    side: front
+    x: 19.32
+    y: 18.017
+  - reference: VSYS0
+    pin: NC1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.72
+    y: 23.217
+  - reference: VSYS0
+    pin: NC2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.92
+    y: 23.217
+# END generated CAD

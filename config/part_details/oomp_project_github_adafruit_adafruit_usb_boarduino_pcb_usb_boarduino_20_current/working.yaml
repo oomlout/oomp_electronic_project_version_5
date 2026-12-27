@@ -1,0 +1,647 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_usb_boarduino_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit_USB_Boarduino_PCB
+project_github_url: https://github.com/adafruit/Adafruit_USB_Boarduino_PCB
+project_git_url: https://github.com/adafruit/Adafruit_USB_Boarduino_PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: usbboarduino20
+project_file_path: usbboarduino20
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb_boarduino_20
+taxonomy_7: current
+project_board: usb_boarduino_20
+project_board_name: USB Boarduino 2.0
+project_board_url: https://github.com/adafruit/Adafruit_USB_Boarduino_PCB/blob/master/usbboarduino20.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0adb257d7d8d79241791fec22b8eadb98dc584a96302ef2f703c8d6204d8adcb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4ab6a0ebb82b78e198b90ce67e5c7c0130ef303c345c6e062fa2b5638b209eef
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: Green
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: JA1
+    value: ''
+    footprint: working-import-fps:1X06-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R6
+    value: 1.0 K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 1.0 K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: RX0
+    value: Green
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: C6
+    value: 15pF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_15_pico_farad
+  - reference: IC1
+    value: ATMEGA168P
+    footprint: working-import-fps:DIL28_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: S1
+    value: EVQQ2
+    footprint: working-import-fps:EVQ-Q2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R5
+    value: 1.0 K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: JD2
+    value: ''
+    footprint: working-import-fps:1X08-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: C5
+    value: 15pF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_15_pico_farad
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:2X03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: ''
+    footprint: working-import-fps:NX5032
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100/6VuF
+    footprint: working-import-fps:B_3528-21R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: FT232R
+    footprint: working-import-fps:TSSOP28
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: ''
+    footprint: working-import-fps:1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: JP4
+    value: ''
+    footprint: working-import-fps:1X04-CB
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: TX0
+    value: Green
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: USB0
+    value: ''
+    footprint: working-import-fps:USB-MINIB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JD1
+    value: ''
+    footprint: working-import-fps:1X08-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R2
+    value: 1.0 K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:C0805K
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 69.449
+  height: 20.244
+  thickness: 1.6
+  origin:
+  - 175.27
+  - 138.3791
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.244
+  - - - 0.0
+      - 20.244
+    - - 69.449
+      - 20.244
+  - - - 69.449
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 69.449
+      - 20.244
+    - - 69.449
+      - 0.0
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.408
+    y: 2.502
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 2.662
+    y: 17.742
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 62.225
+    y: 11.646
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: USB0
+    role: locating
+    x: 5.821
+    y: 7.922
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: USB0
+    role: locating
+    x: 5.821
+    y: 12.322
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: JA1
+    pin: '1'
+    name: ANALOG0
+    net: ANALOG0
+    description: PCB net, function unverified
+    side: front
+    x: 46.858
+    y: 19.012
+  - reference: JA1
+    pin: '2'
+    name: ANALOG1
+    net: ANALOG1
+    description: PCB net, function unverified
+    side: front
+    x: 49.398
+    y: 19.012
+  - reference: JA1
+    pin: '3'
+    name: ANALOG2
+    net: ANALOG2
+    description: PCB net, function unverified
+    side: front
+    x: 51.938
+    y: 19.012
+  - reference: JA1
+    pin: '4'
+    name: ANALOG3
+    net: ANALOG3
+    description: PCB net, function unverified
+    side: front
+    x: 54.478
+    y: 19.012
+  - reference: JA1
+    pin: '5'
+    name: ANALOG4
+    net: ANALOG4
+    description: PCB net, function unverified
+    side: front
+    x: 57.018
+    y: 19.012
+  - reference: JA1
+    pin: '6'
+    name: ANALOG5
+    net: ANALOG5
+    description: PCB net, function unverified
+    side: front
+    x: 59.558
+    y: 19.012
+  - reference: JD2
+    pin: '1'
+    name: DIGITAL8
+    net: DIGITAL8
+    description: PCB net, function unverified
+    side: front
+    x: 23.998
+    y: 19.012
+  - reference: JD2
+    pin: '2'
+    name: DIGITAL9
+    net: DIGITAL9
+    description: PCB net, function unverified
+    side: front
+    x: 26.538
+    y: 19.012
+  - reference: JD2
+    pin: '3'
+    name: DIGITAL10
+    net: DIGITAL10
+    description: PCB net, function unverified
+    side: front
+    x: 29.078
+    y: 19.012
+  - reference: JD2
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.618
+    y: 19.012
+  - reference: JD2
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 34.158
+    y: 19.012
+  - reference: JD2
+    pin: '6'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 36.698
+    y: 19.012
+  - reference: JD2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.238
+    y: 19.012
+  - reference: JD2
+    pin: '8'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 41.778
+    y: 19.012
+  - reference: JP3
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 65.146
+    y: 13.805
+  - reference: JP3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 67.686
+    y: 13.805
+  - reference: JP3
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 65.146
+    y: 16.345
+  - reference: JP3
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 67.686
+    y: 16.345
+  - reference: JP3
+    pin: '5'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 65.146
+    y: 18.885
+  - reference: JP3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 67.686
+    y: 18.885
+  - reference: X1
+    pin: P$1
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 44.477
+    y: 4.153
+  - reference: X1
+    pin: P$2
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 48.477
+    y: 4.153
+  - reference: JP4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 51.938
+    y: 1.232
+  - reference: JP4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 54.478
+    y: 1.232
+  - reference: JP4
+    pin: '3'
+    name: 3V
+    net: 3V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 57.018
+    y: 1.232
+  - reference: JP4
+    pin: '4'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 59.558
+    y: 1.232
+  - reference: USB0
+    pin: D+
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 8.885
+    y: 10.122
+  - reference: USB0
+    pin: D-
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 8.885
+    y: 9.322
+  - reference: USB0
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.885
+    y: 11.722
+  - reference: USB0
+    pin: GND1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.821
+    y: 5.722
+  - reference: USB0
+    pin: GND2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.321
+    y: 5.722
+  - reference: USB0
+    pin: GND3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.321
+    y: 14.522
+  - reference: USB0
+    pin: GND4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.821
+    y: 14.522
+  - reference: USB0
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.885
+    y: 10.922
+  - reference: USB0
+    pin: VBUS
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 8.885
+    y: 8.522
+  - reference: JD1
+    pin: '1'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 41.778
+    y: 1.232
+  - reference: JD1
+    pin: '2'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 39.238
+    y: 1.232
+  - reference: JD1
+    pin: '3'
+    name: DIGITAL2
+    net: DIGITAL2
+    description: PCB net, function unverified
+    side: front
+    x: 36.698
+    y: 1.232
+  - reference: JD1
+    pin: '4'
+    name: DIGITAL3
+    net: DIGITAL3
+    description: PCB net, function unverified
+    side: front
+    x: 34.158
+    y: 1.232
+  - reference: JD1
+    pin: '5'
+    name: DIGITAL4
+    net: DIGITAL4
+    description: PCB net, function unverified
+    side: front
+    x: 31.618
+    y: 1.232
+  - reference: JD1
+    pin: '6'
+    name: DIGITAL5
+    net: DIGITAL5
+    description: PCB net, function unverified
+    side: front
+    x: 29.078
+    y: 1.232
+  - reference: JD1
+    pin: '7'
+    name: DIGITAL6
+    net: DIGITAL6
+    description: PCB net, function unverified
+    side: front
+    x: 26.538
+    y: 1.232
+  - reference: JD1
+    pin: '8'
+    name: DIGITAL7
+    net: DIGITAL7
+    description: PCB net, function unverified
+    side: front
+    x: 23.998
+    y: 1.232
+# END generated CAD

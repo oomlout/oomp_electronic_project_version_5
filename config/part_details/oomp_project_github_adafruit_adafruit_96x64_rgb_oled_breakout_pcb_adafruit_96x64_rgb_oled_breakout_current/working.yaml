@@ -1,0 +1,576 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_96x64_rgb_oled_breakout_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-96x64-RGB-OLED-Breakout-PCB
+project_github_url: https://github.com/adafruit/Adafruit-96x64-RGB-OLED-Breakout-PCB
+project_git_url: https://github.com/adafruit/Adafruit-96x64-RGB-OLED-Breakout-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 96x64 RGB OLED Breakout v2.0
+project_file_path: Adafruit 96x64 RGB OLED Breakout v2.0
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_96x64_rgb_oled_breakout
+taxonomy_7: current
+project_board: adafruit_96x64_rgb_oled_breakout
+project_board_name: Adafruit 96x64 RGB OLED Breakout
+project_board_url: https://github.com/adafruit/Adafruit-96x64-RGB-OLED-Breakout-PCB/blob/master/Adafruit%2096x64%20RGB%20OLED%20Breakout%20v2.0.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f6f4ae9c43dfa5babe6eb9a02d11db1b4d9d54865d5f68ee381a3e051a22e714
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a30cac5a1b4dfc060326bc499002b4c333b6b3cf70d9bb0253cfb95eaa510306
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 10uF/16V
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: IC1
+    value: MIC5225-3.3
+    footprint: working-import-fps:SOT23-5L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 920K
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_920000_ohm
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: FAN5331SX
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAT54T1G
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R1
+    value: 100K
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: C3
+    value: 10uF/16V
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: CN1
+    value: ''
+    footprint: working-import-fps:MICROSD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 74HC4050
+    footprint: working-import-fps:SOIC16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 10uH
+    footprint: working-import-fps:INDUCTOR_1007
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10uF/16V
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X10_ROUND_76
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: LCD1
+    value: UG-9664HDDAG01
+    footprint: working-import-fps:UG-9664HDDAG01_WRAPAROUND
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 35.56
+  height: 29.21
+  thickness: 1.6
+  origin:
+  - 192.2145
+  - 133.8961
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 26.67
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 29.21
+    - - 2.3302
+      - 29.2013
+    - - 2.1219
+      - 29.1754
+    - - 1.9165
+      - 29.1323
+    - - 1.7153
+      - 29.0724
+    - - 1.5197
+      - 28.9961
+    - - 1.3311
+      - 28.9039
+    - - 1.1508
+      - 28.7964
+    - - 0.9799
+      - 28.6744
+    - - 0.8197
+      - 28.5387
+    - - 0.6713
+      - 28.3903
+    - - 0.5356
+      - 28.2301
+    - - 0.4136
+      - 28.0592
+    - - 0.3061
+      - 27.8789
+    - - 0.2139
+      - 27.6903
+    - - 0.1376
+      - 27.4947
+    - - 0.0777
+      - 27.2935
+    - - 0.0346
+      - 27.0881
+    - - 0.0087
+      - 26.8798
+    - - 0.0
+      - 26.67
+  - - - 2.54
+      - 29.21
+    - - 33.02
+      - 29.21
+  - - - 33.02
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 33.02
+      - 0.0
+    - - 33.2298
+      - 0.0087
+    - - 33.4381
+      - 0.0346
+    - - 33.6435
+      - 0.0777
+    - - 33.8447
+      - 0.1376
+    - - 34.0403
+      - 0.2139
+    - - 34.2289
+      - 0.3061
+    - - 34.4092
+      - 0.4136
+    - - 34.5801
+      - 0.5356
+    - - 34.7403
+      - 0.6713
+    - - 34.8887
+      - 0.8197
+    - - 35.0244
+      - 0.9799
+    - - 35.1464
+      - 1.1508
+    - - 35.2539
+      - 1.3311
+    - - 35.3461
+      - 1.5197
+    - - 35.4224
+      - 1.7153
+    - - 35.4823
+      - 1.9165
+    - - 35.5254
+      - 2.1219
+    - - 35.5513
+      - 2.3302
+    - - 35.56
+      - 2.54
+  - - - 35.56
+      - 26.67
+    - - 35.5513
+      - 26.8798
+    - - 35.5254
+      - 27.0881
+    - - 35.4823
+      - 27.2935
+    - - 35.4224
+      - 27.4947
+    - - 35.3461
+      - 27.6903
+    - - 35.2539
+      - 27.8789
+    - - 35.1464
+      - 28.0592
+    - - 35.0244
+      - 28.2301
+    - - 34.8887
+      - 28.3903
+    - - 34.7403
+      - 28.5387
+    - - 34.5801
+      - 28.6744
+    - - 34.4092
+      - 28.7964
+    - - 34.2289
+      - 28.9039
+    - - 34.0403
+      - 28.9961
+    - - 33.8447
+      - 29.0724
+    - - 33.6435
+      - 29.1323
+    - - 33.4381
+      - 29.1754
+    - - 33.2298
+      - 29.2013
+    - - 33.02
+      - 29.21
+  - - - 35.56
+      - 26.67
+    - - 35.56
+      - 2.54
+  holes:
+  - reference: U$10
+    role: mounting
+    x: 2.54
+    y: 26.67
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$15
+    role: mounting
+    x: 33.02
+    y: 26.67
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$11
+    role: mounting
+    x: 33.02
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$9
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: LCD1
+    role: locating
+    x: 25.78
+    y: 26.712
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: LCD1
+    role: locating
+    x: 9.78
+    y: 26.712
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.489
+    y: 14.715
+  - reference: CN1
+    pin: '2'
+    name: SD_CS_3.3
+    net: SD_CS_3.3
+    description: Chip select (inferred)
+    side: front
+    x: 5.889
+    y: 13.615
+  - reference: CN1
+    pin: '3'
+    name: MOSI_3.3
+    net: MOSI_3.3
+    description: SPI controller data out (inferred)
+    side: front
+    x: 5.489
+    y: 12.515
+  - reference: CN1
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.089
+    y: 11.415
+  - reference: CN1
+    pin: '5'
+    name: SCK_3.3
+    net: SCK_3.3
+    description: Serial clock (inferred)
+    side: front
+    x: 5.489
+    y: 10.315
+  - reference: CN1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.089
+    y: 9.215
+  - reference: CN1
+    pin: '7'
+    name: SD_DOUT
+    net: SD_DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 5.489
+    y: 8.115
+  - reference: CN1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.489
+    y: 7.015
+  - reference: CN1
+    pin: CD1
+    name: SD_CD
+    net: SD_CD
+    description: PCB net, function unverified
+    side: front
+    x: 15.689
+    y: 7.715
+  - reference: CN1
+    pin: CD2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.689
+    y: 13.715
+  - reference: CN1
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.589
+    y: 6.115
+  - reference: CN1
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.689
+    y: 19.315
+  - reference: JP2
+    pin: '1'
+    name: SD_CD
+    net: SD_CD
+    description: PCB net, function unverified
+    side: back
+    x: 6.3
+    y: 2.461
+  - reference: JP2
+    pin: '2'
+    name: SD_DOUT
+    net: SD_DOUT
+    description: PCB net, function unverified
+    side: back
+    x: 8.84
+    y: 2.461
+  - reference: JP2
+    pin: '3'
+    name: MOSI_5V
+    net: MOSI_5V
+    description: SPI controller data out (inferred)
+    side: back
+    x: 11.38
+    y: 2.461
+  - reference: JP2
+    pin: '4'
+    name: SCK_5V
+    net: SCK_5V
+    description: Serial clock (inferred)
+    side: back
+    x: 13.92
+    y: 2.461
+  - reference: JP2
+    pin: '5'
+    name: DC_5V
+    net: DC_5V
+    description: PCB net, function unverified
+    side: back
+    x: 16.46
+    y: 2.461
+  - reference: JP2
+    pin: '6'
+    name: RESET_5V
+    net: RESET_5V
+    description: Reset (inferred)
+    side: back
+    x: 19.0
+    y: 2.461
+  - reference: JP2
+    pin: '7'
+    name: LCD_CS_5V
+    net: LCD_CS_5V
+    description: Chip select (inferred)
+    side: back
+    x: 21.54
+    y: 2.461
+  - reference: JP2
+    pin: '8'
+    name: SD_CS_5V
+    net: SD_CS_5V
+    description: Chip select (inferred)
+    side: back
+    x: 24.08
+    y: 2.461
+  - reference: JP2
+    pin: '9'
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 26.62
+    y: 2.461
+  - reference: JP2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 29.16
+    y: 2.461
+# END generated CAD

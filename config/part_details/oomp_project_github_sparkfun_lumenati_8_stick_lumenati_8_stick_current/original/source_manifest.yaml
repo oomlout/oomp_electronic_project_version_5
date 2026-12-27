@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/sparkfun/Lumenati_8-Stick.git
+upstream_ref: master
+upstream_design: Hardware/Lumenati_8-Stick
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-Stick/8c03af864436f72b5dc840d408fc9ade7fc2567c/Hardware/Lumenati_8-Stick.kicad_pcb
+  sha256: 11cb0d6d0761de63267a48c81993b85f05d310dae56c7da25c1dfd9f205ac510
+- path: legacy_kicad/Lumenati_8-Stick.pro
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-Stick/8c03af864436f72b5dc840d408fc9ade7fc2567c/Hardware/Lumenati_8-Stick.pro
+  sha256: 7ee1713f9b1db2e0119994c87c89772d28710d9ba2af993f658cfeb818807a82
+- path: legacy_kicad/Lumenati_8-Stick.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-Stick/8c03af864436f72b5dc840d408fc9ade7fc2567c/Hardware/Lumenati_8-Stick.sch
+  sha256: ca71caae3fd53af7ae1f5957017b8a5a5cb34e3a6556dd332847ed9ea68de976
+  role: root
+  symbol_records: 48
+  sheet_references: 0
+- path: LICENSE.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-Stick/8c03af864436f72b5dc840d408fc9ade7fc2567c/LICENSE.md
+  sha256: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/sparkfun/Lumenati_8-Stick/8c03af864436f72b5dc840d408fc9ade7fc2567c/README.md
+  sha256: 172e140cef5cd9cea77ad08e5c7d542287ebac9085e219ded716fc095d2c7856
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: 8c03af864436f72b5dc840d408fc9ade7fc2567c

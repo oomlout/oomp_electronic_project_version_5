@@ -1,0 +1,797 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_1_9in_320x170_color_ips_tft_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-1.9in-320x170-Color-IPS-TFT-PCB
+project_github_url: https://github.com/adafruit/Adafruit-1.9in-320x170-Color-IPS-TFT-PCB
+project_git_url: https://github.com/adafruit/Adafruit-1.9in-320x170-Color-IPS-TFT-PCB.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit 1.9in 320x170 Color IPS TFT
+project_file_path: Adafruit 1.9in 320x170 Color IPS TFT
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_1_9in_320x170_color_ips_tft
+taxonomy_7: current
+project_board: adafruit_1_9in_320x170_color_ips_tft
+project_board_name: Adafruit 1.9in 320x170 Color IPS TFT
+project_board_url: https://github.com/adafruit/Adafruit-1.9in-320x170-Color-IPS-TFT-PCB/blob/main/Adafruit%201.9in%20320x170%20Color%20IPS%20TFT.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ba606452a98762b3dcf5cdb4f9de54c07545beb3c1490f2741c0c2a2a548e135
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f9d14fa9f8434cf56cb3008c05200ba59959eddaade9a4b1994c8b7b0e516353
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: X1
+    value: EYE_SPI_DISPLAY_FLIP
+    footprint: working-import-fps:EYE_SPI_DISPLAY_BOTCONTACT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X11_ROUND_76
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: R6
+    value: ~22 OHM
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: BSS138
+    footprint: working-import-fps:SOT23-WIDE
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: working-import-fps:RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: 74HC4050PWR
+    footprint: working-import-fps:TSSOP16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: MICROSD
+    footprint: working-import-fps:MICROSD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: AP2112
+    footprint: working-import-fps:SOT23-5L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC4
+    value: APX803-SAG
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: TFT1
+    value: DISP_LCD_ST7789_1.9IN
+    footprint: working-import-fps:TFT_1.9IN_170X320_30P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 57.15
+  height: 36.83
+  thickness: 1.6
+  origin:
+  - 181.4195
+  - 130.0861
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 34.29
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 0.0
+    - - 2.7498
+      - 0.0087
+    - - 2.9581
+      - 0.0346
+    - - 3.1635
+      - 0.0777
+    - - 3.3647
+      - 0.1376
+    - - 3.5603
+      - 0.2139
+    - - 3.7489
+      - 0.3061
+    - - 3.9292
+      - 0.4136
+    - - 4.1001
+      - 0.5356
+    - - 4.2603
+      - 0.6713
+    - - 4.4087
+      - 0.8197
+    - - 4.5444
+      - 0.9799
+    - - 4.6664
+      - 1.1508
+    - - 4.7739
+      - 1.3311
+    - - 4.8661
+      - 1.5197
+    - - 4.9424
+      - 1.7153
+    - - 5.0023
+      - 1.9165
+    - - 5.0454
+      - 2.1219
+    - - 5.0713
+      - 2.3302
+    - - 5.08
+      - 2.54
+  - - - 2.54
+      - 36.83
+    - - 2.3302
+      - 36.8213
+    - - 2.1219
+      - 36.7954
+    - - 1.9165
+      - 36.7523
+    - - 1.7153
+      - 36.6924
+    - - 1.5197
+      - 36.6161
+    - - 1.3311
+      - 36.5239
+    - - 1.1508
+      - 36.4164
+    - - 0.9799
+      - 36.2944
+    - - 0.8197
+      - 36.1587
+    - - 0.6713
+      - 36.0103
+    - - 0.5356
+      - 35.8501
+    - - 0.4136
+      - 35.6792
+    - - 0.3061
+      - 35.4989
+    - - 0.2139
+      - 35.3103
+    - - 0.1376
+      - 35.1147
+    - - 0.0777
+      - 34.9135
+    - - 0.0346
+      - 34.7081
+    - - 0.0087
+      - 34.4998
+    - - 0.0
+      - 34.29
+  - - - 5.08
+      - 5.08
+    - - 5.08
+      - 2.54
+  - - - 5.08
+      - 31.75
+    - - 52.07
+      - 31.75
+  - - - 5.08
+      - 34.29
+    - - 5.0713
+      - 34.4998
+    - - 5.0454
+      - 34.7081
+    - - 5.0023
+      - 34.9135
+    - - 4.9424
+      - 35.1147
+    - - 4.8661
+      - 35.3103
+    - - 4.7739
+      - 35.4989
+    - - 4.6664
+      - 35.6792
+    - - 4.5444
+      - 35.8501
+    - - 4.4087
+      - 36.0103
+    - - 4.2603
+      - 36.1587
+    - - 4.1001
+      - 36.2944
+    - - 3.9292
+      - 36.4164
+    - - 3.7489
+      - 36.5239
+    - - 3.5603
+      - 36.6161
+    - - 3.3647
+      - 36.6924
+    - - 3.1635
+      - 36.7523
+    - - 2.9581
+      - 36.7954
+    - - 2.7498
+      - 36.8213
+    - - 2.54
+      - 36.83
+  - - - 5.08
+      - 34.29
+    - - 5.08
+      - 31.75
+  - - - 52.07
+      - 2.54
+    - - 52.07
+      - 5.08
+  - - - 52.07
+      - 2.54
+    - - 52.0787
+      - 2.3302
+    - - 52.1046
+      - 2.1219
+    - - 52.1477
+      - 1.9165
+    - - 52.2076
+      - 1.7153
+    - - 52.2839
+      - 1.5197
+    - - 52.3761
+      - 1.3311
+    - - 52.4836
+      - 1.1508
+    - - 52.6056
+      - 0.9799
+    - - 52.7413
+      - 0.8197
+    - - 52.8897
+      - 0.6713
+    - - 53.0499
+      - 0.5356
+    - - 53.2208
+      - 0.4136
+    - - 53.4011
+      - 0.3061
+    - - 53.5897
+      - 0.2139
+    - - 53.7853
+      - 0.1376
+    - - 53.9865
+      - 0.0777
+    - - 54.1919
+      - 0.0346
+    - - 54.4002
+      - 0.0087
+    - - 54.61
+      - 0.0
+  - - - 52.07
+      - 5.08
+    - - 5.08
+      - 5.08
+  - - - 52.07
+      - 31.75
+    - - 52.07
+      - 34.29
+  - - - 54.61
+      - 0.0
+    - - 54.8198
+      - 0.0087
+    - - 55.0281
+      - 0.0346
+    - - 55.2335
+      - 0.0777
+    - - 55.4347
+      - 0.1376
+    - - 55.6303
+      - 0.2139
+    - - 55.8189
+      - 0.3061
+    - - 55.9992
+      - 0.4136
+    - - 56.1701
+      - 0.5356
+    - - 56.3303
+      - 0.6713
+    - - 56.4787
+      - 0.8197
+    - - 56.6144
+      - 0.9799
+    - - 56.7364
+      - 1.1508
+    - - 56.8439
+      - 1.3311
+    - - 56.9361
+      - 1.5197
+    - - 57.0124
+      - 1.7153
+    - - 57.0723
+      - 1.9165
+    - - 57.1154
+      - 2.1219
+    - - 57.1413
+      - 2.3302
+    - - 57.15
+      - 2.54
+  - - - 54.61
+      - 36.83
+    - - 54.4002
+      - 36.8213
+    - - 54.1919
+      - 36.7954
+    - - 53.9865
+      - 36.7523
+    - - 53.7853
+      - 36.6924
+    - - 53.5897
+      - 36.6161
+    - - 53.4011
+      - 36.5239
+    - - 53.2208
+      - 36.4164
+    - - 53.0499
+      - 36.2944
+    - - 52.8897
+      - 36.1587
+    - - 52.7413
+      - 36.0103
+    - - 52.6056
+      - 35.8501
+    - - 52.4836
+      - 35.6792
+    - - 52.3761
+      - 35.4989
+    - - 52.2839
+      - 35.3103
+    - - 52.2076
+      - 35.1147
+    - - 52.1477
+      - 34.9135
+    - - 52.1046
+      - 34.7081
+    - - 52.0787
+      - 34.4998
+    - - 52.07
+      - 34.29
+  - - - 57.15
+      - 34.29
+    - - 57.1413
+      - 34.4998
+    - - 57.1154
+      - 34.7081
+    - - 57.0723
+      - 34.9135
+    - - 57.0124
+      - 35.1147
+    - - 56.9361
+      - 35.3103
+    - - 56.8439
+      - 35.4989
+    - - 56.7364
+      - 35.6792
+    - - 56.6144
+      - 35.8501
+    - - 56.4787
+      - 36.0103
+    - - 56.3303
+      - 36.1587
+    - - 56.1701
+      - 36.2944
+    - - 55.9992
+      - 36.4164
+    - - 55.8189
+      - 36.5239
+    - - 55.6303
+      - 36.6161
+    - - 55.4347
+      - 36.6924
+    - - 55.2335
+      - 36.7523
+    - - 55.0281
+      - 36.7954
+    - - 54.8198
+      - 36.8213
+    - - 54.61
+      - 36.83
+  - - - 57.15
+      - 34.29
+    - - 57.15
+      - 2.54
+  holes:
+  - reference: U$7
+    role: mounting
+    x: 54.61
+    y: 34.29
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$9
+    role: mounting
+    x: 2.54
+    y: 34.29
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$8
+    role: mounting
+    x: 54.61
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$10
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.212
+    y: 10.679
+  - reference: X1
+    pin: '2'
+    name: LITE
+    net: LITE
+    description: PCB net, function unverified
+    side: front
+    x: 9.712
+    y: 10.679
+  - reference: X1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.212
+    y: 10.679
+  - reference: X1
+    pin: '4'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 10.712
+    y: 10.679
+  - reference: X1
+    pin: '5'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 11.212
+    y: 10.679
+  - reference: X1
+    pin: '6'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 11.712
+    y: 10.679
+  - reference: X1
+    pin: '7'
+    name: TFTDC
+    net: TFTDC
+    description: PCB net, function unverified
+    side: front
+    x: 12.212
+    y: 10.679
+  - reference: X1
+    pin: '8'
+    name: TFTRST
+    net: TFTRST
+    description: PCB net, function unverified
+    side: front
+    x: 12.712
+    y: 10.679
+  - reference: X1
+    pin: '9'
+    name: TFTCS
+    net: TFTCS
+    description: PCB net, function unverified
+    side: front
+    x: 13.212
+    y: 10.679
+  - reference: X1
+    pin: '10'
+    name: CARDCS
+    net: CARDCS
+    description: PCB net, function unverified
+    side: front
+    x: 13.712
+    y: 10.679
+  - reference: X1
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.212
+    y: 10.679
+  - reference: X1
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.712
+    y: 10.679
+  - reference: X1
+    pin: '13'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.212
+    y: 10.679
+  - reference: X1
+    pin: '14'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 15.712
+    y: 10.679
+  - reference: X1
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.212
+    y: 10.679
+  - reference: X1
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.712
+    y: 10.679
+  - reference: X1
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.212
+    y: 10.679
+  - reference: X1
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.712
+    y: 10.679
+  - reference: X1
+    pin: SUPPORT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.262
+    y: 8.373
+  - reference: X1
+    pin: SUPPORT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.662
+    y: 8.373
+  - reference: JP1
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 31.115
+  - reference: JP1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 28.575
+  - reference: JP1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 26.035
+  - reference: JP1
+    pin: '4'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 2.54
+    y: 23.495
+  - reference: JP1
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 2.54
+    y: 20.955
+  - reference: JP1
+    pin: '6'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 2.54
+    y: 18.415
+  - reference: JP1
+    pin: '7'
+    name: TFTCS
+    net: TFTCS
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 15.875
+  - reference: JP1
+    pin: '8'
+    name: TFTRST
+    net: TFTRST
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 13.335
+  - reference: JP1
+    pin: '9'
+    name: TFTDC
+    net: TFTDC
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.795
+  - reference: JP1
+    pin: '10'
+    name: CARDCS
+    net: CARDCS
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 8.255
+  - reference: JP1
+    pin: '11'
+    name: LITE
+    net: LITE
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 5.715
+# END generated CAD

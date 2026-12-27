@@ -1,0 +1,942 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: esp8266_wi_fi_shield
+project_github_user: sparkfun
+project_github_repository: ESP8266_WiFi_Shield
+project_github_url: https://github.com/sparkfun/ESP8266_WiFi_Shield
+project_git_url: https://github.com/sparkfun/ESP8266_WiFi_Shield.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun-ESP8266-WiFi-Shield
+project_file_path: Hardware/SparkFun-ESP8266-WiFi-Shield
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- JP3 is the Arduino R3 interface. 9 of its 32 positions have a board net. The reserved NC position has a physical
+  pad and no mapped symbol pin.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_esp8266_wi_fi_shield
+taxonomy_7: current
+project_board: spark_fun_esp8266_wi_fi_shield
+project_board_name: Spark Fun ESP8266 Wi Fi Shield
+project_board_url: https://github.com/sparkfun/ESP8266_WiFi_Shield/blob/master/Hardware/SparkFun-ESP8266-WiFi-Shield.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '13287'
+  title: SparkFun ESP8266 WiFi Shield
+  product_url: https://www.sparkfun.com/products/13287
+connector_overrides:
+  JP3:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: Board net ARD_RST
+      3.3V:
+        name: 3.3V
+        description: Unused on this board
+      5V:
+        name: 5V
+        description: Supply on 5V
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Unused on this board
+      A0:
+        name: A0
+        description: Unused on this board
+      A1:
+        name: A1
+        description: Unused on this board
+      A2:
+        name: A2
+        description: Unused on this board
+      A3:
+        name: A3
+        description: Unused on this board
+      A4:
+        name: A4
+        description: Unused on this board
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: Board net ARD_HW_RX to S1.4
+      TX:
+        name: TX
+        description: Board net ARD_HW_TX to S1.1
+      D2:
+        name: D2
+        description: Unused on this board
+      D3:
+        name: D3
+        description: Unused on this board
+      D4:
+        name: D4
+        description: Unused on this board
+      D5:
+        name: D5
+        description: Unused on this board
+      D6:
+        name: D6
+        description: Unused on this board
+      D7:
+        name: D7
+        description: Unused on this board
+      D8:
+        name: D8
+        description: Board net ARD_SW_RX to S1.6
+      D9:
+        name: D9
+        description: Board net ARD_SW_TX to S1.3
+      D10:
+        name: D10
+        description: Unused on this board
+      D11:
+        name: D11
+        description: Unused on this board
+      D12:
+        name: D12
+        description: Unused on this board
+      D13:
+        name: D13
+        description: Unused on this board
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: Unused on this board
+      SDA:
+        name: SDA
+        description: Unused on this board
+      SCL:
+        name: SCL
+        description: Unused on this board
+      IOREF:
+        name: IOREF
+        description: Unused on this board
+      NC:
+        name: NC
+        description: Reserved position, no symbol pin
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8d6fe54b64cefe00130a2c426b8bc07e3661957cbf6609515aa9fc61559a78a7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e81a719d1404b0590a5a75132f2c7daca275b8acfb44084ba45fdf0bbeb90123
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 10pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: JP4
+    value: U.FL
+    footprint: working-import-fps:U.FL
+    side: front
+    status: matched
+    oomp_id: electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1
+    candidate: null
+  - reference: R4
+    value: '200'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: C2
+    value: 1.0uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R10
+    value: '0'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: D2
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: C8
+    value: 5.6pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_5_6_pico_farad
+    candidate: null
+  - reference: C7
+    value: 1.0uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U3
+    value: AT25SF041-SOIC8
+    footprint: working-import-fps:SO08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: DPDT
+    footprint: working-import-fps:AYZ0202
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10pF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP3
+    value: ARDUINO_R3_SHIELDNOLABELS
+    footprint: working-import-fps:UNO_R3_SHIELD_NOLABELS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AP2112K-3.3V
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP2
+    value: FTDI_BASICPTH
+    footprint: working-import-fps:FTDI_BASIC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 26MHz
+    footprint: working-import-fps:CRYSTAL-SMD-3.2X2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ESP8266
+    footprint: working-import-fps:QFN32
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X11
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: D3
+    value: BAS16
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: R1
+    value: 12k
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_12000_ohm
+    candidate: null
+  - reference: R9
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R14
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R12
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SJ2
+    value: ''
+    footprint: working-import-fps:PTH-JUMPER-2-NO_NO_SILK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BSS138
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: Q2
+    value: BSS138
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: R2
+    value: '200'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: C6
+    value: 2.2uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: R6
+    value: '200'
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: S2
+    value: Reset
+    footprint: working-import-fps:TACTILE-SWITCH-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 59.69
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 180.1495
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 53.34
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 55.88
+      - 0.0
+  - - - 55.88
+      - 0.0
+    - - 57.15
+      - 1.27
+  - - - 57.15
+      - 1.27
+    - - 57.15
+      - 12.7
+  - - - 57.15
+      - 12.7
+    - - 59.69
+      - 15.24
+  - - - 57.15
+      - 50.8
+    - - 57.15
+      - 53.34
+  - - - 57.15
+      - 53.34
+    - - 0.0
+      - 53.34
+  - - - 59.69
+      - 15.24
+    - - 59.69
+      - 48.26
+  - - - 59.69
+      - 48.26
+    - - 57.15
+      - 50.8
+  holes:
+  - reference: STANDOFF4
+    role: locating
+    x: 5.334
+    y: 50.8
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 39.6
+    y: 10.16
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 36.6
+    y: 10.16
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: STANDOFF3
+    role: locating
+    x: 57.15
+    y: 45.72
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 53.34
+    y: 12.7
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 6.604
+    y: 2.54
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: JP4
+    pin: P$1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 47.7994
+    y: 34.3535
+  - reference: JP4
+    pin: P$2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.5494
+    y: 34.3535
+  - reference: JP4
+    pin: P$3
+    name: ANT
+    net: ANT
+    description: PCB net, function unverified
+    side: front
+    x: 49.1744
+    y: 32.8285
+  - reference: JP4
+    pin: P$4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 49.1744
+    y: 35.8785
+  - reference: JP3
+    pin: 3.3V
+    name: 3.3V
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 26.67
+    y: 50.8
+  - reference: JP3
+    pin: 5V
+    name: 5V
+    net: 5V
+    description: Supply on 5V
+    side: front
+    x: 29.21
+    y: 50.8
+  - reference: JP3
+    pin: A0
+    name: A0
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 41.91
+    y: 50.8
+  - reference: JP3
+    pin: A1
+    name: A1
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 44.45
+    y: 50.8
+  - reference: JP3
+    pin: A2
+    name: A2
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 46.99
+    y: 50.8
+  - reference: JP3
+    pin: A3
+    name: A3
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 49.53
+    y: 50.8
+  - reference: JP3
+    pin: A4
+    name: A4
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 52.07
+    y: 50.8
+  - reference: JP3
+    pin: A5
+    name: A5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 54.61
+    y: 50.8
+  - reference: JP3
+    pin: AREF
+    name: AREF
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 15.24
+    y: 2.54
+  - reference: JP3
+    pin: D2
+    name: D2
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 49.53
+    y: 2.54
+  - reference: JP3
+    pin: D3
+    name: D3
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 46.99
+    y: 2.54
+  - reference: JP3
+    pin: D4
+    name: D4
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 44.45
+    y: 2.54
+  - reference: JP3
+    pin: D5
+    name: D5
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 41.91
+    y: 2.54
+  - reference: JP3
+    pin: D6
+    name: D6
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 39.37
+    y: 2.54
+  - reference: JP3
+    pin: D7
+    name: D7
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 36.83
+    y: 2.54
+  - reference: JP3
+    pin: D8
+    name: D8
+    net: ARD_SW_RX
+    description: Board net ARD_SW_RX to S1.6
+    side: front
+    x: 33.02
+    y: 2.54
+  - reference: JP3
+    pin: D9
+    name: D9
+    net: ARD_SW_TX
+    description: Board net ARD_SW_TX to S1.3
+    side: front
+    x: 30.48
+    y: 2.54
+  - reference: JP3
+    pin: D10
+    name: D10
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 27.94
+    y: 2.54
+  - reference: JP3
+    pin: D11
+    name: D11
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 25.4
+    y: 2.54
+  - reference: JP3
+    pin: D12
+    name: D12
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 22.86
+    y: 2.54
+  - reference: JP3
+    pin: D13
+    name: D13
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 20.32
+    y: 2.54
+  - reference: JP3
+    pin: GND@0
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 31.75
+    y: 50.8
+  - reference: JP3
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 34.29
+    y: 50.8
+  - reference: JP3
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 17.78
+    y: 2.54
+  - reference: JP3
+    pin: IOREF
+    name: IOREF
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 21.59
+    y: 50.8
+  - reference: JP3
+    pin: NC
+    name: NC
+    net: ''
+    description: Reserved position, no symbol pin
+    side: front
+    x: 19.05
+    y: 50.8
+  - reference: JP3
+    pin: RES
+    name: RESET
+    net: ARD_RST
+    description: Board net ARD_RST
+    side: front
+    x: 24.13
+    y: 50.8
+  - reference: JP3
+    pin: RX
+    name: RX
+    net: ARD_HW_RX
+    description: Board net ARD_HW_RX to S1.4
+    side: front
+    x: 54.61
+    y: 2.54
+  - reference: JP3
+    pin: SCL
+    name: SCL
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: JP3
+    pin: SDA
+    name: SDA
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 12.7
+    y: 2.54
+  - reference: JP3
+    pin: TX
+    name: TX
+    net: ARD_HW_TX
+    description: Board net ARD_HW_TX to S1.1
+    side: front
+    x: 52.07
+    y: 2.54
+  - reference: JP3
+    pin: VIN
+    name: VIN
+    net: ''
+    description: Unused on this board
+    side: front
+    x: 36.83
+    y: 50.8
+  - reference: JP2
+    pin: CTS
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: JP2
+    pin: DTR
+    name: DTR
+    net: DTR
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: JP2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 17.78
+  - reference: JP2
+    pin: RXI
+    name: TX_HIGH
+    net: TX_HIGH
+    description: Serial transmit (inferred)
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: JP2
+    pin: TXO
+    name: RX_HIGH
+    net: RX_HIGH
+    description: Serial receive (inferred)
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: JP2
+    pin: VCC
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: JP1
+    pin: '1'
+    name: GPIO5
+    net: GPIO5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 50.8
+  - reference: JP1
+    pin: '2'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 1.27
+    y: 48.26
+  - reference: JP1
+    pin: '3'
+    name: GPIO15
+    net: GPIO15
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 45.72
+  - reference: JP1
+    pin: '4'
+    name: GPIO4
+    net: GPIO4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 43.18
+  - reference: JP1
+    pin: '5'
+    name: GPIO2
+    net: GPIO2
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 40.64
+  - reference: JP1
+    pin: '6'
+    name: GPIO13
+    net: GPIO13
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 38.1
+  - reference: JP1
+    pin: '7'
+    name: GPIO12
+    net: GPIO12
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 35.56
+  - reference: JP1
+    pin: '8'
+    name: GPIO14
+    net: GPIO14
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 33.02
+  - reference: JP1
+    pin: '9'
+    name: XPD
+    net: XPD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 30.48
+  - reference: JP1
+    pin: '10'
+    name: ADC
+    net: ADC
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 27.94
+  - reference: JP1
+    pin: '11'
+    name: GPIO0
+    net: GPIO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 25.4
+# END generated CAD

@@ -1,0 +1,741 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: pico_buck
+project_github_user: sparkfun
+project_github_repository: PicoBuck
+project_github_url: https://github.com/sparkfun/PicoBuck
+project_git_url: https://github.com/sparkfun/PicoBuck.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: picoBuck
+project_file_path: hardware/picoBuck
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pico_buck
+taxonomy_7: current
+project_board: pico_buck
+project_board_name: pico Buck
+project_board_url: https://github.com/sparkfun/PicoBuck/blob/master/hardware/picoBuck.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '11850'
+  title: PicoBuck LED Driver
+  product_url: https://www.sparkfun.com/products/11850
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 103188240cb43a8a467504f15006ce53fa1c3027255000fff596286813603a2b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d7e8ab2f76cb9d5394f1ac3f7cec5991158761ce6e3f1c386353ab988efd0430
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: L3
+    value: 33µH/±20%/1.4A
+    footprint: working-import-fps:SRN6045
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: C2
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R6
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: R2
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: C3
+    value: 1uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: L1
+    value: 33µH/±20%/1.4A
+    footprint: working-import-fps:SRN6045
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: JP4
+    value: M022.54MM_SCREWTERM
+    footprint: working-import-fps:1X02_2.54_SCREWTERM@1
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: CH1
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AL8860
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 2.2uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: JP3
+    value: M022.54MM_SCREWTERM
+    footprint: working-import-fps:1X02_2.54_SCREWTERM@1
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R5
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: L2
+    value: 33µH/±20%/1.4A
+    footprint: working-import-fps:SRN6045
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CH2
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AL8860
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 0.3R
+    footprint: working-import-fps:0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_0_3_ohm
+  - reference: CH3
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: D2
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: AL8860
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: MBRA140
+    footprint: working-import-fps:SMA-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 36.195
+  height: 29.835
+  thickness: 1.6
+  origin:
+  - 191.897
+  - 133.5836
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 3.8
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 1.27
+      - 5.07
+    - - 1.27
+      - 5.07
+    - - 1.1651
+      - 5.0657
+    - - 1.061
+      - 5.0527
+    - - 0.9582
+      - 5.0311
+    - - 0.8576
+      - 5.0012
+    - - 0.7598
+      - 4.963
+    - - 0.6655
+      - 4.9169
+    - - 0.5754
+      - 4.8632
+    - - 0.4899
+      - 4.8022
+    - - 0.4099
+      - 4.7344
+    - - 0.3356
+      - 4.6601
+    - - 0.2678
+      - 4.5801
+    - - 0.2068
+      - 4.4946
+    - - 0.1531
+      - 4.4045
+    - - 0.107
+      - 4.3102
+    - - 0.0688
+      - 4.2124
+    - - 0.0389
+      - 4.1118
+    - - 0.0173
+      - 4.009
+    - - 0.0043
+      - 3.9049
+    - - 0.0
+      - 3.8
+    - - 0.0
+      - 3.8
+  - - - 1.27
+      - 5.07
+    - - 5.08
+      - 5.07
+  - - - 5.08
+      - 5.07
+    - - 5.08
+      - 28.565
+  - - - 6.35
+      - 29.835
+    - - 6.35
+      - 29.835
+    - - 6.2451
+      - 29.8307
+    - - 6.141
+      - 29.8177
+    - - 6.0382
+      - 29.7961
+    - - 5.9376
+      - 29.7662
+    - - 5.8398
+      - 29.728
+    - - 5.7455
+      - 29.6819
+    - - 5.6554
+      - 29.6282
+    - - 5.5699
+      - 29.5672
+    - - 5.4899
+      - 29.4994
+    - - 5.4156
+      - 29.4251
+    - - 5.3478
+      - 29.3451
+    - - 5.2868
+      - 29.2596
+    - - 5.2331
+      - 29.1695
+    - - 5.187
+      - 29.0752
+    - - 5.1488
+      - 28.9774
+    - - 5.1189
+      - 28.8768
+    - - 5.0973
+      - 28.774
+    - - 5.0843
+      - 28.6699
+    - - 5.08
+      - 28.565
+    - - 5.08
+      - 28.565
+  - - - 6.35
+      - 29.835
+    - - 34.9125
+      - 29.835
+  - - - 29.8325
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 29.8325
+      - 0.0
+    - - 29.8325
+      - 0.0
+    - - 29.9374
+      - 0.0043
+    - - 30.0415
+      - 0.0173
+    - - 30.1443
+      - 0.0389
+    - - 30.2449
+      - 0.0688
+    - - 30.3427
+      - 0.107
+    - - 30.437
+      - 0.1531
+    - - 30.5271
+      - 0.2068
+    - - 30.6126
+      - 0.2678
+    - - 30.6926
+      - 0.3356
+    - - 30.7669
+      - 0.4099
+    - - 30.8347
+      - 0.4899
+    - - 30.8957
+      - 0.5754
+    - - 30.9494
+      - 0.6655
+    - - 30.9955
+      - 0.7598
+    - - 31.0337
+      - 0.8576
+    - - 31.0636
+      - 0.9582
+    - - 31.0852
+      - 1.061
+    - - 31.0982
+      - 1.1651
+    - - 31.1025
+      - 1.27
+    - - 31.1025
+      - 1.27
+  - - - 31.115
+      - 24.755
+    - - 31.1025
+      - 1.27
+  - - - 31.115
+      - 24.755
+    - - 34.925
+      - 24.755
+  - - - 34.925
+      - 24.755
+    - - 34.925
+      - 24.755
+    - - 35.0299
+      - 24.7593
+    - - 35.134
+      - 24.7723
+    - - 35.2368
+      - 24.7939
+    - - 35.3374
+      - 24.8238
+    - - 35.4352
+      - 24.862
+    - - 35.5295
+      - 24.9081
+    - - 35.6196
+      - 24.9618
+    - - 35.7051
+      - 25.0228
+    - - 35.7851
+      - 25.0906
+    - - 35.8594
+      - 25.1649
+    - - 35.9272
+      - 25.2449
+    - - 35.9882
+      - 25.3304
+    - - 36.0419
+      - 25.4205
+    - - 36.088
+      - 25.5148
+    - - 36.1262
+      - 25.6126
+    - - 36.1561
+      - 25.7132
+    - - 36.1777
+      - 25.816
+    - - 36.1907
+      - 25.9201
+    - - 36.195
+      - 26.025
+    - - 36.195
+      - 26.025
+  - - - 36.195
+      - 26.025
+    - - 36.195
+      - 28.565
+  - - - 36.195
+      - 28.565
+    - - 36.195
+      - 28.565
+    - - 36.1907
+      - 28.6699
+    - - 36.1777
+      - 28.774
+    - - 36.1561
+      - 28.8768
+    - - 36.1262
+      - 28.9774
+    - - 36.088
+      - 29.0752
+    - - 36.0419
+      - 29.1695
+    - - 35.9882
+      - 29.2596
+    - - 35.9272
+      - 29.3451
+    - - 35.8594
+      - 29.4251
+    - - 35.7851
+      - 29.4994
+    - - 35.7051
+      - 29.5672
+    - - 35.6196
+      - 29.6282
+    - - 35.5295
+      - 29.6819
+    - - 35.4352
+      - 29.728
+    - - 35.3374
+      - 29.7662
+    - - 35.2368
+      - 29.7961
+    - - 35.134
+      - 29.8177
+    - - 35.0299
+      - 29.8307
+    - - 34.925
+      - 29.835
+    - - 34.925
+      - 29.835
+  holes:
+  - reference: UNK_HOLE_17
+    role: mounting
+    x: 5.08
+    y: 4.562
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_7
+    role: mounting
+    x: 31.115
+    y: 28.819
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: STANDOFF1
+    role: locating
+    x: 2.54
+    y: 2.53
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: UNK_HOLE_10
+    role: mounting
+    x: 5.08
+    y: 1.006
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 31.115
+    y: 26.787
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_9
+    role: mounting
+    x: 5.08
+    y: 0.498
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 31.115
+    y: 25.263
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_6
+    role: mounting
+    x: 31.115
+    y: 28.311
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_11
+    role: mounting
+    x: 5.08
+    y: 1.514
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: STANDOFF2
+    role: locating
+    x: 33.655
+    y: 27.295
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 31.115
+    y: 27.295
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 31.115
+    y: 27.803
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_16
+    role: mounting
+    x: 5.08
+    y: 4.054
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_8
+    role: mounting
+    x: 31.115
+    y: 29.327
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_14
+    role: mounting
+    x: 5.08
+    y: 3.038
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_12
+    role: mounting
+    x: 5.08
+    y: 2.022
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 31.115
+    y: 26.279
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_13
+    role: mounting
+    x: 5.08
+    y: 2.53
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_15
+    role: mounting
+    x: 5.08
+    y: 3.546
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 31.115
+    y: 25.771
+    drill_x: 0.381
+    drill_y: 0.381
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.1316
+    y: 2.53
+  - reference: JP2
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.276
+    y: 2.53
+  - reference: JP4
+    pin: P1
+    name: CTRL_CH1
+    net: CTRL_CH1
+    description: PCB net, function unverified
+    side: front
+    x: 20.955
+    y: 3.165
+  - reference: JP4
+    pin: P2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.415
+    y: 3.165
+  - reference: JP3
+    pin: P1
+    name: CTRL_CH3
+    net: CTRL_CH3
+    description: PCB net, function unverified
+    side: front
+    x: 28.575
+    y: 3.165
+  - reference: JP3
+    pin: P2
+    name: CTRL_CH2
+    net: CTRL_CH2
+    description: PCB net, function unverified
+    side: front
+    x: 26.035
+    y: 3.165
+# END generated CAD

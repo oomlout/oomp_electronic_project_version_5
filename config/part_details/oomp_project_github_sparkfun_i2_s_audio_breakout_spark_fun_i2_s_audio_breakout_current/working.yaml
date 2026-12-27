@@ -1,0 +1,398 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: i2_s_audio_breakout
+project_github_user: sparkfun
+project_github_repository: I2S_Audio_Breakout
+project_github_url: https://github.com/sparkfun/I2S_Audio_Breakout
+project_git_url: https://github.com/sparkfun/I2S_Audio_Breakout.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_I2S_Audio_Breakout
+project_file_path: Hardware/SparkFun_I2S_Audio_Breakout
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_i2_s_audio_breakout
+taxonomy_7: current
+project_board: spark_fun_i2_s_audio_breakout
+project_board_name: Spark Fun I2 S Audio Breakout
+project_board_url: https://github.com/sparkfun/I2S_Audio_Breakout/blob/master/Hardware/SparkFun_I2S_Audio_Breakout.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a29b9d10b564a88b483fec52d2a52eae1f9d21ca1363b9297409de08a3e2ee83
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 30ea00a971a4ed092a12acc8c09bd64f79c59fa1a924af2c8ccace2035412bcb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC1
+    value: MAX98357A
+    footprint: working-import-fps:TQFN-16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-3.5MM-2-NS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1M
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X07_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 300k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_300000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:SMT-JUMPER_3_NO_NO-SILK
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 199.8345
+  - 138.3411
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 19.05
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 1.27
+      - 20.32
+    - - 1.27
+      - 20.32
+    - - 1.1651
+      - 20.3157
+    - - 1.061
+      - 20.3027
+    - - 0.9582
+      - 20.2811
+    - - 0.8576
+      - 20.2512
+    - - 0.7598
+      - 20.213
+    - - 0.6655
+      - 20.1669
+    - - 0.5754
+      - 20.1132
+    - - 0.4899
+      - 20.0522
+    - - 0.4099
+      - 19.9844
+    - - 0.3356
+      - 19.9101
+    - - 0.2678
+      - 19.8301
+    - - 0.2068
+      - 19.7446
+    - - 0.1531
+      - 19.6545
+    - - 0.107
+      - 19.5602
+    - - 0.0688
+      - 19.4624
+    - - 0.0389
+      - 19.3618
+    - - 0.0173
+      - 19.259
+    - - 0.0043
+      - 19.1549
+    - - 0.0
+      - 19.05
+    - - 0.0
+      - 19.05
+  - - - 1.27
+      - 20.32
+    - - 19.05
+      - 20.32
+  - - - 19.05
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 19.05
+      - 0.0
+    - - 19.05
+      - 0.0
+    - - 19.1549
+      - 0.0043
+    - - 19.259
+      - 0.0173
+    - - 19.3618
+      - 0.0389
+    - - 19.4624
+      - 0.0688
+    - - 19.5602
+      - 0.107
+    - - 19.6545
+      - 0.1531
+    - - 19.7446
+      - 0.2068
+    - - 19.8301
+      - 0.2678
+    - - 19.9101
+      - 0.3356
+    - - 19.9844
+      - 0.4099
+    - - 20.0522
+      - 0.4899
+    - - 20.1132
+      - 0.5754
+    - - 20.1669
+      - 0.6655
+    - - 20.213
+      - 0.7598
+    - - 20.2512
+      - 0.8576
+    - - 20.2811
+      - 0.9582
+    - - 20.3027
+      - 1.061
+    - - 20.3157
+      - 1.1651
+    - - 20.32
+      - 1.27
+    - - 20.32
+      - 1.27
+  - - - 20.32
+      - 19.05
+    - - 20.32
+      - 19.05
+    - - 20.3157
+      - 19.1549
+    - - 20.3027
+      - 19.259
+    - - 20.2811
+      - 19.3618
+    - - 20.2512
+      - 19.4624
+    - - 20.213
+      - 19.5602
+    - - 20.1669
+      - 19.6545
+    - - 20.1132
+      - 19.7446
+    - - 20.0522
+      - 19.8301
+    - - 19.9844
+      - 19.9101
+    - - 19.9101
+      - 19.9844
+    - - 19.8301
+      - 20.0522
+    - - 19.7446
+      - 20.1132
+    - - 19.6545
+      - 20.1669
+    - - 19.5602
+      - 20.213
+    - - 19.4624
+      - 20.2512
+    - - 19.3618
+      - 20.2811
+    - - 19.259
+      - 20.3027
+    - - 19.1549
+      - 20.3157
+    - - 19.05
+      - 20.32
+    - - 19.05
+      - 20.32
+  - - - 20.32
+      - 19.05
+    - - 20.32
+      - 1.27
+  holes:
+  - reference: H2
+    role: locating
+    x: 17.145
+    y: 17.145
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 17.145
+    y: 3.175
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: OUT+
+    net: OUT+
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 11.9101
+  - reference: J1
+    pin: '2'
+    name: OUT-
+    net: OUT-
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 8.4101
+  - reference: J2
+    pin: '1'
+    name: LRCLK
+    net: LRCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: BCLK
+    net: BCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: J2
+    pin: '4'
+    name: GAIN
+    net: GAIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 10.16
+  - reference: J2
+    pin: '5'
+    name: ~{SD}
+    net: ~{SD}
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 12.7
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 15.24
+  - reference: J2
+    pin: '7'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 17.78
+# END generated CAD

@@ -1,0 +1,1105 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_neo_pixel_feather_wing_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-NeoPixel-FeatherWing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB
+project_git_url: https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit NeoPixel FeatherWing
+project_file_path: Adafruit NeoPixel FeatherWing
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the net for each pad. P$1 and P$2
+  are mechanical holes.
+- The signal pads lead to LED DIN through individual solder jumpers. Check which link is closed before choosing
+  the data pin.
+- 'SJ20 is closed in this layout, connecting D6 to JP1 and the IC2 buffer input. IC2 drives LED1. The 32-pixel chain
+  ends at JP3 from LED32. The data path follows LED references in this order: 1, 2, 3, 4, 5, 6, 25, 26, 7, 8, 9,
+  10, 11, 12, 27, 28, 13, 14, 15, 16, 17, 18, 29, 30, 19, 20, 21, 22, 23, 24, 31, 32.'
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_neo_pixel_feather_wing
+taxonomy_7: current
+project_board: adafruit_neo_pixel_feather_wing
+project_board_name: Adafruit Neo Pixel Feather Wing
+project_board_url: https://github.com/adafruit/Adafruit-NeoPixel-FeatherWing-PCB/blob/master/Adafruit%20NeoPixel%20FeatherWing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '2945'
+  title: NeoPixel FeatherWing - 4x8 RGB LED Add-on For All Feather Boards
+  product_url: https://www.adafruit.com/product/2945
+  board_type: breakout
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Active-low reset via SW1
+      '2':
+        name: 3V
+        description: No other PCB contact
+      '3':
+        name: AREF
+        description: No other PCB contact
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: LED data via SJ1
+      '6':
+        name: A1
+        description: LED data via SJ2
+      '7':
+        name: A2
+        description: LED data via SJ3
+      '8':
+        name: A3
+        description: LED data via SJ4
+      '9':
+        name: A4
+        description: LED data via SJ5
+      '10':
+        name: A5
+        description: LED data via SJ6
+      '11':
+        name: SCK
+        description: LED data via SJ7
+      '12':
+        name: MOSI
+        description: LED data via SJ8
+      '13':
+        name: MISO
+        description: LED data via SJ9
+      '14':
+        name: RX
+        description: LED data via SJ10
+      '15':
+        name: TX
+        description: LED data via SJ11
+      '16':
+        name: NC
+        description: No other PCB contact
+      '17':
+        name: SDA
+        description: LED data via SJ12
+      '18':
+        name: SCL
+        description: LED data via SJ13
+      '19':
+        name: D5
+        description: LED data via SJ14
+      '20':
+        name: D6
+        description: Default input via closed SJ20
+      '21':
+        name: D9
+        description: LED data via SJ15
+      '22':
+        name: D10
+        description: LED data via SJ16
+      '23':
+        name: D11
+        description: LED data via SJ18
+      '24':
+        name: D12
+        description: LED data via SJ17
+      '25':
+        name: D13
+        description: LED data via SJ19
+      '26':
+        name: USB
+        description: USB supply via D1
+      '27':
+        name: EN
+        description: No other PCB contact
+      '28':
+        name: VBAT
+        description: Battery supply via D2
+  JP1:
+    include: true
+    pins:
+      '1':
+        name: DIN
+        description: Pixel data input before IC2
+  JP3:
+    include: true
+    pins:
+      '1':
+        name: DOUT
+        description: Data out from LED32 to next strip
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 76831501d052070f3d3c40aa0cd43e41b5bd0fc0d72092880591ccf5143f5443
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: aca96abfdca3beaa3020d0079ff2ec26c9441bacdf9dc31c2f10f93e324a8268
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED27
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED31
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X01_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: LED7
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED13
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED4
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED15
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED32
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED5
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED14
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED12
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED2
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: ''
+    footprint: working-import-fps:1X01_ROUND
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: LED25
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: LED19
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: MBR120
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: LED30
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED10
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED21
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED17
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED24
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED26
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED16
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED23
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: 74AHCT1G125DBV
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED8
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED18
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED22
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: working-import-fps:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: MS1
+    value: FEATHERWING
+    footprint: working-import-fps:FEATHERWING
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED3
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED20
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED29
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED9
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED11
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED6
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED28
+    value: WS2812B3535
+    footprint: working-import-fps:LED3535
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: working-import-fps:0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 184.5945
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 20.32
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 48.26
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 48.26
+      - 22.86
+    - - 2.54
+      - 22.86
+  - - - 50.8
+      - 2.54
+    - - 50.8
+      - 20.32
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 2.54
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  holes:
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: DIN
+    net: DIN
+    description: Pixel data input before IC2
+    side: front
+    x: 2.286
+    y: 16.637
+  - reference: JP3
+    pin: '1'
+    name: DOUT
+    net: N$52
+    description: Data out from LED32 to next strip
+    side: front
+    x: 45.593
+    y: 19.05
+  - reference: MS1
+    pin: '1'
+    name: '!RESET'
+    net: N$18
+    description: Active-low reset via SW1
+    side: front
+    x: 6.35
+    y: 21.59
+  - reference: MS1
+    pin: '2'
+    name: 3V
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 8.89
+    y: 21.59
+  - reference: MS1
+    pin: '3'
+    name: AREF
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 11.43
+    y: 21.59
+  - reference: MS1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.97
+    y: 21.59
+  - reference: MS1
+    pin: '5'
+    name: A0
+    net: N$15
+    description: LED data via SJ1
+    side: front
+    x: 16.51
+    y: 21.59
+  - reference: MS1
+    pin: '6'
+    name: A1
+    net: N$14
+    description: LED data via SJ2
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: MS1
+    pin: '7'
+    name: A2
+    net: N$13
+    description: LED data via SJ3
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: MS1
+    pin: '8'
+    name: A3
+    net: N$12
+    description: LED data via SJ4
+    side: front
+    x: 24.13
+    y: 21.59
+  - reference: MS1
+    pin: '9'
+    name: A4
+    net: N$11
+    description: LED data via SJ5
+    side: front
+    x: 26.67
+    y: 21.59
+  - reference: MS1
+    pin: '10'
+    name: A5
+    net: N$10
+    description: LED data via SJ6
+    side: front
+    x: 29.21
+    y: 21.59
+  - reference: MS1
+    pin: '11'
+    name: SCK
+    net: N$9
+    description: LED data via SJ7
+    side: front
+    x: 31.75
+    y: 21.59
+  - reference: MS1
+    pin: '12'
+    name: MOSI
+    net: N$8
+    description: LED data via SJ8
+    side: front
+    x: 34.29
+    y: 21.59
+  - reference: MS1
+    pin: '13'
+    name: MISO
+    net: N$7
+    description: LED data via SJ9
+    side: front
+    x: 36.83
+    y: 21.59
+  - reference: MS1
+    pin: '14'
+    name: RX
+    net: N$6
+    description: LED data via SJ10
+    side: front
+    x: 39.37
+    y: 21.59
+  - reference: MS1
+    pin: '15'
+    name: TX
+    net: N$4
+    description: LED data via SJ11
+    side: front
+    x: 41.91
+    y: 21.59
+  - reference: MS1
+    pin: '16'
+    name: NC
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 44.45
+    y: 21.59
+  - reference: MS1
+    pin: '17'
+    name: SDA
+    net: N$25
+    description: LED data via SJ12
+    side: front
+    x: 44.45
+    y: 1.27
+  - reference: MS1
+    pin: '18'
+    name: SCL
+    net: N$24
+    description: LED data via SJ13
+    side: front
+    x: 41.91
+    y: 1.27
+  - reference: MS1
+    pin: '19'
+    name: D5
+    net: N$23
+    description: LED data via SJ14
+    side: front
+    x: 39.37
+    y: 1.27
+  - reference: MS1
+    pin: '20'
+    name: D6
+    net: D6
+    description: Default input via closed SJ20
+    side: front
+    x: 36.83
+    y: 1.27
+  - reference: MS1
+    pin: '21'
+    name: D9
+    net: N$21
+    description: LED data via SJ15
+    side: front
+    x: 34.29
+    y: 1.27
+  - reference: MS1
+    pin: '22'
+    name: D10
+    net: N$20
+    description: LED data via SJ16
+    side: front
+    x: 31.75
+    y: 1.27
+  - reference: MS1
+    pin: '23'
+    name: D11
+    net: N$19
+    description: LED data via SJ18
+    side: front
+    x: 29.21
+    y: 1.27
+  - reference: MS1
+    pin: '24'
+    name: D12
+    net: N$5
+    description: LED data via SJ17
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: MS1
+    pin: '25'
+    name: D13
+    net: N$3
+    description: LED data via SJ19
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: MS1
+    pin: '26'
+    name: USB
+    net: USB
+    description: USB supply via D1
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: MS1
+    pin: '27'
+    name: EN
+    net: ''
+    description: No other PCB contact
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: MS1
+    pin: '28'
+    name: VBAT
+    net: VBAT
+    description: Battery supply via D2
+    side: front
+    x: 16.51
+    y: 1.27
+# END generated CAD

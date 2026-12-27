@@ -1,0 +1,347 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_smt_breakout_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-SMT-Breakout-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: 8-pin SOIC+TSSOP
+project_file_path: 8-pin SOIC+TSSOP
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: 8_pin_soic_tssop
+taxonomy_7: current
+project_board: 8_pin_soic_tssop
+project_board_name: 8 pin SOIC+TSSOP
+project_board_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs/blob/master/8-pin%20SOIC%2BTSSOP.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 58c8d821017f38d67824fb4a3dae2ef6435df9d57fe0950a2f74bd0dfc313797
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7127ba0848e3dce93eb5207c6a1d6ac4d08f6dc273e8a17e82ff4d154d804a3e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$1
+    value: 8-PINSOIC-NW
+    footprint: working-import-fps:SO8NW
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN1
+    value: ''
+    footprint: working-import-fps:PADS-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN2
+    value: ''
+    footprint: working-import-fps:PADS-4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$2
+    value: 8-PINTSSOP
+    footprint: working-import-fps:TSSOP8
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 202.3745
+  - 143.4211
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 8.89
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 13.97
+      - 0.0
+  - - - 1.27
+      - 10.16
+    - - 1.27
+      - 10.16
+    - - 1.1651
+      - 10.1557
+    - - 1.061
+      - 10.1427
+    - - 0.9582
+      - 10.1211
+    - - 0.8576
+      - 10.0912
+    - - 0.7598
+      - 10.053
+    - - 0.6655
+      - 10.0069
+    - - 0.5754
+      - 9.9532
+    - - 0.4899
+      - 9.8922
+    - - 0.4099
+      - 9.8244
+    - - 0.3356
+      - 9.7501
+    - - 0.2678
+      - 9.6701
+    - - 0.2068
+      - 9.5846
+    - - 0.1531
+      - 9.4945
+    - - 0.107
+      - 9.4002
+    - - 0.0688
+      - 9.3024
+    - - 0.0389
+      - 9.2018
+    - - 0.0173
+      - 9.099
+    - - 0.0043
+      - 8.9949
+    - - 0.0
+      - 8.89
+    - - 0.0
+      - 8.89
+  - - - 13.97
+      - 0.0
+    - - 13.97
+      - 0.0
+    - - 14.0749
+      - 0.0043
+    - - 14.179
+      - 0.0173
+    - - 14.2818
+      - 0.0389
+    - - 14.3824
+      - 0.0688
+    - - 14.4802
+      - 0.107
+    - - 14.5745
+      - 0.1531
+    - - 14.6646
+      - 0.2068
+    - - 14.7501
+      - 0.2678
+    - - 14.8301
+      - 0.3356
+    - - 14.9044
+      - 0.4099
+    - - 14.9722
+      - 0.4899
+    - - 15.0332
+      - 0.5754
+    - - 15.0869
+      - 0.6655
+    - - 15.133
+      - 0.7598
+    - - 15.1712
+      - 0.8576
+    - - 15.2011
+      - 0.9582
+    - - 15.2227
+      - 1.061
+    - - 15.2357
+      - 1.1651
+    - - 15.24
+      - 1.27
+    - - 15.24
+      - 1.27
+  - - - 13.97
+      - 10.16
+    - - 1.27
+      - 10.16
+  - - - 15.24
+      - 1.27
+    - - 15.24
+      - 8.89
+  - - - 15.24
+      - 8.89
+    - - 15.24
+      - 8.89
+    - - 15.2357
+      - 8.9949
+    - - 15.2227
+      - 9.099
+    - - 15.2011
+      - 9.2018
+    - - 15.1712
+      - 9.3024
+    - - 15.133
+      - 9.4002
+    - - 15.0869
+      - 9.4945
+    - - 15.0332
+      - 9.5846
+    - - 14.9722
+      - 9.6701
+    - - 14.9044
+      - 9.7501
+    - - 14.8301
+      - 9.8244
+    - - 14.7501
+      - 9.8922
+    - - 14.6646
+      - 9.9532
+    - - 14.5745
+      - 10.0069
+    - - 14.4802
+      - 10.053
+    - - 14.3824
+      - 10.0912
+    - - 14.2818
+      - 10.1211
+    - - 14.179
+      - 10.1427
+    - - 14.0749
+      - 10.1557
+    - - 13.97
+      - 10.16
+    - - 13.97
+      - 10.16
+  holes: []
+  pins:
+  - reference: CN1
+    pin: '1'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 1.27
+  - reference: CN1
+    pin: '2'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 3.81
+  - reference: CN1
+    pin: '3'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 6.35
+  - reference: CN1
+    pin: '4'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 8.89
+  - reference: CN2
+    pin: '1'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: CN2
+    pin: '2'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: CN2
+    pin: '3'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: CN2
+    pin: '4'
+    name: N$11
+    net: N$11
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+# END generated CAD

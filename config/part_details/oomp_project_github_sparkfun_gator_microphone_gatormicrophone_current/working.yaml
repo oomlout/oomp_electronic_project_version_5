@@ -1,0 +1,528 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: gator_microphone
+project_github_user: sparkfun
+project_github_repository: gator_microphone
+project_github_url: https://github.com/sparkfun/gator_microphone
+project_git_url: https://github.com/sparkfun/gator_microphone.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: gatormicrophone
+project_file_path: hardware/gatormicrophone
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- Plated clip contacts are part of the PCB. The guide shows both holes where one clip contact spans two pads.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: gatormicrophone
+taxonomy_7: current
+project_board: gatormicrophone
+project_board_name: gatormicrophone
+project_board_url: https://github.com/sparkfun/gator_microphone/blob/master/hardware/gatormicrophone.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+connector_overrides:
+  J2:
+    include: true
+    pins:
+      P$2:
+        name: SCL
+        description: I2C clock
+  J3:
+    include: true
+    pins:
+      P$2:
+        name: SDA
+        description: I2C data
+  J4:
+    include: true
+    pins:
+      P$2:
+        name: 3V3 IN
+        description: Via Q1 to 3.3 V rail
+  J5:
+    include: true
+    pins:
+      P$2:
+        name: GND
+        description: Ground return
+  J1:
+    include: true
+    pins:
+      P$2:
+        name: GND
+        description: Ground return
+  J6:
+    include: true
+    pins:
+      P$2:
+        name: SDA
+        description: I2C data
+  J7:
+    include: true
+    pins:
+      P$2:
+        name: SCL
+        description: I2C clock
+  J8:
+    include: true
+    pins:
+      P$2:
+        name: 3V3 IN
+        description: Via Q1 to 3.3 V rail
+project_board_features:
+- references:
+  - J2
+  - J3
+  - J4
+  - J5
+  reason: Plated alligator clip contact in the PCB.
+  footprint: working-import-fps:GATOR_MINI
+  common_net: true
+- references:
+  - J1
+  - J6
+  - J7
+  - J8
+  reason: Plated alligator clip contact in the PCB.
+  footprint: working-import-fps:GATOR_MINI_1
+  common_net: true
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a56690f67f407edf745dec0b542380ac5a5049aef37b6aec61e4618cfd1655b3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5b2760d9e2057762e4bd15323c402d76624c3d44970b18cac5d5337d8bbc9ddc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R23
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 2.2k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: D5
+    value: 3.6V
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: D2
+    value: 120mA/40V/370mV
+    footprint: working-import-fps:SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_523
+  - reference: D4
+    value: 3.6V
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D6
+    value: 3.6V
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: D1
+    value: 120mA/40V/370mV
+    footprint: working-import-fps:SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_523
+  - reference: R14
+    value: 100k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R15
+    value: '100'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: C4
+    value: 1.0uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: Q1
+    value: 2.5A/30V/105mΩ
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R21
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:1206@1
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: ADS1015
+    footprint: working-import-fps:MSOP10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R22
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R16
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R20
+    value: 1M
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:1206@1
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R18
+    value: '100'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R13
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: D3
+    value: RED
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R19
+    value: '100'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R9
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R12
+    value: 3.3k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_3300_ohm
+    candidate: null
+  - reference: R10
+    value: 1k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U2
+    value: LMV324
+    footprint: working-import-fps:SO14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R17
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R11
+    value: 100k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R7
+    value: 22k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: S1
+    value: ''
+    footprint: working-import-fps:SWITCH_SP3T_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: '100'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: MIC1
+    value: MIC9.7MM
+    footprint: working-import-fps:MIC-9.7MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 38.1
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 190.9445
+  - 129.4511
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.97
+  - - - 0.0
+      - 13.97
+    - - 2.54
+      - 16.51
+  - - - 0.0
+      - 26.67
+    - - 0.0
+      - 38.1
+  - - - 0.0
+      - 38.1
+    - - 38.1
+      - 38.1
+  - - - 2.54
+      - 16.51
+    - - 2.54
+      - 24.13
+  - - - 2.54
+      - 24.13
+    - - 0.0
+      - 26.67
+  - - - 38.1
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 38.1
+      - 38.1
+    - - 38.1
+      - 0.0
+  holes:
+  - reference: H1
+    role: locating
+    x: 35.56
+    y: 10.795
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: H2
+    role: locating
+    x: 2.54
+    y: 10.795
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 3.81
+    y: 22.82
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: S1
+    role: locating
+    x: 3.81
+    y: 17.82
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J6
+    pin: P$2
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 24.13
+    y: 3.556
+  - reference: J5
+    pin: P$2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 3.81
+    y: 34.544
+  - reference: J3
+    pin: P$2
+    name: SDA
+    net: SDA
+    description: I2C data
+    side: front
+    x: 24.13
+    y: 34.544
+  - reference: J7
+    pin: P$2
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 34.29
+    y: 3.556
+  - reference: J4
+    pin: P$2
+    name: 3V3 IN
+    net: N$19
+    description: Via Q1 to 3.3 V rail
+    side: front
+    x: 13.97
+    y: 34.544
+  - reference: J1
+    pin: P$2
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 3.81
+    y: 3.556
+  - reference: J2
+    pin: P$2
+    name: SCL
+    net: SCL
+    description: I2C clock
+    side: front
+    x: 34.29
+    y: 34.544
+  - reference: J8
+    pin: P$2
+    name: 3V3 IN
+    net: N$19
+    description: Via Q1 to 3.3 V rail
+    side: front
+    x: 13.97
+    y: 3.556
+# END generated CAD

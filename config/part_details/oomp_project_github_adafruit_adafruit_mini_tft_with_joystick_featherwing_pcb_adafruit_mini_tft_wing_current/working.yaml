@@ -1,0 +1,846 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_mini_tft_with_joystick_featherwing_pcb
+project_github_user: adafruit
+project_github_repository: Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB
+project_github_url: https://github.com/adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB
+project_git_url: https://github.com/adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit Mini TFT Wing
+project_file_path: Adafruit Mini TFT Wing
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes:
+- MS1 is the sole Feather interface with 28 numbered positions and separate mounting holes P$1 and P$2. The display
+  uses SPI. The ATSAMD09 connects to I2C.
+- D5 and D6 route through SJ1 and SJ2 to CS and DC. SJ3 to SJ6 offer alternate connections. The PCB uses separate
+  nets on either side of each jumper. Verify the actual solder links before changing pin assignments.
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_mini_tft_wing
+taxonomy_7: current
+project_board: adafruit_mini_tft_wing
+project_board_name: Adafruit Mini TFT Wing
+project_board_url: https://github.com/adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB/blob/master/Adafruit%20Mini%20TFT%20Wing.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  - license.txt
+  warnings: []
+project_products:
+- provider: adafruit
+  product_id: '3321'
+  title: Adafruit Mini Color TFT with Joystick FeatherWing
+  product_url: https://www.adafruit.com/product/3321
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        name: '!RESET'
+        description: Active-low reset via SW1 and IC2
+      '2':
+        name: 3.3V
+        description: 3.3 V for TFT and controller
+      '3':
+        name: AREF
+        description: Unused by this Wing
+      '4':
+        name: GND
+        description: Ground return
+      '5':
+        name: A0
+        description: Unused by this Wing
+      '6':
+        name: A1
+        description: Unused by this Wing
+      '7':
+        name: A2
+        description: Unused by this Wing
+      '8':
+        name: A3
+        description: Unused by this Wing
+      '9':
+        name: A4
+        description: Unused by this Wing
+      '10':
+        name: A5
+        description: Unused by this Wing
+      '11':
+        name: SCK
+        description: SPI clock to TFT
+      '12':
+        name: MOSI
+        description: SPI data to TFT
+      '13':
+        name: MISO
+        description: Unused by this Wing
+      '14':
+        name: RX
+        description: Unused by this Wing
+      '15':
+        name: TX
+        description: Unused by this Wing
+      '16':
+        name: NC
+        description: Unused by this Wing
+      '17':
+        name: SDA
+        description: I2C data to ATSAMD09
+      '18':
+        name: SCL
+        description: I2C clock to ATSAMD09
+      '19':
+        name: D5
+        description: TFT chip select via SJ1
+      '20':
+        name: D6
+        description: TFT data/command via SJ2
+      '21':
+        name: D9
+        description: Optional chip select via SJ3
+      '22':
+        name: D10
+        description: Optional data/command via SJ4
+      '23':
+        name: D11
+        description: Optional chip select via SJ5
+      '24':
+        name: D12
+        description: Optional data/command via SJ6
+      '25':
+        name: D13
+        description: Unused by this Wing
+      '26':
+        name: USB
+        description: Unused by this Wing
+      '27':
+        name: EN
+        description: Unused by this Wing
+      '28':
+        name: VBAT
+        description: Unused by this Wing
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a92d669a440754f71acfdf0d4671bac2f7d15196488f0276dea35e2ffd836cf4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3a865727d6b931f20049897bf3650151e7074aa5ab20e3f7e1d3ebb893db369d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: KMR2
+    footprint: working-import-fps:BTN_KMR2_4.6X2.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 1k
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: SW4
+    value: NAVSWITCHSKQUABAUE010
+    footprint: working-import-fps:SKQUBAE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: EVQQ
+    footprint: working-import-fps:EVQ-Q2_SMALLER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U$2
+    value: DISP_LCD_0.9IN_160X80
+    footprint: working-import-fps:TFT_0.96IN_160X80
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MS1
+    value: FEATHERWING
+    footprint: working-import-fps:FEATHERWING
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: ATSAMD09D14A-MU
+    footprint: working-import-fps:QFN24_4MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '10'
+    footprint: working-import-fps:0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: SW2
+    value: EVQQ
+    footprint: working-import-fps:EVQ-Q2_SMALLER
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 184.5945
+  - 137.0711
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 7.62
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 17.78
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 20.32
+  - - - 2.54
+      - 22.86
+    - - 48.26
+      - 22.86
+  - - - 48.26
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 50.8
+      - 20.32
+    - - 50.8
+      - 2.54
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 22.86
+    - - 2.3302
+      - 22.8513
+    - - 2.1219
+      - 22.8254
+    - - 1.9165
+      - 22.7823
+    - - 1.7153
+      - 22.7224
+    - - 1.5197
+      - 22.6461
+    - - 1.3311
+      - 22.5539
+    - - 1.1508
+      - 22.4464
+    - - 0.9799
+      - 22.3244
+    - - 0.8197
+      - 22.1887
+    - - 0.6713
+      - 22.0403
+    - - 0.5356
+      - 21.8801
+    - - 0.4136
+      - 21.7092
+    - - 0.3061
+      - 21.5289
+    - - 0.2139
+      - 21.3403
+    - - 0.1376
+      - 21.1447
+    - - 0.0777
+      - 20.9435
+    - - 0.0346
+      - 20.7381
+    - - 0.0087
+      - 20.5298
+    - - 0.0
+      - 20.32
+  - - - 48.26
+      - 0.0
+    - - 48.4698
+      - 0.0087
+    - - 48.6781
+      - 0.0346
+    - - 48.8835
+      - 0.0777
+    - - 49.0847
+      - 0.1376
+    - - 49.2803
+      - 0.2139
+    - - 49.4689
+      - 0.3061
+    - - 49.6492
+      - 0.4136
+    - - 49.8201
+      - 0.5356
+    - - 49.9803
+      - 0.6713
+    - - 50.1287
+      - 0.8197
+    - - 50.2644
+      - 0.9799
+    - - 50.3864
+      - 1.1508
+    - - 50.4939
+      - 1.3311
+    - - 50.5861
+      - 1.5197
+    - - 50.6624
+      - 1.7153
+    - - 50.7223
+      - 1.9165
+    - - 50.7654
+      - 2.1219
+    - - 50.7913
+      - 2.3302
+    - - 50.8
+      - 2.54
+  - - - 50.8
+      - 20.32
+    - - 50.7913
+      - 20.5298
+    - - 50.7654
+      - 20.7381
+    - - 50.7223
+      - 20.9435
+    - - 50.6624
+      - 21.1447
+    - - 50.5861
+      - 21.3403
+    - - 50.4939
+      - 21.5289
+    - - 50.3864
+      - 21.7092
+    - - 50.2644
+      - 21.8801
+    - - 50.1287
+      - 22.0403
+    - - 49.9803
+      - 22.1887
+    - - 49.8201
+      - 22.3244
+    - - 49.6492
+      - 22.4464
+    - - 49.4689
+      - 22.5539
+    - - 49.2803
+      - 22.6461
+    - - 49.0847
+      - 22.7224
+    - - 48.8835
+      - 22.7823
+    - - 48.6781
+      - 22.8254
+    - - 48.4698
+      - 22.8513
+    - - 48.26
+      - 22.86
+  holes:
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 2.54
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: locating
+    x: 48.26
+    y: 20.32
+    drill_x: 2.54
+    drill_y: 2.54
+    plating: unplated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: MS1
+    role: shield_mount
+    x: 2.54
+    y: 20.32
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: MS1
+    pin: '1'
+    name: '!RESET'
+    net: ~{RESET}
+    description: Active-low reset via SW1 and IC2
+    side: front
+    x: 6.35
+    y: 21.59
+  - reference: MS1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: 3.3 V for TFT and controller
+    side: front
+    x: 8.89
+    y: 21.59
+  - reference: MS1
+    pin: '3'
+    name: AREF
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 11.43
+    y: 21.59
+  - reference: MS1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground return
+    side: front
+    x: 13.97
+    y: 21.59
+  - reference: MS1
+    pin: '5'
+    name: A0
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 16.51
+    y: 21.59
+  - reference: MS1
+    pin: '6'
+    name: A1
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: MS1
+    pin: '7'
+    name: A2
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: MS1
+    pin: '8'
+    name: A3
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 24.13
+    y: 21.59
+  - reference: MS1
+    pin: '9'
+    name: A4
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 26.67
+    y: 21.59
+  - reference: MS1
+    pin: '10'
+    name: A5
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 29.21
+    y: 21.59
+  - reference: MS1
+    pin: '11'
+    name: SCK
+    net: SCK
+    description: SPI clock to TFT
+    side: front
+    x: 31.75
+    y: 21.59
+  - reference: MS1
+    pin: '12'
+    name: MOSI
+    net: MOSI
+    description: SPI data to TFT
+    side: front
+    x: 34.29
+    y: 21.59
+  - reference: MS1
+    pin: '13'
+    name: MISO
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 36.83
+    y: 21.59
+  - reference: MS1
+    pin: '14'
+    name: RX
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 39.37
+    y: 21.59
+  - reference: MS1
+    pin: '15'
+    name: TX
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 41.91
+    y: 21.59
+  - reference: MS1
+    pin: '16'
+    name: NC
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 44.45
+    y: 21.59
+  - reference: MS1
+    pin: '17'
+    name: SDA
+    net: SDA
+    description: I2C data to ATSAMD09
+    side: front
+    x: 44.45
+    y: 1.27
+  - reference: MS1
+    pin: '18'
+    name: SCL
+    net: SCL
+    description: I2C clock to ATSAMD09
+    side: front
+    x: 41.91
+    y: 1.27
+  - reference: MS1
+    pin: '19'
+    name: D5
+    net: N$4
+    description: TFT chip select via SJ1
+    side: front
+    x: 39.37
+    y: 1.27
+  - reference: MS1
+    pin: '20'
+    name: D6
+    net: N$3
+    description: TFT data/command via SJ2
+    side: front
+    x: 36.83
+    y: 1.27
+  - reference: MS1
+    pin: '21'
+    name: D9
+    net: N$5
+    description: Optional chip select via SJ3
+    side: front
+    x: 34.29
+    y: 1.27
+  - reference: MS1
+    pin: '22'
+    name: D10
+    net: N$6
+    description: Optional data/command via SJ4
+    side: front
+    x: 31.75
+    y: 1.27
+  - reference: MS1
+    pin: '23'
+    name: D11
+    net: N$7
+    description: Optional chip select via SJ5
+    side: front
+    x: 29.21
+    y: 1.27
+  - reference: MS1
+    pin: '24'
+    name: D12
+    net: N$8
+    description: Optional data/command via SJ6
+    side: front
+    x: 26.67
+    y: 1.27
+  - reference: MS1
+    pin: '25'
+    name: D13
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: MS1
+    pin: '26'
+    name: USB
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: MS1
+    pin: '27'
+    name: EN
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: MS1
+    pin: '28'
+    name: VBAT
+    net: ''
+    description: Unused by this Wing
+    side: front
+    x: 16.51
+    y: 1.27
+# END generated CAD

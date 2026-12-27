@@ -1,0 +1,805 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_ano_rotary_navigation_encoder_to_i2_c
+project_github_user: adafruit
+project_github_repository: Adafruit-ANO-Rotary-Navigation-Encoder-to-I2C
+project_github_url: https://github.com/adafruit/Adafruit-ANO-Rotary-Navigation-Encoder-to-I2C
+project_git_url: https://github.com/adafruit/Adafruit-ANO-Rotary-Navigation-Encoder-to-I2C.git
+project_git_ref: main
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Adafruit ANO Rotary Encoder to I2C
+project_file_path: Adafruit ANO Rotary Encoder to I2C
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: adafruit_ano_rotary_encoder_to_i2_c
+taxonomy_7: current
+project_board: adafruit_ano_rotary_encoder_to_i2_c
+project_board_name: Adafruit ANO Rotary Encoder to I2 C
+project_board_url: https://github.com/adafruit/Adafruit-ANO-Rotary-Navigation-Encoder-to-I2C/blob/main/Adafruit%20ANO%20Rotary%20Encoder%20to%20I2C.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3a195a7284b84b5ee34e1802c3f1dc66d4d26e2e998c549a7f1656f3e9602166
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c0b9c2d777d52a311de62312965575b85c04c9ea3fabf18ec1200ff1baca50f0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D2
+    value: red
+    footprint: CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: CONN4
+    value: STEMMA_I2C_QT
+    footprint: JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: CONN3
+    value: STEMMA_I2C_QT
+    footprint: JST_SH4
+    side: front
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: 0805-NO
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: GREEN
+    footprint: CHIPLED_0603_NOOUTLINE
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10K Pack
+    footprint: RESPACK_4X0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: 0603-NO
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: X2
+    value: ATTINY8X6_QFN
+    footprint: QFN20_3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: 1X06_ROUND_70
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: X1
+    value: ENCODER_ANO
+    footprint: ENCODER_ANO
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 35.56
+  height: 40.64
+  thickness: 1.6
+  origin:
+  - 192.2145
+  - 128.1811
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 38.1
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 40.64
+    - - 2.3302
+      - 40.6313
+    - - 2.1219
+      - 40.6054
+    - - 1.9165
+      - 40.5623
+    - - 1.7153
+      - 40.5024
+    - - 1.5197
+      - 40.4261
+    - - 1.3311
+      - 40.3339
+    - - 1.1508
+      - 40.2264
+    - - 0.9799
+      - 40.1044
+    - - 0.8197
+      - 39.9687
+    - - 0.6713
+      - 39.8203
+    - - 0.5356
+      - 39.6601
+    - - 0.4136
+      - 39.4892
+    - - 0.3061
+      - 39.3089
+    - - 0.2139
+      - 39.1203
+    - - 0.1376
+      - 38.9247
+    - - 0.0777
+      - 38.7235
+    - - 0.0346
+      - 38.5181
+    - - 0.0087
+      - 38.3098
+    - - 0.0
+      - 38.1
+  - - - 2.54
+      - 40.64
+    - - 33.02
+      - 40.64
+  - - - 33.02
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 33.02
+      - 0.0
+    - - 33.2298
+      - 0.0087
+    - - 33.4381
+      - 0.0346
+    - - 33.6435
+      - 0.0777
+    - - 33.8447
+      - 0.1376
+    - - 34.0403
+      - 0.2139
+    - - 34.2289
+      - 0.3061
+    - - 34.4092
+      - 0.4136
+    - - 34.5801
+      - 0.5356
+    - - 34.7403
+      - 0.6713
+    - - 34.8887
+      - 0.8197
+    - - 35.0244
+      - 0.9799
+    - - 35.1464
+      - 1.1508
+    - - 35.2539
+      - 1.3311
+    - - 35.3461
+      - 1.5197
+    - - 35.4224
+      - 1.7153
+    - - 35.4823
+      - 1.9165
+    - - 35.5254
+      - 2.1219
+    - - 35.5513
+      - 2.3302
+    - - 35.56
+      - 2.54
+  - - - 35.56
+      - 38.1
+    - - 35.5513
+      - 38.3098
+    - - 35.5254
+      - 38.5181
+    - - 35.4823
+      - 38.7235
+    - - 35.4224
+      - 38.9247
+    - - 35.3461
+      - 39.1203
+    - - 35.2539
+      - 39.3089
+    - - 35.1464
+      - 39.4892
+    - - 35.0244
+      - 39.6601
+    - - 34.8887
+      - 39.8203
+    - - 34.7403
+      - 39.9687
+    - - 34.5801
+      - 40.1044
+    - - 34.4092
+      - 40.2264
+    - - 34.2289
+      - 40.3339
+    - - 34.0403
+      - 40.4261
+    - - 33.8447
+      - 40.5024
+    - - 33.6435
+      - 40.5623
+    - - 33.4381
+      - 40.6054
+    - - 33.2298
+      - 40.6313
+    - - 33.02
+      - 40.64
+  - - - 35.56
+      - 38.1
+    - - 35.56
+      - 2.54
+  holes:
+  - reference: U$27
+    role: mounting
+    x: 2.54
+    y: 38.1
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$29
+    role: mounting
+    x: 33.02
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$25
+    role: mounting
+    x: 33.02
+    y: 38.1
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: U$30
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: X1
+    role: locating
+    x: 7.1734
+    y: 9.7134
+    drill_x: 4.0
+    drill_y: 4.0
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 28.3866
+    y: 9.7134
+    drill_x: 4.0
+    drill_y: 4.0
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 20.962
+    y: 17.138
+    drill_x: 1.6
+    drill_y: 1.6
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 14.598
+    y: 23.502
+    drill_x: 1.6
+    drill_y: 1.6
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 7.1734
+    y: 30.9266
+    drill_x: 4.0
+    drill_y: 4.0
+    plating: unplated
+  - reference: X1
+    role: locating
+    x: 28.3866
+    y: 30.9266
+    drill_x: 4.0
+    drill_y: 4.0
+    plating: unplated
+  pins:
+  - reference: CONN4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.506
+    y: 19.28
+  - reference: CONN4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.506
+    y: 18.28
+  - reference: CONN4
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 30.506
+    y: 17.28
+  - reference: CONN4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 30.506
+    y: 16.28
+  - reference: CONN4
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.406
+    y: 20.58
+  - reference: CONN4
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.406
+    y: 14.98
+  - reference: CONN3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.054
+    y: 21.36
+  - reference: CONN3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.054
+    y: 22.36
+  - reference: CONN3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.054
+    y: 23.36
+  - reference: CONN3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.054
+    y: 24.36
+  - reference: CONN3
+    pin: MT1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.154
+    y: 20.06
+  - reference: CONN3
+    pin: MT2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.154
+    y: 25.66
+  - reference: X2
+    pin: '1'
+    name: ENC_B
+    net: ENC_B
+    description: PCB net, function unverified
+    side: front
+    x: 16.04
+    y: 30.096
+  - reference: X2
+    pin: '2'
+    name: ENC_A
+    net: ENC_A
+    description: PCB net, function unverified
+    side: front
+    x: 15.64
+    y: 30.096
+  - reference: X2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 30.096
+  - reference: X2
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.84
+    y: 30.096
+  - reference: X2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.44
+    y: 30.096
+  - reference: X2
+    pin: '6'
+    name: SW1
+    net: SW1
+    description: PCB net, function unverified
+    side: front
+    x: 13.84
+    y: 30.696
+  - reference: X2
+    pin: '7'
+    name: SW2
+    net: SW2
+    description: PCB net, function unverified
+    side: front
+    x: 13.84
+    y: 31.096
+  - reference: X2
+    pin: '8'
+    name: SW3
+    net: SW3
+    description: PCB net, function unverified
+    side: front
+    x: 13.84
+    y: 31.496
+  - reference: X2
+    pin: '9'
+    name: SW4
+    net: SW4
+    description: PCB net, function unverified
+    side: front
+    x: 13.84
+    y: 31.896
+  - reference: X2
+    pin: '10'
+    name: SW5
+    net: SW5
+    description: PCB net, function unverified
+    side: front
+    x: 13.84
+    y: 32.296
+  - reference: X2
+    pin: '11'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 14.44
+    y: 32.896
+  - reference: X2
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.84
+    y: 32.896
+  - reference: X2
+    pin: '13'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 15.24
+    y: 32.896
+  - reference: X2
+    pin: '14'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.64
+    y: 32.896
+  - reference: X2
+    pin: '15'
+    name: ADDR0
+    net: ADDR0
+    description: PCB net, function unverified
+    side: front
+    x: 16.04
+    y: 32.896
+  - reference: X2
+    pin: '16'
+    name: ADDR1
+    net: ADDR1
+    description: PCB net, function unverified
+    side: front
+    x: 16.64
+    y: 32.296
+  - reference: X2
+    pin: '17'
+    name: ADDR2
+    net: ADDR2
+    description: PCB net, function unverified
+    side: front
+    x: 16.64
+    y: 31.896
+  - reference: X2
+    pin: '18'
+    name: ADDR3
+    net: ADDR3
+    description: PCB net, function unverified
+    side: front
+    x: 16.64
+    y: 31.496
+  - reference: X2
+    pin: '19'
+    name: UPDI
+    net: UPDI
+    description: PCB net, function unverified
+    side: front
+    x: 16.64
+    y: 31.096
+  - reference: X2
+    pin: '20'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.64
+    y: 30.696
+  - reference: X2
+    pin: PAD
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 31.496
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.13
+    y: 38.735
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 38.735
+  - reference: JP1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 19.05
+    y: 38.735
+  - reference: JP1
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.51
+    y: 38.735
+  - reference: JP1
+    pin: '5'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 13.97
+    y: 38.735
+  - reference: JP1
+    pin: '6'
+    name: UPDI
+    net: UPDI
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 38.735
+  - reference: X1
+    pin: A
+    name: ENC_A
+    net: ENC_A
+    description: PCB net, function unverified
+    side: back
+    x: 24.3278
+    y: 13.7722
+  - reference: X1
+    pin: B
+    name: ENC_B
+    net: ENC_B
+    description: PCB net, function unverified
+    side: back
+    x: 24.3278
+    y: 26.8678
+  - reference: X1
+    pin: COM_A
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.2322
+    y: 26.8678
+  - reference: X1
+    pin: COM_B
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.5273
+    y: 4.2404
+  - reference: X1
+    pin: S1
+    name: SW1
+    net: SW1
+    description: PCB net, function unverified
+    side: back
+    x: 16.6698
+    y: 19.2098
+  - reference: X1
+    pin: S2
+    name: SW2
+    net: SW2
+    description: PCB net, function unverified
+    side: back
+    x: 25.5299
+    y: 5.2162
+  - reference: X1
+    pin: S3
+    name: SW3
+    net: SW3
+    description: PCB net, function unverified
+    side: back
+    x: 33.9303
+    y: 23.9262
+  - reference: X1
+    pin: S4
+    name: SW4
+    net: SW4
+    description: PCB net, function unverified
+    side: back
+    x: 10.0301
+    y: 35.4238
+  - reference: X1
+    pin: S5
+    name: SW5
+    net: SW5
+    description: PCB net, function unverified
+    side: back
+    x: 1.6297
+    y: 16.7138
+# END generated CAD

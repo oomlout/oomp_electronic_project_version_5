@@ -1,0 +1,229 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: op_amp_breakout_lmv358
+project_github_user: sparkfun
+project_github_repository: OpAmp_Breakout-LMV358
+project_github_url: https://github.com/sparkfun/OpAmp_Breakout-LMV358
+project_git_url: https://github.com/sparkfun/OpAmp_Breakout-LMV358.git
+project_git_ref: master
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: SparkFun_OpAmp_Breakout-LMV358
+project_file_path: Hardware/SparkFun_OpAmp_Breakout-LMV358
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: spark_fun_op_amp_breakout_lmv358
+taxonomy_7: current
+project_board: spark_fun_op_amp_breakout_lmv358
+project_board_name: Spark Fun Op Amp Breakout LMV358
+project_board_url: https://github.com/sparkfun/OpAmp_Breakout-LMV358/blob/master/Hardware/SparkFun_OpAmp_Breakout-LMV358.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  warnings: []
+project_products:
+- provider: sparkfun
+  product_id: '9816'
+  title: SparkFun OpAmp Breakout - LMV358
+  product_url: https://www.sparkfun.com/products/9816
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e3b7931e3bf55d74ff370f55087b7b035c18235fc95fcd9fa32c0166233c604e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dfe4ba0842553128a93bc302df5e439c8bab1848349a9262ac1fb9bc330faec3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 100pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_pico_farad
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 100K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: IC1
+    value: LMV358
+    footprint: working-import-fps:SO08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: 100K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 100pF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_pico_farad
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R7
+    value: 100K
+    footprint: working-import-fps:TRIMPOT-3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R9
+    value: 10K
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: working-import-fps:0402-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:0402-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  status: ready
+  width: 12.7
+  height: 24.13
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 136.4361
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 12.7
+      - 0.0
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 0.0
+  - - - 12.7
+      - 0.0
+    - - 12.7
+      - 24.13
+  - - - 12.7
+      - 24.13
+    - - 0.0
+      - 24.13
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 22.606
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 22.606
+  - reference: JP1
+    pin: '3'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 22.606
+  - reference: JP1
+    pin: '4'
+    name: IN
+    net: IN
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 22.606
+# END generated CAD

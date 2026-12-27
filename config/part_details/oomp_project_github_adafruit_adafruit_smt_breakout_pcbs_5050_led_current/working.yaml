@@ -1,0 +1,331 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: adafruit_smt_breakout_pcbs
+project_github_user: adafruit
+project_github_repository: Adafruit-SMT-Breakout-PCBs
+project_github_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs
+project_git_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs.git
+project_git_ref: master
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: 5050LED
+project_file_path: 5050LED
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: 5050_led
+taxonomy_7: current
+project_board: 5050_led
+project_board_name: 5050 LED
+project_board_url: https://github.com/adafruit/Adafruit-SMT-Breakout-PCBs/blob/master/5050LED.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings: []
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 30ce8484e3470845a3809de636b295a59d4804836c9e724d3047638a7124c2d6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5df709f26ab6f980af2403da521ffc75266746898c5ba819004b9d9180352b7f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X03-CLEANBIG
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: LED1
+    value: RGBLED5050
+    footprint: working-import-fps:RGBLED5050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050_rgb
+  - reference: LED2
+    value: RGBLED5050
+    footprint: working-import-fps:RGBLED5050
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050_rgb
+  status: ready
+  width: 12.7
+  height: 7.62
+  thickness: 1.6
+  origin:
+  - 203.6445
+  - 144.6911
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 6.35
+    - - 0.0
+      - 1.27
+  - - - 1.27
+      - 0.0
+    - - 11.176
+      - 0.0
+  - - - 1.27
+      - 7.62
+    - - 1.27
+      - 7.62
+    - - 1.1651
+      - 7.6157
+    - - 1.061
+      - 7.6027
+    - - 0.9582
+      - 7.5811
+    - - 0.8576
+      - 7.5512
+    - - 0.7598
+      - 7.513
+    - - 0.6655
+      - 7.4669
+    - - 0.5754
+      - 7.4132
+    - - 0.4899
+      - 7.3522
+    - - 0.4099
+      - 7.2844
+    - - 0.3356
+      - 7.2101
+    - - 0.2678
+      - 7.1301
+    - - 0.2068
+      - 7.0446
+    - - 0.1531
+      - 6.9545
+    - - 0.107
+      - 6.8602
+    - - 0.0688
+      - 6.7624
+    - - 0.0389
+      - 6.6618
+    - - 0.0173
+      - 6.559
+    - - 0.0043
+      - 6.4549
+    - - 0.0
+      - 6.35
+    - - 0.0
+      - 6.35
+  - - - 11.176
+      - 0.0
+    - - 11.176
+      - 0.0
+    - - 11.3019
+      - 0.0052
+    - - 11.4268
+      - 0.0208
+    - - 11.5501
+      - 0.0466
+    - - 11.6708
+      - 0.0826
+    - - 11.7882
+      - 0.1284
+    - - 11.9013
+      - 0.1837
+    - - 12.0095
+      - 0.2482
+    - - 12.1121
+      - 0.3213
+    - - 12.2082
+      - 0.4028
+    - - 12.2972
+      - 0.4918
+    - - 12.3787
+      - 0.5879
+    - - 12.4518
+      - 0.6905
+    - - 12.5163
+      - 0.7987
+    - - 12.5716
+      - 0.9118
+    - - 12.6174
+      - 1.0292
+    - - 12.6534
+      - 1.1499
+    - - 12.6792
+      - 1.2732
+    - - 12.6948
+      - 1.3981
+    - - 12.7
+      - 1.524
+    - - 12.7
+      - 1.524
+  - - - 11.43
+      - 7.62
+    - - 1.27
+      - 7.62
+  - - - 12.7
+      - 1.524
+    - - 12.7
+      - 6.35
+  - - - 12.7
+      - 6.35
+    - - 12.7
+      - 6.35
+    - - 12.6957
+      - 6.4549
+    - - 12.6827
+      - 6.559
+    - - 12.6611
+      - 6.6618
+    - - 12.6312
+      - 6.7624
+    - - 12.593
+      - 6.8602
+    - - 12.5469
+      - 6.9545
+    - - 12.4932
+      - 7.0446
+    - - 12.4322
+      - 7.1301
+    - - 12.3644
+      - 7.2101
+    - - 12.2901
+      - 7.2844
+    - - 12.2101
+      - 7.3522
+    - - 12.1246
+      - 7.4132
+    - - 12.0345
+      - 7.4669
+    - - 11.9402
+      - 7.513
+    - - 11.8424
+      - 7.5512
+    - - 11.7418
+      - 7.5811
+    - - 11.639
+      - 7.6027
+    - - 11.5349
+      - 7.6157
+    - - 11.43
+      - 7.62
+    - - 11.43
+      - 7.62
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 1.27
+  - reference: JP1
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 3.81
+  - reference: JP1
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 6.35
+  - reference: JP2
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: JP2
+    pin: '2'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: JP2
+    pin: '3'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+# END generated CAD
