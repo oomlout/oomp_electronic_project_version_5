@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Qwiic_IMU_BMI330.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_Qwiic_IMU_BMI330
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_IMU_BMI330/main/Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_pcb
+  sha256: 201a7c086a6b54401fe7d6ffe79b12d251741251ae555969ce53eb57f7fead99
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_IMU_BMI330/main/Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_sch
+  sha256: 01b78ac79fd698c330d995199dbb5fe681769e391f84ce61e35515214688331f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_IMU_BMI330/main/Hardware/SparkFun_Qwiic_IMU_BMI330.kicad_pro
+  sha256: ffe6d88a1c96e5fbe0e70a595a588b2f5c61f60d426716152750616def2e9c28
+warnings: []

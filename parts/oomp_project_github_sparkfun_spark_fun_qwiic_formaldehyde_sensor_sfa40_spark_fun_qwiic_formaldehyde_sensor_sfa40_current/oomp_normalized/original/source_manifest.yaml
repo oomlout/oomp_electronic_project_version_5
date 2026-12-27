@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40/main/Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.kicad_pcb
+  sha256: 76db6ca88004faecd3d844b378badb6796af5c26eb260b3783d240c2c0372455
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40/main/Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.kicad_sch
+  sha256: b45c2df3a1b48b7232eb37005c049ba387f74ed2b0fabe3f40aa75767360ed84
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40/main/Hardware/SparkFun_Qwiic_Formaldehyde_Sensor_SFA40.kicad_pro
+  sha256: c14b16ca00d3e1d2eab8220c2c67251461333d797b9a77df97eca63184b526c2
+warnings: []

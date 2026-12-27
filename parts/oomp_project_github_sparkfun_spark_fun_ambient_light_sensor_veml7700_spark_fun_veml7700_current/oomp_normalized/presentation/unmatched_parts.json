@@ -1,0 +1,106 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "4.7",
+        "footprint": "SparkFun-Resistor:R_0402_1005Metric",
+        "library_id": "SparkFun-Resistor:4.7_0402",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_4_7_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "4.7",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_8_2_ohm",
+            "score": 0.8277,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_9_1_ohm",
+            "score": 0.796,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_4_7_ohm",
+            "score": 0.7469,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_4_7_ohm",
+            "score": 0.7469,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_4_99_ohm",
+            "score": 0.7264,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R1"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "VEML7700-TT",
+        "footprint": "SparkFun-Sensor:VEML7700-TT",
+        "library_id": "SparkFun-Sensor:VEML7700-TT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "VEML7700-TT",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}

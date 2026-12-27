@@ -1,7 +1,18 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Portability_Shield.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_Portability_Shield
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Portability_Shield/main/Hardware/SparkFun_Portability_Shield.kicad_pcb
+  sha256: c0399596be72e063c49fdea89e285792af3d8a9ef9f495082d6400eb95c51911
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Portability_Shield/main/Hardware/SparkFun_Portability_Shield.kicad_sch
+  sha256: 1d7f2e7440297ab5ae643e7ed0fe82097f5c1efd7d6ee241bd8b2ec9a0cce5e3
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Portability_Shield/main/Hardware/SparkFun_Portability_Shield.kicad_pro
+  sha256: 668d471e601e875a7fdfbf82ebc6532b0a6347773e44ec7d3f34d213e952aaea
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Portability_Shield/main/Hardware/power.kicad_sch
+  sha256: 9d7386a91cdeb04dbadd11f0839773b63f4ff16e6b70d470d892d9a4bc01ba18
+warnings: []

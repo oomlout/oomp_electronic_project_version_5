@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer.git
 upstream_ref: main
 upstream_design: Hardware/Qwiic_BMA456
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/main/Hardware/Qwiic_BMA456.kicad_pcb
+  sha256: 782159dfbe3878d0eac691c094c972ad9cfc4ef4c3cdbe177d9b3c3b33bd2e9c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/main/Hardware/Qwiic_BMA456.kicad_sch
+  sha256: ed94c67296cb9f918579d52889c3cdf854f136d9f043c97a3ed48ffb69373225
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/main/Hardware/Qwiic_BMA456.kicad_pro
+  sha256: ebd7e109818129ce03b0bff9576d0d9908935038babf4579eb55b32fedd73eba
+warnings: []

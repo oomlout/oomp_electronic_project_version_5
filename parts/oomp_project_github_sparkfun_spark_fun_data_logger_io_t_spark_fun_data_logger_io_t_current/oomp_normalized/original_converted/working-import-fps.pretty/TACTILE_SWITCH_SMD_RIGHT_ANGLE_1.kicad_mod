@@ -1,0 +1,201 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TACTILE_SWITCH_SMD_RIGHT_ANGLE_1"
+		(layer "F.Cu")
+		(descr "Momentary Switch (Pushbutton) - SPST - SMD, Right-angle\n\nNormally-open (NO) SPST momentary switches (buttons, pushbuttons).")
+		(property "Reference" "REF**"
+			(at 0 -1.651 0)
+			(layer "F.SilkS")
+			(uuid "ff2dfee8-357b-42be-9d2b-2dfee92397e4")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "TACTILE_SWITCH_SMD_RIGHT_ANGLE"
+			(at 0 2.286 0)
+			(layer "F.Fab")
+			(uuid "f8423d3a-b4cc-400b-96d5-0329a43e073e")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa912a83-3950-419c-857c-60da8ffd6542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "195ef947-8200-401c-98a1-825f53adb071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2 -1.5)
+			(end 2 -1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f1664d52-185c-4f6b-83a6-5f908881fb9e")
+		)
+		(fp_line
+			(start -2 -1.2)
+			(end -2 -1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1e59598a-bb62-41fa-b06d-0231a01ac14c")
+		)
+		(fp_line
+			(start -2 1.2)
+			(end -2 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4cb69253-a63b-482c-ad16-25543d68424f")
+		)
+		(fp_line
+			(start -2 1.5)
+			(end -0.7 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5d07d4f1-b563-404d-b0de-1fa533b16507")
+		)
+		(fp_line
+			(start -0.7 1.5)
+			(end 0.7 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d0c7cacc-dd37-4129-a698-e3014b9a1977")
+		)
+		(fp_line
+			(start -0.7 2.1)
+			(end -0.7 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c08d5508-10b9-4e01-8b47-02ddebc083cb")
+		)
+		(fp_line
+			(start -0.7 2.1)
+			(end 0.7 2.1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4ac469b8-b83f-4160-a2aa-2cc14e51f033")
+		)
+		(fp_line
+			(start 0.7 1.5)
+			(end 2 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c0105d0-4765-4ffc-8e12-8829b2c95a4f")
+		)
+		(fp_line
+			(start 0.7 2.1)
+			(end 0.7 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ec1ab42-3555-40ba-a98d-7f826d39ce17")
+		)
+		(fp_line
+			(start 2 -1.5)
+			(end 2 -1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "224df30a-7cd6-4ae5-ab7a-88d723ce40e7")
+		)
+		(fp_line
+			(start 2 1.5)
+			(end 2 1.2)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ddd992b5-48d4-43e9-824a-a99faf07a4da")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -0.9)
+			(size 0.7 0.7)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(uuid "85e37b4a-871a-4518-8ea9-47199bfaac70")
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0.9)
+			(size 0.7 0.7)
+			(drill 0.7)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f2f4358d-4c21-4d45-a835-100597b7ba73")
+		)
+		(pad "1" smd roundrect
+			(at -1.95 0 90)
+			(size 2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04618181818)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c1e8a512-d11e-4585-a0af-7da4e9f90329")
+		)
+		(pad "2" smd roundrect
+			(at 1.95 0 90)
+			(size 2 1.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04618181818)
+			(solder_mask_margin 0.0635)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "65220f51-f253-4487-a0bf-1cc5e655ac31")
+		)
+		(embedded_fonts no)
+	)
+)

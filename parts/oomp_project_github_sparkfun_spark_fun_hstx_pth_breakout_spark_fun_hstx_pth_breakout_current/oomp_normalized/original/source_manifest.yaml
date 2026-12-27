@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_HSTX_PTH_Breakout.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_HSTX_PTH_Breakout
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_HSTX_PTH_Breakout/main/Hardware/SparkFun_HSTX_PTH_Breakout.kicad_pcb
+  sha256: 612a26c3f67fad86be02e8ee5d69e69a63df1b445f02aac9f848a6aa59f0b796
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_HSTX_PTH_Breakout/main/Hardware/SparkFun_HSTX_PTH_Breakout.kicad_sch
+  sha256: 26b796dfc8dee145979beac4fdbe0cbba0d0bfc6518dbb42e339eb39a7bc431e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_HSTX_PTH_Breakout/main/Hardware/SparkFun_HSTX_PTH_Breakout.kicad_pro
+  sha256: c25541b38cc80d2f395ff866b67d763541d042d850d2774125eb57f8797f52bb
+warnings: []

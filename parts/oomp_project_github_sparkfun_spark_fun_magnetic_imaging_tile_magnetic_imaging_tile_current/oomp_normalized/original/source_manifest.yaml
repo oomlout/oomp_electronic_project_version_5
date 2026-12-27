@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/sparkfun/SparkFun_Magnetic_Imaging_Tile.git
 upstream_ref: main
 upstream_design: Hardware/Magnetic-Imaging-Tile
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Magnetic_Imaging_Tile/main/Hardware/Magnetic-Imaging-Tile.brd
+  sha256: db80ad8561c1e40d7d35e078e83e35c7f5d6fa80a41ae8489b06e97a87767e72
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Magnetic_Imaging_Tile/main/Hardware/Magnetic-Imaging-Tile.sch
+  sha256: 28c309b4ba6795c9b8c431540b8fbb53108a92ef8f78f7a3450d9b1a9d4c22bd
+warnings: []

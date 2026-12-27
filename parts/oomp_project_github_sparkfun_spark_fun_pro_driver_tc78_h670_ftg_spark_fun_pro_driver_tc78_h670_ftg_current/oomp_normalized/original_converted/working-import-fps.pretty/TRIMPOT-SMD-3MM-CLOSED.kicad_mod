@@ -1,0 +1,124 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TRIMPOT-SMD-3MM-CLOSED"
+		(layer "F.Cu")
+		(descr "Trimpot - SMD, 3mm Square, Closed-Frame\n\nUsed on e.g. https://www.sparkfun.com/products/12779 EasyDriver - Stepper Motor Driver\n\nhttp://www.bitechnologies.com/pdfs/22.pdf Datasheet (22AR10KTR)")
+		(property "Reference" "REF**"
+			(at -1.778 0 90)
+			(layer "F.SilkS")
+			(uuid "f85d90d1-468c-4346-b276-761a09705cde")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "TRIMPOT-SMD-3MM-CLOSED"
+			(at 1.778 0 90)
+			(layer "F.Fab")
+			(uuid "a5a3cb2e-2b2c-4b11-a3c4-10d1ac3b466f")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de2c7a6e-5b5d-487c-b28d-82d84bcdd215")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f9c2bae-cbff-4b09-bdd4-b7b5f3bad549")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.6 -1.6)
+			(end -1.6 1.6)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9ddeb1e4-30be-4efe-81d9-32a22e19c5a5")
+		)
+		(fp_line
+			(start -1 -1.6)
+			(end -1.6 -1.6)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ff05ee9-8498-4ca2-931a-5ae60b24ef36")
+		)
+		(fp_line
+			(start 1 -1.6)
+			(end 1.6 -1.6)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "567d8fb4-67a9-461f-a2a7-88a6ec00ced0")
+		)
+		(fp_line
+			(start 1.6 -1.6)
+			(end 1.6 1.6)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc1da30c-941c-456a-ba76-4b0d88b76a46")
+		)
+		(pad "1" smd rect
+			(at -0.85 1.65)
+			(size 1 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6d6cd057-615e-459e-b4aa-883876e38d50")
+		)
+		(pad "2" smd rect
+			(at 0 -1.65)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "546756cd-3020-4675-8c36-5ef29bd89c0e")
+		)
+		(pad "3" smd rect
+			(at 0.85 1.65)
+			(size 1 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "8b070a10-e0a8-4cb9-9eab-33acc340ffd2")
+		)
+		(embedded_fonts no)
+	)
+)

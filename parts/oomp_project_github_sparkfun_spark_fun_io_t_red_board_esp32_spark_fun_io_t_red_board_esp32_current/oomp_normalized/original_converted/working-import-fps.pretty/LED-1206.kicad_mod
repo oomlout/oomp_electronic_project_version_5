@@ -1,0 +1,117 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "LED-1206"
+		(layer "F.Cu")
+		(descr "LED 1206 SMT  1206, surface mount.\n\nSpecifications:\n\n• Pin count: 2\n• Pin pitch:\n• Area: 0.125\" x 0.06\"\n\nExample device(s):\n\n• LED")
+		(property "Reference" "REF**"
+			(at 0 -0.9525 0)
+			(layer "F.SilkS")
+			(uuid "d08473c8-4573-467c-84b6-351fb78084b1")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "LED-1206"
+			(at 0 0.9525 0)
+			(layer "F.Fab")
+			(uuid "701f14cd-6020-4dc4-8026-74c96504fea1")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4bd4353-71a0-4cdf-bfa1-4eb91c93e5e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0d1f80a-59f6-4bc0-b897-3493744a4af1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 2.4 -0.6825)
+			(end 2.4 0.6825)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cd6295f4-545b-4974-bddc-e12271ba3202")
+		)
+		(fp_line
+			(start 0.635 0)
+			(end 0.15875 -0.47625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cac7a719-a702-4a6e-a68f-05dd0ef9e8d5")
+		)
+		(fp_line
+			(start 0.635 0)
+			(end 0.15875 0.47625)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "94ba0175-5281-4765-9e65-358e466c6665")
+		)
+		(fp_line
+			(start 0.65375 -0.6825)
+			(end 0.65375 0.6825)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "de69941d-bf4f-4b57-bc9a-8c499041beb4")
+		)
+		(pad "A" smd roundrect
+			(at -1.5 0)
+			(size 1.2 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04233333333)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "745de9eb-e5a5-43b3-b7b3-4c397042e8af")
+		)
+		(pad "C" smd roundrect
+			(at 1.5 0)
+			(size 1.2 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.04233333333)
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b46ac67e-e5df-4189-9930-3ee2664401fd")
+		)
+		(embedded_fonts no)
+	)
+)

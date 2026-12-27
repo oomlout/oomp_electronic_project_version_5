@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/main/Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4.kicad_pcb
+  sha256: 3e7230678d1a17356e258abfd5c03f2f24b84ddb84884a7a0f519bdbdcf1f206
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/main/Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4.kicad_sch
+  sha256: bda1cbb5b58394e6892bed6d227e5792dc779a67a681ec4b83b4e0f62447d953
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/main/Hardware/SparkFun_Qwiic_CO2_Sensor_STCC4.kicad_pro
+  sha256: bcb5318ff015944899f3008a7aeccd929c81f1aaeed7097cc4d821be98fd250a
+warnings: []

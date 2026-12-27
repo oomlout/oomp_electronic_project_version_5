@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B.git
 upstream_ref: main
 upstream_design: Hardware/GM-302B/SparkFun_Qwiic_Gas_Sensor_GM-302B
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B/main/Hardware/GM-302B/SparkFun_Qwiic_Gas_Sensor_GM-302B.kicad_pcb
+  sha256: 64630af6da7744e234cb6f022cd74f9b30f70270ffa9b95c18f8f9cafe7c1f0d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B/main/Hardware/GM-302B/SparkFun_Qwiic_Gas_Sensor_GM-302B.kicad_sch
+  sha256: 4eb238ee8587fa468dbf5db86e1897a0ffdc79ac3d96f65c645c3225c0194e3a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_Gas_Sensors_GM-X02B/main/Hardware/GM-302B/SparkFun_Qwiic_Gas_Sensor_GM-302B.kicad_pro
+  sha256: 35a75ddca77854361905f2518972fc157296b59c7f2df142d01920b7e1e7a797
+warnings: []

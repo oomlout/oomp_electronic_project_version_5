@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_ESLOV_to_Qwiic_Bridge
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge/main/Hardware/SparkFun_ESLOV_to_Qwiic_Bridge.brd
+  sha256: d2dc66f431a2156803f156b5fe438ddc9da78f293f3b4aae05ff57016aa16597
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_ESLOV_to_Qwiic_Bridge/main/Hardware/SparkFun_ESLOV_to_Qwiic_Bridge.sch
+  sha256: 2e0cd8a380e161d43a6acfc88ba305248cf5cb7b6672ae68338baa61921d6b36
+warnings: []

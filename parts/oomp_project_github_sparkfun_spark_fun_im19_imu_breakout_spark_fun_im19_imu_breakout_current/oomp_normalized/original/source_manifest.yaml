@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_IM19_IMU_Breakout.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_IM19_IMU_Breakout
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_IM19_IMU_Breakout/main/Hardware/SparkFun_IM19_IMU_Breakout.kicad_pcb
+  sha256: c2a9f7c9c9aee125b1d160238b2548936365d2325a7a4c3ba78ee8d783b39b49
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_IM19_IMU_Breakout/main/Hardware/SparkFun_IM19_IMU_Breakout.kicad_sch
+  sha256: f1466fdd0fce799323304254180a470284e69e1cbc3b835600d880c1744eda71
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_IM19_IMU_Breakout/main/Hardware/SparkFun_IM19_IMU_Breakout.kicad_pro
+  sha256: bcbd938ce43cc045d4d8a6b4a422baa14c5af8976e0f9964b6b176c85407563e
+warnings: []

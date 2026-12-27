@@ -1,7 +1,15 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/sparkfun/SparkFun_CO2_Sensor-STC31.git
 upstream_ref: main
 upstream_design: Hardware/SparkFun_STC31
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor-STC31/main/Hardware/SparkFun_STC31.kicad_pcb
+  sha256: 2f0b776e30ed927d1ca51691ac96673f06e43d589a35ed92295a0cc19c1c167c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor-STC31/main/Hardware/SparkFun_STC31.kicad_sch
+  sha256: 5300df174b8554e9a82631565c156251d75032e1ed6a88db9e76dd8ff997cede
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sparkfun/SparkFun_CO2_Sensor-STC31/main/Hardware/SparkFun_STC31.kicad_pro
+  sha256: 6570e9e77491180887bf774d341826c2e99abfba0f124bc7da8caee6baf3ce34
+warnings: []
