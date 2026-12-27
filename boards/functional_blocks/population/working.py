@@ -24,6 +24,11 @@ def thumbnail(base,page):
 
 
 def populate(results,records,write=True):
+    from ..examples.working import NUMBERS, refresh
+    if NUMBERS.is_file():
+        selected={r['part_id'] for d,*_ in results for r in d['blocks']}
+        refresh(verify=not write,pilot_ids=selected)
+        return
     lookup={(d['project_id'],b['id']):(d,b,base,i) for d,base,*_ in results for i,b in enumerate(d['blocks'])}
     site=PAGES_URL.rstrip('/')
     aliases=numbers(results)

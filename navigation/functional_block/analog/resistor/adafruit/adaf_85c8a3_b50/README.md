@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0197 · Adafruit MEMENTO Camera Board](../../../../../../parts/functional_block_analog_resistor/example/example_0197/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_85c8a3_b50](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_85c8a3_b50/README.md)
-
-[![Example from 85c8a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MEMENTO Camera Board · 85c8a3](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/README.md) | [B50](../../../../../../parts/oomp_project_github_adafruit_adafruit_memento_pcb_adafruit_memento_camera_board_current/oomp_normalized/presentation/functional_blocks.html#B50) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_85c8a3_b50`
+<!-- block-examples:end -->

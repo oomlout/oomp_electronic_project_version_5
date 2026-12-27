@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I²C bias
+[example_0067 · RGB LCD Shield](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0067/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_adafruit_adaf_c12fa0](../../../../../../../parts/functional_block_communication_i2c_pullups_adafruit_adaf_c12fa0/README.md)
-
-[![Example from c12fa0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RGB LCD Shield · c12fa0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [RGB LCD Shield Rev B · 9e2667](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_lcd_shield_pcb_rgb_lcd_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_adafruit_adaf_c12fa0`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0842 · Spark Fun Digi XBee Arduino Shield Qwiic](../../../../../../parts/functional_block_analog_capacitor/example/example_0842/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_1ac96f_b10](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_1ac96f_b10/README.md)
-
-[![Example from 1ac96f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Digi XBee Arduino Shield Qwiic · 1ac96f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_1ac96f_b10`
+<!-- block-examples:end -->

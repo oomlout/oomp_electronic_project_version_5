@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio microphone
 
+[Parent function](../../../../../../parts/functional_block_audio_microphone/README.md) · [All examples](../../../../../../parts/functional_block_audio_microphone/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Electret input
+[example_0008 · Adafruit MAX9814](../../../../../../parts/functional_block_audio_microphone/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_microphone_adafruit_adaf_8b0441](../../../../../../parts/functional_block_audio_microphone_adafruit_adaf_8b0441/README.md)
-
-[![Example from 8b0441](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX9814 · 8b0441](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9814_agc_microphone_pcb_adafruit_max9814_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_microphone_adafruit_adaf_8b0441`
+<!-- block-examples:end -->

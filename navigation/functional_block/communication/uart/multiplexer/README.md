@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Multiplexer
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [uart](../README.md) / [multiplexer](README.md)
 
-[functional_block_communication_uart_multiplexer](../../../../../parts/functional_block_communication_uart_multiplexer/README.md)
+[Part record](../../../../../parts/functional_block_communication_uart_multiplexer/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 43bf0b](../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_uart_multiplexer/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sparkfun Mi P Pro Mini Pack · 43bf0b](../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_uart_multiplexer/example/example_0001/README.md) · Sparkfun Mi P Pro Mini Pack · B1
+<!-- block-examples:end -->

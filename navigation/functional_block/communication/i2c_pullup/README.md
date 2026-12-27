@@ -1,27 +1,16 @@
+<!-- block-examples:start -->
+# I²C pullup
 
+[functional_block](../../README.md) / [communication](../README.md) / [i2c_pullup](README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c pullup
+[Part record](../../../../parts/functional_block_communication_i2c_pullup/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**4 boards** · 10 examples · No ideal selected
+## [Examples · 10](../../../../parts/functional_block_communication_i2c_pullup/example/README.md)
 
-[functional_block_communication_i2c_pullup](../../../../parts/functional_block_communication_i2c_pullup/README.md)
-
-[![Example from 0d6455](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi · 0d6455](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/README.md) | [B32](../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-| [feather five · 03505a](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) | [B35](../../../../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-| [feather ice40 · 26a310](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/README.md) | [B27](../../../../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-| [Red Board Edge · 80114c](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/README.md) | [B46](../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_communication_i2c_pullup/example/example_0001/README.md) · feather five · B35
+- [example_0002](../../../../parts/functional_block_communication_i2c_pullup/example/example_0002/README.md) · feather five · B36
+- [example_0003](../../../../parts/functional_block_communication_i2c_pullup/example/example_0003/README.md) · picodvi · B32
+- [example_0004](../../../../parts/functional_block_communication_i2c_pullup/example/example_0004/README.md) · picodvi · B33
+- [example_0005](../../../../parts/functional_block_communication_i2c_pullup/example/example_0005/README.md) · feather ice40 · B27
+- [example_0006](../../../../parts/functional_block_communication_i2c_pullup/example/example_0006/README.md) · feather ice40 · B28
+<!-- block-examples:end -->

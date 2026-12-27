@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1209 · Qwiic HUD](../../../../../../parts/functional_block_analog_capacitor/example/example_1209/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_73dbe2](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_73dbe2/README.md)
-
-[![Example from 73dbe2](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic HUD · 73dbe2](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_73dbe2`
+<!-- block-examples:end -->

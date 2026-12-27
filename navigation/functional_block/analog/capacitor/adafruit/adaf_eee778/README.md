@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0537 · Ideal Diode](../../../../../../parts/functional_block_analog_capacitor/example/example_0537/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_eee778](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_eee778/README.md)
-
-[![Example from eee778](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_ideal_diode_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_ideal_diode_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Ideal Diode · eee778](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_ideal_diode_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_kicad_libraries_ideal_diode_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_eee778`
+<!-- block-examples:end -->

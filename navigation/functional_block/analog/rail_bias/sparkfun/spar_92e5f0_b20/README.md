@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1581 · mp3 trigger](../../../../../../parts/functional_block_analog_rail_bias/example/example_1581/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_92e5f0_b20](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_92e5f0_b20/README.md)
-
-[![Example from 92e5f0](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [mp3 trigger · 92e5f0](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_92e5f0_b20`
+<!-- block-examples:end -->

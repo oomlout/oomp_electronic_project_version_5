@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1901 · Spark Fun MOSFET Power Control Kit](../../../../../../parts/functional_block_analog_rail_bias/example/example_1901/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_d751e2](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_d751e2/README.md)
-
-[![Example from d751e2](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MOSFET Power Control Kit · d751e2](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_mosfet_power_control_kit_spark_fun_mosfet_power_control_kit_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_d751e2`
+<!-- block-examples:end -->

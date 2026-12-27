@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1246 · SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic)](../../../../../../parts/functional_block_analog_capacitor/example/example_1246/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_7b8ce7](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_7b8ce7/README.md)
-
-[![Example from 7b8ce7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic) · 7b8ce7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_7b8ce7`
+<!-- block-examples:end -->

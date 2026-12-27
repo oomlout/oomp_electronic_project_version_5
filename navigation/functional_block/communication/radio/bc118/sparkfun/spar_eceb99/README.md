@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio bc118
 
+[Parent function](../../../../../../../parts/functional_block_communication_radio_bc118/README.md) · [All examples](../../../../../../../parts/functional_block_communication_radio_bc118/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bc118
+[example_0001 · Spark Fun BLEMate2](../../../../../../../parts/functional_block_communication_radio_bc118/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_bc118_sparkfun_spar_eceb99](../../../../../../../parts/functional_block_communication_radio_bc118_sparkfun_spar_eceb99/README.md)
-
-[![Example from eceb99](../../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun BLEMate2 · eceb99](../../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_bc118_sparkfun_spar_eceb99`
+<!-- block-examples:end -->

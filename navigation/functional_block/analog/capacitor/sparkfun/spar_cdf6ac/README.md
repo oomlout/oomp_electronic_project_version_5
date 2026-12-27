@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1591 · Spark Fun Red Stick](../../../../../../parts/functional_block_analog_capacitor/example/example_1591/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_cdf6ac](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_cdf6ac/README.md)
-
-[![Example from cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Red Stick · cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_cdf6ac`
+<!-- block-examples:end -->

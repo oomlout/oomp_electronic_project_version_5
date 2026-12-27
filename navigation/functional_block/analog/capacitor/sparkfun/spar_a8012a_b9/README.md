@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1438 · SAMD51 Thing Plus](../../../../../../parts/functional_block_analog_capacitor/example/example_1438/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_a8012a_b9](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_a8012a_b9/README.md)
-
-[![Example from a8012a](../../../../../../parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SAMD51 Thing Plus · a8012a](../../../../../../parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_a8012a_b9`
+<!-- block-examples:end -->

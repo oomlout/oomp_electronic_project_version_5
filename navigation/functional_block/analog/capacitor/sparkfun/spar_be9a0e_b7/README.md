@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1506 · Spark Fun 6 Do F LSM6 DSV16 X](../../../../../../parts/functional_block_analog_capacitor/example/example_1506/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_be9a0e_b7](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_be9a0e_b7/README.md)
-
-[![Example from be9a0e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun 6 Do F LSM6 DSV16 X · be9a0e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_be9a0e_b7`
+<!-- block-examples:end -->

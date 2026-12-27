@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0914 · SparkFun 6DoF IMU Breakout - BMI330 (Qwiic)](../../../../../../parts/functional_block_analog_rail_bias/example/example_0914/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_130274](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_130274/README.md)
-
-[![Example from 130274](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun 6DoF IMU Breakout - BMI330 (Qwiic) · 130274](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_130274`
+<!-- block-examples:end -->

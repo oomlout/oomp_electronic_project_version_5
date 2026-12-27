@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_1378 · Dual Port Logging Shield](../../../../../../parts/functional_block_analog_resistor/example/example_1378/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_fb2b56_b33](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_fb2b56_b33/README.md)
-
-[![Example from fb2b56](../../../../../../parts/oomp_project_github_sparkfun_thing_plus_dual_port_logging_shield_dual_port_logging_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_thing_plus_dual_port_logging_shield_dual_port_logging_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Dual Port Logging Shield · fb2b56](../../../../../../parts/oomp_project_github_sparkfun_thing_plus_dual_port_logging_shield_dual_port_logging_shield_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_thing_plus_dual_port_logging_shield_dual_port_logging_shield_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_fb2b56_b33`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog amplifier
 
+[Parent function](../../../../../../parts/functional_block_analog_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_analog_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Amplifier
+[example_0028 · Spark Fun Tsunami Qwiic](../../../../../../parts/functional_block_analog_amplifier/example/example_0028/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_amplifier_sparkfun_spar_85914d](../../../../../../parts/functional_block_analog_amplifier_sparkfun_spar_85914d/README.md)
-
-[![Example from 85914d](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tsunami Qwiic · 85914d](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_tsunami_super_wav_trigger_qwiic_spark_fun_tsunami_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_amplifier_sparkfun_spar_85914d`
+<!-- block-examples:end -->

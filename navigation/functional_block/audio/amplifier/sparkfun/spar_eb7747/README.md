@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio amplifier
 
+[Parent function](../../../../../../parts/functional_block_audio_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_audio_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mic preamplifier
+[example_0054 · Spark Fun Analog MEMS Microphone Breakout ICS40180](../../../../../../parts/functional_block_audio_amplifier/example/example_0054/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_amplifier_sparkfun_spar_eb7747](../../../../../../parts/functional_block_audio_amplifier_sparkfun_spar_eb7747/README.md)
-
-[![Example from eb7747](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_amplifier_sparkfun_spar_eb7747`
+<!-- block-examples:end -->

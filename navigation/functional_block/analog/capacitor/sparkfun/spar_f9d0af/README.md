@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1778 · UDB5](../../../../../../parts/functional_block_analog_capacitor/example/example_1778/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_f9d0af](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_f9d0af/README.md)
-
-[![Example from f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UDB5 · f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_f9d0af`
+<!-- block-examples:end -->

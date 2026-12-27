@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0249 · Adafruit TFP401 to 40pin TFT](../../../../../../parts/functional_block_analog_rail_bias/example/example_0249/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_adafruit_adaf_4f78bc](../../../../../../parts/functional_block_analog_rail_bias_adafruit_adaf_4f78bc/README.md)
-
-[![Example from 4f78bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TFP401 to 40pin TFT · 4f78bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_adafruit_adaf_4f78bc`
+<!-- block-examples:end -->

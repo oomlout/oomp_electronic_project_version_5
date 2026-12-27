@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charge program
 
+[Parent function](../../../../../../parts/functional_block_battery_charge_program/README.md) · [All examples](../../../../../../parts/functional_block_battery_charge_program/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# PROG network
+[example_0015 · Adafruit Micro Lipo Charger](../../../../../../parts/functional_block_battery_charge_program/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charge_program_adafruit_adaf_bd5c0a](../../../../../../parts/functional_block_battery_charge_program_adafruit_adaf_bd5c0a/README.md)
-
-[![Example from bd5c0a](../../../../../../parts/oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Micro Lipo Charger · bd5c0a](../../../../../../parts/oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_micro_lipo_pcb_adafruit_micro_lipo_charger_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charge_program_adafruit_adaf_bd5c0a`
+<!-- block-examples:end -->

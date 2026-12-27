@@ -1,24 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pca9554
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [io_expander](../README.md) / [pca9554](README.md)
 
-[functional_block_communication_io_expander_pca9554](../../../../../parts/functional_block_communication_io_expander_pca9554/README.md)
+[Part record](../../../../../parts/functional_block_communication_io_expander_pca9554/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d95f66](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_io_expander_pca9554/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Directional Pad · d95f66](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_directional_pad_qwiic_directional_pad_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Qwiic Navigation Switch · a5b736](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_navigation_switch_qwiic_navigation_switch_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_io_expander_pca9554/example/example_0001/README.md) · Qwiic Directional Pad · B10
+<!-- block-examples:end -->

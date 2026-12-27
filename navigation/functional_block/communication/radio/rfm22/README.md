@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rfm22
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [rfm22](README.md)
 
-[functional_block_communication_radio_rfm22](../../../../../parts/functional_block_communication_radio_rfm22/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_rfm22/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 241808](../../../../../parts/oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_radio_rfm22/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RF Transceiver RFM22 B · 241808](../../../../../parts/oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_rf_transceiver_breakout_rfm22_b_spark_fun_rf_transceiver_rfm22_b_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun RFM22 SHield · 87cf11](../../../../../parts/oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_rfm22_shield_434_mhz_spark_fun_rfm22_shield_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_rfm22/example/example_0001/README.md) · Spark Fun RF Transceiver RFM22 B · B1
+- [example_0002](../../../../../parts/functional_block_communication_radio_rfm22/example/example_0002/README.md) · Spark Fun RFM22 SHield · B5
+<!-- block-examples:end -->

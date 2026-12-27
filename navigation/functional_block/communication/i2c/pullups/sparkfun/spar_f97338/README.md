@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0340 · Spark Fun XRP Controller](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0340/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_f97338](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_f97338/README.md)
-
-[![Example from f97338](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XRP Controller · f97338](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_spark_fun_xrp_controller_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_f97338`
+<!-- block-examples:end -->

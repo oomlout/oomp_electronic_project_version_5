@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_2051 · Fabrickit Bare Brick](../../../../../../parts/functional_block_analog_rail_bias/example/example_2051/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_f28da1](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_f28da1/README.md)
-
-[![Example from f28da1](../../../../../../parts/oomp_project_github_sparkfun_fabrickit_led_brick_fabrickit_bare_brick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_fabrickit_led_brick_fabrickit_bare_brick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Fabrickit Bare Brick · f28da1](../../../../../../parts/oomp_project_github_sparkfun_fabrickit_led_brick_fabrickit_bare_brick_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_fabrickit_led_brick_fabrickit_bare_brick_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_f28da1`
+<!-- block-examples:end -->

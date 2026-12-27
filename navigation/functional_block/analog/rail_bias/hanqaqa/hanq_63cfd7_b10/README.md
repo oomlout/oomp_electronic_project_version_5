@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0758 · ESP32](../../../../../../parts/functional_block_analog_rail_bias/example/example_0758/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_rail_bias_hanqaqa_hanq_63cfd7_b10](../../../../../../parts/functional_block_analog_rail_bias_hanqaqa_hanq_63cfd7_b10/README.md)
-
-[![Example from 63cfd7](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 · 63cfd7](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/README.md) | [B10](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [ESP32S3 · b2b6b3](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/README.md) | [B15](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_hanqaqa_hanq_63cfd7_b10`
+<!-- block-examples:end -->

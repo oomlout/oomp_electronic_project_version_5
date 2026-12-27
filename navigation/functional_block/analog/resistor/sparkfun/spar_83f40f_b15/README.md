@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0904 · Qwiic GPS RTK ublox NEO M8 P](../../../../../../parts/functional_block_analog_resistor/example/example_0904/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_83f40f_b15](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_83f40f_b15/README.md)
-
-[![Example from 83f40f](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS RTK ublox NEO M8 P · 83f40f](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_current/README.md) | [B15](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_83f40f_b15`
+<!-- block-examples:end -->

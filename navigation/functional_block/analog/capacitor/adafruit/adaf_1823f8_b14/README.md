@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0053 · Adafruit Hallowing M4](../../../../../../parts/functional_block_analog_capacitor/example/example_0053/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_1823f8_b14](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_1823f8_b14/README.md)
-
-[![Example from 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Hallowing M4 · 1823f8](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_hallowing_m4_pcb_adafruit_hallowing_m4_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_1823f8_b14`
+<!-- block-examples:end -->

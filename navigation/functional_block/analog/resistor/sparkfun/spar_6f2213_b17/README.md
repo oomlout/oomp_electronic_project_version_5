@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0836 · Qwiic GPS RTK2 ublox ZED-F9P](../../../../../../parts/functional_block_analog_resistor/example/example_0836/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_6f2213_b17](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_6f2213_b17/README.md)
-
-[![Example from 6f2213](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS RTK2 ublox ZED-F9P · 6f2213](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_6f2213_b17`
+<!-- block-examples:end -->

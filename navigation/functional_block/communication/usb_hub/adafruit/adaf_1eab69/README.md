@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb hub
 
+[Parent function](../../../../../../parts/functional_block_communication_usb_hub/README.md) · [All examples](../../../../../../parts/functional_block_communication_usb_hub/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb hub
+[example_0001 · Adafruit Fruit Jam](../../../../../../parts/functional_block_communication_usb_hub/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_hub_adafruit_adaf_1eab69](../../../../../../parts/functional_block_communication_usb_hub_adafruit_adaf_1eab69/README.md)
-
-[![Example from 1eab69](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Fruit Jam · 1eab69](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B49](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_hub_adafruit_adaf_1eab69`
+<!-- block-examples:end -->

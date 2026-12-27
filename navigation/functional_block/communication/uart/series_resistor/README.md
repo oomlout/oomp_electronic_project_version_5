@@ -1,27 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Series resistor
 
-**4 boards** · 4 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [uart](../README.md) / [series_resistor](README.md)
 
-[functional_block_communication_uart_series_resistor](../../../../../parts/functional_block_communication_uart_series_resistor/README.md)
+[Part record](../../../../../parts/functional_block_communication_uart_series_resistor/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 75c7ec](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_uart_series_resistor/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Friend Rev A · 75c7ec](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [FTDI Friend Rev A · d13797](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_a_rev_a/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [FTDI Friend Rev B · 7cf135](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_ftdi_friend_pcb_ftdi_friend_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spark Fun Simblee Breakout · 261146](../../../../../parts/oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/README.md) | [B5](../../../../../parts/oomp_project_github_sparkfun_spark_fun_simblee_breakout_board_spark_fun_simblee_breakout_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_uart_series_resistor/example/example_0001/README.md) · FTDI Friend Rev A · B6
+- [example_0002](../../../../../parts/functional_block_communication_uart_series_resistor/example/example_0002/README.md) · FTDI Friend Rev B · B6
+- [example_0003](../../../../../parts/functional_block_communication_uart_series_resistor/example/example_0003/README.md) · Spark Fun Simblee Breakout · B5
+<!-- block-examples:end -->

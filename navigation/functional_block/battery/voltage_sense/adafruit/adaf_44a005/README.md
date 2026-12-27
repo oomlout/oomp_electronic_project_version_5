@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Battery voltage sense
 
+[Parent function](../../../../../../parts/functional_block_battery_voltage_sense/README.md) · [All examples](../../../../../../parts/functional_block_battery_voltage_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Voltage sense
+[example_0001 · Adafruit Feather Teensy3 Adapter](../../../../../../parts/functional_block_battery_voltage_sense/example/example_0001/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_battery_voltage_sense_adafruit_adaf_44a005](../../../../../../parts/functional_block_battery_voltage_sense_adafruit_adaf_44a005/README.md)
-
-[![Example from 44a005](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather Teensy3 Adapter · 44a005](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Feather Teensy3 Adapter Original · 5c9f01](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_original_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_teensy_3_x_feather_adapter_pcb_adafruit_feather_teensy3_adapter_original_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_voltage_sense_adafruit_adaf_44a005`
+<!-- block-examples:end -->

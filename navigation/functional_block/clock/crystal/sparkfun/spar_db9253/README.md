@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Crystal
+[example_0183 · Micro ATX](../../../../../../parts/functional_block_clock_crystal/example/example_0183/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_sparkfun_spar_db9253](../../../../../../parts/functional_block_clock_crystal_sparkfun_spar_db9253/README.md)
-
-[![Example from db9253](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro ATX · db9253](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/README.md) | [B36](../../../../../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_sparkfun_spar_db9253`
+<!-- block-examples:end -->

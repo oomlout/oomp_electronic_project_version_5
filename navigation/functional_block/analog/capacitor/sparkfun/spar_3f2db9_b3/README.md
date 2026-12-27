@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0985 · Spark Fun LSM303 C 6 DOF IMU Breakout](../../../../../../parts/functional_block_analog_capacitor/example/example_0985/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_3f2db9_b3](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_3f2db9_b3/README.md)
-
-[![Example from 3f2db9](../../../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun LSM303 C 6 DOF IMU Breakout · 3f2db9](../../../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_lsm303_c_6_dof_imu_breakout_spark_fun_lsm303_c_6_dof_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_3f2db9_b3`
+<!-- block-examples:end -->

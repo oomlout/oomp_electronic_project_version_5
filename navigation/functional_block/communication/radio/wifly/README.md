@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wifly
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [wifly](README.md)
 
-[functional_block_communication_radio_wifly](../../../../../parts/functional_block_communication_radio_wifly/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_wifly/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9b7230](../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_radio_wifly/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [WiFly Shield · 9b7230](../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/README.md) | [B11](../../../../../parts/oomp_project_github_sparkfun_wi_fly_shield_wifly_shield_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_wifly/example/example_0001/README.md) · WiFly Shield · B11
+<!-- block-examples:end -->

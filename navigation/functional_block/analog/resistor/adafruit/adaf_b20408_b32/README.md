@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0263 · Adafruit Py Portal](../../../../../../parts/functional_block_analog_resistor/example/example_0263/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_b20408_b32](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_b20408_b32/README.md)
-
-[![Example from b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal · b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B32](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B32) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_b20408_b32`
+<!-- block-examples:end -->

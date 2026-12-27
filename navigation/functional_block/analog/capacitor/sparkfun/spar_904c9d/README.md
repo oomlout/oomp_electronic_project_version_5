@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1372 · MAG3110 Breakout](../../../../../../parts/functional_block_analog_capacitor/example/example_1372/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_904c9d](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_904c9d/README.md)
-
-[![Example from 904c9d](../../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MAG3110 Breakout · 904c9d](../../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_mag3110_breakout_board_mag3110_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_904c9d`
+<!-- block-examples:end -->

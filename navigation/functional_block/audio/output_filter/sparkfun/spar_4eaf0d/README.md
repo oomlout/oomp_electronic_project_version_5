@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output filter
 
+[Parent function](../../../../../../parts/functional_block_audio_output_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_output_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Left output
+[example_0029 · Spark Fun MP3 Shield](../../../../../../parts/functional_block_audio_output_filter/example/example_0029/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_filter_sparkfun_spar_4eaf0d](../../../../../../parts/functional_block_audio_output_filter_sparkfun_spar_4eaf0d/README.md)
-
-[![Example from 4eaf0d](../../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MP3 Shield · 4eaf0d](../../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_filter_sparkfun_spar_4eaf0d`
+<!-- block-examples:end -->

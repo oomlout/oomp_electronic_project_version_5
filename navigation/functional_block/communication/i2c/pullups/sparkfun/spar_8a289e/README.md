@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0237 · Top p HAT](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0237/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_8a289e](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_8a289e/README.md)
-
-[![Example from 8a289e](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Top p HAT · 8a289e](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_8a289e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio input
 
+[Parent function](../../../../../../parts/functional_block_audio_input/README.md) · [All examples](../../../../../../parts/functional_block_audio_input/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Input protection
+[example_0011 · THAT 1206 Breakout](../../../../../../parts/functional_block_audio_input/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_input_sparkfun_spar_f73558](../../../../../../parts/functional_block_audio_input_sparkfun_spar_f73558/README.md)
-
-[![Example from f73558](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [THAT 1206 Breakout · f73558](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_that_1206_breakout_that_1206_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_input_sparkfun_spar_f73558`
+<!-- block-examples:end -->

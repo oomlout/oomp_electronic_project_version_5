@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery fuel gauge
 
+[Parent function](../../../../../../parts/functional_block_battery_fuel_gauge/README.md) · [All examples](../../../../../../parts/functional_block_battery_fuel_gauge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuel gauge
+[example_0005 · Adafruit Feather ESP32 S2rse TFT](../../../../../../parts/functional_block_battery_fuel_gauge/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_fuel_gauge_adafruit_adaf_a2d62c](../../../../../../parts/functional_block_battery_fuel_gauge_adafruit_adaf_a2d62c/README.md)
-
-[![Example from a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather ESP32 S2rse TFT · a2d62c](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_reverse_tft_feather_pcb_adafruit_feather_esp32_s2rse_tft_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_fuel_gauge_adafruit_adaf_a2d62c`
+<!-- block-examples:end -->

@@ -1,16 +1,21 @@
+<!-- block-examples:start -->
 # USB filter
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_communication_usb_filter/README.md)
+[functional_block](../../README.md) / [communication](../README.md) / [usb_filter](README.md)
 
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[usb_filter](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/usb_filter)
+[Part record](../../../../parts/functional_block_communication_usb_filter/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer USB · Data filter · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B2)
+## [Examples · 18](../../../../parts/functional_block_communication_usb_filter/example/README.md)
 
-[<img src="../../../../parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · Data filter · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B2)
+- [example_0001](../../../../parts/functional_block_communication_usb_filter/example/example_0001/README.md) · Adafruit Itsy Bitsy RP2040 · B4
+- [example_0002](../../../../parts/functional_block_communication_usb_filter/example/example_0002/README.md) · Adafruit Trinket 5 V micro USB · B1
+- [example_0003](../../../../parts/functional_block_communication_usb_filter/example/example_0003/README.md) · Adafruit QT2040 Trinkey · B3
+- [example_0004](../../../../parts/functional_block_communication_usb_filter/example/example_0004/README.md) · Adafruit Pro Trinket 5v0 · B2
+- [example_0005](../../../../parts/functional_block_communication_usb_filter/example/example_0005/README.md) · Adafruit Gemma · B2
+- [example_0006](../../../../parts/functional_block_communication_usb_filter/example/example_0006/README.md) · Adafruit Bluefruit LE Micro · B1
 
-## Explore
+## More specific functions
 
-| [Dual rc](dual_rc/README.md) · Analog · 2 |
-| :---: |
-| [<img width="245" src="../../../../parts/functional_block_communication_usb_filter_dual_rc_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](dual_rc/README.md) |
-
+- [Dual rc](dual_rc/README.md)
+- [Single rc](single_rc/README.md)
+<!-- block-examples:end -->

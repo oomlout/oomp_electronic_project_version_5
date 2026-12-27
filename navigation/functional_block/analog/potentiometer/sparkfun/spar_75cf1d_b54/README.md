@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog potentiometer
 
+[Parent function](../../../../../../parts/functional_block_analog_potentiometer/README.md) · [All examples](../../../../../../parts/functional_block_analog_potentiometer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Potentiometer
+[example_0019 · sparkpunk sequencer](../../../../../../parts/functional_block_analog_potentiometer/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_potentiometer_sparkfun_spar_75cf1d_b54](../../../../../../parts/functional_block_analog_potentiometer_sparkfun_spar_75cf1d_b54/README.md)
-
-[![Example from 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk sequencer · 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B54](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B54) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_potentiometer_sparkfun_spar_75cf1d_b54`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0292 · Adafruit Qualia Driver](../../../../../../parts/functional_block_analog_diode/example/example_0292/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_f8eb08](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_f8eb08/README.md)
-
-[![Example from f8eb08](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Qualia Driver · f8eb08](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_f8eb08`
+<!-- block-examples:end -->

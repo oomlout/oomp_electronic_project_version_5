@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charge program
 
+[Parent function](../../../../../../parts/functional_block_battery_charge_program/README.md) · [All examples](../../../../../../parts/functional_block_battery_charge_program/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charge programming
+[example_0002 · Adafruit BQ24074](../../../../../../parts/functional_block_battery_charge_program/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charge_program_adafruit_adaf_0edc6b](../../../../../../parts/functional_block_battery_charge_program_adafruit_adaf_0edc6b/README.md)
-
-[![Example from 0edc6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BQ24074 · 0edc6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charge_program_adafruit_adaf_0edc6b`
+<!-- block-examples:end -->

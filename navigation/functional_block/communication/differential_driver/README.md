@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Differential driver
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [communication](../README.md) / [differential_driver](README.md)
 
-[functional_block_communication_differential_driver](../../../../parts/functional_block_communication_differential_driver/README.md)
+[Part record](../../../../parts/functional_block_communication_differential_driver/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 199a35](../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_communication_differential_driver/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod GNSS Function Board ZED F9 P · 199a35](../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/README.md) | [B43](../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_gnss_function_board_zed_f9_p_spark_fun_micro_mod_gnss_function_board_zed_f9_p_current/oomp_normalized/presentation/functional_blocks.html#B43) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_communication_differential_driver/example/example_0001/README.md) · Spark Fun Micro Mod GNSS Function Board ZED F9 P · B43
+<!-- block-examples:end -->

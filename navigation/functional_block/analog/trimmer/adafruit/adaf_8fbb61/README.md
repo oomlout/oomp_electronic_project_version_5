@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog trimmer
 
+[Parent function](../../../../../../parts/functional_block_analog_trimmer/README.md) · [All examples](../../../../../../parts/functional_block_analog_trimmer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Current reference
+[example_0002 · Adafruit TMC2209 Stepper Motor Driver](../../../../../../parts/functional_block_analog_trimmer/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_trimmer_adafruit_adaf_8fbb61](../../../../../../parts/functional_block_analog_trimmer_adafruit_adaf_8fbb61/README.md)
-
-[![Example from 8fbb61](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TMC2209 Stepper Motor Driver · 8fbb61](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_trimmer_adafruit_adaf_8fbb61`
+<!-- block-examples:end -->

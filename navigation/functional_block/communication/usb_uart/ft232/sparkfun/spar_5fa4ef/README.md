@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart ft232
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_ft232/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_ft232/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ft232
+[example_0010 · Spark Fun Gainer PSo C Dev Board](../../../../../../../parts/functional_block_communication_usb_uart_ft232/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_ft232_sparkfun_spar_5fa4ef](../../../../../../../parts/functional_block_communication_usb_uart_ft232_sparkfun_spar_5fa4ef/README.md)
-
-[![Example from 5fa4ef](../../../../../../../parts/oomp_project_github_sparkfun_gainer_pso_c_development_board_spark_fun_gainer_pso_c_dev_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_gainer_pso_c_development_board_spark_fun_gainer_pso_c_dev_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Gainer PSo C Dev Board · 5fa4ef](../../../../../../../parts/oomp_project_github_sparkfun_gainer_pso_c_development_board_spark_fun_gainer_pso_c_dev_board_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_sparkfun_gainer_pso_c_development_board_spark_fun_gainer_pso_c_dev_board_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_ft232_sparkfun_spar_5fa4ef`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1190 · SparkFun Spectral Sensor - AS7343 (Qwiic)](../../../../../../parts/functional_block_analog_capacitor/example/example_1190/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_7024c6](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_7024c6/README.md)
-
-[![Example from 7024c6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_spectral_sensor_breakout_as7343_qwiic_spark_fun_as7343_qwiic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_spectral_sensor_breakout_as7343_qwiic_spark_fun_as7343_qwiic_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Spectral Sensor - AS7343 (Qwiic) · 7024c6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_spectral_sensor_breakout_as7343_qwiic_spark_fun_as7343_qwiic_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_spectral_sensor_breakout_as7343_qwiic_spark_fun_as7343_qwiic_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_7024c6`
+<!-- block-examples:end -->

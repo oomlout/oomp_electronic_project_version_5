@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0177 · Adafruit Ultimate GPS USB C](../../../../../../parts/functional_block_analog_capacitor/example/example_0177/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_53b5b4](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_53b5b4/README.md)
-
-[![Example from 53b5b4](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS USB C · 53b5b4](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_c_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Adafruit Ultimate GPS USB Micro B · 300ec9](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_53b5b4`
+<!-- block-examples:end -->

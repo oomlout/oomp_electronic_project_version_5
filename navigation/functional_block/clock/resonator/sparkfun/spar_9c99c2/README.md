@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0033 · Spark Fun Servo Trigger](../../../../../../parts/functional_block_clock_resonator/example/example_0033/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_9c99c2](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_9c99c2/README.md)
-
-[![Example from 9c99c2](../../../../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Servo Trigger · 9c99c2](../../../../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_9c99c2`
+<!-- block-examples:end -->

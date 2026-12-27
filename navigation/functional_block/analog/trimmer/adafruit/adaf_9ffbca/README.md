@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog trimmer
 
+[Parent function](../../../../../../parts/functional_block_analog_trimmer/README.md) · [All examples](../../../../../../parts/functional_block_analog_trimmer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Trimmer
+[example_0003 · I2C SPI LCD STEMMA Backpack](../../../../../../parts/functional_block_analog_trimmer/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_trimmer_adafruit_adaf_9ffbca](../../../../../../parts/functional_block_analog_trimmer_adafruit_adaf_9ffbca/README.md)
-
-[![Example from 9ffbca](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [I2C SPI LCD STEMMA Backpack · 9ffbca](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_c_spi_lcd_backpack_pcb_i2c_spi_lcd_stemma_backpack_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_trimmer_adafruit_adaf_9ffbca`
+<!-- block-examples:end -->

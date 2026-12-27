@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0287 · CP Solenoid3](../../../../../../parts/functional_block_analog_capacitor/example/example_0287/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_8697da_b1](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_8697da_b1/README.md)
-
-[![Example from 8697da](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CP Solenoid3 · 8697da](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_cp_solenoid3_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_8697da_b1`
+<!-- block-examples:end -->

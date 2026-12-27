@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Coupling
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../README.md) / [audio](../README.md) / [coupling](README.md)
 
-[functional_block_audio_coupling](../../../../parts/functional_block_audio_coupling/README.md)
+[Part record](../../../../parts/functional_block_audio_coupling/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from c56e67](../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../parts/functional_block_audio_coupling/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Proto Pedal · c56e67](../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_audio_coupling/example/example_0001/README.md) · Proto Pedal · B1
+- [example_0002](../../../../parts/functional_block_audio_coupling/example/example_0002/README.md) · Proto Pedal · B2
+<!-- block-examples:end -->

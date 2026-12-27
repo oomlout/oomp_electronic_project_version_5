@@ -1,23 +1,12 @@
+<!-- block-examples:start -->
+# Xbee
 
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [xbee](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_communication_radio_xbee/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**1 boards** · 1 examples · No ideal selected
+## [Examples · 2](../../../../../parts/functional_block_communication_radio_xbee/example/README.md)
 
-[functional_block_communication_radio_xbee](../../../../../parts/functional_block_communication_radio_xbee/README.md)
-
-[![Example from ba2df0](../../../../../parts/oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad XBee · ba2df0](../../../../../parts/oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_lily_pad_xbee_lily_pad_xbee_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_xbee/example/example_0001/README.md) · Lily Pad XBee · B4
+- [example_0002](../../../../../parts/functional_block_communication_radio_xbee/example/example_0002/README.md) · XBee Explorer USB · B4
+<!-- block-examples:end -->

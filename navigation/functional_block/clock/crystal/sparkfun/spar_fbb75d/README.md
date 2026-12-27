@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 16 MHz crystal
+[example_0198 · Spark Fun CAN Bus Shield](../../../../../../parts/functional_block_clock_crystal/example/example_0198/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_sparkfun_spar_fbb75d](../../../../../../parts/functional_block_clock_crystal_sparkfun_spar_fbb75d/README.md)
-
-[![Example from fbb75d](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_sparkfun_spar_fbb75d`
+<!-- block-examples:end -->

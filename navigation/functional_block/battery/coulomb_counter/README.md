@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Coulomb counter
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [battery](../README.md) / [coulomb_counter](README.md)
 
-[functional_block_battery_coulomb_counter](../../../../parts/functional_block_battery_coulomb_counter/README.md)
+[Part record](../../../../parts/functional_block_battery_coulomb_counter/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from bdc24b](../../../../parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [ltc4150](ltc4150/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LTC4150 BOB · bdc24b](../../../../parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/README.md) | [B1](../../../../parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Ltc4150](ltc4150/README.md)
+<!-- block-examples:end -->

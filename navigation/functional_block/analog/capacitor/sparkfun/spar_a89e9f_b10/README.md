@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1441 · RGB Matrix](../../../../../../parts/functional_block_analog_capacitor/example/example_1441/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_a89e9f_b10](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_a89e9f_b10/README.md)
-
-[![Example from a89e9f](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RGB Matrix · a89e9f](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_a89e9f_b10`
+<!-- block-examples:end -->

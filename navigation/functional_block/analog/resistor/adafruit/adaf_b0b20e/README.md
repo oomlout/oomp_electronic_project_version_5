@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0256 · Adafruit Fun House](../../../../../../parts/functional_block_analog_resistor/example/example_0256/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_b0b20e](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_b0b20e/README.md)
-
-[![Example from b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Fun House · b0b20e](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/README.md) | [B27](../../../../../../parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_b0b20e`
+<!-- block-examples:end -->

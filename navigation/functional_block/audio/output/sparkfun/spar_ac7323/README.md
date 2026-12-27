@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output
 
+[Parent function](../../../../../../parts/functional_block_audio_output/README.md) · [All examples](../../../../../../parts/functional_block_audio_output/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Stereo outputs
+[example_0004 · Spark Fun Noisy Cricket](../../../../../../parts/functional_block_audio_output/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_sparkfun_spar_ac7323](../../../../../../parts/functional_block_audio_output_sparkfun_spar_ac7323/README.md)
-
-[![Example from ac7323](../../../../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Noisy Cricket · ac7323](../../../../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_noisy_cricket_1_5_w_stereo_amplifier_breakout_spark_fun_noisy_cricket_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_sparkfun_spar_ac7323`
+<!-- block-examples:end -->

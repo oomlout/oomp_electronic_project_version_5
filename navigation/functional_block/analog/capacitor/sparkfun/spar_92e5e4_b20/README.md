@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1377 · Digital Sandbox](../../../../../../parts/functional_block_analog_capacitor/example/example_1377/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_92e5e4_b20](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_92e5e4_b20/README.md)
-
-[![Example from 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_92e5e4_b20`
+<!-- block-examples:end -->

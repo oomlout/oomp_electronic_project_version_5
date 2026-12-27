@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger
 
+[Parent function](../../../../../../parts/functional_block_battery_charger/README.md) · [All examples](../../../../../../parts/functional_block_battery_charger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charger
+[example_0017 · MCP73871 Solar](../../../../../../parts/functional_block_battery_charger/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_adafruit_adaf_95d659](../../../../../../parts/functional_block_battery_charger_adafruit_adaf_95d659/README.md)
-
-[![Example from 95d659](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MCP73871 Solar · 95d659](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/README.md) | [B15](../../../../../../parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_adafruit_adaf_95d659`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication buffer 74act245
 
+[Parent function](../../../../../../../parts/functional_block_communication_buffer_74act245/README.md) · [All examples](../../../../../../../parts/functional_block_communication_buffer_74act245/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# 74act245
+[example_0001 · Adafruit tftlcd8bit](../../../../../../../parts/functional_block_communication_buffer_74act245/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_buffer_74act245_adafruit_adaf_260c02](../../../../../../../parts/functional_block_communication_buffer_74act245_adafruit_adaf_260c02/README.md)
-
-[![Example from 260c02](../../../../../../../parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit tftlcd8bit · 260c02](../../../../../../../parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_buffer_74act245_adafruit_adaf_260c02`
+<!-- block-examples:end -->

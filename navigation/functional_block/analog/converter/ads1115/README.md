@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ads1115
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [converter](../README.md) / [ads1115](README.md)
 
-[functional_block_analog_converter_ads1115](../../../../../parts/functional_block_analog_converter_ads1115/README.md)
+[Part record](../../../../../parts/functional_block_analog_converter_ads1115/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 53b2a4](../../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_converter_ads1115/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADS1115 16 Bit I2 C ADC · 53b2a4](../../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1115_16_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_converter_ads1115/example/example_0001/README.md) · Adafruit ADS1115 16 Bit I2 C ADC · B3
+<!-- block-examples:end -->

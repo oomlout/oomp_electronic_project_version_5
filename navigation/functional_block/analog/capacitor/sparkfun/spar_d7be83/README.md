@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1624 · BC127 Breakout](../../../../../../parts/functional_block_analog_capacitor/example/example_1624/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_d7be83](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_d7be83/README.md)
-
-[![Example from d7be83](../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [BC127 Breakout · d7be83](../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_d7be83`
+<!-- block-examples:end -->

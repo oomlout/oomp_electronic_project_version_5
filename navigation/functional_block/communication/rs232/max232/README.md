@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max232
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [rs232](../README.md) / [max232](README.md)
 
-[functional_block_communication_rs232_max232](../../../../../parts/functional_block_communication_rs232_max232/README.md)
+[Part record](../../../../../parts/functional_block_communication_rs232_max232/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e73d07](../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_rs232_max232/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun XBee Serial Explorer · e73d07](../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_xbee_explorer_serial_spark_fun_xbee_serial_explorer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_rs232_max232/example/example_0001/README.md) · Spark Fun XBee Serial Explorer · B1
+<!-- block-examples:end -->

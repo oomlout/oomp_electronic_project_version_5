@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication can bus
 
+[Parent function](../../../../../../parts/functional_block_communication_can_bus/README.md) · [All examples](../../../../../../parts/functional_block_communication_can_bus/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Can bus
+[example_0001 · OBD II UART](../../../../../../parts/functional_block_communication_can_bus/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_can_bus_sparkfun_spar_f478e0](../../../../../../parts/functional_block_communication_can_bus_sparkfun_spar_f478e0/README.md)
-
-[![Example from f478e0](../../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [OBD II UART · f478e0](../../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B55](../../../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_can_bus_sparkfun_spar_f478e0`
+<!-- block-examples:end -->

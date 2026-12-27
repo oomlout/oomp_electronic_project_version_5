@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0816 · IOIO OTG](../../../../../../parts/functional_block_analog_capacitor/example/example_0816/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_149812](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_149812/README.md)
-
-[![Example from 149812](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [IOIO OTG · 149812](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_ioio_otg_ioio_otg_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_149812`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog amplifier
 
+[Parent function](../../../../../../parts/functional_block_analog_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_analog_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Amplifier
+[example_0023 · Spark Fun Blynk Board ESP8266](../../../../../../parts/functional_block_analog_amplifier/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_amplifier_sparkfun_spar_73e883](../../../../../../parts/functional_block_analog_amplifier_sparkfun_spar_73e883/README.md)
-
-[![Example from 73e883](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Blynk Board ESP8266 · 73e883](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_amplifier_sparkfun_spar_73e883`
+<!-- block-examples:end -->

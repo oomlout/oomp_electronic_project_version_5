@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max3485
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [rs485](../README.md) / [max3485](README.md)
 
-[functional_block_communication_rs485_max3485](../../../../../parts/functional_block_communication_rs485_max3485/README.md)
+[Part record](../../../../../parts/functional_block_communication_rs485_max3485/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c27bdb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_rs485_max3485/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP32 Thing Plus DMX to LED Shield · c27bdb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/README.md) | [B14](../../../../../parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_rs485_max3485/example/example_0001/README.md) · Spark Fun ESP32 Thing Plus DMX to LED Shield · B14
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max17048
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [battery](../../README.md) / [fuel_gauge](../README.md) / [max17048](README.md)
 
-[functional_block_battery_fuel_gauge_max17048](../../../../../parts/functional_block_battery_fuel_gauge_max17048/README.md)
+[Part record](../../../../../parts/functional_block_battery_fuel_gauge_max17048/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 06100a](../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_battery_fuel_gauge_max17048/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX17048 STEMMA · 06100a](../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_battery_fuel_gauge_max17048/example/example_0001/README.md) · Adafruit MAX17048 STEMMA · B4
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0501 · Black Board Artemis](../../../../../../parts/functional_block_analog_diode/example/example_0501/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_diode_sparkfun_spar_9ea8de_b16](../../../../../../parts/functional_block_analog_diode_sparkfun_spar_9ea8de_b16/README.md)
-
-[![Example from 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Black Board Artemis · 9ea8de](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Black Board Artemis ATP · 4be990](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_black_board_artemis_atp_black_board_artemis_atp_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_sparkfun_spar_9ea8de_b16`
+<!-- block-examples:end -->

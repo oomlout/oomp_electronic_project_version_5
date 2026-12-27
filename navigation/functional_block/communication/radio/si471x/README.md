@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Si471x
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [si471x](README.md)
 
-[functional_block_communication_radio_si471x](../../../../../parts/functional_block_communication_radio_si471x/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_si471x/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e15d81](../../../../../parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_radio_si471x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Si471x PCB · e15d81](../../../../../parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_si471x/example/example_0001/README.md) · Adafruit Si471x PCB · B12
+<!-- block-examples:end -->

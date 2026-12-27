@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vs1000d
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [decoder](../README.md) / [vs1000d](README.md)
 
-[functional_block_audio_decoder_vs1000d](../../../../../parts/functional_block_audio_decoder_vs1000d/README.md)
+[Part record](../../../../../parts/functional_block_audio_decoder_vs1000d/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 12f2a8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_audio_decoder_vs1000d/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papa Soundie · 12f2a8](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B39](../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_decoder_vs1000d/example/example_0001/README.md) · Papa Soundie · B39
+<!-- block-examples:end -->

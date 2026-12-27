@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0191 · Spark Fun Micro Mod Function SARA R5](../../../../../../parts/functional_block_analog_transistor/example/example_0191/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_sparkfun_spar_336550](../../../../../../parts/functional_block_analog_transistor_sparkfun_spar_336550/README.md)
-
-[![Example from 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function SARA R5 · 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_sparkfun_spar_336550`
+<!-- block-examples:end -->

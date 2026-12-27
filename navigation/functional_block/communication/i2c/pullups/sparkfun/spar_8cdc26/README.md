@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0239 · Qduino Mini](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0239/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_8cdc26](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_8cdc26/README.md)
-
-[![Example from 8cdc26](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qduino Mini · 8cdc26](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Qduino Mini · fa74d4](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_qduino_mini_sfe_qduino_mini_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_8cdc26`
+<!-- block-examples:end -->

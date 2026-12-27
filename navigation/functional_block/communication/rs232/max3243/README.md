@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max3243
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [rs232](../README.md) / [max3243](README.md)
 
-[functional_block_communication_rs232_max3243](../../../../../parts/functional_block_communication_rs232_max3243/README.md)
+[Part record](../../../../../parts/functional_block_communication_rs232_max3243/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6ff8dd](../../../../../parts/oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_rs232_max3243/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RS 232 Full Pinout Level Shifter Breakout · 6ff8dd](../../../../../parts/oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_rs_232_level_shifter_breakout_pcb_adafruit_rs_232_full_pinout_level_shifter_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_rs232_max3243/example/example_0001/README.md) · Adafruit RS 232 Full Pinout Level Shifter Breakout · B1
+<!-- block-examples:end -->

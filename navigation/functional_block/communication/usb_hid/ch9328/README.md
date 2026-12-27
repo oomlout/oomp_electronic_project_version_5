@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ch9328
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_hid](../README.md) / [ch9328](README.md)
 
-[functional_block_communication_usb_hid_ch9328](../../../../../parts/functional_block_communication_usb_hid_ch9328/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_hid_ch9328/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from db5d71](../../../../../parts/oomp_project_github_adafruit_adafruit_ch9328_breakout_pcb_adafruit_ch9328_uart_to_hid_keyboard_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ch9328_breakout_pcb_adafruit_ch9328_uart_to_hid_keyboard_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_hid_ch9328/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CH9328 UART to HID Keyboard Breakout · db5d71](../../../../../parts/oomp_project_github_adafruit_adafruit_ch9328_breakout_pcb_adafruit_ch9328_uart_to_hid_keyboard_breakout_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_ch9328_breakout_pcb_adafruit_ch9328_uart_to_hid_keyboard_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_hid_ch9328/example/example_0001/README.md) · Adafruit CH9328 UART to HID Keyboard Breakout · B7
+<!-- block-examples:end -->

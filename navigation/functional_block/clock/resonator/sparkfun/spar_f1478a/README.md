@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0041 · RG Medium Matrix](../../../../../../parts/functional_block_clock_resonator/example/example_0041/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_f1478a](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_f1478a/README.md)
-
-[![Example from f1478a](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RG Medium Matrix · f1478a](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_led_matrix_serial_interface_red_green_rg_medium_matrix_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_f1478a`
+<!-- block-examples:end -->

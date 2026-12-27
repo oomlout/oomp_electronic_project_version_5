@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery fuel gauge
 
+[Parent function](../../../../../../parts/functional_block_battery_fuel_gauge/README.md) · [All examples](../../../../../../parts/functional_block_battery_fuel_gauge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuel gauge
+[example_0024 · RP2040 Mikro BUS](../../../../../../parts/functional_block_battery_fuel_gauge/example/example_0024/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_fuel_gauge_sparkfun_spar_a476ca](../../../../../../parts/functional_block_battery_fuel_gauge_sparkfun_spar_a476ca/README.md)
-
-[![Example from a476ca](../../../../../../parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RP2040 Mikro BUS · a476ca](../../../../../../parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_fuel_gauge_sparkfun_spar_a476ca`
+<!-- block-examples:end -->

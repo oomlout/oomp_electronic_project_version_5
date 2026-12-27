@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0094 · Adafruit Feather RP2040 DVI](../../../../../../parts/functional_block_analog_diode/example/example_0094/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_4cf6f1](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_4cf6f1/README.md)
-
-[![Example from 4cf6f1](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 DVI · 4cf6f1](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_dvi_pcb_adafruit_feather_rp2040_dvi_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_4cf6f1`
+<!-- block-examples:end -->

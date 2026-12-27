@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0431 · Adafruit SCD 41](../../../../../../parts/functional_block_analog_capacitor/example/example_0431/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_b9d961_b7](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_b9d961_b7/README.md)
-
-[![Example from b9d961](../../../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SCD 41 · b9d961](../../../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_b9d961_b7`
+<!-- block-examples:end -->

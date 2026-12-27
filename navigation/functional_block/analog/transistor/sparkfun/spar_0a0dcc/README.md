@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0149 · Pi Servo p HAT](../../../../../../parts/functional_block_analog_transistor/example/example_0149/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_sparkfun_spar_0a0dcc](../../../../../../parts/functional_block_analog_transistor_sparkfun_spar_0a0dcc/README.md)
-
-[![Example from 0a0dcc](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pi Servo p HAT · 0a0dcc](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_sparkfun_spar_0a0dcc`
+<!-- block-examples:end -->

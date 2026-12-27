@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0496 · Spark Fun NEO D9 S](../../../../../../parts/functional_block_analog_resistor/example/example_0496/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_1478c3_b14](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_1478c3_b14/README.md)
-
-[![Example from 1478c3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun NEO D9 S · 1478c3](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_1478c3_b14`
+<!-- block-examples:end -->

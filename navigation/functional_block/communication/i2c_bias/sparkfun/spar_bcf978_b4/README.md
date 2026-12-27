@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c bias
 
+[Parent function](../../../../../../parts/functional_block_communication_i2c_bias/README.md) · [All examples](../../../../../../parts/functional_block_communication_i2c_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# I2c bias
+[example_0013 · Spark Fun MPU 9250 Breakout](../../../../../../parts/functional_block_communication_i2c_bias/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_bias_sparkfun_spar_bcf978_b4](../../../../../../parts/functional_block_communication_i2c_bias_sparkfun_spar_bcf978_b4/README.md)
-
-[![Example from bcf978](../../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MPU 9250 Breakout · bcf978](../../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_bias_sparkfun_spar_bcf978_b4`
+<!-- block-examples:end -->

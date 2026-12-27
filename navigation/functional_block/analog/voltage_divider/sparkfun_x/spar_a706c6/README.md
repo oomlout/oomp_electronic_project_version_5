@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog voltage divider
 
+[Parent function](../../../../../../parts/functional_block_analog_voltage_divider/README.md) · [All examples](../../../../../../parts/functional_block_analog_voltage_divider/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Line sensing
+[example_0005 · SparkFun Power Meter - ACS37800 (Qwiic)](../../../../../../parts/functional_block_analog_voltage_divider/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_voltage_divider_sparkfun_x_spar_a706c6](../../../../../../parts/functional_block_analog_voltage_divider_sparkfun_x_spar_a706c6/README.md)
-
-[![Example from a706c6](../../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Power Meter - ACS37800 (Qwiic) · a706c6](../../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_x_qwiic_power_meter_acs37800_qwiic_power_meter_acs37800_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_voltage_divider_sparkfun_x_spar_a706c6`
+<!-- block-examples:end -->

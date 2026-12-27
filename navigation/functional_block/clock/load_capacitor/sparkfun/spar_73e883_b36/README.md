@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock load capacitor
 
+[Parent function](../../../../../../parts/functional_block_clock_load_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_clock_load_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Load capacitor
+[example_0020 · Spark Fun Blynk Board ESP8266](../../../../../../parts/functional_block_clock_load_capacitor/example/example_0020/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_load_capacitor_sparkfun_spar_73e883_b36](../../../../../../parts/functional_block_clock_load_capacitor_sparkfun_spar_73e883_b36/README.md)
-
-[![Example from 73e883](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Blynk Board ESP8266 · 73e883](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/README.md) | [B36](../../../../../../parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/oomp_normalized/presentation/functional_blocks.html#B36) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_load_capacitor_sparkfun_spar_73e883_b36`
+<!-- block-examples:end -->

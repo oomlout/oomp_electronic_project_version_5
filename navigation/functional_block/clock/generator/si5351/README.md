@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Si5351
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [clock](../../README.md) / [generator](../README.md) / [si5351](README.md)
 
-[functional_block_clock_generator_si5351](../../../../../parts/functional_block_clock_generator_si5351/README.md)
+[Part record](../../../../../parts/functional_block_clock_generator_si5351/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ef6f1a](../../../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_clock_generator_si5351/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Si5351 A · ef6f1a](../../../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_clock_generator_si5351/example/example_0001/README.md) · Adafruit Si5351 A · B5
+<!-- block-examples:end -->

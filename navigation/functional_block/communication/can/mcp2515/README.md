@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp2515
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [can](../README.md) / [mcp2515](README.md)
 
-[functional_block_communication_can_mcp2515](../../../../../parts/functional_block_communication_can_mcp2515/README.md)
+[Part record](../../../../../parts/functional_block_communication_can_mcp2515/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 411239](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_can_mcp2515/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi Cowbell CAN Bus · 411239](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/README.md) | [B7](../../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_can_mcp2515/example/example_0001/README.md) · Adafruit Pi Cowbell CAN Bus · B7
+<!-- block-examples:end -->

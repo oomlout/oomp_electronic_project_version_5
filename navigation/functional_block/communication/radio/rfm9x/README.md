@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rfm9x
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [rfm9x](README.md)
 
-[functional_block_communication_radio_rfm9x](../../../../../parts/functional_block_communication_radio_rfm9x/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_rfm9x/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 22118c](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_rfm_pcb_adafruit_feather_rp2040_rfm_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_rfm_pcb_adafruit_feather_rp2040_rfm_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_radio_rfm9x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 RFM · 22118c](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_rfm_pcb_adafruit_feather_rp2040_rfm_current/README.md) | [B23](../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_rfm_pcb_adafruit_feather_rp2040_rfm_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_rfm9x/example/example_0001/README.md) · Adafruit Feather RP2040 RFM · B23
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1607 · SparkFun Ambient Light Sensor - VEML7700 (Qwiic)](../../../../../../parts/functional_block_analog_rail_bias/example/example_1607/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_9631b4](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_9631b4/README.md)
-
-[![Example from 9631b4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_light_sensor_veml7700_spark_fun_veml7700_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_light_sensor_veml7700_spark_fun_veml7700_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Ambient Light Sensor - VEML7700 (Qwiic) · 9631b4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_light_sensor_veml7700_spark_fun_veml7700_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_light_sensor_veml7700_spark_fun_veml7700_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_9631b4`
+<!-- block-examples:end -->

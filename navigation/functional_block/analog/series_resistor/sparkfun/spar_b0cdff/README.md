@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog series resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_series_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_series_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Series resistor
+[example_0044 · Spark Fun IR Receiver](../../../../../../parts/functional_block_analog_series_resistor/example/example_0044/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_series_resistor_sparkfun_spar_b0cdff](../../../../../../parts/functional_block_analog_series_resistor_sparkfun_spar_b0cdff/README.md)
-
-[![Example from b0cdff](../../../../../../parts/oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun IR Receiver · b0cdff](../../../../../../parts/oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_ir_receiver_breakout_spark_fun_ir_receiver_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_series_resistor_sparkfun_spar_b0cdff`
+<!-- block-examples:end -->

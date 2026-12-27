@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0146 · Adafruit TFP401 to 40pin TFT](../../../../../../parts/functional_block_analog_resistor/example/example_0146/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_4f78bc_b29](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_4f78bc_b29/README.md)
-
-[![Example from 4f78bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TFP401 to 40pin TFT · 4f78bc](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/README.md) | [B29](../../../../../../parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/oomp_normalized/presentation/functional_blocks.html#B29) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_4f78bc_b29`
+<!-- block-examples:end -->

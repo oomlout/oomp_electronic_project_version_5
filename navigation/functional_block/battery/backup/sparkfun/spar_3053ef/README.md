@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery backup
 
+[Parent function](../../../../../../parts/functional_block_battery_backup/README.md) · [All examples](../../../../../../parts/functional_block_battery_backup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Backup rail
+[example_0009 · u-blox NEO-F10N](../../../../../../parts/functional_block_battery_backup/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_backup_sparkfun_spar_3053ef](../../../../../../parts/functional_block_battery_backup_sparkfun_spar_3053ef/README.md)
-
-[![Example from 3053ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [u-blox NEO-F10N · 3053ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_backup_sparkfun_spar_3053ef`
+<!-- block-examples:end -->

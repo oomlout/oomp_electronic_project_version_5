@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adum4160
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_isolator](../README.md) / [adum4160](README.md)
 
-[functional_block_communication_usb_isolator_adum4160](../../../../../parts/functional_block_communication_usb_isolator_adum4160/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_isolator_adum4160/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 5b8893](../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_isolator_adum4160/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Isolator · 5b8893](../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_isolator_adum4160/example/example_0001/README.md) · Adafruit USB Isolator · B6
+<!-- block-examples:end -->

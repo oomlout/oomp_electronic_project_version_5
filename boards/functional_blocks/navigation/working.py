@@ -82,6 +82,16 @@ def gallery(record,records,file,navigation=False):
 
 
 def publish_navigation(records=None,write=True):
+    from ..examples.working import NUMBERS
+    if NUMBERS.exists():
+        # Standalone navigation generation owns the published functions and alias pages.
+        if records is None:
+            from ..examples.working import dataset
+            from ..examples.navigation import navigation
+            navigation(dataset(),check=not write)
+        from ..patterns.working import publish
+        publish(write=write)
+        return
     if records is None:
         if not (LIB/'index.yaml').is_file():return
         records={pid:read(LIB/pid/'working.yaml') for pid in read(LIB/'index.yaml')['parts']}

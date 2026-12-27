@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output filter
 
+[Parent function](../../../../../../parts/functional_block_audio_output_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_output_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Speaker filter
+[example_0002 · Adafruit STEMMA Audio Amp](../../../../../../parts/functional_block_audio_output_filter/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_filter_adafruit_adaf_2e5374](../../../../../../parts/functional_block_audio_output_filter_adafruit_adaf_2e5374/README.md)
-
-[![Example from 2e5374](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STEMMA Audio Amp · 2e5374](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_audio_amp_pcb_adafruit_stemma_audio_amp_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_filter_adafruit_adaf_2e5374`
+<!-- block-examples:end -->

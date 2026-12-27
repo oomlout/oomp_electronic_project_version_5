@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0576 · Adafruit LTC4316](../../../../../../parts/functional_block_analog_rail_bias/example/example_0576/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_adafruit_adaf_c66af0](../../../../../../parts/functional_block_analog_rail_bias_adafruit_adaf_c66af0/README.md)
-
-[![Example from c66af0](../../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LTC4316 · c66af0](../../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_adafruit_adaf_c66af0`
+<!-- block-examples:end -->

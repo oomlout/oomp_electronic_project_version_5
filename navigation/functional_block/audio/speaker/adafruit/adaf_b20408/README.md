@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio speaker
 
+[Parent function](../../../../../../parts/functional_block_audio_speaker/README.md) · [All examples](../../../../../../parts/functional_block_audio_speaker/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Speaker
+[example_0008 · Adafruit Py Portal](../../../../../../parts/functional_block_audio_speaker/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_speaker_adafruit_adaf_b20408](../../../../../../parts/functional_block_audio_speaker_adafruit_adaf_b20408/README.md)
-
-[![Example from b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Portal · b20408](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/README.md) | [B34](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_current/oomp_normalized/presentation/functional_blocks.html#B34) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_speaker_adafruit_adaf_b20408`
+<!-- block-examples:end -->

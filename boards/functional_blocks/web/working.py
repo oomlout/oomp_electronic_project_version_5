@@ -188,7 +188,8 @@ def pages(results):
     for b in blocks:
         if b['part'] and b['part'] not in emitted:
             emitted.add(b['part'])
-            yield ROOT/'parts'/b['part']/'index.html',generate(b['key'],groups[b['group']],False)
+            from ..examples.working import folder as example_folder
+            yield example_folder(b['part'])/'index.html',generate(b['key'],groups[b['group']],False)
 
 
 def publish(results,write=True):

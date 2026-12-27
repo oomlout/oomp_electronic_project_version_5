@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0058 · Adafruit Dot Star Wing](../../../../../../parts/functional_block_analog_transistor/example/example_0058/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_adafruit_adaf_aa1677](../../../../../../parts/functional_block_analog_transistor_adafruit_adaf_aa1677/README.md)
-
-[![Example from aa1677](../../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Dot Star Wing · aa1677](../../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/README.md) | [B13](../../../../../../parts/oomp_project_github_adafruit_adafruit_dot_star_feather_wing_pcb_adafruit_dot_star_wing_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_adafruit_adaf_aa1677`
+<!-- block-examples:end -->

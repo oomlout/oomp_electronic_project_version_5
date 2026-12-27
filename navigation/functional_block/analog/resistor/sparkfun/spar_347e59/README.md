@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0642 · Bus Piratea](../../../../../../parts/functional_block_analog_resistor/example/example_0642/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_347e59](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_347e59/README.md)
-
-[![Example from 347e59](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Bus Piratea · 347e59](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/README.md) | [B19](../../../../../../parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_347e59`
+<!-- block-examples:end -->

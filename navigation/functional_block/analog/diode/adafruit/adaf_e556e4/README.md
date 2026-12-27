@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0278 · pico dev](../../../../../../parts/functional_block_analog_diode/example/example_0278/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_e556e4](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_e556e4/README.md)
-
-[![Example from e556e4](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pico dev · e556e4](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_e556e4`
+<!-- block-examples:end -->

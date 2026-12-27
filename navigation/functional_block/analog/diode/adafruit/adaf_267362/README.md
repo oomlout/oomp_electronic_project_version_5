@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0063 · Adafruit MPR pressure sensor](../../../../../../parts/functional_block_analog_diode/example/example_0063/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_267362](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_267362/README.md)
-
-[![Example from 267362](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MPR pressure sensor · 267362](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_mprls_pressure_sensor_breakout_pcb_adafruit_mpr_pressure_sensor_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_267362`
+<!-- block-examples:end -->

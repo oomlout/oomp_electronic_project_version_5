@@ -86,6 +86,16 @@ def publish(write=True):
             text=start+'\n'+body.rstrip()+'\n'+end
             if start in old:
                 check(old.count(start)==old.count(end)==1,file)
+                # The square generator owns its own section below the pattern heading.
+                section=old.split(start,1)[1].split(end,1)[0]
+                square_start,square_end='<!-- square:start -->','<!-- square:end -->'
+                if square_start in section or square_end in section:
+                    check(section.count(square_start)==section.count(square_end)==1,file)
+                    prefix,rest=section.split(square_start)
+                    fragment,after=rest.split(square_end)
+                    check(len(prefix.strip().splitlines())==1 and after.startswith('\n\n'),file)
+                    heading,contents=text.split('\n\n',1)
+                    text=heading+'\n\n'+square_start+fragment+square_end+'\n'*(len(after)-len(after.lstrip('\n')))+contents
                 body=old.split(start)[0]+text+old.split(end)[1]
             else:
                 body=(old.rstrip()+'\n\n' if old else '')+text+'\n'

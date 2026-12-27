@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0030 · Spark Fun Micro View](../../../../../../parts/functional_block_clock_resonator/example/example_0030/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_6b229a](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_6b229a/README.md)
-
-[![Example from 6b229a](../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro View · 6b229a](../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_6b229a`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0345 · MG2639 Cellular Shield](../../../../../../parts/functional_block_analog_transistor/example/example_0345/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_sparkfun_spar_f40de6](../../../../../../parts/functional_block_analog_transistor_sparkfun_spar_f40de6/README.md)
-
-[![Example from f40de6](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MG2639 Cellular Shield · f40de6](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_sparkfun_spar_f40de6`
+<!-- block-examples:end -->

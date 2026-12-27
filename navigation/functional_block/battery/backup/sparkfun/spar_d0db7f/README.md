@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery backup
 
+[Parent function](../../../../../../parts/functional_block_battery_backup/README.md) · [All examples](../../../../../../parts/functional_block_battery_backup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# GNSS backup
+[example_0026 · Qwiic GPS Titan X1](../../../../../../parts/functional_block_battery_backup/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_backup_sparkfun_spar_d0db7f](../../../../../../parts/functional_block_battery_backup_sparkfun_spar_d0db7f/README.md)
-
-[![Example from d0db7f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic GPS Titan X1 · d0db7f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_backup_sparkfun_spar_d0db7f`
+<!-- block-examples:end -->

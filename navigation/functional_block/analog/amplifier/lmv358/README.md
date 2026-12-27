@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lmv358
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [amplifier](../README.md) / [lmv358](README.md)
 
-[functional_block_analog_amplifier_lmv358](../../../../../parts/functional_block_analog_amplifier_lmv358/README.md)
+[Part record](../../../../../parts/functional_block_analog_amplifier_lmv358/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f718d0](../../../../../parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_analog_amplifier_lmv358/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Op Amp Breakout LMV358 · f718d0](../../../../../parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Qwiic Flex Glove Controller · 7f454c](../../../../../parts/oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_amplifier_lmv358/example/example_0001/README.md) · Qwiic Flex Glove Controller · B1
+- [example_0002](../../../../../parts/functional_block_analog_amplifier_lmv358/example/example_0002/README.md) · Spark Fun Op Amp Breakout LMV358 · B1
+<!-- block-examples:end -->

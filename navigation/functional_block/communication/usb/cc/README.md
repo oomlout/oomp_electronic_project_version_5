@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cc
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb](../README.md) / [cc](README.md)
 
-[functional_block_communication_usb_cc](../../../../../parts/functional_block_communication_usb_cc/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_cc/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from cef1e7](../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_usb_cc/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md) | [B17](../../../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_cc/example/example_0001/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B17
+- [example_0002](../../../../../parts/functional_block_communication_usb_cc/example/example_0002/README.md) · Adafruit Newxie Nine Controller Board - No Displays Included · B18
+<!-- block-examples:end -->

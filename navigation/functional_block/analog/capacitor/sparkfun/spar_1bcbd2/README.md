@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0852 · Spark Fun Qwiic FS3000](../../../../../../parts/functional_block_analog_capacitor/example/example_0852/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_1bcbd2](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_1bcbd2/README.md)
-
-[![Example from 1bcbd2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic FS3000 · 1bcbd2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_air_velocity_sensor_fs3000_qwiic_spark_fun_qwiic_fs3000_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_1bcbd2`
+<!-- block-examples:end -->

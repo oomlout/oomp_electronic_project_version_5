@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Switch
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [uart](../README.md) / [switch](README.md)
 
-[functional_block_communication_uart_switch](../../../../../parts/functional_block_communication_uart_switch/README.md)
+[Part record](../../../../../parts/functional_block_communication_uart_switch/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 40d394](../../../../../parts/oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_uart_switch/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [FTDI Smart Basic · 40d394](../../../../../parts/oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_ftdi_smart_basic_ftdi_smart_basic_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_uart_switch/example/example_0001/README.md) · Spark Fun MIDI Shield · B10
+- [example_0002](../../../../../parts/functional_block_communication_uart_switch/example/example_0002/README.md) · FTDI Smart Basic · B1
+<!-- block-examples:end -->

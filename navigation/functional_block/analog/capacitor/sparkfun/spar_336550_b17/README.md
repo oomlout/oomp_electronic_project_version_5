@@ -1,21 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0933 · Spark Fun Micro Mod Function SARA R5](../../../../../../parts/functional_block_analog_capacitor/example/example_0933/README.md)
 
-**3 boards** · 3 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_336550_b17](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_336550_b17/README.md)
-
-[![Example from 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Micro Mod Function SARA R5 · 336550](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_micro_mod_lte_gnss_function_board_u_blox_sara_r5_spark_fun_micro_mod_function_sara_r5_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_002 | proposed |
-| [Micro Mod Asset Tracker · f72512](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_336550_b17`
+<!-- block-examples:end -->

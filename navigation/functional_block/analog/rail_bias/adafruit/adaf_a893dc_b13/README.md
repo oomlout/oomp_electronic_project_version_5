@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0480 · Adafruit Sparkle Motion WLED Friend](../../../../../../parts/functional_block_analog_rail_bias/example/example_0480/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_adafruit_adaf_a893dc_b13](../../../../../../parts/functional_block_analog_rail_bias_adafruit_adaf_a893dc_b13/README.md)
-
-[![Example from a893dc](../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Sparkle Motion WLED Friend · a893dc](../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/README.md) | [B13](../../../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_pcb_adafruit_sparkle_motion_wled_friend_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_adafruit_adaf_a893dc_b13`
+<!-- block-examples:end -->

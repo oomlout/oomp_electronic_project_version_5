@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Accelerator
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [i2c](../README.md) / [accelerator](README.md)
 
-[functional_block_communication_i2c_accelerator](../../../../../parts/functional_block_communication_i2c_accelerator/README.md)
+[Part record](../../../../../parts/functional_block_communication_i2c_accelerator/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6f33b2](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4311_pcb_adafruit_ltc4311_i2_c_extender_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4311_pcb_adafruit_ltc4311_i2_c_extender_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_i2c_accelerator/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LTC4311 I2 C Extender · 6f33b2](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4311_pcb_adafruit_ltc4311_i2_c_extender_current/README.md) | [B3](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4311_pcb_adafruit_ltc4311_i2_c_extender_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_i2c_accelerator/example/example_0001/README.md) · Adafruit LTC4311 I2 C Extender · B3
+<!-- block-examples:end -->

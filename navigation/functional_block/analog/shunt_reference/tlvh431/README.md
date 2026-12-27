@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlvh431
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [shunt_reference](../README.md) / [tlvh431](README.md)
 
-[functional_block_analog_shunt_reference_tlvh431](../../../../../parts/functional_block_analog_shunt_reference_tlvh431/README.md)
+[Part record](../../../../../parts/functional_block_analog_shunt_reference_tlvh431/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 9e6547](../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_shunt_reference_tlvh431/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AD849x Thermo · 9e6547](../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_ad8495_breakout_pcb_adafruit_ad849x_thermo_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_shunt_reference_tlvh431/example/example_0001/README.md) · Adafruit AD849x Thermo · B2
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication bluetooth
 
+[Parent function](../../../../../../parts/functional_block_communication_bluetooth/README.md) · [All examples](../../../../../../parts/functional_block_communication_bluetooth/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bluetooth
+[example_0001 · Purpletooth Jamboree](../../../../../../parts/functional_block_communication_bluetooth/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_bluetooth_sparkfun_spar_1ea811](../../../../../../parts/functional_block_communication_bluetooth_sparkfun_spar_1ea811/README.md)
-
-[![Example from 1ea811](../../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Purpletooth Jamboree · 1ea811](../../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md) | [B58](../../../../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/oomp_normalized/presentation/functional_blocks.html#B58) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_bluetooth_sparkfun_spar_1ea811`
+<!-- block-examples:end -->

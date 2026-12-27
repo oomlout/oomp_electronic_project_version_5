@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery coin cell
 
+[Parent function](../../../../../../parts/functional_block_battery_coin_cell/README.md) · [All examples](../../../../../../parts/functional_block_battery_coin_cell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coin cell
+[example_0015 · Adafruit Ultimate GPS Hat](../../../../../../parts/functional_block_battery_coin_cell/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_coin_cell_adafruit_adaf_b9348e](../../../../../../parts/functional_block_battery_coin_cell_adafruit_adaf_b9348e/README.md)
-
-[![Example from b9348e](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Ultimate GPS Hat · b9348e](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_coin_cell_adafruit_adaf_b9348e`
+<!-- block-examples:end -->

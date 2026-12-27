@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Copernicus
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [gnss](../README.md) / [copernicus](README.md)
 
-[functional_block_communication_gnss_copernicus](../../../../../parts/functional_block_communication_gnss_copernicus/README.md)
+[Part record](../../../../../parts/functional_block_communication_gnss_copernicus/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from bb6998](../../../../../parts/oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_gnss_copernicus/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Copernicus DIP Breakout · bb6998](../../../../../parts/oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_copernicus_ii_dip_module_copernicus_dip_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_gnss_copernicus/example/example_0001/README.md) · Copernicus DIP Breakout · B3
+<!-- block-examples:end -->

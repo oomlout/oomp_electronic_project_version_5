@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock timer
 
+[Parent function](../../../../../../parts/functional_block_clock_timer/README.md) · [All examples](../../../../../../parts/functional_block_clock_timer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Tempo clock
+[example_0002 · sparkpunk sequencer](../../../../../../parts/functional_block_clock_timer/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_timer_sparkfun_spar_75cf1d](../../../../../../parts/functional_block_clock_timer_sparkfun_spar_75cf1d/README.md)
-
-[![Example from 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk sequencer · 75cf1d](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_timer_sparkfun_spar_75cf1d`
+<!-- block-examples:end -->

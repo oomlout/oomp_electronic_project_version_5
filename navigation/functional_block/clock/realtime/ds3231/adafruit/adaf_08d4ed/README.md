@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock realtime ds3231
 
+[Parent function](../../../../../../../parts/functional_block_clock_realtime_ds3231/README.md) · [All examples](../../../../../../../parts/functional_block_clock_realtime_ds3231/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RTC
+[example_0001 · Adafruit DS3231 RTC Feather Wing](../../../../../../../parts/functional_block_clock_realtime_ds3231/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_realtime_ds3231_adafruit_adaf_08d4ed](../../../../../../../parts/functional_block_clock_realtime_ds3231_adafruit_adaf_08d4ed/README.md)
-
-[![Example from 08d4ed](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DS3231 RTC Feather Wing · 08d4ed](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_ds3231_precision_rtc_feather_wing_pcb_adafruit_ds3231_rtc_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_realtime_ds3231_adafruit_adaf_08d4ed`
+<!-- block-examples:end -->

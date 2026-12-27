@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0320 · Microtouch](../../../../../../parts/functional_block_analog_resistor/example/example_0320/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_ea755f_b19](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_ea755f_b19/README.md)
-
-[![Example from ea755f](../../../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Microtouch · ea755f](../../../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/README.md) | [B19](../../../../../../parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/oomp_normalized/presentation/functional_blocks.html#B19) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_ea755f_b19`
+<!-- block-examples:end -->

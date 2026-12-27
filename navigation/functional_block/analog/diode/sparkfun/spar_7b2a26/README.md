@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0470 · Lily Pad MP3a](../../../../../../parts/functional_block_analog_diode/example/example_0470/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_sparkfun_spar_7b2a26](../../../../../../parts/functional_block_analog_diode_sparkfun_spar_7b2a26/README.md)
-
-[![Example from 7b2a26](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lily Pad MP3a · 7b2a26](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_sparkfun_spar_7b2a26`
+<!-- block-examples:end -->

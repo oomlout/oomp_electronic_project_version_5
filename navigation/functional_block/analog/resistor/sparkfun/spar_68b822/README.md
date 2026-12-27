@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0802 · wavtrigger](../../../../../../parts/functional_block_analog_resistor/example/example_0802/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_68b822](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_68b822/README.md)
-
-[![Example from 68b822](../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [wavtrigger · 68b822](../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) | [B56](../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/presentation/functional_blocks.html#B56) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_68b822`
+<!-- block-examples:end -->

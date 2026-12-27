@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery coin cell
 
+[Parent function](../../../../../../parts/functional_block_battery_coin_cell/README.md) · [All examples](../../../../../../parts/functional_block_battery_coin_cell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coin cell
+[example_0034 · GPS Shield](../../../../../../parts/functional_block_battery_coin_cell/example/example_0034/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_coin_cell_sparkfun_spar_b7e900](../../../../../../parts/functional_block_battery_coin_cell_sparkfun_spar_b7e900/README.md)
-
-[![Example from b7e900](../../../../../../parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GPS Shield · b7e900](../../../../../../parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_coin_cell_sparkfun_spar_b7e900`
+<!-- block-examples:end -->

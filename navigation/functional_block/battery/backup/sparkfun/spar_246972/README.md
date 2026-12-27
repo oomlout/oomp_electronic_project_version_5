@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery backup
 
+[Parent function](../../../../../../parts/functional_block_battery_backup/README.md) · [All examples](../../../../../../parts/functional_block_battery_backup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Backup
+[example_0008 · Dead On RTC DS3234 Breakout](../../../../../../parts/functional_block_battery_backup/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_backup_sparkfun_spar_246972](../../../../../../parts/functional_block_battery_backup_sparkfun_spar_246972/README.md)
-
-[![Example from 246972](../../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Dead On RTC DS3234 Breakout · 246972](../../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_backup_sparkfun_spar_246972`
+<!-- block-examples:end -->

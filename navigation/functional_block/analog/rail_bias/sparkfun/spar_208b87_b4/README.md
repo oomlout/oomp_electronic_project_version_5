@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1002 · Spark Fun VL6180 Breakout](../../../../../../parts/functional_block_analog_rail_bias/example/example_1002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_208b87_b4](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_208b87_b4/README.md)
-
-[![Example from 208b87](../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun VL6180 Breakout · 208b87](../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_to_f_range_finder_breakout_vl6180_spark_fun_vl6180_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_208b87_b4`
+<!-- block-examples:end -->

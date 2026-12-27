@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery voltage sense
 
+[Parent function](../../../../../../parts/functional_block_battery_voltage_sense/README.md) · [All examples](../../../../../../parts/functional_block_battery_voltage_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LBI divider
+[example_0008 · Adafruit Power Boost 1000 C](../../../../../../parts/functional_block_battery_voltage_sense/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_voltage_sense_adafruit_adaf_c4fbf5](../../../../../../parts/functional_block_battery_voltage_sense_adafruit_adaf_c4fbf5/README.md)
-
-[![Example from c4fbf5](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Power Boost 1000 C · c4fbf5](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_power_boost_1000_c_adafruit_power_boost_1000_c_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_voltage_sense_adafruit_adaf_c4fbf5`
+<!-- block-examples:end -->

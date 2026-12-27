@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rc filter
 
+[Parent function](../../../../../../parts/functional_block_analog_rc_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_rc_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output filter
+[example_0012 · logic Blocks AND](../../../../../../parts/functional_block_analog_rc_filter/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rc_filter_sparkfun_spar_9d4c8a](../../../../../../parts/functional_block_analog_rc_filter_sparkfun_spar_9d4c8a/README.md)
-
-[![Example from 9d4c8a](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [logic Blocks AND · 9d4c8a](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_and_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rc_filter_sparkfun_spar_9d4c8a`
+<!-- block-examples:end -->

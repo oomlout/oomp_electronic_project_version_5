@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0120 · Spark Fun Wi Fi Shield DA16200](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0120/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_19650e](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_19650e/README.md)
-
-[![Example from 19650e](../../../../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Wi Fi Shield DA16200 · 19650e](../../../../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_19650e`
+<!-- block-examples:end -->

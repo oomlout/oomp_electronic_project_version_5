@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger mcp73831
 
+[Parent function](../../../../../../../parts/functional_block_battery_charger_mcp73831/README.md) · [All examples](../../../../../../../parts/functional_block_battery_charger_mcp73831/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LiPo charger
+[example_0044 · Lilypad Arduino USB](../../../../../../../parts/functional_block_battery_charger_mcp73831/example/example_0044/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_mcp73831_sparkfun_spar_3b730e](../../../../../../../parts/functional_block_battery_charger_mcp73831_sparkfun_spar_3b730e/README.md)
-
-[![Example from 3b730e](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Lilypad Arduino USB · 3b730e](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_mcp73831_sparkfun_spar_3b730e`
+<!-- block-examples:end -->

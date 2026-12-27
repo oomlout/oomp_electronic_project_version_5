@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0220 · Adafruit BNO055](../../../../../../parts/functional_block_analog_capacitor/example/example_0220/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_6dc38a_b7](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_6dc38a_b7/README.md)
-
-[![Example from 6dc38a](../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BNO055 · 6dc38a](../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_bno055_breakout_pcb_adafruit_bno055_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_6dc38a_b7`
+<!-- block-examples:end -->

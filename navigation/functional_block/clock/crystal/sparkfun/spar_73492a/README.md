@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Crystal
+[example_0125 · Micro Mod RP2040 Processor Board](../../../../../../parts/functional_block_clock_crystal/example/example_0125/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_sparkfun_spar_73492a](../../../../../../parts/functional_block_clock_crystal_sparkfun_spar_73492a/README.md)
-
-[![Example from 73492a](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod RP2040 Processor Board · 73492a](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_processor_rp2040_micro_mod_rp2040_processor_board_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_sparkfun_spar_73492a`
+<!-- block-examples:end -->

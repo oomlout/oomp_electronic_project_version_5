@@ -30,7 +30,7 @@ from functools import lru_cache
 @lru_cache(maxsize=1)
 def canonical():
     names=read(LIB/'index.yaml')['parts']
-    paths={name:taxonomy(read(ROOT/'parts'/name/'working.yaml')) for name in names}
+    paths={name:taxonomy(read(LIB/name/'working.yaml')) for name in names}
     for item in read(CONFIG/'board_patterns.yaml'):
         paths['_'.join(item['path'])]=item['path']
     return paths
@@ -72,6 +72,10 @@ def build(items,rows,batch,marked):
     for name in previous.keys()-paths.keys():
         if name in baseline:
             continue
+        if name.startswith('functional_block'):
+            retired[name]=dict(previous[name],status='superseded',examples=[],children=[],
+                previous_examples=previous[name]['examples'])
+            continue
         folder=ROOT/'parts'/name
         path=previous[name]['path']
         check(read(folder/'working.yaml')==previous[name],'changed part '+name)
@@ -100,6 +104,10 @@ def build(items,rows,batch,marked):
             part=x['part'],review=x['review']) for x in hits],**{'taxonomy_'+str(i):k for i,k in enumerate(path,1)})
         if is_design:
             record['placements']={x['layout']:x['signatures']['placement'] for x in hits}
+        # Keep the evidence registry keyed by historic design IDs. Only the
+        # canonical functions and their numbered examples are materialised.
+        if not is_pattern:
+            return name,record
         page='CATALOGUE.md' if name in baseline else 'README.md'
         from ..ledger.working import local_view
         if any(local_view(x['board'])!='functional_blocks.html' for x in hits):
@@ -153,6 +161,8 @@ def build(items,rows,batch,marked):
     with ThreadPoolExecutor(max_workers=4) as pool:
         table=dict(pool.map(prepare_branch,paths))
     put(D/'parts.json',table)
+    from ...examples.working import refresh
+    refresh()
 
 
 def missing(rows):

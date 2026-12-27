@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0043 · Spark Fun Stepoko](../../../../../../parts/functional_block_clock_resonator/example/example_0043/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_fcf525](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_fcf525/README.md)
-
-[![Example from fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Stepoko · fcf525](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/README.md) | [B104](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_stepoko_spark_fun_stepoko_current/oomp_normalized/presentation/functional_blocks.html#B104) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_fcf525`
+<!-- block-examples:end -->

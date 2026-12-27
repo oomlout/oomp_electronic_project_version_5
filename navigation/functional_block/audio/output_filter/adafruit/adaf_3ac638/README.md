@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output filter
 
+[Parent function](../../../../../../parts/functional_block_audio_output_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_output_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Left output
+[example_0005 · Adafruit I2 S Audio UDA1334 Bonnet](../../../../../../parts/functional_block_audio_output_filter/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_filter_adafruit_adaf_3ac638](../../../../../../parts/functional_block_audio_output_filter_adafruit_adaf_3ac638/README.md)
-
-[![Example from 3ac638](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_filter_adafruit_adaf_3ac638`
+<!-- block-examples:end -->

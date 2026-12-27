@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication can bus mcp2551
 
+[Parent function](../../../../../../../parts/functional_block_communication_can_bus_mcp2551/README.md) · [All examples](../../../../../../../parts/functional_block_communication_can_bus_mcp2551/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# MCP2551 CAN PHY
+[example_0001 · Spark Fun CAN Bus Shield](../../../../../../../parts/functional_block_communication_can_bus_mcp2551/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_can_bus_mcp2551_sparkfun_spar_fbb75d](../../../../../../../parts/functional_block_communication_can_bus_mcp2551_sparkfun_spar_fbb75d/README.md)
-
-[![Example from fbb75d](../../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_can_bus_mcp2551_sparkfun_spar_fbb75d`
+<!-- block-examples:end -->

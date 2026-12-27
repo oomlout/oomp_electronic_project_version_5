@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication gnss max m10s
 
+[Parent function](../../../../../../../parts/functional_block_communication_gnss_max_m10s/README.md) · [All examples](../../../../../../../parts/functional_block_communication_gnss_max_m10s/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Max m10s
+[example_0001 · Spark Fun u blox GNSS MAX M10 S](../../../../../../../parts/functional_block_communication_gnss_max_m10s/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_gnss_max_m10s_sparkfun_spar_87ed09](../../../../../../../parts/functional_block_communication_gnss_max_m10s_sparkfun_spar_87ed09/README.md)
-
-[![Example from 87ed09](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun u blox GNSS MAX M10 S · 87ed09](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/README.md) | [B14](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_gnss_max_m10s_sparkfun_spar_87ed09`
+<!-- block-examples:end -->

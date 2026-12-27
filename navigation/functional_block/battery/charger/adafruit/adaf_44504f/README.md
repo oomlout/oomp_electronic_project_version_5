@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger
 
+[Parent function](../../../../../../parts/functional_block_battery_charger/README.md) · [All examples](../../../../../../parts/functional_block_battery_charger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charger
+[example_0007 · Adafruit Feather 328 P](../../../../../../parts/functional_block_battery_charger/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_adafruit_adaf_44504f](../../../../../../parts/functional_block_battery_charger_adafruit_adaf_44504f/README.md)
-
-[![Example from 44504f](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather 328 P · 44504f](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_328_p_pcb_adafruit_feather_328_p_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_adafruit_adaf_44504f`
+<!-- block-examples:end -->

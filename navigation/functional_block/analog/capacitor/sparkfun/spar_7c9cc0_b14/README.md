@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1250 · Spark Fun Wireless Joy Stick](../../../../../../parts/functional_block_analog_capacitor/example/example_1250/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_7c9cc0_b14](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_7c9cc0_b14/README.md)
-
-[![Example from 7c9cc0](../../../../../../parts/oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Wireless Joy Stick · 7c9cc0](../../../../../../parts/oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_7c9cc0_b14`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reference filter
+[example_0019 · Spark Fun Pro Micro](../../../../../../parts/functional_block_analog_reference_filter/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_sparkfun_spar_9b1a52](../../../../../../parts/functional_block_analog_reference_filter_sparkfun_spar_9b1a52/README.md)
-
-[![Example from 9b1a52](../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pro Micro · 9b1a52](../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_sparkfun_spar_9b1a52`
+<!-- block-examples:end -->

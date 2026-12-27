@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Crystal
+[example_0097 · Spark Fun Pulse Oximeter Heart Rate Sensor](../../../../../../parts/functional_block_clock_crystal/example/example_0097/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_sparkfun_spar_381743_b10](../../../../../../parts/functional_block_clock_crystal_sparkfun_spar_381743_b10/README.md)
-
-[![Example from 381743](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Pulse Oximeter Heart Rate Sensor · 381743](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_sparkfun_spar_381743_b10`
+<!-- block-examples:end -->

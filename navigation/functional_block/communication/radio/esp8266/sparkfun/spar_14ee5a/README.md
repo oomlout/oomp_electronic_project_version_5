@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio esp8266
 
+[Parent function](../../../../../../../parts/functional_block_communication_radio_esp8266/README.md) · [All examples](../../../../../../../parts/functional_block_communication_radio_esp8266/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Esp8266
+[example_0001 · Spark Fun ESP8266 Wi Fi Shield](../../../../../../../parts/functional_block_communication_radio_esp8266/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_esp8266_sparkfun_spar_14ee5a](../../../../../../../parts/functional_block_communication_radio_esp8266_sparkfun_spar_14ee5a/README.md)
-
-[![Example from 14ee5a](../../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP8266 Wi Fi Shield · 14ee5a](../../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/README.md) | [B17](../../../../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_esp8266_sparkfun_spar_14ee5a`
+<!-- block-examples:end -->

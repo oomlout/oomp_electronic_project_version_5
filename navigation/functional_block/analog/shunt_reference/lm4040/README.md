@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Lm4040
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [shunt_reference](../README.md) / [lm4040](README.md)
 
-[functional_block_analog_shunt_reference_lm4040](../../../../../parts/functional_block_analog_shunt_reference_lm4040/README.md)
+[Part record](../../../../../parts/functional_block_analog_shunt_reference_lm4040/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 68b190](../../../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_analog_shunt_reference_lm4040/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LM4040 · 68b190](../../../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_shunt_reference_lm4040/example/example_0001/README.md) · Adafruit LM4040 · B5
+- [example_0002](../../../../../parts/functional_block_analog_shunt_reference_lm4040/example/example_0002/README.md) · Adafruit LM4040 · B6
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio microphone
 
+[Parent function](../../../../../../parts/functional_block_audio_microphone/README.md) · [All examples](../../../../../../parts/functional_block_audio_microphone/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Microphone
+[example_0026 · Artemis Dev Kit](../../../../../../parts/functional_block_audio_microphone/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_microphone_sparkfun_spar_a081ce](../../../../../../parts/functional_block_audio_microphone_sparkfun_spar_a081ce/README.md)
-
-[![Example from a081ce](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Artemis Dev Kit · a081ce](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md) | [B25](../../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/oomp_normalized/presentation/functional_blocks.html#B25) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_microphone_sparkfun_spar_a081ce`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1503 · SparkFun Thing Plus - ESP32-S3](../../../../../../parts/functional_block_analog_capacitor/example/example_1503/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_bdaea9_b13](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_bdaea9_b13/README.md)
-
-[![Example from bdaea9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Thing Plus - ESP32-S3 · bdaea9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - RP2350 · 933e6f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/README.md) | [B18](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_bdaea9_b13`
+<!-- block-examples:end -->

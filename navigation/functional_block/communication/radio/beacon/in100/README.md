@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # In100
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [communication](../../../README.md) / [radio](../../README.md) / [beacon](../README.md) / [in100](README.md)
 
-[functional_block_communication_radio_beacon_in100](../../../../../../parts/functional_block_communication_radio_beacon_in100/README.md)
+[Part record](../../../../../../parts/functional_block_communication_radio_beacon_in100/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 4fd133](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_communication_radio_beacon_in100/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Nano Beacon Board IN100 · 4fd133](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_nano_beacon_board_in100_spark_fun_nano_beacon_board_in100_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_communication_radio_beacon_in100/example/example_0001/README.md) · Spark Fun Nano Beacon Board IN100 · B8
+<!-- block-examples:end -->

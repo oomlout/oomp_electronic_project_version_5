@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio input
 
+[Parent function](../../../../../../parts/functional_block_audio_input/README.md) · [All examples](../../../../../../parts/functional_block_audio_input/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mixer branch 2
+[example_0003 · sparkpunk](../../../../../../parts/functional_block_audio_input/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_input_sparkfun_spar_135f0c_b7](../../../../../../parts/functional_block_audio_input_sparkfun_spar_135f0c_b7/README.md)
-
-[![Example from 135f0c](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkpunk · 135f0c](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_input_sparkfun_spar_135f0c_b7`
+<!-- block-examples:end -->

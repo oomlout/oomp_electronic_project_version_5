@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery backup
 
+[Parent function](../../../../../../parts/functional_block_battery_backup/README.md) · [All examples](../../../../../../parts/functional_block_battery_backup/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# VBAT feed
+[example_0013 · Spark Fun Venus GPS SMA Connector](../../../../../../parts/functional_block_battery_backup/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_backup_sparkfun_spar_565307](../../../../../../parts/functional_block_battery_backup_sparkfun_spar_565307/README.md)
-
-[![Example from 565307](../../../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Venus GPS SMA Connector · 565307](../../../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_backup_sparkfun_spar_565307`
+<!-- block-examples:end -->

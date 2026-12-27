@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0083 · Adafruit ESP32 S3 TFT Feather](../../../../../../parts/functional_block_analog_diode/example/example_0083/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_3e8138](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_3e8138/README.md)
-
-[![Example from 3e8138](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S3 TFT Feather · 3e8138](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/README.md) | [B18](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B18) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_3e8138`
+<!-- block-examples:end -->

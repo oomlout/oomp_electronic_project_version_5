@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Stusb4500
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_pd](../README.md) / [stusb4500](README.md)
 
-[functional_block_communication_usb_pd_stusb4500](../../../../../parts/functional_block_communication_usb_pd_stusb4500/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_pd_stusb4500/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b2418a](../../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_pd_stusb4500/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun STUSB4500 USB PD · b2418a](../../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_power_delivery_board_usb_c_spark_fun_stusb4500_usb_pd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_pd_stusb4500/example/example_0001/README.md) · Spark Fun STUSB4500 USB PD · B1
+<!-- block-examples:end -->

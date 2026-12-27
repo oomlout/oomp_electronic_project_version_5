@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1745 · MG2639 Cellular Shield](../../../../../../parts/functional_block_analog_capacitor/example/example_1745/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_f40de6_b8](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_f40de6_b8/README.md)
-
-[![Example from f40de6](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MG2639 Cellular Shield · f40de6](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_f40de6_b8`
+<!-- block-examples:end -->

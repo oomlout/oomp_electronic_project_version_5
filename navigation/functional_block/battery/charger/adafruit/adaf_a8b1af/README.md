@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger
 
+[Parent function](../../../../../../parts/functional_block_battery_charger/README.md) · [All examples](../../../../../../parts/functional_block_battery_charger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charge control
+[example_0019 · Adafruit FONA 800 Shield](../../../../../../parts/functional_block_battery_charger/example/example_0019/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_adafruit_adaf_a8b1af](../../../../../../parts/functional_block_battery_charger_adafruit_adaf_a8b1af/README.md)
-
-[![Example from a8b1af](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit FONA 800 Shield · a8b1af](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_fona_800_shield_pcb_adafruit_fona_800_shield_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_adafruit_adaf_a8b1af`
+<!-- block-examples:end -->

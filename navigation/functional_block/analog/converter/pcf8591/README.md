@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pcf8591
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [converter](../README.md) / [pcf8591](README.md)
 
-[functional_block_analog_converter_pcf8591](../../../../../parts/functional_block_analog_converter_pcf8591/README.md)
+[Part record](../../../../../parts/functional_block_analog_converter_pcf8591/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ede1f3](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_converter_pcf8591/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCF8591 · ede1f3](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8591_pcb_adafruit_pcf8591_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_converter_pcf8591/example/example_0001/README.md) · Adafruit PCF8591 · B4
+<!-- block-examples:end -->

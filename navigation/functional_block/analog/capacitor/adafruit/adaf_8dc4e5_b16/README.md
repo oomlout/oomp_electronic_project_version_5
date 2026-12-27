@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0332 · Adafruit Py Badge](../../../../../../parts/functional_block_analog_capacitor/example/example_0332/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_8dc4e5_b16](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_8dc4e5_b16/README.md)
-
-[![Example from 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Badge · 8dc4e5](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/README.md) | [B16](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_badge_pcb_adafruit_py_badge_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_8dc4e5_b16`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery holder
 
+[Parent function](../../../../../../parts/functional_block_battery_holder/README.md) · [All examples](../../../../../../parts/functional_block_battery_holder/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Holder
+[example_0004 · Spark Fun Tensor Flow Ambiq Apollo3](../../../../../../parts/functional_block_battery_holder/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_holder_sparkfun_spar_ab76dc](../../../../../../parts/functional_block_battery_holder_sparkfun_spar_ab76dc/README.md)
-
-[![Example from ab76dc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Tensor Flow Ambiq Apollo3 · ab76dc](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/README.md) | [B24](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_holder_sparkfun_spar_ab76dc`
+<!-- block-examples:end -->

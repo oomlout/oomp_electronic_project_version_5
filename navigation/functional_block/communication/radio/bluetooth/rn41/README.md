@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Rn41
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [communication](../../../README.md) / [radio](../../README.md) / [bluetooth](../README.md) / [rn41](README.md)
 
-[functional_block_communication_radio_bluetooth_rn41](../../../../../../parts/functional_block_communication_radio_bluetooth_rn41/README.md)
+[Part record](../../../../../../parts/functional_block_communication_radio_bluetooth_rn41/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 6640e3](../../../../../../parts/oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_communication_radio_bluetooth_rn41/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [RN41 · 6640e3](../../../../../../parts/oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_bluetooth_module_breakout_rn41_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_communication_radio_bluetooth_rn41/example/example_0001/README.md) · RN41 · B1
+<!-- block-examples:end -->

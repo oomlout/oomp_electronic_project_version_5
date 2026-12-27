@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0404 · weather bit](../../../../../../parts/functional_block_analog_diode/example/example_0404/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_diode_sparkfun_spar_489b92_b4_revision_2](../../../../../../parts/functional_block_analog_diode_sparkfun_spar_489b92_b4_revision_2/README.md)
-
-[![Example from 489b92](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [weather bit · 489b92](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Micro Mod Weather Carrier · 58bfda](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/README.md) | [B20](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_weather_carrier_board_micro_mod_weather_carrier_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_sparkfun_spar_489b92_b4_revision_2`
+<!-- block-examples:end -->

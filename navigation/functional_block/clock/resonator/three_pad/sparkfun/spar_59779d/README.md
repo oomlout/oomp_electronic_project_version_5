@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator three pad
 
+[Parent function](../../../../../../../parts/functional_block_clock_resonator_three_pad/README.md) · [All examples](../../../../../../../parts/functional_block_clock_resonator_three_pad/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0005 · SparkFun Arduino Pro Mini 328](../../../../../../../parts/functional_block_clock_resonator_three_pad/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_three_pad_sparkfun_spar_59779d](../../../../../../../parts/functional_block_clock_resonator_three_pad_sparkfun_spar_59779d/README.md)
-
-[![Example from 59779d](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Arduino Pro Mini 328 · 59779d](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_three_pad_sparkfun_spar_59779d`
+<!-- block-examples:end -->

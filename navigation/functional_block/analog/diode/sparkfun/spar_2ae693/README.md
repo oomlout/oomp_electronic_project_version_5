@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0371 · ESP32 BLDC Motor Driver](../../../../../../parts/functional_block_analog_diode/example/example_0371/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_sparkfun_spar_2ae693](../../../../../../parts/functional_block_analog_diode_sparkfun_spar_2ae693/README.md)
-
-[![Example from 2ae693](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 BLDC Motor Driver · 2ae693](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_brushless_motor_driver_esp32_bldc_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_sparkfun_spar_2ae693`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0197 · Pi Block](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0197/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_63581b_b5](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_63581b_b5/README.md)
-
-[![Example from 63581b](../../../../../../../parts/oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pi Block · 63581b](../../../../../../../parts/oomp_project_github_sparkfun_edison_pi_block_pi_block_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_sparkfun_edison_pi_block_pi_block_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_63581b_b5`
+<!-- block-examples:end -->

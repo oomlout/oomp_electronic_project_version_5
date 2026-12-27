@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1271 · Arduino Fio](../../../../../../parts/functional_block_analog_capacitor/example/example_1271/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_82f4ff](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_82f4ff/README.md)
-
-[![Example from 82f4ff](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Arduino Fio · 82f4ff](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_82f4ff`
+<!-- block-examples:end -->

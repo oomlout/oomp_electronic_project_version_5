@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0618 · buspirate5_hardware](../../../../../../parts/functional_block_analog_capacitor/example/example_0618/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_dangerousprototypes_dang_a452a8_b44](../../../../../../parts/functional_block_analog_capacitor_dangerousprototypes_dang_a452a8_b44/README.md)
-
-[![Example from a452a8](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [buspirate5_hardware · a452a8](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/README.md) | [B44](../../../../../../parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_5_rev10a/oomp_normalized/presentation/functional_blocks.html#B44) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_dangerousprototypes_dang_a452a8_b44`
+<!-- block-examples:end -->

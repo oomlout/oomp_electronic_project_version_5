@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock realtime ds1307
 
+[Parent function](../../../../../../../parts/functional_block_clock_realtime_ds1307/README.md) · [All examples](../../../../../../../parts/functional_block_clock_realtime_ds1307/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# RTC and backup
+[example_0005 · Adafruit RGB Matrix HAT](../../../../../../../parts/functional_block_clock_realtime_ds1307/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_realtime_ds1307_adafruit_adaf_b7d1fe](../../../../../../../parts/functional_block_clock_realtime_ds1307_adafruit_adaf_b7d1fe/README.md)
-
-[![Example from b7d1fe](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit RGB Matrix HAT · b7d1fe](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/README.md) | [B3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_realtime_ds1307_adafruit_adaf_b7d1fe`
+<!-- block-examples:end -->

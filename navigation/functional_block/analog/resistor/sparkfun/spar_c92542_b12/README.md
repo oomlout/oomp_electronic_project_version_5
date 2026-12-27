@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_1168 · Variable Load](../../../../../../parts/functional_block_analog_resistor/example/example_1168/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_c92542_b12](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_c92542_b12/README.md)
-
-[![Example from c92542](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Variable Load · c92542](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_variable_load_variable_load_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_c92542_b12`
+<!-- block-examples:end -->

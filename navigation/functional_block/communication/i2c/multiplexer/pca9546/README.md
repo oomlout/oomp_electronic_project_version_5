@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pca9546
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [communication](../../../README.md) / [i2c](../../README.md) / [multiplexer](../README.md) / [pca9546](README.md)
 
-[functional_block_communication_i2c_multiplexer_pca9546](../../../../../../parts/functional_block_communication_i2c_multiplexer_pca9546/README.md)
+[Part record](../../../../../../parts/functional_block_communication_i2c_multiplexer_pca9546/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_communication_i2c_multiplexer_pca9546/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PCA9546 STEMMA QT · c20efe](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_pca9546_pcb_pca9546_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_communication_i2c_multiplexer_pca9546/example/example_0001/README.md) · PCA9546 STEMMA QT · B1
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio nfc st25dv
 
+[Parent function](../../../../../../../../parts/functional_block_communication_radio_nfc_st25dv/README.md) · [All examples](../../../../../../../../parts/functional_block_communication_radio_nfc_st25dv/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# St25dv
+[example_0002 · Qwiic RFID Tag](../../../../../../../../parts/functional_block_communication_radio_nfc_st25dv/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_nfc_st25dv_sparkfun_spar_292f56](../../../../../../../../parts/functional_block_communication_radio_nfc_st25dv_sparkfun_spar_292f56/README.md)
-
-[![Example from 292f56](../../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic RFID Tag · 292f56](../../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/README.md) | [B6](../../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_nfc_st25dv_sparkfun_spar_292f56`
+<!-- block-examples:end -->

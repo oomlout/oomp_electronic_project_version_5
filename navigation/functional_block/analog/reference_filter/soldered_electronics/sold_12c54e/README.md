@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Buffered reference
+[example_0005 · ACS712 30A](../../../../../../parts/functional_block_analog_reference_filter/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_soldered_electronics_sold_12c54e](../../../../../../parts/functional_block_analog_reference_filter_soldered_electronics_sold_12c54e/README.md)
-
-[![Example from 12c54e](../../../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ACS712 30A · 12c54e](../../../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/README.md) | [B3](../../../../../../parts/oomp_project_github_soldered_electronics_current_sensor_30_a_acs712_breakout_hardware_design_sensor_current_acs712_30a_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_soldered_electronics_sold_12c54e`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio antenna
 
+[Parent function](../../../../../../../parts/functional_block_communication_radio_antenna/README.md) · [All examples](../../../../../../../parts/functional_block_communication_radio_antenna/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Chip feed
+[example_0009 · GNSS Chip Antenna Evaluation Board](../../../../../../../parts/functional_block_communication_radio_antenna/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_antenna_sparkfun_spar_bb189d](../../../../../../../parts/functional_block_communication_radio_antenna_sparkfun_spar_bb189d/README.md)
-
-[![Example from bb189d](../../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS Chip Antenna Evaluation Board · bb189d](../../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_gnss_chip_antenna_evaluation_board_gnss_chip_antenna_evaluation_board_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_antenna_sparkfun_spar_bb189d`
+<!-- block-examples:end -->

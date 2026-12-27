@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Transmitter
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [midi](../README.md) / [transmitter](README.md)
 
-[functional_block_communication_midi_transmitter](../../../../../parts/functional_block_communication_midi_transmitter/README.md)
+[Part record](../../../../../parts/functional_block_communication_midi_transmitter/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 85c7ea](../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_midi_transmitter/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MIDI Feather Wing · 85c7ea](../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_midi_feather_wing_pcb_adafruit_midi_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_midi_transmitter/example/example_0001/README.md) · Adafruit MIDI Feather Wing · B2
+<!-- block-examples:end -->

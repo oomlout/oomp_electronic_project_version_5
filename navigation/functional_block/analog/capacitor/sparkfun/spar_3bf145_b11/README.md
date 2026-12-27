@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0962 · Spark Fun open Scale](../../../../../../parts/functional_block_analog_capacitor/example/example_0962/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_3bf145_b11](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_3bf145_b11/README.md)
-
-[![Example from 3bf145](../../../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun open Scale · 3bf145](../../../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_3bf145_b11`
+<!-- block-examples:end -->

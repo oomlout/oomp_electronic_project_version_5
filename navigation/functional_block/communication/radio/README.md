@@ -1,16 +1,54 @@
+<!-- block-examples:start -->
 # Radio
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_communication_radio/README.md)
+[functional_block](../../README.md) / [communication](../README.md) / [radio](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[radio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/radio)
+[Part record](../../../../parts/functional_block_communication_radio/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer USB · XBee socket · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
+## [Examples · 27](../../../../parts/functional_block_communication_radio/example/README.md)
 
-[<img src="../../../../parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · XBee socket · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
+- [example_0001](../../../../parts/functional_block_communication_radio/example/example_0001/README.md) · Adafruit Winc1500 Shield · B9
+- [example_0002](../../../../parts/functional_block_communication_radio/example/example_0002/README.md) · Adafruit Feather M0 RFMxx · B10
+- [example_0003](../../../../parts/functional_block_communication_radio/example/example_0003/README.md) · Adafruit Py Portal Pynt · B28
+- [example_0004](../../../../parts/functional_block_communication_radio/example/example_0004/README.md) · Adafruit Matrix Portal M4 · B20
+- [example_0005](../../../../parts/functional_block_communication_radio/example/example_0005/README.md) · Adafruit Air Lift Shield · B9
+- [example_0006](../../../../parts/functional_block_communication_radio/example/example_0006/README.md) · Adafruit Feather 32u4 RFMxx · B11
 
-## Explore
+## More specific functions
 
-| [Xbee](xbee/README.md) · Digital · 2 |
-| :---: |
-| [<img width="245" src="../../../../parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](xbee/README.md) |
-
+- [Antenna](antenna/README.md)
+- [Bc118](bc118/README.md)
+- [Beacon](beacon/README.md)
+- [Bias](bias/README.md)
+- [Bluetooth](bluetooth/README.md)
+- [Cc3000](cc3000/README.md)
+- [Da16200](da16200/README.md)
+- [E19](e19/README.md)
+- [Esp8266](esp8266/README.md)
+- [Feed](feed/README.md)
+- [Ferrite](ferrite/README.md)
+- [Gps](gps/README.md)
+- [In100](in100/README.md)
+- [Inductor](inductor/README.md)
+- [Matching](matching/README.md)
+- [Mdbt40](mdbt40/README.md)
+- [Nfc](nfc/README.md)
+- [Nina w102](nina_w102/README.md)
+- [Nm180100](nm180100/README.md)
+- [Nrf51822](nrf51822/README.md)
+- [Nrf8001](nrf8001/README.md)
+- [Rfd77101](rfd77101/README.md)
+- [Rfm22](rfm22/README.md)
+- [Rfm69hcw](rfm69hcw/README.md)
+- [Rfm95w](rfm95w/README.md)
+- [Rfm9x](rfm9x/README.md)
+- [Rm2](rm2/README.md)
+- [Rn41](rn41/README.md)
+- [Si4703](si4703/README.md)
+- [Si4707](si4707/README.md)
+- [Si471x](si471x/README.md)
+- [Si4721](si4721/README.md)
+- [Wifi](wifi/README.md)
+- [Wifly](wifly/README.md)
+- [Xbee](xbee/README.md)
+<!-- block-examples:end -->

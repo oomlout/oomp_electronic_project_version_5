@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery fuel gauge
 
+[Parent function](../../../../../../parts/functional_block_battery_fuel_gauge/README.md) · [All examples](../../../../../../parts/functional_block_battery_fuel_gauge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuel gauge
+[example_0026 · SparkFun Thing Plus - ESP32-S3](../../../../../../parts/functional_block_battery_fuel_gauge/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_fuel_gauge_sparkfun_spar_bdaea9](../../../../../../parts/functional_block_battery_fuel_gauge_sparkfun_spar_bdaea9/README.md)
-
-[![Example from bdaea9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Thing Plus - ESP32-S3 · bdaea9](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/README.md) | [B26](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B26) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_fuel_gauge_sparkfun_spar_bdaea9`
+<!-- block-examples:end -->

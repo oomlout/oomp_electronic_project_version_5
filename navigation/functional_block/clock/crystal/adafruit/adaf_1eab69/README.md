@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Crystal load
+[example_0014 · Adafruit Fruit Jam](../../../../../../parts/functional_block_clock_crystal/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_adafruit_adaf_1eab69](../../../../../../parts/functional_block_clock_crystal_adafruit_adaf_1eab69/README.md)
-
-[![Example from 1eab69](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Fruit Jam · 1eab69](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_fruit_jam_pcb_adafruit_fruit_jam_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_adafruit_adaf_1eab69`
+<!-- block-examples:end -->

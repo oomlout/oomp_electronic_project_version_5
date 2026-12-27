@@ -1,4 +1,5 @@
 """Derived cross-board lookup, missing component queue and local board links."""
+from ..examples.working import relative
 from collections import defaultdict
 import json
 from project_config import PAGES_URL
@@ -54,7 +55,7 @@ def publish_harvest(results, selected, write=True):
             '[Terminal assignments and whole-net routing](oomp_normalized/analysis/functional_blocks.yaml) · '
             f'[Harvest notes](../../report/functional_blocks/harvest/wave_a/{short}/notes.yaml)','',
             'Use the schematic-to-PCB mapping in routing.routes. Track lengths omit zone fills and via barrels. Inspect jumpers on hardware.','']
-        ai.extend(f"- {b['id']} [{b['part_id']}](../{b['part_id']}/README.md) · {b['layout']}" for b in data['blocks'])
+        ai.extend(f"- {b['id']} [{b['part_id']}](../{relative(b['part_id'])}/README.md) · {b['layout']}" for b in data['blocks'])
         for name,lines in [('README.md',section),('README_AI.md',ai)]:
             f=base.parent/name
             old=f.read_bytes()

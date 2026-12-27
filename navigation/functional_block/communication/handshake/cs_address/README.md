@@ -1,16 +1,16 @@
+<!-- block-examples:start -->
 # Cs address
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_communication_handshake_cs_address/README.md)
+[functional_block](../../../README.md) / [communication](../../README.md) / [handshake](../README.md) / [cs_address](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[handshake](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/handshake)\_[cs_address](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/handshake/cs_address)
+[Part record](../../../../../parts/functional_block_communication_handshake_cs_address/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [Adafruit BME680 · CS and address · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B6)
+## [Examples · 8](../../../../../parts/functional_block_communication_handshake_cs_address/example/README.md)
 
-[<img src="../../../../../parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" width="520" alt="Adafruit BME680 · CS and address · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/index.html#d42e21/B6)
-
-## Explore
-
-| [Adafruit](adafruit/README.md) · Digital · 1 | [Sparkfun](sparkfun/README.md) · Digital · 4 |
-| :---: | :---: |
-| [<img width="245" src="../../../../../parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt_adaf_bme680/oomp_normalized/presentation/layout_001_d42e21.webp" alt="Adafruit BME680">](adafruit/README.md) | [<img width="245" src="../../../../../parts/functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466/oomp_normalized/presentation/layout_001_a1aca7.webp" alt="SparkFun BME680">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0001/README.md) · Adafruit BMP280 · B5
+- [example_0002](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0002/README.md) · Adafruit BME680 · B6
+- [example_0003](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0003/README.md) · Jed Parsons LIS3DH · B3
+- [example_0004](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0004/README.md) · SparkFun Qwiic BME280 · B3
+- [example_0005](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0005/README.md) · SparkFun BME680 · B3
+- [example_0006](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0006/README.md) · SparkFun BMP384 · B3
+<!-- block-examples:end -->

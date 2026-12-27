@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Matching
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [rf](../README.md) / [matching](README.md)
 
-[functional_block_communication_rf_matching](../../../../../parts/functional_block_communication_rf_matching/README.md)
+[Part record](../../../../../parts/functional_block_communication_rf_matching/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e20525](../../../../../parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_rf_matching/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [lte cat m1 shield sara r4 · e20525](../../../../../parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_lte_cat_m1_shield_lte_cat_m1_shield_sara_r4_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Circuit Playground Bluefruit · 8d11ce](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_bluefruit_pcb_adafruit_circuit_playground_bluefruit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [n RF9160 Thing Plus · c3fda1](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_rf_matching/example/example_0001/README.md) · Adafruit Circuit Playground Bluefruit · B1
+- [example_0002](../../../../../parts/functional_block_communication_rf_matching/example/example_0002/README.md) · n RF9160 Thing Plus · B1
+- [example_0003](../../../../../parts/functional_block_communication_rf_matching/example/example_0003/README.md) · lte cat m1 shield sara r4 · B1
+<!-- block-examples:end -->

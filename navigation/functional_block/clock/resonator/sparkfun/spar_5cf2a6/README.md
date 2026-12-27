@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0026 · EL Sequencer](../../../../../../parts/functional_block_clock_resonator/example/example_0026/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_5cf2a6](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_5cf2a6/README.md)
-
-[![Example from 5cf2a6](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [EL Sequencer · 5cf2a6](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/README.md) | [B22](../../../../../../parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_5cf2a6`
+<!-- block-examples:end -->

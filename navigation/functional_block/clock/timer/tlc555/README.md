@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tlc555
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [clock](../../README.md) / [timer](../README.md) / [tlc555](README.md)
 
-[functional_block_clock_timer_tlc555](../../../../../parts/functional_block_clock_timer_tlc555/README.md)
+[Part record](../../../../../parts/functional_block_clock_timer_tlc555/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from ef5a9d](../../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_clock_timer_tlc555/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Capacitive Soil Sensor · ef5a9d](../../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/README.md) | [B1](../../../../../parts/oomp_project_github_soldered_electronics_capacitive_soil_sensor_hardware_design_sensor_capacitive_soil_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit 555 PWM Output STEMMA · a99137](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_clock_timer_tlc555/example/example_0001/README.md) · Adafruit 555 PWM Output STEMMA · B1
+- [example_0002](../../../../../parts/functional_block_clock_timer_tlc555/example/example_0002/README.md) · Capacitive Soil Sensor · B1
+<!-- block-examples:end -->

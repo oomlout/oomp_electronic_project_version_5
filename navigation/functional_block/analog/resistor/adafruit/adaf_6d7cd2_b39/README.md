@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0179 · Adafruit Py Gamer](../../../../../../parts/functional_block_analog_resistor/example/example_0179/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_6d7cd2_b39](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_6d7cd2_b39/README.md)
-
-[![Example from 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Py Gamer · 6d7cd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/README.md) | [B39](../../../../../../parts/oomp_project_github_adafruit_adafruit_py_gamer_pcb_adafruit_py_gamer_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_6d7cd2_b39`
+<!-- block-examples:end -->

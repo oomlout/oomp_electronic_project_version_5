@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1576 · Spark Fun Qwiic Motor Driver](../../../../../../parts/functional_block_analog_capacitor/example/example_1576/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_c90630_b9](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_c90630_b9/README.md)
-
-[![Example from c90630](../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Motor Driver · c90630](../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_qwiic_motor_driver_spark_fun_qwiic_motor_driver_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_c90630_b9`
+<!-- block-examples:end -->

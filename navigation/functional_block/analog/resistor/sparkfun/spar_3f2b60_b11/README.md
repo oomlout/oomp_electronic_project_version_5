@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0699 · L6470 Auto Driver](../../../../../../parts/functional_block_analog_resistor/example/example_0699/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_3f2b60_b11](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_3f2b60_b11/README.md)
-
-[![Example from 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L6470 Auto Driver · 3f2b60](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_3f2b60_b11`
+<!-- block-examples:end -->

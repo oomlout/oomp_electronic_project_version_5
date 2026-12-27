@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio amplifier
 
+[Parent function](../../../../../../parts/functional_block_audio_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_audio_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Amplifier
+[example_0050 · teensy pedal](../../../../../../parts/functional_block_audio_amplifier/example/example_0050/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_amplifier_sparkfun_spar_b41db7_b1](../../../../../../parts/functional_block_audio_amplifier_sparkfun_spar_b41db7_b1/README.md)
-
-[![Example from b41db7](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [teensy pedal · b41db7](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_amplifier_sparkfun_spar_b41db7_b1`
+<!-- block-examples:end -->

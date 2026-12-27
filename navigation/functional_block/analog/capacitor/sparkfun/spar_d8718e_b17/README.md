@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1647 · The Flying Jalapeno](../../../../../../parts/functional_block_analog_capacitor/example/example_1647/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_d8718e_b17](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_d8718e_b17/README.md)
-
-[![Example from d8718e](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [The Flying Jalapeno · d8718e](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_d8718e_b17`
+<!-- block-examples:end -->

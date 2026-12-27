@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0593 · NCP1402 3.3 V Breakout](../../../../../../parts/functional_block_analog_diode/example/example_0593/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_sparkfun_spar_ef78d0](../../../../../../parts/functional_block_analog_diode_sparkfun_spar_ef78d0/README.md)
-
-[![Example from ef78d0](../../../../../../parts/oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [NCP1402 3.3 V Breakout · ef78d0](../../../../../../parts/oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_ncp1402_3_3_v_ncp1402_3_3_v_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_sparkfun_spar_ef78d0`
+<!-- block-examples:end -->

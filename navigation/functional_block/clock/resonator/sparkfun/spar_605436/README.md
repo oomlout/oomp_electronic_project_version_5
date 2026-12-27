@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock resonator
 
+[Parent function](../../../../../../parts/functional_block_clock_resonator/README.md) · [All examples](../../../../../../parts/functional_block_clock_resonator/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resonator
+[example_0028 · Spark Fun Badger Stick](../../../../../../parts/functional_block_clock_resonator/example/example_0028/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_resonator_sparkfun_spar_605436](../../../../../../parts/functional_block_clock_resonator_sparkfun_spar_605436/README.md)
-
-[![Example from 605436](../../../../../../parts/oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Badger Stick · 605436](../../../../../../parts/oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/README.md) | [B12](../../../../../../parts/oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_resonator_sparkfun_spar_605436`
+<!-- block-examples:end -->

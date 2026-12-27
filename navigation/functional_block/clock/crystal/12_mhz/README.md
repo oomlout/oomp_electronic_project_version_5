@@ -1,16 +1,11 @@
+<!-- block-examples:start -->
 # 12 mhz
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_clock_crystal_12_mhz/README.md)
+[functional_block](../../../README.md) / [clock](../../README.md) / [crystal](../README.md) / [12_mhz](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[clock](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock)\_[crystal](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock/crystal)\_[12_mhz](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock/crystal/12_mhz)
+[Part record](../../../../../parts/functional_block_clock_crystal_12_mhz/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [Serial Basic CH340G · 12 MHz clock · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
+## [Examples · 1](../../../../../parts/functional_block_clock_crystal_12_mhz/example/README.md)
 
-[<img src="../../../../../parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · 12 MHz clock · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_clock_crystal_12_mhz/example/example_0001/README.md) · Serial Basic CH340G · B7
+<!-- block-examples:end -->

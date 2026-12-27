@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog switch
 
+[Parent function](../../../../../../parts/functional_block_analog_switch/README.md) · [All examples](../../../../../../parts/functional_block_analog_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0012 · Reference Station](../../../../../../parts/functional_block_analog_switch/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_switch_sparkfun_spar_b441a6](../../../../../../parts/functional_block_analog_switch_sparkfun_spar_b441a6/README.md)
-
-[![Example from b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Reference Station · b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B94](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B94) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_switch_sparkfun_spar_b441a6`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Uda1334
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [dac](../README.md) / [uda1334](README.md)
 
-[functional_block_audio_dac_uda1334](../../../../../parts/functional_block_audio_dac_uda1334/README.md)
+[Part record](../../../../../parts/functional_block_audio_dac_uda1334/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3ac638](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_audio_dac_uda1334/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit I2 S Audio UDA1334 Bonnet · 3ac638](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_dac_uda1334/example/example_0001/README.md) · Adafruit I2 S Audio UDA1334 Bonnet · B1
+<!-- block-examples:end -->

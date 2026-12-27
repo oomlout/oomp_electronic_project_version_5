@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_1351 · Micro Bit Controller Bit](../../../../../../parts/functional_block_analog_resistor/example/example_1351/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_f7795e_b9](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_f7795e_b9/README.md)
-
-[![Example from f7795e](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Bit Controller Bit · f7795e](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_micro_bit_controller_bit_micro_bit_controller_bit_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_f7795e_b9`
+<!-- block-examples:end -->

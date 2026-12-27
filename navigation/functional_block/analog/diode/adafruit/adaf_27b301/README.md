@@ -1,22 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0069 · Adafruit ESP32 Feather](../../../../../../parts/functional_block_analog_diode/example/example_0069/README.md)
 
-**4 boards** · 4 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_27b301](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_27b301/README.md)
-
-[![Example from 27b301](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_feather_v2_pcb_adafruit_esp32_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_feather_v2_pcb_adafruit_esp32_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 Feather · 27b301](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_feather_v2_pcb_adafruit_esp32_feather_current/README.md) | [B14](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_feather_v2_pcb_adafruit_esp32_feather_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-| [Adafruit Feather M4 Express CAN · abf90f](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) | [B17](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Original · faf9a0](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/README.md) | [B10](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Scorpio · 040a10](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_27b301`
+<!-- block-examples:end -->

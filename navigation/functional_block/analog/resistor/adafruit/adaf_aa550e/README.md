@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0251 · Adafruit Metro ESP32 S2](../../../../../../parts/functional_block_analog_resistor/example/example_0251/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_aa550e](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_aa550e/README.md)
-
-[![Example from aa550e](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Metro ESP32 S2 · aa550e](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Adafruit Metro ESP32 S3 · cd4e92](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s3_pcb_adafruit_metro_esp32_s3_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_esp32_s3_pcb_adafruit_metro_esp32_s3_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_aa550e`
+<!-- block-examples:end -->

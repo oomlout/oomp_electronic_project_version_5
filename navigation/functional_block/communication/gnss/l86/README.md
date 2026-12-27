@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # L86
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [gnss](../README.md) / [l86](README.md)
 
-[functional_block_communication_gnss_l86](../../../../../parts/functional_block_communication_gnss_l86/README.md)
+[Part record](../../../../../parts/functional_block_communication_gnss_l86/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from f7d9d3](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_gnss_l86/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [soldered_electronics](soldered_electronics/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L86-M33 GNSS · f7d9d3](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B10](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-| [L86-M33 GNSS easyC · a40f06](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/README.md) | [B10](../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_gnss_l86/example/example_0001/README.md) · L86-M33 GNSS easyC · B10
+- [example_0002](../../../../../parts/functional_block_communication_gnss_l86/example/example_0002/README.md) · L86-M33 GNSS · B10
+<!-- block-examples:end -->

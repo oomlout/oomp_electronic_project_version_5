@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ad5330
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [converter](../README.md) / [ad5330](README.md)
 
-[functional_block_analog_converter_ad5330](../../../../../parts/functional_block_analog_converter_ad5330/README.md)
+[Part record](../../../../../parts/functional_block_analog_converter_ad5330/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a6fd92](../../../../../parts/oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_converter_ad5330/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun AD5330 Breakout · a6fd92](../../../../../parts/oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_ad5330_breakout_spark_fun_ad5330_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_converter_ad5330/example/example_0001/README.md) · Spark Fun AD5330 Breakout · B1
+<!-- block-examples:end -->

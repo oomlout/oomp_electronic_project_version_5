@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart cp2102
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_cp2102/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_cp2102/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Cp2102
+[example_0010 · ESP32 Function](../../../../../../../parts/functional_block_communication_usb_uart_cp2102/example/example_0010/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_cp2102_sparkfun_spar_49ad4d](../../../../../../../parts/functional_block_communication_usb_uart_cp2102_sparkfun_spar_49ad4d/README.md)
-
-[![Example from 49ad4d](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ESP32 Function · 49ad4d](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/README.md) | [B8](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_cp2102_sparkfun_spar_49ad4d`
+<!-- block-examples:end -->

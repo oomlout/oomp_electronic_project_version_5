@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # That1646
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [amplifier](../README.md) / [that1646](README.md)
 
-[functional_block_audio_amplifier_that1646](../../../../../parts/functional_block_audio_amplifier_that1646/README.md)
+[Part record](../../../../../parts/functional_block_audio_amplifier_that1646/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3c157b](../../../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_audio_amplifier_that1646/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [THAT 1646 Breakout · 3c157b](../../../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_that_1646_breakout_that_1646_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_amplifier_that1646/example/example_0001/README.md) · THAT 1646 Breakout · B1
+<!-- block-examples:end -->

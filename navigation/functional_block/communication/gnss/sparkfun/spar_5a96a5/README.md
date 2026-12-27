@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication gnss
 
+[Parent function](../../../../../../parts/functional_block_communication_gnss/README.md) · [All examples](../../../../../../parts/functional_block_communication_gnss/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Gnss
+[example_0011 · Spark Fun RTK Facet Main](../../../../../../parts/functional_block_communication_gnss/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_gnss_sparkfun_spar_5a96a5](../../../../../../parts/functional_block_communication_gnss_sparkfun_spar_5a96a5/README.md)
-
-[![Example from 5a96a5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK Facet Main · 5a96a5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/README.md) | [B70](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_main_current/oomp_normalized/presentation/functional_blocks.html#B70) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_gnss_sparkfun_spar_5a96a5`
+<!-- block-examples:end -->

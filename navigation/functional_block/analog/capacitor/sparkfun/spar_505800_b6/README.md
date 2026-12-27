@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1046 · Sunny Buddy](../../../../../../parts/functional_block_analog_capacitor/example/example_1046/README.md)
 
-**1 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_505800_b6](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_505800_b6/README.md)
-
-[![Example from 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sunny Buddy · 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Sunny Buddy · 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B7](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_505800_b6`
+<!-- block-examples:end -->

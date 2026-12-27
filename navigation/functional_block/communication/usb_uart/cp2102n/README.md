@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cp2102n
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_uart](../README.md) / [cp2102n](README.md)
 
-[functional_block_communication_usb_uart_cp2102n](../../../../../parts/functional_block_communication_usb_uart_cp2102n/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_uart_cp2102n/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_uart_cp2102n/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CP2102N Friend · aa39e5](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_cp2102_n_friend_pcb_adafruit_cp2102_n_friend_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_uart_cp2102n/example/example_0001/README.md) · Adafruit CP2102N Friend · B2
+<!-- block-examples:end -->

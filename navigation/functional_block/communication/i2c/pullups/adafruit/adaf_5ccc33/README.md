@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0032 · Adafruit SHT31 Breakout](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0032/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_adafruit_adaf_5ccc33](../../../../../../../parts/functional_block_communication_i2c_pullups_adafruit_adaf_5ccc33/README.md)
-
-[![Example from 5ccc33](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SHT31 Breakout · 5ccc33](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_sht31_sensor_breakout_pcb_adafruit_sht31_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit VEML6070 · 6bf0fa](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_veml6070_pcb_adafruit_veml6070_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_adafruit_adaf_5ccc33`
+<!-- block-examples:end -->

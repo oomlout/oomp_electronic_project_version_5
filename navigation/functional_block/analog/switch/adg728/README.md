@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adg728
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [switch](../README.md) / [adg728](README.md)
 
-[functional_block_analog_switch_adg728](../../../../../parts/functional_block_analog_switch_adg728/README.md)
+[Part record](../../../../../parts/functional_block_analog_switch_adg728/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from cf12e6](../../../../../parts/oomp_project_github_adafruit_adafruit_adg728_1_to_8_analog_matrix_switch_pcb_adafruit_adg728_1_to_8_analog_matrix_switch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_adg728_1_to_8_analog_matrix_switch_pcb_adafruit_adg728_1_to_8_analog_matrix_switch_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_switch_adg728/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ADG728 1 to 8 Analog Matrix Switch · cf12e6](../../../../../parts/oomp_project_github_adafruit_adafruit_adg728_1_to_8_analog_matrix_switch_pcb_adafruit_adg728_1_to_8_analog_matrix_switch_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_adg728_1_to_8_analog_matrix_switch_pcb_adafruit_adg728_1_to_8_analog_matrix_switch_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_switch_adg728/example/example_0001/README.md) · Adafruit ADG728 1 to 8 Analog Matrix Switch · B1
+<!-- block-examples:end -->

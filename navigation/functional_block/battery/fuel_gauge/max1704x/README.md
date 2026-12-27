@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Max1704x
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [battery](../../README.md) / [fuel_gauge](../README.md) / [max1704x](README.md)
 
-[functional_block_battery_fuel_gauge_max1704x](../../../../../parts/functional_block_battery_fuel_gauge_max1704x/README.md)
+[Part record](../../../../../parts/functional_block_battery_fuel_gauge_max1704x/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 67f5ca](../../../../../parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_battery_fuel_gauge_max1704x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lipo Fuel Gauge · 67f5ca](../../../../../parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_lipo_fuel_gauge_spark_fun_lipo_fuel_gauge_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_battery_fuel_gauge_max1704x/example/example_0001/README.md) · Spark Fun Lipo Fuel Gauge · B6
+<!-- block-examples:end -->

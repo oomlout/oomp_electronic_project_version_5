@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0705 · STM32F103 Bluepill](../../../../../../parts/functional_block_analog_capacitor/example/example_0705/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_hanqaqa_hanq_d245e1](../../../../../../parts/functional_block_analog_capacitor_hanqaqa_hanq_d245e1/README.md)
-
-[![Example from d245e1](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [STM32F103 Bluepill · d245e1](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md) | [B8](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_hanqaqa_hanq_d245e1`
+<!-- block-examples:end -->

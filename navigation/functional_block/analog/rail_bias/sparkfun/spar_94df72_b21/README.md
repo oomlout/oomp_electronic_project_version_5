@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1606 · SAMD21 Pro RF](../../../../../../parts/functional_block_analog_rail_bias/example/example_1606/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_94df72_b21](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_94df72_b21/README.md)
-
-[![Example from 94df72](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SAMD21 Pro RF · 94df72](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_94df72_b21`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication io expander aw9523
 
+[Parent function](../../../../../../../parts/functional_block_communication_io_expander_aw9523/README.md) · [All examples](../../../../../../../parts/functional_block_communication_io_expander_aw9523/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Aw9523
+[example_0001 · Adafruit AW9523](../../../../../../../parts/functional_block_communication_io_expander_aw9523/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_io_expander_aw9523_adafruit_adaf_98872c](../../../../../../../parts/functional_block_communication_io_expander_aw9523_adafruit_adaf_98872c/README.md)
-
-[![Example from 98872c](../../../../../../../parts/oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit AW9523 · 98872c](../../../../../../../parts/oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/README.md) | [B5](../../../../../../../parts/oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_io_expander_aw9523_adafruit_adaf_98872c`
+<!-- block-examples:end -->

@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Wm8960
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [codec](../README.md) / [wm8960](README.md)
 
-[functional_block_audio_codec_wm8960](../../../../../parts/functional_block_audio_codec_wm8960/README.md)
+[Part record](../../../../../parts/functional_block_audio_codec_wm8960/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 1e04fb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_audio_codec_wm8960/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Voice Bonnet · e32465](../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/README.md) | [B28](../../../../../parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-| [Adafruit Brain Craft HAT · 8bab97](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/README.md) | [B35](../../../../../parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_codec_wm8960/example/example_0001/README.md) · Adafruit Brain Craft HAT · B35
+- [example_0002](../../../../../parts/functional_block_audio_codec_wm8960/example/example_0002/README.md) · Adafruit Voice Bonnet · B28
+- [example_0003](../../../../../parts/functional_block_audio_codec_wm8960/example/example_0003/README.md) · Stereo Audio Codec Breakout WM8960 · B1
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ft231x
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_uart](../README.md) / [ft231x](README.md)
 
-[functional_block_communication_usb_uart_ft231x](../../../../../parts/functional_block_communication_usb_uart_ft231x/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_uart_ft231x/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 82a277](../../../../../parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_uart_ft231x/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Console Block · 82a277](../../../../../parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/README.md) | [B4](../../../../../parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_uart_ft231x/example/example_0001/README.md) · Console Block · B4
+<!-- block-examples:end -->

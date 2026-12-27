@@ -1,26 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74ahc1g125
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [buffer](../README.md) / [74ahc1g125](README.md)
 
-[functional_block_communication_buffer_74ahc1g125](../../../../../parts/functional_block_communication_buffer_74ahc1g125/README.md)
+[Part record](../../../../../parts/functional_block_communication_buffer_74ahc1g125/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e20dae](../../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_buffer_74ahc1g125/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Wiz5500 Ethernet Co Processor Breakout Board · e20dae](../../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/README.md) | [B16](../../../../../parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Adafruit Neo Particle24 · a8e67b](../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_particle_spark_neopixel_ring_pcb_adafruit_neo_particle24_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Spark Fun MIDI Shield · 2528e1](../../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_buffer_74ahc1g125/example/example_0001/README.md) · Adafruit Neo Particle24 · B4
+- [example_0002](../../../../../parts/functional_block_communication_buffer_74ahc1g125/example/example_0002/README.md) · Adafruit Wiz5500 Ethernet Co Processor Breakout Board · B16
+- [example_0003](../../../../../parts/functional_block_communication_buffer_74ahc1g125/example/example_0003/README.md) · Spark Fun MIDI Shield · B2
+<!-- block-examples:end -->

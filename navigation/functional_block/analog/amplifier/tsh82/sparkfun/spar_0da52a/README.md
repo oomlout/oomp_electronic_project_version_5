@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog amplifier tsh82
 
+[Parent function](../../../../../../../parts/functional_block_analog_amplifier_tsh82/README.md) · [All examples](../../../../../../../parts/functional_block_analog_amplifier_tsh82/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Tsh82
+[example_0001 · TSH82 Configurable Op Amp Board](../../../../../../../parts/functional_block_analog_amplifier_tsh82/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_amplifier_tsh82_sparkfun_spar_0da52a](../../../../../../../parts/functional_block_analog_amplifier_tsh82_sparkfun_spar_0da52a/README.md)
-
-[![Example from 0da52a](../../../../../../../parts/oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [TSH82 Configurable Op Amp Board · 0da52a](../../../../../../../parts/oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_tsh82_configurable_op_amp_board_tsh82_configurable_op_amp_board_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_amplifier_tsh82_sparkfun_spar_0da52a`
+<!-- block-examples:end -->

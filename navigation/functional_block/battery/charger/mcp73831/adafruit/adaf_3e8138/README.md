@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger mcp73831
 
+[Parent function](../../../../../../../parts/functional_block_battery_charger_mcp73831/README.md) · [All examples](../../../../../../../parts/functional_block_battery_charger_mcp73831/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Cell charger
+[example_0008 · Adafruit ESP32 S3 TFT Feather](../../../../../../../parts/functional_block_battery_charger_mcp73831/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_mcp73831_adafruit_adaf_3e8138](../../../../../../../parts/functional_block_battery_charger_mcp73831_adafruit_adaf_3e8138/README.md)
-
-[![Example from 3e8138](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S3 TFT Feather · 3e8138](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s3_tft_feather_pcb_adafruit_esp32_s3_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_mcp73831_adafruit_adaf_3e8138`
+<!-- block-examples:end -->

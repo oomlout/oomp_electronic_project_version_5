@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0490 · Papa Soundie](../../../../../../parts/functional_block_analog_resistor/example/example_0490/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_12f2a8_b38](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_12f2a8_b38/README.md)
-
-[![Example from 12f2a8](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Papa Soundie · 12f2a8](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/README.md) | [B38](../../../../../../parts/oomp_project_github_sparkfun_papa_soundie_audio_player_papa_soundie_current/oomp_normalized/presentation/functional_blocks.html#B38) | layout_001 | proposed |
-| [mp3 trigger · 92e5f0](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/README.md) | [B31](../../../../../../parts/oomp_project_github_sparkfun_mp3_trigger_mp3_trigger_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_12f2a8_b38`
+<!-- block-examples:end -->

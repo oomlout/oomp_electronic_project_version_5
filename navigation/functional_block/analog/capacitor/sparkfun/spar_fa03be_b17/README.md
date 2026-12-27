@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1797 · Micro Mod Ethernet Function Board W5500](../../../../../../parts/functional_block_analog_capacitor/example/example_1797/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_fa03be_b17](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_fa03be_b17/README.md)
-
-[![Example from fa03be](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Micro Mod Ethernet Function Board W5500 · fa03be](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/README.md) | [B17](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_function_ethernet_w5500_micro_mod_ethernet_function_board_w5500_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [Reference Station · b441a6](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_reference_station_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_fa03be_b17`
+<!-- block-examples:end -->

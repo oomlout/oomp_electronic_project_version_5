@@ -1,22 +1,28 @@
+<!-- block-examples:start -->
 # Audio
 
-<!-- square:start -->
-[Browse by function](../../../docs/functional_blocks/audio/README.md) · [functional_block](../README.md) / [audio](README.md)
+[functional_block](../README.md) / [audio](README.md)
 
-[<img width="360" src="../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/oomp_normalized/presentation/module_square.svg" alt="0c8ef1 modules">](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/README.md#inside-the-board)
+[Part record](../../../parts/functional_block_audio/README.md) · [Browse by function](../../../docs/functional_blocks/README.md)
 
-[Red Bot Buzzer · 0c8ef1](../../../parts/oomp_project_github_sparkfun_red_bot_buzzer_red_bot_buzzer_current/README.md#inside-the-board) · [Open B1 in the square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0c8ef1&block=B1)
-<!-- square:end -->
+## More specific functions
 
-
-
-[Up one level](../README.md) · [Module record](../../../parts/functional_block_audio/README.md)
-
-**Analog** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[audio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/audio)
-
-### Awaiting examples
-
-[Amplifier](amplifier/README.md) · [Microphone](microphone/README.md)
-
-Awaiting an assigned design.
-
+- [Adc](adc/README.md)
+- [Amplifier](amplifier/README.md)
+- [Buzzer](buzzer/README.md)
+- [Codec](codec/README.md)
+- [Coupling](coupling/README.md)
+- [Dac](dac/README.md)
+- [Decoder](decoder/README.md)
+- [Filter](filter/README.md)
+- [Input](input/README.md)
+- [Input filter](input_filter/README.md)
+- [Microphone](microphone/README.md)
+- [Output](output/README.md)
+- [Output filter](output_filter/README.md)
+- [Playback](playback/README.md)
+- [Player](player/README.md)
+- [Speaker](speaker/README.md)
+- [Spectrum analyzer](spectrum_analyzer/README.md)
+- [Speech synthesizer](speech_synthesizer/README.md)
+<!-- block-examples:end -->

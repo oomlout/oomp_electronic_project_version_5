@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Receiver
 
-**2 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [infrared](../README.md) / [receiver](README.md)
 
-[functional_block_communication_infrared_receiver](../../../../../parts/functional_block_communication_infrared_receiver/README.md)
+[Part record](../../../../../parts/functional_block_communication_infrared_receiver/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b685e6](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_infrared_receiver/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Infrared IR Remote Transceiver · b685e6](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Infrared IR Remote Receiver · 663666](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_infrared_receiver/example/example_0001/README.md) · Adafruit Infrared IR Remote Receiver · B5
+- [example_0002](../../../../../parts/functional_block_communication_infrared_receiver/example/example_0002/README.md) · Adafruit Infrared IR Remote Receiver · B6
+- [example_0003](../../../../../parts/functional_block_communication_infrared_receiver/example/example_0003/README.md) · Adafruit Infrared IR Remote Transceiver · B2
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb series resistor
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_series_resistor/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_series_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Series resistor
+[example_0017 · Adafruit Feather RP2040 Original](../../../../../../../parts/functional_block_communication_usb_series_resistor/example/example_0017/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_communication_usb_series_resistor_adafruit_adaf_faf9a0](../../../../../../../parts/functional_block_communication_usb_series_resistor_adafruit_adaf_faf9a0/README.md)
-
-[![Example from faf9a0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Feather RP2040 Original · faf9a0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/README.md) | [B20](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_pcb_adafruit_feather_rp2040_original_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-| [Adafruit Feather RP2040 Scorpio · 040a10](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/README.md) | [B23](../../../../../../../parts/oomp_project_github_adafruit_adafruit_feather_rp2040_scorpio_pcb_adafruit_feather_rp2040_scorpio_current/oomp_normalized/presentation/functional_blocks.html#B23) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_series_resistor_adafruit_adaf_faf9a0`
+<!-- block-examples:end -->

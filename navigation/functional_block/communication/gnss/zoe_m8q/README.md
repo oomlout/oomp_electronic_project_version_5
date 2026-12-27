@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Zoe m8q
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [gnss](../README.md) / [zoe_m8q](README.md)
 
-[functional_block_communication_gnss_zoe_m8q](../../../../../parts/functional_block_communication_gnss_zoe_m8q/README.md)
+[Part record](../../../../../parts/functional_block_communication_gnss_zoe_m8q/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from e57a8d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_gnss_zoe_m8q/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ZOE M8 Q GPS · e57a8d](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_gnss_zoe_m8q/example/example_0001/README.md) · Spark Fun ZOE M8 Q GPS · B8
+<!-- block-examples:end -->

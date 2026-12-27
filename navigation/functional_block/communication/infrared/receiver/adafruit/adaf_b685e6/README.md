@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication infrared receiver
 
+[Parent function](../../../../../../../parts/functional_block_communication_infrared_receiver/README.md) · [All examples](../../../../../../../parts/functional_block_communication_infrared_receiver/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# IR receiver
+[example_0003 · Adafruit Infrared IR Remote Transceiver](../../../../../../../parts/functional_block_communication_infrared_receiver/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_infrared_receiver_adafruit_adaf_b685e6](../../../../../../../parts/functional_block_communication_infrared_receiver_adafruit_adaf_b685e6/README.md)
-
-[![Example from b685e6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Infrared IR Remote Transceiver · b685e6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_infrared_receiver_adafruit_adaf_b685e6`
+<!-- block-examples:end -->

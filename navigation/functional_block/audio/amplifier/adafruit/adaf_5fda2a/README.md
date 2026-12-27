@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio amplifier
 
+[Parent function](../../../../../../parts/functional_block_audio_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_audio_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Amplifier
+[example_0013 · Adafruit Crickit HAT](../../../../../../parts/functional_block_audio_amplifier/example/example_0013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_amplifier_adafruit_adaf_5fda2a](../../../../../../parts/functional_block_audio_amplifier_adafruit_adaf_5fda2a/README.md)
-
-[![Example from 5fda2a](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Crickit HAT · 5fda2a](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/README.md) | [B31](../../../../../../parts/oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current/oomp_normalized/presentation/functional_blocks.html#B31) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_amplifier_adafruit_adaf_5fda2a`
+<!-- block-examples:end -->

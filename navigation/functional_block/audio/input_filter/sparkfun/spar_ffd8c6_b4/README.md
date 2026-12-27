@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio input filter
 
+[Parent function](../../../../../../parts/functional_block_audio_input_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_input_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# LINEIN input
+[example_0012 · Spark Fun MP3 Breakout VS1033 D](../../../../../../parts/functional_block_audio_input_filter/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_input_filter_sparkfun_spar_ffd8c6_b4](../../../../../../parts/functional_block_audio_input_filter_sparkfun_spar_ffd8c6_b4/README.md)
-
-[![Example from ffd8c6](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MP3 Breakout VS1033 D · ffd8c6](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_input_filter_sparkfun_spar_ffd8c6_b4`
+<!-- block-examples:end -->

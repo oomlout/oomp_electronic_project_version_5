@@ -1,20 +1,37 @@
+<!-- block-examples:start -->
 # USB uart
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_communication_usb_uart/README.md)
+[functional_block](../../README.md) / [communication](../README.md) / [usb_uart](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[usb_uart](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/usb_uart)
+[Part record](../../../../parts/functional_block_communication_usb_uart/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**Example** · [Serial Basic CH340G · CH340G · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
+## [Examples · 6](../../../../parts/functional_block_communication_usb_uart/example/README.md)
 
-[<img src="../../../../parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · CH340G · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/index.html#dac161/B2)
+- [example_0001](../../../../parts/functional_block_communication_usb_uart/example/example_0001/README.md) · Adafruit Itsy Bitsy ESP32 · B11
+- [example_0002](../../../../parts/functional_block_communication_usb_uart/example/example_0002/README.md) · Adafruit CH9102 F · B8
+- [example_0003](../../../../parts/functional_block_communication_usb_uart/example/example_0003/README.md) · Red Board Edge · B57
+- [example_0004](../../../../parts/functional_block_communication_usb_uart/example/example_0004/README.md) · ESP8266 Thing Dev · B27
+- [example_0005](../../../../parts/functional_block_communication_usb_uart/example/example_0005/README.md) · ESP8266 Thing Dev 4 H · B27
+- [example_0006](../../../../parts/functional_block_communication_usb_uart/example/example_0006/README.md) · Base Block · B2
 
-## Explore
+## More specific functions
 
-| [Ch340c](ch340c/README.md) · Digital · 1 | [Ch340g](ch340g/README.md) · Digital · 1 | [Ft231xs](ft231xs/README.md) · Digital · 1 |
-| :---: | :---: | :---: |
-| [<img width="245" src="../../../../parts/functional_block_communication_usb_uart_ch340c_sparkfun_serial_basic_spar_d44969/oomp_normalized/presentation/layout_001_d44969.webp" alt="Serial Basic CH340C">](ch340c/README.md) | [<img width="245" src="../../../../parts/functional_block_communication_usb_uart_ch340g_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](ch340g/README.md) | [<img width="245" src="../../../../parts/functional_block_communication_usb_uart_ft231xs_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](ft231xs/README.md) |
-
-| [Ft231xs unresolved](ft231xs_unresolved/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../../../../parts/functional_block_communication_usb_uart_ft231xs_unresolved_sparkfun_xbee_explorer_spar_11697/oomp_normalized/presentation/layout_001_cd881f.webp" alt="XBee Explorer Dongle">](ft231xs_unresolved/README.md) |
-
+- [Ch340](ch340/README.md)
+- [Ch340c](ch340c/README.md)
+- [Ch340g](ch340g/README.md)
+- [Ch342](ch342/README.md)
+- [Ch343](ch343/README.md)
+- [Cp2102](cp2102/README.md)
+- [Cp2102n](cp2102n/README.md)
+- [Cp2103](cp2103/README.md)
+- [Cp2104](cp2104/README.md)
+- [Cp2105](cp2105/README.md)
+- [Cp210x](cp210x/README.md)
+- [Cy7c65213](cy7c65213/README.md)
+- [Ft230](ft230/README.md)
+- [Ft231](ft231/README.md)
+- [Ft231x](ft231x/README.md)
+- [Ft231xs](ft231xs/README.md)
+- [Ft231xs unresolved](ft231xs_unresolved/README.md)
+- [Ft232](ft232/README.md)
+<!-- block-examples:end -->

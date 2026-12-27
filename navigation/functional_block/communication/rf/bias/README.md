@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Bias
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [rf](../README.md) / [bias](README.md)
 
-[functional_block_communication_rf_bias](../../../../../parts/functional_block_communication_rf_bias/README.md)
+[Part record](../../../../../parts/functional_block_communication_rf_bias/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c3fda1](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_rf_bias/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [n RF9160 Thing Plus · c3fda1](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_rf_bias/example/example_0001/README.md) · n RF9160 Thing Plus · B2
+<!-- block-examples:end -->

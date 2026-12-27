@@ -1,7 +1,7 @@
+<!-- block-examples:start -->
+# Superseded example
 
+Previous ID · `functional_block_analog_rail_bias_sparkfun_spar_eea23a_b10`
 
-<!-- catalogue-blocks:start -->
-# Superseded proposal
-
-The current evidence no longer supports this assignment. See the [live inventory](../../../../../../report/functional_blocks/harvest/catalogue/parts.json).
-<!-- catalogue-blocks:end -->
+[Historical record](../../../../../../report/functional_blocks/harvest/catalogue/superseded.json) · [Functional blocks](../../../../README.md)
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery voltage sense
 
+[Parent function](../../../../../../parts/functional_block_battery_voltage_sense/README.md) · [All examples](../../../../../../parts/functional_block_battery_voltage_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Battery divider
+[example_0004 · Adafruit WICED Wi Fi Feather](../../../../../../parts/functional_block_battery_voltage_sense/example/example_0004/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_voltage_sense_adafruit_adaf_761f00](../../../../../../parts/functional_block_battery_voltage_sense_adafruit_adaf_761f00/README.md)
-
-[![Example from 761f00](../../../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit WICED Wi Fi Feather · 761f00](../../../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_voltage_sense_adafruit_adaf_761f00`
+<!-- block-examples:end -->

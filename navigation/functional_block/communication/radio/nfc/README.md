@@ -1,24 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Nfc
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [nfc](README.md)
 
-[functional_block_communication_radio_nfc](../../../../../parts/functional_block_communication_radio_nfc/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_nfc/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 1a6b8b](../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [st25dv](st25dv/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ST25 DV16 · 1a6b8b](../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Qwiic RFID Tag · 292f56](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_rfid_tag_st25_dv64_kc_qwiic_rfid_tag_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [St25dv](st25dv/README.md)
+<!-- block-examples:end -->

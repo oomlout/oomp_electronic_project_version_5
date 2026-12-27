@@ -1,23 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Cc bias
 
-**1 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb](../README.md) / [cc_bias](README.md)
 
-[functional_block_communication_usb_cc_bias](../../../../../parts/functional_block_communication_usb_cc_bias/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_cc_bias/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 52a5d4](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_usb_cc_bias/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CH552 type C Power Delivery · 52a5d4](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/README.md) | [B2](../../../../../parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_cc_bias/example/example_0001/README.md) · CH552 type C Power Delivery · B2
+- [example_0002](../../../../../parts/functional_block_communication_usb_cc_bias/example/example_0002/README.md) · CH552 type C Power Delivery · B3
+<!-- block-examples:end -->

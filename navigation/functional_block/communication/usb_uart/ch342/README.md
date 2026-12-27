@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ch342
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_uart](../README.md) / [ch342](README.md)
 
-[functional_block_communication_usb_uart_ch342](../../../../../parts/functional_block_communication_usb_uart_ch342/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_uart_ch342/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d81fcc](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_usb_uart_ch342/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · d81fcc](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/README.md) | [B28](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md) | [B17](../../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/presentation/functional_blocks.html#B17) | layout_001 | proposed |
-| [GNSS Flex Breakout · 440156](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md) | [B28](../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_uart_ch342/example/example_0001/README.md) · GNSS Flex Breakout · B28
+- [example_0002](../../../../../parts/functional_block_communication_usb_uart_ch342/example/example_0002/README.md) · SparkFun 9DoF IMU Breakout - IM19 · B17
+- [example_0003](../../../../../parts/functional_block_communication_usb_uart_ch342/example/example_0003/README.md) · SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) · B28
+<!-- block-examples:end -->

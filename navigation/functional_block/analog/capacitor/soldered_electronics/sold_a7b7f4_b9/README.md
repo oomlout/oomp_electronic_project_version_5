@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0712 · LSM9DS1TR IMU](../../../../../../parts/functional_block_analog_capacitor/example/example_0712/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_capacitor_soldered_electronics_sold_a7b7f4_b9](../../../../../../parts/functional_block_analog_capacitor_soldered_electronics_sold_a7b7f4_b9/README.md)
-
-[![Example from a7b7f4](../../../../../../parts/oomp_project_github_soldered_electronics_accelerometer_gyroscope_magnetometer_lsm9_ds1_tr_breakout_hardware_design_sensor_imu_lsm9ds1tr_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_soldered_electronics_accelerometer_gyroscope_magnetometer_lsm9_ds1_tr_breakout_hardware_design_sensor_imu_lsm9ds1tr_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [LSM9DS1TR IMU · a7b7f4](../../../../../../parts/oomp_project_github_soldered_electronics_accelerometer_gyroscope_magnetometer_lsm9_ds1_tr_breakout_hardware_design_sensor_imu_lsm9ds1tr_current/README.md) | [B9](../../../../../../parts/oomp_project_github_soldered_electronics_accelerometer_gyroscope_magnetometer_lsm9_ds1_tr_breakout_hardware_design_sensor_imu_lsm9ds1tr_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-| [LTR-507ALS Breakout · 059356](../../../../../../parts/oomp_project_github_soldered_electronics_digital_light_proximity_sensor_ltr_507_als_breakout_hardware_design_sensor_light_ltr507als_current/README.md) | [B7](../../../../../../parts/oomp_project_github_soldered_electronics_digital_light_proximity_sensor_ltr_507_als_breakout_hardware_design_sensor_light_ltr507als_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_soldered_electronics_sold_a7b7f4_b9`
+<!-- block-examples:end -->

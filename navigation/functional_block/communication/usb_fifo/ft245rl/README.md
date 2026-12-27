@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ft245rl
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_fifo](../README.md) / [ft245rl](README.md)
 
-[functional_block_communication_usb_fifo_ft245rl](../../../../../parts/functional_block_communication_usb_fifo_ft245rl/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_fifo_ft245rl/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c38e76](../../../../../parts/oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_fifo_ft245rl/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun FT245 Breakout · c38e76](../../../../../parts/oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_ft245_rl_breakout_spark_fun_ft245_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_fifo_ft245rl/example/example_0001/README.md) · Spark Fun FT245 Breakout · B1
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb filter
 
+[Parent function](../../../../../../parts/functional_block_communication_usb_filter/README.md) · [All examples](../../../../../../parts/functional_block_communication_usb_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb filter
+[example_0012 · Adafruit Trinket 3.3 V](../../../../../../parts/functional_block_communication_usb_filter/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_filter_adafruit_adaf_ca1156](../../../../../../parts/functional_block_communication_usb_filter_adafruit_adaf_ca1156/README.md)
-
-[![Example from ca1156](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Trinket 3.3 V · ca1156](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_trinket_pcb_adafruit_trinket_3_3_v_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_filter_adafruit_adaf_ca1156`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1454 · Spark Fun Qwiic Distance VL53 L4 CD](../../../../../../parts/functional_block_analog_rail_bias/example/example_1454/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_76ee3e](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_76ee3e/README.md)
-
-[![Example from 76ee3e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_distance_sensor_vl53_l4_cd_spark_fun_qwiic_distance_vl53_l4_cd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_distance_sensor_vl53_l4_cd_spark_fun_qwiic_distance_vl53_l4_cd_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Distance VL53 L4 CD · 76ee3e](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_distance_sensor_vl53_l4_cd_spark_fun_qwiic_distance_vl53_l4_cd_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_distance_sensor_vl53_l4_cd_spark_fun_qwiic_distance_vl53_l4_cd_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Qwiic Distance Sensor VL53 L1 X · 09e73e](../../../../../../parts/oomp_project_github_sparkfun_qwiic_distance_vl53_l1_x_qwiic_distance_sensor_vl53_l1_x_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_qwiic_distance_vl53_l1_x_qwiic_distance_sensor_vl53_l1_x_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_76ee3e`
+<!-- block-examples:end -->

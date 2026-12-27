@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0151 · Spark Fun Ambient Light Sensor VEML6030](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0151/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_363d95](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_363d95/README.md)
-
-[![Example from 363d95](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_sensor_veml6030_spark_fun_ambient_light_sensor_veml6030_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_sensor_veml6030_spark_fun_ambient_light_sensor_veml6030_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Ambient Light Sensor VEML6030 · 363d95](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_sensor_veml6030_spark_fun_ambient_light_sensor_veml6030_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_ambient_sensor_veml6030_spark_fun_ambient_light_sensor_veml6030_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_363d95`
+<!-- block-examples:end -->

@@ -1,29 +1,18 @@
+<!-- block-examples:start -->
+# Can bus
 
+[functional_block](../../README.md) / [communication](../README.md) / [can_bus](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../parts/functional_block_communication_can_bus/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**3 boards** · 6 examples · No ideal selected
+## [Examples · 1](../../../../parts/functional_block_communication_can_bus/example/README.md)
 
-[functional_block_communication_can_bus](../../../../parts/functional_block_communication_can_bus/README.md)
+- [example_0001](../../../../parts/functional_block_communication_can_bus/example/example_0001/README.md) · OBD II UART · B55
 
-[![Example from 772258](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [mcp2515](mcp2515/README.md)
-- [mcp2551](mcp2551/README.md)
-- [sparkfun](sparkfun/README.md)
-- [termination](termination/README.md)
-- [tja1051](tja1051/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus Feather Wing · 772258](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/README.md) | [B3](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B2](../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [OBD II UART · f478e0](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/README.md) | [B55](../../../../parts/oomp_project_github_sparkfun_obd_ii_uart_obd_ii_uart_current/oomp_normalized/presentation/functional_blocks.html#B55) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Mcp2515](mcp2515/README.md)
+- [Mcp2551](mcp2551/README.md)
+- [Termination](termination/README.md)
+- [Tja1051](tja1051/README.md)
+<!-- block-examples:end -->

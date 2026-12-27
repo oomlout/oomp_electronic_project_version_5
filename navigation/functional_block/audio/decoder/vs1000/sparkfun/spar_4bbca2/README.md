@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio decoder vs1000
 
+[Parent function](../../../../../../../parts/functional_block_audio_decoder_vs1000/README.md) · [All examples](../../../../../../../parts/functional_block_audio_decoder_vs1000/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Audio playback
+[example_0002 · Spark Fun Lil Soundie Audio Player](../../../../../../../parts/functional_block_audio_decoder_vs1000/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_decoder_vs1000_sparkfun_spar_4bbca2](../../../../../../../parts/functional_block_audio_decoder_vs1000_sparkfun_spar_4bbca2/README.md)
-
-[![Example from 4bbca2](../../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lil Soundie Audio Player · 4bbca2](../../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/README.md) | [B1](../../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_decoder_vs1000_sparkfun_spar_4bbca2`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_1370 · UDB5](../../../../../../parts/functional_block_analog_resistor/example/example_1370/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_f9d0af_b35](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_f9d0af_b35/README.md)
-
-[![Example from f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [UDB5 · f9d0af](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/README.md) | [B35](../../../../../../parts/oomp_project_github_sparkfun_udb5_udb5_current/oomp_normalized/presentation/functional_blocks.html#B35) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_f9d0af_b35`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0200 · Spark Fun Artemis Open Log](../../../../../../parts/functional_block_analog_transistor/example/example_0200/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_sparkfun_spar_3b0b72_b46](../../../../../../parts/functional_block_analog_transistor_sparkfun_spar_3b0b72_b46/README.md)
-
-[![Example from 3b0b72](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Artemis Open Log · 3b0b72](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/README.md) | [B46](../../../../../../parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/oomp_normalized/presentation/functional_blocks.html#B46) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_sparkfun_spar_3b0b72_b46`
+<!-- block-examples:end -->

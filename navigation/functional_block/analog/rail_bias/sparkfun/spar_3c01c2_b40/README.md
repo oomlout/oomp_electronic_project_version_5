@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1145 · Spark Fun LTE GNSS Breakout SARA R510 M8 S](../../../../../../parts/functional_block_analog_rail_bias/example/example_1145/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_3c01c2_b40](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_3c01c2_b40/README.md)
-
-[![Example from 3c01c2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B40](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B40) | layout_001 | proposed |
-| [Micro Mod Asset Tracker · f72512](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B49](../../../../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B49) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_3c01c2_b40`
+<!-- block-examples:end -->

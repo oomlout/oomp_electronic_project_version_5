@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pam8301
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [amplifier](../README.md) / [pam8301](README.md)
 
-[functional_block_audio_amplifier_pam8301](../../../../../parts/functional_block_audio_amplifier_pam8301/README.md)
+[Part record](../../../../../parts/functional_block_audio_amplifier_pam8301/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 16958c](../../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_audio_amplifier_pam8301/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Macro Pad 2040 · 16958c](../../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_amplifier_pam8301/example/example_0001/README.md) · Adafruit Macro Pad 2040 · B1
+<!-- block-examples:end -->

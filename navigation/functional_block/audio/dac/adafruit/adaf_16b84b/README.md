@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio dac
 
+[Parent function](../../../../../../parts/functional_block_audio_dac/README.md) · [All examples](../../../../../../parts/functional_block_audio_dac/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Stereo DAC
+[example_0001 · Adafruit PCM510x I2 S DAC](../../../../../../parts/functional_block_audio_dac/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_dac_adafruit_adaf_16b84b](../../../../../../parts/functional_block_audio_dac_adafruit_adaf_16b84b/README.md)
-
-[![Example from 16b84b](../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCM510x I2 S DAC · 16b84b](../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_pcm510x_i2_s_dac_pcb_adafruit_pcm510x_i2_s_dac_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_dac_adafruit_adaf_16b84b`
+<!-- block-examples:end -->

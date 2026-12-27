@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0084 · Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic](../../../../../../parts/functional_block_analog_diode/example/example_0084/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_406e63](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_406e63/README.md)
-
-[![Example from 406e63](../../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic · 406e63](../../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/README.md) | [B8](../../../../../../parts/oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_406e63`
+<!-- block-examples:end -->

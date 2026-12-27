@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart ch342
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_ch342/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_ch342/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ch342
+[example_0001 · GNSS Flex Breakout](../../../../../../../parts/functional_block_communication_usb_uart_ch342/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_ch342_sparkfun_spar_440156](../../../../../../../parts/functional_block_communication_usb_uart_ch342_sparkfun_spar_440156/README.md)
-
-[![Example from 440156](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [GNSS Flex Breakout · 440156](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md) | [B28](../../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_ch342_sparkfun_spar_440156`
+<!-- block-examples:end -->

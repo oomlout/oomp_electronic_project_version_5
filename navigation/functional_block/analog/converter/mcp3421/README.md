@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp3421
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [converter](../README.md) / [mcp3421](README.md)
 
-[functional_block_analog_converter_mcp3421](../../../../../parts/functional_block_analog_converter_mcp3421/README.md)
+[Part record](../../../../../parts/functional_block_analog_converter_mcp3421/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 037c7e](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_analog_converter_mcp3421/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MCP3421 ADC · 037c7e](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_mcp3421_18_bit_adc_pcb_adafruit_mcp3421_adc_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_converter_mcp3421/example/example_0001/README.md) · Adafruit MCP3421 ADC · B1
+<!-- block-examples:end -->

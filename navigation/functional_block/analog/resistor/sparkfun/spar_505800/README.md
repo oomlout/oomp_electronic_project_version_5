@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0718 · Sunny Buddy](../../../../../../parts/functional_block_analog_resistor/example/example_0718/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_505800](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_505800/README.md)
-
-[![Example from 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sunny Buddy · 505800](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_sunny_buddy_sunny_buddy_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_505800`
+<!-- block-examples:end -->

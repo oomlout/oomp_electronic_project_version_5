@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reference filter
+[example_0025 · Red Board](../../../../../../parts/functional_block_analog_reference_filter/example/example_0025/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_sparkfun_spar_ef4e7d](../../../../../../parts/functional_block_analog_reference_filter_sparkfun_spar_ef4e7d/README.md)
-
-[![Example from ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Red Board · ef4e7d](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/README.md) | [B13](../../../../../../parts/oomp_project_github_sparkfun_red_board_edge_red_board_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_sparkfun_spar_ef4e7d`
+<!-- block-examples:end -->

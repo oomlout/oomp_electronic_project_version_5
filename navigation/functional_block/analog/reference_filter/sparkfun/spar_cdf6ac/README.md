@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reference filter
+[example_0023 · Spark Fun Red Stick](../../../../../../parts/functional_block_analog_reference_filter/example/example_0023/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_sparkfun_spar_cdf6ac](../../../../../../parts/functional_block_analog_reference_filter_sparkfun_spar_cdf6ac/README.md)
-
-[![Example from cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Red Stick · cdf6ac](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B11](../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_sparkfun_spar_cdf6ac`
+<!-- block-examples:end -->

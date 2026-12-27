@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog multiplexer
 
+[Parent function](../../../../../../parts/functional_block_analog_multiplexer/README.md) · [All examples](../../../../../../parts/functional_block_analog_multiplexer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Multiplexer
+[example_0011 · Spark Fun RTK Express](../../../../../../parts/functional_block_analog_multiplexer/example/example_0011/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_multiplexer_sparkfun_spar_e8310f](../../../../../../parts/functional_block_analog_multiplexer_sparkfun_spar_e8310f/README.md)
-
-[![Example from e8310f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun RTK Express · e8310f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/README.md) | [B28](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_rtk_express_spark_fun_rtk_express_current/oomp_normalized/presentation/functional_blocks.html#B28) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_multiplexer_sparkfun_spar_e8310f`
+<!-- block-examples:end -->

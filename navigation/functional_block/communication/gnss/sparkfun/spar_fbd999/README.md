@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication gnss
 
+[Parent function](../../../../../../parts/functional_block_communication_gnss/README.md) · [All examples](../../../../../../parts/functional_block_communication_gnss/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Gnss
+[example_0029 · SparkFun Timing GNSS Breakout - mosaic-T](../../../../../../parts/functional_block_communication_gnss/example/example_0029/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_gnss_sparkfun_spar_fbd999](../../../../../../parts/functional_block_communication_gnss_sparkfun_spar_fbd999/README.md)
-
-[![Example from fbd999](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Timing GNSS Breakout - mosaic-T · fbd999](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/README.md) | [B21](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_gnss_sparkfun_spar_fbd999`
+<!-- block-examples:end -->

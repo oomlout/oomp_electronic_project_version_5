@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0729 · Spark Fun Si4707 Breakout](../../../../../../parts/functional_block_analog_resistor/example/example_0729/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_sparkfun_spar_55f248_b9](../../../../../../parts/functional_block_analog_resistor_sparkfun_spar_55f248_b9/README.md)
-
-[![Example from 55f248](../../../../../../parts/oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Si4707 Breakout · 55f248](../../../../../../parts/oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_sparkfun_spar_55f248_b9`
+<!-- block-examples:end -->

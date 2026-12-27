@@ -39,7 +39,8 @@ def _headers(path,mtime,size):
 
 def working(query: str="", board: str="", pattern: str="", category: str="",
             part: str="", offset: int=0, limit: int=10, status: str="", header_type: str="") -> dict:
-    """Find published circuit examples by words, board ID, pattern prefix, role category or exact module ID.
+    """Find published circuit examples by words, board ID, pattern prefix, role category, function ID or legacy design ID.
+    Use functional_block and example_path to find the parent and its numbered example.
     Returns references, nets, layout, analysis path and catalogue_status. Filter status by complete,
     partial, staged or pilot. board_review can report non-electrical or blocked even with no blocks.
     Set header_type to an exact function such as i2c, spi, uart, supply_control, gpio or unresolved.
@@ -74,6 +75,11 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
     if catalogue.exists():
         stat=catalogue.stat()
         rows.extend(_shard(catalogue,stat.st_mtime_ns,stat.st_size))
+    registry=ROOT/'config/functional_blocks/example_numbers.json'
+    aliases={}
+    if registry.is_file():
+        info=registry.stat()
+        aliases=_shard(registry,info.st_mtime_ns,info.st_size)
     matches=[]
     tokens=query.casefold().split()
     selected=decisions.get(key) or pilots.get(board)
@@ -84,7 +90,12 @@ def working(query: str="", board: str="", pattern: str="", category: str="",
     for row in rows:
         if board and board not in (row['board'],row['project']):
             continue
-        if part and row['part']!=part:
+        address=aliases.get(row['part'])
+        if address:
+            family,_,example=address.split('/')
+            row=dict(row,functional_block=family,example=example,
+                     example_path='parts/'+address+'/README.md')
+        if part and part not in (row['part'],row.get('functional_block'),address,row.get('example_path')):
             continue
         if category and row['category']!=category.lower():
             continue

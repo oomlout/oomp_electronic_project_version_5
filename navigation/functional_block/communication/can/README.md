@@ -1,32 +1,16 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Can
 
-**5 boards** · 10 examples · No ideal selected
+[functional_block](../../README.md) / [communication](../README.md) / [can](README.md)
 
-[functional_block_communication_can](../../../../parts/functional_block_communication_can/README.md)
+[Part record](../../../../parts/functional_block_communication_can/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 468122](../../../../parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## More specific functions
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [controller](controller/README.md)
-- [mcp2515](mcp2515/README.md)
-- [mcp25625](mcp25625/README.md)
-- [split_termination](split_termination/README.md)
-- [termination](termination/README.md)
-- [transceiver](transceiver/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Pal Breakout · 468122](../../../../parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit CAN Bus BFF · d66458](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit Pi Cowbell CAN Bus · 411239](../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_pi_cowbell_can_bus_pcb_adafruit_pi_cowbell_can_bus_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-| [Adafruit Feather M4 Express CAN · abf90f](../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) | [B2](../../../../parts/oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit RP2040 CAN Bus Feather · 02a790](../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/README.md) | [B33](../../../../parts/oomp_project_github_adafruit_adafruit_rp2040_can_bus_feather_pcb_adafruit_rp2040_can_bus_feather_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Controller](controller/README.md)
+- [Mcp2515](mcp2515/README.md)
+- [Mcp25625](mcp25625/README.md)
+- [Split termination](split_termination/README.md)
+- [Termination](termination/README.md)
+- [Transceiver](transceiver/README.md)
+<!-- block-examples:end -->

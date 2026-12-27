@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output filter
 
+[Parent function](../../../../../../parts/functional_block_audio_output_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_output_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output leg 4
+[example_0017 · Adafruit MAX9744](../../../../../../parts/functional_block_audio_output_filter/example/example_0017/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_filter_adafruit_adaf_b32588_b7](../../../../../../parts/functional_block_audio_output_filter_adafruit_adaf_b32588_b7/README.md)
-
-[![Example from b32588](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX9744 · b32588](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_max9744_amplifier_pcb_adafruit_max9744_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_filter_adafruit_adaf_b32588_b7`
+<!-- block-examples:end -->

@@ -1,5 +1,7 @@
 # Functional blocks
 
+[Browse functions and numbered examples](../../parts/functional_block/README.md) · [Rebuild and verify](examples/README.md). The ten-board pilot library below retains source identities for regression checks.
+
 Find a design by function in the [local parts library](../../functional_block_parts/README.md). The [ten-board collection](../../report/functional_blocks/README.md) pairs schematic excerpts with routed boards. These AI-assisted interpretations are for design research. Verify hardware, component ratings and jumper states separately.
 
 ## Rebuild

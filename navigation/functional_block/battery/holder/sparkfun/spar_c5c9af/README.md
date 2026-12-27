@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery holder
 
+[Parent function](../../../../../../parts/functional_block_battery_holder/README.md) · [All examples](../../../../../../parts/functional_block_battery_holder/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Cell pair
+[example_0005 · Gram Piano](../../../../../../parts/functional_block_battery_holder/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_holder_sparkfun_spar_c5c9af](../../../../../../parts/functional_block_battery_holder_sparkfun_spar_c5c9af/README.md)
-
-[![Example from c5c9af](../../../../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Gram Piano · c5c9af](../../../../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_gram_piano_gram_piano_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_holder_sparkfun_spar_c5c9af`
+<!-- block-examples:end -->

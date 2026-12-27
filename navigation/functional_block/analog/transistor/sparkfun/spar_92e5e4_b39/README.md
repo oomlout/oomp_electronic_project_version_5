@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0267 · Digital Sandbox](../../../../../../parts/functional_block_analog_transistor/example/example_0267/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_sparkfun_spar_92e5e4_b39](../../../../../../parts/functional_block_analog_transistor_sparkfun_spar_92e5e4_b39/README.md)
-
-[![Example from 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B39](../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B39) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_sparkfun_spar_92e5e4_b39`
+<!-- block-examples:end -->

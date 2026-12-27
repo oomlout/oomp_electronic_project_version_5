@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1678 · Xbee shield](../../../../../../parts/functional_block_analog_capacitor/example/example_1678/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_dcfccf](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_dcfccf/README.md)
-
-[![Example from dcfccf](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Xbee shield · dcfccf](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/README.md) | [B9](../../../../../../parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_dcfccf`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery coin cell
 
+[Parent function](../../../../../../parts/functional_block_battery_coin_cell/README.md) · [All examples](../../../../../../parts/functional_block_battery_coin_cell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coin cell
+[example_0003 · Adafruit PA1010 D Mini GPS](../../../../../../parts/functional_block_battery_coin_cell/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_coin_cell_adafruit_adaf_252cb3](../../../../../../parts/functional_block_battery_coin_cell_adafruit_adaf_252cb3/README.md)
-
-[![Example from 252cb3](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PA1010 D Mini GPS · 252cb3](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pa1010_d_mini_gps_pcb_adafruit_pa1010_d_mini_gps_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_coin_cell_adafruit_adaf_252cb3`
+<!-- block-examples:end -->

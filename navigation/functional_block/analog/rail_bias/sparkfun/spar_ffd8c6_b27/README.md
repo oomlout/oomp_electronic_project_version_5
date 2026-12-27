@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_2235 · Spark Fun MP3 Breakout VS1033 D](../../../../../../parts/functional_block_analog_rail_bias/example/example_2235/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_ffd8c6_b27](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_ffd8c6_b27/README.md)
-
-[![Example from ffd8c6](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MP3 Breakout VS1033 D · ffd8c6](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/README.md) | [B27](../../../../../../parts/oomp_project_github_sparkfun_mp3_breakout_vs1033_d_spark_fun_mp3_breakout_vs1033_d_current/oomp_normalized/presentation/functional_blocks.html#B27) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_ffd8c6_b27`
+<!-- block-examples:end -->

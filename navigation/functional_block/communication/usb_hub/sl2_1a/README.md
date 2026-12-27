@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sl2 1a
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [usb_hub](../README.md) / [sl2_1a](README.md)
 
-[functional_block_communication_usb_hub_sl2_1a](../../../../../parts/functional_block_communication_usb_hub_sl2_1a/README.md)
+[Part record](../../../../../parts/functional_block_communication_usb_hub_sl2_1a/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from fad230](../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_usb_hub_sl2_1a/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [electrolama](electrolama/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../../../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B10](../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_usb_hub_sl2_1a/example/example_0001/README.md) · pt1 · B10
+<!-- block-examples:end -->

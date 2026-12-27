@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp25625
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [can](../README.md) / [mcp25625](README.md)
 
-[functional_block_communication_can_mcp25625](../../../../../parts/functional_block_communication_can_mcp25625/README.md)
+[Part record](../../../../../parts/functional_block_communication_can_mcp25625/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from d66458](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_can_mcp25625/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus BFF · d66458](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_bff_pcb_adafruit_can_bus_bff_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_can_mcp25625/example/example_0001/README.md) · Adafruit CAN Bus BFF · B6
+<!-- block-examples:end -->

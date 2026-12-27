@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0099 · SMT Datalogger Shield Rev B](../../../../../../parts/functional_block_analog_resistor/example/example_0099/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_20dabe](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_20dabe/README.md)
-
-[![Example from 20dabe](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SMT Datalogger Shield Rev B · 20dabe](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_b_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [SMT Datalogger Shield Rev C · 74b4f3](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/README.md) | [B9](../../../../../../parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/oomp_normalized/presentation/functional_blocks.html#B9) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_20dabe`
+<!-- block-examples:end -->

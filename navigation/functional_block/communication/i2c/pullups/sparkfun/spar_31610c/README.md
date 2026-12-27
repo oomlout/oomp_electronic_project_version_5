@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Bus pull-ups
+[example_0144 · Qwiic Scale](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0144/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_31610c](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_31610c/README.md)
-
-[![Example from 53c111](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic Scale · 53c111](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/README.md) | [B4](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_scale_qwiic_scale_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_31610c`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0070 · CCS811](../../../../../../parts/functional_block_analog_diode/example/example_0070/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_2b98c6](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_2b98c6/README.md)
-
-[![Example from 2b98c6](../../../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [CCS811 · 2b98c6](../../../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/README.md) | [B6](../../../../../../parts/oomp_project_github_adafruit_adafruit_ccs811_breakout_pcb_ccs811_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_2b98c6`
+<!-- block-examples:end -->

@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Battery fuel gauge
 
+[Parent function](../../../../../../parts/functional_block_battery_fuel_gauge/README.md) · [All examples](../../../../../../parts/functional_block_battery_fuel_gauge/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Fuel gauge
+[example_0011 · SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE)](../../../../../../parts/functional_block_battery_fuel_gauge/example/example_0011/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_battery_fuel_gauge_sparkfun_spar_087d07](../../../../../../parts/functional_block_battery_fuel_gauge_sparkfun_spar_087d07/README.md)
-
-[![Example from 087d07](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE) · 087d07](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md) | [B60](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/presentation/functional_blocks.html#B60) | layout_001 | proposed |
-| [SparkFun IoT RedBoard - ESP32-P4 (PoE) · 61f093](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/README.md) | [B63](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/presentation/functional_blocks.html#B63) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_fuel_gauge_sparkfun_spar_087d07`
+<!-- block-examples:end -->

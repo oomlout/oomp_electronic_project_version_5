@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery coin cell
 
+[Parent function](../../../../../../parts/functional_block_battery_coin_cell/README.md) · [All examples](../../../../../../parts/functional_block_battery_coin_cell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coin cell
+[example_0037 · Sparkfun Adjustable Li Po Charger](../../../../../../parts/functional_block_battery_coin_cell/example/example_0037/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_coin_cell_sparkfun_spar_d98f4f](../../../../../../parts/functional_block_battery_coin_cell_sparkfun_spar_d98f4f/README.md)
-
-[![Example from d98f4f](../../../../../../parts/oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Sparkfun Adjustable Li Po Charger · d98f4f](../../../../../../parts/oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_adjustable_lipo_charger_sparkfun_adjustable_li_po_charger_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_coin_cell_sparkfun_spar_d98f4f`
+<!-- block-examples:end -->

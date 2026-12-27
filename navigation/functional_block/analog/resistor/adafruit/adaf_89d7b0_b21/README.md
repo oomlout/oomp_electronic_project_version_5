@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0204 · Adafruit Metro RP2040](../../../../../../parts/functional_block_analog_resistor/example/example_0204/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_resistor_adafruit_adaf_89d7b0_b21](../../../../../../parts/functional_block_analog_resistor_adafruit_adaf_89d7b0_b21/README.md)
-
-[![Example from 89d7b0](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2040_pcb_adafruit_metro_rp2040_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2040_pcb_adafruit_metro_rp2040_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Metro RP2040 · 89d7b0](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2040_pcb_adafruit_metro_rp2040_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2040_pcb_adafruit_metro_rp2040_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_001 | proposed |
-| [Adafruit Metro RP2350 · 001761](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/README.md) | [B30](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_rp2350_pcb_adafruit_metro_rp2350_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_adafruit_adaf_89d7b0_b21`
+<!-- block-examples:end -->

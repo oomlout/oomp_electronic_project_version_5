@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c termination
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_termination/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_termination/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# DSCL termination
+[example_0003 · Spark Fun Qwiic Bus Endpoint](../../../../../../../parts/functional_block_communication_i2c_termination/example/example_0003/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_termination_sparkfun_spar_af47ff](../../../../../../../parts/functional_block_communication_i2c_termination_sparkfun_spar_af47ff/README.md)
-
-[![Example from af47ff](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Bus Endpoint · af47ff](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_bus_end_point_spark_fun_qwiic_bus_endpoint_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_termination_sparkfun_spar_af47ff`
+<!-- block-examples:end -->

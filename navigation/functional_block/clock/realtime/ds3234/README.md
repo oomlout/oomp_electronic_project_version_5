@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Ds3234
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [clock](../../README.md) / [realtime](../README.md) / [ds3234](README.md)
 
-[functional_block_clock_realtime_ds3234](../../../../../parts/functional_block_clock_realtime_ds3234/README.md)
+[Part record](../../../../../parts/functional_block_clock_realtime_ds3234/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 246972](../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_clock_realtime_ds3234/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Dead On RTC DS3234 Breakout · 246972](../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_dead_on_rtc_dead_on_rtc_ds3234_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_clock_realtime_ds3234/example/example_0001/README.md) · Dead On RTC DS3234 Breakout · B1
+<!-- block-examples:end -->

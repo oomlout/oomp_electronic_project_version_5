@@ -1,28 +1,7 @@
+<!-- block-examples:start -->
+# Analog rc filter differential
 
+[Parent function](../../../../../../parts/functional_block_analog_rc_filter_differential/README.md) · [All examples](../../../../../../parts/functional_block_analog_rc_filter_differential/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Adafruit
-
-**3 boards** · 4 examples · No ideal selected
-
-[functional_block_analog_rc_filter_differential_adafruit](../../../../../../parts/functional_block_analog_rc_filter_differential_adafruit/README.md)
-
-[![Example from 90b439](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adaf_63ac24](adaf_63ac24/README.md)
-- [adaf_63ac24_b4](adaf_63ac24_b4/README.md)
-- [adaf_8afcd2](adaf_8afcd2/README.md)
-- [adaf_90b439](adaf_90b439/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit MAX31856 · 90b439](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_max31856_pcb_adafruit_max31856_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Adafruit HX711 ADC Breakout · 63ac24](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/README.md) | [B3](../../../../../../parts/oomp_project_github_adafruit_adafruit_hx711_24_bit_adc_pcb_adafruit_hx711_adc_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit NAU7802 Breakout · 8afcd2](../../../../../../parts/oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_nau7802_pcb_adafruit_nau7802_breakout_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rc_filter_differential_adafruit`
+<!-- block-examples:end -->

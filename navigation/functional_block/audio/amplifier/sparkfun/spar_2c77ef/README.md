@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio amplifier
 
+[Parent function](../../../../../../parts/functional_block_audio_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_audio_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Mic preamplifier
+[example_0040 · Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1](../../../../../../parts/functional_block_audio_amplifier/example/example_0040/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_amplifier_sparkfun_spar_2c77ef](../../../../../../parts/functional_block_audio_amplifier_sparkfun_spar_2c77ef/README.md)
-
-[![Example from 2c77ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Analog MEMS Microphone Breakout SPH8878 LR5 H 1 · 2c77ef](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_spark_fun_analog_mems_microphone_breakout_sph8878_lr5_h_1_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_amplifier_sparkfun_spar_2c77ef`
+<!-- block-examples:end -->

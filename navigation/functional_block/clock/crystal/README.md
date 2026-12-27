@@ -1,16 +1,20 @@
+<!-- block-examples:start -->
 # Crystal
 
-[Up one level](../README.md) · [Module record](../../../../parts/functional_block_clock_crystal/README.md)
+[functional_block](../../README.md) / [clock](../README.md) / [crystal](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[clock](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock)\_[crystal](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/clock/crystal)
+[Part record](../../../../parts/functional_block_clock_crystal/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-**Example** · [Serial Basic CH340G · 12 MHz clock · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
+## [Examples · 199](../../../../parts/functional_block_clock_crystal/example/README.md)
 
-[<img src="../../../../parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" width="520" alt="Serial Basic CH340G · 12 MHz clock · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/index.html#dac161/B7)
+- [example_0001](../../../../parts/functional_block_clock_crystal/example/example_0001/README.md) · Adafruit Metro RP2350 · B32
+- [example_0002](../../../../parts/functional_block_clock_crystal/example/example_0002/README.md) · Adafruit RP2040 CAN Bus Feather · B30
+- [example_0003](../../../../parts/functional_block_clock_crystal/example/example_0003/README.md) · feather five · B46
+- [example_0004](../../../../parts/functional_block_clock_crystal/example/example_0004/README.md) · Adafruit Feather RP2040 Scorpio · B22
+- [example_0005](../../../../parts/functional_block_clock_crystal/example/example_0005/README.md) · USB Boarduino 2.0 · B2
+- [example_0006](../../../../parts/functional_block_clock_crystal/example/example_0006/README.md) · picodvi · B40
 
-## Explore
+## More specific functions
 
-| [12 mhz](12_mhz/README.md) · Digital · 1 |
-| :---: |
-| [<img width="245" src="../../../../parts/functional_block_clock_crystal_12_mhz_sparkfun_serial_basic_spar_14050/oomp_normalized/presentation/layout_001_dac161.webp" alt="Serial Basic CH340G">](12_mhz/README.md) |
-
+- [12 mhz](12_mhz/README.md)
+<!-- block-examples:end -->

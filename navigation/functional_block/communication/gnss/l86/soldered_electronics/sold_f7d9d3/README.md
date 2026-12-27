@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication gnss l86
 
+[Parent function](../../../../../../../parts/functional_block_communication_gnss_l86/README.md) · [All examples](../../../../../../../parts/functional_block_communication_gnss_l86/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# L86
+[example_0002 · L86-M33 GNSS](../../../../../../../parts/functional_block_communication_gnss_l86/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_gnss_l86_soldered_electronics_sold_f7d9d3](../../../../../../../parts/functional_block_communication_gnss_l86_soldered_electronics_sold_f7d9d3/README.md)
-
-[![Example from f7d9d3](../../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [L86-M33 GNSS · f7d9d3](../../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/README.md) | [B10](../../../../../../../parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_gnss_l86_soldered_electronics_sold_f7d9d3`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart ft232
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_ft232/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_ft232/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ft232
+[example_0015 · Digital Sandbox](../../../../../../../parts/functional_block_communication_usb_uart_ft232/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_ft232_sparkfun_spar_92e5e4](../../../../../../../parts/functional_block_communication_usb_uart_ft232_sparkfun_spar_92e5e4/README.md)
-
-[![Example from 92e5e4](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Digital Sandbox · 92e5e4](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/README.md) | [B42](../../../../../../../parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/oomp_normalized/presentation/functional_blocks.html#B42) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_ft232_sparkfun_spar_92e5e4`
+<!-- block-examples:end -->

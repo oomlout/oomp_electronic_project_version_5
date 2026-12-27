@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Address translator
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [i2c](../README.md) / [address_translator](README.md)
 
-[functional_block_communication_i2c_address_translator](../../../../../parts/functional_block_communication_i2c_address_translator/README.md)
+[Part record](../../../../../parts/functional_block_communication_i2c_address_translator/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from c66af0](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_i2c_address_translator/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit LTC4316 · c66af0](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_i2c_address_translator/example/example_0001/README.md) · Adafruit LTC4316 · B8
+<!-- block-examples:end -->

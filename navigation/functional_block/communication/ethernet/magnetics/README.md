@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Magnetics
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [ethernet](../README.md) / [magnetics](README.md)
 
-[functional_block_communication_ethernet_magnetics](../../../../../parts/functional_block_communication_ethernet_magnetics/README.md)
+[Part record](../../../../../parts/functional_block_communication_ethernet_magnetics/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from faafa7](../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_ethernet_magnetics/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [SparkFun Ethernet Adapter for Teensy · faafa7](../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_spark_fun_teensy_ethernet_adapter_teensy_ethernet_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_ethernet_magnetics/example/example_0001/README.md) · SparkFun Ethernet Adapter for Teensy · B1
+<!-- block-examples:end -->

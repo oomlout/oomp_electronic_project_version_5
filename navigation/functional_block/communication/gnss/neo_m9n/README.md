@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Neo m9n
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [gnss](../README.md) / [neo_m9n](README.md)
 
-[functional_block_communication_gnss_neo_m9n](../../../../../parts/functional_block_communication_gnss_neo_m9n/README.md)
+[Part record](../../../../../parts/functional_block_communication_gnss_neo_m9n/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 12e84b](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_gnss_neo_m9n/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun GPS NEO M9 N ANT · 12e84b](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/README.md) | [B15](../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_ant_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_gnss_neo_m9n/example/example_0001/README.md) · Spark Fun GPS NEO M9 N ANT · B15
+<!-- block-examples:end -->

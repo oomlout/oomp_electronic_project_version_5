@@ -1,31 +1,18 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Infrared
 
-**6 boards** · 8 examples · No ideal selected
+[functional_block](../../README.md) / [communication](../README.md) / [infrared](README.md)
 
-[functional_block_communication_infrared](../../../../parts/functional_block_communication_infrared/README.md)
+[Part record](../../../../parts/functional_block_communication_infrared/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from b685e6](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../parts/functional_block_communication_infrared/example/README.md)
 
-[Parent category](../README.md)
+- [example_0001](../../../../parts/functional_block_communication_infrared/example/example_0001/README.md) · Adafruit Sparkle Motion Stick · B8
+- [example_0002](../../../../parts/functional_block_communication_infrared/example/example_0002/README.md) · esp8266 ir blaster · B7
+- [example_0003](../../../../parts/functional_block_communication_infrared/example/example_0003/README.md) · Spark Fun Roshamglo · B11
 
-### Subcategories
+## More specific functions
 
-- [adafruit](adafruit/README.md)
-- [receiver](receiver/README.md)
-- [sparkfun](sparkfun/README.md)
-- [transmitter](transmitter/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Infrared IR Remote Transceiver · b685e6](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_transceiver_adafruit_infrared_ir_remote_transceiver_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Spark Fun Roshamglo · f3be7c](../../../../parts/oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/README.md) | [B11](../../../../parts/oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [esp8266 ir blaster · 2e3b1e](../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-| [Adafruit Sparkle Motion Stick · 6a95c0](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_stick_pcb_adafruit_sparkle_motion_stick_current/README.md) | [B8](../../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_stick_pcb_adafruit_sparkle_motion_stick_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-| [IR STEMMA LED Emitter · 120f10](../../../../parts/oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/README.md) | [B1](../../../../parts/oomp_project_github_adafruit_adafruit_high_power_infrared_led_emitter_pcb_ir_stemma_led_emitter_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-| [Adafruit Infrared IR Remote Receiver · 663666](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/README.md) | [B5](../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [Receiver](receiver/README.md)
+- [Transmitter](transmitter/README.md)
+<!-- block-examples:end -->

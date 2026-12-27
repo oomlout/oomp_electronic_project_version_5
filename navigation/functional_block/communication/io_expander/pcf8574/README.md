@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Pcf8574
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [io_expander](../README.md) / [pcf8574](README.md)
 
-[functional_block_communication_io_expander_pcf8574](../../../../../parts/functional_block_communication_io_expander_pcf8574/README.md)
+[Part record](../../../../../parts/functional_block_communication_io_expander_pcf8574/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from aedf2a](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_io_expander_pcf8574/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit PCF8574 QT · aedf2a](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_pcf8574_pcb_adafruit_pcf8574_qt_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_io_expander_pcf8574/example/example_0001/README.md) · Adafruit PCF8574 QT · B4
+<!-- block-examples:end -->

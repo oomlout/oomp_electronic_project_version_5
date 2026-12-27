@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_1001 · Spark Fun MAX3232 Breakout](../../../../../../parts/functional_block_analog_capacitor/example/example_1001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_sparkfun_spar_409e78](../../../../../../parts/functional_block_analog_capacitor_sparkfun_spar_409e78/README.md)
-
-[![Example from 409e78](../../../../../../parts/oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun MAX3232 Breakout · 409e78](../../../../../../parts/oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_max3232_breakout_spark_fun_max3232_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_sparkfun_spar_409e78`
+<!-- block-examples:end -->

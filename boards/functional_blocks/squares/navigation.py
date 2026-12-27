@@ -156,6 +156,9 @@ def main():
         changed += store(folder / "README.md", "\n".join(lines))
     changed += store(DOCS / "README.md", "\n".join(landing) + "\n")
     for path, hits in paths.items():
+        if path[0] == "functional_block":
+            # Numbered examples and their navigation have a separate owner.
+            continue
         k, b = min(
             hits,
             key=lambda v: FEATURED.index(v[0]) if v[0] in FEATURED else len(FEATURED),

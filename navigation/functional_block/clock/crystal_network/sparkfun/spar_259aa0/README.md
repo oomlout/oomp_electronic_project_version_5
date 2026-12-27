@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal network
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal_network/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Radar clock
+[example_0015 · A111 Pulsed Radar Breakout](../../../../../../parts/functional_block_clock_crystal_network/example/example_0015/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_network_sparkfun_spar_259aa0](../../../../../../parts/functional_block_clock_crystal_network_sparkfun_spar_259aa0/README.md)
-
-[![Example from 259aa0](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [A111 Pulsed Radar Breakout · 259aa0](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_pulsed_radar_breakout_a111_a111_pulsed_radar_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_network_sparkfun_spar_259aa0`
+<!-- block-examples:end -->

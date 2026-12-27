@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog shunt reference tl431
 
+[Parent function](../../../../../../../parts/functional_block_analog_shunt_reference_tl431/README.md) · [All examples](../../../../../../../parts/functional_block_analog_shunt_reference_tl431/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Shunt reference
+[example_0001 · AD8495 Breakout](../../../../../../../parts/functional_block_analog_shunt_reference_tl431/example/example_0001/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_shunt_reference_tl431_soldered_electronics_sold_25e881](../../../../../../../parts/functional_block_analog_shunt_reference_tl431_soldered_electronics_sold_25e881/README.md)
-
-[![Example from 25e881](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AD8495 Breakout · 25e881](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_soldered_electronics_thermocouple_sensor_ad8495_breakout_hardware_design_sensor_thermocouple_ad8495_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_shunt_reference_tl431_soldered_electronics_sold_25e881`
+<!-- block-examples:end -->

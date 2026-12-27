@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb filter
 
+[Parent function](../../../../../../parts/functional_block_communication_usb_filter/README.md) · [All examples](../../../../../../parts/functional_block_communication_usb_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Usb filter
+[example_0014 · Adafruit Mini POV4 Kit](../../../../../../parts/functional_block_communication_usb_filter/example/example_0014/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_filter_adafruit_adaf_eb4900](../../../../../../parts/functional_block_communication_usb_filter_adafruit_adaf_eb4900/README.md)
-
-[![Example from eb4900](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Mini POV4 Kit · eb4900](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_mini_pov4_kit_adafruit_mini_pov4_kit_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_filter_adafruit_adaf_eb4900`
+<!-- block-examples:end -->

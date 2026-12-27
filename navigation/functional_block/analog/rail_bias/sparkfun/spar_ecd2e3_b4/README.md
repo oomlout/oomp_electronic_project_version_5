@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_2013 · Spark Fun Opto Isolator Breakout](../../../../../../parts/functional_block_analog_rail_bias/example/example_2013/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_ecd2e3_b4](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_ecd2e3_b4/README.md)
-
-[![Example from ecd2e3](../../../../../../parts/oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Opto Isolator Breakout · ecd2e3](../../../../../../parts/oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_opto_isolator_breakout_spark_fun_opto_isolator_breakout_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_ecd2e3_b4`
+<!-- block-examples:end -->

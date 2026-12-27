@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charger
 
+[Parent function](../../../../../../parts/functional_block_battery_charger/README.md) · [All examples](../../../../../../parts/functional_block_battery_charger/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Charge control
+[example_0051 · Spark Fun ESP8266 Thinga](../../../../../../parts/functional_block_battery_charger/example/example_0051/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charger_sparkfun_spar_b75af0](../../../../../../parts/functional_block_battery_charger_sparkfun_spar_b75af0/README.md)
-
-[![Example from b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun ESP8266 Thinga · b75af0](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/README.md) | [B1](../../../../../../parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charger_sparkfun_spar_b75af0`
+<!-- block-examples:end -->

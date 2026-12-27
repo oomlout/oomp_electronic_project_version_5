@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Isd1932
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [player](../README.md) / [isd1932](README.md)
 
-[functional_block_audio_player_isd1932](../../../../../parts/functional_block_audio_player_isd1932/README.md)
+[Part record](../../../../../parts/functional_block_audio_player_isd1932/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b15875](../../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_audio_player_isd1932/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ISD1932 Breakout · b15875](../../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md) | [B1](../../../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_player_isd1932/example/example_0001/README.md) · ISD1932 Breakout · B1
+<!-- block-examples:end -->

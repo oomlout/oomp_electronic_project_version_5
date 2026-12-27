@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication i2c pullups
 
+[Parent function](../../../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [All examples](../../../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# A4 and A5 bias
+[example_0233 · Pro Mini Candy](../../../../../../../parts/functional_block_communication_i2c_pullups/example/example_0233/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_i2c_pullups_sparkfun_spar_8682bf](../../../../../../../parts/functional_block_communication_i2c_pullups_sparkfun_spar_8682bf/README.md)
-
-[![Example from 8682bf](../../../../../../../parts/oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Pro Mini Candy · 8682bf](../../../../../../../parts/oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/README.md) | [B2](../../../../../../../parts/oomp_project_github_sparkfun_pro_mini_candy_pro_mini_candy_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_i2c_pullups_sparkfun_spar_8682bf`
+<!-- block-examples:end -->

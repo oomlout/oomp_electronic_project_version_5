@@ -1,16 +1,12 @@
+<!-- block-examples:start -->
 # Xbee
 
-[Up one level](../README.md) · [Module record](../../../../../parts/functional_block_communication_radio_xbee/README.md)
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [xbee](README.md)
 
-**Digital** · [functional_block](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block)\_[communication](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication)\_[radio](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/radio)\_[xbee](https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/functional_block/communication/radio/xbee)
+[Part record](../../../../../parts/functional_block_communication_radio_xbee/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**Example** · [XBee Explorer USB · XBee socket · layout_001](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
+## [Examples · 2](../../../../../parts/functional_block_communication_radio_xbee/example/README.md)
 
-[<img src="../../../../../parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" width="520" alt="XBee Explorer USB · XBee socket · layout_001">](https://oomlout.github.io/oomp_electronic_project_version_5/parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/index.html#ab2406/B4)
-
-## Explore
-
-| [Sparkfun](sparkfun/README.md) · Digital · 2 |
-| :---: |
-| [<img width="245" src="../../../../../parts/functional_block_communication_radio_xbee_sparkfun_xbee_explorer_spar_11812/oomp_normalized/presentation/layout_001_ab2406.webp" alt="XBee Explorer USB">](sparkfun/README.md) |
-
+- [example_0001](../../../../../parts/functional_block_communication_radio_xbee/example/example_0001/README.md) · Lily Pad XBee · B4
+- [example_0002](../../../../../parts/functional_block_communication_radio_xbee/example/example_0002/README.md) · XBee Explorer USB · B4
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sim808
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [cellular](../README.md) / [sim808](README.md)
 
-[functional_block_communication_cellular_sim808](../../../../../parts/functional_block_communication_cellular_sim808/README.md)
+[Part record](../../../../../parts/functional_block_communication_cellular_sim808/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 2ed476](../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../parts/functional_block_communication_cellular_sim808/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit SIM808 Breakout · 2ed476](../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/README.md) | [B12](../../../../../parts/oomp_project_github_adafruit_adafruit_fona_808_breakout_pcb_adafruit_sim808_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_cellular_sim808/example/example_0001/README.md) · Adafruit SIM808 Breakout · B12
+<!-- block-examples:end -->

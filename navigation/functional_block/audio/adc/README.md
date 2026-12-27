@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Adc
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [audio](../README.md) / [adc](README.md)
 
-[functional_block_audio_adc](../../../../parts/functional_block_audio_adc/README.md)
+[Part record](../../../../parts/functional_block_audio_adc/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 47af0e](../../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_audio_adc/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [PCM1803 A Breakout · 47af0e](../../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_ad_stereo_converter_pcm1803_a_pcm1803_a_breakout_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_audio_adc/example/example_0001/README.md) · PCM1803 A Breakout · B7
+<!-- block-examples:end -->

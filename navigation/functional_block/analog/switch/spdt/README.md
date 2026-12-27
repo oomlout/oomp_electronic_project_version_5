@@ -1,24 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Spdt
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [switch](../README.md) / [spdt](README.md)
 
-[functional_block_analog_switch_spdt](../../../../../parts/functional_block_analog_switch_spdt/README.md)
+[Part record](../../../../../parts/functional_block_analog_switch_spdt/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 8776b1](../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_analog_spdt_switch_pcb_adafruit_stemma_analog_spdt_switch_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_analog_spdt_switch_pcb_adafruit_stemma_analog_spdt_switch_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_analog_switch_spdt/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit STEMMA Analog SPDT Switch · 8776b1](../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_analog_spdt_switch_pcb_adafruit_stemma_analog_spdt_switch_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_analog_spdt_switch_pcb_adafruit_stemma_analog_spdt_switch_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [Adafruit Infrared IR Remote Receiver · 663666](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_switch_spdt/example/example_0001/README.md) · Adafruit Infrared IR Remote Receiver · B4
+- [example_0002](../../../../../parts/functional_block_analog_switch_spdt/example/example_0002/README.md) · Adafruit STEMMA Analog SPDT Switch · B4
+<!-- block-examples:end -->

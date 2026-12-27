@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio buzzer
 
+[Parent function](../../../../../../parts/functional_block_audio_buzzer/README.md) · [All examples](../../../../../../parts/functional_block_audio_buzzer/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Buzzer
+[example_0024 · Binary Blaster](../../../../../../parts/functional_block_audio_buzzer/example/example_0024/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_buzzer_sparkfun_spar_f95a45](../../../../../../parts/functional_block_audio_buzzer_sparkfun_spar_f95a45/README.md)
-
-[![Example from f95a45](../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Binary Blaster · f95a45](../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_buzzer_sparkfun_spar_f95a45`
+<!-- block-examples:end -->

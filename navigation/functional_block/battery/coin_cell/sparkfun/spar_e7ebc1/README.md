@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery coin cell
 
+[Parent function](../../../../../../parts/functional_block_battery_coin_cell/README.md) · [All examples](../../../../../../parts/functional_block_battery_coin_cell/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Coin cell
+[example_0039 · Big Time](../../../../../../parts/functional_block_battery_coin_cell/example/example_0039/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_coin_cell_sparkfun_spar_e7ebc1](../../../../../../parts/functional_block_battery_coin_cell_sparkfun_spar_e7ebc1/README.md)
-
-[![Example from e7ebc1](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Big Time · e7ebc1](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_big_time_big_time_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_coin_cell_sparkfun_spar_e7ebc1`
+<!-- block-examples:end -->

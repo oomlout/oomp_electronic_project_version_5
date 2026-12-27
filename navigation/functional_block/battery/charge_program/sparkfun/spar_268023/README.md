@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery charge program
 
+[Parent function](../../../../../../parts/functional_block_battery_charge_program/README.md) · [All examples](../../../../../../parts/functional_block_battery_charge_program/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# PROG network
+[example_0020 · Spark Fun Li Po Charger Plus](../../../../../../parts/functional_block_battery_charge_program/example/example_0020/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_charge_program_sparkfun_spar_268023](../../../../../../parts/functional_block_battery_charge_program_sparkfun_spar_268023/README.md)
-
-[![Example from 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Po Charger Plus · 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_charge_program_sparkfun_spar_268023`
+<!-- block-examples:end -->

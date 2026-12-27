@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Resistor
+[example_0403 · Tiny Reflow Controller](../../../../../../parts/functional_block_analog_resistor/example/example_0403/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_resistor_electrolama_elec_72705e_b20](../../../../../../parts/functional_block_analog_resistor_electrolama_elec_72705e_b20/README.md)
-
-[![Example from 72705e](../../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Tiny Reflow Controller · 72705e](../../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/README.md) | [B20](../../../../../../parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_resistor_electrolama_elec_72705e_b20`
+<!-- block-examples:end -->

@@ -1,25 +1,12 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mcp2515
 
-**2 boards** · 2 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [can_bus](../README.md) / [mcp2515](README.md)
 
-[functional_block_communication_can_bus_mcp2515](../../../../../parts/functional_block_communication_can_bus_mcp2515/README.md)
+[Part record](../../../../../parts/functional_block_communication_can_bus_mcp2515/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 772258](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 2](../../../../../parts/functional_block_communication_can_bus_mcp2515/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit CAN Bus Feather Wing · 772258](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/README.md) | [B8](../../../../../parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-| [Spark Fun CAN Bus Shield · fbb75d](../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_can_bus_mcp2515/example/example_0001/README.md) · Adafruit CAN Bus Feather Wing · B8
+- [example_0002](../../../../../parts/functional_block_communication_can_bus_mcp2515/example/example_0002/README.md) · Spark Fun CAN Bus Shield · B8
+<!-- block-examples:end -->

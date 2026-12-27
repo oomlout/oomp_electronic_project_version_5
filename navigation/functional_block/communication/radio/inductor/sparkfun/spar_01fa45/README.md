@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio inductor
 
+[Parent function](../../../../../../../parts/functional_block_communication_radio_inductor/README.md) · [All examples](../../../../../../../parts/functional_block_communication_radio_inductor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Inductor
+[example_0002 · Qwiic FM Transceiver Si4721](../../../../../../../parts/functional_block_communication_radio_inductor/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_inductor_sparkfun_spar_01fa45](../../../../../../../parts/functional_block_communication_radio_inductor_sparkfun_spar_01fa45/README.md)
-
-[![Example from 01fa45](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Qwiic FM Transceiver Si4721 · 01fa45](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_inductor_sparkfun_spar_01fa45`
+<!-- block-examples:end -->

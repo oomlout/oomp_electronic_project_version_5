@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio input filter
 
+[Parent function](../../../../../../parts/functional_block_audio_input_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_input_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# R1 coupling
+[example_0006 · Stereo Audio Codec Breakout WM8960](../../../../../../parts/functional_block_audio_input_filter/example/example_0006/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_input_filter_sparkfun_spar_1e04fb_b5](../../../../../../parts/functional_block_audio_input_filter_sparkfun_spar_1e04fb_b5/README.md)
-
-[![Example from 1e04fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Stereo Audio Codec Breakout WM8960 · 1e04fb](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_input_filter_sparkfun_spar_1e04fb_b5`
+<!-- block-examples:end -->

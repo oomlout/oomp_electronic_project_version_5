@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Clock crystal network
 
+[Parent function](../../../../../../parts/functional_block_clock_crystal_network/README.md) · [All examples](../../../../../../parts/functional_block_clock_crystal_network/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Crystal network
+[example_0007 · Adafruit USB Serial Char LCD](../../../../../../parts/functional_block_clock_crystal_network/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_clock_crystal_network_adafruit_adaf_ae0438](../../../../../../parts/functional_block_clock_crystal_network_adafruit_adaf_ae0438/README.md)
-
-[![Example from ae0438](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit USB Serial Char LCD · ae0438](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_usb_serial_rgb_character_backpack_pcb_adafruit_usb_serial_char_lcd_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_clock_crystal_network_adafruit_adaf_ae0438`
+<!-- block-examples:end -->

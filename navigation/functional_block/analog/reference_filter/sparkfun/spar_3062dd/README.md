@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reference divider
+[example_0009 · AD8232 Heart Rate Monitor](../../../../../../parts/functional_block_analog_reference_filter/example/example_0009/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_sparkfun_spar_3062dd](../../../../../../parts/functional_block_analog_reference_filter_sparkfun_spar_3062dd/README.md)
-
-[![Example from 3062dd](../../../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [AD8232 Heart Rate Monitor · 3062dd](../../../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_sparkfun_spar_3062dd`
+<!-- block-examples:end -->

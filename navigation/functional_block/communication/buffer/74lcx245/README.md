@@ -1,24 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # 74lcx245
 
-**2 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [buffer](../README.md) / [74lcx245](README.md)
 
-[functional_block_communication_buffer_74lcx245](../../../../../parts/functional_block_communication_buffer_74lcx245/README.md)
+[Part record](../../../../../parts/functional_block_communication_buffer_74lcx245/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from b95aa8](../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_buffer_74lcx245/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit e Ink Breakout Friend · b95aa8](../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/README.md) | [B4](../../../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-| [floppy IDC to SMT · c5824e](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/README.md) | [B1](../../../../../parts/oomp_project_github_adafruit_adafruit_floppy_pcb_floppy_idc_to_smt_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_buffer_74lcx245/example/example_0001/README.md) · Adafruit e Ink Breakout Friend · B4
+- [example_0002](../../../../../parts/functional_block_communication_buffer_74lcx245/example/example_0002/README.md) · floppy IDC to SMT · B1
+- [example_0003](../../../../../parts/functional_block_communication_buffer_74lcx245/example/example_0003/README.md) · floppy IDC to SMT · B2
+<!-- block-examples:end -->

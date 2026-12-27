@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog diode
 
+[Parent function](../../../../../../parts/functional_block_analog_diode/README.md) · [All examples](../../../../../../parts/functional_block_analog_diode/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Diode
+[example_0194 · Adafruit DPS310](../../../../../../parts/functional_block_analog_diode/example/example_0194/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_diode_adafruit_adaf_95a7a2](../../../../../../parts/functional_block_analog_diode_adafruit_adaf_95a7a2/README.md)
-
-[![Example from 95a7a2](../../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit DPS310 · 95a7a2](../../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/README.md) | [B7](../../../../../../parts/oomp_project_github_adafruit_adafruit_dps310_pcb_adafruit_dps310_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_diode_adafruit_adaf_95a7a2`
+<!-- block-examples:end -->

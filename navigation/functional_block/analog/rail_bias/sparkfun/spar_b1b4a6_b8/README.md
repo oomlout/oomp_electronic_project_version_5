@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1703 · ZX Gesture Sensor SMD](../../../../../../parts/functional_block_analog_rail_bias/example/example_1703/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_b1b4a6_b8](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_b1b4a6_b8/README.md)
-
-[![Example from b1b4a6](../../../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [ZX Gesture Sensor SMD · b1b4a6](../../../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) | [B8](../../../../../../parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_b1b4a6_b8`
+<!-- block-examples:end -->

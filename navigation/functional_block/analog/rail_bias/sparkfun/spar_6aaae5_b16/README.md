@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_1389 · Big Easy Driver](../../../../../../parts/functional_block_analog_rail_bias/example/example_1389/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_rail_bias_sparkfun_spar_6aaae5_b16](../../../../../../parts/functional_block_analog_rail_bias_sparkfun_spar_6aaae5_b16/README.md)
-
-[![Example from 6aaae5](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Big Easy Driver · 6aaae5](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/README.md) | [B16](../../../../../../parts/oomp_project_github_sparkfun_big_easy_driver_big_easy_driver_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_sparkfun_spar_6aaae5_b16`
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio input
 
+[Parent function](../../../../../../parts/functional_block_audio_input/README.md) · [All examples](../../../../../../parts/functional_block_audio_input/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Right input
+[example_0007 · Spark Fun Qwiic Speaker Amp](../../../../../../parts/functional_block_audio_input/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_input_sparkfun_spar_3bd3a0_b4](../../../../../../parts/functional_block_audio_input_sparkfun_spar_3bd3a0_b4/README.md)
-
-[![Example from 3bd3a0](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Qwiic Speaker Amp · 3bd3a0](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/README.md) | [B4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_speaker_amp_spark_fun_qwiic_speaker_amp_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_input_sparkfun_spar_3bd3a0_b4`
+<!-- block-examples:end -->

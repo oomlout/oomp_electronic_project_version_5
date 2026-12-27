@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog reference filter
 
+[Parent function](../../../../../../parts/functional_block_analog_reference_filter/README.md) · [All examples](../../../../../../parts/functional_block_analog_reference_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Reference filter
+[example_0018 · 32 U4 Breakout](../../../../../../parts/functional_block_analog_reference_filter/example/example_0018/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_reference_filter_sparkfun_spar_90c707](../../../../../../parts/functional_block_analog_reference_filter_sparkfun_spar_90c707/README.md)
-
-[![Example from 90c707](../../../../../../parts/oomp_project_github_sparkfun_32_u4_breakout_board_32_u4_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_32_u4_breakout_board_32_u4_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [32 U4 Breakout · 90c707](../../../../../../parts/oomp_project_github_sparkfun_32_u4_breakout_board_32_u4_breakout_current/README.md) | [B10](../../../../../../parts/oomp_project_github_sparkfun_32_u4_breakout_board_32_u4_breakout_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_reference_filter_sparkfun_spar_90c707`
+<!-- block-examples:end -->

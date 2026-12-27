@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Battery temperature sense
 
+[Parent function](../../../../../../parts/functional_block_battery_temperature_sense/README.md) · [All examples](../../../../../../parts/functional_block_battery_temperature_sense/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# THERM options
+[example_0008 · Spark Fun Li Po Charger Plus](../../../../../../parts/functional_block_battery_temperature_sense/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_battery_temperature_sense_sparkfun_spar_268023](../../../../../../parts/functional_block_battery_temperature_sense_sparkfun_spar_268023/README.md)
-
-[![Example from 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Li Po Charger Plus · 268023](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/README.md) | [B3](../../../../../../parts/oomp_project_github_sparkfun_li_po_charger_plus_spark_fun_li_po_charger_plus_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_battery_temperature_sense_sparkfun_spar_268023`
+<!-- block-examples:end -->

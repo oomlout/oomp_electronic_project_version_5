@@ -1,28 +1,15 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Vs1053
 
-**5 boards** · 5 examples · No ideal selected
+[functional_block](../../../README.md) / [audio](../../README.md) / [codec](../README.md) / [vs1053](README.md)
 
-[functional_block_audio_codec_vs1053](../../../../../parts/functional_block_audio_codec_vs1053/README.md)
+[Part record](../../../../../parts/functional_block_audio_codec_vs1053/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from a88a2d](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 5](../../../../../parts/functional_block_audio_codec_vs1053/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Amp Feather Wing · a88a2d](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/README.md) | [B16](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B16) | layout_001 | proposed |
-| [Adafruit VS1053 Headphone Feather Wing · f6776d](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_headphone_feather_wing_current/README.md) | [B15](../../../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_headphone_feather_wing_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | proposed |
-| [Spark Fun Music Instrument Shield · 1b296c](../../../../../parts/oomp_project_github_sparkfun_music_instrument_shield_spark_fun_music_instrument_shield_current/README.md) | [B20](../../../../../parts/oomp_project_github_sparkfun_music_instrument_shield_spark_fun_music_instrument_shield_current/oomp_normalized/presentation/functional_blocks.html#B20) | layout_001 | proposed |
-| [Spark Fun MP3 Shield · 4eaf0d](../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/README.md) | [B2](../../../../../parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-| [Lily Pad MP3a · 7b2a26](../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md) | [B41](../../../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/oomp_normalized/presentation/functional_blocks.html#B41) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_audio_codec_vs1053/example/example_0001/README.md) · Adafruit VS1053 Amp Feather Wing · B16
+- [example_0002](../../../../../parts/functional_block_audio_codec_vs1053/example/example_0002/README.md) · Adafruit VS1053 Headphone Feather Wing · B15
+- [example_0003](../../../../../parts/functional_block_audio_codec_vs1053/example/example_0003/README.md) · Spark Fun Music Instrument Shield · B20
+- [example_0004](../../../../../parts/functional_block_audio_codec_vs1053/example/example_0004/README.md) · Spark Fun MP3 Shield · B2
+- [example_0005](../../../../../parts/functional_block_audio_codec_vs1053/example/example_0005/README.md) · Lily Pad MP3a · B41
+<!-- block-examples:end -->

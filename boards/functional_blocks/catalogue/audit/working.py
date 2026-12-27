@@ -161,7 +161,8 @@ def audit(row):
         check('_'.join(b['design_path'])==b['part_id'],'hierarchy key')
         for j in range(1,len(b['design_path'])+1):
             check(ROOT.joinpath('navigation',*b['design_path'][:j],'README.md').is_file(),'missing navigation')
-        check((ROOT/'parts'/b['part_id']/'working.yaml').is_file(),'part missing')
+        from ...examples.working import folder
+        check((folder(b['part_id'])/'working.yaml').is_file(),'example missing')
     if doc.get('pixel_chains'):
         observed=set()
         for chain in doc['pixel_chains']:

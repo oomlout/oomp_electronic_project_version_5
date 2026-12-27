@@ -1,23 +1,7 @@
+<!-- block-examples:start -->
+# Communication handshake cs address
 
+[Parent function](../../../../../../../parts/functional_block_communication_handshake_cs_address/README.md) · [All examples](../../../../../../../parts/functional_block_communication_handshake_cs_address/example/README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
-
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_handshake_cs_address_adafruit_stemma_qt](../../../../../../../parts/functional_block_communication_handshake_cs_address_adafruit_stemma_qt/README.md)
-
-[![Example from 18cbbd](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adaf_bme680](adaf_bme680/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 STEMMA QT · 18cbbd](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/README.md) | [B6](../../../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_handshake_cs_address_adafruit_stemma_qt`
+<!-- block-examples:end -->

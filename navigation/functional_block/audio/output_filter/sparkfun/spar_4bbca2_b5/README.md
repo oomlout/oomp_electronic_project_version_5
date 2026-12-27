@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio output filter
 
+[Parent function](../../../../../../parts/functional_block_audio_output_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_output_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Right coupling
+[example_0028 · Spark Fun Lil Soundie Audio Player](../../../../../../parts/functional_block_audio_output_filter/example/example_0028/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_output_filter_sparkfun_spar_4bbca2_b5](../../../../../../parts/functional_block_audio_output_filter_sparkfun_spar_4bbca2_b5/README.md)
-
-[![Example from 4bbca2](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Lil Soundie Audio Player · 4bbca2](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/README.md) | [B5](../../../../../../parts/oomp_project_github_sparkfun_lil_soundie_audio_player_spark_fun_lil_soundie_audio_player_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_output_filter_sparkfun_spar_4bbca2_b5`
+<!-- block-examples:end -->

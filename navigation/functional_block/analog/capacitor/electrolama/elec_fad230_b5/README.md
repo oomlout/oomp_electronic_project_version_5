@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0696 · pt1](../../../../../../parts/functional_block_analog_capacitor/example/example_0696/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_electrolama_elec_fad230_b5](../../../../../../parts/functional_block_analog_capacitor_electrolama_elec_fad230_b5/README.md)
-
-[![Example from fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../../../../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B5](../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_electrolama_elec_fad230_b5`
+<!-- block-examples:end -->

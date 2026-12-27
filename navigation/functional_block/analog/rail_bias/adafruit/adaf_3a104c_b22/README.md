@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog rail bias
 
+[Parent function](../../../../../../parts/functional_block_analog_rail_bias/README.md) · [All examples](../../../../../../parts/functional_block_analog_rail_bias/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Rail bias
+[example_0180 · Metro THM+LDO](../../../../../../parts/functional_block_analog_rail_bias/example/example_0180/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_rail_bias_adafruit_adaf_3a104c_b22](../../../../../../parts/functional_block_analog_rail_bias_adafruit_adaf_3a104c_b22/README.md)
-
-[![Example from 3a104c](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Metro THM+LDO · 3a104c](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current/README.md) | [B22](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current/oomp_normalized/presentation/functional_blocks.html#B22) | layout_001 | proposed |
-| [Metro THM+LDO CP2104 · 472399](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/README.md) | [B21](../../../../../../parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/oomp_normalized/presentation/functional_blocks.html#B21) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_rail_bias_adafruit_adaf_3a104c_b22`
+<!-- block-examples:end -->

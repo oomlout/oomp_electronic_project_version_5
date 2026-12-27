@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart ch343
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_ch343/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_ch343/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ch343
+[example_0005 · pt1](../../../../../../../parts/functional_block_communication_usb_uart_ch343/example/example_0005/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_ch343_electrolama_elec_fad230](../../../../../../../parts/functional_block_communication_usb_uart_ch343_electrolama_elec_fad230/README.md)
-
-[![Example from fad230](../../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [pt1 · fad230](../../../../../../../parts/oomp_project_github_electrolama_pt1_current/README.md) | [B11](../../../../../../../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_ch343_electrolama_elec_fad230`
+<!-- block-examples:end -->

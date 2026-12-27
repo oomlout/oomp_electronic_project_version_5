@@ -1,25 +1,13 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Mdbt40
 
-**3 boards** · 3 examples · No ideal selected
+[functional_block](../../../README.md) / [communication](../../README.md) / [radio](../README.md) / [mdbt40](README.md)
 
-[functional_block_communication_radio_mdbt40](../../../../../parts/functional_block_communication_radio_mdbt40/README.md)
+[Part record](../../../../../parts/functional_block_communication_radio_mdbt40/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 3b9910](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 3](../../../../../parts/functional_block_communication_radio_mdbt40/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafrruit Bluefruit LE USB Friend CP2102 N · 3b9910](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/README.md) | [B13](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafrruit_bluefruit_le_usb_friend_cp2102_n_current/oomp_normalized/presentation/functional_blocks.html#B13) | layout_001 | partial |
-| [Adafruit Bluefruit LE UART Friend · 27a5af](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/README.md) | [B11](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_uart_friend_pcb_adafruit_bluefruit_le_uart_friend_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | proposed |
-| [Adafruit Bluefruit LE USB Friend · 764437](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current/README.md) | [B10](../../../../../parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_radio_mdbt40/example/example_0001/README.md) · Adafruit Bluefruit LE UART Friend · B11
+- [example_0002](../../../../../parts/functional_block_communication_radio_mdbt40/example/example_0002/README.md) · Adafrruit Bluefruit LE USB Friend CP2102 N · B13
+- [example_0003](../../../../../parts/functional_block_communication_radio_mdbt40/example/example_0003/README.md) · Adafruit Bluefruit LE USB Friend · B10
+<!-- block-examples:end -->

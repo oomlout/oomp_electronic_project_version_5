@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog amplifier
 
+[Parent function](../../../../../../parts/functional_block_analog_amplifier/README.md) · [All examples](../../../../../../parts/functional_block_analog_amplifier/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Output stage
+[example_0027 · Spark Fun Mini Gen](../../../../../../parts/functional_block_analog_amplifier/example/example_0027/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_amplifier_sparkfun_spar_76a106](../../../../../../parts/functional_block_analog_amplifier_sparkfun_spar_76a106/README.md)
-
-[![Example from 76a106](../../../../../../parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Mini Gen · 76a106](../../../../../../parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/README.md) | [B2](../../../../../../parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_amplifier_sparkfun_spar_76a106`
+<!-- block-examples:end -->

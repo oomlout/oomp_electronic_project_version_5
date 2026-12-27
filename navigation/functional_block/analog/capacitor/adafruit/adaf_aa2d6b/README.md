@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0388 · MAX6675 Breakout](../../../../../../parts/functional_block_analog_capacitor/example/example_0388/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_aa2d6b](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_aa2d6b/README.md)
-
-[![Example from aa2d6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [MAX6675 Breakout · aa2d6b](../../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/README.md) | [B2](../../../../../../parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/oomp_normalized/presentation/functional_blocks.html#B2) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_aa2d6b`
+<!-- block-examples:end -->

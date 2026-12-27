@@ -1,30 +1,16 @@
+<!-- block-examples:start -->
+# Cs address
 
+[functional_block](../../../README.md) / [communication](../../README.md) / [handshake](../README.md) / [cs_address](README.md)
 
-<!-- catalogue-blocks:start -->
-## Catalogue examples
+[Part record](../../../../../parts/functional_block_communication_handshake_cs_address/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-**6 boards** · 7 examples · No ideal selected
+## [Examples · 8](../../../../../parts/functional_block_communication_handshake_cs_address/example/README.md)
 
-[functional_block_communication_handshake_cs_address](../../../../../parts/functional_block_communication_handshake_cs_address/README.md)
-
-[![Example from abac98](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-- [jedp](jedp/README.md)
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit BMP280 · abac98](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-| [Adafruit BMP280 STEMMA QT · 18cbbd](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/README.md) | [B6](../../../../../parts/oomp_project_github_adafruit_adafruit_bmp280_breakout_pcb_adafruit_bmp280_stemma_qt_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_002 | proposed |
-| [SparkFun Qwiic CCS811 and BME280 · a733a2](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_qwiic_bme280_ccs811_combo_css811_bme280_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [SparkFun Qwiic ADXL313 · fa6d88](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/README.md) | [B3](../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Jed Parsons LIS3DH · 3530cc](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/README.md) | [B3](../../../../../parts/oomp_project_github_jedp_lis3_dh_breakout_lis3dh_breakout_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
-| [Adafruit BME280 · 9a9482](../../../../../parts/oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/README.md) | [B5](../../../../../parts/oomp_project_github_adafruit_adafruit_bme280_breakout_pcb_adafruit_bme280_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0001/README.md) · Adafruit BMP280 · B5
+- [example_0002](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0002/README.md) · Adafruit BME680 · B6
+- [example_0003](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0003/README.md) · Jed Parsons LIS3DH · B3
+- [example_0004](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0004/README.md) · SparkFun Qwiic BME280 · B3
+- [example_0005](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0005/README.md) · SparkFun BME680 · B3
+- [example_0006](../../../../../parts/functional_block_communication_handshake_cs_address/example/example_0006/README.md) · SparkFun BMP384 · B3
+<!-- block-examples:end -->

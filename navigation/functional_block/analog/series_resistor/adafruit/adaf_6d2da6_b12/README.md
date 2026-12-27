@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog series resistor
 
+[Parent function](../../../../../../parts/functional_block_analog_series_resistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_series_resistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Series resistor
+[example_0008 · Adafruit Pi TFT 2.8inch Resistive PCB](../../../../../../parts/functional_block_analog_series_resistor/example/example_0008/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_series_resistor_adafruit_adaf_6d2da6_b12](../../../../../../parts/functional_block_analog_series_resistor_adafruit_adaf_6d2da6_b12/README.md)
-
-[![Example from 6d2da6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit Pi TFT 2.8inch Resistive PCB · 6d2da6](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current/README.md) | [B12](../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_series_resistor_adafruit_adaf_6d2da6_b12`
+<!-- block-examples:end -->

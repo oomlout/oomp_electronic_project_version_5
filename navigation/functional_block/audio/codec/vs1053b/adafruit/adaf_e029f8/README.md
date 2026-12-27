@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio codec vs1053b
 
+[Parent function](../../../../../../../parts/functional_block_audio_codec_vs1053b/README.md) · [All examples](../../../../../../../parts/functional_block_audio_codec_vs1053b/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Vs1053b
+[example_0002 · Adafruit VS1053 Breakout](../../../../../../../parts/functional_block_audio_codec_vs1053b/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_codec_vs1053b_adafruit_adaf_e029f8](../../../../../../../parts/functional_block_audio_codec_vs1053b_adafruit_adaf_e029f8/README.md)
-
-[![Example from e029f8](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit VS1053 Breakout · e029f8](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/README.md) | [B12](../../../../../../../parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/oomp_normalized/presentation/functional_blocks.html#B12) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_codec_vs1053b_adafruit_adaf_e029f8`
+<!-- block-examples:end -->

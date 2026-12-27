@@ -1,20 +1,9 @@
+<!-- block-examples:start -->
+# Analog switch
 
+[Parent function](../../../../../../parts/functional_block_analog_switch/README.md) · [All examples](../../../../../../parts/functional_block_analog_switch/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Switch
+[example_0008 · Spark Fun Data Logger Io T](../../../../../../parts/functional_block_analog_switch/example/example_0008/README.md)
 
-**2 boards** · 2 examples · No ideal selected
-
-[functional_block_analog_switch_sparkfun_spar_1fc599_b30](../../../../../../parts/functional_block_analog_switch_sparkfun_spar_1fc599_b30/README.md)
-
-[![Example from 1fc599](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Data Logger Io T · 1fc599](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/README.md) | [B30](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_spark_fun_data_logger_io_t_current/oomp_normalized/presentation/functional_blocks.html#B30) | layout_001 | proposed |
-| [Spark Fun Data Logger Io T 9 DOF · b4395f](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/README.md) | [B33](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_switch_sparkfun_spar_1fc599_b30`
+<!-- block-examples:end -->

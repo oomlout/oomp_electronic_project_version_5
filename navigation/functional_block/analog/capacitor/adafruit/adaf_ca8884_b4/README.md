@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog capacitor
 
+[Parent function](../../../../../../parts/functional_block_analog_capacitor/README.md) · [All examples](../../../../../../parts/functional_block_analog_capacitor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Capacitor
+[example_0462 · picodvi pmod](../../../../../../parts/functional_block_analog_capacitor/example/example_0462/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_capacitor_adafruit_adaf_ca8884_b4](../../../../../../parts/functional_block_analog_capacitor_adafruit_adaf_ca8884_b4/README.md)
-
-[![Example from ca8884](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [picodvi pmod · ca8884](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/README.md) | [B4](../../../../../../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/oomp_normalized/presentation/functional_blocks.html#B4) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_capacitor_adafruit_adaf_ca8884_b4`
+<!-- block-examples:end -->

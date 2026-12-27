@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication radio
 
+[Parent function](../../../../../../parts/functional_block_communication_radio/README.md) · [All examples](../../../../../../parts/functional_block_communication_radio/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Radio
+[example_0016 · Spark Fun Transceiver Breakout RPSMA](../../../../../../parts/functional_block_communication_radio/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_radio_sparkfun_spar_81b635](../../../../../../parts/functional_block_communication_radio_sparkfun_spar_81b635/README.md)
-
-[![Example from 81b635](../../../../../../parts/oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Transceiver Breakout RPSMA · 81b635](../../../../../../parts/oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/README.md) | [B6](../../../../../../parts/oomp_project_github_sparkfun_transceiver_breakout_n_rf24_l01_rp_sma_spark_fun_transceiver_breakout_rpsma_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_radio_sparkfun_spar_81b635`
+<!-- block-examples:end -->

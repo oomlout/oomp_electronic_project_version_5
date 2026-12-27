@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Tca4307
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../../../README.md) / [communication](../../../README.md) / [i2c](../../README.md) / [buffer](../README.md) / [tca4307](README.md)
 
-[functional_block_communication_i2c_buffer_tca4307](../../../../../../parts/functional_block_communication_i2c_buffer_tca4307/README.md)
+[Part record](../../../../../../parts/functional_block_communication_i2c_buffer_tca4307/README.md) · [Browse by function](../../../../../../docs/functional_blocks/README.md)
 
-[![Example from 87fa78](../../../../../../parts/oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../../../parts/functional_block_communication_i2c_buffer_tca4307/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [adafruit](adafruit/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit TCA4307 · 87fa78](../../../../../../parts/oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/README.md) | [B5](../../../../../../parts/oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/oomp_normalized/presentation/functional_blocks.html#B5) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../../parts/functional_block_communication_i2c_buffer_tca4307/example/example_0001/README.md) · Adafruit TCA4307 · B5
+<!-- block-examples:end -->

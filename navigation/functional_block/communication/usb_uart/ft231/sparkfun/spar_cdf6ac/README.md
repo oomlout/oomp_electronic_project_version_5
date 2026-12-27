@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Communication usb uart ft231
 
+[Parent function](../../../../../../../parts/functional_block_communication_usb_uart_ft231/README.md) · [All examples](../../../../../../../parts/functional_block_communication_usb_uart_ft231/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Ft231
+[example_0012 · Spark Fun Red Stick](../../../../../../../parts/functional_block_communication_usb_uart_ft231/example/example_0012/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_communication_usb_uart_ft231_sparkfun_spar_cdf6ac](../../../../../../../parts/functional_block_communication_usb_uart_ft231_sparkfun_spar_cdf6ac/README.md)
-
-[![Example from cdf6ac](../../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spark Fun Red Stick · cdf6ac](../../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/README.md) | [B15](../../../../../../../parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/oomp_normalized/presentation/functional_blocks.html#B15) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_communication_usb_uart_ft231_sparkfun_spar_cdf6ac`
+<!-- block-examples:end -->

@@ -1,26 +1,14 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Sn74lvc1g66
 
-**4 boards** · 8 examples · No ideal selected
+[functional_block](../../../README.md) / [analog](../../README.md) / [switch](../README.md) / [sn74lvc1g66](README.md)
 
-[functional_block_analog_switch_sn74lvc1g66](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/README.md)
+[Part record](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-[![Example from 65bfe5](../../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 4](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Spectacle Accelerometer Input Board · 65bfe5](../../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/README.md) | [B11](../../../../../parts/oomp_project_github_sparkfun_spectacle_accelerometer_input_board_spectacle_accelerometer_input_board_current/oomp_normalized/presentation/functional_blocks.html#B11) | layout_001 | partial |
-| [Spectacle Button Board · 8e354e](../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) | [B6](../../../../../parts/oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/presentation/functional_blocks.html#B6) | layout_001 | proposed |
-| [Spectacle LED Control Board · d4099b](../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/README.md) | [B8](../../../../../parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/oomp_normalized/presentation/functional_blocks.html#B8) | layout_002 | proposed |
-| [Spectacle Motion Board · cfd3a9](../../../../../parts/oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/README.md) | [B10](../../../../../parts/oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_002 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/example/example_0001/README.md) · Spectacle Accelerometer Input Board · B11
+- [example_0002](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/example/example_0002/README.md) · Spectacle Accelerometer Input Board · B12
+- [example_0003](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/example/example_0003/README.md) · Spectacle Button Board · B6
+- [example_0004](../../../../../parts/functional_block_analog_switch_sn74lvc1g66/example/example_0004/README.md) · Spectacle Button Board · B7
+<!-- block-examples:end -->

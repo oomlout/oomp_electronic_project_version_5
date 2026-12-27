@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio codec
 
+[Parent function](../../../../../../parts/functional_block_audio_codec/README.md) · [All examples](../../../../../../parts/functional_block_audio_codec/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Codec
+[example_0002 · Top p HAT](../../../../../../parts/functional_block_audio_codec/example/example_0002/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_codec_sparkfun_spar_8a289e](../../../../../../parts/functional_block_audio_codec_sparkfun_spar_8a289e/README.md)
-
-[![Example from 8a289e](../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Top p HAT · 8a289e](../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) | [B14](../../../../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/presentation/functional_blocks.html#B14) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_codec_sparkfun_spar_8a289e`
+<!-- block-examples:end -->

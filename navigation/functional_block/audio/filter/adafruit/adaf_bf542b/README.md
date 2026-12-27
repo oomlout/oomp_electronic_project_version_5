@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Audio filter
 
+[Parent function](../../../../../../parts/functional_block_audio_filter/README.md) · [All examples](../../../../../../parts/functional_block_audio_filter/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Stereo RC
+[example_0007 · Brain Machine](../../../../../../parts/functional_block_audio_filter/example/example_0007/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_audio_filter_adafruit_adaf_bf542b](../../../../../../parts/functional_block_audio_filter_adafruit_adaf_bf542b/README.md)
-
-[![Example from bf542b](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Brain Machine · bf542b](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/README.md) | [B1](../../../../../../parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/oomp_normalized/presentation/functional_blocks.html#B1) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_audio_filter_adafruit_adaf_bf542b`
+<!-- block-examples:end -->

@@ -1,23 +1,11 @@
-
-
-<!-- catalogue-blocks:start -->
+<!-- block-examples:start -->
 # Timer
 
-**1 boards** · 1 examples · No ideal selected
+[functional_block](../../README.md) / [battery](../README.md) / [timer](README.md)
 
-[functional_block_battery_timer](../../../../parts/functional_block_battery_timer/README.md)
+[Part record](../../../../parts/functional_block_battery_timer/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-[![Example from 72d352](../../../../parts/oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)](../../../../parts/oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.png)
+## [Examples · 1](../../../../parts/functional_block_battery_timer/example/README.md)
 
-[Parent category](../README.md)
-
-### Subcategories
-
-- [sparkfun](sparkfun/README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [sparkfun battery babysitter · 72d352](../../../../parts/oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/README.md) | [B7](../../../../parts/oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
-<!-- catalogue-blocks:end -->
+- [example_0001](../../../../parts/functional_block_battery_timer/example/example_0001/README.md) · sparkfun battery babysitter · B7
+<!-- block-examples:end -->

@@ -1,19 +1,9 @@
+<!-- block-examples:start -->
+# Analog transistor
 
+[Parent function](../../../../../../parts/functional_block_analog_transistor/README.md) · [All examples](../../../../../../parts/functional_block_analog_transistor/example/README.md)
 
-<!-- catalogue-blocks:start -->
-# Transistor
+[example_0016 · Adafruit ESP32 S2 TFT Feather](../../../../../../parts/functional_block_analog_transistor/example/example_0016/README.md)
 
-**1 boards** · 1 examples · No ideal selected
-
-[functional_block_analog_transistor_adafruit_adaf_3b32ea](../../../../../../parts/functional_block_analog_transistor_adafruit_adaf_3b32ea/README.md)
-
-[![Example from 3b32ea](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.png)
-
-[Parent category](../README.md)
-
-### Compare boards
-
-| Board | Block | Layout | Review |
-|---|---|---|---|
-| [Adafruit ESP32 S2 TFT Feather · 3b32ea](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/README.md) | [B24](../../../../../../parts/oomp_project_github_adafruit_adafruit_esp32_s2_tft_feather_pcb_adafruit_esp32_s2_tft_feather_current/oomp_normalized/presentation/functional_blocks.html#B24) | layout_001 | partial |
-<!-- catalogue-blocks:end -->
+Former path · `functional_block_analog_transistor_adafruit_adaf_3b32ea`
+<!-- block-examples:end -->

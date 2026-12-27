@@ -52,6 +52,12 @@ def nice(s):
 
 
 def trail(folder, path):
+    from ..examples.working import lookup
+    address = lookup().get("_".join(path))
+    if address:
+        parent, _, example = address.split("/")
+        stop = next(i for i in range(1,len(path)) if "_".join(path[:i])==parent)
+        return trail(folder,path[:stop])+" / "+f"[{example}]({rel(folder, ROOT/'parts'/address/'README.md')})"
     return " / ".join(
         f"[{v}]({rel(folder, ROOT / 'navigation' / Path(*path[: i + 1]) / 'README.md')})"
         for i, v in enumerate(path)
