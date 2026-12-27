@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Bypass
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_power_supply_bypass_adafruit_adaf_0d8736_b10](README.md)
+
+[![Example from 0d8736](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/power_supply/bypass/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit INA219 Cur Power Monitor · 0d8736](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_cur_power_monitor_current/README.md) | [B10](../oomp_project_github_adafruit_adafruit_ina219_current_sensor_pcb_adafruit_ina219_cur_power_monitor_current/oomp_normalized/presentation/functional_blocks.html#B10) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Bypass
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_power_supply_bypass_adafruit_adaf_cc5ea6](README.md)
+
+[![Example from cc5ea6](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/power_supply/bypass/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit ADS1015 12 Bit I2 C ADC · cc5ea6](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/README.md) | [B7](../oomp_project_github_adafruit_ads1_x15_breakout_board_pcbs_adafruit_ads1015_12_bit_i2_c_adc_current/oomp_normalized/presentation/functional_blocks.html#B7) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

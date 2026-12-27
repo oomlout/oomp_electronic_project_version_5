@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Inverted data
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_logic_inverter_74lvc1g04_adafruit_adaf_f8ff1a](README.md)
+
+[![Example from f8ff1a](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/logic/inverter/74lvc1g04/adafruit/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Adafruit Pixel Shifter · f8ff1a](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/README.md) | [B3](../oomp_project_github_adafruit_adafruit_pixel_shifter_pcb_adafruit_pixel_shifter_current/oomp_normalized/presentation/functional_blocks.html#B3) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->
