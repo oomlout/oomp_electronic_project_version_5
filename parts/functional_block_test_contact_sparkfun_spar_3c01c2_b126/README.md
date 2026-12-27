@@ -1,0 +1,20 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**2 boards** · 2 examples · No ideal selected
+
+[functional_block_test_contact_sparkfun_spar_3c01c2_b126](README.md)
+
+[![Example from 3c01c2](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/test/contact/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [Spark Fun LTE GNSS Breakout SARA R510 M8 S · 3c01c2](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/README.md) | [B126](../oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/oomp_normalized/presentation/functional_blocks.html#B126) | layout_001 | proposed |
+| [Micro Mod Asset Tracker · f72512](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md) | [B170](../oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/oomp_normalized/presentation/functional_blocks.html#B170) | layout_001 | proposed |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,19 @@
+
+
+<!-- catalogue-blocks:start -->
+# Contact
+
+**1 boards** · 1 examples · No ideal selected
+
+[functional_block_test_contact_sparkfun_spar_1b639e_b33_revision_2](README.md)
+
+[![Example from 1b639e](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.png)](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.png)
+
+[Parent category](../../navigation/functional_block/test/contact/sparkfun/README.md)
+
+### Compare boards
+
+| Board | Block | Layout | Review |
+|---|---|---|---|
+| [ZX Distance and Gesture Sensor PTH · 1b639e](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/README.md) | [B33](../oomp_project_github_sparkfun_zx_distance_and_gesture_sensor_zx_distance_and_gesture_sensor_pth_current/oomp_normalized/presentation/functional_blocks.html#B33) | layout_001 | partial |
+<!-- catalogue-blocks:end -->

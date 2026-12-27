@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spark Fun APDS 9960 RGB and Gesture Sensor 2 · OOMP</title><main></main><script>window.root="../../../../report/functional_blocks/harvest/catalogue/web/";window.pages={};window.pictures={};window.peers={};window.board="7ca623";pages["7ca623"]={"title":"Spark Fun APDS 9960 RGB and Gesture Sensor 2","short":"7ca623","id":"oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current","pattern":["board_pattern","unclassified","pcb_only"],"note":"The archived APDS-9960 PCB uses C1.C on GND. Preserve pad labels separately from 365ef9.","question":"Obtain the matching schematic for the recorded upstream design and compare every terminal group.","issues":["missing schematic export"],"blocks":[{"id":"B1","title":"Capacitor","description":"100uF","path":["functional_block","analog","capacitor","sparkfun","spar_7ca623"],"role":"analog/capacitor","color":"#74449c","items":[{"ref":"C1","value":"100uF","match":null,"candidate":null,"warning":null,"pads":[[10.79,14.63,2.55,2.7,0],[4.45,14.63,2.55,2.7,0]],"pins":[["C","","GND","B1"],["A","","/VL","B1"]],"sheet":[]}],"nets":[["GND",["B12","B2","B5"],18.0637,8],["/VL",["B11","B12","B2","B5","B9"],20.6329,0]],"layout":"layout_001","signature":"e430712d379756f2","nested":[]},{"id":"B2","title":"Capacitor","description":"1.0uF","path":["functional_block","analog","capacitor","sparkfun","spar_7ca623_b2"],"role":"analog/capacitor","color":"#74449c","items":[{"ref":"C2","value":"1.0uF","match":"electronic_capacitor_0603_1_micro_farad","candidate":null,"warning":null,"pads":[[6.35,10.375,1.1,1.0,-270.0],[6.35,8.675,1.1,1.0,-270.0]],"pins":[["2","","GND","B2"],["1","","/VL","B2"]],"sheet":[]}],"nets":[["GND",["B1","B12","B5"],18.0637,8],["/VL",["B1","B11","B12","B5","B9"],20.6329,0]],"layout":"layout_001","signature":"de0969c74abe6985","nested":[]},{"id":"B3","title":"Fiducial","description":"","path":["functional_block","mechanical","fiducial","sparkfun","spar_7ca623"],"role":"mechanical/fiducial","color":"#526476","items":[{"ref":"FID1","value":"","match":null,"candidate":null,"warning":null,"pads":[[14.224,16.002,1.0,1.0,0]],"pins":[["1","","","B3"]],"sheet":[]}],"nets":[],"layout":"layout_001","signature":"39992a92f8814bb3","nested":[]},{"id":"B4","title":"Fiducial","description":"","path":["functional_block","mechanical","fiducial","sparkfun","spar_7ca623_b4"],"role":"mechanical/fiducial","color":"#526476","items":[{"ref":"FID2","value":"","match":null,"candidate":null,"warning":null,"pads":[[5.842,1.016,1.0,1.0,0]],"pins":[["1","","","B4"]],"sheet":[]}],"nets":[],"layout":"layout_001","signature":"39992a92f8814bb3","nested":[]},{"id":"B5","title":"Header","description":"M06SIP","path":["functional_block","connector","header","sparkfun","spar_7ca623"],"role":"connector/header","color":"#315e99","items":[{"ref":"JP1","value":"M06SIP","match":null,"candidate":null,"warning":null,"pads":[[3.81,19.05,1.88,1.88,-90.0],[6.35,19.05,1.88,1.88,-90.0],[1.27,19.05,1.88,1.88,-90.0],[8.89,19.05,1.88,1.88,-90.0],[11.43,19.05,1.88,1.88,-90.0],[13.97,19.05,1.88,1.88,-90.0]],"pins":[["2","","GND","B5"],["3","","VCC","B5"],["1","","/VL","B5"],["4","","/SDA","B5"],["5","","/SCL","B5"],["6","","/INT","B5"]],"sheet":[]}],"nets":[["GND",["B1","B12","B2"],18.0637,8],["VCC",["B10","B11","B12","B6","B9"],48.4785,1],["/VL",["B1","B11","B12","B2","B9"],20.6329,0],["/SDA",["B12","B7"],20.9316,2],["/SCL",["B12","B8"],17.7817,1],["/INT",["B12","B6"],19.7059,1]],"layout":"layout_001","signature":"7305a951ea51228b","nested":[]},{"id":"B6","title":"Rail bias","description":"10k","path":["functional_block","analog","rail_bias","sparkfun","spar_7ca623"],"role":"analog/rail_bias","color":"#74449c","items":[{"ref":"R1","value":"10k","match":"electronic_resistor_0603_10000_ohm","candidate":null,"warning":null,"pads":[[12.115,6.502,1.1,1.0,0],[10.415,6.502,1.1,1.0,0]],"pins":[["2","","VCC","B6"],["1","","/INT","B6"]],"sheet":[]}],"nets":[["VCC",["B10","B11","B12","B5","B9"],48.4785,1],["/INT",["B12","B5"],19.7059,1]],"layout":"layout_001","signature":"8124d5e79d233990","nested":[]},{"id":"B7","title":"Resistor","description":"4.7k","path":["functional_block","analog","resistor","sparkfun","spar_7ca623"],"role":"analog/resistor","color":"#74449c","items":[{"ref":"R2","value":"4.7k","match":"electronic_resistor_0603_4700_ohm","candidate":null,"warning":null,"pads":[[10.415,8.534,1.1,1.0,0],[12.115,8.534,1.1,1.0,0]],"pins":[["1","","/SDA","B7"],["2","","Net-(R2-Pad2)","B7"]],"sheet":[]}],"nets":[["/SDA",["B12","B5"],20.9316,2],["Net-(R2-Pad2)",["B10"],1.9287,0]],"layout":"layout_001","signature":"f7110d9de151aeb3","nested":[]},{"id":"B8","title":"Resistor","description":"4.7k","path":["functional_block","analog","resistor","sparkfun","spar_7ca623_b8"],"role":"analog/resistor","color":"#74449c","items":[{"ref":"R3","value":"4.7k","match":"electronic_resistor_0603_4700_ohm","candidate":null,"warning":null,"pads":[[10.415,10.566,1.1,1.0,0],[12.115,10.566,1.1,1.0,0]],"pins":[["1","","/SCL","B8"],["2","","Net-(R3-Pad2)","B8"]],"sheet":[]}],"nets":[["/SCL",["B12","B5"],17.7817,1],["Net-(R3-Pad2)",["B10"],1.9498,0]],"layout":"layout_001","signature":"f7110d9de151aeb3","nested":[]},{"id":"B9","title":"Rail bias","description":"","path":["functional_block","analog","rail_bias","sparkfun","spar_7ca623_b9"],"role":"analog/rail_bias","color":"#74449c","items":[{"ref":"R4","value":"","match":null,"candidate":null,"warning":null,"pads":[[3.81,8.675,1.1,1.0,-90.0],[3.81,10.375,1.1,1.0,-90.0]],"pins":[["2","","VCC","B9"],["1","","/VL","B9"]],"sheet":[]}],"nets":[["VCC",["B10","B11","B12","B5","B6"],48.4785,1],["/VL",["B1","B11","B12","B2","B5"],20.6329,0]],"layout":"layout_001","signature":"1e005c176859347e","nested":[]},{"id":"B10","title":"Strap","description":"SOLDERJUMPER_2WAYPASTE1&2&3","path":["functional_block","configuration","strap","sparkfun","spar_7ca623"],"role":"configuration/strap","color":"#305eb0","items":[{"ref":"SJ1","value":"SOLDERJUMPER_2WAYPASTE1&2&3","match":null,"candidate":null,"warning":null,"pads":[[13.97,9.525,0.635,1.27,-90.0],[13.97,8.712,0.635,1.27,-90.0],[13.97,10.338,0.635,1.27,-90.0]],"pins":[["2","","VCC","B10"],["3","","Net-(R2-Pad2)","B10"],["1","","Net-(R3-Pad2)","B10"]],"sheet":[]}],"nets":[["VCC",["B11","B12","B5","B6","B9"],48.4785,1],["Net-(R2-Pad2)",["B7"],1.9287,0],["Net-(R3-Pad2)",["B8"],1.9498,0]],"layout":"layout_001","signature":"c856779927d9ac79","nested":[]},{"id":"B11","title":"Strap","description":"SOLDERJUMPERNC","path":["functional_block","configuration","strap","sparkfun","spar_7ca623_b11"],"role":"configuration/strap","color":"#305eb0","items":[{"ref":"SJ2","value":"SOLDERJUMPERNC","match":null,"candidate":null,"warning":null,"pads":[[1.27,9.113,0.635,1.27,-90.0],[1.27,9.937,0.635,1.27,-90.0]],"pins":[["2","","VCC","B11"],["1","","/VL","B11"]],"sheet":[]}],"nets":[["VCC",["B10","B12","B5","B6","B9"],48.4785,1],["/VL",["B1","B12","B2","B5","B9"],20.6329,0]],"layout":"layout_001","signature":"8e328d9b326b8368","nested":[]},{"id":"B12","title":"Optical","description":"APDS-9960","path":["functional_block","sensor","optical","sparkfun","spar_7ca623_b12"],"role":"sensor/optical","color":"#74449c","items":[{"ref":"U1","value":"APDS-9960","match":"electronic_sensor_apds_9960_broadcom_apds_9960","candidate":null,"warning":null,"pads":[[6.92,5.565,0.6,0.72,0],[6.92,3.625,0.6,0.72,0],[6.92,6.535,0.6,0.72,0],[8.32,3.625,0.6,0.72,0],[6.92,4.595,0.6,0.72,0],[8.32,4.595,0.6,0.72,0],[8.32,6.535,0.6,0.72,0],[8.32,5.565,0.6,0.72,0]],"pins":[["6","","GND","B12/1_sensor_optical"],["8","","VCC","B12/1_sensor_optical"],["5","","/VL","B12/1_sensor_optical"],["1","","/SDA","B12/1_sensor_optical"],["7","","/SCL","B12/1_sensor_optical"],["2","","/INT","B12/1_sensor_optical"],["4","","Net-(U1-Pad3)","B12/1_sensor_optical"],["3","","Net-(U1-Pad3)","B12/1_sensor_optical"]],"sheet":[]},{"ref":"C3","value":"1.0uF","match":"electronic_capacitor_0603_1_micro_farad","candidate":null,"warning":null,"pads":[[4.66,6.985,1.1,1.0,0],[2.96,6.985,1.1,1.0,0]],"pins":[["2","","GND","B12/2_power_supply_bypass"],["1","","VCC","B12/2_power_supply_bypass"]],"sheet":[]}],"nets":[["GND",["B1","B2","B5"],18.0637,8],["VCC",["B10","B11","B5","B6","B9"],48.4785,1],["/VL",["B1","B11","B2","B5","B9"],20.6329,0],["/SDA",["B5","B7"],20.9316,2],["/SCL",["B5","B8"],17.7817,1],["/INT",["B5","B6"],19.7059,1],["Net-(U1-Pad3)",[],0.97,0]],"layout":"layout_001","signature":"0bbb11c827a92464","nested":[{"module":"sensor_optical","label":"U1","refs":["U1"],"note":"Grouping inferred from nets and placement. Verify function."},{"module":"power_supply_bypass","label":"C3","refs":["C3"],"note":"Grouping inferred from nets and placement. Verify function."}]}],"outline":[[[1.016,0.0],[0.9321,0.0035],[0.8488,0.0139],[0.7666,0.0311],[0.6861,0.055],[0.6079,0.0856],[0.5324,0.1225],[0.4603,0.1654],[0.392,0.2142],[0.3279,0.2685],[0.2685,0.3279],[0.2142,0.392],[0.1654,0.4603],[0.1225,0.5324],[0.0856,0.6079],[0.055,0.6861],[0.0311,0.7666],[0.0139,0.8488],[0.0035,0.9321],[0.0,1.016]],[[15.24,1.016],[15.2365,0.9321],[15.2261,0.8488],[15.2089,0.7666],[15.185,0.6861],[15.1544,0.6079],[15.1175,0.5324],[15.0746,0.4603],[15.0258,0.392],[14.9715,0.3279],[14.9121,0.2685],[14.848,0.2142],[14.7797,0.1654],[14.7076,0.1225],[14.6321,0.0856],[14.5539,0.055],[14.4734,0.0311],[14.3912,0.0139],[14.3079,0.0035],[14.224,0.0]],[[14.732,20.32],[15.24,19.812]],[[0.508,20.32],[0.0,19.812]],[[0.0,1.016],[0.0,19.812]],[[0.508,20.32],[14.732,20.32]],[[15.24,19.812],[15.24,1.016]],[[14.224,0.0],[1.016,0.0]]],"nav":"https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/","repo":"https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/","components":"https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/"};
+pictures["7ca623"]={};
+
+(() => {
+'use strict';
+const $=q=>document.querySelector(q), esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const data=pages[board], id=b=>b.path.join('_');
+const style=document.createElement('style');
+style.textContent=`
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#1a3035;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1550px;margin:auto;padding:3vw}h1{font-size:clamp(24px,3.6vw,52px);line-height:1.1;margin:.35em 0}
+h2,h3,p{margin:.45em 0}h2{font-size:20px}a{color:#155f77;text-underline-offset:3px}small,.path{font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.grid,.pair{display:grid;grid-template-columns:minmax(270px,1fr) minmax(0,1.65fr);gap:20px;margin-top:22px}
+.pair{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+article,.panel{background:white;border:1px solid #dedfd9;padding:16px;min-width:0;overflow-wrap:anywhere}
+article{border-left:6px solid var(--c);margin-bottom:6px;cursor:pointer}
+article.active,article:focus-visible{background:color-mix(in srgb,var(--c) 8%,white);outline:2px solid var(--c);outline-offset:-2px}
+article strong{color:var(--c)}.list{max-height:81vh;overflow:auto;padding:2px}.panel{align-self:start}
+svg{display:block;width:100%;height:clamp(165px,27vh,340px);background:#f7f9f7;margin:.6em 0}
+svg g{opacity:.22;cursor:pointer}svg g.on{opacity:1}svg g.on rect{stroke:#162d34;stroke-width:.06}
+details{margin:.55em 0}summary{cursor:pointer}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #dedfd9;text-align:left;padding:5px 3px}select,button{max-width:100%;font:inherit;padding:6px}
+.warn{color:#8d451e}.muted{color:#4f6668}.path a{color:inherit}#compare{scroll-margin-top:10px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.list{max-height:37vh}article{padding:9px}}
+`;
+document.head.append(style);
+const trail=path=>path.map((s,i)=>`<a href="${esc(data.nav+path.slice(0,i+1).join('/'))}">${esc(s)}</a>`).join('_');
+function bounds(pts,margin){
+ if(!pts.length)return [0,0,1,1];
+ const l=pts.reduce(([x,y,X,Y],[a,b])=>[Math.min(a,x),Math.min(b,y),Math.max(a,X),Math.max(b,Y)],[Infinity,Infinity,-Infinity,-Infinity]);
+ return [l[0]-margin,l[1]-margin,l[2]-l[0]+2*margin,l[3]-l[1]+2*margin];
+}
+const pads=b=>b.items.flatMap(x=>x.pads);
+function pcb(d,b,zoom){
+ const pts=zoom?pads(b):d.outline.flat().concat(d.blocks.flatMap(pads));
+ if(!pts.length)return '<p>No mapped copper pads.</p>';
+ const box=bounds(pts,2);
+ return `<svg class="pcb" aria-label="PCB pad locations" viewBox="${box.join(' ')}">${d.outline.map(a=>`<polyline fill="none" stroke="#819693" stroke-width=".16" points="${a.map(x=>x.join(',')).join(' ')}"/>`).join('')}${d.blocks.map(k=>`<g fill="${esc(k.color)}" data-block="${k.id}" class="${k.id===b.id?'on':''}">${k.items.map(i=>i.pads.map(([x,y,w,h,angle])=>`<rect transform="rotate(${angle} ${x} ${y})" x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}"><title>${esc(i.ref)}</title></rect>`).join('')).join('')}</g>`).join('')}</svg>`;
+}
+function sheet(d,b){
+ const positions=b.items.flatMap(i=>i.sheet.map(x=>[...x,i.ref]));
+ return [...new Set(positions.map(x=>x[0]))].map(n=>{
+  const pts=positions.filter(p=>p[0]===n).map(p=>p.slice(1));
+  const pic=pictures[d.short]?.[n];
+  if(!pic)return `<small>Sheet ${n} · ${esc(pts.map(x=>x[2]).join(', '))}</small>`;
+  const box=bounds(pts,b.items.some(i=>i.pins.length>20)?38:18);
+  return `<small>Sheet ${n} · schematic placement</small><svg viewBox="${box.join(' ')}"><image href="data:image/webp;base64,${pic[2]}" width="${pic[0]}" height="${pic[1]}"/>${pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="none" stroke="${b.color}" stroke-width=".45"/>`).join('')}</svg>`;
+ }).join('');
+}
+const component=i=>{
+ const pid=i.match||i.candidate;
+ return `<details><summary>${esc(i.ref)} · ${esc(i.value)} · ${i.pins.length} pins</summary>${i.warning?`<p class="warn">${esc(i.warning)}</p>`:''}${pid?`${i.candidate?'Candidate only · ':''}<a href="https://oom.lt/${esc(pid)}">${esc(pid)}</a> · <a href="${esc(data.components+pid)}">Part</a>`:'No confirmed match'}<table><tr><th>Pin</th><th>Signal</th><th>Net</th><th>Leaf</th></tr>${i.pins.map(p=>'<tr>'+p.map(v=>`<td>${esc(v)||'—'}</td>`).join('')+'</tr>').join('')}</table></details>`;
+};
+function describe(d,b,zoom=false){
+ return `<h2>${esc(d.title)} · ${b.id}</h2><div class="path">${trail(b.path)}</div><small>${esc(b.layout)} · ${esc(b.signature)}</small>${pcb(d,b,zoom)}<p class="muted">Pad centres and approximate sizes · front view</p>${zoom?sheet(d,b):''}${b.nested.map(x=>`<p><b>${esc(x.label)}</b> · ${esc(x.note)}</p>`).join('')}${b.items.map(component).join('')}<details><summary>${b.nets.length} nets · whole-net segments</summary><table><tr><th>Net</th><th>Shared with</th><th>mm</th><th>Vias</th></tr>${b.nets.map(([n,p,l,v])=>`<tr><td>${esc(n)}</td><td>${esc(p.join(', '))}</td><td>${l??'—'}</td><td>${v??'—'}</td></tr>`).join('')}</table>Excludes zones and via barrels. Connectivity has not been physically tested.</details>`;
+}
+$('main').innerHTML=`<small>OOMP / ${esc(board)} · ${data.blocks.length} functional blocks</small><h1>${esc(data.title)}</h1><div class="path">${trail(data.pattern)}</div><p>${esc(data.note)}</p><p class="warn">${esc(data.question)} ${esc(data.issues.slice(0,3).join(' · '))}</p>
+<div class="grid"><div class="list">${data.blocks.map(b=>`<article tabindex="0" id="${b.id}" style="--c:${esc(b.color)}"><strong>${b.id} · ${esc(b.title)}</strong> · ${esc(b.description)}<div class="path">${trail(b.path)}</div><small>${esc(b.items.map(i=>i.ref).join(' · '))}</small><div>${esc(b.nets.filter(n=>n[1].length).map(n=>n[0]).slice(0,6).join(' · '))}</div></article>`).join('')}</div><section class="panel" id="detail"></section></div><section id="compare"></section>`;
+let selected,token=0;
+const scripts={};
+function include(file){
+ if(!scripts[file])scripts[file]=new Promise((resolve,reject)=>{
+  const s=document.createElement('script');s.src=root+file+'.js';s.onload=resolve;s.onerror=reject;document.body.appendChild(s);
+ });
+ return scripts[file];
+}
+function show(b){
+ if(selected===b)return;
+ selected=b;token++;
+ document.querySelectorAll('article').forEach(a=>a.classList.toggle('active',a.id===b.id));
+ $('#detail').innerHTML=`<button id="compareButton">Compare examples and schematics</button> ${describe(data,b)}`;
+ $('#compare').innerHTML='';
+ $('#compareButton').onclick=()=>compare(b);
+ $('#detail').querySelectorAll('g').forEach(g=>g.onclick=()=>show(data.blocks.find(x=>x.id===g.dataset.block)));
+}
+async function compare(b){
+ const own=++token,section=$('#compare');
+ section.innerHTML=`<h2>${esc(b.title)} · example comparison</h2><div id="choices"></div><div class="pair"><section class="panel" id="left"></section><section id="right"></section></div>`;
+ section.scrollIntoView();
+ try{
+  if(!pictures[board])await include(board+'.sheet');
+  if(own!==token)return;
+  $('#left').innerHTML=describe(data,b,true);
+  const key=b.role.replaceAll('/','_');
+  if(!peers[key])await include('roles/'+key);
+  if(own!==token)return;
+  const list=peers[key].filter(([s,k])=>s!==board||k!==b.id);
+  if(!list.length){$('#choices').textContent='Single example in this role.';return;}
+  $('#choices').innerHTML=`<select aria-label="Comparison board">${list.map(([s,k,t],i)=>`<option value="${i}">${esc(t)} · ${s} / ${k}</option>`).join('')}</select>`;
+  const choose=async()=>{
+   const index=$('select').value,[s,k]=list[index];
+   try{
+    if(!pages[s])await include(s);
+    if(!pictures[s])await include(s+'.sheet');
+    if(own!==token||$('select').value!==index)return;
+    const other=pages[s],peer=other.blocks.find(x=>x.id===k);
+    $('#right').className='panel';
+    $('#right').innerHTML=`<strong>${id(b)===id(peer)?'Same design':b.signature===peer.signature?'Matching circuit signature · review bindings':'Different circuit signature'}</strong>${describe(other,peer,true)}`;
+   }catch{if(own===token)$('#right').textContent='Peer unavailable. Open the complete local catalogue.';}
+  };
+  $('select').onchange=choose;await choose();
+ }catch{if(own===token)$('#choices').textContent='Open the full catalogue for other boards.';}
+}
+document.querySelectorAll('article').forEach((a,i)=>{
+ ['mouseenter','focus','click'].forEach(name=>a.addEventListener(name,()=>show(data.blocks[i])));
+ a.onkeydown=e=>{if(e.key==='Enter')show(data.blocks[i]);};
+});
+if(data.blocks.length)show(data.blocks.find(b=>b.id===location.hash.slice(1))||data.blocks[0]);
+else $('#detail').textContent='No supported electrical partition. See evidence and review notes.';
+})();</script></html>
