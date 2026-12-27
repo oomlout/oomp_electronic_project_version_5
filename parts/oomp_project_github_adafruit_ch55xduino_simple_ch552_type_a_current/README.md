@@ -1,0 +1,68 @@
+# pcb/metalCase/simpleCH552_typeA
+
+[OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
+
+## Component matching
+
+OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 14 footprints. Assembly placement coverage is unavailable.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| C1, C2 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| F1 | 1 | [`electronic_fuse_1206_resettable`](https://oom.lt/electronic_fuse_1206_resettable) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| J1, J2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| LED1, LED2 | 2 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R1, R2, R3 | 3 | [`electronic_resistor_0805_20000_ohm`](https://oom.lt/electronic_resistor_0805_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| J4 | USB_A_SMT_MALE | USB-A-SMT-MALE | No supported OOMP component family could be inferred. |
+| S1 | MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL | TACTILE_SWITCH_SMD_6.2MM_TALL | No supported OOMP component family could be inferred. |
+| U2 | CH552G | MY_IC_SO16 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Fabrication outputs have not been generated.
+
+[Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/ch55xduino)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+Both F1 terminals are on +5V. No series isolation is established. S1 couples the rail through R1 to USB_D+. Original Eagle schematic and PCB agree. Converted sheet connectivity differs. Use the recorded source overlay.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+8 blocks · 54 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Original Eagle schematic and PCB agree. Converted sheet connectivity differs. Use the recorded source overlay.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [J1](oomp_normalized/presentation/functional_blocks.html#B5) | Port 1 and reset | P1.1, P1.4–7 and RST reach U2. |
+| [J2](oomp_normalized/presentation/functional_blocks.html#B6) | Digital I/O | P3.0–4 reach U2. P3.3 also drives LED2. |
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/Feather-RISC-V-PCB.git
+upstream_ref: master
+upstream_design: feather_five
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-RISC-V-PCB/d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9/feather_five.kicad_pcb
+  sha256: 0e9d0000d125a552bd7377a001198e6002829b5854dfae3842c191f01686372f
+- path: legacy_kicad/feather_five.pro
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-RISC-V-PCB/d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9/feather_five.pro
+  sha256: 27e48c20cdec1262182e6b8c8e9d1c1d6b55e390f66aa25e0369a5eb95820677
+- path: legacy_kicad/feather_five.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-RISC-V-PCB/d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9/feather_five.sch
+  sha256: f83f98e8a2d8bb95b5396e956130e35a5bbd8b3887576a97e10ce710ff76d514
+  role: root
+  symbol_records: 110
+  sheet_references: 0
+- path: LICENSE
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-RISC-V-PCB/d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9/LICENSE
+  sha256: 7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-RISC-V-PCB/d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9/README.md
+  sha256: 2936417c8b8c977bbd63be182bfefc33441a2e5cd722d64c6711863c243d8f16
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: d1b705eca6b0b992383a75706f3e1aeb1fdcd9a9

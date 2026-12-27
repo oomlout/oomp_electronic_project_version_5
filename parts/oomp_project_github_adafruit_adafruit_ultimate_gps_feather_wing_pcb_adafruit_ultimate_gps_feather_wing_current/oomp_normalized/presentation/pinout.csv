@@ -1,0 +1,54 @@
+﻿reference,pin,name,description,net,side,x,y
+MS1,1,!RESET,Active-low reset via SW1,N$12,front,6.35,21.59
+MS1,2,3V,Supply rail on 3V,3V,front,8.89,21.59
+MS1,3,AREF,Connected to JP4 pad 8,N$13,front,11.43,21.59
+MS1,4,GND,Ground return,GND,front,13.97,21.59
+MS1,5,A0,Connected to JP4 pad 6,N$11,front,16.51,21.59
+MS1,6,A1,Connected to JP4 pad 5,N$10,front,19.05,21.59
+MS1,7,A2,Connected to JP4 pad 4,N$9,front,21.59,21.59
+MS1,8,A3,Connected to JP4 pad 3,N$8,front,24.13,21.59
+MS1,9,A4,Connected to JP4 pad 2,N$7,front,26.67,21.59
+MS1,10,A5,Connected to JP4 pad 1,N$6,front,29.21,21.59
+MS1,11,SCK,No other PCB contact,,front,31.75,21.59
+MS1,12,MOSI,No other PCB contact,,front,34.29,21.59
+MS1,13,MISO,No other PCB contact,,front,36.83,21.59
+MS1,14,RX,Receive GPS TX via SJ2,N$16,front,39.37,21.59
+MS1,15,TX,Send to GPS RX via SJ3,N$17,front,41.91,21.59
+MS1,16,NC,No other PCB contact,,front,44.45,21.59
+MS1,17,SDA,No other PCB contact,,front,44.45,1.27
+MS1,18,SCL,No other PCB contact,,front,41.91,1.27
+MS1,19,D5,No other PCB contact,,front,39.37,1.27
+MS1,20,D6,No other PCB contact,,front,36.83,1.27
+MS1,21,D9,No other PCB contact,,front,34.29,1.27
+MS1,22,D10,No other PCB contact,,front,31.75,1.27
+MS1,23,D11,Connected to JP2 pad 5,N$5,front,29.21,1.27
+MS1,24,D12,Connected to JP2 pad 4,N$3,front,26.67,1.27
+MS1,25,D13,Connected to JP2 pad 3,N$1,front,24.13,1.27
+MS1,26,USB,Connected to JP2 pad 2,USB,front,21.59,1.27
+MS1,27,EN,Connected to JP2 pad 1,N$14,front,19.05,1.27
+MS1,28,VBAT,No other PCB contact,,front,16.51,1.27
+JP2,1,EN,Feather EN on MS1 pad 27,N$14,front,18.288,3.81
+JP2,2,USB,Feather USB on MS1 pad 26,USB,front,20.828,3.81
+JP2,3,D13,Feather D13 on MS1 pad 25,N$1,front,23.368,3.81
+JP2,4,D12,Feather D12 on MS1 pad 24,N$3,front,25.908,3.81
+JP2,5,D11,Feather D11 on MS1 pad 23,N$5,front,28.448,3.81
+X1,1,GND,Antenna ground,GND,front,48.514,8.233
+X1,2,GND,Antenna ground,GND,front,48.514,5.483
+X1,3,ANT,External antenna to U1 EX_ANT,N$4,front,46.989,6.858
+JP3,1,GPS_RX,GPS input from host TX via SJ3,RX,front,49.657,15.875
+JP3,2,GPS_TX,GPS output to host RX via SJ2,TX,front,47.117,15.875
+JP4,1,A5,Feather A5 on MS1 pad 10,N$6,front,28.575,19.05
+JP4,2,A4,Feather A4 on MS1 pad 9,N$7,front,26.035,19.05
+JP4,3,A3,Feather A3 on MS1 pad 8,N$8,front,23.495,19.05
+JP4,4,A2,Feather A2 on MS1 pad 7,N$9,front,20.955,19.05
+JP4,5,A1,Feather A1 on MS1 pad 6,N$10,front,18.415,19.05
+JP4,6,A0,Feather A0 on MS1 pad 5,N$11,front,15.875,19.05
+JP4,7,GND,Feather GND on MS1 pad 4,GND,front,13.335,19.05
+JP4,8,AREF,Feather AREF on MS1 pad 3,N$13,front,10.795,19.05
+JP4,9,3V,Feather 3V on MS1 pad 2,3V,front,8.255,19.05
+JP4,10,!RESET,Feather !RESET on MS1 pad 1,N$12,front,5.715,19.05
+JP1,1,GPS_RST,"GPS reset, link to host via SJ1",GRESET,front,28.448,6.35
+JP1,2,FIX,GPS fix output to LED1,FIX,front,28.448,8.89
+JP1,3,1PPS,One pulse per second from U1,1PPS,front,28.448,11.43
+JP1,4,!EN,GPS supply switch at Q1 gate,ENABLE,front,28.448,13.97
+TP1,P$1,VBACKUP,GPS backup supply from B1,VBACKUP,back,21.209,8.255

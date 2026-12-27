@@ -1,0 +1,144 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "TACTILE_SWITCH_SMD_6.2MM_TALL"
+		(layer "F.Cu")
+		(descr "Momentary Switch (Pushbutton) - SPST - SMD, 6.2mm Square\n\nNormally-open (NO) SPST momentary switches (buttons, pushbuttons).\n\nhttp://www.apem.com/files/apem/brochures/ADTS6-ADTSM-KTSC6.pdf Datasheet (ADTSM63NVTR)")
+		(property "Reference" "REF**"
+			(at 0 -3.175 0)
+			(layer "F.SilkS")
+			(uuid "a011faa0-b7fd-4371-bb32-596a8126605b")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "TACTILE_SWITCH_SMD_6.2MM_TALL"
+			(at 0 3.175 0)
+			(layer "F.Fab")
+			(uuid "710ecfb1-27cf-4581-ae7f-b9ac75978f3f")
+			(effects
+				(font
+					(size 0.48768 0.48768)
+					(thickness 0.12192)
+				)
+				(justify top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1908e461-8e03-4a1f-83f7-65f963baa152")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3f0fa02-c894-4528-887d-e15ce6210a64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3 -3)
+			(end -3 3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "58585e4a-6123-4f15-a678-3979e8c2c498")
+		)
+		(fp_line
+			(start -3 3)
+			(end 3 3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3dc94333-0495-434f-8bc8-50960d4f6f55")
+		)
+		(fp_line
+			(start 3 -3)
+			(end -3 -3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d92794bd-8fee-43d9-b19a-ce27bffc9739")
+		)
+		(fp_line
+			(start 3 3)
+			(end 3 -3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "09dd2ccf-4f92-4d4f-8c40-8037ad8b4397")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.75 0)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "84bd0f40-f82b-449c-a649-2368672908d7")
+		)
+		(pad "A1" smd rect
+			(at -3.975 2.25 90)
+			(size 1.3 1.55)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6a5bf70c-9149-427a-bb8c-4750d64df31c")
+		)
+		(pad "A2" smd rect
+			(at 3.975 2.25 90)
+			(size 1.3 1.55)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b86a3ea7-22aa-4d36-bb08-c066811c2555")
+		)
+		(pad "B1" smd rect
+			(at -3.975 -2.25 90)
+			(size 1.3 1.55)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "a3a9c54e-e73e-429b-88d6-64c9a6d39123")
+		)
+		(pad "B2" smd rect
+			(at 3.975 -2.25 90)
+			(size 1.3 1.55)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "8edb0c6b-5ef7-4ac4-b290-4ba7ace2b44c")
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/adafruit/Feather-ICE40-PCB.git
+upstream_ref: master
+upstream_design: feather_ice40
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/feather_ice40.kicad_pcb
+  sha256: 40994505a0a5daa8034593cc3dc1f24785a674ab516030b0bba5be5bf8c35f1a
+- path: legacy_kicad/feather_ice40.pro
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/feather_ice40.pro
+  sha256: ed9fdb70bb0441e30b92db8af06d5668581ef4769acb47ac0e7737abce15bec4
+- path: legacy_kicad/feather_ice40.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/feather_ice40.sch
+  sha256: c2fab8126c5fb035ce52d2ab553cff50b3809b5cae8bd96150c35e8df663df88
+  role: root
+  symbol_records: 102
+  sheet_references: 0
+- path: legacy_kicad/fpga.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/fpga.sch
+  sha256: 2221ea326e3d7ac2179ac8e1a43e284393df46f8aaa288479c789c1541aa19e6
+  role: supplemental
+  symbol_records: 24
+  sheet_references: 0
+- path: LICENSE
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/LICENSE
+  sha256: 7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661
+- path: README.upstream.md
+  source_url: https://raw.githubusercontent.com/adafruit/Feather-ICE40-PCB/d2a4cf7ad1d9c1139535624bacd64d180dd3e111/README.md
+  sha256: c9f6d1be9681228516ef2f1f30aa2907654f2953861416fc5beb5cbe7b1e18db
+warnings:
+- Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy before conversion.
+upstream_commit: d2a4cf7ad1d9c1139535624bacd64d180dd3e111

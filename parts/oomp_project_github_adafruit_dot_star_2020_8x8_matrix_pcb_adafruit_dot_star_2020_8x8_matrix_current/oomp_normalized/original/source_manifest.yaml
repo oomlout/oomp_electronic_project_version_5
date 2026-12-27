@@ -1,8 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/DotStar-2020-8x8-Matrix-PCB.git
 upstream_ref: master
 upstream_design: Adafruit DotStar 2020 8x8 Matrix
-files: []
-warnings:
-- No saved board design found; source acquisition required.
-- Legacy source acquisition recorded an error; see archived data/error.txt.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/DotStar-2020-8x8-Matrix-PCB/master/Adafruit%20DotStar%202020%208x8%20Matrix%20.brd
+  sha256: 9f1a39d770c1c391d19b128228c42099fb9c66c1f275c7207dedcd86419f60b9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/DotStar-2020-8x8-Matrix-PCB/master/Adafruit%20DotStar%202020%208x8%20Matrix%20.sch
+  sha256: 95a569be6b38d9ccbf821df6db5175f89f2ee5af0128fcbf4bd0253a91fa708f
+warnings: []

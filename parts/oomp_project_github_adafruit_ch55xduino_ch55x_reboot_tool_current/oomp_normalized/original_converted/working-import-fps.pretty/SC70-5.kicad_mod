@@ -1,0 +1,202 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SC70-5"
+		(layer "F.Cu")
+		(descr "SMT SC70-5\n\nSOT353 - Philips Semiconductors\nSource: http://www.semiconductors.philips.com/acrobat_download/datasheets/74HC_HCT1G66_3.pdf")
+		(property "Reference" "REF**"
+			(at -2.54 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "bc3f5c3a-24eb-4c82-8ac3-df5ffb9ed0c4")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SC70-5"
+			(at -2.54 2.54 0)
+			(layer "F.Fab")
+			(uuid "d12728ec-b656-4776-aba4-dfb9d7e37aa8")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "643f2a03-1d87-47f7-a451-0bc7eb103678")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8231f244-7cda-4cb5-be64-ea1cf8ca0bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1 -0.55)
+			(end -1 0.55)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cdd3992b-9b19-4f08-b14e-f83eac97a4c9")
+		)
+		(fp_line
+			(start 1 0.55)
+			(end 1 -0.55)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "714034b5-239e-4bab-bff3-d411225d0f03")
+		)
+		(fp_line
+			(start -1 0.55)
+			(end 1 0.55)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4083e37a-0c5f-405c-b11d-ecb9e9794060")
+		)
+		(fp_line
+			(start 1 -0.55)
+			(end -1 -0.55)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c9934bb6-fb4c-4291-85fa-60c4e5d0fa84")
+		)
+		(fp_poly
+			(pts
+				(xy -0.775 -0.6) (xy -0.525 -0.6) (xy -0.525 -1.05) (xy -0.775 -1.05)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "ffbffbbc-619f-484e-a94c-6f88fbd3c582")
+		)
+		(fp_poly
+			(pts
+				(xy -0.775 1.05) (xy -0.525 1.05) (xy -0.525 0.6) (xy -0.775 0.6)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "a46a7532-b31c-42c3-a24c-a406b4eb9942")
+		)
+		(fp_poly
+			(pts
+				(xy -0.125 1.05) (xy 0.125 1.05) (xy 0.125 0.6) (xy -0.125 0.6)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "c7e8e96f-0bdd-4954-9ff4-1a5407ad21e9")
+		)
+		(fp_poly
+			(pts
+				(xy 0.525 -0.6) (xy 0.775 -0.6) (xy 0.775 -1.05) (xy 0.525 -1.05)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "d664f722-8226-4b1d-a5b0-455e59ae5b9d")
+		)
+		(fp_poly
+			(pts
+				(xy 0.525 1.05) (xy 0.775 1.05) (xy 0.775 0.6) (xy 0.525 0.6)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "04eb0335-9439-4b01-b3df-1d8fa43e6889")
+		)
+		(pad "1" smd rect
+			(at -0.65 0.85)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7e028817-a19d-4202-a9c3-02c2fe1c0248")
+		)
+		(pad "2" smd rect
+			(at 0 0.85)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "fa9b6bc0-20a7-4a63-a152-b3e97a8c0c46")
+		)
+		(pad "3" smd rect
+			(at 0.65 0.85)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c31cbdba-8453-4f82-85bf-04dbb4749040")
+		)
+		(pad "4" smd rect
+			(at 0.65 -0.85)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0440005b-94b7-4e18-8eb5-31b0f05c0dd9")
+		)
+		(pad "5" smd rect
+			(at -0.65 -0.85)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "327a517f-65c0-41d3-8968-c1a2e3f9922e")
+		)
+		(embedded_fonts no)
+	)
+)

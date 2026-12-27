@@ -1,0 +1,44 @@
+<!-- oomp:reference:start -->
+# Adafruit TFP401 to 40pin TFT
+
+[Definition](../../config/part_details/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/working.yaml) · [Board](README.md)
+
+Run `action_generate_board_assets.bat oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current` from the project root.
+
+The definition owns the original source files. The generated CAD section is rebuilt from the PCB.
+Edit connector_overrides above the generated section to correct a connector or supply a reviewed description.
+
+CAD status · ready
+
+[PCB](oomp_normalized/original_converted/working.kicad_pcb) · SHA-256 `444776bf0fcad18037071633b23f8227c15f5336d30b1ff6d2aec72aca355eb1`
+
+Match evidence · current. Candidate IDs remain unverified.
+
+Connector detection uses footprint names and references. Net descriptions are inferred unless reviewed. The CSV preserves native pin numbers and face. Dimensions follow Edge.Cuts centre lines. Use the CAD for tolerances and exact milling geometry.
+
+[Generated file hashes](oomp_normalized/generated_reference.json)
+<!-- oomp:reference:end -->
+
+
+<!-- catalogue-blocks:start -->
+## Functional evidence
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Pattern `board_pattern_display_hdmi_adafruit` · partial · machine · 421 assigned terminals.
+
+Use `components[ref].pins[].leaf` for membership and `routing.aliases` to resolve schematic names. Routes cover whole-net segments. Inspect `issues` before reuse. No hardware validation or ideal selection.
+
+Confirm the 40-way X3 connector. Value XF2-40-RARBT uses footprint 4-1734839-0.
+
+Planned Pages route after publication · https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tfp401_hdmi_to_40_pin_tft_pcb_adafruit_tfp401_to_40pin_tft_current/functional_blocks.html
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [JP1](oomp_normalized/presentation/functional_blocks.html#B41) | Backlight control | U4 SHDN and ground. Check the control bias before driving. |
+| [JP2](oomp_normalized/presentation/functional_blocks.html#B42) | Input rail | VIN and GND share X2 and the U3 and U4 inputs. |
+| [JP6](oomp_normalized/presentation/functional_blocks.html#B43) | Regulator output | VDD from U3 and ground. |
+| [JP7](oomp_normalized/presentation/functional_blocks.html#B44) | Display data bus | SCL and SDA join X1 and U2. The 5.0V contact is separate from VIN. |
+<!-- catalogue-blocks:end -->

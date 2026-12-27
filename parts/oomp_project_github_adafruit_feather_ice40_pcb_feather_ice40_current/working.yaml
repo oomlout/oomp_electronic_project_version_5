@@ -1,0 +1,69 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+id: oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+manufacturers: []
+name: oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current
+name_proper: Project adafruit/Feather-ICE40-PCB feather ice40 current
+name_readable: Project adafruit/Feather-ICE40-PCB feather ice40 current
+name_short: Project adafruit/Feather-ICE40-PCB feather ice40 current
+name_space: oomp project github adafruit feather ice40 pcb feather ice40 current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: feather_ice40
+project_board_name: feather ice40
+project_board_url: https://github.com/adafruit/Feather-ICE40-PCB/blob/master/feather_ice40.kicad_pcb
+project_file_basename: feather_ice40
+project_file_extensions:
+- .kicad_pcb
+project_file_folder: ''
+project_file_path: feather_ice40
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/adafruit/Feather-ICE40-PCB.git
+project_github_repository: Feather-ICE40-PCB
+project_github_url: https://github.com/adafruit/Feather-ICE40-PCB
+project_github_user: adafruit
+project_legacy_kicad_sources:
+- feather_ice40.pro
+- feather_ice40.sch
+- fpga.sch
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- At d2a4cf7ad1d9c1139535624bacd64d180dd3e111, all 43 non-power symbol records in
+  feather_ice40.sch agree with the PCB by reference, value, footprint and schematic
+  path. U1 is ICE40UP5K-SG48 at /59B5DD92.
+- The root sheet has no child sheet links. Keep fpga.sch separate. Its five U1 units
+  describe an HX4K with a CB132 footprint and different paths.
+- The original project refers to external KiCad libraries and a missing symbol cache.
+  Verify symbol pin maps and net connectivity before accepting a modern schematic
+  conversion.
+project_sparse_checkout: false
+project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - legacy_kicad/feather_ice40.pro
+  - legacy_kicad/feather_ice40.sch
+  - legacy_kicad/fpga.sch
+  - LICENSE
+  - README.upstream.md
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy Eeschema source preserved in legacy_kicad. Verify symbols and hierarchy
+    before conversion.
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: feather_ice40_pcb
+taxonomy_6: feather_ice40
+taxonomy_7: current

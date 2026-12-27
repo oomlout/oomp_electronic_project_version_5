@@ -1,7 +1,12 @@
-format: missing
+format: eagle
 upstream_repository: https://github.com/adafruit/Adafruit-VL53L7CX-Time-of-Flight-PCB.git
 upstream_ref: main
 upstream_design: Adafruit VL53L7CX rev B
-files: []
-warnings:
-- No saved board design found; source acquisition required.
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-VL53L7CX-Time-of-Flight-PCB/main/Adafruit%20VL53L7CX%20rev%20B.brd
+  sha256: 74c518143ef990b078f5b5067fec5650935575cd21e55c17f1ac6ab25885cb8f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/adafruit/Adafruit-VL53L7CX-Time-of-Flight-PCB/main/Adafruit%20VL53L7CX%20rev%20B.sch
+  sha256: 8cfe4efb7b6096ed46339bde124e1f72660f96dc47f249752a38e80c3e5326c7
+warnings: []

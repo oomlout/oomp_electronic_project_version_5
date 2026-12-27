@@ -2,17 +2,30 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/board_explorer.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
-![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+[![Studio render of the populated PCB](oomp_normalized/presentation/previews/pcb_studio.webp)](oomp_normalized/presentation/images/pcb_studio.png)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board |
+| :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) |
+<!-- oomp:reference:end -->
+
 
 ## OOMP component placement
 
-![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
 
 ## Other board views
 
 | Back placement | Mechanical drawing |
 | :---: | :---: |
-| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
 
 | Front pin labels | Back pin labels |
 | :---: | :---: |
@@ -26,16 +39,16 @@ OOMP matched **38 of 45 eligible references (84.4%)**. Those matches cover 10 di
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| C1, C42 | 2 | `electronic_capacitor_0402_4_7_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C2 | 1 | `electronic_capacitor_0402_22_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C3 | 1 | `electronic_capacitor_0603_22_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C4, C5 | 2 | `electronic_capacitor_0402_12_pico_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C6, C7, C8, C9, C12, C13, C15, C16, C21, C23, C24, C25, C26, C31, C32, C33, C40 | 17 | `electronic_capacitor_0402_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C11, C14, C20, C28 | 4 | `electronic_capacitor_0603_10_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C17, C18, C27, C29, C30 | 5 | `electronic_capacitor_0402_1_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C41 | 1 | `electronic_capacitor_0402_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R3, R4, R39 | 3 | `electronic_resistor_0402_0_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R28, R200 | 2 | `electronic_resistor_0402_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C1, C42 | 2 | [`electronic_capacitor_0402_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | [`electronic_capacitor_0402_22_pico_farad`](https://oom.lt/electronic_capacitor_0402_22_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3 | 1 | [`electronic_capacitor_0603_22_micro_farad`](https://oom.lt/electronic_capacitor_0603_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4, C5 | 2 | [`electronic_capacitor_0402_12_pico_farad`](https://oom.lt/electronic_capacitor_0402_12_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C6, C7, C8, C9, C12, C13, C15, C16, C21, C23, C24, C25, C26, C31, C32, C33, C40 | 17 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C11, C14, C20, C28 | 4 | [`electronic_capacitor_0603_10_micro_farad`](https://oom.lt/electronic_capacitor_0603_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C17, C18, C27, C29, C30 | 5 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C41 | 1 | [`electronic_capacitor_0402_10_nano_farad`](https://oom.lt/electronic_capacitor_0402_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3, R4, R39 | 3 | [`electronic_resistor_0402_0_ohm`](https://oom.lt/electronic_resistor_0402_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R28, R200 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
 
@@ -56,3 +69,18 @@ OOMP matched **38 of 45 eligible references (84.4%)**. Those matches cover 10 di
 Fabrication outputs have not been generated.
 
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/adafruit/kicad-libraries)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+Minimal P4 V3 is an isolated library sheet. All 94 local groups agree, including 17 generated unconnected groups. U2 value is empty in source and ~ on PCB. Parent connections remain unknown.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+28 blocks · 204 terminals · partial
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Keep the block local to its source sheet. Require an actual host design for board boundaries and external wiring.
+<!-- catalogue-blocks:end -->

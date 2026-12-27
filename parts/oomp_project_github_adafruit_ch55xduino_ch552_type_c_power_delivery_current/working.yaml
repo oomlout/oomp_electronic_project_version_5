@@ -1,0 +1,190 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: To U2 pad 9 (P1.1)
+        name: P1.1
+      '3':
+        description: To U2 pad 2 (P1.4) and CC1
+        name: P1.4
+      '4':
+        description: To U2 pad 3 (P1.5) and CC2
+        name: P1.5
+      '5':
+        description: To U2 pad 4 (P1.6)
+        name: P1.6
+      '6':
+        description: To U2 pad 5 (P1.7)
+        name: P1.7
+      '7':
+        description: To U2 pad 6 (RST)
+        name: RST
+  J2:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: Output of U1 to U2 VCC
+        name: +5V
+      '3':
+        description: To U2 pad 8 (P3.0)
+        name: P3.0
+      '4':
+        description: To U2 pad 7 (P3.1)
+        name: P3.1
+      '5':
+        description: To U2 pad 1 (P3.2)
+        name: P3.2
+      '6':
+        description: To U2 pad 10 (P3.3)
+        name: P3.3
+      '7':
+        description: To U2 pad 11 (P3.4)
+        name: P3.4
+  J3:
+    include: true
+    pins:
+      A1:
+        description: Ground return
+        name: GND
+      A12:
+        description: Ground return
+        name: GND
+      A4:
+        description: USB bus supply to U1 input
+        name: VUSB
+      A5:
+        description: Configuration channel to P1.4
+        name: CC1
+      A6:
+        description: To U2 pad 12 (P3.6)
+        name: USB_D+
+      A7:
+        description: To U2 pad 13 (P3.7)
+        name: USB_D-
+      A8:
+        description: Unused sideband contact
+        name: SBU1
+      A9:
+        description: USB bus supply to U1 input
+        name: VUSB
+      B1:
+        description: Ground return
+        name: GND
+      B12:
+        description: Ground return
+        name: GND
+      B4:
+        description: USB bus supply to U1 input
+        name: VUSB
+      B5:
+        description: Configuration channel to P1.5
+        name: CC2
+      B6:
+        description: To U2 pad 12 (P3.6)
+        name: USB_D+
+      B7:
+        description: To U2 pad 13 (P3.7)
+        name: USB_D-
+      B8:
+        description: Unused sideband contact
+        name: SBU2
+      B9:
+        description: USB bus supply to U1 input
+        name: VUSB
+      S1:
+        description: Unwired shield pad
+        name: SHIELD
+      S2:
+        description: Unwired shield pad
+        name: SHIELD
+      S3:
+        description: Unwired shield pad
+        name: SHIELD
+      S4:
+        description: Unwired shield pad
+        name: SHIELD
+  J4:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: USB bus supply to U1 input
+        name: VUSB
+  J5:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '2':
+        description: USB bus supply to U1 input
+        name: VUSB
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+id: oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+manufacturers: []
+name: oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current
+name_proper: Project adafruit/ch55xduino CH552 type C Power Delivery current
+name_readable: Project adafruit/ch55xduino CH552 type C Power Delivery current
+name_short: Project adafruit/ch55xduino CH552 type C Power Delivery current
+name_space: oomp project github adafruit ch55xduino ch552 type c power delivery current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: ch552_type_c_power_delivery
+project_board_name: CH552 type C Power Delivery
+project_board_url: https://github.com/adafruit/ch55xduino/blob/ch55xduino/pcb/powerDeliveryBoard/CH552_typeC_Power_Delivery.brd
+project_file_basename: CH552_typeC_Power_Delivery
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: pcb/powerDeliveryBoard
+project_file_path: pcb/powerDeliveryBoard/CH552_typeC_Power_Delivery
+project_file_path_original: ''
+project_git_ref: ch55xduino
+project_git_url: https://github.com/adafruit/ch55xduino.git
+project_github_repository: ch55xduino
+project_github_url: https://github.com/adafruit/ch55xduino
+project_github_user: adafruit
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- J3 CC1 and CC2 connect to P1.4 and P1.5 on J1 pins 3 and 4. The four VBUS contacts
+  share VUSB with J4 and J5 pin 2. J2 pin 2 is on the separate +5V net at the output
+  of U1.
+- J2 pins 5, 6 and 7 carry P3.2, P3.3, P3.4 respectively. Check the exact variant
+  before using another header diagram.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adafruit
+taxonomy_5: ch55xduino
+taxonomy_6: ch552_type_c_power_delivery
+taxonomy_7: current

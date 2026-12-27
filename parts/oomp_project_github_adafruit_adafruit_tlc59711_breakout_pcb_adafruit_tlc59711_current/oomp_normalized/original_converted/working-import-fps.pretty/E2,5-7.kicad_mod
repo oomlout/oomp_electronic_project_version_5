@@ -1,0 +1,193 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "E2,5-7"
+		(layer "F.Cu")
+		(descr "ELECTROLYTIC CAPACITOR\n\ngrid 2.54 mm, diameter 7 mm")
+		(property "Reference" "REF**"
+			(at 3.048 -2.032 0)
+			(layer "F.SilkS")
+			(uuid "e1609cb4-5eb4-4bbe-8960-7f3659e8529a")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "E2,5-7"
+			(at 3.048 3.175 0)
+			(layer "F.Fab")
+			(uuid "2acc5bf8-a3cd-4a26-9db4-c36b86bc64e7")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e78a941e-3f8d-4a27-9bbe-d30176194716")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93960eeb-fc86-4a82-ae31-cf2b0733c00a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.048 0)
+			(end -2.286 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b560c3c0-1611-40a9-909d-f08706bd5da2")
+		)
+		(fp_line
+			(start -2.667 0.381)
+			(end -2.667 -0.381)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "97ebc2db-0033-4217-8733-c13fabbb143a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.429 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "484d8524-36b8-45bd-884b-143c39dd8cdb")
+		)
+		(fp_line
+			(start -1.651 0)
+			(end -0.762 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ba8452f7-44ea-4353-89a7-ad4f70689c0f")
+		)
+		(fp_line
+			(start -0.762 -1.27)
+			(end -0.762 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8bba4736-6b3a-4ae2-b806-5fe901600781")
+		)
+		(fp_line
+			(start -0.762 0)
+			(end -0.762 1.27)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d06bad61-9a41-4929-9c16-3c50504af6fe")
+		)
+		(fp_line
+			(start -0.762 1.27)
+			(end -0.254 1.27)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8dfb63a9-60ae-49cc-bc93-225bb502886b")
+		)
+		(fp_line
+			(start -0.254 -1.27)
+			(end -0.762 -1.27)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5baadf3d-2c72-4257-9ae9-9cb67926f987")
+		)
+		(fp_line
+			(start -0.254 1.27)
+			(end -0.254 -1.27)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d3e3d2d4-5c05-498f-9e63-2d4192091a09")
+		)
+		(fp_line
+			(start 0.635 0)
+			(end 1.651 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a77ce9a1-987b-45a4-ba2e-9013872c82e1")
+		)
+		(fp_poly
+			(pts
+				(xy 0.254 1.27) (xy 0.762 1.27) (xy 0.762 -1.27) (xy 0.254 -1.27)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "ade0ed4a-f67e-4a9b-830e-90222c7e0fec")
+		)
+		(pad "+" thru_hole circle
+			(at -1.27 0)
+			(size 1.778 1.778)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "0edd1514-092f-4508-bfdc-cfd0858fced8")
+		)
+		(pad "-" thru_hole roundrect
+			(at 1.27 0)
+			(size 1.778 1.778)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(chamfer_ratio 0.2928932188)
+			(chamfer top_left top_right bottom_left bottom_right)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "5d68f462-eadc-40c8-ba3a-04d8bbaffa2a")
+		)
+		(embedded_fonts no)
+	)
+)

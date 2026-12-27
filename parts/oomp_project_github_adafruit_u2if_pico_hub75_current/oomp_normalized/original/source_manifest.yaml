@@ -1,8 +1,9 @@
-format: missing
+format: kicad
 upstream_repository: https://github.com/adafruit/u2if.git
 upstream_ref: main
 upstream_design: board/pico-hub75/pico-hub75
-files: []
-warnings:
-- No saved board design found; source acquisition required.
-- Legacy source acquisition recorded an error; see archived data/error.txt.
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adafruit/u2if/main/board/pico-hub75/pico-hub75.kicad_pcb
+  sha256: 2c54144b24b5200473ae441dd5ed628a33a76cefe6f53d83e1572cd394543075
+warnings: []
