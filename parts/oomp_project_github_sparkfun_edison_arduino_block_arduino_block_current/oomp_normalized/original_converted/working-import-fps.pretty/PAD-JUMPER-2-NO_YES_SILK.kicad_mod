@@ -1,0 +1,139 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "PAD-JUMPER-2-NO_YES_SILK"
+		(layer "F.Cu")
+		(descr "Small solder jumper with no paste layer so it will open after reflow.")
+		(property "Reference" "REF**"
+			(at -0.908 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "3c6b17d3-dd72-4daa-b92f-a70a95b1fdca")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-JUMPER-2-NO_YES_SILK"
+			(at -0.908 1.651 0)
+			(layer "F.Fab")
+			(uuid "37d5e713-47e1-4ed6-bcc9-01173832f33b")
+			(effects
+				(font
+					(size 0.373888 0.373888)
+					(thickness 0.032512)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "830f1ed8-0376-4da8-8214-5096c4eb2736")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f0580d5-e18d-4aea-858b-8a989272e6c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.8 -1)
+			(end 0.8 -1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8ad086c3-f369-43ad-a878-d969d97935ac")
+		)
+		(fp_line
+			(start 0.8 1)
+			(end -0.8 1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "47d45905-3f87-401b-85f5-e43452bf9c9b")
+		)
+		(fp_arc
+			(start -1 -0.7)
+			(mid -0.962132 -0.891421)
+			(end -0.8 -1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "82092ab9-a3ad-4787-b2ed-ce2ec0ca3f09")
+		)
+		(fp_arc
+			(start -0.8 1)
+			(mid -0.962132 0.891421)
+			(end -1 0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3afbaac6-7d15-466b-b2d0-5bb7b8cb9e7f")
+		)
+		(fp_arc
+			(start 0.8 -1)
+			(mid 0.962132 -0.891421)
+			(end 1 -0.7)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "54c4f997-59f0-4769-a0a0-c3829c456978")
+		)
+		(fp_arc
+			(start 1 0.7)
+			(mid 0.962132 0.891421)
+			(end 0.8 1)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "29f0c18a-c4cd-45e5-90d0-89ae5365b95f")
+		)
+		(pad "1" smd rect
+			(at -0.45 0)
+			(size 0.635 1.27)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "51e298a3-4867-446e-a198-b82b4a65a85c")
+		)
+		(pad "2" smd rect
+			(at 0.45 0)
+			(size 0.635 1.27)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "052fb66d-71a6-42e9-bbb0-c95a4500b346")
+		)
+		(embedded_fonts no)
+	)
+)

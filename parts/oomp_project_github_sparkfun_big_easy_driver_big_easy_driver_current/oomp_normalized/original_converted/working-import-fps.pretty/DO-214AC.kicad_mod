@@ -1,0 +1,183 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "DO-214AC"
+		(layer "F.Cu")
+		(descr "SURFACE MOUNT GENERAL RECTIFIER JEDEC DO-214AC molded platic body\n\nMethod 2026\nSource: http://www.kingtronics.com/SMD_M7/M7_SMD_4007.pdf")
+		(property "Reference" "REF**"
+			(at -2.54 -1.905 0)
+			(layer "F.SilkS")
+			(uuid "b588c4c5-006e-4fff-8120-a599e1907c3e")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DO-214AC"
+			(at -2.54 3.175 0)
+			(layer "F.Fab")
+			(uuid "0948276d-982c-4803-bf5a-b38c8d6c6490")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e63be5b-7e06-418c-9f79-3481722a8b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1beabd87-a474-4168-af77-65c2d5a5f044")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.035 -1.3)
+			(end 1.025 -1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ccd40c9-affe-4935-97d6-8dcdcf96da99")
+		)
+		(fp_line
+			(start 1.025 1.3)
+			(end -1.035 1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cdfe8b65-6819-4104-8500-fbad0ffd7c0c")
+		)
+		(fp_poly
+			(pts
+				(xy -1.065 1.225) (xy -0.39 1.225) (xy -0.39 -1.225) (xy -1.065 -1.225)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "d6cad571-7161-4b3d-a52b-f351d829af92")
+		)
+		(fp_line
+			(start -2.15 -1.3)
+			(end 2.15 -1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e5e1b054-c28a-4921-aac8-830b1bb88490")
+		)
+		(fp_line
+			(start -2.15 1.3)
+			(end -2.15 -1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "791c1c92-d236-4bc1-ac68-f2592acbd3f0")
+		)
+		(fp_line
+			(start 2.15 -1.3)
+			(end 2.15 1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "feca0303-3281-4ba9-a782-e897cd4757dc")
+		)
+		(fp_line
+			(start 2.15 1.3)
+			(end -2.15 1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "27cf7914-2a69-46d3-b27c-d1bfd1d253d9")
+		)
+		(fp_poly
+			(pts
+				(xy -2.825 1.1) (xy -2.175 1.1) (xy -2.175 -1.1) (xy -2.825 -1.1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "a4097801-d459-4953-a2c3-1b5bedbff62d")
+		)
+		(fp_poly
+			(pts
+				(xy -1.75 1.225) (xy -1.075 1.225) (xy -1.075 -1.225) (xy -1.75 -1.225)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "7a4fbb69-4d6f-4abc-bd35-1491e7e67820")
+		)
+		(fp_poly
+			(pts
+				(xy 2.825 -1.1) (xy 2.175 -1.1) (xy 2.175 1.1) (xy 2.825 1.1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "f2f5d97b-0610-43e2-91ae-bbe18d3c7ba5")
+		)
+		(pad "A" smd rect
+			(at 2.025 0 180)
+			(size 1.8 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "491735cc-daf9-4b90-a103-f8aa8939b33d")
+		)
+		(pad "C" smd rect
+			(at -2.025 0)
+			(size 1.8 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "84355381-07c5-4f01-9d21-0892f73970eb")
+		)
+		(embedded_fonts no)
+	)
+)

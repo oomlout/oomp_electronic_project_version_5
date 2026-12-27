@@ -1,0 +1,148 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Supply on 3.3V
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Net A0, no other pad
+        name: A0
+      A1:
+        description: Net A1, no other pad
+        name: A1
+      A2:
+        description: Net A2, no other pad
+        name: A2
+      A3:
+        description: Net A3, no other pad
+        name: A3
+      A4:
+        description: Net A4, no other pad
+        name: A4
+      A5:
+        description: Net A5, no other pad
+        name: A5
+      AREF:
+        description: Net AREF, no other pad
+        name: AREF
+      D10:
+        description: Board net SLV_RST
+        name: D10
+      D11:
+        description: Board net MOSI
+        name: D11
+      D12:
+        description: Board net MISO
+        name: D12
+      D13:
+        description: Board net SCK
+        name: D13
+      D2:
+        description: Net D2, no other pad
+        name: D2
+      D3:
+        description: Net D3, no other pad
+        name: D3
+      D4:
+        description: Net D4, no other pad
+        name: D4
+      D5:
+        description: Net D5, no other pad
+        name: D5
+      D6:
+        description: Net D6, no other pad
+        name: D6
+      D7:
+        description: To R2.1
+        name: D7
+      D8:
+        description: To R4.1
+        name: D8
+      D9:
+        description: To R5.1
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      RES:
+        description: Board net RES
+        name: RESET
+      RX:
+        description: To IC1.3
+        name: RX
+      TX:
+        description: To IC1.2
+        name: TX
+      VIN:
+        description: Net VIN, no other pad
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+id: oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current
+name_proper: Project sparkfun/AVR_ISP_Shield AVR ISP Shield current
+name_readable: Project sparkfun/AVR_ISP_Shield AVR ISP Shield current
+name_short: Project sparkfun/AVR_ISP_Shield AVR ISP Shield current
+name_space: oomp project github sparkfun avr isp shield avr isp shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: avr_isp_shield
+project_board_name: AVR ISP Shield
+project_board_url: https://github.com/sparkfun/AVR_ISP_Shield/blob/master/Hardware/AVR_ISP-Shield-v11.brd
+project_file_basename: AVR_ISP-Shield-v11
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/AVR_ISP-Shield-v11
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/AVR_ISP_Shield.git
+project_github_repository: AVR_ISP_Shield
+project_github_url: https://github.com/sparkfun/AVR_ISP_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '11168'
+  product_url: https://www.sparkfun.com/products/11168
+  provider: sparkfun
+  title: SparkFun AVR ISP Shield
+project_review_notes:
+- U1 is the Arduino Duemilanove interface. 28 of its 28 positions have a board net.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: avr_isp_shield
+taxonomy_6: avr_isp_shield
+taxonomy_7: current

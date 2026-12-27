@@ -1,0 +1,80 @@
+﻿reference,pin,name,description,net,side,x,y
+U2,3.3V,3.3V,Unused on this board,,front,26.67,50.8
+U2,5V,5V,Supply on 5V,5V,front,29.21,50.8
+U2,A0,A0,Unused on this board,,front,41.91,50.8
+U2,A1,A1,Unused on this board,,front,44.45,50.8
+U2,A2,A2,Unused on this board,,front,46.99,50.8
+U2,A3,A3,Unused on this board,,front,49.53,50.8
+U2,A4,A4,Unused on this board,,front,52.07,50.8
+U2,A5,A5,Unused on this board,,front,54.61,50.8
+U2,AREF,AREF,To JP3.8,AREF,front,15.24,2.54
+U2,D2,D2,Board net INT_3.3V,INT_3.3V,front,49.53,2.54
+U2,D3,D3,To JP2.4 via N$127,N$127,front,46.99,2.54
+U2,D4,D4,To JP2.5 via N$130,N$130,front,44.45,2.54
+U2,D5,D5,To JP2.6 via N$128,N$128,front,41.91,2.54
+U2,D6,D6,To JP2.7 via N$129,N$129,front,39.37,2.54
+U2,D7,D7,Board net EN_5V,EN_5V,front,36.83,2.54
+U2,D8,D8,Board net SD_CS_5V,SD_CS_5V,front,33.02,2.54
+U2,D9,D9,To JP3.2 via N$131,N$131,front,30.48,2.54
+U2,D10,D10,Board net CS_5V,CS_5V,front,27.94,2.54
+U2,D11,D11,Board net MOSI_5V,MOSI_5V,front,25.4,2.54
+U2,D12,D12,Board net MISO_3.3V,MISO_3.3V,front,22.86,2.54
+U2,D13,D13,Board net SCK_5V,SCK_5V,front,20.32,2.54
+U2,GND@0,GND,Ground return,GND,front,31.75,50.8
+U2,GND@1,GND,Ground return,GND,front,34.29,50.8
+U2,GND@2,GND,Ground return,GND,front,17.78,2.54
+U2,IOREF,IOREF,Unused on this board,,front,21.59,50.8
+U2,NC,NC,"Reserved position, no symbol pin",,front,19.05,50.8
+U2,RES,RESET,"To JP4.5, S1.3 and others",RESET,front,24.13,50.8
+U2,RX,RX,To JP2.1 via N$125,N$125,front,54.61,2.54
+U2,SCL,SCL,I2C clock on SCL,SCL,front,10.16,2.54
+U2,SDA,SDA,I2C data on SDA,SDA,front,12.7,2.54
+U2,TX,TX,To JP2.2 via N$126,N$126,front,52.07,2.54
+U2,VIN,VIN,Supply on VIN,VIN,front,36.83,50.8
+J1,P$1,GND,Ground reference,GND,front,62.23,43.285
+J1,P$2,GND,Ground reference,GND,front,62.23,40.535
+J1,P$3,N$9,"PCB net, function unverified",N$9,front,60.705,41.91
+J1,P$4,—,No named connection in PCB,,front,63.755,41.91
+JP4,1,MISO_3.3V,SPI controller data in (inferred),MISO_3.3V,front,54.61,22.86
+JP4,2,5V,"Supply rail, verify voltage and direction",5V,front,57.15,22.86
+JP4,3,SCK_5V,Serial clock (inferred),SCK_5V,front,54.61,25.4
+JP4,4,MOSI_5V,SPI controller data out (inferred),MOSI_5V,front,57.15,25.4
+JP4,5,RESET,Reset (inferred),RESET,front,54.61,27.94
+JP4,6,GND,Ground reference,GND,front,57.15,27.94
+JP3,1,SD_CS_5V,Chip select (inferred),SD_CS_5V,front,33.02,7.62
+JP3,2,N$131,"PCB net, function unverified",N$131,front,30.48,7.62
+JP3,3,CS_5V,Chip select (inferred),CS_5V,front,27.94,7.62
+JP3,4,MOSI_5V,SPI controller data out (inferred),MOSI_5V,front,25.4,7.62
+JP3,5,MISO_3.3V,SPI controller data in (inferred),MISO_3.3V,front,22.86,7.62
+JP3,6,SCK_5V,Serial clock (inferred),SCK_5V,front,20.32,7.62
+JP3,7,GND,Ground reference,GND,front,17.78,7.62
+JP3,8,AREF,"PCB net, function unverified",AREF,front,15.24,7.62
+JP3,9,SDA,I2C data (inferred),SDA,front,12.7,7.62
+JP3,10,SCL,I2C clock (inferred),SCL,front,10.16,7.62
+JP1,1,WIFI_TX,Serial transmit (inferred),WIFI_TX,front,43.18,29.21
+JP1,2,WIFI_RX,Serial receive (inferred),WIFI_RX,front,40.64,29.21
+JP1,3,GND,Ground reference,GND,front,38.1,29.21
+U4,1,NC,No connection on this board,,front,5.81,40.69
+U4,2,CS,Card select,SD_CS_3.3V,front,6.21,39.59
+U4,3,MOSI,SPI data into the card,MOSI_3.3V,front,5.81,38.49
+U4,4,3V3,"Card supply, 3.3 V",3.3V,front,5.61,37.39
+U4,5,SCK,SPI clock to the card,SCK_3.3V,front,5.81,36.29
+U4,6,GND,Card ground,GND,front,5.61,35.19
+U4,7,MISO,SPI data out of the card,MISO_3.3V,front,5.81,34.09
+U4,8,RSV,"Reserved contact, unused",,front,5.81,32.99
+U4,CD1,GND,Grounded shield pad,GND,front,16.11,33.8
+U4,CD2,GND,Grounded shield pad,GND,front,16.11,39.5
+U4,GND1,GND,Grounded shield pad,GND,front,1.96,45.35
+U4,GND3,GND,Grounded shield pad,GND,front,2.96,32.2
+JP5,1,3.3V,"PCB net, function unverified",3.3V,front,2.54,27.94
+JP5,2,5V,"Supply rail, verify voltage and direction",5V,front,5.08,27.94
+JP5,3,GND,Ground reference,GND,front,7.62,27.94
+JP5,4,VIN,"Supply rail, verify voltage and direction",VIN,front,10.16,27.94
+JP2,1,N$125,"PCB net, function unverified",N$125,front,54.61,7.62
+JP2,2,N$126,"PCB net, function unverified",N$126,front,52.07,7.62
+JP2,3,INT_3.3V,Interrupt (inferred),INT_3.3V,front,49.53,7.62
+JP2,4,N$127,"PCB net, function unverified",N$127,front,46.99,7.62
+JP2,5,N$130,"PCB net, function unverified",N$130,front,44.45,7.62
+JP2,6,N$128,"PCB net, function unverified",N$128,front,41.91,7.62
+JP2,7,N$129,"PCB net, function unverified",N$129,front,39.37,7.62
+JP2,8,EN_5V,Enable (inferred),EN_5V,front,36.83,7.62

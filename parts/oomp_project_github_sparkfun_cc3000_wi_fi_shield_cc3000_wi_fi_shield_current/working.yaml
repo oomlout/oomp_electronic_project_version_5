@@ -1,0 +1,205 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+id: oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_cc3000_wi_fi_shield_cc3000_wi_fi_shield_current
+name_proper: Project sparkfun/CC3000_WiFi_Shield CC3000 Wi Fi Shield current
+name_readable: Project sparkfun/CC3000_WiFi_Shield CC3000 Wi Fi Shield current
+name_short: Project sparkfun/CC3000_WiFi_Shield CC3000 Wi Fi Shield current
+name_space: oomp project github sparkfun cc3000 wi fi shield cc3000 wi fi shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: cc3000_wi_fi_shield
+project_board_name: CC3000 Wi Fi Shield
+project_board_url: https://github.com/sparkfun/CC3000_WiFi_Shield/blob/master/Hardware/CC3000_WiFi_Shield.brd
+project_file_basename: CC3000_WiFi_Shield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/CC3000_WiFi_Shield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/CC3000_WiFi_Shield.git
+project_github_repository: CC3000_WiFi_Shield
+project_github_url: https://github.com/sparkfun/CC3000_WiFi_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '12071'
+  product_url: https://www.sparkfun.com/products/12071
+  provider: sparkfun
+  title: CC3000_WiFi_Shield
+project_review_notes:
+- SJ1. Solder jumper formed by exposed copper pads.
+- U2 is the Arduino R3 interface. 23 of its 32 positions have a board net. The reserved NC position has a physical
+  pad and no mapped symbol pin.
+- U4 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and MISO respectively. CD1 and CD2
+  are grounded shield contacts on this design.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: cc3000_wi_fi_shield
+taxonomy_6: cc3000_wi_fi_shield
+taxonomy_7: current
+connector_overrides:
+  U2:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: To JP4.5, S1.3 and others
+      3.3V:
+        name: 3.3V
+        description: Unused on this board
+      5V:
+        name: 5V
+        description: Supply on 5V
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Supply on VIN
+      A0:
+        name: A0
+        description: Unused on this board
+      A1:
+        name: A1
+        description: Unused on this board
+      A2:
+        name: A2
+        description: Unused on this board
+      A3:
+        name: A3
+        description: Unused on this board
+      A4:
+        name: A4
+        description: Unused on this board
+      A5:
+        name: A5
+        description: Unused on this board
+      RX:
+        name: RX
+        description: To JP2.1 via N$125
+      TX:
+        name: TX
+        description: To JP2.2 via N$126
+      D2:
+        name: D2
+        description: Board net INT_3.3V
+      D3:
+        name: D3
+        description: To JP2.4 via N$127
+      D4:
+        name: D4
+        description: To JP2.5 via N$130
+      D5:
+        name: D5
+        description: To JP2.6 via N$128
+      D6:
+        name: D6
+        description: To JP2.7 via N$129
+      D7:
+        name: D7
+        description: Board net EN_5V
+      D8:
+        name: D8
+        description: Board net SD_CS_5V
+      D9:
+        name: D9
+        description: To JP3.2 via N$131
+      D10:
+        name: D10
+        description: Board net CS_5V
+      D11:
+        name: D11
+        description: Board net MOSI_5V
+      D12:
+        name: D12
+        description: Board net MISO_3.3V
+      D13:
+        name: D13
+        description: Board net SCK_5V
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: To JP3.8
+      SDA:
+        name: SDA
+        description: I2C data on SDA
+      SCL:
+        name: SCL
+        description: I2C clock on SCL
+      IOREF:
+        name: IOREF
+        description: Unused on this board
+      NC:
+        name: NC
+        description: Reserved position, no symbol pin
+  U4:
+    include: true
+    pins:
+      CD2:
+        name: GND
+        description: Grounded shield pad
+      CD1:
+        name: GND
+        description: Grounded shield pad
+      GND3:
+        name: GND
+        description: Grounded shield pad
+      GND1:
+        name: GND
+        description: Grounded shield pad
+      '1':
+        name: NC
+        description: No connection on this board
+      '2':
+        name: CS
+        description: Card select
+      '3':
+        name: MOSI
+        description: SPI data into the card
+      '4':
+        name: 3V3
+        description: Card supply, 3.3 V
+      '5':
+        name: SCK
+        description: SPI clock to the card
+      '6':
+        name: GND
+        description: Card ground
+      '7':
+        name: MISO
+        description: SPI data out of the card
+      '8':
+        name: RSV
+        description: Reserved contact, unused
+

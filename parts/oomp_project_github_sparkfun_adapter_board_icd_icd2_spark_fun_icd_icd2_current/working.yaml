@@ -1,0 +1,105 @@
+connector_overrides:
+  HEADERS0:
+    include: true
+    pins:
+      '1':
+        description: Direct to RJ11 pin 1
+        name: Pin 1
+      '2':
+        description: Direct to RJ11 pin 2
+        name: Pin 2
+      '3':
+        description: Direct to RJ11 pin 3
+        name: Pin 3
+      '4':
+        description: Direct to RJ11 pin 4
+        name: Pin 4
+      '5':
+        description: Direct to RJ11 pin 5
+        name: Pin 5
+      '6':
+        description: Direct to RJ11 pin 6
+        name: Pin 6
+  RJ11:
+    include: true
+    pins:
+      '1':
+        description: Direct to header pin 1
+        name: Pin 1
+      '2':
+        description: Direct to header pin 2
+        name: Pin 2
+      '3':
+        description: Direct to header pin 3
+        name: Pin 3
+      '4':
+        description: Direct to header pin 4
+        name: Pin 4
+      '5':
+        description: Direct to header pin 5
+        name: Pin 5
+      '6':
+        description: Direct to header pin 6
+        name: Pin 6
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+id: oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+manufacturers: []
+name: oomp_project_github_sparkfun_adapter_board_icd_icd2_spark_fun_icd_icd2_current
+name_proper: Project sparkfun/Adapter_Board-ICD_ICD2 Spark Fun ICD ICD2 current
+name_readable: Project sparkfun/Adapter_Board-ICD_ICD2 Spark Fun ICD ICD2 current
+name_short: Project sparkfun/Adapter_Board-ICD_ICD2 Spark Fun ICD ICD2 current
+name_space: oomp project github sparkfun adapter board icd icd2 spark fun icd icd2
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_icd_icd2
+project_board_name: Spark Fun ICD ICD2
+project_board_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2/blob/master/Hardware/SparkFun_ICD-ICD2.brd
+project_file_basename: SparkFun_ICD-ICD2
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_ICD-ICD2
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2.git
+project_github_repository: Adapter_Board-ICD_ICD2
+project_github_url: https://github.com/sparkfun/Adapter_Board-ICD_ICD2
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '193'
+  product_url: https://www.sparkfun.com/products/193
+  provider: sparkfun
+  title: SparkFun Adapter Board-ICD/ICD2
+project_review_notes:
+- Each numbered RJ11 contact runs directly to the same number on the six-pin header.
+  The original uses unnamed signals. The rear silkscreen marks header pins 1 to 6.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: adapter_board_icd_icd2
+taxonomy_6: spark_fun_icd_icd2
+taxonomy_7: current

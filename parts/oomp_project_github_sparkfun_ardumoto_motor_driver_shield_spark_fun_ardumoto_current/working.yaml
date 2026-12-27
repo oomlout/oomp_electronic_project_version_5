@@ -1,0 +1,163 @@
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+id: oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+manufacturers: []
+name: oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
+name_proper: Project sparkfun/Ardumoto-Motor_Driver_Shield Spark Fun Ardumoto current
+name_readable: Project sparkfun/Ardumoto-Motor_Driver_Shield Spark Fun Ardumoto current
+name_short: Project sparkfun/Ardumoto-Motor_Driver_Shield Spark Fun Ardumoto current
+name_space: oomp project github sparkfun ardumoto motor driver shield spark fun ardumoto
+  current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: spark_fun_ardumoto
+project_board_name: Spark Fun Ardumoto
+project_board_url: https://github.com/sparkfun/Ardumoto-Motor_Driver_Shield/blob/master/Hardware/SparkFun_Ardumoto.brd
+project_file_basename: SparkFun_Ardumoto
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/SparkFun_Ardumoto
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Ardumoto-Motor_Driver_Shield.git
+project_github_repository: Ardumoto-Motor_Driver_Shield
+project_github_url: https://github.com/sparkfun/Ardumoto-Motor_Driver_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_products:
+- product_id: '14129'
+  product_url: https://www.sparkfun.com/products/14129
+  provider: sparkfun
+  title: SparkFun Ardumoto - Motor Driver Shield
+project_review_notes:
+- U1 is the Arduino R3 interface. 29 of its 32 positions have a board net. The reserved NC position has a physical
+  pad and no mapped symbol pin.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: ardumoto_motor_driver_shield
+taxonomy_6: spark_fun_ardumoto
+taxonomy_7: current
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      RES:
+        name: RESET
+        description: To J4.6
+      3.3V:
+        name: 3.3V
+        description: Supply on 3.3V
+      5V:
+        name: 5V
+        description: Supply on 5V
+      GND@0:
+        name: GND
+        description: Ground return
+      GND@1:
+        name: GND
+        description: Ground return
+      VIN:
+        name: VIN
+        description: Supply on VIN
+      A0:
+        name: A0
+        description: To J3.1 via N$21
+      A1:
+        name: A1
+        description: To J3.2 via N$22
+      A2:
+        name: A2
+        description: To J3.3 via N$23
+      A3:
+        name: A3
+        description: To J3.4 via N$24
+      A4:
+        name: A4
+        description: To J3.5 via N$25
+      A5:
+        name: A5
+        description: To J3.6 via N$26
+      RX:
+        name: RX
+        description: Board net D0 to J1.1
+      TX:
+        name: TX
+        description: Board net D1 to J1.2
+      D2:
+        name: D2
+        description: To J1.3, JP1.3
+      D3:
+        name: D3
+        description: To J1.4, JP2.3
+      D4:
+        name: D4
+        description: To J1.5, JP3.3
+      D5:
+        name: D5
+        description: To J1.6
+      D6:
+        name: D6
+        description: To J1.7
+      D7:
+        name: D7
+        description: To J1.8, JP3.1
+      D8:
+        name: D8
+        description: To J5.1, JP1.1
+      D9:
+        name: D9
+        description: To J5.2, JP2.1
+      D10:
+        name: D10
+        description: To J5.3, JP4.1
+      D11:
+        name: D11
+        description: To J5.4, JP4.3
+      D12:
+        name: D12
+        description: To J5.5
+      D13:
+        name: D13
+        description: To J5.6
+      GND@2:
+        name: GND
+        description: Ground return
+      AREF:
+        name: AREF
+        description: To J15.2 via N$10
+      SDA:
+        name: SDA
+        description: Unused on this board
+      SCL:
+        name: SCL
+        description: Unused on this board
+      IOREF:
+        name: IOREF
+        description: To J4.7
+      NC:
+        name: NC
+        description: Reserved position, no symbol pin
+

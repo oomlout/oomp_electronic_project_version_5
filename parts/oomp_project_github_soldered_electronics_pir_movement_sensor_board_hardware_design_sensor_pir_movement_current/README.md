@@ -2,17 +2,30 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pir_movement_sensor_board_hardware_design_sensor_pir_movement_current/board_explorer.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
-![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+[![Studio render of the populated PCB](oomp_normalized/presentation/previews/pcb_studio.webp)](oomp_normalized/presentation/images/pcb_studio.png)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
 
 ## OOMP component placement
 
-![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
 
 ## Other board views
 
 | Back placement | Mechanical drawing |
 | :---: | :---: |
-| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
 
 | Front pin labels |
 | :---: |
@@ -26,20 +39,20 @@ OOMP matched **16 of 18 eligible references (88.9%)**. Those matches cover 14 di
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| C1, C2 | 2 | `electronic_capacitor_0603_2_2_micro_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C3 | 1 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C4 | 1 | `electronic_capacitor_0603_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C5 | 1 | `electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
-| H1, H2 | 2 | `mechanical_mounting_hole_3_2_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
-| K1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_4_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| Q1 | 1 | `electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
-| Q2 | 1 | `electronic_transistor_sot_23_bipolar_pnp` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
-| R2 | 1 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R3 | 1 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R4 | 1 | `electronic_resistor_0603_10_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| U1 | 1 | `electronic_sensor_pir_3_pin_am312` | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
-| U2 | 1 | `electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| U3 | 1 | `electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C1, C2 | 2 | [`electronic_capacitor_0603_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4 | 1 | [`electronic_capacitor_0603_10_nano_farad`](https://oom.lt/electronic_capacitor_0603_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5 | 1 | [`electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt`](https://oom.lt/electronic_capacitor_8_mm_diameter_14_5_mm_tall_electrolytic_680_micro_farad_16_volt) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| H1, H2 | 2 | [`mechanical_mounting_hole_3_2_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| K1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| Q2 | 1 | [`electronic_transistor_sot_23_bipolar_pnp`](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| R2 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_sensor_pir_3_pin_am312`](https://oom.lt/electronic_sensor_pir_3_pin_am312) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr`](https://oom.lt/electronic_ic_timer_555_timer_soic_8_texas_instruments_ne555dr) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
 
@@ -55,3 +68,35 @@ OOMP matched **16 of 18 eligible references (88.9%)**. Those matches cover 14 di
 Fabrication outputs have not been generated.
 
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/SolderedElectronics/PIR-Movement-sensor-board-hardware-design)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+AM312 REL reaches Q1 gate. The NE555 OUT is separate. JP1 links 5V to U2 VIN and EN. JP2 spans 5V and 3V3. Q2 is drawn as PNP with emitter grounded. Confirm polarity, R1 value versus footprint and link states. K2 is a pinless PIR lens.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+6 blocks · 49 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [K1](oomp_normalized/presentation/functional_blocks.html#B6) | PIR direct and timed outputs | REL taps the AM312 and Q1 gate. OUT taps the NE555 delay circuit. Pins 1 and 4 carry GND and 5V. |
+
+### Signal connections
+
+Each row follows one net. Length covers all track segments on that net, excluding arcs, zones and via barrels.
+
+| Contact | Signal | Direct contacts | Resistor and capacitor branches | Track mm |
+|---|---|---|---|---:|
+| K1.3 | OUT | U3.3 (OUT) | — | 13.54 |
+| K1.2 | REL | Q1.1 (G), U1.2 (REL) | — | 25.05 |
+
+K2 · Pinless PIR lens. Four unnumbered through holes without assigned nets.
+<!-- catalogue-blocks:end -->

@@ -1,0 +1,98 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      '1':
+        description: No connection on this board
+        name: NC
+      '2':
+        description: Card select
+        name: CS
+      '3':
+        description: SPI data into the card
+        name: MOSI
+      '4':
+        description: Card supply, 3.3 V
+        name: 3V3
+      '5':
+        description: SPI clock to the card
+        name: SCK
+      '6':
+        description: Card ground
+        name: GND
+      '7':
+        description: SPI data out of the card
+        name: MISO
+      '8':
+        description: Reserved contact, unused
+        name: RSV
+      CD1:
+        description: Grounded shield pad
+        name: GND
+      CD2:
+        description: Grounded shield pad
+        name: GND
+      GND1:
+        description: Grounded shield pad
+        name: GND
+      GND3:
+        description: Grounded shield pad
+        name: GND
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+id: oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+manufacturers: []
+name: oomp_project_github_sparkfun_audio_sound_breakout_wtv020_sd_audio_sound_breakout_current
+name_proper: Project sparkfun/Audio-Sound_Breakout-WTV020SD Audio Sound Breakout current
+name_readable: Project sparkfun/Audio-Sound_Breakout-WTV020SD Audio Sound Breakout
+  current
+name_short: Project sparkfun/Audio-Sound_Breakout-WTV020SD Audio Sound Breakout current
+name_space: oomp project github sparkfun audio sound breakout wtv020 sd audio sound
+  breakout current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: audio_sound_breakout
+project_board_name: Audio Sound Breakout
+project_board_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD/blob/master/hardware/Audio-Sound_Breakout-v10.brd
+project_file_basename: Audio-Sound_Breakout-v10
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: hardware
+project_file_path: hardware/Audio-Sound_Breakout-v10
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD.git
+project_github_repository: Audio-Sound_Breakout-WTV020SD
+project_github_url: https://github.com/sparkfun/Audio-Sound_Breakout-WTV020SD
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- U1 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and
+  MISO respectively. CD1 and CD2 are grounded shield contacts on this design.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: audio_sound_breakout_wtv020_sd
+taxonomy_6: audio_sound_breakout
+taxonomy_7: current

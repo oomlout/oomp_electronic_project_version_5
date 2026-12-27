@@ -2,17 +2,30 @@
 
 [Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ad8232_heart_rate_monitor_ad8232_heart_rate_monitor_current/board_explorer.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
-![Studio render of the populated PCB](oomp_normalized/presentation/images/pcb_studio.png)
+[![Studio render of the populated PCB](oomp_normalized/presentation/previews/pcb_studio.webp)](oomp_normalized/presentation/images/pcb_studio.png)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
 
 ## OOMP component placement
 
-![OOMP component placement](oomp_normalized/presentation/data/generated_data/src/board.png)
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
 
 ## Other board views
 
 | Back placement | Mechanical drawing |
 | :---: | :---: |
-| ![Back placement](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | ![Mechanical drawing](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
 
 | Front pin labels |
 | :---: |
@@ -26,22 +39,22 @@ OOMP matched **30 of 34 eligible references (88.2%)**. Those matches cover 16 di
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| C1 | 1 | `electronic_capacitor_0603_1_5_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C2 | 1 | `electronic_capacitor_0603_1_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C3 | 1 | `electronic_capacitor_0603_10_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C4, C6 | 2 | `electronic_capacitor_0805_330_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| C5, C7 | 2 | `electronic_capacitor_0603_100_nano_farad` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| D1 | 1 | `electronic_led_0603_red` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| JP1 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_3_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| JP3 | 1 | `electronic_connector_header_2_54_mm_pitch_through_hole_6_pin` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R1, R2, R10, R11, R13, R14 | 6 | `electronic_resistor_0603_10000000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R3, R4 | 2 | `electronic_resistor_0603_180000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R6, R7, R9 | 3 | `electronic_resistor_0603_1000000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R8 | 1 | `electronic_resistor_0603_100000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R15 | 1 | `electronic_resistor_0603_10000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R16 | 1 | `electronic_resistor_0603_1000_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R17, R19 | 2 | `electronic_resistor_0603_0_ohm` | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | `mechanical_mounting_hole_3_302_mm_round_unplated` | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| C1 | 1 | [`electronic_capacitor_0603_1_5_nano_farad`](https://oom.lt/electronic_capacitor_0603_1_5_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | [`electronic_capacitor_0603_1_nano_farad`](https://oom.lt/electronic_capacitor_0603_1_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3 | 1 | [`electronic_capacitor_0603_10_nano_farad`](https://oom.lt/electronic_capacitor_0603_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4, C6 | 2 | [`electronic_capacitor_0805_330_nano_farad`](https://oom.lt/electronic_capacitor_0805_330_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5, C7 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R10, R11, R13, R14 | 6 | [`electronic_resistor_0603_10000000_ohm`](https://oom.lt/electronic_resistor_0603_10000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3, R4 | 2 | [`electronic_resistor_0603_180000_ohm`](https://oom.lt/electronic_resistor_0603_180000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6, R7, R9 | 3 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R15 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R16 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R17, R19 | 2 | [`electronic_resistor_0603_0_ohm`](https://oom.lt/electronic_resistor_0603_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
@@ -59,3 +72,39 @@ OOMP matched **30 of 34 eligible references (88.2%)**. Those matches cover 16 di
 Fabrication outputs have not been generated.
 
 [Original EAGLE files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [Upstream repository](https://github.com/sparkfun/AD8232_Heart_Rate_Monitor)
+
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+JP1 and the JP2 jack share LA, RA and RL. R3 and R4 reach the differential input. R5 reaches RLD. R18 and R20 are marked DNP. R17 and R19 are marked zero. SJ4 controls only the SIGNAL_OUT LED return. JP3 also exposes LO+, LO- and SDN.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+9 blocks · 91 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+
+### Header functions
+
+| Header | Function | Signal access |
+|---|---|---|
+| [JP1](oomp_normalized/presentation/functional_blocks.html#B8) | AD8232 electrode contacts | LA and RA reach U1 +IN and -IN through R3 and R4. RL reaches RLD through R5. JP2 parallels all three contacts. |
+| [JP3](oomp_normalized/presentation/functional_blocks.html#B9) | AD8232 output and lead status | SIGNAL_OUT taps U1 OUT and the optional LED branch. LO+, LO- and SDN connect to U1, with 3.3V and GND. |
+
+### Signal connections
+
+Each row follows one net. Length covers all track segments on that net, excluding arcs, zones and via barrels.
+
+| Contact | Signal | Direct contacts | Resistor and capacitor branches | Track mm |
+|---|---|---|---|---:|
+| JP1.2 | LA | JP2.RING (RIGHT) | R1 10M to Net-(R1-Pad2), R3 180k to Net-(U1-+IN) | 21.38 |
+| JP1.3 | RA | JP2.SLEEVE | R2 10M to Net-(R1-Pad2), R4 180k to Net-(U1--IN) | 23.91 |
+| JP1.1 | RL | JP2.TIP (LEFT) | R5 360k to Net-(U1-RLD) | 16.72 |
+| JP3.5 | LO+ | U1.12 (LO+) | — | 22.10 |
+| JP3.4 | LO- | U1.11 (LO-) | — | 23.11 |
+| JP3.6 | SDN | U1.13 (~{SDN}) | R15 10K to 3.3V | 23.87 |
+| JP3.3 | SIGNAL_OUT | U1.10 (OUT) | C1 1.5nF to Net-(C1-Pad2), R9 1M to Net-(U1-OPAMP-), R16 1k to Net-(D1-PadA) | 32.63 |
+<!-- catalogue-blocks:end -->
