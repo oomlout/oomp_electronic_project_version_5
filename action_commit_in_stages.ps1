@@ -34,27 +34,27 @@ if ($LASTEXITCODE -ne 0) {
     throw "Initial push failed. No files changed."
 }
 
-# Get all changed files as NUL-delimited names.
-# Includes untracked files, modifications and deletions.
-$Raw = & git -c core.quotepath=false ls-files `
-    --modified --deleted --others --exclude-standard -z
+# Git for Windows emits UTF-8 paths with -z. Windows PowerShell otherwise
+# decodes native output using the console's current code page.
+$PreviousEncoding = [Console]::OutputEncoding
+try {
+    [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+    $Raw = git ls-files --modified --deleted --others --exclude-standard -z
+    if ($LASTEXITCODE -ne 0) {
+        throw "Failed to list changed files."
+    }
 
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to list changed files."
+    # Both sides of a staged rename must be included after the index reset.
+    $StagedRaw = git diff --cached --no-renames --name-only -z
+    if ($LASTEXITCODE -ne 0) {
+        throw "Failed to list staged files."
+    }
+}
+finally {
+    [Console]::OutputEncoding = $PreviousEncoding
 }
 
-$Files = @($Raw -split "`0" | Where-Object { $_ -ne "" })
-
-# Include already-staged files, without duplicates.
-$StagedRaw = & git -c core.quotepath=false diff `
-    --cached --name-only -z
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to list staged files."
-}
-
-$Staged = @($StagedRaw -split "`0" | Where-Object { $_ -ne "" })
-$Files = @($Files + $Staged | Sort-Object -Unique)
+$Files = @(($Raw, $StagedRaw) -split "`0" | Where-Object { $_ -ne "" } | Sort-Object -Unique)
 
 $Total = $Files.Count
 
@@ -95,8 +95,13 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
             continue
         }
 
-        git ls-files --error-unmatch -- "$File" *> $null
-        if ($LASTEXITCODE -eq 0) {
+        # A missing untracked path is an expected empty result. Keep tracked
+        # deletions and treat characters like square brackets literally.
+        $Tracked = git --literal-pathspecs ls-files --cached -- "$File"
+        if ($LASTEXITCODE -ne 0) {
+            throw "Failed to check whether Git tracks $File."
+        }
+        if ($Tracked) {
             $ValidBatch += $File
         }
         else {

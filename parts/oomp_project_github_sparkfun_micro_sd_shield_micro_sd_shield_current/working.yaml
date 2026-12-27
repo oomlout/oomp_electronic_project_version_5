@@ -1,0 +1,198 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      '1':
+        description: No connection on this board
+        name: NC
+      '2':
+        description: Card select via U3.2
+        name: CS
+      '3':
+        description: SPI data into the card via U3.4
+        name: MOSI
+      '4':
+        description: Card supply, 3.3 V
+        name: 3V3
+      '5':
+        description: SPI clock to the card via U3.6
+        name: SCK
+      '6':
+        description: Card ground
+        name: GND
+      '7':
+        description: SPI data out of the card
+        name: MISO
+      '8':
+        description: Reserved contact, unused
+        name: RSV
+      CD1:
+        description: Grounded shield pad
+        name: GND
+      CD2:
+        description: Grounded shield pad
+        name: GND
+      GND1:
+        description: Grounded shield pad
+        name: GND
+      GND3:
+        description: Grounded shield pad
+        name: GND
+  U2:
+    include: true
+    pins:
+      3.3V:
+        description: Supply on 3.3V
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: To JP6.1
+        name: A0
+      A1:
+        description: To JP6.2
+        name: A1
+      A2:
+        description: To JP6.3
+        name: A2
+      A3:
+        description: To JP6.4
+        name: A3
+      A4:
+        description: To JP6.5, SJ1.2
+        name: A4
+      A5:
+        description: To JP6.6, SJ2.2
+        name: A5
+      AREF:
+        description: To JP5.8
+        name: AREF
+      D10:
+        description: To JP5.3
+        name: D10
+      D11:
+        description: Board net MOSI
+        name: D11
+      D12:
+        description: Board net MISO
+        name: D12
+      D13:
+        description: Board net SCK
+        name: D13
+      D2:
+        description: To JP4.3
+        name: D2
+      D3:
+        description: To JP4.4
+        name: D3
+      D4:
+        description: To JP4.5
+        name: D4
+      D5:
+        description: To JP4.6
+        name: D5
+      D6:
+        description: To JP4.7
+        name: D6
+      D7:
+        description: To JP4.8
+        name: D7
+      D8:
+        description: Board net CS
+        name: D8
+      D9:
+        description: To JP5.2
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: To JP7.2
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: Board net RES
+        name: RESET
+      RX:
+        description: To JP4.1
+        name: RX
+      SCL:
+        description: I2C clock on SCL
+        name: SCL
+      SDA:
+        description: I2C data on SDA
+        name: SDA
+      TX:
+        description: To JP4.2
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
+distributors: []
+generation_command: python action_generate.py --filter oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+id: oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+manufacturers: []
+name: oomp_project_github_sparkfun_micro_sd_shield_micro_sd_shield_current
+name_proper: Project sparkfun/microSD_Shield micro SD Shield current
+name_readable: Project sparkfun/microSD_Shield micro SD Shield current
+name_short: Project sparkfun/microSD_Shield micro SD Shield current
+name_space: oomp project github sparkfun micro sd shield micro sd shield current
+production_board_source: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_oomp_metadata_board: ''
+production_position_offsets_mm: {}
+production_rotation_offsets: {}
+project_board: micro_sd_shield
+project_board_name: micro SD Shield
+project_board_url: https://github.com/sparkfun/microSD_Shield/blob/master/Hardware/microSD_Shield.brd
+project_file_basename: microSD_Shield
+project_file_extensions:
+- .brd
+- .sch
+project_file_folder: Hardware
+project_file_path: Hardware/microSD_Shield
+project_file_path_original: ''
+project_git_ref: master
+project_git_url: https://github.com/sparkfun/microSD_Shield.git
+project_github_repository: microSD_Shield
+project_github_url: https://github.com/sparkfun/microSD_Shield
+project_github_user: sparkfun
+project_match_blocked: {}
+project_match_overrides: {}
+project_review_notes:
+- U2 is the Arduino R3 interface. 31 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+- U1 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and
+  MISO respectively. CD1 and CD2 are grounded shield contacts on this design.
+project_source_format: eagle
+project_sparse_checkout: true
+project_version: current
+source:
+  files:
+  - working.brd
+  - working.sch
+  - LICENSE.md
+  - README.upstream.md
+  folder: original
+  format: eagle
+  warnings: []
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sparkfun
+taxonomy_5: micro_sd_shield
+taxonomy_6: micro_sd_shield
+taxonomy_7: current

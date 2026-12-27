@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "JP3",
+      "fields": {
+        "reference": "JP3",
+        "value": "SPARK_PHOTONTEMPLATE_WIDE",
+        "footprint": "SPARK_PHOTON_TEMPLATE_WIDE",
+        "library_id": "working-eagle-import:SPARK_PHOTONTEMPLATE_WIDE",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SPARK_PHOTONTEMPLATE_WIDE",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/JP3"
+    },
+    {
+      "reference": "OLED1",
+      "fields": {
+        "reference": "OLED1",
+        "value": "OLED0.66",
+        "footprint": "OLED-0.66-64X48",
+        "library_id": "working-eagle-import:OLED0.66",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "OLED0.66",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_0603",
+            "score": 0.2146,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206",
+            "score": 0.2146,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_10_mm",
+            "score": 0.2042,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0201_red",
+            "score": 0.1897,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0402_red",
+            "score": 0.1897,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/OLED1"
+    }
+  ]
+}
