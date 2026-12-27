@@ -1,0 +1,31 @@
+abac98:
+  title: Adafruit BMP280
+  family: bmp280_breakout
+  note: Two BSS138 stages translate clock and data while SDO connects directly to JP2 with a 10 kOhm pull-up.
+  check: Both silk layers say BMP280 but U1 says BME280. Check the fitted sensor and the CSB default.
+  nodes:
+  - [connector/header/i2c_spi_seven, Bus header, JP2, Seven contacts]
+  - [level_translation/mosfet/dual_i2c, Level shift, Q3 R2 R7 Q4 R1 R8, Two BSS138 stages]
+  - [sensor/environmental/bme280, BME280, U1, BME280 per project owner]
+  - [power_supply/linear_regulator/3_3_volt/mic5225, MIC5225, U2 C1 C3, 10 uF on each rail]
+  - [communication/handshake/cs_address, CS and address, D2 R4, CS diode and SDO bias]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA_5V, SCK/SCL_5V]
+  - [1, 2, Bus, SDI_3V, SCK_3V]
+  - [0, 3, VIN, 5.0V]
+  - [3, 2, 3.3 V, 3.3V]
+  - [0, 4, CS / SDO, CS_5V, SDO/ADR_3V]
+  - [4, 2, CS / SDO, CS_3V, SDO/ADR_3V]
+  nested:
+    B2:
+    - {module: mosfet_bus_channel, label: Clock, refs: [Q3, R2, R7], note: JP2.4 and U1.4 reach Q3 drain and source with 10 kOhm on each side.}
+    - {module: mosfet_bus_channel, label: Data, refs: [Q4, R1, R8], note: JP2.6 and U1.3 reach Q4 drain and source with 10 kOhm on each side.}
+    B5:
+    - {module: chip_select_diode, label: Chip select, refs: [D2], note: D2 anode at U1.2 and cathode at JP2.7.}
+    - {module: address_pullup, label: SDO address, refs: [R4], note: R4 pulls the direct U1.5 to JP2.5 net up to 3.3V.}
+  sheet_windows_mm:
+    B1: [121, 139, 161, 172]
+    B2: [34, 37, 114, 105]
+    B3: [57, 137, 120, 189]
+    B4: [197, 64, 249, 98]
+    B5: [119, 58, 168, 95]

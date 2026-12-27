@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_mcp16321"]=[["f8eb08","B1","Adafruit Qualia Driver"]];

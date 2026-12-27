@@ -1,0 +1,1 @@
+peers["communication_usb_pd"]=[["a893dc","B25","Adafruit Sparkle Motion WLED Friend"]];

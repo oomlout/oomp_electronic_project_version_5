@@ -1,0 +1,1 @@
+peers["memory_serial_eeprom"]=[["b60507","B1","Adafruit FT232 H"],["3fe99a","B1","Adafruit FT232 H Original"]];

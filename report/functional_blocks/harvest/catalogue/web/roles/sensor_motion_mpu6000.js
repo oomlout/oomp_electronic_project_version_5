@@ -1,0 +1,1 @@
+peers["sensor_motion_mpu6000"]=[["f9d0af","B9","UDB5"]];

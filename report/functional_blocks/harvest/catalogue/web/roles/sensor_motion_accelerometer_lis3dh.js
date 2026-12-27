@@ -1,0 +1,1 @@
+peers["sensor_motion_accelerometer_lis3dh"]=[["3530cc","B2","Jed Parsons LIS3DH"]];

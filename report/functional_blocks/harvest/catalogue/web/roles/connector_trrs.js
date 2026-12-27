@@ -1,0 +1,1 @@
+peers["connector_trrs"]=[["7db4f9","B4","Adafruit TRRS Trinkey"]];

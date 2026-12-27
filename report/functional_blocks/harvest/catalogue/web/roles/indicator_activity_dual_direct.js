@@ -1,0 +1,1 @@
+peers["indicator_activity_dual_direct"]=[["d44969","B6","Serial Basic CH340C"]];

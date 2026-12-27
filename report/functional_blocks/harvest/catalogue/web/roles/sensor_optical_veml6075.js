@@ -1,0 +1,1 @@
+peers["sensor_optical_veml6075"]=[["e8b92a","B4","Adafruit VEML6075"],["58e346","B4","Qwiic UV Sensor VEML6075"],["58bfda","B9","Micro Mod Weather Carrier"]];

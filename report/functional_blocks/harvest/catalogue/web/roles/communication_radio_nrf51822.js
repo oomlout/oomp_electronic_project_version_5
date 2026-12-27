@@ -1,0 +1,1 @@
+peers["communication_radio_nrf51822"]=[["c0379f","B8","Adafruit Bluefruit LE SPI Friend"],["7705ad","B7","Adafruit Bluefruit LE Shield"]];

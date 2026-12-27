@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4030"]=[["15c4c0","B6","Adafruit VCNL4030 Proximity and Lux Breakout"]];

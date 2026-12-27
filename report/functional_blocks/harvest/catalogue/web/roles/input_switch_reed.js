@@ -1,0 +1,1 @@
+peers["input_switch_reed"]=[["161694","B4","Sensor Board"]];

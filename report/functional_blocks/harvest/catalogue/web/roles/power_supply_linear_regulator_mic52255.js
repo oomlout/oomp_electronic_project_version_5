@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mic52255"]=[["31f146","B6","Adafruit Pro Trinket 5v0"]];

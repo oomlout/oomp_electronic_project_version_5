@@ -1,0 +1,1 @@
+peers["sensor_current_ina260"]=[["2f9043","B2","Adafruit INA260"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_lis2dh12ns"]=[["53c1be","B3","Spark Fun RTK Facet Display SD"]];

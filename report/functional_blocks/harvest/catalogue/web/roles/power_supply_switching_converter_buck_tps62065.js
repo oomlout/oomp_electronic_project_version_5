@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck_tps62065"]=[["754d32","B1","UART Block"],["82a277","B1","Console Block"],["0cf8dd","B2","Pioneer Kit Shield"],["ff5855","B3","Base Block"],["63581b","B1","Pi Block"]];

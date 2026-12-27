@@ -1,0 +1,1 @@
+peers["analog_adc"]=[["6e8748","B5","SparkFun Magnetic Imaging Tile - 8x8"]];

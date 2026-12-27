@@ -1,0 +1,1 @@
+peers["communication_rs232_transistor_pair"]=[["0582d0","B1","Sparkfun RS232"],["ef25de","B1","Sparkfun RS232"]];

@@ -1,0 +1,1 @@
+peers["memory_embedded_sd"]=[["b5d94d","B5","Adafruit SPI Flash SD Card"]];

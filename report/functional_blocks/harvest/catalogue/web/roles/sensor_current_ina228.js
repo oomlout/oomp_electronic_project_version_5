@@ -1,0 +1,1 @@
+peers["sensor_current_ina228"]=[["9cdaa2","B5","Adafruit INA228 I2 C Power Monitor"],["35ee05","B5","Qwiic Current Sensor INA2XX"]];

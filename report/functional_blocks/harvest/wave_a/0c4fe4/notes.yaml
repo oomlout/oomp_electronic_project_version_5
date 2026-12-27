@@ -1,0 +1,979 @@
+wave: wave_a
+short: 0c4fe4
+project_id: oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current
+worker: board_harvester
+status: proposed
+stage: recheck
+inputs:
+  source_manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/source_manifest.yaml
+  manifest_sha256: 37e74c8a32c4a46189cc4fb1e1bdc0af43e22a0243563a1bca476b05c7ba0041
+  source_hashes_verified: true
+  schematic_sha256: 5bb9da825ca49b02deaebd2d8be9e408be7a39b981600d1b2439d9f1358e1c0d
+  pcb_sha256: 98cf62a31626c07beb90ca33b49ae45cce5a9e09be22ee52418252b10384905e
+  generator_revision:
+    analysis: 31be1b45054082be0986d0538cf1acf736a10f9889aa0757faae87b0034ea61a
+    evidence: 218b169f3c5f6a791e6a9ff7837a7d2334167af435d6876f4c6387ab26c5df68
+  authored_config_sha256: 83b200dc76909fb04acc3ea4f09976df7acf0c64fd2af70c83094277f627f0f3
+  bom_sha256: 6bb8d3fb337563f3b857eb4633a2006faa1210149261255c816d0cf6bea55aa9
+  manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/source_manifest.yaml
+  upstream_commit: 1c8760b268bb4a6e29c42cfcd8dbe696ea46ce3a
+  board_markings:
+  - v10
+  netlist_sha256: 53cd891d3ee8846596bb77ea56c431b14af42aeee573d7ac783eb83d270a548d
+  routing_sha256: 01ea743766d37d922b9d5bf44fdcaf8ecdca1837e6c8c3d6bc5b943c00431c06
+  source_files:
+    working.brd: 10d43965c4a5c947f45b9d22d70a8b731ae5369f44a8d776f1797f3d43109de8
+    working.sch: e66972789844e7e1448833d2aead11260cd1f04b2c00413975876d99d70eafc7
+    License.md: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+    README.upstream.md: 0e867860d603e2810c30c877259b959ecca85abdd0774b252b5de4be46e4f4a6
+  sheet_sha256: 31df4f8a4dc21a82dc5a62d424052bb11ad03c62f01a3451dad9ae89b9f34f5e
+  layers_manifest_sha256: 7e1393a98b436a8f50f3e0d1eead14294df35a4803ea91e49c47879d4994a3ff
+  routing_summary_sha256: 2f95752e7ef606b0bd93ce39c552026f8a9fab656e54917050f46980b2d0e850
+  preview_sha256: cb70812fc0bf43f70fec6b081438599a6b1d80d09272d9d7f91fccc886707db3
+  rechecked_generator_revision:
+    analysis: bbc50b2a4f61c1e5ad126ebd93ba5560d9735b4dcb9a1ec3f6d8259e09e1ee8f
+    evidence: c7a1e35bc71f5a79ef808ecde84349be61249a32de291cc5a5a757438f599512
+    nested: 11b619c8914e4a71d8be7a194c798fd81dd0aa174008df21a4c70301235da949
+  proposal_sha256: eb6e1e8ba6ddd76c666e215048853a9b22de266cf4c5d6c09fcd35390922b530
+attempts:
+- at_utc: '2026-12-26T19:53:10.526857+00:00'
+  stage: intake
+  elapsed_seconds: 57.796
+  mode: first_run
+  action: Read guide, survey, config, manifest and upstream README. Attempted .venv source(board) validation.
+  outcome: Shell launcher lost backslashes, command not found. Retry with forward slashes.
+  artifacts: []
+- at_utc: '2026-12-26T19:53:27.983215+00:00'
+  stage: intake
+  elapsed_seconds: 17.456
+  mode: retry
+  action: ./.venv/Scripts/python.exe -B catalog() filter by short, source(board), layers.json hash and file checks.
+  outcome: Unique BMP384 Breakout, current SEN-19662. No prior packet or manifest warnings. Verified 4 original files,
+    schematic, PCB, routing, plots and BOM references.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+- at_utc: '2026-12-26T19:54:31.857322+00:00'
+  stage: terminals
+  elapsed_seconds: 63.874
+  mode: first_run
+  action: Viewed pdftoppm -singlefile -scale-to 1300 -png sheets.pdf sheet and F.Cu, B.Cu, B.Silkscreen plots. Ran audit(parts,pads,signals).
+    Mapped Eagle pinrefs to pads, compared terminal sets for each net across all four representations.
+  outcome: 47/47, 13 nets agree. Six renamed internal nets and Eagle !CSB! mapped. U1.6 connects directly to J3.6.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+  - report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+- at_utc: '2026-12-26T19:55:39.905906+00:00'
+  stage: partition
+  elapsed_seconds: 68.049
+  mode: first_run
+  action: Ran .venv analyze(board,spec), nested.children, compared index.yaml and Micro source/audit/signatures. Revalidated
+    original sets and copper plots with verify_original after analysis and evidence code changed during review.
+  outcome: Six blocks, 47 terminals, seven adjacent verified links, three nested pinouts and one LED branch. No original
+    pilot circuit matches. Micro B3-B5 nominal matches, all placements differ. Generator revision update preserved the
+    same audited nets.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+  - report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+  - report/functional_blocks/harvest/wave_a/0c4fe4/proposal.yaml
+- at_utc: '2026-12-26T19:56:06.209330+00:00'
+  stage: handoff
+  elapsed_seconds: 26.303
+  mode: first_run
+  action: Recorded per-block rationale, alternatives, candidate status, caveats and review needs.
+  outcome: Proposal only. No hardware review, shared edits or publication.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+  - report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+  - report/functional_blocks/harvest/wave_a/0c4fe4/proposal.yaml
+- at_utc: '2026-12-26T19:56:28.380178+00:00'
+  stage: recheck
+  elapsed_seconds: 22.171
+  mode: cached_rerun
+  action: Reopen notes and proposal. Revalidate inputs, analysis, patterns and paths.
+  outcome: Path check raised TypeError because local verification command indexed a WindowsPath. All earlier assertions
+    passed.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+  - report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+  - report/functional_blocks/harvest/wave_a/0c4fe4/proposal.yaml
+- at_utc: '2026-12-26T19:56:28.744633+00:00'
+  stage: recheck
+  elapsed_seconds: 0.364
+  mode: cached_retry
+  action: Reopened notes, proposal, checked paths and input fingerprints, reran analyze(), audit(), verify_original(),
+    compared signatures and every proposed pattern reference, value and signal.
+  outcome: All checks passed. Cached validation timing measures the in-process check only.
+  artifacts:
+  - report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+  - report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+  - report/functional_blocks/harvest/wave_a/0c4fe4/proposal.yaml
+evidence:
+- key: E1
+  file: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/README.upstream.md
+  location: Product Versions
+  observation: Standard SEN-19662, Micro SEN-19833. This packet covers Hardware/Qwiic 1x1, revision current, board marking
+    v10.
+- key: E2
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Project sheet 1, no warnings. All symbols use pin unit A where electrical, placement unit 1.
+  observation: 47 assigned terminals across 13 nets. Original Eagle pinrefs expanded via deviceset gate and pin, U1 GND
+    expands to pads 3, 8 and 9. Every set agrees with original working.brd contactrefs, normalized symbols and normalized
+    PCB pads. See routing table for aliases.
+  original_schematic: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/working.sch
+  original_pcb: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/working.brd
+  pcb: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/original_converted/working.kicad_pcb
+  features: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/features.json.gz
+  routing:
+    scope: Complete net segment lengths in mm. Excludes zones and via barrels. No continuity claim.
+    terminals: 47
+    unassigned_net: []
+    pcb_only:
+    - FD1.1
+    - FD2.1
+    - FD3.1
+    - FD4.1
+    - J1.NC1
+    - J1.NC2
+    - J2.NC1
+    - J2.NC2
+    routes:
+      GND:
+        pcb: GND
+        terminals:
+        - C1.2
+        - J1.1
+        - J2.1
+        - J3.1
+        - R4.1
+        - R5.1
+        - U1.3
+        - U1.8
+        - U1.9
+        segments: 4
+        vias: 28
+        length_mm: 2.024
+        layer_mm:
+          F.Cu: 2.024
+        eagle: GND
+      INT:
+        pcb: INT
+        terminals:
+        - J3.7
+        - U1.7
+        segments: 4
+        vias: 0
+        length_mm: 14.9848
+        layer_mm:
+          F.Cu: 14.9848
+        eagle: INT
+      Net-(D1-PadA):
+        pcb: N$5
+        terminals:
+        - D1.A
+        - JP3.1
+        segments: 3
+        vias: 1
+        length_mm: 4.4623
+        layer_mm:
+          B.Cu: 3.1803
+          F.Cu: 1.282
+        eagle: N$5
+      Net-(D1-PadC):
+        pcb: N$6
+        terminals:
+        - D1.C
+        - R5.2
+        segments: 2
+        vias: 0
+        length_mm: 1.2812
+        layer_mm:
+          F.Cu: 1.2812
+        eagle: N$6
+      Net-(JP1-Pad1):
+        pcb: N$2
+        terminals:
+        - JP1.1
+        - R4.2
+        segments: 4
+        vias: 1
+        length_mm: 3.5492
+        layer_mm:
+          B.Cu: 2.2995
+          F.Cu: 1.2497
+        eagle: N$2
+      Net-(JP1-Pad3):
+        pcb: N$1
+        terminals:
+        - JP1.3
+        - R3.1
+        segments: 4
+        vias: 1
+        length_mm: 3.5492
+        layer_mm:
+          B.Cu: 2.2995
+          F.Cu: 1.2497
+        eagle: N$1
+      Net-(JP2-Pad1):
+        pcb: N$3
+        terminals:
+        - JP2.1
+        - R2.1
+        segments: 3
+        vias: 1
+        length_mm: 2.5467
+        layer_mm:
+          B.Cu: 1.3647
+          F.Cu: 1.182
+        eagle: N$3
+      Net-(JP2-Pad3):
+        pcb: N$4
+        terminals:
+        - JP2.3
+        - R1.2
+        segments: 3
+        vias: 1
+        length_mm: 2.5467
+        layer_mm:
+          B.Cu: 1.3647
+          F.Cu: 1.182
+        eagle: N$4
+      SCK/SCL:
+        pcb: SCK/SCL
+        terminals:
+        - J1.4
+        - J2.4
+        - J3.4
+        - R2.2
+        - U1.2
+        segments: 15
+        vias: 3
+        length_mm: 35.9918
+        layer_mm:
+          B.Cu: 21.4496
+          F.Cu: 14.5422
+        eagle: SCK/SCL
+      SDI/SDA:
+        pcb: SDI/SDA
+        terminals:
+        - J1.3
+        - J2.3
+        - J3.3
+        - R1.1
+        - U1.4
+        segments: 17
+        vias: 3
+        length_mm: 32.524
+        layer_mm:
+          B.Cu: 15.7227
+          F.Cu: 16.8013
+        eagle: SDI/SDA
+      SDO/ADR:
+        pcb: SDO/ADR
+        terminals:
+        - J3.5
+        - JP1.2
+        - U1.5
+        segments: 11
+        vias: 1
+        length_mm: 19.5021
+        layer_mm:
+          B.Cu: 6.6401
+          F.Cu: 12.862
+        eagle: SDO/ADR
+      VDD:
+        pcb: VDD
+        terminals:
+        - C1.1
+        - J1.2
+        - J2.2
+        - J3.2
+        - JP2.2
+        - JP3.2
+        - R3.2
+        - U1.1
+        - U1.10
+        segments: 26
+        vias: 2
+        length_mm: 46.1189
+        layer_mm:
+          B.Cu: 6.8644
+          F.Cu: 39.2544
+        eagle: VDD
+      ~{CSB}:
+        pcb: ~{CSB}
+        terminals:
+        - J3.6
+        - U1.6
+        segments: 3
+        vias: 0
+        length_mm: 13.3536
+        layer_mm:
+          F.Cu: 13.3536
+        eagle: '!CSB!'
+  non_electrical:
+    FD1: FIDUCIAL1X2
+    FD2: FIDUCIAL1X2
+    FD3: FIDUCIAL1X2
+    FD4: FIDUCIAL1X2
+    FRAME1: FRAME-LETTER
+    H1: STAND-OFF
+    H2: STAND-OFF
+    LOGO1: OSHW-LOGOS
+    LOGO2: SFE_LOGO_FLAME.2_INCH
+    LOGO3: QWIIC_LOGO_5MM
+    LOGO4: SFE_LOGO_NAME_FLAME.1_INCH
+- key: E3
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/presentation/bom.csv
+  location: 11 purchased references, 10 matched.
+  observation: JP1, JP2 and JP3 are electrical solder links outside the BOM. No unassigned schematic pins. Four fiducial
+    pads and four connector NC mounting tabs have no net. H1 and H2 are mechanical.
+  matches:
+    C1: electronic_capacitor_0603_100_nano_farad
+    D1: electronic_led_0603_red
+    J1: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    J2: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    J3: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    R1: electronic_resistor_0603_2200_ohm
+    R2: electronic_resistor_0603_2200_ohm
+    R3: electronic_resistor_0603_10000_ohm
+    R4: electronic_resistor_0603_10000_ohm
+    R5: electronic_resistor_0603_1000_ohm
+    U1: null
+- key: E4
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1, supply note, lower right address table and two cut-trace notes
+  observation: VDD annotation 1.65 V to 3.6 V. Interface pins should be kept low when unpowered. JP1 default VDD 0x77,
+    ground 0x76, open labelled SPI, both undefined. JP2 link cuts remove pull-ups and JP3 cut disables LED per sheet.
+    These are design annotations.
+- key: E5
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/layers/B.Cu.png
+  location: Front projection. Compare F.Cu and B.Silkscreen.
+  observation: Rear jumpers JP1 to JP3, two opposed front Qwiic connectors, seven bottom-edge contacts. Rear silk has
+    3V3 and 0x76/0x77 labels. SCK and SDI run on both copper layers with three vias each. CSB and INT have front tracks
+    only.
+  other_layers:
+  - parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/layers/F.Cu.png
+  - parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/layers/B.Silkscreen.png
+- key: E6
+  file: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/original/working.brd
+  location: Mirrored JP1, JP2 and JP3 package polygons on local layer 1, mapped to B.Cu.
+  observation: JP1 copper x spans overlap from -0.1905 to 1.2319 mm, bridging 2 to 3 toward R3/VDD. JP2 polygons span
+    -1.2319 to 1.2319 mm linking 1,2,3. JP3 spans -0.6985 to 0.6985 mm across 1 and 2. Artwork supports sheet defaults
+    although each pad remains on its own net.
+- key: E7
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_bmp384_breakout_current/oomp_normalized/mcp_assets/routing.json
+  location: Summary, nets and warnings
+  observation: 99 segments, 42 vias, 182.434221 mm total, no arcs. Two GND zones and a missing-fill warning. No zone
+    paths, continuity or end-to-end distances inferred.
+- key: E8
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Micro fc6419, compared source() and audit() with normalized 10K to 10k for R3/R4 only.
+  observation: Micro uses one Qwiic socket plus TP1-4, J2 INT and J3 GND, U1.6 VDD, no SDO header. Micro 7.62 x 19.05
+    mm vs standard 25.4 x 25.4 mm. C1, R1-R5 and D1 move from 0603 to 0402. All six placement keys change.
+  fingerprints:
+    manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp384_qwiic_micro_bmp384_breakout_current/original/source_manifest.yaml
+    upstream_commit: 1c8760b268bb4a6e29c42cfcd8dbe696ea46ce3a
+    board_markings:
+    - v10
+    pcb_sha256: 262b85fb5aae4d7eb66a5ec6b36afad9d668f891c17d7c7fcc635e5e4a103f83
+    schematic_sha256: 7eada97e9bbd6b59a7d847fba8005e0cbd6a41a79c7d09b61df1310e11b70f58
+    netlist_sha256: e89645fabeadf1fa562885be858999582845a89ff0576bacdf2ba09d4f0e93a7
+    routing_sha256: 78246f363b7dacf813a7b01e2be899847a91586fe3742bc2bbb0d073e074036c
+    bom_sha256: e21ce51cf0b8c8544637d0df95a429161c3e96c29484e54c6ff2fb086105b7ac
+  comparison:
+    B1:
+      micro_refs:
+      - J1
+      - TP1
+      - TP2
+      - TP3
+      - TP4
+      micro_values:
+      - QWIIC_RIGHT_ANGLE
+      - TEST-POINT3
+      - TEST-POINT3
+      - TEST-POINT3
+      - TEST-POINT3
+      micro_signatures:
+        topology: dc8f49531cabd949
+        selection: 6d21bca057491c58
+        circuit: 038bcd9e720d16fd
+        resistor_symmetric: 038bcd9e720d16fd
+        placement: 0c24a7dc25aeca46
+      equal: []
+    B2:
+      micro_refs:
+      - U1
+      - C1
+      micro_values:
+      - BMP384
+      - 0.1uF
+      micro_signatures:
+        topology: 8392e65a0636e47c
+        selection: dfa8a21c32512889
+        circuit: 241fbdb2ddbe082a
+        resistor_symmetric: 241fbdb2ddbe082a
+        placement: 7c9544777d3926e0
+      equal:
+      - selection
+    B3:
+      micro_refs:
+      - JP1
+      - R3
+      - R4
+      micro_values:
+      - ADR
+      - 10k
+      - 10k
+      micro_signatures:
+        topology: 90af8a24ccfc3994
+        selection: 450a1c6837d657e4
+        circuit: d429578eb73fdfed
+        resistor_symmetric: 46244bdf3503c51a
+        placement: b61a09149be327e8
+      equal:
+      - topology
+      - selection
+      - circuit
+      - resistor_symmetric
+    B4:
+      micro_refs:
+      - R1
+      - R2
+      - JP2
+      micro_values:
+      - 2.2k
+      - 2.2k
+      - I2C
+      micro_signatures:
+        topology: a3e9d5ae26f28fa3
+        selection: cf1996f30e76630b
+        circuit: 17c87804bf2a358f
+        resistor_symmetric: 7f4c066149b83c9f
+        placement: 1f62d78611dfc733
+      equal:
+      - topology
+      - selection
+      - circuit
+      - resistor_symmetric
+    B5:
+      micro_refs:
+      - D1
+      - R5
+      - JP3
+      micro_values:
+      - RED
+      - 1k
+      - LED
+      micro_signatures:
+        topology: f303a131b34dd0e0
+        selection: fbff256e3a6fcac4
+        circuit: 79048063f1b5b892
+        resistor_symmetric: 5cd1c456f68b8eb4
+        placement: d752eda00b9d7bf8
+      equal:
+      - topology
+      - selection
+      - circuit
+      - resistor_symmetric
+    B6:
+      micro_refs:
+      - J2
+      - J3
+      micro_values:
+      - CONN_01_1MM
+      - CONN_01_1MM
+      micro_signatures:
+        topology: f3dc70209d7b08b5
+        selection: 25d4c2c6fdeb5690
+        circuit: ae8a65ce864a3835
+        resistor_symmetric: ae8a65ce864a3835
+        placement: d9599ec5a9dabfcf
+      equal: []
+decisions:
+- key: D1
+  proposal: connector/i2c/qwiic
+  rationale: J1 and J2 each map 1 GND, 2 VDD, 3 SDI/SDA to U1.4, 4 SCK/SCL to U1.2. No regulator or level translator
+    in this path.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - Group J3 here only if losing the auxiliary header comparison is acceptable.
+  supersedes: null
+- key: D2
+  proposal: sensor/environmental/bmp384
+  rationale: U1.1 VDDIO and U1.10 VDD share C1.1. C1.2 and U1.3,8,9 are GND. C1 is drawn next to U1 and centred about
+    4.44 mm away. Infer local 100 nF bypass.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - Shared supply bypass is also possible.
+  supersedes: null
+- key: D3
+  proposal: communication/handshake/cs_address
+  rationale: JP1.2 reaches U1.5 and J3.5. JP1.3 to R3.1 with R3.2 on VDD, JP1.1 to R4.2 with R4.1 on GND, both 10 kOhm.
+    Address only. U1.6 has no JP1 connection.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - A separate SDO strap category could avoid implying a chip-select resistor.
+  supersedes: null
+- key: D4
+  proposal: communication/i2c/pullups
+  rationale: R1.1 data and R2.2 clock reach JP2.3 and JP2.1 via R1.2 and R2.1 respectively, each 2.2 kOhm. JP2.2 is VDD.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - Do not treat the jumpers as unconditional rail shorts.
+  supersedes: null
+- key: D5
+  proposal: indicator/status/power
+  rationale: JP3.2 VDD, JP3.1 to D1.A, D1.C to R5.2 and R5.1 GND through 1 kOhm.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - No independent signal source for a status LED.
+  supersedes: null
+- key: D6
+  proposal: connector/header/auxiliary
+  rationale: J3 pins 1-4 repeat Qwiic. Pins 5-7 reach U1.5 SDO/ADR, U1.6 CSB and U1.7 INT. Only CSB and INT are two-terminal
+    nets.
+  evidence:
+  - E2
+  - E4
+  - E5
+  - E6
+  alternatives:
+  - Retain the seven contacts as one physical connector.
+  supersedes: null
+pattern_proposals:
+- id: board_pattern_sensor_breakout_i2c_sparkfun
+  board: 0c4fe4
+  title: SparkFun BMP384
+  note: Two Qwiic ports share the bus with J3, which also exposes CSB, SDO and INT.
+  components:
+    J1: QWIIC_RIGHT_ANGLE
+    J2: QWIIC_RIGHT_ANGLE
+    U1: BMP384
+  connections:
+    SDI/SDA:
+    - U1
+    - J1
+    - J2
+    - J3
+    SCK/SCL:
+    - U1
+    - J1
+    - J2
+    - J3
+    ~{CSB}:
+    - U1
+    - J3
+    SDO/ADR:
+    - U1
+    - JP1
+    - J3
+    INT:
+    - U1
+    - J3
+block_proposals:
+- block: B1
+  path: connector/i2c/qwiic
+  refs:
+  - J1
+  - J2
+  terminals:
+    GND:
+    - J1.1
+    - J2.1
+    SCK/SCL:
+    - J1.4
+    - J2.4
+    SDI/SDA:
+    - J1.3
+    - J2.3
+    VDD:
+    - J1.2
+    - J2.2
+  ports:
+    GND:
+    - B2
+    - B3
+    - B5
+    - B6
+    SCK/SCL:
+    - B2
+    - B4
+    - B6
+    SDI/SDA:
+    - B2
+    - B4
+    - B6
+    VDD:
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+  signatures:
+    topology: 5a26e2f61e90a9f6
+    selection: ca91646d6ddb483c
+    circuit: 37db79bc7b5dbfc8
+    resistor_symmetric: 37db79bc7b5dbfc8
+    placement: 8697377e342d24d5
+  nested:
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J1
+    refs:
+    - J1
+    note: 1 GND · 2 VDD · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J2
+    refs:
+    - J2
+    note: 1 GND · 2 VDD · 3 SDI/SDA · 4 SCK/SCL
+  evidence:
+  - E2
+  - E4
+  - E5
+- block: B2
+  path: sensor/environmental/bmp384
+  refs:
+  - U1
+  - C1
+  terminals:
+    GND:
+    - U1.3
+    - U1.8
+    - U1.9
+    - C1.2
+    INT:
+    - U1.7
+    SCK/SCL:
+    - U1.2
+    SDI/SDA:
+    - U1.4
+    SDO/ADR:
+    - U1.5
+    VDD:
+    - U1.1
+    - U1.10
+    - C1.1
+    ~{CSB}:
+    - U1.6
+  ports:
+    GND:
+    - B1
+    - B3
+    - B5
+    - B6
+    INT:
+    - B6
+    SCK/SCL:
+    - B1
+    - B4
+    - B6
+    SDI/SDA:
+    - B1
+    - B4
+    - B6
+    SDO/ADR:
+    - B3
+    - B6
+    VDD:
+    - B1
+    - B3
+    - B4
+    - B5
+    - B6
+    ~{CSB}:
+    - B6
+  signatures:
+    topology: d08d3642d0d349d3
+    selection: dfa8a21c32512889
+    circuit: 596b90a6f3988c63
+    resistor_symmetric: 596b90a6f3988c63
+    placement: b5e9a3effaeefef7
+  nested: []
+  evidence:
+  - E2
+  - E4
+  - E5
+- block: B3
+  path: communication/handshake/cs_address
+  refs:
+  - JP1
+  - R3
+  - R4
+  terminals:
+    Net-(JP1-Pad1):
+    - JP1.1
+    - R4.2
+    Net-(JP1-Pad3):
+    - JP1.3
+    - R3.1
+    SDO/ADR:
+    - JP1.2
+    VDD:
+    - R3.2
+    GND:
+    - R4.1
+  ports:
+    SDO/ADR:
+    - B2
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B4
+    - B5
+    - B6
+    GND:
+    - B1
+    - B2
+    - B5
+    - B6
+  signatures:
+    topology: 90af8a24ccfc3994
+    selection: 450a1c6837d657e4
+    circuit: d429578eb73fdfed
+    resistor_symmetric: 46244bdf3503c51a
+    placement: 19fdefc679f8701b
+  nested: []
+  evidence:
+  - E2
+  - E4
+  - E5
+- block: B4
+  path: communication/i2c/pullups
+  refs:
+  - R1
+  - R2
+  - JP2
+  terminals:
+    Net-(JP2-Pad3):
+    - R1.2
+    - JP2.3
+    SDI/SDA:
+    - R1.1
+    Net-(JP2-Pad1):
+    - R2.1
+    - JP2.1
+    SCK/SCL:
+    - R2.2
+    VDD:
+    - JP2.2
+  ports:
+    SDI/SDA:
+    - B1
+    - B2
+    - B6
+    SCK/SCL:
+    - B1
+    - B2
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B5
+    - B6
+  signatures:
+    topology: a3e9d5ae26f28fa3
+    selection: cf1996f30e76630b
+    circuit: 17c87804bf2a358f
+    resistor_symmetric: 7f4c066149b83c9f
+    placement: 0aab1f6809d4cdbe
+  nested: []
+  evidence:
+  - E2
+  - E4
+  - E5
+- block: B5
+  path: indicator/status/power
+  refs:
+  - D1
+  - R5
+  - JP3
+  terminals:
+    Net-(D1-PadA):
+    - D1.A
+    - JP3.1
+    Net-(D1-PadC):
+    - D1.C
+    - R5.2
+    GND:
+    - R5.1
+    VDD:
+    - JP3.2
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    - B6
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B6
+  signatures:
+    topology: f303a131b34dd0e0
+    selection: fbff256e3a6fcac4
+    circuit: 79048063f1b5b892
+    resistor_symmetric: 5cd1c456f68b8eb4
+    placement: d5ca081cb5c17ac0
+  nested:
+  - module: indicator_led_series
+    label: LED D1
+    refs:
+    - D1
+    - R5
+    - JP3
+    note: D1 RED · R5 1k · JP3 LED
+  evidence:
+  - E2
+  - E4
+  - E5
+- block: B6
+  path: connector/header/auxiliary
+  refs:
+  - J3
+  terminals:
+    GND:
+    - J3.1
+    INT:
+    - J3.7
+    SCK/SCL:
+    - J3.4
+    SDI/SDA:
+    - J3.3
+    SDO/ADR:
+    - J3.5
+    VDD:
+    - J3.2
+    ~{CSB}:
+    - J3.6
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    - B5
+    INT:
+    - B2
+    SCK/SCL:
+    - B1
+    - B2
+    - B4
+    SDI/SDA:
+    - B1
+    - B2
+    - B4
+    SDO/ADR:
+    - B2
+    - B3
+    VDD:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+    ~{CSB}:
+    - B2
+  signatures:
+    topology: e2c2b85a1cbea522
+    selection: 627a9c6d312ec662
+    circuit: d18f4d1676aaee7e
+    resistor_symmetric: d18f4d1676aaee7e
+    placement: b10cee8621361680
+  nested:
+  - module: pinout_auxiliary
+    label: Pinout J3
+    refs:
+    - J3
+    note: 1 GND · 2 VDD · 3 SDI/SDA · 4 SCK/SCL · 5 SDO/ADR · 6 ~{CSB} · 7 INT
+  evidence:
+  - E2
+  - E4
+  - E5
+reuse_candidates:
+- board: fc6419
+  blocks:
+  - B3
+  - B4
+  - B5
+  evidence:
+  - E2
+  - E8
+  reason: Nominal circuit and role order match. Retain distinct layouts, BOMs and symbols. R3/R4 marked 1 percent here
+    vs 0.1 percent Micro. Separate B1, B2, B6 due to connector and CSB changes. No earlier assignment for this project.
+unassigned_pins: []
+missing_components:
+- reference: U1
+  value: BMP384
+  footprint: working-import-fps:LGA-10
+  candidate_id: null
+  priority: Shared with Micro. Does not block tracing. Verify package and exact part before linking.
+questions:
+- issue: Fitted links and VDD unknown
+  evidence:
+  - E4
+  - E5
+  - E6
+  impact: Address, pull-ups and LED may differ from artwork.
+  owner: Hardware reviewer
+  next_check: Inspect actual assembly and supply before relying on default settings.
+- issue: GND zone fill warning
+  evidence:
+  - E7
+  impact: Layer plots cannot establish ground continuity.
+  owner: Independent reviewer
+  next_check: Review return paths in a separate CAD copy before a continuity claim.
+- issue: U1 has no component match or candidate
+  evidence:
+  - E3
+  - E8
+  impact: Wrong package or suffix would mislink both boards.
+  owner: Component reviewer
+  next_check: Check BMP384 symbol and LGA-10 pads against a verified library entry.
+- issue: Are nominal support circuits reusable across packages?
+  evidence:
+  - E2
+  - E8
+  impact: A shared nominal key omits tolerance and size.
+  owner: Lead
+  next_check: Review B3 to B5 values, JP links and layouts independently before merging. Keep U1.6 distinction.
+reviews: []
+artifacts:
+- report/functional_blocks/harvest/wave_a/0c4fe4/notes.yaml
+- report/functional_blocks/harvest/wave_a/0c4fe4/sheet.png
+- report/functional_blocks/harvest/wave_a/0c4fe4/proposal.yaml
+lessons:
+- 'Check mode pin net membership even when device and capacitor values match. Regression example: standard U1.6 to J3.6
+  vs Micro U1.6 on VDD.'
+- Inspect mirrored Eagle jumper copper polygons and sheet notes before interpreting pads on separate nets as an open
+  link.
+next_action: Independent reviewer to trace U1.6 and JP1 to JP3 on both variants. Lead to decide nominal B3 to B5 reuse
+  and retain package alternatives. Recompute affected evidence on hash changes.
+started_utc: '2026-12-26T19:52:12.730361+00:00'
+elapsed_seconds: 256.014
+assistance: Lead aligned family, paths and role order. Manual review of schematic and copper plots, jumper polygons and
+  Micro 10K normalization. No user intervention.
+cached_validation_seconds: 0.1799

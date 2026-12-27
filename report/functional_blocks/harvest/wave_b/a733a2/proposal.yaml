@@ -1,0 +1,41 @@
+a733a2:
+  title: SparkFun Qwiic CCS811 and BME280
+  family: qwiic
+  note: Two sensors share SDA and SCL with three ports and one pair of 4.7 kOhm pull-ups.
+  check: Verify the two unmatched ICs and actual states of ADR1, ADR2 and JP1 before relying on the defaults.
+  nodes:
+  - [connector/i2c/qwiic, Bus ports, J1 J3 J4, Two Qwiic ports and J4, [QWIIC, QWIIC, 4-pin I2C header]]
+  - [sensor/environmental/bme280, BME280, U3 C1, CS high and 100 nF]
+  - [communication/handshake/cs_address, BME280 address, ADR2 R3, Open 0x77 or shut 0x76]
+  - [communication/i2c/pullups, Bus pull-ups, R13 R14 JP1, Dual 4.7 kOhm links, [4.7k, 4.7k, 3-pad dual bridge]]
+  - [sensor/environmental/ccs811, CCS811, U2 C2 R2 R4, 1 uF and control bias]
+  - [communication/handshake/cs_address, CCS811 address, ADR1 R6, Open 0x5B or shut 0x5A]
+  - [connector/header/auxiliary, CCS811 options, J2, Wake interrupt reset]
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, SDO / ADR, SDO/ADR]
+  - [0, 3, SDA / SCL, SDA, SCL]
+  - [3, 4, SDA / SCL, SDA, SCL]
+  - [4, 5, ADDR, CCS811_ADDR]
+  - [4, 6, Controls, '~{WAKE}', '~{INT}', '~{RST}']
+  nested:
+    B3:
+    - {module: address_strap, label: SDO address, refs: [ADR2, R3], note: R3 biases U3.5 high. Closing ADR2 selects 0x76.}
+    B4:
+    - {module: bus_pullup, label: SDA pull-up, refs: [R13], note: R13.1 on SDA and R13.2 on JP1.3.}
+    - {module: bus_pullup, label: SCL pull-up, refs: [R14], note: R14.1 on SCL and R14.2 on JP1.1.}
+    - {module: dual_bridge, label: Shared link, refs: [JP1], note: Centre pad 2 on 3.3V with two nominal copper bridges to pads 1 and 3.}
+    B5:
+    - {module: sensor_bypass, label: CCS811 core, refs: [U2, C2], note: C2 spans VDD and ground. PWM and SENSE share an internal board net. AUX is isolated.}
+    - {module: reset_pullup, label: Reset bias, refs: [R2], note: R2 pulls the U2.2 and J2.3 reset net up to 3.3V.}
+    - {module: wake_pulldown, label: Wake bias, refs: [R4], note: R4 pulls the U2.7 and J2.1 wake net down to ground.}
+    B6:
+    - {module: address_strap, label: CCS811 address, refs: [ADR1, R6], note: R6 biases U2.1 high. Closing ADR1 selects 0x5A.}
+  sheet_windows_mm:
+    B1: [93, 128, 189, 160]
+    B2: [165, 37, 229, 96]
+    B3: [220, 56, 268, 102]
+    B4: [58, 128, 90, 192]
+    B5: [28, 37, 114, 104]
+    B6: [105, 57, 145, 104]
+    B7: [192, 128, 224, 155]

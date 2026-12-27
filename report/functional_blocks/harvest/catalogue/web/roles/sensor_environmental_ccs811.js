@@ -1,0 +1,1 @@
+peers["sensor_environmental_ccs811"]=[["a733a2","B5","SparkFun Qwiic CCS811 and BME280"],["14f250","B2","CSS811 CO2 TVOC Breakout"],["b0e3c4","B4","Gator Environment"],["27af3f","B6","CCS811 Breakout"],["2b98c6","B5","CCS811"],["815252","B6","Adafruit CCS811 STEMMA QT"],["0322ac","B3","sparkfun esp32 environment sensor shield"]];

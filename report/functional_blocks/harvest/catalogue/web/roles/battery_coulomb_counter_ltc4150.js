@@ -1,0 +1,1 @@
+peers["battery_coulomb_counter_ltc4150"]=[["bdc24b","B1","LTC4150 BOB"]];

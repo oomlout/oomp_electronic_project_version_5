@@ -1,0 +1,1 @@
+peers["sensor_environmental_mprseriesi2cpressure"]=[["267362","B4","Adafruit MPR pressure sensor"]];

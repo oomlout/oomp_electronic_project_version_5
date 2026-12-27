@@ -1,0 +1,1 @@
+peers["sensor_optical_veml6070"]=[["6bf0fa","B2","Adafruit VEML6070"],["c5865a","B3","gator UV"]];

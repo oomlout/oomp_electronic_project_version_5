@@ -1,0 +1,1 @@
+peers["sensor_environmental_si7021"]=[["e59407","B2","SparkFun Si7021 Breakout"],["8d7372","B4","Adafruit Si7021 Original"],["226edc","B6","Adafruit Si7021 Temperature and Humidity"],["59aae8","B11","Weather Shield"],["73e883","B9","Spark Fun Blynk Board ESP8266"]];

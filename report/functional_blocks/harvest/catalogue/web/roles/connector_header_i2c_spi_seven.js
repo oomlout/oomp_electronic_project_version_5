@@ -1,0 +1,1 @@
+peers["connector_header_i2c_spi_seven"]=[["abac98","B1","Adafruit BMP280"],["9a9482","B1","Adafruit BME280"]];

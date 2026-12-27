@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4040"]=[["aee917","B6","Adafruit VCNL4040"],["abdced","B4","Qwiic Proximity Sensor VCNL4040"]];

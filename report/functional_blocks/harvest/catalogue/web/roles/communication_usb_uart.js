@@ -1,0 +1,1 @@
+peers["communication_usb_uart"]=[["3bc986","B8","Adafruit CH9102 F"],["35afdc","B11","Adafruit Itsy Bitsy ESP32"],["c48b8c","B27","ESP8266 Thing Dev"],["f32cdc","B27","ESP8266 Thing Dev 4 H"],["ff5855","B2","Base Block"],["80114c","B57","Red Board Edge"]];

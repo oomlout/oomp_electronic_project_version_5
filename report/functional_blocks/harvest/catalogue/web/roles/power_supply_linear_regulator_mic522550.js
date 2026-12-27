@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mic522550"]=[["673278","B5","Adafruit Trinket 5 V"],["29a3fd","B5","Adafruit Trinket 5 V micro USB"],["0bd6e5","B3","Itsy Bitsy 32u4 5 V"],["ab207e","B5","Metro Mini"],["c07e74","B8","Metro Mini 328 STEMMA QT"]];

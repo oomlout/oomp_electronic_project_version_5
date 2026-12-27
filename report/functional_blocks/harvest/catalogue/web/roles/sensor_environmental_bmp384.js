@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp384"]=[["0c4fe4","B2","SparkFun BMP384"],["fc6419","B2","SparkFun Micro BMP384"]];

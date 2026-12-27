@@ -1,0 +1,1 @@
+peers["radio_antenna"]=[["67fd51","B2","Spark Fun Artemis"],["f552a2","B3","sparkfun nrf52832 breakout"]];

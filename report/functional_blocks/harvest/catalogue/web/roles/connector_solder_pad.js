@@ -1,0 +1,1 @@
+peers["connector_solder_pad"]=[["933e6f","B64","SparkFun IoT RedBoard - RP2350"]];

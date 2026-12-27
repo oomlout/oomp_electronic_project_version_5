@@ -1,0 +1,23 @@
+69ca77:
+  title: SparkFun TB6612FNG v11
+  family: dual_motor_driver
+  note: JP2 carries both PWM channels and STBY. JP1 carries paired outputs and separate VM and VCC rails.
+  check: Check overlapping header holes and pads, U1 fit and C3 polarity. Sheet voltage notes need verification.
+  nodes:
+  - [connector/header/motor_control, Control header, JP2, PWM and standby]
+  - [drive/motor/dual_h_bridge/tb6612fng, TB6612FNG, U1, Two drive channels]
+  - [connector/header/motor_outputs_power, Motor header, JP1, Outputs and supplies]
+  - [power_supply/bypass/logic, Logic bypass, C2, 100 nF on VCC]
+  - [power_supply/bypass/motor, Motor bypass, C1 C3, 100 nF and 10 uF]
+  edges:
+  - [0, 1, Control, PWMA, AIN2, AIN1, STBY, BIN1, BIN2, PWMB]
+  - [1, 2, A and B, A01, A02, B01, B02]
+  - [1, 3, VCC, VCC]
+  - [1, 4, VM, VM]
+  - [2, 4, VM, VM]
+  sheet_windows_mm:
+    B1: [184, 87, 224, 127]
+    B2: [124, 82, 180, 146]
+    B3: [74, 86, 110, 128]
+    B4: [178, 66, 199, 94]
+    B5: [112, 60, 136, 94]

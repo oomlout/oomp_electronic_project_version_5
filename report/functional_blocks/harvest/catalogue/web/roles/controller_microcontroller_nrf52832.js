@@ -1,0 +1,1 @@
+peers["controller_microcontroller_nrf52832"]=[["f552a2","B6","sparkfun nrf52832 breakout"]];

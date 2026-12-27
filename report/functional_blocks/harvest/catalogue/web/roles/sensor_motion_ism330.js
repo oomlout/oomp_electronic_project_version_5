@@ -1,0 +1,1 @@
+peers["sensor_motion_ism330"]=[["39c3ab","B11","Spark Fun Thing Plus NINA B306"],["02bc7c","B15","Spark Fun Watershed Monitor"],["b4395f","B11","Spark Fun Data Logger Io T 9 DOF"]];

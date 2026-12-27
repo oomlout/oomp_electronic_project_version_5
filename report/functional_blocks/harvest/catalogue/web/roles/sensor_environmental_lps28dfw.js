@@ -1,0 +1,1 @@
+peers["sensor_environmental_lps28dfw"]=[["84e4f3","B4","Spark Fun Qwiic Barometer LPS28 DFW"],["266e44","B4","Spark Fun Qwiic Micro Barometer LPS28 DFW"]];

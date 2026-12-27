@@ -1,0 +1,1 @@
+peers["connector_electric_imp"]=[["424502","B7","electric imp breakout"],["ba2ca5","B12","electric imp shield"]];

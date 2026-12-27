@@ -1,0 +1,1 @@
+peers["controller_module_wiced"]=[["761f00","B6","Adafruit WICED Wi Fi Feather"]];

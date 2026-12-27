@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_tps613222"]=[["2e25e9","B1","PMS7003 Adapter"]];

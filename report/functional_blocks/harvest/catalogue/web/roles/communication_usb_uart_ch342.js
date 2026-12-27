@@ -1,0 +1,1 @@
+peers["communication_usb_uart_ch342"]=[["d81fcc","B28","SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic)"],["d213b9","B17","SparkFun 9DoF IMU Breakout - IM19"],["440156","B28","GNSS Flex Breakout"]];

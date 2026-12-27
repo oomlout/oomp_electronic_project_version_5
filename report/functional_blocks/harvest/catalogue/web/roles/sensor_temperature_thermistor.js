@@ -1,0 +1,1 @@
+peers["sensor_temperature_thermistor"]=[["8d11ce","B3","Adafruit Circuit Playground Bluefruit"]];

@@ -1,0 +1,1 @@
+peers["power_supply_poe"]=[["fa03be","B60","Micro Mod Ethernet Function Board W5500"],["b441a6","B160","Reference Station"],["01de2e","B211","Spark Fun RTK EVK"],["61f093","B117","SparkFun IoT RedBoard - ESP32-P4 (PoE)"]];

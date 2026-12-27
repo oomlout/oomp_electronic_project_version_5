@@ -1,0 +1,1 @@
+peers["communication_buffer_74act245"]=[["260c02","B4","Adafruit tftlcd8bit"],["260c02","B5","Adafruit tftlcd8bit"]];

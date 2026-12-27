@@ -1,0 +1,1 @@
+peers["sensor_environmental_sht40"]=[["7a27aa","B4","SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic)"]];

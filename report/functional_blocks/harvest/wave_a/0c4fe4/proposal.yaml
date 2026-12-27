@@ -1,0 +1,20 @@
+0c4fe4:
+  title: SparkFun BMP384
+  family: qwiic
+  note: Two Qwiic ports share the bus with J3, which also exposes CSB, SDO and INT.
+  check: Verify unmatched U1 and actual jumper states before relying on the default address or pull-ups.
+  nodes:
+  - [connector/i2c/qwiic, Qwiic ports, J1 J2, Two right-angle ports]
+  - [sensor/environmental/bmp384, BMP384, U1 C1, Sensor and 100 nF]
+  - [communication/handshake/cs_address, Address select, JP1 R3 R4, Two 10 kOhm branches]
+  - [communication/i2c/pullups, Bus pull-ups, R1 R2 JP2, Two 2.2 kOhm links]
+  - [indicator/status/power, Power light, D1 R5 JP3, Red LED and 1 kOhm]
+  - [connector/header/auxiliary, Breakout, J3, Seven contacts]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 2, SDO, SDO/ADR]
+  - [0, 3, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 4, VDD, VDD]
+  - [2, 5, SDO, SDO/ADR]
+  - [3, 4, VDD, VDD]
+  - [4, 5, VDD, VDD]

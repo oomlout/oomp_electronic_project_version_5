@@ -1,0 +1,1 @@
+peers["communication_usb_switch"]=[["938029","B25","Spark Fun Digi XBee Development Board"]];

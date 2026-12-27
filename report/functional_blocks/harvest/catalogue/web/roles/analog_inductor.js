@@ -1,0 +1,1 @@
+peers["analog_inductor"]=[["f72512","B40","Micro Mod Asset Tracker"],["f72512","B41","Micro Mod Asset Tracker"],["1ea811","B23","Purpletooth Jamboree"],["1ea811","B24","Purpletooth Jamboree"]];

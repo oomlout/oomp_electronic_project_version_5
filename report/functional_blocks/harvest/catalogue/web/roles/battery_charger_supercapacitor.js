@@ -1,0 +1,1 @@
+peers["battery_charger_supercapacitor"]=[["88f851","B63","Spark Fun Artemis Global Tracker"]];

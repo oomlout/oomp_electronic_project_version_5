@@ -1,0 +1,1 @@
+peers["sensor_radiation_geiger"]=[["510018","B4","Geiger Counter"]];

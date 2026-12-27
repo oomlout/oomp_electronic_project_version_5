@@ -1,0 +1,1 @@
+peers["communication_gnss_pa1010d"]=[["252cb3","B7","Adafruit PA1010 D Mini GPS"]];

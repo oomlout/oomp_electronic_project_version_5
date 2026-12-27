@@ -1,0 +1,1 @@
+peers["communication_usb_fifo_ft245"]=[["530b6d","B5","SPIShortcut"]];

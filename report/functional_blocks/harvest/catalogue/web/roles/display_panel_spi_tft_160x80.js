@@ -1,0 +1,1 @@
+peers["display_panel_spi_tft_160x80"]=[["4cad27","B3","Adafruit 160x80 TFT"],["00503b","B1","Adafruit Mini TFT Wing"]];

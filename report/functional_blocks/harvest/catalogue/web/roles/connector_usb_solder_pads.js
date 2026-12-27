@@ -1,0 +1,1 @@
+peers["connector_usb_solder_pads"]=[["9ea8de","B38","Black Board Artemis"],["4be990","B43","Black Board Artemis ATP"],["f8ee81","B48","Red Board Artemis ATP"]];

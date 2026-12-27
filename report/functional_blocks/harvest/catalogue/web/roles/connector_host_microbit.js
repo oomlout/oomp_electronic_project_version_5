@@ -1,0 +1,1 @@
+peers["connector_host_microbit"]=[["489b92","B43","weather bit"],["802a07","B5","Adafruit Bonsai Buckaroo"],["f7795e","B18","Micro Bit Controller Bit"],["5d778d","B30","gator bit"]];

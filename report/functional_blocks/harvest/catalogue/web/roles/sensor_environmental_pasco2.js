@@ -1,0 +1,1 @@
+peers["sensor_environmental_pasco2"]=[["c686ca","B4","Spark Fun Qwiic CO2 Sensor XENSIV PAS"]];

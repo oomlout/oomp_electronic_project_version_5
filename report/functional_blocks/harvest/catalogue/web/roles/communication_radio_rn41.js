@@ -1,0 +1,1 @@
+peers["communication_radio_rn41"]=[["426b34","B10","Bluetooth Mate"],["4cdfb9","B10","Blue SMi RF Chip Ant"],["e63b88","B8","RN41 Rootooth"]];

@@ -1,0 +1,1 @@
+peers["interface_io_expander_pca9554"]=[["9d26c0","B39","Adafruit Qualia S3 RGB666"]];

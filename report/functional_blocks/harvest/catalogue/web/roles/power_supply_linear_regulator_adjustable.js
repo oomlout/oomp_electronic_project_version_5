@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_adjustable"]=[["5c0304","B1","P8 X32 A Breakout"],["e73d07","B3","Spark Fun XBee Serial Explorer"],["037203","B1","Spark Fun Breadboard Power Supply 3.3 1.8 SMD"],["2c11ac","B1","Spark Fun Breadboard Power Supply 5 3.3 V"],["15c374","B1","Spark Fun Breadboard Power Supply 5v 3 V SMD"],["5c63b8","B3","Single Supply Logic Level Converter"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_fs3000"]=[["1bcbd2","B4","Spark Fun Qwiic FS3000"]];

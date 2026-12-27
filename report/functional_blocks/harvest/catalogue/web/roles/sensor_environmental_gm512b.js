@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm512b"]=[["d94306","B5","SparkFun Bad Breath Gas Sensor - GM-512B (Qwiic)"]];

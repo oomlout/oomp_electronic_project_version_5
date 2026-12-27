@@ -1,0 +1,1 @@
+peers["sensor_motion_bmi270"]=[["52c2f2","B4","Spark Fun Qwiic 6 Do F BMI270"],["500ef7","B4","Spark Fun Qwiic 6 Do F BMI270"]];

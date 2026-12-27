@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp585"]=[["527216","B6","Adafruit BMP585 Temperature and Pressure Sensor"]];

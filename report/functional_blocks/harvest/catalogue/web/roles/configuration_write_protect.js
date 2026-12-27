@@ -1,0 +1,1 @@
+peers["configuration_write_protect"]=[["868e97","B1","Qwiic EEPROM"],["2221fd","B3","Adafruit Pi TFT+ 2.8in"]];

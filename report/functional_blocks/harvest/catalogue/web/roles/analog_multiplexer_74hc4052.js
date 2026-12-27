@@ -1,0 +1,1 @@
+peers["analog_multiplexer_74hc4052"]=[["46b6bf","B4","Spark Fun Vernier Interface Shield"]];

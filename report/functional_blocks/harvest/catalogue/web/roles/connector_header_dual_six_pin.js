@@ -1,0 +1,1 @@
+peers["connector_header_dual_six_pin"]=[["3530cc","B1","Jed Parsons LIS3DH"]];

@@ -1,0 +1,1 @@
+peers["connector_sd_card"]=[["056a18","B2","SD MMC Breakout"]];

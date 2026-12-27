@@ -1,0 +1,1 @@
+peers["sensor_motion_mpu9250"]=[["bc601f","B7","Adafruit ICM20948"],["bcf978","B1","Spark Fun MPU 9250 Breakout"],["e43454","B9","sparkfun 9dof razor imu"]];

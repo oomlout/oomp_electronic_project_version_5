@@ -1,0 +1,1 @@
+peers["connector_qwiic"]=[["c6839c","B21","ESP32 Thing Plus"],["0fbcce","B22","ESP32 Thing Plus UFL"]];

@@ -1,0 +1,1 @@
+peers["sensor_thermal_max31865"]=[["dda2cc","B1","Adafruit MAX31865"]];

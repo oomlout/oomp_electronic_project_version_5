@@ -1,0 +1,1 @@
+peers["controller_microcontroller_esp8266"]=[["a3a917","B6","Adafruit ESP8266 Feather"],["b5d738","B4","Adafruit HUZZAH ESP8266 Basic Breakout"],["c48b8c","B6","ESP8266 Thing Dev"],["f32cdc","B6","ESP8266 Thing Dev 4 H"],["73e883","B7","Spark Fun Blynk Board ESP8266"],["b75af0","B7","Spark Fun ESP8266 Thinga"]];

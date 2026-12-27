@@ -1,0 +1,1 @@
+peers["connector_d_sub"]=[["4c593d","B1","Spark Fun Serial DB9 Breakout"],["0582d0","B4","Sparkfun RS232"],["ef25de","B4","Sparkfun RS232"],["8a2c27","B6","Papilio VGA Wing"],["fbb75d","B16","Spark Fun CAN Bus Shield"],["f478e0","B57","OBD II UART"]];

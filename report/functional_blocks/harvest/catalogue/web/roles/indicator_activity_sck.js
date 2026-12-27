@@ -1,0 +1,1 @@
+peers["indicator_activity_sck"]=[["59779d","B10","SparkFun Arduino Pro Mini 328"]];

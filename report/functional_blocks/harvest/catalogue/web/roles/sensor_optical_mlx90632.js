@@ -1,0 +1,1 @@
+peers["sensor_optical_mlx90632"]=[["24598f","B6","Adafruit MLX90632 FIR Remote Temperature Sensor"]];

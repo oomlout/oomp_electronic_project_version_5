@@ -1,0 +1,1 @@
+peers["configuration_supply_select_default_3_3v"]=[["701cca","B4","FTDI Basic 3.3 V"]];

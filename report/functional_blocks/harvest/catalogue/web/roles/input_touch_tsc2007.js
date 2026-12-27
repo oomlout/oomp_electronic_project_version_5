@@ -1,0 +1,1 @@
+peers["input_touch_tsc2007"]=[["e177d4","B23","Adafruit 2.4in TFT Feather Wing"],["daa10f","B15","Adafruit TSC2007"],["5e9daf","B34","Adafruit TFT 2.8in Resistive Touchshield"]];

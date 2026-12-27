@@ -1,0 +1,1 @@
+peers["sensor_optical_vl53l1x"]=[["09e73e","B4","Qwiic Distance Sensor VL53 L1 X"]];

@@ -1,0 +1,1 @@
+peers["communication_infrared_transmitter"]=[["b685e6","B1","Adafruit Infrared IR Remote Transceiver"],["120f10","B1","IR STEMMA LED Emitter"]];

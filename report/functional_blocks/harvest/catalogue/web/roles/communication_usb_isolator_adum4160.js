@@ -1,0 +1,1 @@
+peers["communication_usb_isolator_adum4160"]=[["5b8893","B6","Adafruit USB Isolator"]];

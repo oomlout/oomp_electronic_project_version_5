@@ -1,0 +1,1 @@
+peers["sensor_optical_opt4048"]=[["acd6e5","B4","Adafruit OPT4048 XYZ Color Sensor"],["6d421f","B4","Spark Fun Color Sensor OPT4048"],["b0346a","B4","Spark Fun Color Sensor OPT4048 Mini"]];

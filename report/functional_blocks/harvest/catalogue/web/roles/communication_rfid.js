@@ -1,0 +1,1 @@
+peers["communication_rfid"]=[["ad1466","B7","Qwiic RFID IDXXLA"],["7a87b0","B14","cryptoshield"]];

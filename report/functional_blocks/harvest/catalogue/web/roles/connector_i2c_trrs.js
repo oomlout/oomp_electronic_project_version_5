@@ -1,0 +1,1 @@
+peers["connector_i2c_trrs"]=[["e46747","B5","Spectacle Audio Output Board"],["e46747","B6","Spectacle Audio Output Board"]];

@@ -1,0 +1,1 @@
+peers["audio_player_isd1932"]=[["b15875","B1","ISD1932 Breakout"]];

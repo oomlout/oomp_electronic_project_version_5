@@ -1,0 +1,1 @@
+peers["communication_bluetooth"]=[["c6430b","B36","SparkFun Thing Plus - RA6M5"],["1ea811","B58","Purpletooth Jamboree"]];

@@ -1,0 +1,1 @@
+peers["controller_microcontroller_ch552"]=[["5fe10d","B5","Adafruit CH552 QT Py"],["3cfcf5","B4","ch55x Reboot Tool"],["8efbda","B4","simple CH552"],["dd6d01","B4","simple CH552 shell"],["5c3298","B4","simple CH552 type A"]];

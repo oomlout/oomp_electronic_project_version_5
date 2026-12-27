@@ -1,0 +1,1 @@
+peers["communication_usb_pd_stusb4500"]=[["b2418a","B1","Spark Fun STUSB4500 USB PD"]];

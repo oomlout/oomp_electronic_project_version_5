@@ -1,0 +1,1 @@
+peers["communication_rs485_termination"]=[["542366","B2","RS485 Breakout"],["7b2ba0","B4","Spark Fun USB RS485 Converter"],["c27bdb","B1","Spark Fun ESP32 Thing Plus DMX to LED Shield"]];

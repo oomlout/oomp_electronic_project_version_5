@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_boost_tps61090"]=[["a88429","B1","Adafruit Power Boost 500 Basic"],["c4fbf5","B1","Adafruit Power Boost 1000 C"],["ab4e62","B1","Adafruit Power Boost 500 C"]];

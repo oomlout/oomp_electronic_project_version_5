@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm6dsow"]=[["674634","B6","Adafruit LSM6DSOW 6 DoF Accelerometer and Gyroscope - STEMMA QT / Qwiic"]];

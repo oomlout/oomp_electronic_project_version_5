@@ -1,0 +1,1 @@
+peers["level_translation_mosfet_uart"]=[["426b34","B1","Bluetooth Mate"],["426b34","B2","Bluetooth Mate"],["15f983","B1","XBee Regulated"],["15f983","B2","XBee Regulated"],["f7d9d3","B1","L86-M33 GNSS"],["d7be83","B2","BC127 Breakout"],["d7be83","B3","BC127 Breakout"]];

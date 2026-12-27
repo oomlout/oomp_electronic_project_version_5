@@ -1,0 +1,1 @@
+peers["connector_teensy"]=[["a16cb4","B8","teensy pedal example"],["44a005","B8","Adafruit Feather Teensy3 Adapter"],["5c9f01","B8","Adafruit Feather Teensy3 Adapter Original"]];

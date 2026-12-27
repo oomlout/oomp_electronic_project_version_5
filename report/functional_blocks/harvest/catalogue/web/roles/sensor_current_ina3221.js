@@ -1,0 +1,1 @@
+peers["sensor_current_ina3221"]=[["80cdc7","B7","Adafruit INA3221 Breakout"]];

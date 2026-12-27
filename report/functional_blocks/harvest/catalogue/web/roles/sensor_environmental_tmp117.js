@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp117"]=[["b4a2c7","B4","Adafruit TMP117"],["473c61","B4","Sparkfun TMP117 Qwiic"]];

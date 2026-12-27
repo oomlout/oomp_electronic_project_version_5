@@ -1,0 +1,1 @@
+peers["sensor_current_ina240"]=[["2ae693","B1","ESP32 BLDC Motor Driver"],["2ae693","B2","ESP32 BLDC Motor Driver"],["2ae693","B3","ESP32 BLDC Motor Driver"]];

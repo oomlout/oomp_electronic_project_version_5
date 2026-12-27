@@ -1,0 +1,1 @@
+peers["sensor_thermal_infrared_array"]=[["951184","B1","Qwiic Grideye"]];

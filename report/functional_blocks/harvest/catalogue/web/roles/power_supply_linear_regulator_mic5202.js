@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mic5202"]=[["87cf11","B2","Spark Fun RFM22 SHield"]];

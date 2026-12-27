@@ -1,0 +1,1 @@
+peers["audio_decoder_vs1000"]=[["95f0d6","B1","Adafruit EZ SFX with Amp"],["4bbca2","B1","Spark Fun Lil Soundie Audio Player"],["e46747","B41","Spectacle Audio Output Board"]];

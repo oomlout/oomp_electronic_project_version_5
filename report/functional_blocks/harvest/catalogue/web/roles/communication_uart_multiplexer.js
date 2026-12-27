@@ -1,0 +1,1 @@
+peers["communication_uart_multiplexer"]=[["43bf0b","B1","Sparkfun Mi P Pro Mini Pack"]];

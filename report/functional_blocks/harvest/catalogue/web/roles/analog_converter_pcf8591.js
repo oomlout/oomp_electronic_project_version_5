@@ -1,0 +1,1 @@
+peers["analog_converter_pcf8591"]=[["ede1f3","B4","Adafruit PCF8591"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental"]=[["b0b20e","B10","Adafruit Fun House"],["88f851","B13","Spark Fun Artemis Global Tracker"]];

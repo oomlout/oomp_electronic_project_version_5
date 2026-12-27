@@ -1,0 +1,1 @@
+peers["analog_converter_ads1015"]=[["cc5ea6","B3","Adafruit ADS1015 12 Bit I2 C ADC"],["edd1bf","B4","Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015"],["bae3f6","B10","gatormicrophone"],["19b828","B1","Adafruit Eyes Bonnet"],["04b716","B1","Adafruit ADS1015 ADC STEMMA QT"],["5e1955","B1","Adafruit ADS1115 ADC STEMMA QT"],["7f454c","B5","Qwiic Flex Glove Controller"]];

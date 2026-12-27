@@ -1,0 +1,1 @@
+peers["sensor_magnetic_qmc5883"]=[["d63727","B6","Adafruit QMC5883 P Magnetometer"]];

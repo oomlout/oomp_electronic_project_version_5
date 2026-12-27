@@ -1,0 +1,1 @@
+peers["sensor_current_ina169"]=[["1d317c","B1","Adafruit INA169 Cur Power Monitor"],["13a568","B3","INA169 Breakout"],["c29c2f","B1","Adafruit USB Power Gauge"]];

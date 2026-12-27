@@ -1,0 +1,1 @@
+peers["analog_converter_ads1219"]=[["214b07","B6","Qwiic ADC ADS1219"],["6b40b5","B6","SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219)"]];

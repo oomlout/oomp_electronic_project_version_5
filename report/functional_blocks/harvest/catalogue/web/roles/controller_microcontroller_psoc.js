@@ -1,0 +1,1 @@
+peers["controller_microcontroller_psoc"]=[["c92542","B3","Variable Load"],["e46747","B10","Spectacle Audio Output Board"],["92e5f0","B7","mp3 trigger"]];

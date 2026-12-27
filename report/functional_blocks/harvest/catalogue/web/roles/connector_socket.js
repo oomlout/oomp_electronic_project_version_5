@@ -1,0 +1,1 @@
+peers["connector_socket"]=[["5586cc","B7","Adafruit Terminal Block BFF"],["0fc64a","B2","logic Blocks Battery"],["52b35e","B11","AVR ISP Shield"]];

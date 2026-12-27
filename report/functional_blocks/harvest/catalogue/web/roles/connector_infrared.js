@@ -1,0 +1,1 @@
+peers["connector_infrared"]=[["b685e6","B7","Adafruit Infrared IR Remote Transceiver"]];

@@ -1,0 +1,1 @@
+peers["communication_gnss_venus638"]=[["565307","B8","Spark Fun Venus GPS SMA Connector"]];

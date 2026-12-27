@@ -1,0 +1,1 @@
+peers["input_switch_illuminated"]=[["f6d889","B11","Spark Fun Cherry MX Switch Breakout"]];

@@ -1,0 +1,1 @@
+peers["analog_adc_hx711"]=[["3bf145","B1","Spark Fun open Scale"],["b49130","B1","SparkFun OpenScale - IoT"]];

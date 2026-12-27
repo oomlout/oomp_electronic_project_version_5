@@ -1,0 +1,1 @@
+peers["sensor_optical_vl6180x"]=[["43ac18","B4","Adafruit VL6180 X"],["f81140","B6","Adafruit VL6180 Time of Flight Sensor"]];

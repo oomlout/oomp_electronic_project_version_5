@@ -1,0 +1,1 @@
+peers["configuration_voltage_divider"]=[["01de2e","B1","Spark Fun RTK EVK"]];

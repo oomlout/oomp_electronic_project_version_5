@@ -1,0 +1,1 @@
+peers["communication_usb_bridge_mcp2221"]=[["e2fd1b","B6","Adafruit MCP2221"]];

@@ -1,0 +1,1 @@
+peers["communication_ethernet_tx"]=[["e20dae","B3","Adafruit Wiz5500 Ethernet Co Processor Breakout Board"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm303dlh"]=[["94bd53","B1","LSM303 breakout board"]];

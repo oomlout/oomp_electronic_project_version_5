@@ -1,0 +1,1 @@
+peers["sensor_environmental_stts22h"]=[["ff180b","B4","Spark Fun Micro Temperature Sensor STTS22 H"],["dacd7d","B4","Spark Fun Temperature Sensor STTS22 H"]];

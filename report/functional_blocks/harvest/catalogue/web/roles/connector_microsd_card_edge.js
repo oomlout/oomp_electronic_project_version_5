@@ -1,0 +1,1 @@
+peers["connector_microsd_card_edge"]=[["d20234","B2","Spark Fun Micro SD Sniffer"]];

@@ -1,0 +1,1 @@
+peers["clock_crystal_12_mhz"]=[["dac161","B7","Serial Basic CH340G"]];

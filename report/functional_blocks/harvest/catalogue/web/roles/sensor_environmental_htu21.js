@@ -1,0 +1,1 @@
+peers["sensor_environmental_htu21"]=[["769e3e","B6","Adafruit HTU21 D F STEMMA QT"],["e4254e","B4","Adafruit HTU21 DF Breakout"],["973ab4","B2","Spark Fun HTU21 D Breakout"]];

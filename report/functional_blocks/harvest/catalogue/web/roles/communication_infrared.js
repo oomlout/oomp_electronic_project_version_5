@@ -1,0 +1,1 @@
+peers["communication_infrared"]=[["f3be7c","B11","Spark Fun Roshamglo"],["2e3b1e","B7","esp8266 ir blaster"],["6a95c0","B8","Adafruit Sparkle Motion Stick"]];

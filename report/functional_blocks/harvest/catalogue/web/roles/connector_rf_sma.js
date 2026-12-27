@@ -1,0 +1,1 @@
+peers["connector_rf_sma"]=[["3053ef","B21","u-blox NEO-F10N"]];

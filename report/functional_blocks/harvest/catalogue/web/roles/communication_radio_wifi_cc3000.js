@@ -1,0 +1,1 @@
+peers["communication_radio_wifi_cc3000"]=[["7179e5","B7","Adafruit CC3000 Breakout"],["38c507","B9","CC3000 Wi Fi Breakout"]];

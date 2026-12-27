@@ -1,0 +1,1 @@
+peers["communication_usb_vbus_detection"]=[["29f99e","B1","Adafruit CP2105 Friend"]];

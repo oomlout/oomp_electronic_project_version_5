@@ -1,0 +1,1 @@
+peers["communication_io_expander_mcp23017"]=[["265590","B3","adafruit rgblcdplate"],["c12fa0","B3","RGB LCD Shield"],["9e2667","B3","RGB LCD Shield Rev B"],["aef311","B5","Adafruit MCP23017 GPIO Expander"],["2ad0b3","B5","Adafruit Arcade Bonnet"],["a60268","B13","Adafruit GPIO Expander Bonnet"]];

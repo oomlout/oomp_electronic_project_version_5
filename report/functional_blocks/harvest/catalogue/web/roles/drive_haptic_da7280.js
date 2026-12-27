@@ -1,0 +1,1 @@
+peers["drive_haptic_da7280"]=[["1462ab","B1","Qwiic Haptic Driver DA7280"]];

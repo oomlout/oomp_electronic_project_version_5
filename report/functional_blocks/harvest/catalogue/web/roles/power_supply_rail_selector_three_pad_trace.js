@@ -1,0 +1,1 @@
+peers["power_supply_rail_selector_three_pad_trace"]=[["d44969","B5","Serial Basic CH340C"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_hih613x"]=[["2db3b8","B2","HIH6130 Breakout"]];

@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_ams1117"]=[["63cfd7","B4","ESP32"],["c82784","B6","ATmega328P Arduino Uno"],["c82784","B7","ATmega328P Arduino Uno"],["b2b6b3","B6","ESP32S3"]];

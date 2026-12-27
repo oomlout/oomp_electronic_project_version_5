@@ -1,0 +1,1 @@
+peers["sensor_environmental_sgp40"]=[["f87bba","B4","SGP40 Breakout"],["87b53c","B6","Adafruit SGP40"],["92a57e","B4","Micro Mod Environmental"]];

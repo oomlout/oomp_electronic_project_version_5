@@ -1,0 +1,1 @@
+peers["sensor_optical_vl53l7cx"]=[["406e63","B7","Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic"]];

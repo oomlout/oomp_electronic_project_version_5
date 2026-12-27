@@ -1,0 +1,1 @@
+peers["connector_can"]=[["d66458","B11","Adafruit CAN Bus BFF"],["411239","B12","Adafruit Pi Cowbell CAN Bus"],["772258","B13","Adafruit CAN Bus Feather Wing"]];

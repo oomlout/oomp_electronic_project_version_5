@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_lp5907"]=[["dbf220","B5","Adafruit VL53 L1 X"],["23ceca","B5","Adafruit VL53 L4 CD"],["98841a","B5","Adafruit VL53 L4 CX"],["188ece","B5","Adafruit VL530 X STEMMA QT"],["f81140","B5","Adafruit VL6180 Time of Flight Sensor"]];

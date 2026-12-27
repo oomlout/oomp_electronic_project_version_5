@@ -1,0 +1,1 @@
+peers["sensor_optical_vl53l0x"]=[["e4bd50","B4","Adafruit VL53 L0 X"],["dbf220","B6","Adafruit VL53 L1 X"],["23ceca","B6","Adafruit VL53 L4 CD"],["98841a","B6","Adafruit VL53 L4 CX"],["188ece","B6","Adafruit VL530 X STEMMA QT"]];

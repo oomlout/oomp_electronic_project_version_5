@@ -1,0 +1,1 @@
+peers["indicator_rgb"]=[["f923a1","B1","Adafruit Air Lift Breakout"],["efe82f","B1","Adafruit Airlift Bitsy Add On"],["160f09","B1","Adafruit Air Lift Feather Wing"],["d95f66","B2","Qwiic Directional Pad"],["a5b736","B2","Qwiic Navigation Switch"],["d5a61f","B3","Lily Pad Dev"],["30d43c","B2","Lily Pad Proto Snap Plus"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm302b"]=[["62133e","B5","SparkFun Alcohol/Ethanol Gas Sensor - GM-302B (Qwiic)"]];

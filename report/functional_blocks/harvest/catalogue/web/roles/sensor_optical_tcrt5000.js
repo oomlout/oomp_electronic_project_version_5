@@ -1,0 +1,1 @@
+peers["sensor_optical_tcrt5000"]=[["ccb118","B1","Obstacle Sensor easyC"],["5b04df","B1","Obstacle Sensor qwiic"],["abd0ec","B1","Obstacle Sensor TCRT5000"]];

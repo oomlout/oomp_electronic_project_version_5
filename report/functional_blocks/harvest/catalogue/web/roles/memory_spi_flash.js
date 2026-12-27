@@ -1,0 +1,1 @@
+peers["memory_spi_flash"]=[["8fbeec","B5","SPI Flash"],["a5d2cd","B14","Spark Fun Venus GPS Logger"]];

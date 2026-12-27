@@ -1,0 +1,1 @@
+peers["communication_one_wire_bridge"]=[["a5277a","B6","Adafruit DS2484 I2 C to 1 Wire Breakout"],["1d2135","B5","Adafruit DS2482 S 800 Breakout"]];

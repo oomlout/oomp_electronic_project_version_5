@@ -1,0 +1,1 @@
+peers["battery_charger_bq25185"]=[["3246a5","B1","Adafruit bq25185 Breakout"],["917c75","B1","Adafruit bq25185 Breakout1"],["9b8a20","B1","Adafruit bq25185 with 3.3 V Output"],["6839c7","B1","Adafruit bq25185 with 5 V Boost Breakout"]];

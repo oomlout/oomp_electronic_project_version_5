@@ -1,0 +1,1 @@
+peers["level_translation_inverter"]=[["b32588","B10","Adafruit MAX9744"]];

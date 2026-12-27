@@ -1,0 +1,1 @@
+peers["sensor_environmental_ens160"]=[["d8e676","B5","Spark Fun Air Quality ENS160"],["91f4a3","B6","Spark Fun ENS160 BME280 Breakout"],["2e68ee","B8","Adafruit ENS160"]];

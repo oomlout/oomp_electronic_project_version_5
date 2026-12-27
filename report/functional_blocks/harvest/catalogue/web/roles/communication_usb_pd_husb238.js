@@ -1,0 +1,1 @@
+peers["communication_usb_pd_husb238"]=[["5be84f","B8","Adafruit USB Type C PD Switchable"],["fa3245","B5","Adafruit HUSB238 USB C PD Breakout"]];

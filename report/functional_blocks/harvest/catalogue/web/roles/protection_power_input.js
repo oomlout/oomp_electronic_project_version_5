@@ -1,0 +1,1 @@
+peers["protection_power_input"]=[["cdefc3","B1","Adafruit RGB Matrix Bonnet"],["b7d1fe","B1","Adafruit RGB Matrix HAT"]];

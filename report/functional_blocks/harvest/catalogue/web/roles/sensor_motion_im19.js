@@ -1,0 +1,1 @@
+peers["sensor_motion_im19"]=[["d213b9","B5","SparkFun 9DoF IMU Breakout - IM19"]];

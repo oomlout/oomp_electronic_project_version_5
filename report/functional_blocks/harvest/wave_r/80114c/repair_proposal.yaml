@@ -1,0 +1,58 @@
+80114c:
+  project_id: oomp_project_github_sparkfun_red_board_edge_red_board_edge_current
+  status: partial
+  scope: Legacy evidence review only. Retain the saved PCB-based partition. No alias, conversion, approved membership
+    or publication.
+  evidence: notes.yaml
+  checks:
+    logical_groups: 58
+    pcb_groups: 58
+    exact_memberships: 56
+    xml_identities: 221
+    assigned_pcb_identities: 218
+    shared_projection_matches: 58
+    only_xml:
+      GND:
+      - J20.P$4
+      /RESET:
+      - S1.3
+      - S1.4
+    only_assigned_pcb: []
+    renamed_exact_memberships: 31
+  findings:
+  - references:
+    - J4
+    decision: Preserve SHIE as one terminal with three distinct physical lands on /usb_shield. Retain the separate
+      GND contact and single unrouted ID. No symbol substitution.
+    evidence:
+    - E4
+    - E5
+    - E12
+  - references:
+    - S1
+    decision: Keep unresolved. Obtain the fitted switch pinout, orientation and revision matching this PCB. Confirm
+      which pins share a contact and which are mechanical before reconciling schematic pins 3 and 4. Do not relabel
+      NC holes as RESET.
+    evidence:
+    - E8
+    - E9
+    - E10
+    - E12
+  - references:
+    - J20
+    decision: Keep unresolved. Compare the jack drawing and switch table with this footprint in both plug states.
+      Verify the netless VIN1 overlap on net 53 and identify the ground and break contacts before considering any
+      local alias.
+    evidence:
+    - E6
+    - E7
+    - E13
+  - references:
+    - J2
+    decision: Retain the ordered six contact functions. Verify the header revision and through-hole package independently
+      of the SMT value.
+    evidence:
+    - E11
+  acceptance: In a separate review copy preserve original hashes and all pad instances. Record any evidence-backed
+    mapping explicitly, then repeat complete net group and copper overlap checks before requesting independent review.
+    Keep partial status while switch or jack identity remains unresolved.

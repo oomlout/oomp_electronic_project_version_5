@@ -1,0 +1,1 @@
+peers["programming_debug_bias"]=[["e56f1b","B9","Adafruit STEMMA Soil Sensor"],["14b339","B9","ATSAMD09 D14 Breakout"],["640186","B13","Adafruit I2 C QT Rotary Encoder"],["dd3878","B22","Adafruit Neo Key 1x4 QT I2 C"],["48b7ab","B22","Adafruit Feather M0 Wi Fi"],["4f26bd","B18","Adafruit Itsy Bitsy M4"],["00503b","B16","Adafruit Mini TFT Wing"]];

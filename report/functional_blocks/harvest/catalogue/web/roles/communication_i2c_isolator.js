@@ -1,0 +1,1 @@
+peers["communication_i2c_isolator"]=[["bec5fd","B5","Adafruit ISO1540"]];

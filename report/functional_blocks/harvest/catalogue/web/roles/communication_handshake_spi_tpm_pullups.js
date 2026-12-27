@@ -1,0 +1,1 @@
+peers["communication_handshake_spi_tpm_pullups"]=[["af098b","B3","Electrolama 12-pin SPI TPM A1"]];

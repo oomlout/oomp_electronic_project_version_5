@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm9ds0"]=[["63b72e","B2","Spark Fun lsm9ds0 breakout"],["929288","B2","9dof block"]];

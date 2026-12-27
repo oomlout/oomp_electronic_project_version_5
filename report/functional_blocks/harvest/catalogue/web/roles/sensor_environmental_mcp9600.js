@@ -1,0 +1,1 @@
+peers["sensor_environmental_mcp9600"]=[["b300ea","B2","Adafruit MCP9600"],["8b1f35","B5","Spark Fun Qwiic Thermocouple Amplifier PCC"],["12c458","B5","Spark Fun Qwiic Thermocouple Amplifier Screw Terminals"]];

@@ -1,0 +1,1 @@
+peers["audio_codec_vs1053"]=[["a88a2d","B16","Adafruit VS1053 Amp Feather Wing"],["f6776d","B15","Adafruit VS1053 Headphone Feather Wing"],["1b296c","B20","Spark Fun Music Instrument Shield"],["4eaf0d","B2","Spark Fun MP3 Shield"],["7b2a26","B41","Lily Pad MP3a"]];

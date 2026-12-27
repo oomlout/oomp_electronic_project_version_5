@@ -1,0 +1,1 @@
+peers["sensor_thermal_infrared_array_amg8833"]=[["af4803","B1","Adafruit AMG8833 Feather Wing"],["3e8013","B1","AMG8833"],["af069c","B1","Adafruit AMG8833"]];

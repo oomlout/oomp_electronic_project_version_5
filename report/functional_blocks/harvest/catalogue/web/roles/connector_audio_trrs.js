@@ -1,0 +1,1 @@
+peers["connector_audio_trrs"]=[["d8dc85","B1","Adafruit TRRS Jack Breakout"],["16b84b","B9","Adafruit PCM510x I2 S DAC"],["416d50","B8","Adafruit PCM5122 I2 S DAC"],["d9dc20","B6","Adafruit TLV320 DAC3100 I2 S DAC"]];

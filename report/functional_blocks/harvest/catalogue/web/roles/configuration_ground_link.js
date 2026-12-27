@@ -1,0 +1,1 @@
+peers["configuration_ground_link"]=[["ffd8c6","B31","Spark Fun MP3 Breakout VS1033 D"],["22d015","B31","Spark Fun MP3 Breakout VS1063"],["cd5469","B19","Adafruit Metro M0 Express"],["6e5c66","B19","Adafruit Metro M4 Express"],["c2218f","B21","Metro M4 Express Air Lift"],["3a104c","B31","Metro THM+LDO"],["472399","B28","Metro THM+LDO CP2104"],["738ab1","B31","Red Board Artemis"]];

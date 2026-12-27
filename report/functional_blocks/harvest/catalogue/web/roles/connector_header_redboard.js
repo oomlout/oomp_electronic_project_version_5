@@ -1,0 +1,1 @@
+peers["connector_header_redboard"]=[["087d07","B71","SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)"],["61f093","B78","SparkFun IoT RedBoard - ESP32-P4 (PoE)"],["933e6f","B61","SparkFun IoT RedBoard - RP2350"]];

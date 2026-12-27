@@ -1,0 +1,1 @@
+peers["connector_fan"]=[["8bab97","B45","Adafruit Brain Craft HAT"]];

@@ -1,0 +1,1 @@
+peers["sensor_magnetic_mmc5983"]=[["4ccd4a","B4","Spark Fun Magnetometer MMC5983 MA Qwiic Micro"],["4955df","B2","Spark Fun 9 Do F ISM330 DHCX MMC5983 MA"],["02bc7c","B13","Spark Fun Watershed Monitor"],["b4395f","B10","Spark Fun Data Logger Io T 9 DOF"]];

@@ -1,0 +1,1 @@
+peers["sensor_current_ina237"]=[["717cfa","B5","Adafruit INA237 Power Monitor PCB"]];

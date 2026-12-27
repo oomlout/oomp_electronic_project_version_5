@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_lp298533"]=[["c3475d","B10","adafruit flora mainboard"]];

@@ -1,0 +1,1 @@
+peers["audio_codec_wm8960"]=[["1e04fb","B1","Stereo Audio Codec Breakout WM8960"],["e32465","B28","Adafruit Voice Bonnet"],["8bab97","B35","Adafruit Brain Craft HAT"]];

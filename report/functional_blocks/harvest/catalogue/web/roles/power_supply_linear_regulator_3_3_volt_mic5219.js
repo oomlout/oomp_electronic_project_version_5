@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_3_3_volt_mic5219"]=[["ab2406","B5","XBee Explorer USB"],["cd881f","B5","XBee Explorer Dongle"]];

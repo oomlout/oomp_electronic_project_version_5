@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp10211"]=[["69f007","B2","Digital Temperature Sensor Breakout TMP102"]];

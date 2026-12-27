@@ -1,0 +1,1 @@
+peers["sensor_motion_lis3dhtr"]=[["17f708","B6","Adafruit LIS331"],["956f3b","B6","LIS3DH Breakout"],["a7e35e","B9","Adafruit Matrix Portal M4"],["0bf51b","B9","Adafruit Matrix Portal S3"]];

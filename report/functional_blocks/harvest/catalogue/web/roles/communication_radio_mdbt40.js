@@ -1,0 +1,1 @@
+peers["communication_radio_mdbt40"]=[["3b9910","B13","Adafrruit Bluefruit LE USB Friend CP2102 N"],["27a5af","B11","Adafruit Bluefruit LE UART Friend"],["764437","B10","Adafruit Bluefruit LE USB Friend"]];

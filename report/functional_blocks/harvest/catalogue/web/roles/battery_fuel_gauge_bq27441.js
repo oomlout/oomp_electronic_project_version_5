@@ -1,0 +1,1 @@
+peers["battery_fuel_gauge_bq27441"]=[["72d352","B2","sparkfun battery babysitter"]];

@@ -1,0 +1,1 @@
+peers["connector_header_power"]=[["1ea811","B77","Purpletooth Jamboree"]];

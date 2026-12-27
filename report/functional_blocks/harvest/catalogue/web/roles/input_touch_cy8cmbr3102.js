@@ -1,0 +1,1 @@
+peers["input_touch_cy8cmbr3102"]=[["4dc7a7","B13","Capacitive Soil Moisture Sensor CY8CMBR3102"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_fxos8700"]=[["ddf756","B5","Adafruit FXOS8700 FXAS21002 9 Do F Breakout"]];

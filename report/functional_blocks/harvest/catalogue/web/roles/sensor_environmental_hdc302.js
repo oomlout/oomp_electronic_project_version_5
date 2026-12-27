@@ -1,0 +1,1 @@
+peers["sensor_environmental_hdc302"]=[["d42faa","B4","Adafruit HDC3021 Precision Temperature Humidity Sensor"]];

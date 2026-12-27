@@ -1,0 +1,1 @@
+peers["analog_voltage_divider"]=[["a706c6","B1","SparkFun Power Meter - ACS37800 (Qwiic)"],["e177d4","B1","Adafruit 2.4in TFT Feather Wing"],["89dc16","B1","Spark Fun Pro Driver TC78 H670 FTG"],["0da52a","B1","TSH82 Configurable Op Amp Board"],["59aae8","B1","Weather Shield"]];

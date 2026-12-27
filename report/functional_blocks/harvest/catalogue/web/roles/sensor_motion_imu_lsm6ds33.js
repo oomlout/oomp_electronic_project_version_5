@@ -1,0 +1,1 @@
+peers["sensor_motion_imu_lsm6ds33"]=[["12d373","B7","Adafruit LIS3MDL + LSM6DS33"]];

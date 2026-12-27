@@ -1,0 +1,1 @@
+peers["mechanical_mounting"]=[["16958c","B31","Adafruit Macro Pad 2040"],["16958c","B32","Adafruit Macro Pad 2040"],["16958c","B33","Adafruit Macro Pad 2040"],["16958c","B34","Adafruit Macro Pad 2040"]];

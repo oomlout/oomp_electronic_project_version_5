@@ -1,0 +1,1 @@
+peers["connector_ipod"]=[["d7f939","B7","Spark Fun Serial USB Adapter i Pod Nike"]];

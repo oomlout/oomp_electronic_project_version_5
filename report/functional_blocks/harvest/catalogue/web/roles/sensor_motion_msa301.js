@@ -1,0 +1,1 @@
+peers["sensor_motion_msa301"]=[["79e111","B1","Adafruit MSA301"],["127d1a","B1","Adafruit MSA311"],["1823f8","B10","Adafruit Hallowing M4"]];

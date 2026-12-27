@@ -1,0 +1,1 @@
+peers["controller_module_nora_w306"]=[["fc9a1c","B8","Spark Fun Thing Plus NORA W306"]];

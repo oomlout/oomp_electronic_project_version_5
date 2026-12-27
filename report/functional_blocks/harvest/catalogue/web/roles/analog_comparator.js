@@ -1,0 +1,1 @@
+peers["analog_comparator"]=[["f1f7d9","B2","Adafruit Cupcade"],["2ad0b3","B1","Adafruit Arcade Bonnet"],["fbd999","B1","SparkFun Timing GNSS Breakout - mosaic-T"],["f478e0","B15","OBD II UART"],["a452a8","B61","buspirate5_hardware"],["ac0d97","B61","buspirate5_hardware"]];

@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck"]=[["9b8a20","B4","Adafruit bq25185 with 3.3 V Output"],["45b3d3","B1","Spark Fun Micro Bit Moto Bit"]];

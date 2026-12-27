@@ -1,0 +1,1 @@
+peers["communication_buffer_74lcx245"]=[["b95aa8","B4","Adafruit e Ink Breakout Friend"],["c5824e","B1","floppy IDC to SMT"],["c5824e","B2","floppy IDC to SMT"]];

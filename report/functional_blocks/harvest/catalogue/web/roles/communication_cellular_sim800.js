@@ -1,0 +1,1 @@
+peers["communication_cellular_sim800"]=[["ae0c58","B1","Adafruit FONA 800 GSM Breakout"],["8b2f51","B22","Adafruit Feather 32u4 FONA"]];

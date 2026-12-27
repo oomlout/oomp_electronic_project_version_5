@@ -1,0 +1,1 @@
+peers["connector_wiichuck"]=[["149ef8","B6","Adafruit Wii Nunchuck Breakout Adapter"]];

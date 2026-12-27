@@ -1,0 +1,1 @@
+peers["input_touch_tsc2046"]=[["4ca6db","B6","Adafruit TSC2046 Breakout"]];

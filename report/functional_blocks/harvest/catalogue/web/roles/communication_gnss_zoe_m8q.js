@@ -1,0 +1,1 @@
+peers["communication_gnss_zoe_m8q"]=[["e57a8d","B8","Spark Fun ZOE M8 Q GPS"]];

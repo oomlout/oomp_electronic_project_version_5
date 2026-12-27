@@ -1,0 +1,1 @@
+peers["rf_matching_capacitor"]=[["bb6a49","B33","Adafruit QT Py ESP32 C3"],["6a76ad","B38","Adafruit QT Py ESP32 S2"],["14743f","B38","Adafruit QT Py ESP32 S2 u FL"],["3a8b43","B35","Adafruit QT Py ESP32 S3"]];

@@ -1,0 +1,1 @@
+peers["sensor_temperature_mcp9700"]=[["92e5e4","B14","Digital Sandbox"],["d5a61f","B14","Lily Pad Dev"]];

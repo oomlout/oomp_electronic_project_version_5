@@ -1,0 +1,40 @@
+59779d:
+  title: SparkFun Arduino Pro Mini 328
+  family: arduino_pro_mini
+  note: U1 exposes analog and digital I/O. SJ1 links the MIC5205 output and red LED supply to VCC.
+  check: Verify SJ1, the fitted voltage and resonator option, and the population and values of R1 and R3.
+  nodes:
+  - [controller/microcontroller/avr/atmega328, ATmega328, U1 C3 C1, VCC and AREF bypass]
+  - [connector/header/breakout, I/O headers, JP6 JP7 JP2 JP3, Main and analog rows]
+  - [connector/header/uart_six, FTDI Basic, JP1, UART and DTR]
+  - [programming/reset/dtr, Reset, S1 R2 C2, Switch and DTR pulse]
+  - [clock/resonator/three_pad, Resonator, Q1, Grounded centre pad]
+  - [communication/i2c/pullups, A4 and A5, R1 R3, Optional pull-ups]
+  - [power_supply/linear_regulator/mic5205, MIC5205, U2 C19, RAW and input bypass]
+  - [power_supply/rail_isolation/two_pad/paste, VCC isolation, SJ1 C13 C10, VCC side capacitors]
+  - [indicator/status/power, Red LED, LED1 R11, Regulator output]
+  - [indicator/activity/sck, Green LED, D3 R6, SCK and 330 ohms]
+  edges:
+  - [0, 1, Analog, A0, A1, A2, A3, A4, A5, A6, A7]
+  - [0, 1, Digital, D2, D3, D4, D5, D6, D7, D8, D9, D10, SCK, MISO, MOSI]
+  - [0, 2, UART, RXI, TXO]
+  - [2, 3, DTR, DTR]
+  - [3, 0, RESET, RESET]
+  - [0, 4, XTAL, Net-(U1-PB6(XTAL1/TOSC1)), Net-(U1-PB7(XTAL2/TOSC2))]
+  - [0, 5, SDA / SCL, A4, A5]
+  - [1, 6, RAW, RAW]
+  - [6, 7, OUT, Net-(U2-OUT)]
+  - [7, 0, VCC, VCC]
+  - [6, 8, OUT, Net-(U2-OUT)]
+  - [0, 9, SCK, SCK]
+  sheet_windows_mm:
+    B1: [149, 37, 232, 115]
+    B2: [75, 95, 141, 174]
+    B3: [37, 103, 62, 132]
+    B4: [124, 25, 175, 70]
+    B5: [155, 68, 211, 88]
+    B6: [195, 24, 274, 68]
+    B7: [37, 32, 82, 72]
+    B8: [81, 21, 120, 61]
+    B9: [79, 37, 93, 74]
+    B10: [208, 100, 234, 139]

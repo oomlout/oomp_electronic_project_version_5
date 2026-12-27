@@ -1,0 +1,1 @@
+peers["power_supply_supervisor"]=[["3b0b72","B65","Spark Fun Artemis Open Log"],["88f851","B107","Spark Fun Artemis Global Tracker"],["8bab97","B80","Adafruit Brain Craft HAT"]];

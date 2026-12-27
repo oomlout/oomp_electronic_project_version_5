@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mcp1703"]=[["bd018a","B5","CH549 type C Power Delivery"],["52a5d4","B8","CH552 type C Power Delivery"]];

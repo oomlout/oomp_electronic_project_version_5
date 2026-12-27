@@ -1,0 +1,1 @@
+peers["sensor_environmental_sht4"]=[["939e98","B6","Adafruit SHT40"],["31c2ca","B4","Adafruit SHT4x Trinkey"],["fe589a","B6","Adafruit SHT45"]];

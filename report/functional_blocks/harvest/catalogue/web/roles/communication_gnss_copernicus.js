@@ -1,0 +1,1 @@
+peers["communication_gnss_copernicus"]=[["bb6998","B3","Copernicus DIP Breakout"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_l3gd20"]=[["cc8a6e","B5","Adafuit 10 DOF"],["dc82e3","B4","Adafuit 9 DOF"],["03f763","B1","Adafruit L3 GD20 H Breakout"]];

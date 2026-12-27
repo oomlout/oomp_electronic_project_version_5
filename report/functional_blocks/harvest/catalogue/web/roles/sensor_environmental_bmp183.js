@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp183"]=[["d6cbe3","B4","Adafruit BMP183 Breakout"]];

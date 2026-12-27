@@ -1,0 +1,1 @@
+peers["connector_test_fixture"]=[["2f6968","B5","Qwiic GPS RTK ublox NEO M8 P Bottom Jig"],["fc42ea","B10","SHTC3 Breakout Bottom Jig"]];

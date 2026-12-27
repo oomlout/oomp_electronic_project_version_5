@@ -1,0 +1,1 @@
+peers["sensor_motion_adxl34511"]=[["b6a500","B2","IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345"]];

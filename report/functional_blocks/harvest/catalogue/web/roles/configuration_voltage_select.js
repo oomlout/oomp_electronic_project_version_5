@@ -1,0 +1,1 @@
+peers["configuration_voltage_select"]=[["5be84f","B1","Adafruit USB Type C PD Switchable"],["fa3245","B1","Adafruit HUSB238 USB C PD Breakout"],["3246a5","B4","Adafruit bq25185 Breakout"],["917c75","B4","Adafruit bq25185 Breakout1"],["9b8a20","B12","Adafruit bq25185 with 3.3 V Output"]];

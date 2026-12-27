@@ -1,0 +1,1 @@
+peers["level_translation_mosfet_reset"]=[["597d60","B3","ft231x breakout"]];

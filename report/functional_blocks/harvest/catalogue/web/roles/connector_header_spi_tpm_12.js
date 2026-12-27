@@ -1,0 +1,1 @@
+peers["connector_header_spi_tpm_12"]=[["af098b","B1","Electrolama 12-pin SPI TPM A1"]];

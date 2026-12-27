@@ -1,0 +1,1 @@
+peers["communication_gps"]=[["a605ed","B8","Adafruit GPS Logger Shield"],["806170","B6","Adafruit Ultimate GPS Feather Wing"],["3b55c3","B6","Adafruit Ultimate GPS Featherwing"],["1273b3","B4","Adafruit Ultimate GPS HAT"],["b9348e","B4","Adafruit Ultimate GPS Hat"],["b7e900","B8","GPS Shield"],["842db6","B3","Spark Fun Mini GPS Shield"]];

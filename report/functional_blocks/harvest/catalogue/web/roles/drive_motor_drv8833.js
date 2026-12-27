@@ -1,0 +1,1 @@
+peers["drive_motor_drv8833"]=[["d66ad8","B3","Adafruit DRV8833"],["af2ccb","B8","Adafruit Crickit for Circuit Playground"],["398290","B8","Adafruit Crickit Feather Wing"],["5fda2a","B7","Adafruit Crickit HAT"],["c74f2b","B8","Adafruit Crickit for microbit"]];

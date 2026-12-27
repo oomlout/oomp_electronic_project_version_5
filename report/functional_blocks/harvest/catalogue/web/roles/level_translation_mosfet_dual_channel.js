@@ -1,0 +1,1 @@
+peers["level_translation_mosfet_dual_channel"]=[["97405e","B3","Spark Fun IMU Breakout ICM 20948"],["97405e","B4","Spark Fun IMU Breakout ICM 20948"],["97405e","B5","Spark Fun IMU Breakout ICM 20948"],["97405e","B6","Spark Fun IMU Breakout ICM 20948"]];

@@ -1,0 +1,1 @@
+peers["communication_uart_series_resistor"]=[["75c7ec","B6","FTDI Friend Rev A"],["d13797","B6","FTDI Friend Rev A"],["7cf135","B6","FTDI Friend Rev B"],["261146","B5","Spark Fun Simblee Breakout"]];

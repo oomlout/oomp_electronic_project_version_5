@@ -1,0 +1,1 @@
+peers["power_supply_net_tie"]=[["c6430b","B62","SparkFun Thing Plus - RA6M5"],["c6430b","B63","SparkFun Thing Plus - RA6M5"],["c6430b","B64","SparkFun Thing Plus - RA6M5"]];

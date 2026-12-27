@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_lp298"]=[["cf81ae","B2","MicroSD Breakout"],["f23141","B3","1.8 Inch TFT Breakout"],["260c02","B3","Adafruit tftlcd8bit"],["ea755f","B6","Microtouch"]];

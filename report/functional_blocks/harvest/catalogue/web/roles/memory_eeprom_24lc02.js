@@ -1,0 +1,1 @@
+peers["memory_eeprom_24lc02"]=[["6f4016","B5","Adafruit DVI Breakout Board"],["4e1154","B5","DVI"],["4f78bc","B46","Adafruit TFP401 to 40pin TFT"],["84953d","B45","Adafruit 5in HDMI Backpack"],["fb127e","B49","Adafruit 7in HDMI Backpack"]];

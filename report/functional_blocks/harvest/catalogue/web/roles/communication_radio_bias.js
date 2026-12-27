@@ -1,0 +1,1 @@
+peers["communication_radio_bias"]=[["d0db7f","B9","Qwiic GPS Titan X1"],["c6254f","B2","Spark Fun NEO M8 U"],["a5d2cd","B7","Spark Fun Venus GPS Logger"],["565307","B9","Spark Fun Venus GPS SMA Connector"],["e57a8d","B2","Spark Fun ZOE M8 Q GPS"],["87ed09","B2","Spark Fun u blox GNSS MAX M10 S"],["c9636b","B2","GNSS DAN-F10N"]];

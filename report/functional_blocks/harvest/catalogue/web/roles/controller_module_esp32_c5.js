@@ -1,0 +1,1 @@
+peers["controller_module_esp32_c5"]=[["087d07","B12","SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)"]];

@@ -1,0 +1,1 @@
+peers["communication_gnss_venus634"]=[["a5d2cd","B6","Spark Fun Venus GPS Logger"]];

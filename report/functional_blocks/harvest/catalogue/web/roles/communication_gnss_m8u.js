@@ -1,0 +1,1 @@
+peers["communication_gnss_m8u"]=[["c6254f","B15","Spark Fun NEO M8 U"]];

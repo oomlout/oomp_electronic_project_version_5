@@ -1,0 +1,1 @@
+peers["sensor_capacitive_soil"]=[["ef5a9d","B2","Capacitive Soil Sensor"]];

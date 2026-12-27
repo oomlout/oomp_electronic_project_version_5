@@ -1,0 +1,1 @@
+peers["communication_ethernet_termination"]=[["faafa7","B2","SparkFun Ethernet Adapter for Teensy"]];

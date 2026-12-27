@@ -1,0 +1,1 @@
+peers["sensor_optical_temt6000"]=[["05fc76","B2","Pico Board"],["be8523","B1","Lily Pad Light Sensor"],["78439c","B1","Spark Fun TEMT6000 Breakout"],["a26beb","B1","gator Bytes Sensor board"]];

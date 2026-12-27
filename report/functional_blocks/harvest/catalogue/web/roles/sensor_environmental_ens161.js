@@ -1,0 +1,1 @@
+peers["sensor_environmental_ens161"]=[["b56a90","B6","Adafruit ENS161 MOX Gas Sensor"]];

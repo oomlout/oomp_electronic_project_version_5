@@ -1,0 +1,1 @@
+peers["sensor_light_phototransistor"]=[["e2dc2f","B1","BLM Badge"]];

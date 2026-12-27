@@ -1,0 +1,1 @@
+peers["connector_microview"]=[["7ffbf1","B8","Spark Fun Micro View USB"],["6b229a","B7","Spark Fun Micro View"]];

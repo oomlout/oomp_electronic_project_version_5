@@ -1,0 +1,1 @@
+peers["security_authentication_ateccx08"]=[["efe82f","B17","Adafruit Airlift Bitsy Add On"],["160f09","B20","Adafruit Air Lift Feather Wing"]];

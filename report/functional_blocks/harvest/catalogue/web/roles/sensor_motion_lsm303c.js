@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm303c"]=[["3f2db9","B2","Spark Fun LSM303 C 6 DOF IMU Breakout"]];

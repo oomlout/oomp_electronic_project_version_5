@@ -1,0 +1,1 @@
+peers["sensor_environmental_zmod4450"]=[["b68908","B4","Spark Fun Refrigerator Gas Sensor ZMOD4450"]];

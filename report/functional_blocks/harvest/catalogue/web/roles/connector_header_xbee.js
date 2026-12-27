@@ -1,0 +1,1 @@
+peers["connector_header_xbee"]=[["6b5ee6","B39","Red Bot"],["bef3a8","B39","Red Bot"],["2315f0","B60","Wireless Motor Driver Shield"],["1ac96f","B33","Spark Fun Digi XBee Arduino Shield Qwiic"],["938029","B35","Spark Fun Digi XBee Development Board"],["565d7b","B16","Spark Fun Digi XBee Explorer USB C"],["ab2406","B8","XBee Explorer USB"],["cd881f","B8","XBee Explorer Dongle"]];

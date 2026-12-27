@@ -1,0 +1,1 @@
+peers["communication_rf_switch"]=[["88f851","B66","Spark Fun Artemis Global Tracker"]];

@@ -1,0 +1,1 @@
+peers["analog_converter_ads1115"]=[["53b2a4","B3","Adafruit ADS1115 16 Bit I2 C ADC"]];

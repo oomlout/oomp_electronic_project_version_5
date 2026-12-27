@@ -35,6 +35,8 @@ def inventory(parts):
             totals["accepted"] += sum(bool(r["accepted"]) for r in refs.values())
             totals["unmatched"] += len(json.loads(unmatched.read_bytes())["components"])
         totals["pages"] += available(board / "README.md")
+        totals["sheets"] += available(media / "board_reference.pdf")
+        totals["guides"] += all(available(media / "images" / name) for name in ("dimensions_a4.pdf", "pinout.pdf"))
         totals["interactive"] += all(available(media / name) for name in ("board_explorer.html", "ibom.html"))
         totals["renders"] += available(media / "images/pcb_studio.png")
         totals["cad"] += available(base / "oomp/working.kicad_pcb")
@@ -54,6 +56,8 @@ def status(t, today):
 | Converted or native KiCad PCB | {t['converted']:,} |
 | Component match and exception reports | {t['reports']:,} |
 | Board README | {t['pages']:,} |
+| Printable board reference | {t['sheets']:,} |
+| Dimensioned outline and connector guide | {t['guides']:,} |
 | Board explorer and interactive BOM | {t['interactive']:,} |
 | OOMP KiCad PCB | {t['cad']:,} |
 | Gerber archive, assembly BOM and placement file | {t['production']:,} |

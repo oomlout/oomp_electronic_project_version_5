@@ -1,0 +1,1 @@
+peers["communication_usb_uart_ft231xs"]=[["ab2406","B3","XBee Explorer USB"]];

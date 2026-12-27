@@ -1,0 +1,1 @@
+peers["memory_spi"]=[["287d72","B5","SPI FRAM 2 and 4 Mbit"],["287d72","B6","SPI FRAM 2 and 4 Mbit"]];

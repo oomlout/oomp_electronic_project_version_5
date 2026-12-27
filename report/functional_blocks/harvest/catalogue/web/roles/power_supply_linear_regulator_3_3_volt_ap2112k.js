@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_3_3_volt_ap2112k"]=[["18cbbd","B4","Adafruit BMP280 STEMMA QT"],["1c73f5","B4","Adafruit MLX90640"],["12d373","B6","Adafruit LIS3MDL + LSM6DS33"],["dac161","B4","Serial Basic CH340G"],["d44969","B4","Serial Basic CH340C"],["6afc22","B4","ADXL345 STEMMA QT"],["d42e21","B4","Adafruit BME680"]];

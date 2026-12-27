@@ -1,0 +1,1 @@
+peers["sensor_motion_mma7455"]=[["ea755f","B7","Microtouch"]];

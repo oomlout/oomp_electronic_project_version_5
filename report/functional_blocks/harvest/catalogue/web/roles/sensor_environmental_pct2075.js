@@ -1,0 +1,1 @@
+peers["sensor_environmental_pct2075"]=[["bf92c7","B1","Adafruit PCT2075"]];

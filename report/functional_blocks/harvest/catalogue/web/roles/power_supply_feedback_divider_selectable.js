@@ -1,0 +1,1 @@
+peers["power_supply_feedback_divider_selectable"]=[["a03977","B2","Boost"],["69fea7","B2","Li Power Boost Converter"],["7b93a2","B2","Spark Fun Buck Boost"],["037203","B2","Spark Fun Breadboard Power Supply 3.3 1.8 SMD"]];

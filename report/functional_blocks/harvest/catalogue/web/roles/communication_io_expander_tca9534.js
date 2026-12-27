@@ -1,0 +1,1 @@
+peers["communication_io_expander_tca9534"]=[["bb13ba","B1","Qwiic GPIO"]];

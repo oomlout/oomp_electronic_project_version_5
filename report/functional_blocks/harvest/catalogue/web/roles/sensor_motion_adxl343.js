@@ -1,0 +1,1 @@
+peers["sensor_motion_adxl343"]=[["a404ce","B4","ADXL343"],["69bc24","B6","Adafruit ADXL343 STEMMA QT"],["43f33f","B6","Adafruit ADXL375"],["abc215","B6","Adafruit ADXL343 ADT7410 Featherwing"],["36cce0","B6","Adafruit ADXL343 ADT7410 Feather Wing"],["726526","B39","Adafruit Neo Trellis M4"]];

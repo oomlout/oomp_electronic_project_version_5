@@ -1,0 +1,1 @@
+peers["communication_i2c_multiplexer_pca9546"]=[["c20efe","B1","PCA9546 STEMMA QT"]];

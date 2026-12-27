@@ -1,0 +1,1 @@
+peers["communication_handshake_xbee"]=[["ab2406","B7","XBee Explorer USB"],["cd881f","B7","XBee Explorer Dongle"]];

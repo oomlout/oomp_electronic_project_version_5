@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck_mpm3610"]=[["2ba6f5","B1","Adafruit MPM3610"],["f5aa88","B1","Adafruit DC Power BFF"]];

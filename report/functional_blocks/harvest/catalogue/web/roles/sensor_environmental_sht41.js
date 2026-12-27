@@ -1,0 +1,1 @@
+peers["sensor_environmental_sht41"]=[["1fc662","B6","Adafruit SHT41"],["758303","B6","Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor"]];

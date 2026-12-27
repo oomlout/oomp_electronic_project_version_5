@@ -1,0 +1,1 @@
+peers["communication_gnss_titan_x1"]=[["d0db7f","B8","Qwiic GPS Titan X1"]];

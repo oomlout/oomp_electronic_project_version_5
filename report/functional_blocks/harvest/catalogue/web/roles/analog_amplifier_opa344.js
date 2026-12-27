@@ -1,0 +1,1 @@
+peers["analog_amplifier_opa344"]=[["e9043f","B2","ACS723 Low Current Sensor"],["995e57","B2","Spark Fun ACS712 Low Current Sensor Board"],["12c54e","B2","ACS712 30A"]];

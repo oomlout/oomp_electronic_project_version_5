@@ -1,0 +1,1 @@
+peers["audio_spectrum_analyzer_msgeq7"]=[["ce1ace","B1","Spectrum Shield"],["ce1ace","B2","Spectrum Shield"]];

@@ -1,0 +1,1 @@
+peers["communication_gnss_dan_f10n"]=[["c9636b","B13","GNSS DAN-F10N"]];

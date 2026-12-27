@@ -1,0 +1,1 @@
+peers["audio_dac"]=[["16b84b","B1","Adafruit PCM510x I2 S DAC"],["416d50","B1","Adafruit PCM5122 I2 S DAC"],["d9dc20","B1","Adafruit TLV320 DAC3100 I2 S DAC"],["702cc9","B1","Adafruit UDA1334 I2 S DAC"],["1eab69","B47","Adafruit Fruit Jam"]];

@@ -1,0 +1,1 @@
+peers["analog_potentiometer_ds3502"]=[["c19253","B1","Adafruit DS3502"]];

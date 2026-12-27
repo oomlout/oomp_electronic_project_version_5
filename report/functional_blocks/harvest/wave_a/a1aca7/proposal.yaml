@@ -1,0 +1,20 @@
+a1aca7:
+  title: SparkFun BME680
+  family: qwiic
+  reference_aliases: {ADDR: ADDR0, I2CPU: I2CPU0, PWRLED: PWRLED0}
+  note: Both Qwiic ports share the 3.3 V rail and bus with U1, with 4.7 kOhm pull-ups through I2CPU0.
+  check: The schematic calls for ADDR0 open for SPI, so verify the jumper state and the U1, J5 and J7 matches.
+  nodes:
+  - [connector/i2c/qwiic, Bus access, J5 J7 J1, Two Qwiic ports and J1]
+  - [sensor/environmental/bme680, BME680, U1 C1 C2, Two 0.1 uF bypass caps, [BME680, 0.1uF, 0.1uF]]
+  - [communication/handshake/cs_address, CS and address, R5 R1 ADDR0, CS bias and SDO strap]
+  - [communication/i2c/pullups, Bus pull-ups, R3 R4 I2CPU0, Two 4.7 kOhm pull-ups]
+  - [indicator/status/power, Power light, D1 R2 PWRLED0, Red LED with cut link]
+  - [connector/header/auxiliary, SPI header, J2, Six-pin breakout]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 2, CS / SDO, '~{CS}', SDO/ADR]
+  - [0, 3, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 4, 3.3 V, 3.3V]
+  - [2, 5, CS / SDO, '~{CS}', SDO/ADR]
+  - [4, 5, 3.3 V, 3.3V]

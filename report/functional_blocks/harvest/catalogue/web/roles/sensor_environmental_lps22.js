@@ -1,0 +1,1 @@
+peers["sensor_environmental_lps22"]=[["00896c","B8","Adafruit LPS22"]];

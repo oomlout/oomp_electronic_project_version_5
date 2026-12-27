@@ -1,0 +1,1 @@
+peers["memory_ram"]=[["f46aa4","B37","Adafruit Feather RP2350"],["001761","B48","Adafruit Metro RP2350"],["1eab69","B80","Adafruit Fruit Jam"],["933e6f","B69","SparkFun IoT RedBoard - RP2350"],["f97338","B104","Spark Fun XRP Controller"]];

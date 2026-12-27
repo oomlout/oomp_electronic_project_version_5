@@ -1,0 +1,1 @@
+peers["input_rotary_switch"]=[["e2dc1f","B11","Rotary Switch Potentiometer"],["14b36f","B48","Spark Fun decade resistance box"],["14b36f","B49","Spark Fun decade resistance box"],["14b36f","B50","Spark Fun decade resistance box"],["14b36f","B51","Spark Fun decade resistance box"],["14b36f","B52","Spark Fun decade resistance box"]];

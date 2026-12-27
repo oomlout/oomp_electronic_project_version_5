@@ -1,0 +1,1 @@
+peers["communication_radio_wifi_winc1500"]=[["16be4b","B7","Adafruit WINC1500 Breakout"]];

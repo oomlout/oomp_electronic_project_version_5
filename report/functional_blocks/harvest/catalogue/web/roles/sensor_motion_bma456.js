@@ -1,0 +1,1 @@
+peers["sensor_motion_bma456"]=[["256672","B2","SparkFun Triple Axis Accelerometer Breakout - BMA456 (Qwiic)"]];

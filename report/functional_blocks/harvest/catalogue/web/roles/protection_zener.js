@@ -1,0 +1,1 @@
+peers["protection_zener"]=[["2ed476","B32","Adafruit SIM808 Breakout"],["e11881","B14","Circuit Playground Tri color E Ink Gizmo"],["e11881","B15","Circuit Playground Tri color E Ink Gizmo"],["5f6f15","B15","Gator Log"],["5f6f15","B16","Gator Log"],["5f6f15","B17","Gator Log"],["b855dc","B5","Spark Fun Soil Moisture Sensor"]];

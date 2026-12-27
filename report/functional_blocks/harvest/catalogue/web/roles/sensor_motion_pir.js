@@ -1,0 +1,1 @@
+peers["sensor_motion_pir"]=[["fc11b7","B1","Spark Fun PIR Breakout"],["f3fad8","B1","Qwiic PIR"],["994c76","B1","Spark Fun Open PIR NCS36000"]];

@@ -1,0 +1,1 @@
+peers["sensor_optical_ir_receiver"]=[["b0cdff","B1","Spark Fun IR Receiver"]];

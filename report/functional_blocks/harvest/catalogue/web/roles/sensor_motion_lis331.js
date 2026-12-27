@@ -1,0 +1,1 @@
+peers["sensor_motion_lis331"]=[["e5d0f9","B1","Spark Fun Tri Axis Accel Breakout LIS331"]];

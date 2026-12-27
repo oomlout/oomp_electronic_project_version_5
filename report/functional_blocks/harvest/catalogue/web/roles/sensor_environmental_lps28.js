@@ -1,0 +1,1 @@
+peers["sensor_environmental_lps28"]=[["fe1d7b","B6","Adafruit LPS28 Pressure Sensor"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_stc31"]=[["92a57e","B6","Micro Mod Environmental"],["059954","B5","SparkFun CO2 Sensor - STC31 (Qwiic)"]];

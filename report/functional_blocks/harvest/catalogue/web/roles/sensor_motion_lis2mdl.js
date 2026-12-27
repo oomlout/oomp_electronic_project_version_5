@@ -1,0 +1,1 @@
+peers["sensor_motion_lis2mdl"]=[["cce162","B6","Adafruit LIS2 MDL"]];

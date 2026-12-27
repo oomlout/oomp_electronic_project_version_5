@@ -1,0 +1,1 @@
+peers["controller_microcontroller_attiny1604"]=[["a40f06","B7","L86-M33 GNSS easyC"]];

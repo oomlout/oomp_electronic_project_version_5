@@ -1,0 +1,1 @@
+peers["sensor_environmental_soil_moisture"]=[["d27863","B1","Adafruit Simple Soil Moisture Sensor"],["5ed95c","B1","Spark Fun Soil Moisture Sensor"],["b855dc","B1","Spark Fun Soil Moisture Sensor"]];

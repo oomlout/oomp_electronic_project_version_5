@@ -1,0 +1,1 @@
+peers["sensor_optical_rfd77402"]=[["95e860","B1","RFD77402 To F Sensor"]];

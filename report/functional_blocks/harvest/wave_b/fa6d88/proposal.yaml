@@ -1,0 +1,38 @@
+fa6d88:
+  title: SparkFun Qwiic ADXL313
+  family: qwiic
+  reference_aliases: {ADR: ADR0, I2C: I2C0}
+  note: R6 feeds both U1 supplies. J1 exposes INT1 and INT2. J7 exposes chip select and SDO.
+  check: Check U1 and C2 matches. I2C0 and JP1 have 0.00635 mm gaps in converted copper. Verify all bridge states.
+  nodes:
+  - [connector/i2c/qwiic, Bus access, J2 J4 J5, Two Qwiic ports and J5, [QWIIC, QWIIC, 4-pin I2C header]]
+  - [sensor/motion/accelerometer/adxl313, ADXL313, U1 C2 C4 R6, Bypass and 0 ohm feed]
+  - [communication/handshake/cs_address, CS and address, R1 R2 ADR0, CS bias and SDO strap]
+  - [communication/i2c/pullups, Bus pull-ups, R3 R4 I2C0, Two 4.7 kOhm pull-ups, [4.7k, 4.7k, 3-pad dual bridge]]
+  - [indicator/status/power, Power light, D2 R5 JP1, Red LED with cut link, [RED, 1k, 2-pad trace link]]
+  - [connector/header/auxiliary, Extra contacts, J7 J1, CS SDO and interrupts]
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, CS / SDO, '~{CS}', SDO/ADR]
+  - [0, 3, SDA / SCL, SDA, SCL]
+  - [1, 4, 3.3 V, 3.3V]
+  - [2, 5, CS / SDO, '~{CS}', SDO/ADR]
+  - [3, 4, 3.3 V, 3.3V]
+  nested:
+    B2:
+    - {module: accelerometer, label: Motion sensor, refs: [U1], note: U1 pins 5 and 31 share the local supply. Pins 20 and 21 lead to J1.}
+    - {module: sensor_supply, label: Sensor supply, refs: [R6, C2, C4], note: R6 feeds the local rail. C2 and C4 return it to ground.}
+    B3:
+    - {module: chip_select_bias, label: Chip select, refs: [R1], note: R1 connects U1 pin 6 and J7 pin 1 to 3.3 V through 10 kOhm.}
+    - {module: address_strap, label: SDO address, refs: [R2, ADR0], note: R2 biases SDO/ADR high. ADR0 can strap it to ground.}
+    B4:
+    - {module: bus_pullup, label: SDA pull-up, refs: [R3], note: R3 connects SDA to I2C0 pad 1.}
+    - {module: bus_pullup, label: SCL pull-up, refs: [R4], note: R4 connects SCL to I2C0 pad 3.}
+    - {module: dual_pullup_link, label: Shared bridge, refs: [I2C0], note: Pad 2 takes 3.3 V. Verify both links to pads 1 and 3.}
+  sheet_windows_mm:
+    B1: [30, 105, 100, 184]
+    B2: [28, 20, 126, 91]
+    B3: [111, 20, 270, 86]
+    B4: [124, 42, 190, 103]
+    B5: [108, 106, 166, 184]
+    B6: [60, 150, 101, 182]

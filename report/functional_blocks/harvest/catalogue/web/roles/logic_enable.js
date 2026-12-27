@@ -1,0 +1,1 @@
+peers["logic_enable"]=[["fad230","B1","pt1"]];

@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_ap63203"]=[["814b21","B1","Spark Fun Digi XBee Regulated Qwiic"],["1ac96f","B46","Spark Fun Digi XBee Arduino Shield Qwiic"],["938029","B49","Spark Fun Digi XBee Development Board"],["565d7b","B31","Spark Fun Digi XBee Explorer USB C"]];

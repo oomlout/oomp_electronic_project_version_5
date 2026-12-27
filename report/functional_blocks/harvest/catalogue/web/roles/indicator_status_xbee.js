@@ -1,0 +1,1 @@
+peers["indicator_status_xbee"]=[["ab2406","B6","XBee Explorer USB"],["cd881f","B6","XBee Explorer Dongle"]];

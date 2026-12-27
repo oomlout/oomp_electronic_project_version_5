@@ -1,0 +1,1 @@
+peers["power_supply_hot_swap"]=[["88f851","B105","Spark Fun Artemis Global Tracker"]];

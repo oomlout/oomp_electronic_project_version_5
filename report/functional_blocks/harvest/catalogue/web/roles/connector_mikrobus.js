@@ -1,0 +1,1 @@
+peers["connector_mikrobus"]=[["1452b7","B20","MM Mikro BUS Carrier"],["a476ca","B33","RP2040 Mikro BUS"]];

@@ -1,0 +1,1 @@
+peers["communication_i2c_accelerator"]=[["6f33b2","B3","Adafruit LTC4311 I2 C Extender"]];

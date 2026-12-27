@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm6ds0"]=[["f4b591","B4","Spark Fun 6 Do F LSM6 DSO"]];

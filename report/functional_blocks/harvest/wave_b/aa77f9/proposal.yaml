@@ -1,0 +1,21 @@
+aa77f9:
+  title: Adafruit GUVA UV
+  family: guva_analog_uv
+  note: U2 feeds the MCP6001 inverting input. R1 and C2 return to the R2/R3 midpoint. JP2 pin 2 carries AOUT.
+  check: Verify U1 and U2 package identities and ground fill. The 5.0V net name does not establish supply limits.
+  nodes:
+  - [connector/header, Analog header, JP2, Power and AOUT]
+  - [analog/amplifier/transimpedance/mcp6001, MCP6001, U1 C1 R1 C2 R2 R3, T feedback and bypass]
+  - [sensor/optical/ultraviolet/guva_s12sd, GUVA-S12SD, U2, UV photodiode]
+  edges:
+  - [0, 1, AOUT, AOUT]
+  - [1, 2, Cathode, Net-(U1--IN)]
+  nested:
+    B2:
+    - {module: op_amp_bypass, label: Amplifier, refs: [U1, C1], note: C1 bypasses U1 pins 5 and 2. Pin 3 shares ground with pin 2.}
+    - {module: feedback_parallel_rc, label: Parallel RC, refs: [R1, C2], note: R1 and C2 link U1 pin 4 to the R2/R3 midpoint.}
+    - {module: feedback_divider, label: Divider, refs: [R2, R3], note: R2 joins AOUT to the midpoint and R3 joins the midpoint to ground.}
+  sheet_windows_mm:
+    B1: [174, 95, 205, 122]
+    B2: [123, 66, 186, 127]
+    B3: [123, 100, 158, 127]

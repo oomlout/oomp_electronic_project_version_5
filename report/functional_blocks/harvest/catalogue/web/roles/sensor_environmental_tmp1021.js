@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp1021"]=[["b75af0","B9","Spark Fun ESP8266 Thinga"]];

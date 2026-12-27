@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_tps61169"]=[["72edaa","B1","Adafruit TPS61169 Constant Current Boost Converter LED Driver"],["9d26c0","B56","Adafruit Qualia S3 RGB666"]];

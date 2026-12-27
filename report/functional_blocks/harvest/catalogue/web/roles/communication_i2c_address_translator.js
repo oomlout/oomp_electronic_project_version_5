@@ -1,0 +1,1 @@
+peers["communication_i2c_address_translator"]=[["c66af0","B8","Adafruit LTC4316"]];

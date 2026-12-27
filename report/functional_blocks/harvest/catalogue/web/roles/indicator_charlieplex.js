@@ -1,0 +1,1 @@
+peers["indicator_charlieplex"]=[["c29c2f","B2","Adafruit USB Power Gauge"]];

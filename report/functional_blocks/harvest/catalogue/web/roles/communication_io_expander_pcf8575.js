@@ -1,0 +1,1 @@
+peers["communication_io_expander_pcf8575"]=[["b260b6","B3","Spark Fun I2 C Expander PCF8575"],["1c4eea","B4","Adafruit PCF8575"]];

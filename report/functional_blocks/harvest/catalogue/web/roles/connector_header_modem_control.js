@@ -1,0 +1,1 @@
+peers["connector_header_modem_control"]=[["aa39e5","B6","Adafruit CP2102N Friend"]];

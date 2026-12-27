@@ -1,0 +1,1 @@
+peers["communication_usb_hid_ch9328"]=[["db5d71","B7","Adafruit CH9328 UART to HID Keyboard Breakout"]];

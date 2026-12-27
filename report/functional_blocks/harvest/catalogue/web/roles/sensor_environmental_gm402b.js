@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm402b"]=[["949362","B5","SparkFun Combustible Gas Sensor - GM-402B (Qwiic)"]];

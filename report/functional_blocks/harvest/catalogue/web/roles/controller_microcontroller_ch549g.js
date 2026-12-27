@@ -1,0 +1,1 @@
+peers["controller_microcontroller_ch549g"]=[["bd018a","B4","CH549 type C Power Delivery"]];

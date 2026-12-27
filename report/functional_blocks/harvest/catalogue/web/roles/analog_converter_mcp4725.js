@@ -1,0 +1,1 @@
+peers["analog_converter_mcp4725"]=[["ee3a4c","B3","MCP4725 Breakout"],["57b293","B2","Adafruit MCP4725 Original"],["2494f5","B4","SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic)"],["2ec74b","B1","Adafruit MCP4725 QT"]];

@@ -1,0 +1,1 @@
+peers["communication_can_transceiver"]=[["468122","B3","Adafruit CAN Pal Breakout"],["411239","B8","Adafruit Pi Cowbell CAN Bus"],["abf90f","B25","Adafruit Feather M4 Express CAN"]];

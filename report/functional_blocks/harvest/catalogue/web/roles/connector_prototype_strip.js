@@ -1,0 +1,1 @@
+peers["connector_prototype_strip"]=[["fd2db5","B26","Adafruit Proto Shield"],["fd2db5","B27","Adafruit Proto Shield"],["fd2db5","B28","Adafruit Proto Shield"],["fd2db5","B29","Adafruit Proto Shield"],["fd2db5","B30","Adafruit Proto Shield"],["fd2db5","B31","Adafruit Proto Shield"],["fd2db5","B32","Adafruit Proto Shield"]];

@@ -1,0 +1,1 @@
+peers["audio_amplifier_max98357a"]=[["9e0caa","B1","Adafruit Speaker Bonnet"],["9e0caa","B2","Adafruit Speaker Bonnet"],["6f5c5e","B1","Adafruit Speaker Bonnet Original"],["6f5c5e","B2","Adafruit Speaker Bonnet Original"]];

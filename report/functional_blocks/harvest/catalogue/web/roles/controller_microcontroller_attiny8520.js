@@ -1,0 +1,1 @@
+peers["controller_microcontroller_attiny8520"]=[["ca1156","B5","Adafruit Trinket 3.3 V"],["673278","B4","Adafruit Trinket 5 V"]];

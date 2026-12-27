@@ -36,6 +36,15 @@ $env:PYTHONIOENCODING = 'utf-8'
 
 function Get-SkipReason([string]$BoardPath) {
     $normalized = Join-Path $BoardPath 'oomp_normalized'
+    if ($Action -in 'full','setup','convert') {
+        $record = Join-Path $root ('config/part_details/' + (Split-Path -Leaf $BoardPath))
+        if ((Test-Path -LiteralPath "$record/working.yaml" -PathType Leaf) -and
+            ((Test-Path -LiteralPath "$record/original/working.kicad_pcb" -PathType Leaf) -or
+            ((Test-Path -LiteralPath "$record/original/working.brd" -PathType Leaf) -and
+             (Test-Path -LiteralPath "$record/original/working.sch" -PathType Leaf)))) {
+            return
+        }
+    }
     if (!(Test-Path -LiteralPath "$normalized/original/source_manifest.yaml" -PathType Leaf)) {
         return 'missing normalized source manifest'
     }
@@ -102,6 +111,7 @@ $boards = @(Get-ChildItem -LiteralPath $parts -Directory -Filter 'oomp_project_*
 $completed = 0
 $skipped = 0
 $failed = [System.Collections.Generic.List[string]]::new()
+$prepareLibrary = $Action -in 'full','setup'
 for ($i = 0; $i -lt $boards.Count; $i++) {
     $directory = $boards[$i]
     $label = "[$($i + 1)/$($boards.Count)] $Action $($directory.Name)"
@@ -110,6 +120,16 @@ for ($i = 0; $i -lt $boards.Count; $i++) {
         Write-Host "$label | skipped: $reason"
         $skipped++
         continue
+    }
+    if ($prepareLibrary) {
+        # Index once for the queue, even though each board has a separate interpreter.
+        $token = & $python -u (Join-Path $root 'action_sync_component_catalog.py') --batch |
+            ForEach-Object { if ($_ -match '^[a-f0-9]{64}$') { $_ } else { Write-Host $_ } }
+        if ($LASTEXITCODE -ne 0 -or !$token) {
+            throw 'Could not prepare the OOMP component library.'
+        }
+        $env:OOMP_PROJECT_BATCH_INDEX = $token
+        $prepareLibrary = $false
     }
     Write-Host "$label | starting"
     try {

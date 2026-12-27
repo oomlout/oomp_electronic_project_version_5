@@ -1,0 +1,1 @@
+peers["communication_i2c_pullup"]=[["0d6455","B32","picodvi"],["0d6455","B33","picodvi"],["03505a","B35","feather five"],["03505a","B36","feather five"],["26a310","B27","feather ice40"],["26a310","B28","feather ice40"],["80114c","B46","Red Board Edge"],["80114c","B51","Red Board Edge"],["80114c","B52","Red Board Edge"],["80114c","B53","Red Board Edge"]];

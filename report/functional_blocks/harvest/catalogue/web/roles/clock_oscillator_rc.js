@@ -1,0 +1,1 @@
+peers["clock_oscillator_rc"]=[["994c76","B4","Spark Fun Open PIR NCS36000"]];

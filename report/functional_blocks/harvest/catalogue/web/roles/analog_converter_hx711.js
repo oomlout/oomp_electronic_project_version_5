@@ -1,0 +1,1 @@
+peers["analog_converter_hx711"]=[["0b3ba5","B1","HX711 Load Cell easyC"],["29ad9a","B1","HX711 Load Cell qwiic"],["6af9ea","B1","HX711 Load Cell"],["5959c7","B1","Spark Fun HX711 Load Cell"],["63ac24","B1","Adafruit HX711 ADC Breakout"]];

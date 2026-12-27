@@ -1,0 +1,1 @@
+peers["battery_charger_mcp73871"]=[["c4fbf5","B6","Adafruit Power Boost 1000 C"],["b00aaf","B1","MCP73871 Solar Charger v4"]];

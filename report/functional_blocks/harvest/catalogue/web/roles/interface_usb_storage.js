@@ -1,0 +1,1 @@
+peers["interface_usb_storage"]=[["fb2b56","B56","Dual Port Logging Shield"]];

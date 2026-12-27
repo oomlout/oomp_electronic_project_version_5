@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp280"]=[["18cbbd","B3","Adafruit BMP280 STEMMA QT"],["95a7a2","B6","Adafruit DPS310"],["f03a49","B2","Adafruit BNO055 and BMP280 BFF"],["09ee16","B8","Adafruit Feather n RF52840 Sense"],["60de65","B7","Adafruit CLUE n RF52840 Express"]];

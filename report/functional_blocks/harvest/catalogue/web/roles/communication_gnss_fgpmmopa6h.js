@@ -1,0 +1,1 @@
+peers["communication_gnss_fgpmmopa6h"]=[["f05798","B7","Adafruit Ultimate GPS"],["53b5b4","B12","Adafruit Ultimate GPS USB C"],["300ec9","B8","Adafruit Ultimate GPS USB Micro B"]];

@@ -1,0 +1,71 @@
+short: 6d3a76
+project_id: oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current
+scope: Derived historical netlist review only
+status: proposed
+source:
+  source_manifest: config/part_details/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/original/source_manifest.yaml
+  manifest_sha256: c4739fd909927f00e458778a19116f0c4111bf5e881dd91e2535bdcb1363e3c7
+  upstream_commit: c36a2900370b3197a14fd952f291a7600583cced
+  parent_manifest: data_not_in_git/ingestion_swarm/legacy_lumenati_8_pack_probe/parent/source_manifest.yaml
+  parent_manifest_sha256: 5d71de4caf0527d405a7687b1a36b547ac2bdc42284a668f3b570424dbf7feb7
+  parent_commit: 24f57cced6b4000d2886742523fed615c0e1f393
+  cache_sha256: 8ec76ae84a41a334f4d7fea1c097f2eb3ed7a25a96a2aad5dcc0b34e2a229aca
+  schematic_sha256: 1e80f77ca3241c826dbfebf39e7c2d0dc340f2dca0a011fcd41de39db293c5c7
+  pcb_sha256: f680542a44ccf319fa85b20d6ffd1e8f652c11d5272f42b641ac9a8bb49dcdf6
+method: Reproduce the duplicate rejection on the unmodified parent. On a fresh copy change only the two reference
+  fields L and F 0 for each timestamp below. Require a unique cached symbol with no pins for each alias, an eight-byte
+  total delta, unchanged 46-symbol inventory and matching raw PCB, project and sheet bytes between pinned and parent
+  inputs. Use the unmodified legacy exporter.
+aliases_by_timestamp:
+  591CA41A:
+    symbol: OSHW-LOGOMINI
+    before: LOGO?
+    after: LOGO1
+  591F53CA:
+    symbol: SFE_LOGO_NAME_FLAME.1_INCH
+    before: LOGO?
+    after: LOGO2
+  59970D49:
+    symbol: FIDUCIAL1X2
+    before: FD?
+    after: FD1
+  59970EFF:
+    symbol: FIDUCIAL1X2
+    before: FD?
+    after: FD2
+evidence:
+- file: data_not_in_git/blocks_review/repair_6d3a76/repair.py
+  sha256: e8ce2e8520ea8030efd14f6c619afa403b48b989659b1ae85aea2a1cb5723a95
+- file: data_not_in_git/blocks_review/repair_6d3a76/derived/source_manifest.yaml
+  sha256: 15103499a9d917ed1ddba9381c78c7a13e6b25b89e69e8d3a2b740013c415bfa
+- file: data_not_in_git/blocks_review/repair_6d3a76/derived/Lumenati_8-pack.sch
+  sha256: 95b41ea4a55c3469bee8b5e0470c13ac224514a728fa3366740bfbc2e3875653
+- file: data_not_in_git/blocks_review/repair_6d3a76/export/receipt.json
+  sha256: c3c9f433c3b208ff19d04e84db9bc6df571720517d81ab338152a326e8f2b66f
+- file: data_not_in_git/blocks_review/repair_6d3a76/export/netlist.xml
+  sha256: 572e3c54ca7e8e4ae677f25d298f8e41fee68348fb7a17db94c7555893f56116
+- file: data_not_in_git/blocks_review/repair_6d3a76/export/sheets.pdf
+  sha256: 4cedbae4f12be35790ee7d69e449efd55ac41f5e1ca504b10e2c08d6f6ac57ab
+- file: data_not_in_git/blocks_review/repair_6d3a76/sheet.png
+  sha256: 03c7ee34f56d9a870b1b69fd054dbde03daf42d16c5d15fe29558aa8bef58733
+- file: data_not_in_git/blocks_review/repair_6d3a76/comparison.json
+  sha256: b11c2c4107b3039ab65f7aa14d9b21c1ae60987d0744fce29b0729cd57c392c5
+result:
+  matched_groups: 20
+  matched_terminals: 72
+  matched_electrical_paths: 24
+  xml_components: 28
+  graphics_without_pins: 4
+  pcb_blank_fiducial_pads: 2
+  unplated_holes: 1
+limitations:
+- Original parent input still fails the strict reference check. The derived sheet hash differs from the parent and
+  selected revision. Keep the parent manifest and alias mapping with the export receipt.
+- The PCB has three padless logos and two unassigned fiducial pads. The scratch aliases do not establish a PCB reference
+  mapping.
+- No placements, annotation extraction, continuity test, component approval or block assignment. Review the revised
+  LED and capacitor footprints independently.
+replay: $env:PYTHONPATH=(Get-Location).Path; .\.venv\Scripts\python.exe -B data_not_in_git/blocks_review/repair_6d3a76/repair.py
+next_action: Lead to review historical derived export independently. No shared edits or membership changes.
+rechecked_utc: '2026-12-26T21:10:56.354813+00:00'
+elapsed_seconds: 237.355

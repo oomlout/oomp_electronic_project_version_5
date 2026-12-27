@@ -1,0 +1,1 @@
+peers["communication_radio_xbee"]=[["ba2df0","B4","Lily Pad XBee"],["ab2406","B4","XBee Explorer USB"],["cd881f","B4","XBee Explorer Dongle"]];

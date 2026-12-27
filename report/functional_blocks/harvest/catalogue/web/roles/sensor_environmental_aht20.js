@@ -1,0 +1,1 @@
+peers["sensor_environmental_aht20"]=[["f15f3f","B3","Adafruit AHT20 Temperature & Humidity"],["f454df","B9","Adafruit Feather ESP32 C6"],["b0b20e","B11","Adafruit Fun House"]];

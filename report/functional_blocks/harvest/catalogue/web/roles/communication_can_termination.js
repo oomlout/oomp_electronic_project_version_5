@@ -1,0 +1,1 @@
+peers["communication_can_termination"]=[["d66458","B2","Adafruit CAN Bus BFF"],["411239","B1","Adafruit Pi Cowbell CAN Bus"],["abf90f","B2","Adafruit Feather M4 Express CAN"]];

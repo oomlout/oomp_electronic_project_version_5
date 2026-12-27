@@ -1,0 +1,1 @@
+peers["logic_schmitt_trigger"]=[["fcf525","B130","Spark Fun Stepoko"]];

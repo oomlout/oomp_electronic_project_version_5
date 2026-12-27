@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm303agr"]=[["f567c0","B6","Adafruit LSM303 AGR"]];

@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mic522518"]=[["bc601f","B6","Adafruit ICM20948"]];

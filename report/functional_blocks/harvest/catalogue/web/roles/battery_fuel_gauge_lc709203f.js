@@ -1,0 +1,1 @@
+peers["battery_fuel_gauge_lc709203f"]=[["3f4570","B5","Adafruit LC709203 F Li Poly Li Ion Fuel Gauge and Battery Monitor"]];

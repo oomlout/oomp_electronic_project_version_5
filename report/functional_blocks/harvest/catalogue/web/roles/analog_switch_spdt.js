@@ -1,0 +1,1 @@
+peers["analog_switch_spdt"]=[["8776b1","B4","Adafruit STEMMA Analog SPDT Switch"],["663666","B4","Adafruit Infrared IR Remote Receiver"]];

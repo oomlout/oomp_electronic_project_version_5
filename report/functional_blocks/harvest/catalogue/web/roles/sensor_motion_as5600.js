@@ -1,0 +1,1 @@
+peers["sensor_motion_as5600"]=[["f6ed41","B6","Adafruit AS5600 Magnetic Angle Sensor"]];

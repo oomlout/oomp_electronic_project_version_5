@@ -1,0 +1,28 @@
+35ae98:
+  title: Adafruit TPS62827 3.3 V Buck Converter
+  family: tps6282x
+  note: L1 feeds the nominal 3.3 V rail. C4 spans R2. The green LED shares its anode with PGOOD.
+  check: Verify fitted IC2 and L1. The board legend and generic TPS6282X symbol give different nominal ratings.
+  nodes:
+  - [connector/header/power_enable, Power header, JP1, EN VIN 3.3V GND]
+  - [power_supply/switching_converter/buck/tps6282x, TPS6282X, IC2 L1 C2 C1 C3 R1, Buck and EN pull-up]
+  - [power_supply/feedback/divider/feedforward, Feedback, R2 R3 C4, 120 pF across 450 kOhm]
+  - [indicator/status/power_good, PGOOD light, D1 R4, Green LED and 10 kOhm, [GREEN, 10K]]
+  edges:
+  - [0, 1, Power / EN, VIN, EN, 3.3V]
+  - [1, 2, Sense, 3.3V, FB]
+  - [1, 3, PGOOD, Net-(IC2-PGOOD)]
+  nested:
+    B2:
+    - {module: buck_controller, label: Switcher, refs: [IC2], note: IC2 has SW and FB on separate pins.}
+    - {module: buck_output_filter, label: Output filter, refs: [L1, C1, C3], note: L1 feeds two parallel 22 uF capacitors on the 3.3V net.}
+    - {module: input_bypass, label: Input bypass, refs: [C2], note: C2 spans VIN and ground.}
+    - {module: enable_pullup, label: Enable bias, refs: [R1], note: R1 links VIN and EN through 100 kOhm.}
+    B3:
+    - {module: feedback_divider, label: Divider, refs: [R2, R3], note: R2 connects the output to FB and R3 returns FB to ground.}
+    - {module: feedforward_capacitor, label: Feedforward, refs: [C4], note: C4 connects across R2.}
+  sheet_windows_mm:
+    B1: [124, 106, 151, 152]
+    B2: [119, 23, 219, 76]
+    B3: [176, 31, 202, 69]
+    B4: [154, 49, 187, 85]

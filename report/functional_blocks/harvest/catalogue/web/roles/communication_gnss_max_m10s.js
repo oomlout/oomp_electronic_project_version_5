@@ -1,0 +1,1 @@
+peers["communication_gnss_max_m10s"]=[["87ed09","B14","Spark Fun u blox GNSS MAX M10 S"]];

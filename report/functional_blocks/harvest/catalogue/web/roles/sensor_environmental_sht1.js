@@ -1,0 +1,1 @@
+peers["sensor_environmental_sht1"]=[["4e669e","B1","SHT1x Breakout"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_stcc4"]=[["7a27aa","B5","SparkFun CO2 Sensor - STCC4/SHT40 (Qwiic)"],["758303","B7","Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor"]];

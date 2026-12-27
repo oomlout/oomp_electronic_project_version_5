@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmv080"]=[["eb536c","B3","Particulate Matter Sensor BMV080"]];

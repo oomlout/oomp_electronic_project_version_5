@@ -1,0 +1,1 @@
+peers["communication_uart_switch"]=[["40d394","B1","FTDI Smart Basic"],["2528e1","B10","Spark Fun MIDI Shield"]];

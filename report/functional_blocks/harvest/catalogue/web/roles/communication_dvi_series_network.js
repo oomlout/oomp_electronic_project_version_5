@@ -1,0 +1,1 @@
+peers["communication_dvi_series_network"]=[["6f4016","B1","Adafruit DVI Breakout Board"],["00ebb6","B1","Adafruit DVI Sock for Pico"],["4e1154","B1","DVI"]];

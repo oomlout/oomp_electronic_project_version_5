@@ -1,0 +1,1 @@
+peers["connector_card_edge_microbit"]=[["60de65","B30","Adafruit CLUE n RF52840 Express"],["c74f2b","B41","Adafruit Crickit for microbit"]];

@@ -1,0 +1,1 @@
+peers["clock_realtime_ds1307"]=[["0fbea0","B2","DS1307"],["2ca178","B2","DS1307 Rev B"],["3ed2eb","B2","RTC Module"],["b7d1fe","B3","Adafruit RGB Matrix HAT"],["92bf95","B1","Datalogger Shield"],["e3337b","B1","SMT Datalogger Shield"],["31474c","B3","Monochron Ratt"]];

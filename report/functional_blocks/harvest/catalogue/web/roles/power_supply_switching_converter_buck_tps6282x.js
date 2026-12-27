@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck_tps6282x"]=[["35ae98","B2","Adafruit TPS62827 3.3 V Buck Converter"]];

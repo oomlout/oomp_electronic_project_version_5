@@ -1,0 +1,1 @@
+peers["communication_gnss_l86"]=[["f7d9d3","B10","L86-M33 GNSS"],["a40f06","B10","L86-M33 GNSS easyC"]];

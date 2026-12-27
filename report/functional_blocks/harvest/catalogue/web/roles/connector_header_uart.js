@@ -1,0 +1,1 @@
+peers["connector_header_uart"]=[["d7be83","B21","BC127 Breakout"],["b75af0","B31","Spark Fun ESP8266 Thinga"],["d8718e","B69","The Flying Jalapeno"],["12f2a8","B51","Papa Soundie"],["85914d","B143","Spark Fun Tsunami Qwiic"],["66fd32","B108","tsunami"],["1ea811","B78","Purpletooth Jamboree"],["1ea811","B79","Purpletooth Jamboree"],["f478e0","B60","OBD II UART"]];

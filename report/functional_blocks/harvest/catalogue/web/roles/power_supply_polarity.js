@@ -1,0 +1,1 @@
+peers["power_supply_polarity"]=[["fe42b9","B39","SparkFun Portability Shield"],["087d07","B107","SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)"],["61f093","B118","SparkFun IoT RedBoard - ESP32-P4 (PoE)"],["933e6f","B88","SparkFun IoT RedBoard - RP2350"],["933e6f","B89","SparkFun IoT RedBoard - RP2350"]];

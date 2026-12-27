@@ -1,0 +1,1 @@
+peers["input_touch_cap1203"]=[["25b6d0","B1","CAP1203"]];

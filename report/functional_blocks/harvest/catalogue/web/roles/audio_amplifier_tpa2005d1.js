@@ -1,0 +1,1 @@
+peers["audio_amplifier_tpa2005d1"]=[["ea41bb","B2","Qwiic MP3 Trigger"]];

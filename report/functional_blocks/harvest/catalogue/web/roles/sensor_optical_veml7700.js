@@ -1,0 +1,1 @@
+peers["sensor_optical_veml7700"]=[["b36a90","B4","Adafruit VEML7700"],["6fb5e4","B6","Adafruit VEML7700 STEMMA QT"],["9631b4","B4","SparkFun Ambient Light Sensor - VEML7700 (Qwiic)"]];

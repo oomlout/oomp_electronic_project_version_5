@@ -1,0 +1,1 @@
+peers["connector_updi"]=[["4261b2","B8","Adafruit UPDI Friend"],["b4da2b","B11","Adafruit High Voltage UPDI Friend"]];

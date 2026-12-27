@@ -1,0 +1,1 @@
+peers["level_translation_integrated_74lvc2g34"]=[["d68dc2","B15","Adafruit EZ Link Breakout"],["c0379f","B10","Adafruit Bluefruit LE SPI Friend"],["7705ad","B31","Adafruit Bluefruit LE Shield"],["595a03","B23","Adafruit EZ Link Shield"]];

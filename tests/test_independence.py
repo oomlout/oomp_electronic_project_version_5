@@ -1,8 +1,6 @@
 import importlib
 import json
 from pathlib import Path
-import subprocess
-import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -15,22 +13,24 @@ def test_imports_owned_by_project_checkout():
         module=importlib.import_module(name)
         assert Path(module.__file__).resolve().is_relative_to(ROOT)
 
-def test_catalog_is_complete_and_checksummed():
+def test_catalog_index_describes_the_selected_read_only_checkout():
+    from action_sync_component_catalog import matching_index
+    from project_config import COMPONENT_PARTS, COMPONENT_INDEX
     import hashlib
-    from concurrent.futures import ThreadPoolExecutor
-    manifest=json.loads((ROOT/'component_catalog/manifest.json').read_text())
-    assert manifest['components']
-    def verify(entry):
-        path=ROOT/'component_catalog'/entry['path']
-        assert path.stat().st_size==entry['size']
-        with path.open('rb') as source:
-            assert hashlib.file_digest(source,'sha256').hexdigest()==entry['sha256']
-    with ThreadPoolExecutor(max_workers=8) as workers:
-        for count,_ in enumerate(workers.map(verify,manifest['files']),1):
-            if count%10000==0: print(f'Verified {count}/{len(manifest["files"])} snapshot files',flush=True)
+    index = matching_index()
+    assert index['part_ids']
+    assert not COMPONENT_INDEX.is_relative_to(COMPONENT_PARTS.parent)
+    assert json.loads(COMPONENT_INDEX.read_bytes()) == index
+    assert set(index['hashes']) == set(index['part_ids'])
+    for identifier, expected in index['hashes'].items():
+        data = (COMPONENT_PARTS/identifier/'working.yaml').read_bytes()
+        assert hashlib.sha256(data).hexdigest() == expected
 
-def test_saved_parts_argument_resolves_to_snapshot():
+
+def test_saved_parts_argument_resolves_to_library():
     from project_config import component_parts, COMPONENT_PARTS
+    assert component_parts(ROOT/'component_catalog/parts') == COMPONENT_PARTS
+    assert component_parts('component_catalog/parts') == COMPONENT_PARTS
     assert component_parts()==COMPONENT_PARTS
     assert component_parts('parts')==COMPONENT_PARTS
     assert component_parts(ROOT/'parts')==COMPONENT_PARTS

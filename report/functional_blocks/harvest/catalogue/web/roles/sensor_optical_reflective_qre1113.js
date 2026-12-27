@@ -1,0 +1,1 @@
+peers["sensor_optical_reflective_qre1113"]=[["8309b6","B2","SparkFun QRE1113 Analog"],["5eaea7","B1","Red Bot Line Sensor"],["242986","B1","Spark Fun QRE1113 Line Sensor Breakout Digital"],["906b14","B1","Magician encoder"],["906b14","B2","Magician encoder"]];

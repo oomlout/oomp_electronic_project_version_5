@@ -1,0 +1,1 @@
+peers["communication_rf_matching"]=[["e20525","B1","lte cat m1 shield sara r4"],["8d11ce","B1","Adafruit Circuit Playground Bluefruit"],["c3fda1","B1","n RF9160 Thing Plus"]];

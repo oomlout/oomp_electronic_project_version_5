@@ -1,0 +1,1 @@
+peers["audio_decoder_wt2003s"]=[["ea41bb","B1","Qwiic MP3 Trigger"]];

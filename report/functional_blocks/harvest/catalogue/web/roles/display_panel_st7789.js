@@ -1,0 +1,1 @@
+peers["display_panel_st7789"]=[["3b04aa","B3","Adafruit 1.3in 240x240 IPS TFT"],["4fae52","B3","Adafruit 1.3in 240x240 IPS TFT EYESPI"],["c5c867","B3","Adafruit 1.9in 320x170 Color IPS TFT"],["5771f0","B6","Adafruit Pi Mini TFT 240x240"],["8277b4","B5","Adafruit 1.3in Color TFT Bonnet"]];

@@ -1,0 +1,36 @@
+aa39e5:
+  title: Adafruit CP2102N Friend
+  family: cp2102n_friend
+  note: JP1 exposes VBUS and RTS. JP2 carries DTR. IC1 has separate LED pins for transmit and receive.
+  check: Check 3.45V text on the 3.3V net, IC1 pin 16 marked CP2014VREG, pad 10 and the X2 footprint.
+  nodes:
+  - [connector/usb/type_c/dual_rd, USB-C, X2 R4 R3, Two CC pull-downs]
+  - [communication/usb_uart/cp2102n, CP2102N, IC1 C1 C3 C4 C2 C5, Bridge and bypass]
+  - [connector/header/uart_six, Serial header, JP1, VBUS and RTS]
+  - [power_supply/voltage_divider/vbus_detect, VBUS sense, R6 R5, 20K over 47K]
+  - [indicator/activity/dual/gpio, Activity, D1 R1 D2 R2, GPIO LED branches]
+  - [connector/header/modem_control, Side headers, JP2 JP4, Modem and control]
+  edges:
+  - [0, 1, D+ / D-, D+, D-]
+  - [1, 2, UART, TXD, RXD, CTS, RTS]
+  - [0, 3, VBUS, VBUS]
+  - [1, 3, Sense, VBUS_DETECT]
+  - [1, 4, TX / RX LEDs, Net-(IC1-GPIO0/TXLED), Net-(IC1-GPIO1/RXLED)]
+  - [2, 5, UART, TXD, RXD, CTS, RTS]
+  - [4, 5, 3.3 V, 3.3V]
+  nested:
+    B1:
+    - {module: usb_cc_pulldown, label: CC1, refs: [R4], note: X2.A5 to GND via R4.}
+    - {module: usb_cc_pulldown, label: CC2, refs: [R3], note: X2.B5 to GND via R3.}
+    B2:
+    - {module: usb_uart_bridge, label: Bridge, refs: [IC1], note: USB data on 3 and 4. TXD and RXD on 21 and 20.}
+    - {module: supply_bypass, label: VIO and VDD, refs: [C1, C3], note: Parallel across the 3.3V net and GND.}
+    - {module: supply_bypass, label: REGIN, refs: [C4, C2], note: Parallel across VBUS and GND.}
+    - {module: pin_capacitor, label: Pin 16, refs: [C5], note: 10 uF to GND. Confirm the CP2014VREG label.}
+  sheet_windows_mm:
+    B1: [54, 122, 140, 170]
+    B2: [80, 60, 165, 129]
+    B3: [198, 101, 232, 132]
+    B4: [72, 89, 123, 119]
+    B5: [146, 57, 189, 94]
+    B6: [197, 52, 264, 124]

@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck_lmr33630"]=[["893dfb","B2","Spark Fun Qwiic Bus Midpoint"]];

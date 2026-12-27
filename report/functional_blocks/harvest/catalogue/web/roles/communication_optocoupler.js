@@ -1,0 +1,1 @@
+peers["communication_optocoupler"]=[["c27bdb","B11","Spark Fun ESP32 Thing Plus DMX to LED Shield"],["c27bdb","B12","Spark Fun ESP32 Thing Plus DMX to LED Shield"],["c27bdb","B13","Spark Fun ESP32 Thing Plus DMX to LED Shield"]];

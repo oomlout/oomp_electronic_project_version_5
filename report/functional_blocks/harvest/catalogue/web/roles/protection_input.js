@@ -1,0 +1,1 @@
+peers["protection_input"]=[["5d778d","B5","gator bit"],["5d778d","B6","gator bit"],["5d778d","B7","gator bit"],["5d778d","B8","gator bit"],["5d778d","B9","gator bit"],["5d778d","B10","gator bit"],["5d778d","B11","gator bit"]];

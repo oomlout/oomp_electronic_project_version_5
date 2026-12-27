@@ -1,0 +1,1 @@
+peers["sensor_magnetic_mag5273"]=[["dab711","B6","Adafruit TMAG5273 A1 3 D Hall Effect Magnetometer Breakout"],["d4ce5a","B6","Adafruit TMAG5273 A2 3 D Hall Effect Magnetometer Breakout"],["2ae693","B16","ESP32 BLDC Motor Driver"]];

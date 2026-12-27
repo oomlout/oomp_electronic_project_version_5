@@ -1,0 +1,1 @@
+peers["input_touch_cap1188"]=[["ac2a45","B18","Adafruit CAP1188"]];

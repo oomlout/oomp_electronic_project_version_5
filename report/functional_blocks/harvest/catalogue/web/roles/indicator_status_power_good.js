@@ -1,0 +1,1 @@
+peers["indicator_status_power_good"]=[["35ae98","B4","Adafruit TPS62827 3.3 V Buck Converter"],["0edc6b","B6","Adafruit BQ24074"],["0bcb93","B3","Adafruit USB Li Ion Li Poly Charger"],["35dcd4","B3","Adafruit Verter TPS63060 2 A Boost Buck"],["bb025e","B3","MCP73833 QFN"],["b00aaf","B4","MCP73871 Solar Charger v4"],["72d352","B11","sparkfun battery babysitter"]];

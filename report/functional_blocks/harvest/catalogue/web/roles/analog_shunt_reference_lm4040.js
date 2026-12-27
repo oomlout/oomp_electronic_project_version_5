@@ -1,0 +1,1 @@
+peers["analog_shunt_reference_lm4040"]=[["68b190","B5","Adafruit LM4040"],["68b190","B6","Adafruit LM4040"]];

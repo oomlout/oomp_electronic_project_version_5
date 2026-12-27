@@ -1,0 +1,1 @@
+peers["sensor_gas_mics5524"]=[["9cd6a6","B1","Adafruit MICS 5524"]];

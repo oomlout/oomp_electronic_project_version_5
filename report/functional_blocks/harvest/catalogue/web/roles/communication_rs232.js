@@ -1,0 +1,1 @@
+peers["communication_rs232"]=[["409e78","B3","Spark Fun MAX3232 Breakout"]];

@@ -1,0 +1,1 @@
+peers["sensor_optical_as7331"]=[["0d1b47","B6","Adafruit AS7331 UV UVA UVB UVC Sensor"]];

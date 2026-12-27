@@ -1,0 +1,1 @@
+peers["communication_wifi_imp002"]=[["b0afee","B7","Electric Imp imp002 Breakout"]];

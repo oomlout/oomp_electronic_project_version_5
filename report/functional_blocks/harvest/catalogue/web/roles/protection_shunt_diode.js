@@ -1,0 +1,1 @@
+peers["protection_shunt_diode"]=[["4dc58d","B5","Li Po Charger Booster5 V1 A"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_bno055"]=[["6dc38a","B4","Adafruit BNO055"],["96da05","B6","Adafruit BNO055 STEMMA QT"],["f03a49","B3","Adafruit BNO055 and BMP280 BFF"]];

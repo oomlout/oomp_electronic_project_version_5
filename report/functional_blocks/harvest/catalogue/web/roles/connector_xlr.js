@@ -1,0 +1,1 @@
+peers["connector_xlr"]=[["c27bdb","B24","Spark Fun ESP32 Thing Plus DMX to LED Shield"],["c27bdb","B25","Spark Fun ESP32 Thing Plus DMX to LED Shield"]];

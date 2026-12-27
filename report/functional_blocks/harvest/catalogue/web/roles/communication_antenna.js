@@ -1,0 +1,1 @@
+peers["communication_antenna"]=[["b75af0","B24","Spark Fun ESP8266 Thinga"],["14e1bf","B18","Spark Fun Micro Mod ESP32"],["968dca","B33","esp32 thing"],["d93c28","B11","CC3000 Wi Fi Shield"],["1a3356","B25","OSHCamp 2023 Badge"],["e20525","B24","lte cat m1 shield sara r4"]];

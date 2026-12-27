@@ -1,0 +1,1 @@
+peers["sensor_motion_bmi330"]=[["130274","B4","SparkFun 6DoF IMU Breakout - BMI330 (Qwiic)"]];

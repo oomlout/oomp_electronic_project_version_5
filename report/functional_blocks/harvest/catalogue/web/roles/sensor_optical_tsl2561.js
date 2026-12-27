@@ -1,0 +1,1 @@
+peers["sensor_optical_tsl2561"]=[["6ffe03","B3","Adafruit Flora TSL2561 Lux"],["581591","B4","TSL2561 5V Rev A"],["a02a5f","B5","TSL2561 STEMMA"],["76e92a","B2","TSL2561 v0.1"],["19b5cc","B2","Spark Fun TSL2561 Sensor Breakout"],["b75af0","B10","Spark Fun ESP8266 Thinga"]];

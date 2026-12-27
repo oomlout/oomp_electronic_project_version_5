@@ -1,0 +1,1 @@
+peers["communication_can_controller"]=[["02a790","B33","Adafruit RP2040 CAN Bus Feather"]];

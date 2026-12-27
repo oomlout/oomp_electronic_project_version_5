@@ -1,0 +1,1 @@
+peers["analog_converter_ads7128"]=[["362da6","B3","Adafruit ADS7128 8 Channel ADC and GPIO Expander"]];

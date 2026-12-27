@@ -1,0 +1,1 @@
+peers["communication_radio_cc3000"]=[["855594","B7","Adafruit CC3000 shield"]];

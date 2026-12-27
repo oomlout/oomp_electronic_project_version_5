@@ -1,0 +1,1 @@
+peers["programming_boot_control"]=[["16a614","B42","ESP32 S2 Thing Plus"],["c6839c","B24","ESP32 Thing Plus"],["0fbcce","B27","ESP32 Thing Plus UFL"],["c48b8c","B1","ESP8266 Thing Dev"],["f32cdc","B1","ESP8266 Thing Dev 4 H"],["113898","B39","Spark Fun Azure Wave Module Thing Plus AW CU488"]];

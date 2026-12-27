@@ -1,0 +1,1 @@
+peers["connector_binding_post"]=[["8a645f","B6","Benchtop Power Supply"],["8a645f","B7","Benchtop Power Supply"],["8a645f","B8","Benchtop Power Supply"],["8a645f","B9","Benchtop Power Supply"]];

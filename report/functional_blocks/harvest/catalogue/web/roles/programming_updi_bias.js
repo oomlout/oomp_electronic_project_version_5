@@ -1,0 +1,1 @@
+peers["programming_updi_bias"]=[["b4b4d2","B10","Adafruit ANO Rotary Encoder to I2 C"],["209126","B22","Adafruit I2 C Quad Rotary Encoder Breakout"],["0f0c32","B14","Adafruit LED Arcade Button 1x4"],["f98347","B9","Adafruit ATtiny1616 Breakout"],["0d9e63","B9","Adafruit ATtiny816 Breakout"],["ee2afd","B9","Adafruit ATtiny8x7 Breakout"],["c12373","B16","Adafruit Neo Slider"]];

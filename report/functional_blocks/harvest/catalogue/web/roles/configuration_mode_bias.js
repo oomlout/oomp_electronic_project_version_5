@@ -1,0 +1,1 @@
+peers["configuration_mode_bias"]=[["489b92","B12","weather bit"],["b0afee","B5","Electric Imp imp002 Breakout"],["35dcd4","B5","Adafruit Verter TPS63060 2 A Boost Buck"],["2e3b1e","B9","esp8266 ir blaster"],["2e3b1e","B10","esp8266 ir blaster"]];

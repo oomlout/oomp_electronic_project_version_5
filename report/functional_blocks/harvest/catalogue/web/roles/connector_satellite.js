@@ -1,0 +1,1 @@
+peers["connector_satellite"]=[["88f851","B92","Spark Fun Artemis Global Tracker"]];

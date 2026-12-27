@@ -1,0 +1,1 @@
+peers["connector_i2c_jst_sh"]=[["15a576","B9","Zio Ultrasonic Distance Sensor"]];

@@ -1,0 +1,1 @@
+peers["battery_charger_bq24074"]=[["0edc6b","B1","Adafruit BQ24074"]];

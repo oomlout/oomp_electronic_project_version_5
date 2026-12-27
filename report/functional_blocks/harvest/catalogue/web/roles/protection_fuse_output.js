@@ -1,0 +1,1 @@
+peers["protection_fuse_output"]=[["8a645f","B1","Benchtop Power Supply"],["8a645f","B2","Benchtop Power Supply"],["8a645f","B3","Benchtop Power Supply"],["8a645f","B4","Benchtop Power Supply"]];

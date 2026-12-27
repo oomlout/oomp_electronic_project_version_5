@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4020"]=[["e418fa","B4","Adafruit VCNL4020 Proximity and Light Sensor"]];

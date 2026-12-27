@@ -1,0 +1,1 @@
+peers["communication_ethernet_magnetics"]=[["faafa7","B1","SparkFun Ethernet Adapter for Teensy"]];

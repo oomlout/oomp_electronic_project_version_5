@@ -1,0 +1,32 @@
+8a0ace:
+  title: Soldered MQ135 Breakout
+  family: mq_series
+  note: K1 exposes AO and D0. The LM393 compares AO with POT, and D0 feeds the LED through R4.
+  check: Verify the fitted MQ-X variant and unmatched R2. U2 pins 5, 6 and 7 are separate unused contacts.
+  nodes:
+  - [connector/header, Signal header, K1, GND / AO / D0 / 5V]
+  - [sensor/gas/mq_series, MQ sensor, U1 R1, Heater and 10k load]
+  - [analog/comparator/adjustable/lm393, LM393, U2 R2 R3 C1 C2, Adjustable threshold]
+  - [indicator/status/output, D0 indicator, D1 R4, Purple LED and 2k2]
+  edges:
+  - [0, 1, 5V / AO, 5V, AO]
+  - [1, 2, AO, AO]
+  - [0, 2, D0, D0]
+  - [2, 3, D0, D0]
+  nested:
+    B1:
+    - {module: pinout_header, label: Pinout K1, refs: [K1], note: 1 GND / 2 AO / 3 D0 / 4 5V. Back-mounted header.}
+    B2:
+    - {module: mq_sensor, label: MQ element, refs: [U1], note: Pins 1 and 3 share 5V with heater pin 2. Pin 5 returns to GND. Pins 4 and 6 share AO.}
+    - {module: sensor_load, label: AO load, refs: [R1], note: R1.2 on AO and R1.1 on GND.}
+    B3:
+    - {module: comparator, label: LM393, refs: [U2], note: Pin 3 reads AO and pin 2 reads POT. Pin 1 reaches D0. Pins 5 to 7 are unused.}
+    - {module: threshold_adjustment, label: Threshold, refs: [R2], note: R2 spans 5V and GND with pad 2 on POT.}
+    - {module: output_pull_up, label: D0 pull-up, refs: [R3], note: R3.1 reaches D0 and R3.2 reaches 5V.}
+    - {module: input_filter, label: AO shunt, refs: [C1], note: C1 spans AO and GND at the comparator input.}
+    - {module: supply_bypass, label: Supply bypass, refs: [C2], note: C2 spans 5V and GND beside U2 on the sheet.}
+  sheet_windows_mm:
+    B1: [209, 84, 238, 115]
+    B2: [52, 81, 104, 125]
+    B3: [104, 74, 189, 119]
+    B4: [156, 113, 191, 125]

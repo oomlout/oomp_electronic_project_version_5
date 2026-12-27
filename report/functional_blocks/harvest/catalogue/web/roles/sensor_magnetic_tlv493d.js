@@ -1,0 +1,1 @@
+peers["sensor_magnetic_tlv493d"]=[["5ce53e","B1","Adafruit TLV493 D"]];

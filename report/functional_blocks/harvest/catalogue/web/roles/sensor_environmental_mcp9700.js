@@ -1,0 +1,1 @@
+peers["sensor_environmental_mcp9700"]=[["10c6e0","B1","Lily Pad Temperature Sensor"],["a26beb","B3","gator Bytes Sensor board"]];

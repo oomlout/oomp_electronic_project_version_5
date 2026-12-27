@@ -1,0 +1,1 @@
+peers["sensor_optical_ultraviolet_guva_s12sd"]=[["aa77f9","B3","Adafruit GUVA UV"]];

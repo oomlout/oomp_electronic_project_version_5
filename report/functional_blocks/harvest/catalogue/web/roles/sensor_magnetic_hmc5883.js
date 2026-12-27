@@ -1,0 +1,1 @@
+peers["sensor_magnetic_hmc5883"]=[["ffc22d","B2","Spark Fun HMC5883 L Breakout"],["b879c5","B4","Adafruit HMC5883 L Compass"]];

@@ -1,0 +1,1 @@
+peers["power_supply_feedback"]=[["505800","B2","Sunny Buddy"]];

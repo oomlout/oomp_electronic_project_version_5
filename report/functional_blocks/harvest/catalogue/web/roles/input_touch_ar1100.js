@@ -1,0 +1,1 @@
+peers["input_touch_ar1100"]=[["9d2db0","B1","Adafruit 50pin to 40pin TFT with AR1100 Adapter"],["7f0f0e","B10","Adafruit AR1100"],["4f78bc","B2","Adafruit TFP401 to 40pin TFT"],["84953d","B2","Adafruit 5in HDMI Backpack"],["fb127e","B2","Adafruit 7in HDMI Backpack"],["129b85","B26","Adafruit DPI Kippah"]];

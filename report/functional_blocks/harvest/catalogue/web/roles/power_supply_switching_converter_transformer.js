@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_transformer"]=[["510018","B2","Geiger Counter"]];

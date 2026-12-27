@@ -1,0 +1,1 @@
+peers["communication_gnss_sam_m8q"]=[["877a76","B10","Spark Fun Ublox SAM M8 Q"],["237f4c","B13","Qwiic GNSS SAM-M8Q"],["caa9fc","B13","Qwiic GNSS SAM-M8Q"]];

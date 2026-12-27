@@ -1,0 +1,1 @@
+peers["input_contact_array"]=[["6b1106","B14","Interactive Spark Fun Badge"]];

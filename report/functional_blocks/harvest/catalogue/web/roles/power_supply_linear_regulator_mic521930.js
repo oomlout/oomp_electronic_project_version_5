@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_mic521930"]=[["501c71","B1","Sat Uplink"],["501c71","B2","Sat Uplink"]];

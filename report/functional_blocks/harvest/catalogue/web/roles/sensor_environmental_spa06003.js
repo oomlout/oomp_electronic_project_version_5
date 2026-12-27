@@ -1,0 +1,1 @@
+peers["sensor_environmental_spa06003"]=[["fa909c","B6","Adafruit SPA06 003 Temperature + Pressure Sensor"]];

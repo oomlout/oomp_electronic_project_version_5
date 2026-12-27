@@ -1,0 +1,1 @@
+peers["analog_amplifier_ad8232"]=[["3062dd","B1","AD8232 Heart Rate Monitor"]];

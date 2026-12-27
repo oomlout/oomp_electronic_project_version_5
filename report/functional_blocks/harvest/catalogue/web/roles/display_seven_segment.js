@@ -1,0 +1,1 @@
+peers["display_seven_segment"]=[["e4f940","B2","Open Segment"],["7c3364","B4","Adafruit 1.2in 7 segment"],["79aef9","B4","Adafruit 7seg backpack"],["911616","B6","Adafruit 0.56 7 Segment QT"],["7ad396","B4","7 seg featherwing"],["9831a2","B1","Danger Shield"]];

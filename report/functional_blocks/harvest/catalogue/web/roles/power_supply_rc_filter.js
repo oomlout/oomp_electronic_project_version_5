@@ -1,0 +1,1 @@
+peers["power_supply_rc_filter"]=[["c93838","B2","Adafruit PCF8523 RTC HVSON"],["2400cf","B2","Adafruit PCF8523 RTC SOIC 8"],["67f5ca","B2","Spark Fun Lipo Fuel Gauge"],["fa3245","B4","Adafruit HUSB238 USB C PD Breakout"],["e3d0a2","B6","Adafruit TPS65131 Split Power Supply"],["6af9ea","B3","HX711 Load Cell"],["663666","B1","Adafruit Infrared IR Remote Receiver"]];

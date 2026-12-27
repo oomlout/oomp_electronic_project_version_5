@@ -1,0 +1,1 @@
+peers["communication_usb_uart_ft231xs_unresolved"]=[["cd881f","B3","XBee Explorer Dongle"]];

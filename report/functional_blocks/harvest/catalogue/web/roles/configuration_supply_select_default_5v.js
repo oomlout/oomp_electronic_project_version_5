@@ -1,0 +1,1 @@
+peers["configuration_supply_select_default_5v"]=[["950e76","B4","FTDI Basic 5 V"]];

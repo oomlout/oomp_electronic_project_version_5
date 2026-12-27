@@ -1,0 +1,1 @@
+peers["communication_usb_bridge_ft232h"]=[["b60507","B15","Adafruit FT232 H"],["3fe99a","B10","Adafruit FT232 H Original"]];

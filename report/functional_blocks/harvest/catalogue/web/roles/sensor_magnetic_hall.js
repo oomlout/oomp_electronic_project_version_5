@@ -1,0 +1,1 @@
+peers["sensor_magnetic_hall"]=[["ff6def","B1","Spark Fun Blackberry Trackballer Breakout"],["ff6def","B2","Spark Fun Blackberry Trackballer Breakout"],["ff6def","B3","Spark Fun Blackberry Trackballer Breakout"],["ff6def","B4","Spark Fun Blackberry Trackballer Breakout"]];

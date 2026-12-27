@@ -1,0 +1,1 @@
+peers["communication_satellite_m138"]=[["e8a91b","B18","Satellite Transceiver Breakout Swarm M138"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_magnetometer_lis3mdl"]=[["12d373","B3","Adafruit LIS3MDL + LSM6DS33"]];

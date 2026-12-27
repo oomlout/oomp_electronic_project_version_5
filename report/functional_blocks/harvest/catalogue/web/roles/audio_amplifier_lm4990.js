@@ -1,0 +1,1 @@
+peers["audio_amplifier_lm4990"]=[["68b822","B77","wavtrigger"]];

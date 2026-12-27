@@ -1,0 +1,1 @@
+peers["connector_usb_type_a"]=[["cd881f","B1","XBee Explorer Dongle"]];

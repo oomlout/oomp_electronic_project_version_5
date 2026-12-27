@@ -1,0 +1,1 @@
+peers["sensor_optical_tcs34725"]=[["90f004","B3","Adafruit Flora TCS34725"],["a43686","B3","Adafruit Flora TCS34725"],["7970c5","B4","Adafruit TCS34725"]];

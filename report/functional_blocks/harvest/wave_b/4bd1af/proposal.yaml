@@ -1,0 +1,43 @@
+4bd1af:
+  title: MQ135 Breakout qwiic
+  family: easyc
+  note: U4 reads the MQ-X load on A0. U2 links the easyC bus to U4 and U3 boosts 3V3 to the 5V rail.
+  check: Verify the fitted sensor and jumper cuts. K1 and K3 have 1 mm pitch despite a 1.25 mm BOM match.
+  nodes:
+  - [connector/i2c/easyc, Bus access, K1 K3, Two easyC ports]
+  - [level_translation/mosfet/dual_i2c, Level shift, U2 R5 R3 R2 R4 JP2 JP1, Dual NMOS and pull-ups]
+  - [controller/microcontroller/avr/attiny404, ATtiny404, U4 C4, MCU and 100 nF bypass]
+  - [power_supply/switching_converter/boost/tps613222a, TPS613222A, U3 L1 C3 C1 C2, 3V3 to 5V boost]
+  - [sensor/gas/mq_series, MQ-X, U1 R1, 10 kOhm load on A0]
+  - [configuration/address/switch, Address, K4, Three ground switches]
+  - [programming/updi, UPDI, K2, Programming header]
+  - [indicator/status/output, D0 light, D1 R6, Purple LED and 2k2]
+  edges:
+  - [0, 1, Bus, SCL, SDA]
+  - [1, 2, MCU bus, SCL5, SDA5]
+  - [0, 3, 3V3, 3V3]
+  - [3, 2, 5V, 5V]
+  - [3, 4, 5V, 5V]
+  - [4, 2, A0, A0]
+  - [5, 2, Address, ADD1, ADD2, ADD3]
+  - [6, 2, UPDI, UPDI]
+  - [2, 7, D0, D0]
+  nested:
+    B1:
+    - {module: easyc_port, label: K1, refs: [K1], note: Pins 1 and 2 carry SCL and SDA. Both shield pads share pin 5 on GND.}
+    - {module: easyc_port, label: K3, refs: [K3], note: K3 shares the bus and 3V3 rail with K1.}
+    B2:
+    - {module: dual_nmos, label: Dual NMOS, refs: [U2], note: Gates 2 and 5 use 3V3. U2 links SCL to SCL5 and SDA to SDA5.}
+    - {module: i2c_pullups, label: 3V3 pull-ups, refs: [R5, R2, JP2], note: JP2 feeds 10 kOhm pull-ups to SCL and SDA through nominal copper links.}
+    - {module: i2c_pullups, label: 5V pull-ups, refs: [R3, R4, JP1], note: JP1 feeds 10 kOhm pull-ups to SCL5 and SDA5 through nominal copper links.}
+    B8:
+    - {module: led_branch, label: D0 light, refs: [D1, R6], note: D0 reaches the LED anode through R6 and the cathode returns to ground.}
+  sheet_windows_mm:
+    B1: [210, 56, 252, 82]
+    B2: [39, 96, 133, 140]
+    B3: [170, 29, 211, 75]
+    B4: [40, 151, 148, 188]
+    B5: [170, 86, 218, 125]
+    B6: [239, 37, 263, 54]
+    B7: [213, 34, 238, 54]
+    B8: [170, 130, 211, 146]

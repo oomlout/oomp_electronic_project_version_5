@@ -1,0 +1,1 @@
+peers["sensor_environmental_hih4030"]=[["94b584","B1","Spark Fun Humidity Sensor Breakout HIH 4030"]];

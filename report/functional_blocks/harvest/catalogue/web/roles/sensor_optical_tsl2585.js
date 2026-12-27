@@ -1,0 +1,1 @@
+peers["sensor_optical_tsl2585"]=[["b5e3d2","B5","Adafruit TSL2585 Digital UVA and Ambient Light Sensor - STEMMA QT"]];

@@ -1,0 +1,1 @@
+peers["analog_converter_mcp3421"]=[["037c7e","B1","Adafruit MCP3421 ADC"]];

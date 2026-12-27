@@ -1,0 +1,1 @@
+peers["connector_header_usb"]=[["f72512","B124","Micro Mod Asset Tracker"]];

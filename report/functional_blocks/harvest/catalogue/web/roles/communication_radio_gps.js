@@ -1,0 +1,1 @@
+peers["communication_radio_gps"]=[["d7258c","B3","Adafruit Flora GPS"],["f06207","B3","Adafruit Ultimate GPS Flora"],["2ddc54","B1","Spark Fun LS20126 Breakout"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_adxl345"]=[["55b432","B1","ADXL345 Breakout"],["b6a500","B2","IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345"],["7a2636","B3","Spark Fun IMU Fusion Board"],["65bfe5","B6","Spectacle Accelerometer Input Board"],["ca26dd","B6","ADXL345 Eval Board v11"]];

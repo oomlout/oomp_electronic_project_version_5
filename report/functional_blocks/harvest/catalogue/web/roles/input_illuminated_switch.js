@@ -1,0 +1,1 @@
+peers["input_illuminated_switch"]=[["1846ab","B6","ch552 3key keyboard"],["1846ab","B7","ch552 3key keyboard"],["1846ab","B8","ch552 3key keyboard"],["33eb21","B2","Button LED Breakout"],["7658cb","B15","Simon Says PTH"],["f95a45","B17","Binary Blaster"],["f95a45","B18","Binary Blaster"],["f95a45","B19","Binary Blaster"],["f95a45","B20","Binary Blaster"]];

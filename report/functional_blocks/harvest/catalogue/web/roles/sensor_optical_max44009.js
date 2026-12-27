@@ -1,0 +1,1 @@
+peers["sensor_optical_max44009"]=[["415090","B6","Adafruit MAX44009 Lux Light Sensor"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_bma400"]=[["9fceb1","B4","Spark Fun Qwiic Micro Accelerometer BMA400"],["2f360f","B4","Spark Fun Qwiic Accelerometer BMA400"]];

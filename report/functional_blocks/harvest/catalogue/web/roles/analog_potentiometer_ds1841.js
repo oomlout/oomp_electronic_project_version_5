@@ -1,0 +1,1 @@
+peers["analog_potentiometer_ds1841"]=[["073f53","B1","DS1841"]];

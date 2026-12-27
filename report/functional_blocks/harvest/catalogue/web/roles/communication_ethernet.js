@@ -1,0 +1,1 @@
+peers["communication_ethernet"]=[["e20dae","B17","Adafruit Wiz5500 Ethernet Co Processor Breakout Board"],["866b8d","B2","Adafruit Ethernet Feather Wing"],["866b8d","B13","Adafruit Ethernet Feather Wing"],["b441a6","B96","Reference Station"],["01de2e","B121","Spark Fun RTK EVK"],["61f093","B64","SparkFun IoT RedBoard - ESP32-P4 (PoE)"]];

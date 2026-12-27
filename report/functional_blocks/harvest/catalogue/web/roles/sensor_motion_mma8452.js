@@ -1,0 +1,1 @@
+peers["sensor_motion_mma8452"]=[["9edaa5","B3","Qwiic Accelerometer MMA8452 Q"],["517830","B5","Red Bot Accelerometer"]];

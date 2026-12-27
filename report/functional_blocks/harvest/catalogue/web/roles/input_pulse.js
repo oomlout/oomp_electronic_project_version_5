@@ -1,0 +1,1 @@
+peers["input_pulse"]=[["bd1177","B1","Spark Fun GPS ZED F9 K"],["47fe07","B1","Spark Fun ZED F9 R"],["2b6580","B1","Spark Fun ZED F9 R u FL"]];

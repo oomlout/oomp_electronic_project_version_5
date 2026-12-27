@@ -1,0 +1,1 @@
+peers["sensor_motion_adxl362"]=[["fd0a22","B4","ADXL362 Wake On Shake"],["1ee3a8","B1","ADXL362 BOB"]];

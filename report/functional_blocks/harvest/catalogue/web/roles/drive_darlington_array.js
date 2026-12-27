@@ -1,0 +1,1 @@
+peers["drive_darlington_array"]=[["a89e9f","B5","RGB Matrix"],["af2ccb","B7","Adafruit Crickit for Circuit Playground"],["398290","B7","Adafruit Crickit Feather Wing"],["5fda2a","B6","Adafruit Crickit HAT"],["c74f2b","B7","Adafruit Crickit for microbit"]];

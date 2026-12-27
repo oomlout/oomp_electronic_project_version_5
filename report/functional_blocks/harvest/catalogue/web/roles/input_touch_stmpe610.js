@@ -1,0 +1,1 @@
+peers["input_touch_stmpe610"]=[["2a641e","B10","Adafruit STMPE610"],["09231e","B16","Adafruit Pi TFT 2.4in HAT"],["f142cf","B16","Adafruit tfttouchshield"],["5838b1","B13","Adafruit Pi TFT Plus 3.5in"],["d9150f","B23","Adafruit Pi TFT+ 3.2in"]];

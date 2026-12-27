@@ -1,0 +1,1 @@
+peers["sensor_heart_rate_rmcm01"]=[["4ed183","B1","Spark Fun Polar Heart Rate"]];

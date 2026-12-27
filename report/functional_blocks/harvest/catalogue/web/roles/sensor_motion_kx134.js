@@ -1,0 +1,1 @@
+peers["sensor_motion_kx134"]=[["1f0a63","B1","Qwiic KX13 X"]];

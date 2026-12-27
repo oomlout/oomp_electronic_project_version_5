@@ -1,0 +1,1 @@
+peers["communication_usb_uart_cp2102n"]=[["aa39e5","B2","Adafruit CP2102N Friend"]];

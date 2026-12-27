@@ -1,0 +1,1 @@
+peers["controller_microcontroller_efm32"]=[["c84430","B8","Thing Plus MGM240 P"]];

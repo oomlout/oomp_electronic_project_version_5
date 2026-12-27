@@ -1,0 +1,1 @@
+peers["connector_beaglebone"]=[["61baf1","B1","Adafruit Beagle Bone Proto Board"],["ee108f","B11","BBB Breakout Cape"]];

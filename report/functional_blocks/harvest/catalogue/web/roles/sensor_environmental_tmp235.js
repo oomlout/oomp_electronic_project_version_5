@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp235"]=[["b0906a","B1","TMP235"]];

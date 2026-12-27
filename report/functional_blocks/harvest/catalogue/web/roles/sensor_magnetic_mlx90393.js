@@ -1,0 +1,1 @@
+peers["sensor_magnetic_mlx90393"]=[["8c38e5","B5","Adafruit MLX90393 Wide Range Magnetometer"],["408fd1","B3","Qwiic MLX90393 Magnetometer"],["bab5bb","B6","Adafruit MLX90393 QT"]];

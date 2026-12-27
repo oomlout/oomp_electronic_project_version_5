@@ -1,0 +1,1 @@
+peers["controller_module_esp32"]=[["49ad4d","B6","ESP32 Function"],["7c83a9","B6","ESP32 Lo Ra 1 Channel Gateway"],["c6839c","B4","ESP32 Thing Plus"],["0fbcce","B4","ESP32 Thing Plus UFL"]];

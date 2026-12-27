@@ -1,0 +1,1 @@
+peers["connector_de9"]=[["6ff8dd","B7","Adafruit RS 232 Full Pinout Level Shifter Breakout"],["e73d07","B14","Spark Fun XBee Serial Explorer"]];

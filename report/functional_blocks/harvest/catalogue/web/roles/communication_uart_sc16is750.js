@@ -1,0 +1,1 @@
+peers["communication_uart_sc16is750"]=[["9b7230","B12","WiFly Shield"]];

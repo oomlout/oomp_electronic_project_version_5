@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_lt1117"]=[["855594","B3","Adafruit CC3000 shield"],["4f78bc","B9","Adafruit TFP401 to 40pin TFT"],["84953d","B10","Adafruit 5in HDMI Backpack"],["fb127e","B10","Adafruit 7in HDMI Backpack"]];

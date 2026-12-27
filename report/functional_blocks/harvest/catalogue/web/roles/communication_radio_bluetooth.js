@@ -1,0 +1,1 @@
+peers["communication_radio_bluetooth"]=[["d4e9a3","B7","Adafruit Flora BLE Friend"],["47254b","B11","Adafruit Bluefruit LE Micro"],["cfb632","B13","Adafruit Feather 32u4 Bluefruit LE"],["df88bd","B12","Adafruit Feather Zero BLE"],["d68dc2","B7","Adafruit EZ Link Breakout"],["021764","B7","Adafruit Bluefruit EZ Key"],["595a03","B11","Adafruit EZ Link Shield"]];

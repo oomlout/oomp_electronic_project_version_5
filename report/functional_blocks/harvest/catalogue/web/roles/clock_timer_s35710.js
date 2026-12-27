@@ -1,0 +1,1 @@
+peers["clock_timer_s35710"]=[["8f0e80","B1","Adafruit S 35710 Breakout"]];

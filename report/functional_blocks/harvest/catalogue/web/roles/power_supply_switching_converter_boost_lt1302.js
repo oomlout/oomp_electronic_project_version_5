@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_boost_lt1302"]=[["f6e36e","B1","mintyboostv2"],["3f79f5","B1","mintyboostv3"]];

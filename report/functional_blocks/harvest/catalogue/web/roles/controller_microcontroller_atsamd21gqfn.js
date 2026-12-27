@@ -1,0 +1,1 @@
+peers["controller_microcontroller_atsamd21gqfn"]=[["af2ccb","B6","Adafruit Crickit for Circuit Playground"],["398290","B6","Adafruit Crickit Feather Wing"],["c74f2b","B6","Adafruit Crickit for microbit"]];

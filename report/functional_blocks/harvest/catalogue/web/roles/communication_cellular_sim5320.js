@@ -1,0 +1,1 @@
+peers["communication_cellular_sim5320"]=[["6963e5","B1","Adafruit FONA SIM5320 3 G Breakout"]];

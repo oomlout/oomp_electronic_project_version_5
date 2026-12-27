@@ -1,0 +1,1 @@
+peers["sensor_environmental_mcp9808"]=[["47fa5f","B2","Adafruit MCP9808 Breakout"],["41275e","B4","Adafruit MCP9808 STEMMA QT"]];

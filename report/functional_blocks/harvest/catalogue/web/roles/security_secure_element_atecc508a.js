@@ -1,0 +1,1 @@
+peers["security_secure_element_atecc508a"]=[["4a065c","B5","Spark Fun Cryptographic Co processor ATECC508 A"]];

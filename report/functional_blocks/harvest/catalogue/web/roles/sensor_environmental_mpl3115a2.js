@@ -1,0 +1,1 @@
+peers["sensor_environmental_mpl3115a2"]=[["27abe3","B2","MPL3115 A2 breakout"],["6d2494","B1","MPL3115 A2"],["6d244f","B7","Spark Fun Photon Weather Shield"],["59aae8","B10","Weather Shield"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm6dsox"]=[["02dfe8","B7","Adafruit LIS3 MDL + LSM6 DSOX"],["f3e8f8","B6","Adafruit LSM6 DSOX"],["7bcdbe","B6","Adafruit ISM330 DHCX + LIS3 MDL Feather Wing"],["d163ec","B6","Adafruit LIS3 MDL + LSM6 DSOX Feather Wing"],["b51eec","B7","XRP Controller Beta"],["f97338","B15","Spark Fun XRP Controller"]];

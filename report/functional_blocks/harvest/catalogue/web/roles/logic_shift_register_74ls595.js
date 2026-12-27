@@ -1,0 +1,1 @@
+peers["logic_shift_register_74ls595"]=[["9831a2","B17","Danger Shield"],["29d15f","B1","Spark Fun Bar Graph Breakout"],["29d15f","B2","Spark Fun Bar Graph Breakout"],["29d15f","B3","Spark Fun Bar Graph Breakout"],["29d15f","B4","Spark Fun Bar Graph Breakout"]];

@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_ncp115"]=[["caf987","B7","picodvi"]];

@@ -1,0 +1,1 @@
+peers["connector_module_rfid"]=[["56f114","B3","RFID Breakout"]];

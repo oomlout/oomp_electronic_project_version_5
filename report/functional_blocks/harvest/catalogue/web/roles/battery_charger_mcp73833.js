@@ -1,0 +1,1 @@
+peers["battery_charger_mcp73833"]=[["268023","B1","Spark Fun Li Po Charger Plus"],["0bcb93","B1","Adafruit USB Li Ion Li Poly Charger"],["bb025e","B1","MCP73833 QFN"]];

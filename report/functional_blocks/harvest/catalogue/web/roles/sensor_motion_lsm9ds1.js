@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm9ds1"]=[["5be4aa","B2","Spark Fun 9 Do F Sensor Stick"],["4f4917","B7","Adafruit LSM9 DS1"],["f3dc3c","B2","Spark Fun LSM9 DS1 Breakout"],["713a8d","B3","ESP32 GPS Motion Shield"],["04c8a8","B2","Photon IMU Shield"]];

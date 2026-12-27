@@ -1,0 +1,1 @@
+peers["communication_cellular_sim808"]=[["2ed476","B12","Adafruit SIM808 Breakout"]];

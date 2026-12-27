@@ -1,0 +1,1 @@
+peers["connector_host_photon"]=[["3523b4","B11","Photon Battery Shield"],["04c8a8","B16","Photon IMU Shield"],["6d244f","B23","Spark Fun Photon Weather Shield"]];

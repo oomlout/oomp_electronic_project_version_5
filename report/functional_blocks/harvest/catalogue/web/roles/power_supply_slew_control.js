@@ -1,0 +1,1 @@
+peers["power_supply_slew_control"]=[["ee6433","B3","Adafruit LM73100 Ideal Diode Breakout"]];

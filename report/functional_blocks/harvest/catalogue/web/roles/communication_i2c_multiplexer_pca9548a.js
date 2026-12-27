@@ -1,0 +1,1 @@
+peers["communication_i2c_multiplexer_pca9548a"]=[["40c8f9","B23","Qwiic Mux"]];

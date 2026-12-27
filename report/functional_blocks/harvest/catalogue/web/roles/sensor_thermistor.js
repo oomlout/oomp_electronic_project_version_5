@@ -1,0 +1,1 @@
+peers["sensor_thermistor"]=[["6c20dd","B1","Adafruit Circuit Playground"],["c074e0","B1","Adafruit Circuit Playground Express"]];

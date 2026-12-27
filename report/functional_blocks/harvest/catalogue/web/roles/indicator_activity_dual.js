@@ -1,0 +1,1 @@
+peers["indicator_activity_dual"]=[["b0afee","B3","Electric Imp imp002 Breakout"]];

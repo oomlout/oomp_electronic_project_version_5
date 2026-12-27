@@ -1,0 +1,1 @@
+peers["analog_converter_ads7830"]=[["0ad2ba","B1","Adafruit ADS7830 Breakout PCB"]];

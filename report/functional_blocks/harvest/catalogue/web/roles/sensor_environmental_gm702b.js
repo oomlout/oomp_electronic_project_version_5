@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm702b"]=[["bad6d2","B5","SparkFun Carbon Monoxide Gas Sensor - GM-702B (Qwiic)"]];

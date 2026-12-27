@@ -1,0 +1,1 @@
+peers["clock_crystal_option"]=[["3b9910","B12","Adafrruit Bluefruit LE USB Friend CP2102 N"],["764437","B9","Adafruit Bluefruit LE USB Friend"],["f552a2","B2","sparkfun nrf52832 breakout"]];

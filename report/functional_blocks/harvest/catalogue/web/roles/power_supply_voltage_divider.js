@@ -1,0 +1,1 @@
+peers["power_supply_voltage_divider"]=[["c06ff6","B3","Adafruit LIPoly Charger BFF"],["ee6433","B2","Adafruit LM73100 Ideal Diode Breakout"],["52a5d4","B4","CH552 type C Power Delivery"],["9df1fd","B2","Adafruit RP2350 HSTX to DVI Adapter"],["2b4cf7","B3","Adafruit RP2040 Tester Brains"],["3f2b60","B2","L6470 Auto Driver"]];

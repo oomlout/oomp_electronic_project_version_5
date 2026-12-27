@@ -1,0 +1,1 @@
+peers["power_supply_discharge"]=[["b2418a","B15","Spark Fun STUSB4500 USB PD"],["b2418a","B16","Spark Fun STUSB4500 USB PD"],["4ed183","B16","Spark Fun Polar Heart Rate"]];

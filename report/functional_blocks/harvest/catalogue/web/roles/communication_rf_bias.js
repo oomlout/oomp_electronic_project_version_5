@@ -1,0 +1,1 @@
+peers["communication_rf_bias"]=[["c3fda1","B2","n RF9160 Thing Plus"]];

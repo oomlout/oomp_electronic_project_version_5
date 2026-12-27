@@ -1,0 +1,1 @@
+peers["security_trusted_platform_module_spi_slb9670"]=[["af098b","B2","Electrolama 12-pin SPI TPM A1"]];

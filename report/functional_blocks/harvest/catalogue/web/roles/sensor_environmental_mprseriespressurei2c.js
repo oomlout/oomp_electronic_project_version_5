@@ -1,0 +1,1 @@
+peers["sensor_environmental_mprseriespressurei2c"]=[["900173","B4","Spark Fun Micro Pressure Sensor"]];

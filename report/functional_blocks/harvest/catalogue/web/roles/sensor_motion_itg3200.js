@@ -1,0 +1,1 @@
+peers["sensor_motion_itg3200"]=[["b6a500","B3","IMU Digital Combo Board 6 Degrees of Freedom ITG3200 ADXL345"],["b69e0c","B2","Triple axis digital output gyro ITG 3200 Breakout"]];

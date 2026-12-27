@@ -1,0 +1,1 @@
+peers["audio_amplifier_max9744"]=[["b32588","B1","Adafruit MAX9744"]];

@@ -1,0 +1,1 @@
+peers["power_supply_charge_pump_ap3602"]=[["03d93b","B1","Adafruit Neo PXL8 Friend"],["f8ff1a","B1","Adafruit Pixel Shifter"]];

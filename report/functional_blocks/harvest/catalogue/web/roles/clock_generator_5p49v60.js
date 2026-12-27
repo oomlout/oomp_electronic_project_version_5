@@ -1,0 +1,1 @@
+peers["clock_generator_5p49v60"]=[["5d777c","B7","Spark Fun Clock Generator 5 PV49 V60"]];

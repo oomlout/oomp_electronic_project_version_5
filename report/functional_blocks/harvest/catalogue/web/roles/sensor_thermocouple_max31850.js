@@ -1,0 +1,1 @@
+peers["sensor_thermocouple_max31850"]=[["b77209","B1","Adafruit MAX31850"]];

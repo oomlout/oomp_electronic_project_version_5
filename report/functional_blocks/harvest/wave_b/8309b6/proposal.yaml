@@ -1,0 +1,18 @@
+8309b6:
+  title: SparkFun QRE1113 Analog
+  family: qre1113
+  note: R1 feeds the emitter. R2 pulls the collector up to VCC and JP1 pin 2 carries OUT.
+  check: Confirm the unmatched U1 variant and supply voltage before interpreting the output range.
+  nodes:
+  - [connector/header, Analog header, JP1, VCC / OUT / GND]
+  - [sensor/optical/reflective/qre1113, QRE1113, U1 R1 R2, Emitter and detector]
+  edges:
+  - [0, 1, OUT / VCC, OUT, VCC]
+  nested:
+    B2:
+    - {module: reflective_sensor, label: Optical pair, refs: [U1], note: A and K use pads 1 and 2. C and E use 3 and 4. Pads 2 and 4 share GND.}
+    - {module: emitter_series_resistor, label: Emitter feed, refs: [R1], note: 100 ohms from VCC at R1.2 to the anode at U1.1 via R1.1.}
+    - {module: collector_pull_up, label: Output pull-up, refs: [R2], note: 10 kOhm from VCC at R2.1 to OUT at R2.2 and U1.3 and JP1.2.}
+  sheet_windows_mm:
+    B1: [151, 85, 182, 113]
+    B2: [130, 74, 164, 126]

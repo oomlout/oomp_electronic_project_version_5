@@ -1,0 +1,38 @@
+3530cc:
+  title: Jed Parsons LIS3DH
+  family: lis3dh_breakout
+  note: J1 carries the shared I2C and SPI pins. J2 exposes both supply rails and three ADC contacts.
+  check: Verify JP1 to JP3 bridge states and I/O supply before use. The pull-ups take +3V3. C1 is unmatched.
+  nodes:
+  - [connector/header/dual_six_pin, Headers, J1 J2, Serial and ADC access]
+  - [sensor/motion/accelerometer/lis3dh, LIS3DH, LIS3DH C2 C3 C1, Two rails and bypass]
+  - [communication/handshake/cs_address, CS and address, R1 R4 I2C_ADDR, Optional SA0 bias]
+  - [communication/i2c/pullups, Bus pull-ups, R3 R2 I2C_EN, Two optional 10 kOhm, [10k, 10k, 3-pad open jumper]]
+  - [indicator/status/power, Power light, D1 R5, LED and 1 kOhm]
+  - [power_supply/rail_selector, I/O rail link, VDD_IO_3V3, Optional +3V3 tie]
+  edges:
+  - [0, 1, I2C / SPI, SCL/SPC, SDA/SDI/SDO, SDO/SA0, CS/MODE]
+  - [1, 2, CS / SA0, CS/MODE, SDO/SA0]
+  - [0, 3, SDA / SCL, SDA/SDI/SDO, SCL/SPC]
+  - [1, 4, +3V3, +3V3]
+  - [4, 5, +3V3, +3V3]
+  - [3, 4, +3V3, +3V3]
+  nested:
+    B2:
+    - {module: accelerometer, label: Motion sensor, refs: [LIS3DH], note: U1 pads 14 and 1 take +3V3 and VDD_IO respectively. Pads 2 and 3 are NC.}
+    - {module: sensor_supply, label: VDD bypass, refs: [C2, C1], note: C2 sits near U1. C1 is the polarized bulk capacitor at the upper edge. Both return +3V3 to GND.}
+    - {module: sensor_supply, label: I/O bypass, refs: [C3], note: C3 spans VDD_IO and GND near U1 pad 1.}
+    B3:
+    - {module: chip_select_bias, label: Chip select, refs: [R1], note: R1 connects CS/MODE to +3V3 through 100 kOhm.}
+    - {module: address_strap, label: SA0 bias, refs: [R4, I2C_ADDR], note: JP2 can connect SDO/SA0 to +3V3 through R4.}
+    B4:
+    - {module: bus_pullup, label: SDA pull-up, refs: [R3], note: R3 links SDA/SDI/SDO to JP1 pad 1.}
+    - {module: bus_pullup, label: SCL pull-up, refs: [R2], note: R2 links SCL/SPC to JP1 pad 3.}
+    - {module: dual_pullup_link, label: Pull-up supply, refs: [I2C_EN], note: JP1 pad 2 carries +3V3. The two outer pads have separate gaps.}
+  sheet_windows_mm:
+    B1: [157, 101, 262, 137]
+    B2: [108, 37, 214, 102]
+    B3: [26, 114, 108, 165]
+    B4: [54, 122, 86, 172]
+    B5: [215, 29, 239, 64]
+    B6: [107, 123, 135, 164]

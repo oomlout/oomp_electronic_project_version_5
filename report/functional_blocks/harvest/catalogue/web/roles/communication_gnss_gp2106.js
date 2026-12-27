@@ -1,0 +1,1 @@
+peers["communication_gnss_gp2106"]=[["9d5c3b","B1","Spark Fun GP 2106 Breakout"],["55b93e","B7","Spark Fun GPS Evaluation Board GP 2106"]];

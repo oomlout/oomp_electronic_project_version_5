@@ -1,0 +1,1 @@
+peers["communication_radio_bc118"]=[["eceb99","B8","Spark Fun BLEMate2"]];

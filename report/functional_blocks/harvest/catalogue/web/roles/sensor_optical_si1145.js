@@ -1,0 +1,1 @@
+peers["sensor_optical_si1145"]=[["572018","B3","Adafruit Flora Si1145"],["a39afc","B4","Adafruit Si1145 Breakout"]];

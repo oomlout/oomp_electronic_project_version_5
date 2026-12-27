@@ -1,0 +1,1 @@
+peers["sensor_motion_lis2dh12"]=[["a081ce","B13","Artemis Dev Kit"],["c7b93c","B8","Machine Learning MM Carrier"],["ab76dc","B10","Spark Fun Tensor Flow Ambiq Apollo3"],["e8310f","B12","Spark Fun RTK Express"],["fd6c1b","B13","Spark Fun RTK Express Plus"]];

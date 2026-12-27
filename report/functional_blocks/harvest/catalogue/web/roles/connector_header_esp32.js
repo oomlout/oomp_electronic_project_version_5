@@ -1,0 +1,1 @@
+peers["connector_header_esp32"]=[["739098","B43","Spark Fun ESP32 Power Control Shield"],["b2b6b3","B21","ESP32S3"]];

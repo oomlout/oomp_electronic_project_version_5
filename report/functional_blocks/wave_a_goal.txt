@@ -1,0 +1,13 @@
+/goal Run Wave A of the OOMP board harvest in this checkout. Finish the five new sensor boards end to end, improve the process as you go, then stop for my review before Wave B.
+
+Read AGENTS.md, README_AI.md, boards/functional_blocks/AGENTS.md and report/functional_blocks/harvest_plan.md. Use the five "first review" rows in report/functional_blocks/sensor_harvest_candidates.csv. Confirm the IDs are d42e21, a1aca7, 0c4fe4, fc6419 and 655b72. Preserve the original five pilots as regression cases. This authorizes expanding the local pipeline for these five new projects only.
+
+Use the board_harvester agent for one board per assignment. Start with d42e21 as a timed baseline. Review its notes and improve the instructions before distributing the other four. Use up to ten agents as capacity allows, including independent electrical and visual reviewers. If the custom agent is unavailable, follow its TOML instructions directly. Keep workers in separate proposal folders. Only the lead may allocate IDs, edit shared generators, integrate records or publish local outputs.
+
+Verify source hashes, CAD, BOM, schematic and routing evidence. Establish board patterns, component matches and candidates, functional blocks, nested roles, exact pin and net membership, layout differences and uncertainties. Compare the two BME680 boards across vendors and both BMP384 form factors. Reuse existing designs where justified. Keep layout variants together.
+
+Use the harvest note template for each board. Record evidence, timings, failures, corrections, remaining questions and restart steps as you work. Turn reusable findings into agent instructions and regression tests. Have a fresh worker use the guide on the last board and report where it needed help.
+
+Implement and test the necessary generator changes. Build local parts, navigation, linked diagrams, interactive comparisons, PDFs, contact sheets and searchable records. Check the old pilots, every new membership, images, links, hover behaviour and unchanged reruns. Preserve original CAD, public IDs, manual edits and the read-only component library. Do not commit, push or run publishing batch files.
+
+Continue independent work if one board is blocked. Finish with links to the results, per-board coverage and timings, new versus reused designs, ranked missing components, unresolved questions, agent improvements and a Wave B recommendation. Do not report unverified work as complete.

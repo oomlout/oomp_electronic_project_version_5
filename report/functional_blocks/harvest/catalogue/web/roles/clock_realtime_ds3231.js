@@ -1,0 +1,1 @@
+peers["clock_realtime_ds3231"]=[["4afe56","B4","Adafruit DS3231 STEMMA QT"],["fc2ba5","B1","Adafruit DS3231 Pi RTC"],["be6574","B2","Adafruit DS3231 RTC Breakout"],["08d4ed","B1","Adafruit DS3231 RTC Feather Wing"],["7a87b0","B4","cryptoshield"],["5ced6c","B3","cryptocape"]];

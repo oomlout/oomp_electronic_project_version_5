@@ -1,0 +1,1 @@
+peers["connector_module_xbee"]=[["49d4d3","B3","Spark Fun XBee Breakout"]];

@@ -1,0 +1,1 @@
+peers["input_illuminated_encoder"]=[["e77461","B3","Spark Fun Rotary Encoder Illuminated"],["e77461","B4","Spark Fun Rotary Encoder Illuminated"],["787475","B1","Qwiic Twist"],["45de4d","B1","LED Ring Coder"]];

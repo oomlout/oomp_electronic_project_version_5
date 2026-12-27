@@ -1,0 +1,1 @@
+peers["configuration_uart_handshake"]=[["75c7ec","B1","FTDI Friend Rev A"],["d13797","B1","FTDI Friend Rev A"],["7cf135","B1","FTDI Friend Rev B"]];

@@ -1,0 +1,1 @@
+peers["communication_i2c_termination"]=[["090baa","B2","Spark Fun Differential I2 C Breakout PCA9615 Qwiic"],["090baa","B3","Spark Fun Differential I2 C Breakout PCA9615 Qwiic"],["af47ff","B2","Spark Fun Qwiic Bus Endpoint"],["af47ff","B3","Spark Fun Qwiic Bus Endpoint"]];

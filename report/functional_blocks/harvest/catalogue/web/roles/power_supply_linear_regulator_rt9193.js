@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_rt9193"]=[["4db339","B3","Adafruit BMP085"],["7970c5","B3","Adafruit TCS34725"],["ef6f1a","B3","Adafruit Si5351 A"],["345eb1","B2","Adafruit ADXL377"],["e519ca","B5","Adafruit OLED 128x32 Mono I2 C"],["a36d49","B4","Adafruit LSM303 DLHC"],["c4e37d","B4","Adafruit 1.8 TFTshield"],["e3337b","B7","SMT Datalogger Shield"]];

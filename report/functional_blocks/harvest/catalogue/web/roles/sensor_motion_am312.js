@@ -1,0 +1,1 @@
+peers["sensor_motion_am312"]=[["c34e50","B4","PIR Movement Sensor easyC"],["177d20","B4","PIR Movement Sensor qwiic"],["69b36d","B4","PIR Movement Sensor"]];

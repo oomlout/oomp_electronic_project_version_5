@@ -1,0 +1,1 @@
+peers["communication_usb_uart_cp210x"]=[["3b9910","B14","Adafrruit Bluefruit LE USB Friend CP2102 N"],["53b5b4","B13","Adafruit Ultimate GPS USB C"],["14e1bf","B19","Spark Fun Micro Mod ESP32"]];

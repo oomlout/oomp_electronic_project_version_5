@@ -1,0 +1,1 @@
+peers["sensor_motion_mpu9150"]=[["572a01","B2","mpu 9150 breakout"]];

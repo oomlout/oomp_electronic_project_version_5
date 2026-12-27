@@ -1,0 +1,1 @@
+peers["relay_spdt"]=[["449dd6","B3","Qwiic Quad Relay"],["449dd6","B4","Qwiic Quad Relay"],["449dd6","B5","Qwiic Quad Relay"],["449dd6","B6","Qwiic Quad Relay"]];

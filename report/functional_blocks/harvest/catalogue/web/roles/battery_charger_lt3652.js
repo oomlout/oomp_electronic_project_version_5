@@ -1,0 +1,1 @@
+peers["battery_charger_lt3652"]=[["505800","B13","Sunny Buddy"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_sfa40"]=[["90e492","B4","SparkFun Formaldehyde Sensor - SFA40 (Qwiic)"]];

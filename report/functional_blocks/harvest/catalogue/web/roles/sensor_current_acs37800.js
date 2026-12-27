@@ -1,0 +1,1 @@
+peers["sensor_current_acs37800"]=[["a706c6","B5","SparkFun Power Meter - ACS37800 (Qwiic)"]];

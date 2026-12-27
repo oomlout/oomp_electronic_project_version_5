@@ -1,0 +1,1 @@
+peers["configuration_logic_supply"]=[["75c7ec","B3","FTDI Friend Rev A"],["d13797","B3","FTDI Friend Rev A"],["7cf135","B3","FTDI Friend Rev B"],["fb812e","B8","Qwiic Shield for Arduino Nano"],["df79ad","B7","Adafruit STEMMA QT Booster Breakout"],["c20efe","B13","PCA9546 STEMMA QT"]];

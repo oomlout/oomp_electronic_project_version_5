@@ -1,0 +1,1 @@
+peers["communication_usb_uart_ch340g"]=[["dac161","B2","Serial Basic CH340G"]];

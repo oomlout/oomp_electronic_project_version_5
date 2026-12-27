@@ -1,0 +1,1 @@
+peers["sensor_current_acs723"]=[["e9043f","B1","ACS723 Low Current Sensor"],["9228d8","B1","Spark Fun ACS723 Current Sensor Breakout"]];

@@ -1,0 +1,1 @@
+peers["lighting_addressable_led_sk6812"]=[["a452a8","B2","buspirate5_hardware"],["ac0d97","B2","buspirate5_hardware"]];

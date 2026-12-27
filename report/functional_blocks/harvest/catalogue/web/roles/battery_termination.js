@@ -1,0 +1,1 @@
+peers["battery_termination"]=[["0edc6b","B9","Adafruit BQ24074"]];

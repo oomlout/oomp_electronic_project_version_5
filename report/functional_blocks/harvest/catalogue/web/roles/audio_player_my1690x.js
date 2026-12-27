@@ -1,0 +1,1 @@
+peers["audio_player_my1690x"]=[["382cdb","B10","Audio Player Breakout MY1690X-16S"],["ef529a","B13","SparkFun Serial MP3 Player Shield - MY1690X-16S"]];

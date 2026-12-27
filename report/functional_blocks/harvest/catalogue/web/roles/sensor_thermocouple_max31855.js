@@ -1,0 +1,1 @@
+peers["sensor_thermocouple_max31855"]=[["c9afe0","B1","Spark Fun Thermocouple Breakout"]];

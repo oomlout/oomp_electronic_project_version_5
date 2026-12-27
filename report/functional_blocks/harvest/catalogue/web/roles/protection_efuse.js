@@ -1,0 +1,1 @@
+peers["protection_efuse"]=[["af2ccb","B65","Adafruit Crickit for Circuit Playground"],["398290","B67","Adafruit Crickit Feather Wing"],["5fda2a","B63","Adafruit Crickit HAT"],["c74f2b","B68","Adafruit Crickit for microbit"]];

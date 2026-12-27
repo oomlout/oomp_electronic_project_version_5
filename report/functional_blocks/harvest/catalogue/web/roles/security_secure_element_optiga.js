@@ -1,0 +1,1 @@
+peers["security_secure_element_optiga"]=[["7380fd","B1","Adafruit Infineon Trust M"]];

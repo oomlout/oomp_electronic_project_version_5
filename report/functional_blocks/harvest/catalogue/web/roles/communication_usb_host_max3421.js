@@ -1,0 +1,1 @@
+peers["communication_usb_host_max3421"]=[["b037fb","B1","USB C Host Shield"]];

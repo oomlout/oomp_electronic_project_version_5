@@ -1,0 +1,1 @@
+peers["sensor_magnetic_mag3110"]=[["904c9d","B2","MAG3110 Breakout"]];

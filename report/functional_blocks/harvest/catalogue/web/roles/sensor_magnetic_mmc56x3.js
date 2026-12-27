@@ -1,0 +1,1 @@
+peers["sensor_magnetic_mmc56x3"]=[["752be4","B1","MMC56x3"]];

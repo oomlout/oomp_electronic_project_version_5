@@ -1,0 +1,1 @@
+peers["communication_rs232_transceiver"]=[["51200b","B1","Adafruit RS232 Pal"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm303dlhc"]=[["cc8a6e","B6","Adafuit 10 DOF"],["dc82e3","B5","Adafuit 9 DOF"],["08dc25","B3","Adafruit Flora LSM303"],["a36d49","B1","Adafruit LSM303 DLHC"]];

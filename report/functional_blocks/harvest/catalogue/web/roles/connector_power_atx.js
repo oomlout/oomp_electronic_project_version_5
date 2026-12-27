@@ -1,0 +1,1 @@
+peers["connector_power_atx"]=[["8a645f","B10","Benchtop Power Supply"]];

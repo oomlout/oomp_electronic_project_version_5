@@ -1,0 +1,1 @@
+peers["control_reset"]=[["f4a3ff","B2","Audio Sound Breakout"],["b5eb6b","B2","Adafruit 128x32 Pi OLED"],["e519ca","B2","Adafruit OLED 128x32 Mono I2 C"],["346bad","B2","Adafruit OLED 128x32 Mono I2 C STEMMA QT"],["83989f","B2","0.96in 128x64 OLED STEMMA QT"]];

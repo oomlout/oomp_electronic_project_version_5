@@ -1,0 +1,1 @@
+peers["security_secure_element_atecc608"]=[["446bc1","B1","Adafruit ATECC608"]];

@@ -1,0 +1,1 @@
+peers["logic_decoder"]=[["6e8748","B8","SparkFun Magnetic Imaging Tile - 8x8"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_shtc3"]=[["dc1e87","B6","Adafruit SHTC3"],["92a57e","B5","Micro Mod Environmental"],["059954","B4","SparkFun CO2 Sensor - STC31 (Qwiic)"],["8ffae4","B4","SHTC3 Breakout"]];

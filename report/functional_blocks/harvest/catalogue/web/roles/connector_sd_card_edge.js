@@ -1,0 +1,1 @@
+peers["connector_sd_card_edge"]=[["b706f5","B3","SD Sniffer"],["60dc98","B2","Adafruit Pi SD Card Adapter"]];

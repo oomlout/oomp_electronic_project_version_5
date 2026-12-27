@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm6ds33"]=[["bd17f2","B6","Adfruit LSM6 DS33"],["09ee16","B11","Adafruit Feather n RF52840 Sense"],["60de65","B10","Adafruit CLUE n RF52840 Express"]];

@@ -1,0 +1,1 @@
+peers["analog_shunt_reference_tlvh431"]=[["9e6547","B2","Adafruit AD849x Thermo"]];

@@ -1,0 +1,47 @@
+12d373:
+  title: Adafruit LIS3MDL + LSM6DS33
+  family: stemma_qt
+  note: Two sensors share the translated bus. R1 biases both address lines and feeds the green LED.
+  check: Verify IC1, IC2 and R1 matches, both jumper states and the inferred C1 and C5 roles.
+  nodes:
+  - [connector/i2c/stemma_qt, Bus access, CONN3 CONN4 JP4, Two QT ports and JP4]
+  - [level_translation/mosfet/dual_i2c, Level shift, Q2 R3, Dual FET and pull-ups]
+  - [sensor/motion/magnetometer/lis3mdl, LIS3MDL, IC1 C4 C5, CAP and local bypass]
+  - [connector/header/mode, Sensor signals, JP1, Address and events]
+  - [indicator/status/power, Power light, D1 R1, Green LED and R1A]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U2 C2 C3 C1, Extra 100 nF at OUT, [AP2112K-3.3, 10uF, 10uF, 0.1uF]]
+  - [sensor/motion/imu/lsm6ds33, LSM6DS33, IC2, Accelerometer and gyro]
+  - [communication/handshake/dual_address, Address straps, R1 SJ1 SJ2, Two 10 kOhm pulls]
+  units:
+    4: {R1: [A]}
+    7: {R1: [B, C, D]}
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, Bus, SDA_3V, SCL_3V]
+  - [2, 3, DRDY / ADM, DRDY, ADM]
+  - [1, 5, VCC, VCC]
+  - [2, 6, Bus, SDA_3V, SCL_3V]
+  - [3, 7, Address, ADM, ADAG]
+  - [4, 5, 3.3 V, 3.3V]
+  - [5, 6, 3.3 V, 3.3V]
+  - [6, 7, ADAG, ADAG]
+  nested:
+    B2:
+    - {module: mosfet_bus_channel, label: Clock, refs: [Q2, R3], units: {Q2: [A], R3: [A, B]}, note: Q2A links SCL and SCL_3V with R3A to VCC and R3B to 3.3V.}
+    - {module: mosfet_bus_channel, label: Data, refs: [Q2, R3], units: {Q2: [B], R3: [C, D]}, note: Q2B links SDA and SDA_3V with R3C to VCC and R3D to 3.3V.}
+    B6:
+    - {module: linear_regulator_ap2112k, label: Regulator, refs: [U2, C2, C3], note: IN and EN share VCC with 10 uF on each rail.}
+    - {module: supply_bypass, label: Output bypass, refs: [C1], note: C1 shares the output branch with C3.}
+    B8:
+    - {module: address_strap, label: Magnetometer, refs: [SJ1, R1], units: {R1: [C]}, note: SJ1 to 3.3V and R1C to ground on ADM.}
+    - {module: address_strap, label: IMU, refs: [SJ2, R1], units: {R1: [B]}, note: SJ2 to 3.3V and R1B to ground on ADAG.}
+    - {module: unused_array_unit, label: Spare, refs: [R1], units: {R1: [D]}, note: R1 pads 4 and 5 have no assigned net.}
+  sheet_windows_mm:
+    B1: [35, 22, 274, 106]
+    B2: [111, 23, 208, 66]
+    B3: [69, 24, 171, 131]
+    B4: [32, 101, 76, 138]
+    B5: [94, 24, 111, 66]
+    B6: [21, 24, 85, 66]
+    B7: [73, 131, 156, 188]
+    B8: [30, 100, 79, 140]

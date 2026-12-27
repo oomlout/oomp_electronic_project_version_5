@@ -1,0 +1,1 @@
+peers["controller_module_mgm240p"]=[["c84430","B9","Thing Plus MGM240 P"]];

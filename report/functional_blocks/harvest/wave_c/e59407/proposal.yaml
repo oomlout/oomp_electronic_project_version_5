@@ -1,0 +1,26 @@
+e59407:
+  title: SparkFun Si7021 Breakout
+  family: breakout
+  note: JP1 connects directly to U1 at 0x40. SJ1 can link each 4.7 kOhm pull-up to the 3.3V net.
+  check: Verify U1 and both solder bridges. Sheet v10 gives VDD 1.9 to 3.6 V and I2C inputs up to VDD.
+  nodes:
+  - [connector/i2c/header, I2C header, JP1, 2.54 mm through holes, [4-pin I2C header]]
+  - [sensor/environmental/si7021, Si7021, U1 C2, Humidity and temperature]
+  - [communication/i2c/pullups, Bus pull-ups, R1 R2 SJ1, Dual 4.7 kOhm links, [4.7k, 4.7k, 3-pad dual paste]]
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, SDA / SCL, SDA, SCL]
+  nested:
+    B1:
+    - {module: pinout_header, label: Pinout JP1, refs: [JP1], note: 1 GND · 2 3.3V · 3 SDA · 4 SCL}
+    B2:
+    - {module: sensor_environmental, label: Sensor U1, refs: [U1], note: DATA on SDA and SCK on SCL. The sheet gives 7-bit address 0x40.}
+    - {module: power_supply_bypass, label: Bypass C2, refs: [C2], note: C2 spans 3.3V and GND beside U1. The 0.1 uF bypass role is inferred.}
+    B3:
+    - {module: bus_pullup, label: SDA pull-up, refs: [R1], note: R1.1 joins SDA and R1.2 reaches SJ1.3. Bridging pads 2 and 3 enables this pull-up.}
+    - {module: bus_pullup, label: SCL pull-up, refs: [R2], note: R2.1 joins SCL and R2.2 reaches SJ1.1. Bridging pads 1 and 2 enables this pull-up.}
+    - {module: dual_bridge, label: Solder link SJ1, refs: [SJ1], note: SJ1.2 carries 3.3V. Paste spans both gaps. Clear both sides to disable both pull-ups.}
+  sheet_windows_mm:
+    B1: [60, 76, 116, 123]
+    B2: [118, 90, 166, 144]
+    B3: [157, 70, 231, 133]

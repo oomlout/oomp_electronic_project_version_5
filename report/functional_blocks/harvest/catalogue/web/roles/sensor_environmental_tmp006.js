@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp006"]=[["0d90bf","B2","TMP006"],["2f1276","B2","TMP006 Breakout"]];

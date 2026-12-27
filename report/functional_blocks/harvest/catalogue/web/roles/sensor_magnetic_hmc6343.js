@@ -1,0 +1,1 @@
+peers["sensor_magnetic_hmc6343"]=[["7342c3","B2","Spark Fun HMC6343 Breakout"]];

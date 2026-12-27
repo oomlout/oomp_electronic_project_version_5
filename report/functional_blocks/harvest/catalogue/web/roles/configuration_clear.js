@@ -1,0 +1,1 @@
+peers["configuration_clear"]=[["bdc24b","B2","LTC4150 BOB"]];

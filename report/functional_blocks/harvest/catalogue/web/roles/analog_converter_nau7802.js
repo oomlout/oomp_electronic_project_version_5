@@ -1,0 +1,1 @@
+peers["analog_converter_nau7802"]=[["8afcd2","B1","Adafruit NAU7802 Breakout"],["53c111","B1","Qwiic Scale"]];

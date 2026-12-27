@@ -1,0 +1,1 @@
+peers["sensor_motion_lis3mdl"]=[["e84a77","B6","Adafruit LIS3 MDL"],["02dfe8","B6","Adafruit LIS3 MDL + LSM6 DSOX"],["130393","B6","LIS3 MDL + LSM6 DS3"],["7bcdbe","B5","Adafruit ISM330 DHCX + LIS3 MDL Feather Wing"],["d163ec","B5","Adafruit LIS3 MDL + LSM6 DSOX Feather Wing"],["09ee16","B10","Adafruit Feather n RF52840 Sense"],["60de65","B9","Adafruit CLUE n RF52840 Express"]];

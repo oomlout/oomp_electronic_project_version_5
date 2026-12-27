@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4200"]=[["abc78d","B6","Adafruit VCNL4200 Long Distance IR Sensor Breakout"]];

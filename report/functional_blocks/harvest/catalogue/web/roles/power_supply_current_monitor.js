@@ -1,0 +1,1 @@
+peers["power_supply_current_monitor"]=[["ee6433","B8","Adafruit LM73100 Ideal Diode Breakout"]];

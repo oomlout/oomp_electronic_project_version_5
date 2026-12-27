@@ -1,0 +1,1 @@
+peers["communication_uart_selector"]=[["499383","B1","Teensy 3 1 XBee Adapter"],["2528e1","B7","Spark Fun MIDI Shield"],["2528e1","B8","Spark Fun MIDI Shield"],["2528e1","B9","Spark Fun MIDI Shield"],["d68dc2","B8","Adafruit EZ Link Breakout"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm102b"]=[["37de09","B5","SparkFun Nitrogen Dioxide Gas Sensor - GM-102B (Qwiic)"]];

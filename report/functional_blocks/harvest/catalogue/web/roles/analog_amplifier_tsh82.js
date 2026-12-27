@@ -1,0 +1,1 @@
+peers["analog_amplifier_tsh82"]=[["0da52a","B4","TSH82 Configurable Op Amp Board"]];

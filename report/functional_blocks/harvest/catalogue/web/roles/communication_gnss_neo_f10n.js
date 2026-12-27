@@ -1,0 +1,1 @@
+peers["communication_gnss_neo_f10n"]=[["3053ef","B3","u-blox NEO-F10N"]];

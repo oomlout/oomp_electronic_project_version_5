@@ -1,0 +1,1 @@
+peers["programming_reset_series"]=[["87ed09","B19","Spark Fun u blox GNSS MAX M10 S"]];

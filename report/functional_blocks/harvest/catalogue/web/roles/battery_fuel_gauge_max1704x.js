@@ -1,0 +1,1 @@
+peers["battery_fuel_gauge_max1704x"]=[["67f5ca","B6","Spark Fun Lipo Fuel Gauge"]];

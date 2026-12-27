@@ -1,0 +1,1 @@
+peers["communication_rs232_max232"]=[["e73d07","B1","Spark Fun XBee Serial Explorer"]];

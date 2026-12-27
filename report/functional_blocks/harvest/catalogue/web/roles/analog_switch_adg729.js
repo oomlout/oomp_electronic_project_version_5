@@ -1,0 +1,1 @@
+peers["analog_switch_adg729"]=[["4fa532","B1","Adafruit ADG729 Dual 1 to 4 Analog Switch"]];

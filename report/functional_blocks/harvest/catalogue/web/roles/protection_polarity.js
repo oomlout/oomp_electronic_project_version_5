@@ -1,0 +1,1 @@
+peers["protection_polarity"]=[["b96645","B52","SparkFun Thing Plus - RP2350 (Ding and Dent)"],["69d444","B42","SparkFun Thing Plus - ESP32-C5"],["c6430b","B69","SparkFun Thing Plus - RA6M5"]];

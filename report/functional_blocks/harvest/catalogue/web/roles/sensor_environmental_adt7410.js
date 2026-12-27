@@ -1,0 +1,1 @@
+peers["sensor_environmental_adt7410"]=[["2bc9cd","B2","Adafruit ADT7410 I2 C Temperature Sensor"],["da5691","B4","Adafruit ADT7410 STEMMA QT"],["abc215","B5","Adafruit ADXL343 ADT7410 Featherwing"],["36cce0","B5","Adafruit ADXL343 ADT7410 Feather Wing"],["b20408","B8","Adafruit Py Portal"]];

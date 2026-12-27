@@ -1,0 +1,1 @@
+peers["sensor_optical_infrared_receiver"]=[["204662","B3","Adafruit TSMP96000 Code Learning IR Breakout"],["7e0ec4","B1","Adafruit TSSP77038 IR Demodulator Breakout"]];

@@ -1,0 +1,1 @@
+peers["level_translation_integrated_74ahct245"]=[["040a10","B2","Adafruit Feather RP2040 Scorpio"]];

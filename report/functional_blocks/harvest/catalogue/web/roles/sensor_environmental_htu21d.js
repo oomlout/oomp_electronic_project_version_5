@@ -1,0 +1,1 @@
+peers["sensor_environmental_htu21d"]=[["6d244f","B6","Spark Fun Photon Weather Shield"]];

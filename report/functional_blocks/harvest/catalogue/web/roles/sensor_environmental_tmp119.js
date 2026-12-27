@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp119"]=[["fde482","B4","Adafruit TMP119 Temperature Sensor"]];

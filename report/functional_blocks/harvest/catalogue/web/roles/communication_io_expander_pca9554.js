@@ -1,0 +1,1 @@
+peers["communication_io_expander_pca9554"]=[["d95f66","B10","Qwiic Directional Pad"],["a5b736","B10","Qwiic Navigation Switch"]];

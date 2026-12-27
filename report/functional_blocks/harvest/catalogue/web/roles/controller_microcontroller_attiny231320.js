@@ -1,0 +1,1 @@
+peers["controller_microcontroller_attiny231320"]=[["65e460","B6","AVR Pocket Programmer"]];

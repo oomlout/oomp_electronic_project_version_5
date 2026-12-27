@@ -1,0 +1,1 @@
+peers["communication_can_split_termination"]=[["468122","B1","Adafruit CAN Pal Breakout"]];

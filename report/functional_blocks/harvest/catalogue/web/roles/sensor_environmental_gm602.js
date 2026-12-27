@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm602"]=[["deffe6","B5","SparkFun Hydrogen Sulfide Gas Sensor - GM-602B (Qwiic)"]];

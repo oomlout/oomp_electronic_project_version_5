@@ -1,0 +1,1 @@
+peers["connector_picowbell"]=[["2174e1","B4","Adafruit Proto Pi Cowbell"],["1e011a","B4","Adafruit Proto Under Plate Pi Cow Bell"],["95be97","B12","Adafruit Proto Doubler Pi Cowbell"],["95be97","B13","Adafruit Proto Doubler Pi Cowbell"],["5d81ff","B8","Adafruit Terminal Pi Cowbell for Pico"]];

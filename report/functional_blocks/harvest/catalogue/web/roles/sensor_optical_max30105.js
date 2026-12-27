@@ -1,0 +1,1 @@
+peers["sensor_optical_max30105"]=[["7adc1c","B5","MAX30105 Breakout"]];

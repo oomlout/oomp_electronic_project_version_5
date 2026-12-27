@@ -1,0 +1,1 @@
+peers["communication_radio_rfm22"]=[["241808","B1","Spark Fun RF Transceiver RFM22 B"],["87cf11","B5","Spark Fun RFM22 SHield"]];

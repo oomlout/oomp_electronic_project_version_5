@@ -1,0 +1,1 @@
+peers["rf_antenna"]=[["bb6a49","B32","Adafruit QT Py ESP32 C3"],["6a76ad","B37","Adafruit QT Py ESP32 S2"],["3a8b43","B34","Adafruit QT Py ESP32 S3"],["1832cb","B41","ATmega128 RFA1 Dev Board"],["c48b8c","B48","ESP8266 Thing Dev"],["f32cdc","B48","ESP8266 Thing Dev 4 H"],["73e883","B70","Spark Fun Blynk Board ESP8266"]];

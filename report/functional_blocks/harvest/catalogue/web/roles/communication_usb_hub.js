@@ -1,0 +1,1 @@
+peers["communication_usb_hub"]=[["01de2e","B125","Spark Fun RTK EVK"],["d0f9d9","B82","Spark Fun RTK Facet L Band Main"],["5a96a5","B71","Spark Fun RTK Facet Main"],["1eab69","B49","Adafruit Fruit Jam"]];

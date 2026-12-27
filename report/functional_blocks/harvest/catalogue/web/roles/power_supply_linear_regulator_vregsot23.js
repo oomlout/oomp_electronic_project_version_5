@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_vregsot23"]=[["10c146","B3","APDS 9960"],["95a41b","B2","VCNL4000"],["aa717a","B5","SGP30"],["db9d54","B5","Adafruit Pi Cowbell Camera Breakout"],["db9d54","B6","Adafruit Pi Cowbell Camera Breakout"],["5cbddb","B3","Adafruit Sharp Memory Display"],["34505c","B4","128x64 Mono OLED PCB v2"],["a893dc","B7","Adafruit Sparkle Motion WLED Friend"]];

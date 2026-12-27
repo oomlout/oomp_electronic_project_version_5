@@ -1,0 +1,1 @@
+peers["sensor_motion_adxl377"]=[["345eb1","B1","Adafruit ADXL377"],["3c068a","B1","ADXL377 Breakout"]];

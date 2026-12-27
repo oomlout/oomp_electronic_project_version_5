@@ -30,7 +30,7 @@ def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):
     schematic.write_text('(kicad_sch (version 20240108) (uuid changed))')
     assert not runner.match_is_current(board, runner.FileHashes())
     schematic.write_text('(kicad_sch (version 20240108))')
-    old_index = runner.COMPONENT_PARTS.parent/'matching_index.json'
+    old_index = runner.COMPONENT_INDEX
     files = runner.FileHashes()
     get = files.get
     monkeypatch.setattr(files, 'get', lambda path: 'changed' if path == old_index else get(path))

@@ -1,0 +1,1 @@
+peers["connector_usb_type_c_dual_rd"]=[["aa39e5","B1","Adafruit CP2102N Friend"],["d44969","B1","Serial Basic CH340C"]];

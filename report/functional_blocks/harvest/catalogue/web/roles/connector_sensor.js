@@ -1,0 +1,1 @@
+peers["connector_sensor"]=[["9c2947","B4","H2 Oh No"],["dd9bc6","B1","Simple Fire Sensor easyC"],["b247a9","B1","Simple Fire Sensor qwiic"],["e75939","B1","Simple Light Sensor easyC"],["90b2e4","B1","Simple Light Sensor qwiic"],["c9afe0","B3","Spark Fun Thermocouple Breakout"],["8b1f35","B7","Spark Fun Qwiic Thermocouple Amplifier PCC"]];

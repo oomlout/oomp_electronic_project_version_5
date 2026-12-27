@@ -1,0 +1,1337 @@
+wave: wave_a
+short: d42e21
+project_id: oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current
+worker: board_harvester
+status: proposed
+stage: handoff
+inputs:
+  source_manifest: config/part_details/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/original/source_manifest.yaml
+  manifest_sha256: ba189955709ad73d2a3023fe2db37f5b3db78c375322afcf1f0f2d57341669ca
+  source_hashes_verified: true
+  schematic_sha256: 49cff61be08fc405223e0673113f772d92573d1949607b13712f3df9890a771f
+  pcb_sha256: e3b9dcf14a7bf447248275dcd9f9d625d83a41926038486c45d036738f5cfc3e
+  generator_revision: boards/functional_blocks/analysis/working.py sha256 31be1b45054082be0986d0538cf1acf736a10f9889aa0757faae87b0034ea61a
+  authored_config_sha256: b4084bcf7738b38f5c0df76f15c2f5857d1f02014aa5ea903b83b678bf8e23de
+  bom_sha256: 2c348ad8b1d953a77f209d6f9fdc77bb2864060f81ecd65b093ae96a430c622a
+  manifest: config/part_details/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/original/source_manifest.yaml
+  upstream_commit: null
+  board_markings: []
+  netlist_sha256: bebb183412f5dcdf4b7bf0a2680fc0332d10c247ff21ca4f1175b836e070a047
+  routing_sha256: ab8ea170196cb5f486059516067b171a45bfee8c8bfdb785e82ea368dd53c4cf
+  sheet_sha256: 5e199254c0a05dba838a3ad91982c0ab2ec86ddbee0b26bb34a2dc1cd03f3604
+  layers_manifest_sha256: fd88f548c8f97acf62778f0b2c571851f0e5357999275404689e47a072bbea92
+  routing_summary_sha256: c4e7acfcf1c28dea969bf362d58d67cd405ed56e7e61b2074d7983f3efd31bdc
+  source_files:
+    working.brd: 5350b708120829359f5dbdaf7bc8199db11b2173e354eeeb18454ea0d0c0b3aa
+    working.sch: 1a763e2821e5c26c7cb84206d578d57e81035cc3d28a90c1fe3c27f8f12a5c2f
+attempts:
+- at_utc: '2026-12-26T19:49:59.986377+00:00'
+  stage: intake
+  elapsed_seconds: 42.24
+  mode: first_run
+  action: Read survey row, complete definition and original manifest. Ran .venv Python boards.functional_blocks.analysis.working.source(board).
+  outcome: No prior notes. Template copied. Both original hashes, cached manifests, PCB and schematic hashes and
+    BOM references passed.
+  reason: ''
+  artifacts: []
+- at_utc: '2026-12-26T19:51:38.217447+00:00'
+  stage: partition
+  elapsed_seconds: 98.231
+  mode: first_run
+  action: Resolved short ID uniquely in build/mcp/catalog.json. Read BOM and netlist. Viewed page 1 via pdftoppm
+    -singlefile -scale-to 1500 -png and F.Cu, B.Cu, B.Silkscreen. Verified layers.json digests and matches by (reference,
+    pad) per named net against Eagle contactref and cached PCB. Ran boards.functional_blocks.analysis.working.analyze(board,
+    spec) with proposal.yaml and compared signatures to functional_block_parts/index.yaml.
+  outcome: Six blocks and six valid diagram links. All 64 pins partitioned, 59 named through 11 nets with one name
+    change, four unassigned mounting tabs and one generated no-connect. All named sets equal. 14 of 15 physical
+    parts matched, SJ1 outside BOM. B2/B4 match 6afc22 circuits only.
+  reason: ''
+  artifacts: &id001
+  - report/functional_blocks/harvest/wave_a/d42e21/notes.yaml
+  - report/functional_blocks/harvest/wave_a/d42e21/proposal.yaml
+- at_utc: '2026-12-26T19:52:14.531740+00:00'
+  stage: original_schematic
+  elapsed_seconds: 36.314
+  mode: first_run
+  action: Parsed each original Eagle pinref through the deviceset connect mapping, splitting multi-pad connects.
+    Checked membership against the prior three terminal sets. Ran nested.working.children on analyzed nodes. Inspected
+    6afc22 ports and 3.3V pad locations.
+  outcome: Original schematic agrees on all 59 named pins including both IC1 ground pads. Three pinout children
+    and LED series role. B2 and B4 local terminal sets equivalent under clock and data rename.
+  reason: ''
+  artifacts: []
+- at_utc: '2026-12-26T19:53:11.128531+00:00'
+  stage: interpretation
+  elapsed_seconds: 56.597
+  mode: first_run
+  action: Recorded evidence keys and alternative assignments, cross-checked named rail pad distances against F.Cu
+    features.
+  outcome: C1 attribution proposed by placement. Address, component and ground-fill uncertainties remain.
+  reason: ''
+  artifacts: []
+- at_utc: '2026-12-26T19:53:25.229877+00:00'
+  stage: handoff
+  elapsed_seconds: 14.101
+  mode: cached_rerun
+  action: Unchanged .venv Python analyze, compare Eagle pinref and contactref with cached netlist and pad nets,
+    layer hashes, nested roles, proposal fingerprint, evidence files and saved membership.
+  outcome: Passed. Timed repeat from catalog lookup through analyze and final assertions took 1.026 seconds. Stage
+    duration includes preparing this repeat.
+  reason: ''
+  artifacts: *id001
+evidence:
+- key: E1
+  file: config/part_details/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/original/working.sch
+  location: Sheet 1, pinref and deviceset connect by gate, all electrical references
+  observation: Eleven named nets. IC1 GND is one library pin spanning pads 1 and 7. Expanded contacts agree with
+    the original board and both normalized views.
+- key: E2
+  file: config/part_details/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/original/working.brd
+  location: board/signals/contactref and layer 22 text
+  observation: 59 connected pads. Back legend says Default I2C Addr 0x77 and labels the strap Addr. Actual solder
+    state unknown.
+- key: E3
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Original-converted sheet 1, units and pads detailed in electrical_membership
+  observation: One sheet with no export warnings. 20 symbols include four pinless features. 60 exported terminals
+    include one generated U2.4 no-connect. Four QT mounting tabs have null assignments and still count toward the
+    64-pin partition.
+- key: E4
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1 A5-A6 and B1, CONN3, CONN4 and JP1 unit A
+  observation: Both QT ports use 1 GND, 2 VCC, 3 SDI/SDA, 4 SCK/SCL. JP1 uses 1 VCC, 2 3.3V, 3 GND, 4 SCK/SCL, 5
+    SDO/ADR, 6 SDI/SDA, 7 CS. Connector units B and C are the MT1 and MT2 tabs.
+- key: E5
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1 A3-A4 and C3, Q2 A/B, R3 A-D, IC1 A
+  observation: Q2.A drain 6 SCK/SCL and source 1 SCK_3V to IC1.4. Q2.B drain 3 SDI/SDA and source 4 SDI_3V to IC1.3.
+    Gates 2 and 5 on 3.3V. R3.A 1-8 and C 3-6 pull host clock and data to VCC. R3.B 2-7 and D 4-5 pull sensor clock
+    and data to 3.3V. Each element marked 10K.
+- key: E6
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1 A1-A2 and C3, U2, C1-C3, IC1, unit A
+  observation: AP2112K-3.3 IN 1 and EN 3 on VCC, 2 GND, 5 OUT on 3.3V. C2.1 VCC, C3.1 3.3V, both 10uF. C1.1 3.3V
+    0.1uF in the power supply box. All pad 2 returns GND. IC1.6 VDDIO and IC1.8 VDD on 3.3V.
+- key: E7
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1 A2, D1 and R1, unit A
+  observation: 3.3V to R1.1, R1.2 to D1.A, D1.C GND. 10K, GREEN. Net-(D1-PadA) maps exactly to board N$1.
+- key: E8
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1 B5-C6, IC1, D2, R4, R5, SJ1, unit A
+  observation: JP1.7 CS to D2.C. D2.A on CS_3V with IC1.2 and R5.1. R5.2 3.3V. IC1.5 and JP1.5 share SDO/ADR with
+    R4.1 and SJ1.1. R4.2 3.3V and SJ1.2 GND. R4 and R5 both 10K. D2 value 1N4148.
+- key: E9
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/features.json.gz
+  location: F.Cu pad centres, mm from upper left outline
+  observation: C1.1 at (10.033, 8.0146) lies about 1.50 mm from IC1.8 (11.5, 7.69) and 3.26 mm from U2.5 (6.797,
+    7.5899). These are straight-line separations.
+- key: E10
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/layers/F.Cu.png
+  location: Front projection
+  observation: Front assembly includes IC1, C1, Q2, R3 and U2. The 3.3V traces are on this face.
+- key: E11
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/layers/B.Cu.png
+  location: Back copper in front projection
+  observation: Separated arrow-shaped SJ1 pads below IC1. No assumption about fitted solder or ground fill.
+- key: E12
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/mcp_assets/routing.json
+  location: Summary and nets, see routed_nets
+  observation: 158 tracks totaling 229.44893 mm across F.Cu and B.Cu, 15 vias. GND has two zones, saved fill warning.
+    Distances are branch sums, excluding vertical vias and zone paths. Continuity unverified.
+- key: E13
+  file: parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/presentation/bom.csv
+  location: All 15 rows
+  observation: Only IC1 has neither an accepted match nor a candidate. Q2 has a generic dual N-channel match. SJ1
+    is a copper feature outside the BOM.
+- key: E14
+  file: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+  location: 6afc22 B1-B6 and comparison keys in functional_block_parts/index.yaml
+  observation: B2 clock and data share identical Q2 and R3 numbered connections under renamed nets. B4 regulator,
+    enable and 10uF pair identical. Both placements differ. 6afc22 grounds the QT tabs, has a six-pin JP1, split
+    R1 and LED link, and names ADXL343 on an ADXL345 board.
+decisions:
+- key: D1
+  proposal: B1 two QT sockets with JP1. Derive three separate pinout children.
+  evidence:
+  - E3
+  - E4
+  - E14
+  alternatives:
+  - Independent JP1 block
+  rationale: All three expose the same clock and data nets. The seven-pin header is distinct from both QT sockets
+    and from the six-pin example.
+- key: D2
+  proposal: B2 and B4 reuse 6afc22 designs with new placements.
+  evidence:
+  - E5
+  - E6
+  - E9
+  - E14
+  alternatives:
+  - Separate source-specific designs
+  rationale: Selection, pin grouping and numbered circuit match for each. Changed coordinates alone do not split
+    a design.
+- key: D3
+  proposal: B3 IC1 with C1 as local bypass.
+  evidence:
+  - E6
+  - E9
+  - E10
+  - E13
+  alternatives:
+  - Keep C1 with the supply as drawn
+  rationale: Closest 3.3V supply pad belongs to IC1. C2 and C3 already flank U2. Capacitor ownership remains an
+    interpretation.
+- key: D4
+  proposal: B5 direct power light with nested D1 and R1.
+  evidence:
+  - E7
+  - E14
+  alternatives:
+  - Reuse LED link example
+  rationale: No jumper in this LED branch. R1 is a discrete resistor.
+- key: D5
+  proposal: B6 chip select diode and pull-up, address bias and strap.
+  evidence:
+  - E2
+  - E8
+  - E11
+  alternatives:
+  - Separate CS and address roles within B6
+  rationale: Both configure IC1 mode or address. JP1 belongs to B1. SJ1 affects SDO/ADR only.
+pattern_proposals:
+- id: board_pattern_sensor_breakout_i2c_adafruit
+  board: d42e21
+  title: Adafruit BME680
+  note: CONN3 and CONN4 share clock and data with JP1 on the VCC side. Q2 translates both signals to the 3.3 V side
+    at IC1.
+  components:
+    IC1: BME680
+    CONN3: STEMMA_I2C_QT
+    CONN4: STEMMA_I2C_QT
+    Q2: BSS138
+  connections:
+    SCK/SCL:
+    - CONN3
+    - CONN4
+    - JP1
+    - Q2
+    SDI/SDA:
+    - CONN3
+    - CONN4
+    - JP1
+    - Q2
+    SCK_3V:
+    - Q2
+    - IC1
+    SDI_3V:
+    - Q2
+    - IC1
+block_proposals:
+- id: B1
+  category_path: connector/i2c/stemma_qt
+  primary: CONN3
+  supporting:
+  - CONN4
+  - JP1
+  role_values:
+  - STEMMA_I2C_QT
+  - STEMMA_I2C_QT
+  - HEADER-1X770MIL
+  terminals:
+    GND:
+    - CONN3.1
+    - CONN4.1
+    - JP1.3
+    SCK/SCL:
+    - CONN3.4
+    - CONN4.4
+    - JP1.4
+    SDI/SDA:
+    - CONN3.3
+    - CONN4.3
+    - JP1.6
+    VCC:
+    - CONN3.2
+    - CONN4.2
+    - JP1.1
+    3.3V:
+    - JP1.2
+    CS:
+    - JP1.7
+    SDO/ADR:
+    - JP1.5
+  ports:
+    GND:
+    - B3
+    - B4
+    - B5
+    - B6
+    SCK/SCL:
+    - B2
+    SDI/SDA:
+    - B2
+    VCC:
+    - B2
+    - B4
+    3.3V:
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+    CS:
+    - B6
+    SDO/ADR:
+    - B3
+    - B6
+  signatures:
+    topology: b91f2e46505061fc
+    selection: bdd6f078b513809d
+    circuit: a3a290e304c940c2
+    resistor_symmetric: a3a290e304c940c2
+    placement: 0a0b096863cd2174
+- id: B2
+  category_path: level_translation/mosfet/dual_i2c
+  primary: Q2
+  supporting:
+  - R3
+  role_values:
+  - BSS138
+  - 10K
+  terminals:
+    3.3V:
+    - Q2.2
+    - Q2.5
+    - R3.2
+    - R3.4
+    SCK/SCL:
+    - Q2.6
+    - R3.8
+    SCK_3V:
+    - Q2.1
+    - R3.7
+    SDI/SDA:
+    - Q2.3
+    - R3.6
+    SDI_3V:
+    - Q2.4
+    - R3.5
+    VCC:
+    - R3.1
+    - R3.3
+  ports:
+    3.3V:
+    - B1
+    - B3
+    - B4
+    - B5
+    - B6
+    SCK/SCL:
+    - B1
+    SCK_3V:
+    - B3
+    SDI/SDA:
+    - B1
+    SDI_3V:
+    - B3
+    VCC:
+    - B1
+    - B4
+  signatures:
+    topology: 541ff3a6430c403d
+    selection: 5d57119aec2f25be
+    circuit: d9dada724857581f
+    resistor_symmetric: d9dada724857581f
+    placement: c83d54664d70ac55
+- id: B3
+  category_path: sensor/environmental/bme680
+  primary: IC1
+  supporting:
+  - C1
+  role_values:
+  - BME680
+  - 0.1uF
+  terminals:
+    3.3V:
+    - IC1.6
+    - IC1.8
+    - C1.1
+    CS_3V:
+    - IC1.2
+    GND:
+    - IC1.1
+    - IC1.7
+    - C1.2
+    SCK_3V:
+    - IC1.4
+    SDI_3V:
+    - IC1.3
+    SDO/ADR:
+    - IC1.5
+  ports:
+    3.3V:
+    - B1
+    - B2
+    - B4
+    - B5
+    - B6
+    CS_3V:
+    - B6
+    GND:
+    - B1
+    - B4
+    - B5
+    - B6
+    SCK_3V:
+    - B2
+    SDI_3V:
+    - B2
+    SDO/ADR:
+    - B1
+    - B6
+  signatures:
+    topology: 69ec4dd3a6a912ff
+    selection: bd4b8f816a326670
+    circuit: d01082a92ee2d7ac
+    resistor_symmetric: d01082a92ee2d7ac
+    placement: 172913bf2cc5f729
+- id: B4
+  category_path: power_supply/linear_regulator/3_3_volt/ap2112k
+  primary: U2
+  supporting:
+  - C2
+  - C3
+  role_values:
+  - AP2112K-3.3
+  - 10uF
+  - 10uF
+  terminals:
+    3.3V:
+    - U2.5
+    - C3.1
+    GND:
+    - U2.2
+    - C2.2
+    - C3.2
+    VCC:
+    - U2.1
+    - U2.3
+    - C2.1
+  ports:
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B5
+    - B6
+    GND:
+    - B1
+    - B3
+    - B5
+    - B6
+    VCC:
+    - B1
+    - B2
+  signatures:
+    topology: 2427b1727e0cf00d
+    selection: aedae48ef304b268
+    circuit: e3421d849bccc305
+    resistor_symmetric: e3421d849bccc305
+    placement: 4ce13de9b1deed95
+- id: B5
+  category_path: indicator/status/power
+  primary: D1
+  supporting:
+  - R1
+  role_values:
+  - GREEN
+  - 10K
+  terminals:
+    GND:
+    - D1.C
+    Net-(D1-PadA):
+    - D1.A
+    - R1.2
+    3.3V:
+    - R1.1
+  ports:
+    GND:
+    - B1
+    - B3
+    - B4
+    - B6
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B6
+  signatures:
+    topology: fadcfb484827a481
+    selection: ccbccb129c2b1c67
+    circuit: 922496f90e90f427
+    resistor_symmetric: c823b711fc37c1a0
+    placement: 7e5498b34600a6ae
+- id: B6
+  category_path: communication/handshake/cs_address
+  primary: D2
+  supporting:
+  - R5
+  - R4
+  - SJ1
+  role_values:
+  - 1N4148
+  - 10K
+  - 10K
+  - SOLDERJUMPER
+  terminals:
+    CS:
+    - D2.C
+    CS_3V:
+    - D2.A
+    - R5.1
+    3.3V:
+    - R5.2
+    - R4.2
+    SDO/ADR:
+    - R4.1
+    - SJ1.1
+    GND:
+    - SJ1.2
+  ports:
+    CS:
+    - B1
+    CS_3V:
+    - B3
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+    SDO/ADR:
+    - B1
+    - B3
+    GND:
+    - B1
+    - B3
+    - B4
+    - B5
+  signatures:
+    topology: d06c5b16a5179e33
+    selection: c6459a0dbb159238
+    circuit: b5a87b1a672a4684
+    resistor_symmetric: 17868badd23d6616
+    placement: b7f9b51182ef9959
+reuse_candidates:
+- block: B2
+  part: functional_block_level_translation_mosfet_dual_i2c_adafruit_stemma_qt_adaf_1231
+  comparison_board: 6afc22
+  same_numbered_circuit: true
+  placement_changed: true
+- block: B4
+  part: functional_block_power_supply_linear_regulator_3_3_volt_ap2112k_adafruit_stemma_qt_adaf_1231
+  comparison_board: 6afc22
+  same_numbered_circuit: true
+  placement_changed: true
+unassigned_pins: []
+missing_components:
+- reference: IC1
+  value: BME680
+  footprint: working-import-fps:BME680
+  candidate_id: null
+  impact: OOMP linkage missing. Named symbol and source contacts support tracing the sensor.
+questions:
+- issue: Is C1 dedicated to IC1?
+  evidence:
+  - E6
+  - E9
+  impact: Changes B3 and B4 membership and reuse.
+  owner: independent reviewer
+  next_check: Check pad spacing and supply box against source before merging.
+- issue: Is SJ1 bridged on an assembled board?
+  evidence:
+  - E2
+  - E8
+  - E11
+  impact: Strapping can change the address.
+  owner: independent reviewer
+  next_check: Retain nominal 0x77 legend only until actual assembly evidence exists.
+- issue: Exact IC1 library record and Q2 manufacturer suffix unknown.
+  evidence:
+  - E13
+  impact: Limits component selection and procurement.
+  owner: independent reviewer
+  next_check: Reconcile package, pin map and accepted part records separately.
+- issue: No upstream commit, VCC compatibility test or saved zone fill.
+  evidence:
+  - E1
+  - E2
+  - E12
+  impact: No historical revision, safety or continuity claim.
+  owner: independent reviewer
+  next_check: Cite the archive hashes and master/current label. Keep operating limits and hardware review open.
+reviews: []
+artifacts: *id001
+lessons:
+- Run source(board) before analyze(board, spec). Verify layers.json and compare all contact sets separately because
+  source validates pad presence but does not enforce net equivalence.
+- Split whitespace-separated Eagle connect pad lists before comparing membership. One BME680 ground symbol represents
+  two pads.
+- Count netted, generated no-connect and null tabs separately. Check each mounting tab before copying a connector
+  from another board.
+- Record whether a bypass decision follows the sheet group or local supply pad placement. Compare supply pads rather
+  than component centroids.
+- Read nested pin numbers before naming the connector. A grouped QT block includes a seven-pin header.
+next_action: Independent reviewer to trace rails, bus, C1 and straps. Lead to resolve IDs, integrate and check generated
+  drawings. No hardware approval.
+started_utc: '2026-12-26T19:49:17.7459367+00:00'
+catalogue:
+  short: d42e21
+  title: Adafruit BME680
+  revision: current
+  owner: adafruit
+  id: oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current
+terminal_count: 64
+netted_terminal_count: 59
+ignored_symbols:
+  FID3: FIDUCIAL_1MM
+  FID4: FIDUCIAL_1MM
+  U$1: MOUNTINGHOLE2.5
+  U$17: MOUNTINGHOLE2.5
+ignored_mechanical:
+- UNK_HOLE_0
+- UNK_HOLE_1
+routed_nets:
+- net: 3.3V
+  length_mm: 55.693208
+  layers_mm:
+    F.Cu: 55.693208
+  widths_mm:
+  - 0.3048
+  - 0.4064
+  segments: 44
+  arcs: 0
+  vias: 0
+  pads: 13
+  zones: 0
+- net: VCC
+  length_mm: 44.177164
+  layers_mm:
+    B.Cu: 17.590581
+    F.Cu: 26.586583
+  widths_mm:
+  - 0.3048
+  - 0.4064
+  segments: 28
+  arcs: 0
+  vias: 2
+  pads: 8
+  zones: 0
+- net: SCK/SCL
+  length_mm: 38.77317
+  layers_mm:
+    B.Cu: 27.948384
+    F.Cu: 10.824786
+  widths_mm:
+  - 0.254
+  segments: 18
+  arcs: 0
+  vias: 2
+  pads: 5
+  zones: 0
+- net: SDI/SDA
+  length_mm: 30.096121
+  layers_mm:
+    B.Cu: 16.464978
+    F.Cu: 13.631143
+  widths_mm:
+  - 0.254
+  segments: 18
+  arcs: 0
+  vias: 1
+  pads: 5
+  zones: 0
+- net: CS
+  length_mm: 20.42302
+  layers_mm:
+    B.Cu: 18.911784
+    F.Cu: 1.511236
+  widths_mm:
+  - 0.254
+  segments: 7
+  arcs: 0
+  vias: 1
+  pads: 2
+  zones: 0
+- net: SDO/ADR
+  length_mm: 12.657389
+  layers_mm:
+    B.Cu: 1.539782
+    F.Cu: 11.117607
+  widths_mm:
+  - 0.254
+  segments: 12
+  arcs: 0
+  vias: 1
+  pads: 4
+  zones: 0
+- net: SCK_3V
+  length_mm: 10.258046
+  layers_mm:
+    B.Cu: 6.76358
+    F.Cu: 3.494466
+  widths_mm:
+  - 0.254
+  segments: 11
+  arcs: 0
+  vias: 3
+  pads: 3
+  zones: 0
+- net: CS_3V
+  length_mm: 8.861233
+  layers_mm:
+    F.Cu: 8.861233
+  widths_mm:
+  - 0.254
+  segments: 8
+  arcs: 0
+  vias: 0
+  pads: 3
+  zones: 0
+- net: SDI_3V
+  length_mm: 4.6597
+  layers_mm:
+    F.Cu: 4.6597
+  widths_mm:
+  - 0.254
+  segments: 8
+  arcs: 0
+  vias: 0
+  pads: 3
+  zones: 0
+- net: GND
+  length_mm: 2.163193
+  layers_mm:
+    F.Cu: 2.163193
+  widths_mm:
+  - 0.4064
+  segments: 2
+  arcs: 0
+  vias: 5
+  pads: 11
+  zones: 2
+- net: N$1
+  length_mm: 1.686687
+  layers_mm:
+    F.Cu: 1.686687
+  widths_mm:
+  - 0.254
+  segments: 2
+  arcs: 0
+  vias: 0
+  pads: 2
+  zones: 0
+- net: ''
+  length_mm: 0
+  layers_mm: {}
+  widths_mm: []
+  segments: 0
+  arcs: 0
+  vias: 0
+  pads: 9
+  zones: 0
+routing_method: Planar centreline sum of saved segments and circular arcs, including branches. Excludes vertical
+  via distance, pad interiors and zone paths. Not an endpoint distance, connectivity test, delay or impedance estimate.
+  Coordinates are KiCad mm, Y down.
+routing_warnings:
+- A copper zone has no saved fill; refill in KiCad to display it.
+electrical_membership:
+  C1:
+    A.1:
+      name: '1'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.2:
+      name: '2'
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+  C2:
+    A.2:
+      name: '2'
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.1:
+      name: '1'
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+  C3:
+    A.1:
+      name: '1'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.2:
+      name: '2'
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+  CONN3:
+    A.1:
+      name: GND
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.4:
+      name: SCL
+      net: SCK/SCL
+      pcb:
+      - SCK/SCL
+      layers:
+      - F.Cu
+    A.3:
+      name: SDA
+      net: SDI/SDA
+      pcb:
+      - SDI/SDA
+      layers:
+      - F.Cu
+    A.2:
+      name: V+
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+    B.MT1:
+      name: MT
+      net: null
+      pcb: []
+      layers:
+      - F.Cu
+    C.MT2:
+      name: MT
+      net: null
+      pcb: []
+      layers:
+      - F.Cu
+  CONN4:
+    A.1:
+      name: GND
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.4:
+      name: SCL
+      net: SCK/SCL
+      pcb:
+      - SCK/SCL
+      layers:
+      - F.Cu
+    A.3:
+      name: SDA
+      net: SDI/SDA
+      pcb:
+      - SDI/SDA
+      layers:
+      - F.Cu
+    A.2:
+      name: V+
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+    B.MT1:
+      name: MT
+      net: null
+      pcb: []
+      layers:
+      - F.Cu
+    C.MT2:
+      name: MT
+      net: null
+      pcb: []
+      layers:
+      - F.Cu
+  D1:
+    A.C:
+      name: C
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.A:
+      name: A
+      net: Net-(D1-PadA)
+      pcb:
+      - N$1
+      layers:
+      - F.Cu
+  D2:
+    A.C:
+      name: C
+      net: CS
+      pcb:
+      - CS
+      layers:
+      - F.Cu
+    A.A:
+      name: A
+      net: CS_3V
+      pcb:
+      - CS_3V
+      layers:
+      - F.Cu
+  IC1:
+    A.6:
+      name: VDDIO
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.8:
+      name: VDD
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.2:
+      name: CSB
+      net: CS_3V
+      pcb:
+      - CS_3V
+      layers:
+      - F.Cu
+    A.1:
+      name: GND
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.7:
+      name: GND
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.4:
+      name: SCK
+      net: SCK_3V
+      pcb:
+      - SCK_3V
+      layers:
+      - F.Cu
+    A.3:
+      name: SDI
+      net: SDI_3V
+      pcb:
+      - SDI_3V
+      layers:
+      - F.Cu
+    A.5:
+      name: SDO
+      net: SDO/ADR
+      pcb:
+      - SDO/ADR
+      layers:
+      - F.Cu
+  JP1:
+    A.2:
+      name: '2'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+      - B.Cu
+    A.7:
+      name: '7'
+      net: CS
+      pcb:
+      - CS
+      layers:
+      - F.Cu
+      - B.Cu
+    A.3:
+      name: '3'
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+      - B.Cu
+    A.4:
+      name: '4'
+      net: SCK/SCL
+      pcb:
+      - SCK/SCL
+      layers:
+      - F.Cu
+      - B.Cu
+    A.6:
+      name: '6'
+      net: SDI/SDA
+      pcb:
+      - SDI/SDA
+      layers:
+      - F.Cu
+      - B.Cu
+    A.5:
+      name: '5'
+      net: SDO/ADR
+      pcb:
+      - SDO/ADR
+      layers:
+      - F.Cu
+      - B.Cu
+    A.1:
+      name: '1'
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+      - B.Cu
+  Q2:
+    A.2:
+      name: G
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    B.5:
+      name: G
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.6:
+      name: D
+      net: SCK/SCL
+      pcb:
+      - SCK/SCL
+      layers:
+      - F.Cu
+    A.1:
+      name: S
+      net: SCK_3V
+      pcb:
+      - SCK_3V
+      layers:
+      - F.Cu
+    B.3:
+      name: D
+      net: SDI/SDA
+      pcb:
+      - SDI/SDA
+      layers:
+      - F.Cu
+    B.4:
+      name: S
+      net: SDI_3V
+      pcb:
+      - SDI_3V
+      layers:
+      - F.Cu
+  R1:
+    A.1:
+      name: '1'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.2:
+      name: '2'
+      net: Net-(D1-PadA)
+      pcb:
+      - N$1
+      layers:
+      - F.Cu
+  R3:
+    B.2:
+      name: '1'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    D.4:
+      name: '1'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.8:
+      name: '2'
+      net: SCK/SCL
+      pcb:
+      - SCK/SCL
+      layers:
+      - F.Cu
+    B.7:
+      name: '2'
+      net: SCK_3V
+      pcb:
+      - SCK_3V
+      layers:
+      - F.Cu
+    C.6:
+      name: '2'
+      net: SDI/SDA
+      pcb:
+      - SDI/SDA
+      layers:
+      - F.Cu
+    D.5:
+      name: '2'
+      net: SDI_3V
+      pcb:
+      - SDI_3V
+      layers:
+      - F.Cu
+    A.1:
+      name: '1'
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+    C.3:
+      name: '1'
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+  R4:
+    A.2:
+      name: '2'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.1:
+      name: '1'
+      net: SDO/ADR
+      pcb:
+      - SDO/ADR
+      layers:
+      - F.Cu
+  R5:
+    A.2:
+      name: '2'
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.1:
+      name: '1'
+      net: CS_3V
+      pcb:
+      - CS_3V
+      layers:
+      - F.Cu
+  SJ1:
+    A.2:
+      name: '2'
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - B.Cu
+    A.1:
+      name: '1'
+      net: SDO/ADR
+      pcb:
+      - SDO/ADR
+      layers:
+      - B.Cu
+  U2:
+    A.5:
+      name: OUT
+      net: 3.3V
+      pcb:
+      - 3.3V
+      layers:
+      - F.Cu
+    A.2:
+      name: GND
+      net: GND
+      pcb:
+      - GND
+      layers:
+      - F.Cu
+    A.1:
+      name: IN
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+    A.3:
+      name: EN
+      net: VCC
+      pcb:
+      - VCC
+      layers:
+      - F.Cu
+    A.4:
+      name: P4
+      net: unconnected-(U2-P4-Pad4)
+      pcb: []
+      layers:
+      - F.Cu
+component_status:
+  C1:
+    value: 0.1uF
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate_id: null
+  C2:
+    value: 10uF
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate_id: null
+  C3:
+    value: 10uF
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate_id: null
+  CONN3:
+    value: STEMMA_I2C_QT
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+  CONN4:
+    value: STEMMA_I2C_QT
+    status: matched
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+  D1:
+    value: GREEN
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate_id: null
+  D2:
+    value: 1N4148
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate_id: null
+  IC1:
+    value: BME680
+    status: unmatched
+    oomp_id: null
+    candidate_id: null
+  JP1:
+    value: ''
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate_id: null
+  Q2:
+    value: BSS138
+    status: matched
+    oomp_id: electronic_transistor_sot_363_6_mosfet_n_channel_dual
+    candidate_id: null
+  R1:
+    value: 10K
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+  R3:
+    value: 10K
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin
+    candidate_id: null
+  R4:
+    value: 10K
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+  R5:
+    value: 10K
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+  SJ1:
+    value: SOLDERJUMPER
+    status: non_bom
+    oomp_id: null
+    candidate_id: null
+  U2:
+    value: AP2112K-3.3
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate_id: null
+proposal_sha256: 4201feed40b624832beef533303f6123a64aac3c2dc1443a2b3a5d3cd6c1305a
+nested_roles:
+  B1:
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic CONN3
+    refs:
+    - CONN3
+    note: 1 GND · 2 VCC · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic CONN4
+    refs:
+    - CONN4
+    note: 1 GND · 2 VCC · 3 SDI/SDA · 4 SCK/SCL
+  - module: pinout_stemma_qt
+    label: Pinout JP1
+    refs:
+    - JP1
+    note: 1 VCC · 2 3.3V · 3 GND · 4 SCK/SCL · 5 SDO/ADR · 6 SDI/SDA · 7 CS
+  B5:
+  - module: indicator_led_series
+    label: LED D1
+    refs:
+    - D1
+    - R1
+    note: D1 GREEN · R1 10K
+exceptions:
+  unconnected:
+  - U2.4
+  unnamed_mounting_tabs:
+  - CONN3.MT1
+  - CONN3.MT2
+  - CONN4.MT1
+  - CONN4.MT2
+  renamed:
+    Net-(D1-PadA): N$1
+restart: Validate recorded inputs, proposal_sha256, layers and analyser digest. Reopen dependent checks on changes
+  only. Retain prior attempts and decisions. If unchanged, continue with independent electrical and visual review.
+recheck_seconds: 1.026
+elapsed_seconds: 247.483

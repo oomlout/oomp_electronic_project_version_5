@@ -1,0 +1,1 @@
+peers["communication_usb_uart_ch343"]=[["fad230","B11","pt1"],["6a95c0","B9","Adafruit Sparkle Motion Stick"],["a893dc","B26","Adafruit Sparkle Motion WLED Friend"],["8f8b04","B15","Adafruit Mini Sparkle Motion"],["1a3356","B26","OSHCamp 2023 Badge"]];

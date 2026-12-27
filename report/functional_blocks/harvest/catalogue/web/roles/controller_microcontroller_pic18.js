@@ -1,0 +1,1 @@
+peers["controller_microcontroller_pic18"]=[["46bc39","B6","USB Bit Whacker 18 F2553"]];

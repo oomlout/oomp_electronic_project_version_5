@@ -1,0 +1,1 @@
+peers["connector_xbee"]=[["814b21","B12","Spark Fun Digi XBee Regulated Qwiic"],["499383","B16","Teensy 3 1 XBee Adapter"],["dcfccf","B18","Xbee shield"],["0cf8dd","B13","Pioneer Kit Shield"],["7c9cc0","B23","Spark Fun Wireless Joy Stick"],["82f4ff","B33","Arduino Fio"],["5cf2a6","B49","EL Sequencer"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_accelerometer_adxl343"]=[["6afc22","B3","ADXL345 STEMMA QT"]];

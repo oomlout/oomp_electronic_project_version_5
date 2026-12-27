@@ -1,0 +1,1 @@
+peers["sensor_optical_interrupter"]=[["8de0aa","B1","Photo Interrupter Breakout"]];

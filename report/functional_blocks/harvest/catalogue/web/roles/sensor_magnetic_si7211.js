@@ -1,0 +1,1 @@
+peers["sensor_magnetic_si7211"]=[["abde34","B4","Hall Effect Analog Output easyC"],["57dea1","B4","Hall Effect Analog Output qwiic"],["566391","B1","Hall Effect Analog Output"]];

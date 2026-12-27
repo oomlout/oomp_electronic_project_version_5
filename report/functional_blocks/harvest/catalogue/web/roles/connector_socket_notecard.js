@@ -1,0 +1,1 @@
+peers["connector_socket_notecard"]=[["02d549","B40","Spark Fun Micro Mod Function Board Blues Notecarrier"]];

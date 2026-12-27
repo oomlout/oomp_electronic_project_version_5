@@ -1,0 +1,1 @@
+peers["sensor_optical_vl53l5cx"]=[["f7782f","B3","Spark Fun Qwiic To F Imager VL53 L5 CX"],["dc98a9","B4","Spark Fun Qwiic To F Imager VL53 L5 CX Mini"]];

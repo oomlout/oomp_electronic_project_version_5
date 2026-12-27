@@ -1,0 +1,1 @@
+peers["analog_switch_74lvc4066"]=[["2f6968","B1","Qwiic GPS RTK ublox NEO M8 P Bottom Jig"],["fc42ea","B1","SHTC3 Breakout Bottom Jig"],["fc42ea","B2","SHTC3 Breakout Bottom Jig"]];

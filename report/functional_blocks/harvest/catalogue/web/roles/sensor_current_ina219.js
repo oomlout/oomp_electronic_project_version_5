@@ -1,0 +1,1 @@
+peers["sensor_current_ina219"]=[["0d8736","B3","Adafruit INA219 Cur Power Monitor"],["ad9943","B5","Adafruit INA219 STEMMA QT"],["a23334","B4","INA219 Breakout"],["10983b","B3","INA219 Feather Wing"]];

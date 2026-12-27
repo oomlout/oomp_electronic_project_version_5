@@ -1,0 +1,1 @@
+peers["sensor_motion_bno080"]=[["768ce9","B7","Adafruit BNO08x"],["b7dc4d","B4","Qwiic IMU Bonobo"]];

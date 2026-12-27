@@ -1,0 +1,65 @@
+- component: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+  boards: 2
+  instances: 4
+  action: review connector match
+  evidence:
+  - board: a1aca7
+    ref: J5
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    candidate: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+  - board: a1aca7
+    ref: J7
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    candidate: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+  - board: 655b72
+    ref: J1
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    candidate: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+  - board: 655b72
+    ref: J2
+    value: QWIIC
+    footprint: working-import-fps:JST04_1MM_RA
+    candidate: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+- component: BME680
+  boards: 2
+  instances: 2
+  action: add sensor to library
+  evidence:
+  - board: d42e21
+    ref: IC1
+    value: BME680
+    footprint: working-import-fps:BME680
+    candidate: null
+  - board: a1aca7
+    ref: U1
+    value: BME680 Air Quality Sensor
+    footprint: working-import-fps:LGA3.0X3.0
+    candidate: null
+- component: BMP384
+  boards: 2
+  instances: 2
+  action: add sensor to library
+  evidence:
+  - board: 0c4fe4
+    ref: U1
+    value: BMP384
+    footprint: working-import-fps:LGA-10
+    candidate: null
+  - board: fc6419
+    ref: U1
+    value: BMP384
+    footprint: working-import-fps:LGA-10
+    candidate: null
+- component: BME280
+  boards: 1
+  instances: 1
+  action: add sensor to library
+  evidence:
+  - board: 655b72
+    ref: U1
+    value: BME280
+    footprint: working-import-fps:LGA-8-2.5X2.5
+    candidate: null

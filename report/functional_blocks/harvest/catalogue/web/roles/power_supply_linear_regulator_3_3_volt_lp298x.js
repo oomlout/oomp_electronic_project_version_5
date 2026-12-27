@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_3_3_volt_lp298x"]=[["43ba0d","B3","Adafruit ADXL326"],["ff6864","B3","Adafruit ADXL335"]];

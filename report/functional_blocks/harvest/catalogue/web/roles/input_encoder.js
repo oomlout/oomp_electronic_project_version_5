@@ -1,0 +1,1 @@
+peers["input_encoder"]=[["7b2a26","B52","Lily Pad MP3a"],["16958c","B16","Adafruit Macro Pad 2040"]];

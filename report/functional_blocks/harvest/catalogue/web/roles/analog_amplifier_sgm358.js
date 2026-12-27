@@ -1,0 +1,1 @@
+peers["analog_amplifier_sgm358"]=[["ef5a9d","B3","Capacitive Soil Sensor"]];

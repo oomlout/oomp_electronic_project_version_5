@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm6ds3"]=[["6b6528","B2","LSM6 DS3 Breakout"],["1a6905","B6","Adafruit LSM6 DS3"],["130393","B7","LIS3 MDL + LSM6 DS3"]];

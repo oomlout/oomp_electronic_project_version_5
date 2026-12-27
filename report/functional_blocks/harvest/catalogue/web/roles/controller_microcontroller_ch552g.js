@@ -1,0 +1,1 @@
+peers["controller_microcontroller_ch552g"]=[["1846ab","B2","ch552 3key keyboard"],["52a5d4","B7","CH552 type C Power Delivery"]];

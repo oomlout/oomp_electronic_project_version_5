@@ -1,0 +1,1 @@
+peers["memory_psram"]=[["b96645","B40","SparkFun Thing Plus - RP2350 (Ding and Dent)"]];

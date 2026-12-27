@@ -1,0 +1,1 @@
+peers["sensor_environmental_sgp41"]=[["72b0b1","B6","Adafruit SGP41 Gas Sensor Breakout"]];

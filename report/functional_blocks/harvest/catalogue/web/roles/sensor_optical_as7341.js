@@ -1,0 +1,1 @@
+peers["sensor_optical_as7341"]=[["bf6679","B6","Adafruit AS7341"]];

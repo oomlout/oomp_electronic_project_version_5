@@ -1,0 +1,1 @@
+peers["connector_header_mode"]=[["12d373","B4","Adafruit LIS3MDL + LSM6DS33"],["6afc22","B6","ADXL345 STEMMA QT"]];

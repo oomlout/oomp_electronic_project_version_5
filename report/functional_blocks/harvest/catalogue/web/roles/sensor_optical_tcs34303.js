@@ -1,0 +1,1 @@
+peers["sensor_optical_tcs34303"]=[["59069a","B6","Adafruit TCS3430 Ambient Tri Stimulus Color Sensor"]];

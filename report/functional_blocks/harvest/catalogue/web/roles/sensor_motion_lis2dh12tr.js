@@ -1,0 +1,1 @@
+peers["sensor_motion_lis2dh12tr"]=[["c3fda1","B10","n RF9160 Thing Plus"]];

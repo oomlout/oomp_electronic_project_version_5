@@ -1,0 +1,1 @@
+peers["isolation_optocoupler"]=[["ecd2e3","B11","Spark Fun Opto Isolator Breakout"],["85c7ea","B1","Adafruit MIDI Feather Wing"],["2528e1","B1","Spark Fun MIDI Shield"],["c6fe3e","B39","Spark Fun ZED F9 R Phat"],["85914d","B150","Spark Fun Tsunami Qwiic"],["66fd32","B113","tsunami"]];

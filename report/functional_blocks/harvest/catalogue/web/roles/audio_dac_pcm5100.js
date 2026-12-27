@@ -1,0 +1,1 @@
+peers["audio_dac_pcm5100"]=[["68b822","B78","wavtrigger"]];

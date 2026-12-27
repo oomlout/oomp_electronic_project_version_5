@@ -1,0 +1,1 @@
+peers["power_supply_enable_divider"]=[["0706d6","B2","Spark Fun Baby Buck Regulator AP63203"],["a0ebf4","B2","Spark Fun Buck Regulator AP63203"]];

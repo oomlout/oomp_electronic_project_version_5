@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm502b"]=[["697fc3","B5","SparkFun VOC Gas Sensor - GM-502B (Qwiic)"]];

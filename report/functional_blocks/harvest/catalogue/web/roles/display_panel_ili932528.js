@@ -1,0 +1,1 @@
+peers["display_panel_ili932528"]=[["260c02","B2","Adafruit tftlcd8bit"]];

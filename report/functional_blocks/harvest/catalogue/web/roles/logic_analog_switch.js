@@ -1,0 +1,1 @@
+peers["logic_analog_switch"]=[["e46747","B4","Spectacle Audio Output Board"]];

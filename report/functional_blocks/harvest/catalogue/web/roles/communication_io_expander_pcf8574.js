@@ -1,0 +1,1 @@
+peers["communication_io_expander_pcf8574"]=[["aedf2a","B4","Adafruit PCF8574 QT"]];

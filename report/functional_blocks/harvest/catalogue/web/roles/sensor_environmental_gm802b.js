@@ -1,0 +1,1 @@
+peers["sensor_environmental_gm802b"]=[["14c3cb","B5","SparkFun Ammonia Gas Sensor - GM-802B (Qwiic)"]];

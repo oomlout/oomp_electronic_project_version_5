@@ -1,0 +1,1 @@
+peers["communication_rf_splitter"]=[["38c0df","B42","ZED F9 P NEO D9 S Combo"],["01de2e","B124","Spark Fun RTK EVK"],["d0f9d9","B81","Spark Fun RTK Facet L Band Main"]];

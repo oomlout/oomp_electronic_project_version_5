@@ -1,0 +1,1 @@
+peers["communication_radio_nrf8001"]=[["1d1e1d","B10","Adafruit Bluefruit LE n RF8001"]];

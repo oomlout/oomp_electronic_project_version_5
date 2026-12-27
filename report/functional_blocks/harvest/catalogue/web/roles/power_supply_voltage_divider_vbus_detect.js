@@ -1,0 +1,1 @@
+peers["power_supply_voltage_divider_vbus_detect"]=[["aa39e5","B4","Adafruit CP2102N Friend"]];

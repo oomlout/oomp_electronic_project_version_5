@@ -1,0 +1,1 @@
+peers["security_trusted_platform_module_lpc_slb9665"]=[["79e3a5","B1","TPM Module 14 Pin LPC"]];

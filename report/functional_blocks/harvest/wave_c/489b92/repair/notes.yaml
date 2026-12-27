@@ -1,0 +1,235 @@
+wave: C
+short: 489b92
+project_id: oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current
+worker: board_harvester
+status: proposed
+stage: electrical_review
+inputs:
+  source_manifest: config/part_details/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/original/source_manifest.yaml
+  manifest_sha256: 1266502a14f3539ccc5bca62e9a1ff53fc808a5b786bb9be8c442acf7434b135
+  source_hashes_verified: true
+  schematic_sha256: 9cb1fe6aae98998280521169fca9241e9ab88ea6e3b26b39a9b28c743c579bfb
+  pcb_sha256: 88046e7fd4877146a5a7ce969db9402e0415d53daaa07a00e35cb6160a3a9809
+  generator_revision:
+    boards/functional_blocks/catalogue/overlay/working.py: 17fa6b126e41747968b95b6322eb75d2a60de5c3c132ee210ac4fc51aff3f570
+    boards/functional_blocks/catalogue/partition/working.py: 36fbd4a45706669e0b4e2d9c855b49b6bcf7ab501c56f4f5486e2989d027795c
+    boards/functional_blocks/catalogue/corrections/working.py: 57e307f9ab0581e5a9268da5fceb502478b2553af1692d403ee88f5192823f91
+    boards/functional_blocks/catalogue/corrections/c_review.yaml: 6d953acdd369b439d67f5da70be99a6f87beb774304a59a2fb13a2b35ab63f2a
+    boards/functional_blocks/catalogue/intake/working.py: cc0a876db5c6bc1d201d21d24b29f12cd5d185a834886540a841de85904e6a75
+  authored_config_sha256: 5207777bbcde9e8d2e2ebc30ff3a852a39e76fe0cdf3943132eca0c880197a0e
+  bom_sha256: 5647460c1269940b91368a8590219c617c3ae4307d9667b7c7f40de208d14433
+  upstream_commit: 7c11fc6f1685c92a7b45d4cf2ae8ae3dfafb80d1
+  peer_sha256: 5a333f37c17a8fb5ba19249b774fe3fb7a150fff9620a2da839fdc059e24884d
+  manifest_hashes: fingerprints.json
+attempts:
+- at_utc: '2026-12-26T21:50:42.431824+00:00'
+  stage: intake
+  elapsed_seconds: 1.664
+  action: inventory() unique row, inspect(row), collect(row,seen,decision,{})
+  outcome:
+    verified_files: 29
+    issues:
+    - split or absent net Net-(J10-DTR-Pad1) at J10.1
+    - split or absent net Net-(J10-DTR-Pad1) at J10.1-2
+    - terminal difference Net-(J10-DTR-Pad1) [('J10', '1'), ('J10', '1-2')]
+- at_utc: '2026-12-26T21:50:46.425182+00:00'
+  stage: partition
+  elapsed_seconds: 3.962
+  action: overlay.TARGETS.add("489b92") in memory, partition(row, seen, dec), hash_object(d)
+  outcome:
+    issues:
+    - J10 pins 1 and 1-2 DTR share a converted net but have no PCB net. Keep unresolved.
+    sha256: b2762f18dfac845defaae14f1c84f1233753c50e25ef726f619d9c4eee63bb41
+- at_utc: '2026-12-26T21:50:46.425182+00:00'
+  stage: source_inspection
+  elapsed_seconds: null
+  action: Inspect original J10 package and exported fp_line, sheets.pdf page 1 and four copper plots. Expand all schematic
+    pinrefs and compare board contactrefs with features.json.gz via trace.py.
+  outcome: Source contact equality passed. Initial position-only uniqueness assertion failed on opposite-face U2 pads.
+    Retry includes layer. Individual failure time unavailable.
+- at_utc: '2026-12-26T21:52:55.039405+00:00'
+  stage: recheck_intake
+  elapsed_seconds: 1.4841
+  action: inventory() unique row, inspect(row), collect(row,seen,decision,{})
+  outcome:
+    verified_files: 29
+    issues:
+    - split or absent net Net-(J10-DTR-Pad1) at J10.1
+    - split or absent net Net-(J10-DTR-Pad1) at J10.1-2
+    - terminal difference Net-(J10-DTR-Pad1) [('J10', '1'), ('J10', '1-2')]
+- at_utc: '2026-12-26T21:52:58.104707+00:00'
+  stage: revised_partition
+  elapsed_seconds: 3.0477
+  action: overlay.TARGETS.add("489b92") in memory, partition(row, seen, dec), hash_object(d)
+  outcome:
+    issues: []
+    sha256: 563454214b0af146096e5dc1b7a663144f27877530b9a20dc25adbb9a04bcb37
+- at_utc: '2026-12-26T21:53:03.135177+00:00'
+  stage: independent_trace
+  elapsed_seconds: 3.6394
+  action: Run .venv/Scripts/python.exe -B data_not_in_git/blocks_review/r_489b92/trace.py, retain stacked positions and
+    compare endpoints rounded to four decimals.
+  outcome: 148 unique assignments. Two opposite-face pairs. 14 segment rounding differences require tolerance check.
+- at_utc: '2026-12-26T21:53:24.879223+00:00'
+  stage: route_retry
+  elapsed_seconds: 1.6094
+  action: Repeat trace.py with one-to-one nearest segment comparison within each net and converted layer. Compare peer
+    a733a2.
+  outcome: 306/306 paired within 0.00011 mm. No electrical pin discrepancies.
+- at_utc: '2026-12-26T21:54:51.370439+00:00'
+  stage: restart
+  elapsed_seconds: 3.1392
+  action: Reopen notes, verify input, generator and artifact hashes, read frozen row, rerun inspect and partition with
+    TARGETS.add in memory, compare hash_object, CSV membership and layer-qualified positions.
+  outcome: Identical hash, 148 distinct electrical terminals, 158 layer-qualified pad locations. Reused independent trace
+    and visual observations. No manual intervention.
+evidence:
+- key: E1
+  file: config/part_details/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/original/working.sch
+  location: One sheet, all gate and device connections, v12
+  observation: Unique frozen row, SparkFun weather:bit carrier. 103 connected physical gate pins expand to 132 pads in
+    19 nets. No reference aliases. Export warnings [].
+- key: E2
+  file: report/functional_blocks/harvest/wave_c/489b92/repair/contacts.csv
+  location: All rows, original and exported schematic, board contacts and pad cache
+  observation: 148 electrical terminals in 46 symbols and 43 blocks, including 18 test points outside the 28-row BOM.
+    All unit A, each assigned once. 16 without external nets include 2 J10 DTR lands, J2.1/2/5/6, J3.1/6 and U2.P$1/6/7/8/9/15/16/17.
+    Ten extra no-net pad instances are four fiducials, J8.NC1/NC2 and U2.P$42–45. U2.P$42/44 and 43/45 coincide across
+    front and back. Four standoffs, four fiducials, two logos and frame lack electrical pins.
+- key: E3
+  file: config/part_details/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/original/working.brd
+  location: J10 package 6_PIN_SERIAL_TARGET_SIDE_VERT_SMT, layer 1
+  observation: Single G$1.DTR expands to 1 and 1-2. No sheet pinref or board contactref. Local x=0 stroke from y=1.27
+    to -1.27, width 0.4064 mm, extends into both rotated 2 x 1 mm lands centred at y=+/-1.65. Same bridge repeated at
+    2.54 mm pitch for all six positions.
+- key: E4
+  file: parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/original_converted/working.kicad_pcb
+  location: J10 F.Cu fp_line, checked against layers/F.Cu.png
+  observation: Same local stroke at x=0 and same width. Exported DTR pair is one package-local contact with no external
+    signal. The bare pad cache omits footprint graphics. TXO pair 2 routes to U2.P15, RXI pair 3 to P14, 4 to 3.3V, 5
+    CTS and 6 to GND.
+- key: E5
+  file: parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/mcp_assets/features.json.gz
+  location: Layers F.Cu, In1.Cu, In2.Cu and B.Cu inspected
+  observation: Eagle (1*16) has 224 layer 1 and 82 layer 16 signal wires. Same nets and segment endpoints on F.Cu and
+    In1.Cu respectively after x+175.7045, 177.7111-y, within 0.00011 mm. 53 exported vias. No unassigned track or via.
+    N$1 and N$10 empty. Totals exclude package graphics, planes and via barrels. No manufactured continuity inferred.
+- key: E6
+  file: parts/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1, sensing and host
+  observation: U1.1/7 GND, 6/8 3.3V, 3 SDA to U2.P20 and 4 SCL to P19. R1 4.7k pulls !CS pin 2 high via N$2. C1 and C2
+    100 nF each between 3.3V and GND. No local SDA/SCL pulls. U1.5 SDO/ADR is grounded. Preserve source caption 0x77
+    without relying on it. J8 1 mm GND, 3.3V, SDA, SCL. J9 dual lands in reverse order. Test point labels overlap table
+    text.
+- key: E7
+  file: config/part_details/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/original/working.sch
+  location: Optional rain and wind sensors, J2 and J3 RJ11-6
+  observation: J2.3 via R4 to RAIN P2, D1/D2 clamp pair. J2.4 via R5 to GND. J3.2 via R8 to WDIR P1, R10 4.7k to 3.3V,
+    D3/D5 pair. J3.3 via R9 to WSPEED P8, D4/D6 pair. J3.4/5 through R7/R6 to GND. R4–9 each 1k. Upper clamp cathodes
+    on 3.3V, lower anodes on GND. D1–6 are generic SOD-323 diodes marked 250mA/100V. Schottky candidate unconfirmed.
+- key: E8
+  file: config/part_details/oomp_project_github_sparkfun_micro_bit_weather_bit_weather_bit_current/original/working.sch
+  location: External sensor and host branches
+  observation: J4/J6 order 3.3V, TEMP_DAT, GND. U2 P12 and P13 both on TEMP_DAT with R11 4.7k to 3.3V. J5/J7 order SOIL_PWR
+    from P16, GND, SOIL_DAT P0. J6/J7 headers at 2.54 mm. J4/J5 screw terminals use 3.5 mm nominal lock footprint with
+    3.6778 mm measured adjacent spacing.
+decisions:
+- key: D1
+  proposal: Retain the corrected micro:bit weather host partition. Supersede the DTR hold only for this board and this
+    evidence.
+  evidence:
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  - E6
+  - E7
+  - E8
+  rationale: All named contacts agree independently. The local DTR bridge remains one leaf and has no host connection.
+    N$2 differs by spelling alone.
+  supersedes: Initial DTR partial and unresolved U2 role
+pattern_proposals: []
+block_proposals: []
+reuse_candidates:
+- peer: a733a2
+  file: report/functional_blocks/harvest/catalogue/analysis/a733a2.json
+  decision: Keep separate
+  reason: BME280 supply and SDA/SCL pin roles agree. Peer U3 has hard-high pin 2, exposed pin 5 and one grouped 100 nF
+    bypass. This U1 has R1 CS bias, grounded pin 5 and two bypass capacitors. Circuit and placement differ.
+- decision: Keep distinct boundaries
+  reason: J2 vs J3 have different used contacts. J4/J6 and J5/J7 differ by ordered power and data functions. D1–D6 share
+    a local signature but serve different clamp polarities and signal nets. Avoid merging based only on matching values.
+unassigned_pins: []
+missing_components:
+- reference: D1
+  candidate: electronic_diode_schottky_sod_323
+- reference: D2
+  candidate: electronic_diode_schottky_sod_323
+- reference: D3
+  candidate: electronic_diode_schottky_sod_323
+- reference: D4
+  candidate: electronic_diode_schottky_sod_323
+- reference: D5
+  candidate: electronic_diode_schottky_sod_323
+- reference: D6
+  candidate: electronic_diode_schottky_sod_323
+- reference: J2
+  candidate: null
+- reference: J3
+  candidate: null
+- reference: J4
+  candidate: null
+- reference: J5
+  candidate: null
+- reference: J9
+  candidate: null
+- reference: J10
+  candidate: null
+- reference: U1
+  candidate: null
+- reference: U2
+  candidate: null
+questions:
+- issue: Address caption versus grounded SDO, fitted diode type, external sensor assembly and P12/P13 shared use
+  impact: Do not promise address, compatibility or fitted parts.
+  next_check: Confirm actual assembly and firmware before hardware reuse.
+  owner: hardware reviewer
+reviews: []
+artifacts:
+  report/functional_blocks/harvest/wave_c/489b92/repair/fingerprints.json: 9a5a4c4259ebd34ea7dc2c61d9ab48abd0dcd5a22a3dbbf75cf084cb84f271d6
+  report/functional_blocks/harvest/wave_c/489b92/repair/contacts.csv: 6c8fd9e79ae79ecad93e7a8197cce7ef584ad7ae98a588e5d88f377ce4b123e8
+lessons:
+- Inspect package copper drawings for expanded unnetted lands. A blank net field can hide a local bridge. Compare coincident
+  pads by copper layer.
+next_action: Lead may compare hash_object against the rebuilt partition, preserve bridge and layer caveats, then review
+  visual and search outputs. No hardware or ideal approval.
+batch: C10
+started_utc: '2026-12-26T21:49:37.090618+00:00'
+hash_object: 563454214b0af146096e5dc1b7a663144f27877530b9a20dc25adbb9a04bcb37
+decision: Support corrected source-based electrical partition. Lead acceptance and visual review pending.
+source_overlay:
+  method: Original Eagle device connections, PCB contacts and cached copper agree. Export left unchanged.
+  changes:
+  - ref: J10
+    pin: '1'
+    exported: Net-(J10-DTR-Pad1)
+    original: ''
+  - ref: J10
+    pin: 1-2
+    exported: Net-(J10-DTR-Pad1)
+    original: ''
+  - ref: R1
+    pin: '1'
+    exported: Net-(U1-~{CS})
+    original: N$2
+  - ref: U1
+    pin: '2'
+    exported: Net-(U1-~{CS})
+    original: N$2
+  export_issues:
+  - split or absent net Net-(J10-DTR-Pad1) at J10.1
+  - split or absent net Net-(J10-DTR-Pad1) at J10.1-2
+  - terminal difference Net-(J10-DTR-Pad1) [('J10', '1'), ('J10', '1-2')]
+finished_utc: '2026-12-26T21:54:51.370439+00:00'
+elapsed_seconds: 314.28

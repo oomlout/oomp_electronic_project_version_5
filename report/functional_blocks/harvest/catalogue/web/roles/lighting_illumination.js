@@ -1,0 +1,1 @@
+peers["lighting_illumination"]=[["2e133d","B3","Qwiic Spectral Sensor AS7265x"],["2e133d","B4","Qwiic Spectral Sensor AS7265x"],["2e133d","B5","Qwiic Spectral Sensor AS7265x"]];

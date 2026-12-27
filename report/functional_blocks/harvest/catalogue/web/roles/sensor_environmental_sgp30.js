@@ -1,0 +1,1 @@
+peers["sensor_environmental_sgp30"]=[["aa717a","B6","SGP30"],["8be24d","B7","SGP30 Breakout"]];

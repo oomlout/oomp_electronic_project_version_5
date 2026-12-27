@@ -1,0 +1,1 @@
+peers["controller_module_aw_cu488"]=[["113898","B5","Spark Fun Azure Wave Module Thing Plus AW CU488"]];

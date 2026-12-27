@@ -1,0 +1,1 @@
+peers["sensor_environmental_bme680"]=[["3b32ea","B12","Adafruit ESP32 S2 TFT Feather"],["3e8138","B12","Adafruit ESP32 S3 TFT Feather"],["02bc7c","B12","Spark Fun Watershed Monitor"],["d42e21","B3","Adafruit BME680"],["a1aca7","B2","SparkFun BME680"]];

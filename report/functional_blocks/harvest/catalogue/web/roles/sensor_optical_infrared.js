@@ -1,0 +1,1 @@
+peers["sensor_optical_infrared"]=[["94dc81","B1","Adafruit p IRkeyboard"]];

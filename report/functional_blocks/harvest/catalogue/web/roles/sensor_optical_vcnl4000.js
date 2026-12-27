@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4000"]=[["95a41b","B3","VCNL4000"],["b2ff66","B1","Spark Fun Infrared Proximity Breakout VCNL4000"]];

@@ -1,0 +1,1 @@
+peers["sensor_optical_tcs3448"]=[["8cf001","B5","Adafruit TCS3448 14-Channel Light / Color Sensor Breakout - STEMMA QT / Qwiic"]];

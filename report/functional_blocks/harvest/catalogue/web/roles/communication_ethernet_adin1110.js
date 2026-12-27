@@ -1,0 +1,1 @@
+peers["communication_ethernet_adin1110"]=[["7eda92","B40","Spark Fun Micro Mod Function ADIN1110"]];

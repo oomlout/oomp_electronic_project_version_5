@@ -1,0 +1,1 @@
+peers["sensor_motion_icm20948"]=[["97405e","B1","Spark Fun IMU Breakout ICM 20948"],["3b0b72","B13","Spark Fun Artemis Open Log"],["02bc7c","B14","Spark Fun Watershed Monitor"],["f72512","B15","Micro Mod Asset Tracker"],["d9aa4c","B11","Spark Fun Auto p HAT"]];

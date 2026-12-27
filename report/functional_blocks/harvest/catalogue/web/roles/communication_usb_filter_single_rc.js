@@ -1,0 +1,1 @@
+peers["communication_usb_filter_single_rc"]=[["597d60","B1","ft231x breakout"],["597d60","B2","ft231x breakout"],["7ffbf1","B2","Spark Fun Micro View USB"],["7ffbf1","B3","Spark Fun Micro View USB"]];

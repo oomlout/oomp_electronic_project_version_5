@@ -1,0 +1,1 @@
+peers["sensor_optical_alspt19"]=[["dc39eb","B8","Lily Mini Protosnap"],["761310","B1","Adafruit ALS PT19 315 C Breakout"],["59aae8","B12","Weather Shield"]];

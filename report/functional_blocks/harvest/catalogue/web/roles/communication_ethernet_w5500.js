@@ -1,0 +1,1 @@
+peers["communication_ethernet_w5500"]=[["fa03be","B1","Micro Mod Ethernet Function Board W5500"]];

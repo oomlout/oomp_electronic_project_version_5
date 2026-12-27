@@ -1,0 +1,1 @@
+peers["logic_shift_register_74hc165"]=[["a42882","B5","SN74 HC165 Shift In Breakout"]];

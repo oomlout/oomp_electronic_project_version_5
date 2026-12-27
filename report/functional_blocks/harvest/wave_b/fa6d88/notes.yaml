@@ -1,0 +1,1530 @@
+wave: wave_b
+short: fa6d88
+project_id: oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current
+worker: board_harvester_fa6d88
+status: proposed
+stage: handoff
+inputs:
+  source_manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/original/source_manifest.yaml
+  manifest_sha256: 15cd8719b8ebc173d4142379d7d6bac2f59d5540f9752756b9a15692d8ad993e
+  source_hashes_verified: true
+  schematic_sha256: 522efa86f6db21de047805bd1c1d9156efdaffdc125e22ae25882de58ad2bde9
+  pcb_sha256: 24a3a688681a120ac9642703eb677863248e4dea5fc4c65aa376dc9bb79ed24d
+  generator_revision: c6bc7f00b0b194807f95944786f437b91c352e3a
+  authored_config_sha256: eb5786d9c706ceb08b809aea40c3b5d4c40a6ba82670de6334861f7311a4e497
+  bom_sha256: 81774718820df10062c610afa16fccb96579f9091186637e3ed653e0203186d2
+  manifest: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/original/source_manifest.yaml
+  upstream_commit: 5f15aca1894d33566769ece01f224c04295b9f75
+  board_markings:
+  - v10
+  netlist_sha256: fc2bccc1630dfc06e6fe3a8321046853577cb08486bd225f632ae9f8850447ba
+  routing_sha256: 919f1cc1062059db7625cf1ce42dd36fa57cb5df8a9e43afc7848f4a66fd6166
+  source_files:
+    working.brd: 8408bde2e6d113e480b416dcc07043a31ed0537ab93daa7379c7b2c2f27035b5
+    working.sch: cf96cf48141002f5b7a2421afe1ceaaa0163b3cfa0a4736f792d4453ad60a9ea
+    LICENSE.md: 6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da
+    README.upstream.md: beff95b2f206c06e3db8f04826937e49990f146b9303c2439ca11396171e6cde
+  additional_hashes:
+    report/functional_blocks/harvest/catalogue/queue.csv: dd7dcf8bd4afedda27a2ccf0afc526c17fdf5bc9a066db273496cc15509a7037
+    ? parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/manifest.json
+    : f37e94bcc26dd963f447a251367af7101db3e57bcc65af4d59a36f91f401fe5d
+    ? parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    : c3cd87087ed5374014d189dffc8373326abc216917bd440f14824463e073d787
+    ? parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/routing_manifest.json
+    : 4b35017c2b32c73ce70d641e3f848ebde1751df9103ac358faa1f8d743d3ab52
+    ? parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/layers/F.Cu.png
+    : b87f9dc3c675800b10b0aa0750fd04f28443ca3e80ee57b18472fabbc4dd6a45
+    ? parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/layers/B.Cu.png
+    : 6bd42fd11c2afd8fa8c27f5dbaf44877fbc252d4e714c633712ece79f30fdfa1
+    boards/functional_blocks/analysis/working.py: f681a3f43ae51a51b1008072640daf0672d07d14fcc5918ebed1041e26cf0c42
+    boards/functional_blocks/evidence/working.py: fbbf1630af175018214120c9d38a73878279298cfe0bc49a3d1da1f60a0969f5
+    boards/functional_blocks/nested/working.py: 44e91ca7aa0ae79f297f3466f1fa863b00c1d4856bde6431943665bf2d70fa13
+  reference_aliases:
+    ADR: ADR0
+    I2C: I2C0
+  layer_manifest_sha256: 8d8ac5c46ecb1733264b1ce0b39296d0c6f8bf3349c0fcaabdfa37521ee06b81
+  comparison_sha256:
+    ? parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+    : 7645a3026620dd5f6046758914cb705da742aadd2a62c71aed69c6377e8351fe
+    ? parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+    : 8f4c235e72e946eb44f8c6ee1fb345153fed992b467ecc9fb2ebdf374e2fe2a8
+    ? parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/analysis/functional_blocks.yaml
+    : 5b8bd1a6616d7e3de89ad6cbbae576cf086f6c0da0f7cc251c18e6d1f919dabd
+attempts:
+- at_utc: '2026-12-26T20:39:08.278235+00:00'
+  stage: intake
+  elapsed_seconds: 74.215
+  action: Read assignment, guides and working.yaml including CAD, source manifest and BOM. rg on literal catalogue/*.*
+    failed. Get-Content queue.csv | Select-String fa6d88 succeeded.
+  outcome: SparkFun ADXL313 current product 17241, B02 item 4. No authored warnings.
+  mode: first_run
+- at_utc: '2026-12-26T20:39:11.689576+00:00'
+  stage: fingerprints
+  elapsed_seconds: 3.411
+  action: .venv/Scripts/python.exe -B -X utf8 - with catalog(), source(board), audit(parts,pads,signals)
+  outcome: Unique local ID. All four original files, converted PCB, schematic and cache digests and terminal sets passed.
+  mode: first_run
+- at_utc: '2026-12-26T20:39:59.335727+00:00'
+  stage: electrical
+  elapsed_seconds: 47.646
+  action: verify_original(data,base) with ADR→ADR0 and I2C→I2C0. ElementTree expand each deviceset gate/pin pad list
+    then compare sorted terminals and groups. Inspect fitz page 1 at 1.6x and both copper PNGs.
+  outcome: 74 normalized terminals including 17 NC and 4 RESERVED. All 13 connected groups agree. Sheet notes and copper
+    show jumper intent.
+  mode: first_run
+- at_utc: '2026-12-26T20:40:36.215516+00:00'
+  stage: proposal
+  elapsed_seconds: 36.88
+  action: Read original jumper packages and converted B.Cu pad edges. Run analyze(board,spec,evidence=source(board)),
+    audit, verify_original and Counter over children(block,parts).
+  outcome: Six blocks, six verified links, 13 routed groups and 74 unique leaf pins. I2C0 has its own shared bridge leaf.
+    Converted polygons stop 0.00635 mm short.
+  mode: first_run
+- at_utc: '2026-12-26T20:40:47.134145+00:00'
+  stage: partition
+  elapsed_seconds: 10.919
+  action: boards.functional_blocks.catalogue.intake.inspect(row), partition(row,seen,{})
+  outcome: Catalogue partition and leaf conservation verified.
+  mode: first_run
+- at_utc: '2026-12-26T20:41:41.190035+00:00'
+  stage: comparison
+  elapsed_seconds: 54.056
+  action: Read peer analysis YAML, compare ordered terminal roles, selection, symmetric and placement keys, sheet positions
+    and route lengths.
+  outcome: Reuse B1 and B5 only. B4 outer contacts exchanged. U1 and C2 require component review.
+  mode: first_run
+- at_utc: '2026-12-26T20:41:54.203416+00:00'
+  stage: handoff
+  elapsed_seconds: 13.013
+  action: Fresh interpreter reread YAML and fingerprints. Repeat Eagle expansion, source, analyze, audit, verify_original,
+    children and leaf count.
+  outcome: All checks passed. Identical six blocks, six links, 13 leaves, 74 pins and 13 nets. Reused visual inspections
+    and comparisons. Independent review and hardware verification outstanding.
+  mode: cached
+evidence:
+- key: E1
+  file: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/original/working.sch
+  location: Sheet 1, devices and pins, revision v10
+  observation: 52 device connections expand to 74 terminals in 18 electrical references. All 13 signal groups match Eagle
+    contactrefs and the converted routing cache. U1 GND expands to 1, 3, 4 and EPAD. RESERVED 2, 7, 22 and 32 and 17
+    NC pads are isolated. ADXL313 device carries IC-15318.
+- key: E2
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+  location: Page 1, top notes and lower left connectors
+  observation: Sheet states 3.3 V Qwiic. J2, J4 and J5 share GND, 3.3V, SDA and SCL in that order. J5 text overlaps the
+    ground label. Address note says open by default at 0x1D and closed at 0x53. Notes describe cutting the I2C and LED
+    links.
+- key: E3
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Sheet 1 unit A, U1 power
+  observation: R6.1 takes 3.3V. Zero ohm R6.2 shares N$3 with VS 5, VDD 31, C2.A and C4.1. C2.C and C4.2 return to GND.
+    C2 is polarized 10 uF and C4 is 0.1 uF. No second selectable supply.
+- key: E4
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Sheet 1 unit A, R1 R2 ADR0 J7 J1
+  observation: U1.6 and J7.1 share ~{CS} with R1.1. U1.23, J7.2, R2.1 and ADR0.2 share SDO/ADR. Both 10k resistors take
+    3.3V on pin 2 and ADR0.1 is GND. U1.20 and .21 reach J1.1 and .2 on INT1 and INT2.
+- key: E5
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Sheet 1 unit A, I2C0 and R3 R4
+  observation: U1.24 SDA/SDI/SDIO shares SDA with all three bus pin 3 contacts and R3.1. U1.26 SCL/SCLK shares SCL with
+    all three pin 4 contacts and R4.1. R3.2 to I2C0.1 on N$1, R4.2 to I2C0.3 on N$2. Both 4.7k. Only I2C0.2 directly
+    takes 3.3V.
+- key: E6
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/schematic/netlist.json
+  location: Sheet 1 unit A, JP1 R5 D2
+  observation: JP1.2 at 3.3V. JP1.1 to R5.1 on N$8. R5 is 1k, with pad 2 to red D2.A on N$6 and D2.C grounded.
+- key: E7
+  file: config/part_details/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/original/working.brd
+  location: Signal !CS, mirrored jumpers and headers
+  observation: '!CS matches ~{CS} by U1.6, R1.1 and J7.1. ADR and I2C convert to ADR0 and I2C0. ADR gap 0.1778 mm, no
+    copper polygon. I2C and JP1 use 0.0127 mm stroke reaching pad boundaries. J1, J7 and J5 have 1.016 mm drills at 2.54
+    mm pitch. U$22 and U$23 repeat open and closed addresses.'
+- key: E8
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/original_converted/working.kicad_pcb
+  location: B.Cu footprint polygons and smd pads
+  observation: Converted fills have zero stroke. I2C0 outer pad edges at +/-0.7112 mm versus polygon ends +/-0.70485.
+    JP1 pad 2 edge at 0.1905 versus 0.18415 mm. Both differences 0.00635 mm. Artwork and segment totals cannot prove
+    a bridge.
+- key: E9
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/layers/F.Cu.png
+  location: Front projection
+  observation: U1 centred between Qwiic sockets. R6 and parallel capacitors near U1. The N$3 supply group has 19.1236
+    mm of front segments and zero vias.
+- key: E10
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/mcp_assets/layers/B.Cu.png
+  location: Rear copper, front projection
+  observation: Three jumper sites on rear. Both bus lines use both layers. SDA totals 49.5536 mm with one via and SCL
+    42.7637 mm with two. See routing for exact layer splits.
+- key: E11
+  file: parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/oomp_normalized/presentation/bom.csv
+  location: 15 physical rows
+  observation: 13 accepted IDs, C2 candidate and U1 unmatched. ADR0, I2C0 and JP1 are electrical artwork outside the
+    BOM. J2 and J4 NC1/NC2 pads and four fiducial pads are PCB-only. Frame, logos, fiducials and stand-offs excluded.
+decisions:
+- key: D1
+  proposal: Keep R6 and the bypass pair with U1.
+  evidence:
+  - E1
+  - E3
+  - E9
+  alternatives:
+  - Separate rail selector
+  rationale: One load domain and one source. The resistor feeds both IC supplies.
+  supersedes: null
+- key: D2
+  proposal: Use a single shared jumper leaf alongside two pull-up leaves.
+  evidence:
+  - E5
+  - E7
+  - E8
+  alternatives:
+  - Repeat I2C0 per resistor
+  rationale: Each bridge contact needs one owner, including common pad 2.
+  supersedes: null
+- key: D3
+  proposal: Compare nominal LED circuits while retaining copper exceptions.
+  evidence:
+  - E2
+  - E6
+  - E7
+  - E8
+  alternatives:
+  - Treat link as proven closed
+  rationale: Source notes describe intent only.
+  supersedes: null
+- key: D4
+  proposal: Group J1 and J7 as separate pinouts under auxiliary contacts.
+  evidence:
+  - E2
+  - E4
+  - E7
+  alternatives:
+  - Classify J7 alone as a complete SPI port
+  rationale: Clock and data remain on the shared bus header.
+  supersedes: null
+pattern_proposals:
+- pattern: board_pattern_sensor_breakout_i2c
+  owner: sparkfun
+  revision: current
+  evidence:
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  scope: ADXL313 motion breakout marked v10. Two Qwiic sockets and a four-pin bus header. J7 gives access to alternate
+    serial functions with J5. Two interrupts on J1. No measured bus or voltage claims.
+block_proposals:
+- id: B1
+  category_path: connector/i2c/qwiic
+  primary: J2
+  supporting:
+  - J4
+  - J5
+  role_values:
+  - QWIIC
+  - QWIIC
+  - 4-pin I2C header
+  terminals:
+    3.3V:
+    - J2.2
+    - J4.2
+    - J5.2
+    GND:
+    - J2.1
+    - J4.1
+    - J5.1
+    SCL:
+    - J2.4
+    - J4.4
+    - J5.4
+    SDA:
+    - J2.3
+    - J4.3
+    - J5.3
+  ports:
+    3.3V:
+    - B2
+    - B3
+    - B4
+    - B5
+    GND:
+    - B2
+    - B3
+    - B5
+    SCL:
+    - B2
+    - B4
+    SDA:
+    - B2
+    - B4
+  signatures:
+    topology: 80f81180da6d8bf4
+    selection: fe8c5656508fdb57
+    circuit: abdecc402d5197c3
+    resistor_symmetric: abdecc402d5197c3
+    placement: 94281f6e699b0ba4
+  nested:
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J2
+    refs:
+    - J2
+    note: 1 GND · 2 3.3V · 3 SDA · 4 SCL
+  - module: pinout_stemma_qt_qwiic
+    label: QT / Qwiic J4
+    refs:
+    - J4
+    note: 1 GND · 2 3.3V · 3 SDA · 4 SCL
+  - module: pinout_header
+    label: Pinout J5
+    refs:
+    - J5
+    note: 1 GND · 2 3.3V · 3 SDA · 4 SCL
+- id: B2
+  category_path: sensor/motion/accelerometer/adxl313
+  primary: U1
+  supporting:
+  - C2
+  - C4
+  - R6
+  role_values:
+  - ADXL313
+  - 10uF
+  - 0.1uF
+  - '0'
+  terminals:
+    GND:
+    - U1.1
+    - U1.3
+    - U1.4
+    - U1.EPAD
+    - C2.C
+    - C4.2
+    INT1:
+    - U1.20
+    INT2:
+    - U1.21
+    Net-(C2-+):
+    - U1.31
+    - U1.5
+    - C2.A
+    - C4.1
+    - R6.2
+    SCL:
+    - U1.26
+    SDA:
+    - U1.24
+    SDO/ADR:
+    - U1.23
+    ~{CS}:
+    - U1.6
+    3.3V:
+    - R6.1
+  ports:
+    GND:
+    - B1
+    - B3
+    - B5
+    INT1:
+    - B6
+    INT2:
+    - B6
+    SCL:
+    - B1
+    - B4
+    SDA:
+    - B1
+    - B4
+    SDO/ADR:
+    - B3
+    - B6
+    ~{CS}:
+    - B3
+    - B6
+    3.3V:
+    - B1
+    - B3
+    - B4
+    - B5
+  signatures:
+    topology: dd451b58cf39ad2a
+    selection: ef70dfad371ba097
+    circuit: f3d40e7b6ebba168
+    resistor_symmetric: 352bc0769cb44540
+    placement: e7255f584d5f2120
+  nested:
+  - module: accelerometer
+    label: Motion sensor
+    refs:
+    - U1
+    note: U1 pins 5 and 31 share the local supply. Pins 20 and 21 lead to J1.
+  - module: sensor_supply
+    label: Sensor supply
+    refs:
+    - R6
+    - C2
+    - C4
+    note: R6 feeds the local rail. C2 and C4 return it to ground.
+- id: B3
+  category_path: communication/handshake/cs_address
+  primary: R1
+  supporting:
+  - R2
+  - ADR0
+  role_values:
+  - 10k
+  - 10k
+  - JUMPER-SMT_2_NO_SILK
+  terminals:
+    3.3V:
+    - R1.2
+    - R2.2
+    ~{CS}:
+    - R1.1
+    SDO/ADR:
+    - R2.1
+    - ADR0.2
+    GND:
+    - ADR0.1
+  ports:
+    3.3V:
+    - B1
+    - B2
+    - B4
+    - B5
+    ~{CS}:
+    - B2
+    - B6
+    SDO/ADR:
+    - B2
+    - B6
+    GND:
+    - B1
+    - B2
+    - B5
+  signatures:
+    topology: 0b7ca76dde704292
+    selection: b133071f99772c1c
+    circuit: 1076845d0f8b6635
+    resistor_symmetric: a76db275a1f77501
+    placement: da1e0f6950977cd7
+  nested:
+  - module: chip_select_bias
+    label: Chip select
+    refs:
+    - R1
+    note: R1 connects U1 pin 6 and J7 pin 1 to 3.3 V through 10 kOhm.
+  - module: address_strap
+    label: SDO address
+    refs:
+    - R2
+    - ADR0
+    note: R2 biases SDO/ADR high. ADR0 can strap it to ground.
+- id: B4
+  category_path: communication/i2c/pullups
+  primary: R3
+  supporting:
+  - R4
+  - I2C0
+  role_values:
+  - 4.7k
+  - 4.7k
+  - 3-pad dual bridge
+  terminals:
+    Net-(I2C0-Pad1):
+    - R3.2
+    - I2C0.1
+    SDA:
+    - R3.1
+    Net-(I2C0-Pad3):
+    - R4.2
+    - I2C0.3
+    SCL:
+    - R4.1
+    3.3V:
+    - I2C0.2
+  ports:
+    SDA:
+    - B1
+    - B2
+    SCL:
+    - B1
+    - B2
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B5
+  signatures:
+    topology: fe6b692fc8457195
+    selection: 33a45099fbe2a40d
+    circuit: 2b07773c19b09e45
+    resistor_symmetric: 4879ade54cf88d58
+    placement: 4ad5fa5c6b5ac8c2
+  nested:
+  - module: bus_pullup
+    label: SDA pull-up
+    refs:
+    - R3
+    note: R3 connects SDA to I2C0 pad 1.
+  - module: bus_pullup
+    label: SCL pull-up
+    refs:
+    - R4
+    note: R4 connects SCL to I2C0 pad 3.
+  - module: dual_pullup_link
+    label: Shared bridge
+    refs:
+    - I2C0
+    note: Pad 2 takes 3.3 V. Verify both links to pads 1 and 3.
+- id: B5
+  category_path: indicator/status/power
+  primary: D2
+  supporting:
+  - R5
+  - JP1
+  role_values:
+  - RED
+  - 1k
+  - 2-pad trace link
+  terminals:
+    GND:
+    - D2.C
+    Net-(D2-PadA):
+    - D2.A
+    - R5.2
+    Net-(JP1-Pad1):
+    - R5.1
+    - JP1.1
+    3.3V:
+    - JP1.2
+  ports:
+    GND:
+    - B1
+    - B2
+    - B3
+    3.3V:
+    - B1
+    - B2
+    - B3
+    - B4
+  signatures:
+    topology: 386c5897f69de2a5
+    selection: 4d42faddffdc8a5f
+    circuit: 728b74777c97dcab
+    resistor_symmetric: a002dc5559f4b795
+    placement: e305ad8465b18bee
+  nested:
+  - module: indicator_led_series
+    label: LED D2
+    refs:
+    - D2
+    - R5
+    - JP1
+    note: D2 RED · R5 1k · JP1 LED
+- id: B6
+  category_path: connector/header/auxiliary
+  primary: J7
+  supporting:
+  - J1
+  role_values:
+  - CONN_021X02_NO_SILK
+  - CONN_021X02_NO_SILK
+  terminals:
+    SDO/ADR:
+    - J7.2
+    ~{CS}:
+    - J7.1
+    INT1:
+    - J1.1
+    INT2:
+    - J1.2
+  ports:
+    SDO/ADR:
+    - B2
+    - B3
+    ~{CS}:
+    - B2
+    - B3
+    INT1:
+    - B2
+    INT2:
+    - B2
+  signatures:
+    topology: 39d535954565342e
+    selection: 6fc6f3e0736844ea
+    circuit: 1d328e71edc389a6
+    resistor_symmetric: 1d328e71edc389a6
+    placement: d971370a70e63239
+  nested:
+  - module: pinout_auxiliary
+    label: Pinout J7
+    refs:
+    - J7
+    note: 1 ~{CS} · 2 SDO/ADR
+  - module: pinout_auxiliary
+    label: Pinout J1
+    refs:
+    - J1
+    note: 1 INT1 · 2 INT2
+reuse_candidates:
+- block: B1
+  peer: a1aca7/B1
+  peer_part: functional_block_connector_i2c_qwiic_sparkfun_qwiic_spar_16466
+  file: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: reuse
+  reason: Same two Qwiic pin groups and four-pin header as a1aca7 and 655b72. Different sheet positions, PCB placement
+    and SDA totals of 49.5536 versus 51.1959 mm for a1aca7.
+- block: B2
+  peer: 6afc22/B3
+  peer_part: functional_block_sensor_motion_accelerometer_adxl343_adafruit_stemma_qt_adaf_1231
+  file: parts/oomp_project_github_adafruit_adafruit_adxl345_pcb_adxl345_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: related_only
+  reason: ADXL313 uses different pin numbers and a zero-ohm feed with two capacitors. Distinct from the 6afc22 ADXL343
+    symbol in the ADXL345 project. Different sheet and placement. No peer routing record.
+- block: B3
+  peer: a1aca7/B3
+  peer_part: functional_block_communication_handshake_cs_address_sparkfun_qwiic_spar_16466
+  file: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: related_only
+  reason: Same CS bias and low address strap topology. 10k replaces both 4.7k parts. Different placement. CS totals 13.024
+    versus 19.4222 mm.
+- block: B4
+  peer: a1aca7/B4
+  peer_part: functional_block_communication_i2c_pullups_sparkfun_qwiic_spar_16466
+  file: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: related_only
+  reason: Same values, different terminal assignment. Data and clock go to pads 1 and 3 here versus 3 and 1 on both peers
+    a1aca7 and 655b72. Preserve separate wiring. R3 and R4 exchange sides on sheet. Branch totals 3.3642 and 5.5021 versus
+    1.9186 mm each.
+- block: B5
+  peer: a1aca7/B5
+  peer_part: functional_block_indicator_status_power_sparkfun_qwiic_spar_16466
+  file: parts/oomp_project_github_sparkfun_spark_fun_environmental_sensor_breakout_bme680_qwiic_environmental_bme680_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: reuse
+  reason: Red LED, trace link and matched 1k resistor. Only resistor terminals reversed. Preserve exact circuit variant
+    with symmetric key a002dc5559f4b795. Different placement, translated vertical sheet chain and anode length 1.6863
+    versus 1.6622 mm.
+- block: B6
+  peer: 655b72/B6
+  peer_part: functional_block_connector_header_auxiliary_sparkfun_qwiic_spar_15440
+  file: parts/oomp_project_github_sparkfun_qwiic_atmospheric_sensor_breakout_bme280_qwiic_atmospheric_sensor_current/oomp_normalized/analysis/functional_blocks.yaml
+  decision: related_only
+  reason: J7 repeats J4 pin order but J1 adds both interrupts. Separate header grouping, placement and sheet. SDO totals
+    31.8626 versus 18.1818 mm.
+unassigned_pins: []
+missing_components:
+- reference: C2
+  value: 10uF
+  footprint: working-import-fps:EIA3216
+  candidate_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+  status: candidate
+- reference: U1
+  value: ADXL313
+  footprint: working-import-fps:LFCSP
+  candidate_id: null
+  status: unmatched
+questions:
+- issue: I2C0 and JP1 converted gaps, ADR0 population unknown
+  evidence:
+  - E2
+  - E5
+  - E6
+  - E7
+  - E8
+  impact: Pull-ups, LED and address can differ from nominal settings.
+  owner: reviewer
+  next_check: Inspect native CAM and assembly state before relying on continuity or default address.
+- issue: U1 lacks a confirmed match. C2 has only a candidate.
+  evidence:
+  - E1
+  - E3
+  - E11
+  impact: Part suffix, reserved pads, land pattern, polarity and voltage rating require verification.
+  owner: component review
+  next_check: Compare IC-15318 and C2 with assembly documentation and approved component records.
+reviews: []
+artifacts:
+- report/functional_blocks/harvest/wave_b/fa6d88/notes.yaml
+- report/functional_blocks/harvest/wave_b/fa6d88/proposal.yaml
+lessons:
+- Use a dedicated shared jumper leaf for three-pad pull-ups. Compare numbered outer pads in SDA then SCL order even when
+  both resistors match.
+next_action: Lead to arrange independent B02 review of bridge gaps, B4 pin order, B5 resistor reversal and missing component
+  matches.
+start_utc: '2026-12-26T20:37:54.063+00:00'
+elapsed_seconds: 240.14
+routing:
+  scope: Complete net segment lengths in mm. Excludes zones and via barrels. No continuity claim.
+  terminals: 74
+  unassigned_net:
+  - U1.10
+  - U1.11
+  - U1.12
+  - U1.13
+  - U1.14
+  - U1.15
+  - U1.16
+  - U1.17
+  - U1.18
+  - U1.19
+  - U1.2
+  - U1.22
+  - U1.25
+  - U1.27
+  - U1.28
+  - U1.29
+  - U1.30
+  - U1.32
+  - U1.7
+  - U1.8
+  - U1.9
+  pcb_only:
+  - J2.NC1
+  - J2.NC2
+  - J4.NC1
+  - J4.NC2
+  - JP11.1
+  - JP2.1
+  - JP5.1
+  - JP6.1
+  routes:
+    3.3V:
+      pcb: 3.3V
+      terminals:
+      - I2C0.2
+      - J2.2
+      - J4.2
+      - J5.2
+      - JP1.2
+      - R1.2
+      - R2.2
+      - R6.1
+      segments: 24
+      vias: 4
+      length_mm: 53.3418
+      layer_mm:
+        B.Cu: 38.9298
+        F.Cu: 14.4121
+    GND:
+      pcb: GND
+      terminals:
+      - ADR0.1
+      - C2.C
+      - C4.2
+      - D2.C
+      - J2.1
+      - J4.1
+      - J5.1
+      - U1.1
+      - U1.3
+      - U1.4
+      - U1.EPAD
+      segments: 9
+      vias: 20
+      length_mm: 4.5861
+      layer_mm:
+        F.Cu: 4.5861
+    INT1:
+      pcb: INT1
+      terminals:
+      - J1.1
+      - U1.20
+      segments: 4
+      vias: 1
+      length_mm: 9.4674
+      layer_mm:
+        B.Cu: 5.3771
+        F.Cu: 4.0902
+    INT2:
+      pcb: INT2
+      terminals:
+      - J1.2
+      - U1.21
+      segments: 4
+      vias: 1
+      length_mm: 9.4696
+      layer_mm:
+        B.Cu: 5.6118
+        F.Cu: 3.8577
+    Net-(C2-+):
+      pcb: N$3
+      terminals:
+      - C2.A
+      - C4.1
+      - R6.2
+      - U1.31
+      - U1.5
+      segments: 19
+      vias: 0
+      length_mm: 19.1236
+      layer_mm:
+        F.Cu: 19.1236
+    Net-(D2-PadA):
+      pcb: N$6
+      terminals:
+      - D2.A
+      - R5.2
+      segments: 2
+      vias: 0
+      length_mm: 1.6863
+      layer_mm:
+        F.Cu: 1.6863
+    Net-(I2C0-Pad1):
+      pcb: N$1
+      terminals:
+      - I2C0.1
+      - R3.2
+      segments: 4
+      vias: 1
+      length_mm: 3.3642
+      layer_mm:
+        B.Cu: 2.2671
+        F.Cu: 1.0971
+    Net-(I2C0-Pad3):
+      pcb: N$2
+      terminals:
+      - I2C0.3
+      - R4.2
+      segments: 5
+      vias: 1
+      length_mm: 5.5021
+      layer_mm:
+        B.Cu: 4.4304
+        F.Cu: 1.0717
+    Net-(JP1-Pad1):
+      pcb: N$8
+      terminals:
+      - JP1.1
+      - R5.1
+      segments: 5
+      vias: 1
+      length_mm: 4.7443
+      layer_mm:
+        B.Cu: 3.628
+        F.Cu: 1.1163
+    SCL:
+      pcb: SCL
+      terminals:
+      - J2.4
+      - J4.4
+      - J5.4
+      - R4.1
+      - U1.26
+      segments: 21
+      vias: 2
+      length_mm: 42.7637
+      layer_mm:
+        B.Cu: 25.9229
+        F.Cu: 16.8408
+    SDA:
+      pcb: SDA
+      terminals:
+      - J2.3
+      - J4.3
+      - J5.3
+      - R3.1
+      - U1.24
+      segments: 23
+      vias: 1
+      length_mm: 49.5536
+      layer_mm:
+        B.Cu: 16.5758
+        F.Cu: 32.9777
+    SDO/ADR:
+      pcb: SDO/ADR
+      terminals:
+      - ADR0.2
+      - J7.2
+      - R2.1
+      - U1.23
+      segments: 14
+      vias: 2
+      length_mm: 31.8626
+      layer_mm:
+        B.Cu: 28.7111
+        F.Cu: 3.1515
+    ~{CS}:
+      pcb: ~{CS}
+      terminals:
+      - J7.1
+      - R1.1
+      - U1.6
+      segments: 7
+      vias: 2
+      length_mm: 13.024
+      layer_mm:
+        B.Cu: 5.409
+        F.Cu: 7.615
+ignored_symbols:
+  FRAME1: FRAME-LETTER
+  JP2: FIDUCIALUFIDUCIAL
+  JP3: STAND-OFF
+  JP4: STAND-OFF
+  JP5: FIDUCIALUFIDUCIAL
+  JP6: FIDUCIALUFIDUCIAL
+  JP8: STAND-OFF
+  JP9: STAND-OFF
+  JP11: FIDUCIALUFIDUCIAL
+  LOGO1: OSHW-LOGOMINI
+  LOGO2: SFE_LOGO_NAME_FLAME.1_INCH
+  LOGO3: SFE_LOGO_FLAME.1_INCH
+  LOGO4: QWIIC_LOGO_5MM
+terminal_evidence:
+  ADR0:
+    value: JUMPER-SMT_2_NO_SILK
+    footprint: working:SMT-JUMPER_2_NO_SILK
+    oomp_id: null
+    candidate_id: null
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+  C2:
+    value: 10uF
+    footprint: working-import-fps:EIA3216
+    oomp_id: null
+    candidate_id: electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt
+    pins:
+    - pin: C
+      name: '-'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: A
+      name: +
+      unit: A
+      net: Net-(C2-+)
+      pcb_nets:
+      - N$3
+  C4:
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(C2-+)
+      pcb_nets:
+      - N$3
+  D2:
+    value: RED
+    footprint: working-import-fps:LED-0603
+    oomp_id: electronic_led_0603_red
+    candidate_id: null
+    pins:
+    - pin: C
+      name: C
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: A
+      name: A
+      unit: A
+      net: Net-(D2-PadA)
+      pcb_nets:
+      - N$6
+  I2C0:
+    value: JUMPER-SMT_3_2-NC_TRACE_SILK
+    footprint: working:SMT-JUMPER_3_2-NC_TRACE_SILK
+    oomp_id: null
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(I2C0-Pad1)
+      pcb_nets:
+      - N$1
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: Net-(I2C0-Pad3)
+      pcb_nets:
+      - N$2
+  J1:
+    value: ''
+    footprint: working-import-fps:1X02_NO_SILK
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate_id: null
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: INT1
+      pcb_nets:
+      - INT1
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: INT2
+      pcb_nets:
+      - INT2
+  J2:
+    value: QWIIC_RA
+    footprint: working-import-fps:JST04_1MM_RA
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDA
+      pcb_nets:
+      - SDA
+  J4:
+    value: QWIIC_RA
+    footprint: working-import-fps:JST04_1MM_RA
+    oomp_id: electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDA
+      pcb_nets:
+      - SDA
+  J5:
+    value: ''
+    footprint: working-import-fps:1X04_NO_SILK
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: '4'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '3'
+      name: '3'
+      unit: A
+      net: SDA
+      pcb_nets:
+      - SDA
+  J7:
+    value: ''
+    footprint: working-import-fps:1X02_NO_SILK
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: ~{CS}
+      pcb_nets:
+      - ~{CS}
+  JP1:
+    value: LED
+    footprint: working:SMT-JUMPER_2_NC_TRACE_SILK
+    oomp_id: null
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP1-Pad1)
+      pcb_nets:
+      - N$8
+  R1:
+    value: 10k
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: ~{CS}
+      pcb_nets:
+      - ~{CS}
+  R2:
+    value: 10k
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+  R3:
+    value: 4.7k
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(I2C0-Pad1)
+      pcb_nets:
+      - N$1
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: SDA
+      pcb_nets:
+      - SDA
+  R4:
+    value: 4.7k
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(I2C0-Pad3)
+      pcb_nets:
+      - N$2
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+  R5:
+    value: 1k
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate_id: null
+    pins:
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(D2-PadA)
+      pcb_nets:
+      - N$6
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: Net-(JP1-Pad1)
+      pcb_nets:
+      - N$8
+  R6:
+    value: '0'
+    footprint: working-import-fps:0603
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate_id: null
+    pins:
+    - pin: '1'
+      name: '1'
+      unit: A
+      net: 3.3V
+      pcb_nets:
+      - 3.3V
+    - pin: '2'
+      name: '2'
+      unit: A
+      net: Net-(C2-+)
+      pcb_nets:
+      - N$3
+  U1:
+    value: ADXL313
+    footprint: working-import-fps:LFCSP
+    oomp_id: null
+    candidate_id: null
+    pins:
+    - pin: '1'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '3'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '4'
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: EPAD
+      name: GND
+      unit: A
+      net: GND
+      pcb_nets:
+      - GND
+    - pin: '20'
+      name: INT1
+      unit: A
+      net: INT1
+      pcb_nets:
+      - INT1
+    - pin: '21'
+      name: INT2
+      unit: A
+      net: INT2
+      pcb_nets:
+      - INT2
+    - pin: '31'
+      name: VDD
+      unit: A
+      net: Net-(C2-+)
+      pcb_nets:
+      - N$3
+    - pin: '5'
+      name: VS
+      unit: A
+      net: Net-(C2-+)
+      pcb_nets:
+      - N$3
+    - pin: '26'
+      name: SCL/SCLK
+      unit: A
+      net: SCL
+      pcb_nets:
+      - SCL
+    - pin: '24'
+      name: SDA/SDI/SDIO
+      unit: A
+      net: SDA
+      pcb_nets:
+      - SDA
+    - pin: '23'
+      name: SDO/ADR
+      unit: A
+      net: SDO/ADR
+      pcb_nets:
+      - SDO/ADR
+    - pin: '8'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad8)
+      pcb_nets: []
+    - pin: '9'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad9)
+      pcb_nets: []
+    - pin: '10'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad10)
+      pcb_nets: []
+    - pin: '11'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad11)
+      pcb_nets: []
+    - pin: '12'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad12)
+      pcb_nets: []
+    - pin: '13'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad13)
+      pcb_nets: []
+    - pin: '14'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad14)
+      pcb_nets: []
+    - pin: '15'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad15)
+      pcb_nets: []
+    - pin: '16'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad16)
+      pcb_nets: []
+    - pin: '17'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad17)
+      pcb_nets: []
+    - pin: '18'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad18)
+      pcb_nets: []
+    - pin: '19'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad19)
+      pcb_nets: []
+    - pin: '25'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad25)
+      pcb_nets: []
+    - pin: '27'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad27)
+      pcb_nets: []
+    - pin: '28'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad28)
+      pcb_nets: []
+    - pin: '29'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad29)
+      pcb_nets: []
+    - pin: '30'
+      name: NC
+      unit: A
+      net: unconnected-(U1-NC-Pad30)
+      pcb_nets: []
+    - pin: '2'
+      name: RESERVED
+      unit: A
+      net: unconnected-(U1-RESERVED-Pad2)
+      pcb_nets: []
+    - pin: '7'
+      name: RESERVED
+      unit: A
+      net: unconnected-(U1-RESERVED-Pad7)
+      pcb_nets: []
+    - pin: '22'
+      name: RESERVED
+      unit: A
+      net: unconnected-(U1-RESERVED-Pad22)
+      pcb_nets: []
+    - pin: '32'
+      name: RESERVED
+      unit: A
+      net: unconnected-(U1-RESERVED-Pad32)
+      pcb_nets: []
+    - pin: '6'
+      name: ~{CS}
+      unit: A
+      net: ~{CS}
+      pcb_nets:
+      - ~{CS}
+pcb_artwork:
+- U$1
+- U$2
+- U$3
+- U$4
+- U$5
+- U$6
+- U$7
+- U$8
+- U$9
+- U$11
+- U$13
+- U$14
+- U$15
+- U$16
+- U$18
+- U$22
+- U$23
+- U$24
+- U$25
+- U$19
+- U$27
+- U$30
+- U$28
+- U$10
+- U$20
+- U$12
+- U$17
+- U$21
+- U$26
+- U$29
+- U$31
+- U$32
+leaf_terminals:
+  QT / Qwiic J2:
+  - J2.2
+  - J2.1
+  - J2.4
+  - J2.3
+  QT / Qwiic J4:
+  - J4.2
+  - J4.1
+  - J4.4
+  - J4.3
+  Pinout J5:
+  - J5.2
+  - J5.1
+  - J5.4
+  - J5.3
+  Motion sensor:
+  - U1.1
+  - U1.3
+  - U1.4
+  - U1.EPAD
+  - U1.20
+  - U1.21
+  - U1.31
+  - U1.5
+  - U1.26
+  - U1.24
+  - U1.23
+  - U1.8
+  - U1.9
+  - U1.10
+  - U1.11
+  - U1.12
+  - U1.13
+  - U1.14
+  - U1.15
+  - U1.16
+  - U1.17
+  - U1.18
+  - U1.19
+  - U1.25
+  - U1.27
+  - U1.28
+  - U1.29
+  - U1.30
+  - U1.2
+  - U1.7
+  - U1.22
+  - U1.32
+  - U1.6
+  Sensor supply:
+  - R6.1
+  - R6.2
+  - C2.C
+  - C2.A
+  - C4.2
+  - C4.1
+  Chip select:
+  - R1.2
+  - R1.1
+  SDO address:
+  - R2.2
+  - R2.1
+  - ADR0.1
+  - ADR0.2
+  SDA pull-up:
+  - R3.2
+  - R3.1
+  SCL pull-up:
+  - R4.2
+  - R4.1
+  Shared bridge:
+  - I2C0.2
+  - I2C0.1
+  - I2C0.3
+  LED D2:
+  - D2.C
+  - D2.A
+  - R5.2
+  - R5.1
+  - JP1.2
+  - JP1.1
+  Pinout J7:
+  - J7.2
+  - J7.1
+  Pinout J1:
+  - J1.1
+  - J1.2
+proposal_sha256: 79e5170fa5388db118ac15a0833e61f3a9fc50055947252a0c52b77e07570e08
+manual_intervention: Inspected sheet 1, copper images and source polygons manually. Chose R6 grouping and separate shared
+  bridge role. No outside help or source edits.
+handoff_utc: '2026-12-26T20:41:54.203416+00:00'

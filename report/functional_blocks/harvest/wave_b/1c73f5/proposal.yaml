@@ -1,0 +1,27 @@
+1c73f5:
+  title: Adafruit MLX90640
+  family: stemma_qt
+  note: Q2 translates SCL and SDA with 4.7 kOhm pull-ups to each rail. Both QT ports share the host bus with JP2.
+  check: Check the unmatched IC1 footprint and the address marked 0x33. The C1 bypass role follows placement.
+  nodes:
+  - [connector/i2c/stemma_qt, Bus access, CONN3 CONN4 JP2, Two QT ports and JP2]
+  - [level_translation/mosfet/dual_i2c, Level shift, Q2 R3, Dual FET and pull-ups]
+  - [sensor/thermal/infrared_array/mlx90640, MLX90640, IC1 C1, Sensor and bypass]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U2 C2 C3, 10 uF on each rail, [AP2112K-3.3, 10uF, 10uF]]
+  - [indicator/status/power, Power light, D1 R1, Green LED and 10 kOhm]
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, Bus, SDA_3V, SCL_3V]
+  - [0, 3, VCC, VCC]
+  - [3, 4, 3.3 V, 3.3V]
+  - [3, 2, 3.3 V, 3.3V]
+  nested:
+    B2:
+    - {module: mosfet_bus_channel, label: Clock, refs: [Q2, R3], units: {Q2: [A], R3: [A, B]}, note: Q2A links SCL and SCL_3V with R3A to VCC and R3B to 3.3V.}
+    - {module: mosfet_bus_channel, label: Data, refs: [Q2, R3], units: {Q2: [B], R3: [C, D]}, note: Q2B links SDA and SDA_3V with R3C to VCC and R3D to 3.3V.}
+  sheet_windows_mm:
+    B1: [38, 31, 269, 138]
+    B2: [108, 24, 202, 65]
+    B3: [74, 26, 179, 122]
+    B4: [22, 26, 85, 65]
+    B5: [87, 26, 106, 65]

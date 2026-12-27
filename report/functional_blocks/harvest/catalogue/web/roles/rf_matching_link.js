@@ -1,0 +1,1 @@
+peers["rf_matching_link"]=[["bb6a49","B34","Adafruit QT Py ESP32 C3"],["6a76ad","B39","Adafruit QT Py ESP32 S2"],["14743f","B39","Adafruit QT Py ESP32 S2 u FL"],["3a8b43","B36","Adafruit QT Py ESP32 S3"],["1832cb","B43","ATmega128 RFA1 Dev Board"],["1832cb","B44","ATmega128 RFA1 Dev Board"]];

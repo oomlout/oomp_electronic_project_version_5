@@ -1,0 +1,1 @@
+peers["sensor_ultrasonic_transmitter"]=[["15a576","B11","Zio Ultrasonic Distance Sensor"]];

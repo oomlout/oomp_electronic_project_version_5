@@ -1,0 +1,1 @@
+peers["sensor_environmental_bme688"]=[["acbc76","B5","Qwiic BME688"]];

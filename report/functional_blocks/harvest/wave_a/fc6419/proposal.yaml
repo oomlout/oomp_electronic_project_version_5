@@ -1,0 +1,19 @@
+fc6419:
+  title: SparkFun Micro BMP384
+  family: qwiic
+  note: U1 ties CSB to VDD and routes INT to J2, while TP1 to TP4 repeat the four J1 contacts.
+  check: The address table mentions SPI, but opening JP1 leaves CSB tied to VDD and SDO off the headers.
+  nodes:
+  - [connector/i2c/qwiic, Qwiic port, J1, One right-angle port]
+  - [sensor/environmental/bmp384, BMP384, U1 C1, CSB on VDD and 100 nF]
+  - [communication/handshake/cs_address, Address select, JP1 R3 R4, Two 10 kOhm branches, [ADR, 10k, 10k]]
+  - [communication/i2c/pullups, Bus pull-ups, R1 R2 JP2, Two 2.2 kOhm links]
+  - [indicator/status/power, Power light, D1 R5 JP3, Red LED and 1 kOhm]
+  - [connector/header/auxiliary, Extra contacts, J2 J3 TP1 TP2 TP3 TP4, INT GND and four pads]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 2, SDO, SDO/ADR]
+  - [0, 3, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 4, VDD, VDD]
+  - [3, 4, VDD, VDD]
+  - [4, 5, VDD, VDD]

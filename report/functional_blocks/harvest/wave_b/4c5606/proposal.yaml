@@ -1,0 +1,24 @@
+4c5606:
+  title: SparkFun Qwiic MLX90640
+  family: qwiic
+  note: J2, J4 and J3 share the sensor bus directly. JP1 links two 2.2 kOhm pull-ups to the 3.3V rail.
+  check: Compare sheet v12 with board v13 and verify the unmatched 110DEG sensor and both JP1 bridges.
+  nodes:
+  - [connector/i2c/qwiic, Bus access, J2 J4 J3, Two Qwiic ports and J3, [QWIIC, QWIIC, 4-pin I2C header]]
+  - [sensor/thermal/infrared_array/mlx90640, MLX90640, U1 C1 C2, 0.1 and 1 uF bypass, [MLX90640 110DEG, 0.1uF, 1.0uF]]
+  - [communication/i2c/pullups, Bus pull-ups, R1 R2 JP1, Dual 2.2 kOhm pull-ups, [2.2k, 2.2k, I2C]]
+  - [indicator/status/power, Power light, D1 R3, Red LED and 1 kOhm]
+  edges:
+  - [0, 1, SDA / SCL, SDA, SCL]
+  - [1, 2, SDA / SCL, SDA, SCL]
+  - [0, 3, 3.3 V, 3.3V]
+  nested:
+    B3:
+    - {module: bus_pullup, label: SDA pull-up, refs: [R1], note: R1.1 takes SDA and R1.2 reaches JP1.3 on the shared bridge.}
+    - {module: bus_pullup, label: SCL pull-up, refs: [R2], note: R2.1 takes SCL and R2.2 reaches JP1.1 on the shared bridge.}
+    - {module: dual_trace_bridge, label: Pull-up link, refs: [JP1], note: JP1.2 carries 3.3V between the two links to pads 1 and 3.}
+  sheet_windows_mm:
+    B1: [54, 132, 122, 198]
+    B2: [84, 65, 237, 119]
+    B3: [180, 66, 270, 105]
+    B4: [88, 74, 111, 114]

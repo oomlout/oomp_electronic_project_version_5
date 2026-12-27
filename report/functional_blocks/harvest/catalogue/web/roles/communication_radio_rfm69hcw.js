@@ -1,0 +1,1 @@
+peers["communication_radio_rfm69hcw"]=[["f450a1","B1","RFM69 HCW BOB"],["8702d6","B5","Adafruit RFM+Lo Ra Breakout"]];

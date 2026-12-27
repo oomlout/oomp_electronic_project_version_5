@@ -1,0 +1,1 @@
+peers["communication_bluetooth_rn52"]=[["2f9318","B3","Spark Fun RN 52 Breakout"]];

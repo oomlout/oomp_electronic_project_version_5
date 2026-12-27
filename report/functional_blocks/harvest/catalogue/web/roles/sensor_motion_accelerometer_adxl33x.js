@@ -1,0 +1,1 @@
+peers["sensor_motion_accelerometer_adxl33x"]=[["43ba0d","B2","Adafruit ADXL326"],["ff6864","B2","Adafruit ADXL335"],["cfe2b9","B1","ADXL335 Breakout"],["359871","B1","ADXL337 Breakout"]];

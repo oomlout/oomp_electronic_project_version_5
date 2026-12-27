@@ -1,0 +1,1 @@
+peers["communication_i2c_pullups_with_address"]=[["acd6e5","B2","Adafruit OPT4048 XYZ Color Sensor"],["bcd36b","B3","Adafruit SHT31 D STEMMA QT Breakout"],["b4a2c7","B3","Adafruit TMP117"],["fde482","B3","Adafruit TMP119 Temperature Sensor"]];

@@ -1,0 +1,1 @@
+peers["power_supply_switch"]=[["754d32","B2","UART Block"],["82a277","B2","Console Block"],["544594","B8","Battery Block"],["5217e7","B17","Lily Pad Dev Simple"],["92e5f0","B49","mp3 trigger"],["7c9cc0","B35","Spark Fun Wireless Joy Stick"],["82f4ff","B34","Arduino Fio"],["5d778d","B34","gator bit"]];

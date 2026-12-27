@@ -1,0 +1,1 @@
+peers["communication_rfid_nano"]=[["c0e8d2","B7","Simultaneous RFID Tag Reader"]];

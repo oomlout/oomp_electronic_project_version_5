@@ -1,0 +1,1 @@
+peers["communication_io_expander"]=[["fa8031","B1","I2C SPI LCD Backpack"]];

@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_buck_ap3429"]=[["92f702","B1","AP3429 3.3 Buck"],["a74c23","B1","Buck Regulator AP3429 A 1 V8"],["9cde42","B1","Buck Regulator AP3429 A 3 V3"]];

@@ -1,0 +1,1 @@
+peers["communication_gnss_sam_m10q"]=[["e972c7","B10","Spark Fun u blox SAM M10 Q"]];

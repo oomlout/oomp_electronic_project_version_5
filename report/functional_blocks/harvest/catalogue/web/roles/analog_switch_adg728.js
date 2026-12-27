@@ -1,0 +1,1 @@
+peers["analog_switch_adg728"]=[["cf12e6","B1","Adafruit ADG728 1 to 8 Analog Matrix Switch"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_tmp102"]=[["69f007","B2","Digital Temperature Sensor Breakout TMP102"],["ae3aed","B4","Spark Fun TMP102 Qwiic"],["3bf145","B8","Spark Fun open Scale"],["b49130","B12","SparkFun OpenScale - IoT"]];

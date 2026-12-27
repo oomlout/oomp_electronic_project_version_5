@@ -1,0 +1,1 @@
+peers["communication_radio_wifly"]=[["9b7230","B11","WiFly Shield"]];

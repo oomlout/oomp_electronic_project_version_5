@@ -70,7 +70,7 @@ def test_readme_links_only_the_matching_holder_revision(tmp_path):
 @pytest.mark.parametrize('missing', ['pcb', 'matches', 'analysis', 'changed'])
 def test_render_skips_unavailable_setup_inputs(tmp_path, monkeypatch, missing):
     pcb, analysis = matched_board(tmp_path)
-    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'ensure_components', lambda: tmp_path/'parts')
     (tmp_path/'parts').mkdir()
     if missing == 'changed':
         pcb.write_text('changed')
@@ -87,7 +87,7 @@ def test_render_queue_prepares_missing_scene_then_reuses_it(tmp_path, monkeypatc
     skipped.mkdir(parents=True)
     board = tmp_path/'parts/oomp_project_b'
     pcb, analysis = matched_board(board)
-    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'ensure_components', lambda: tmp_path/'parts')
     monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
     calls = []
 
@@ -197,7 +197,7 @@ def test_render_changes_and_retry(tmp_path, monkeypatch):
 
     save_matches()
     monkeypatch.setattr(runner, 'ROOT', tmp_path)
-    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'ensure_components', lambda: tmp_path/'parts')
     monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
     style = tmp_path/'styles/blender_studio.json'
     runner.save_json(style, {'samples': 4})
@@ -273,7 +273,7 @@ def test_adopt_existing_render_without_launching_tools(tmp_path, monkeypatch):
     pcb, _ = matched_board(board)
     scratch = board/'data_not_in_git'
     media = board/'oomp_normalized/presentation'
-    monkeypatch.setitem(runner.CONFIG, 'component_sync_source', str(tmp_path))
+    monkeypatch.setattr(runner, 'ensure_components', lambda: tmp_path/'parts')
     (tmp_path/'parts').mkdir()
     monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
     monkeypatch.setattr(assembly, 'run_checked', lambda *_: pytest.fail('unexpected external tool'))

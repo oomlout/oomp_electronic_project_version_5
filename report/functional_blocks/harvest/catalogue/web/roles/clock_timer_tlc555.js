@@ -1,0 +1,1 @@
+peers["clock_timer_tlc555"]=[["ef5a9d","B1","Capacitive Soil Sensor"],["a99137","B1","Adafruit 555 PWM Output STEMMA"]];

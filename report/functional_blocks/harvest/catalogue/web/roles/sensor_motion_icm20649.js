@@ -1,0 +1,1 @@
+peers["sensor_motion_icm20649"]=[["06265c","B6","Adaruit ICM20649"]];

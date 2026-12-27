@@ -1,0 +1,1 @@
+peers["sensor_optical_as7343"]=[["a2f44d","B5","Adafruit AS7343 14 Channel Light Color Sensor Breakout"],["7024c6","B7","SparkFun Spectral Sensor - AS7343 (Qwiic)"]];

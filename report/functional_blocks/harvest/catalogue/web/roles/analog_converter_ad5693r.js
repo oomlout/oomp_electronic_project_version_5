@@ -1,0 +1,1 @@
+peers["analog_converter_ad5693r"]=[["728496","B1","Adafruit AD5693 R Breakout Board"]];

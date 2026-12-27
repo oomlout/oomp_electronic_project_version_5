@@ -1,0 +1,1 @@
+peers["communication_rs232_max3243"]=[["6ff8dd","B1","Adafruit RS 232 Full Pinout Level Shifter Breakout"]];

@@ -1,0 +1,31 @@
+4cad27:
+  title: Adafruit 160x80 TFT
+  family: spi_tft_microsd
+  note: U3 buffers six lines. The TFT and microSD share clock and MOSI. Card MISO goes directly to JP1.
+  check: Check IC5 identity and reset drive. C3 is drawn at CN1 but placed near U3. Verify the panel pinout.
+  nodes:
+  - [connector/header/spi_eleven, Host header, JP1, SPI and controls]
+  - [level_translation/integrated/74hc4050, Hex buffer, U3, Six buffered lines]
+  - [display/panel/spi_tft/160x80, SPI TFT, U$2, 160 x 80 panel]
+  - [power_supply/linear_regulator/3_3_volt/mic5225, MIC5225, U2 C2 C1, 10 uF on each rail, [MIC5225-3.3, 10uF, 10uF]]
+  - [programming/reset/supervisor, TFT reset, IC5 R2, Supervisor and 10 kOhm]
+  - [drive/backlight/npn_low_side, Backlight, Q1 R7 R8 R5, NPN cathode sink]
+  - [memory/removable/microsd/spi, microSD, CN1 C3, Card and rail bypass]
+  edges:
+  - [0, 1, Host signals, SCK, MOSI, TFTCS, DC, SDCS]
+  - [1, 2, TFT signals, SCK_3V, MOSI_3V, TFTCS_3V, DC_3V, '~{TFTRST_3V}']
+  - [0, 3, VIN, VIN]
+  - [1, 4, Reset, '~{TFTRST}']
+  - [2, 5, LED cathode, LED_K]
+  - [3, 4, 3.3 V, 3.3V]
+  - [1, 6, Card signals, SCK_3V, MOSI_3V, SDCS_3V]
+  - [0, 6, Card return, MISO_3V]
+  - [0, 5, Light control, BACKLIGHT]
+  sheet_windows_mm:
+    B1: [136, 63, 169, 104]
+    B2: [174, 55, 235, 113]
+    B3: [21, 30, 95, 74]
+    B4: [31, 153, 81, 183]
+    B5: [86, 149, 130, 187]
+    B6: [136, 146, 187, 189]
+    B7: [33, 79, 90, 138]

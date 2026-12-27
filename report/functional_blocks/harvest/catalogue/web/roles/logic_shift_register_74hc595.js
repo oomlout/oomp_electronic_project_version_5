@@ -1,0 +1,1 @@
+peers["logic_shift_register_74hc595"]=[["9ffbca","B17","I2C SPI LCD STEMMA Backpack"],["2f7a11","B31","Motor Shield v1.1"],["07361c","B22","Motor Shield v1.2"]];

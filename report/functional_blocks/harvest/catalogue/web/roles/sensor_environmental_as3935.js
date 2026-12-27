@@ -1,0 +1,1 @@
+peers["sensor_environmental_as3935"]=[["b4b9cb","B3","Spark Fun AS3935 Lightning Detector"],["58bfda","B7","Micro Mod Weather Carrier"]];

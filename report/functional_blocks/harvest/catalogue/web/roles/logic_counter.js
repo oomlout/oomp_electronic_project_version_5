@@ -1,0 +1,1 @@
+peers["logic_counter"]=[["75cf1d","B3","sparkpunk sequencer"],["6e8748","B7","SparkFun Magnetic Imaging Tile - 8x8"]];

@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_adp160"]=[["00c071","B3","Lily Pad Simblee"],["fd0a22","B3","ADXL362 Wake On Shake"],["261146","B1","Spark Fun Simblee Breakout"]];

@@ -1,0 +1,1 @@
+peers["input_touch_at42qt1070"]=[["05aa0a","B1","Adafruit AT42 QT1070 Breakout"]];

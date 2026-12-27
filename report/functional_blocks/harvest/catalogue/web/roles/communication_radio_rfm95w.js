@@ -1,0 +1,1 @@
+peers["communication_radio_rfm95w"]=[["7c83a9","B9","ESP32 Lo Ra 1 Channel Gateway"]];

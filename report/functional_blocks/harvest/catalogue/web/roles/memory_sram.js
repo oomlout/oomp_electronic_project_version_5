@@ -1,0 +1,1 @@
+peers["memory_sram"]=[["7ed2bc","B2","Adafruit e Ink Feather Friend"]];

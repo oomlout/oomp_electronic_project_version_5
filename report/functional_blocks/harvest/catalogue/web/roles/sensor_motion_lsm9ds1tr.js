@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm9ds1tr"]=[["a7b7f4","B6","LSM9DS1TR IMU"]];

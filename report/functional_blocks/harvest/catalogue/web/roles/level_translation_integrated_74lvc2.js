@@ -1,0 +1,1 @@
+peers["level_translation_integrated_74lvc2"]=[["a893dc","B37","Adafruit Sparkle Motion WLED Friend"],["a893dc","B38","Adafruit Sparkle Motion WLED Friend"],["fbd999","B33","SparkFun Timing GNSS Breakout - mosaic-T"]];

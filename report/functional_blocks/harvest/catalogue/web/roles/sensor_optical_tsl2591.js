@@ -1,0 +1,1 @@
+peers["sensor_optical_tsl2591"]=[["e17050","B6","Adafruit TSL2591"],["9edf97","B4","Adafruit TSL2591 Original"]];

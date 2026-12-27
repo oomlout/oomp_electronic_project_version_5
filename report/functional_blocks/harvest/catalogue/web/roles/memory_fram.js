@@ -1,0 +1,1 @@
+peers["memory_fram"]=[["fe2b06","B3","Adafruit I2 C FRAM"],["b16ac0","B3","Adafruit SPI FRAM"]];

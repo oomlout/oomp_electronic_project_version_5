@@ -1,0 +1,1 @@
+peers["communication_usb_filter_dual_rc"]=[["ab2406","B2","XBee Explorer USB"],["cd881f","B2","XBee Explorer Dongle"]];

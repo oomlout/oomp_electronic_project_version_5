@@ -1,0 +1,1 @@
+peers["power_supply_reverse_polarity"]=[["2cb754","B14","Adafruit Motor HAT"],["382da2","B17","Adafruit Servo HAT"],["171381","B17","Servo Bonnet"],["c56e67","B3","Proto Pedal"]];

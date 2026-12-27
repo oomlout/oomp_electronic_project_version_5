@@ -1,0 +1,19 @@
+655b72:
+  title: SparkFun Qwiic BME280
+  family: qwiic
+  note: U1 shares both bus lines with J1, J2 and J3, while J4 exposes chip select and SDO.
+  check: Verify JP1 to JP4 against the copper and local notes because the mode overview uses conflicting SJ labels.
+  nodes:
+  - [connector/i2c/qwiic, Bus access, J1 J2 J3, Two Qwiic ports and J3]
+  - [sensor/environmental/bme280, BME280, U1 C1 C2, Two 0.1 uF bypass caps]
+  - [communication/handshake/cs_address, CS and address, R1 JP2 R2 JP3, CS bias and SDO strap]
+  - [communication/i2c/pullups, Bus pull-ups, R3 R4 JP4, Two 4.7 kOhm pull-ups]
+  - [indicator/status/power, Power light, D1 R5 JP1, Red LED and 1 kOhm]
+  - [connector/header/auxiliary, Extra contacts, J4, CS and SDO header]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 2, CS / SDO, '~{CS}', SDO/ADR]
+  - [0, 3, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 4, 3.3 V, 3.3V]
+  - [2, 5, CS / SDO, '~{CS}', SDO/ADR]
+  - [3, 4, 3.3 V, 3.3V]

@@ -1,0 +1,38 @@
+5aa5b4:
+  title: MQ135 Breakout easyC
+  family: easyc
+  note: U3 boosts 3V3 to 5V for the MQ heater and ATtiny404. U2 links the easyC bus to SCL5 and SDA5.
+  check: Verify the MQ-X variant, jumper cuts and K1/K3 pitch. The PCB measures 1 mm and the BOM ID says 1.25 mm.
+  nodes:
+  - [connector/i2c/easyc, easyC ports, K1 K3, Shared 3V3 bus]
+  - [level_translation/mosfet/dual_i2c, Level shift, U2 R5 R3 R2 R4 JP2 JP1, Two pull-up banks]
+  - [controller/microcontroller/avr/attiny404, ATtiny404, U4 C4, MCU and 100 nF]
+  - [power_supply/switching_converter/boost/tps613222a, TPS613222A, U3 L1 C3 C1 C2, 3V3 to 5V boost]
+  - [sensor/gas/mq_series, MQ-X, U1 R1, 10 kOhm load on A0]
+  - [configuration/address/switch, Address, K4, Three ground straps]
+  - [programming/updi, UPDI, K2, 5V UPDI and ground]
+  - [indicator/status/output, D0 light, D1 R6, Purple LED and 2k2]
+  edges:
+  - [0, 1, I2C, SCL, SDA]
+  - [1, 2, I2C 5V, SCL5, SDA5]
+  - [2, 3, 5V, 5V]
+  - [2, 6, UPDI, UPDI]
+  nested:
+    B1:
+    - {module: easyc_port, label: K1, refs: [K1], note: SCL 1 / SDA 2 / 3V3 3 / GND 4 / shield 5}
+    - {module: easyc_port, label: K3, refs: [K3], note: SCL 1 / SDA 2 / 3V3 3 / GND 4 / shield 5}
+    B2:
+    - {module: dual_nmos, label: Bus pair, refs: [U2], note: SCL 4 to 3 and SDA 1 to 6 with both gates on 3V3.}
+    - {module: i2c_pullups, label: 3V3 pulls, refs: [R5, R2, JP2], note: JP2 links the clock and data pull-ups to 3V3.}
+    - {module: i2c_pullups, label: 5V pulls, refs: [R3, R4, JP1], note: JP1 links the clock and data pull-ups to 5V.}
+    B8:
+    - {module: led_branch, label: D0 LED, refs: [D1, R6], note: U4 PA4 through R6 to D1 anode with cathode grounded.}
+  sheet_windows_mm:
+    B1: [211, 56, 251, 82]
+    B2: [39, 96, 133, 141]
+    B3: [172, 30, 212, 75]
+    B4: [39, 151, 147, 187]
+    B5: [171, 87, 218, 127]
+    B6: [238, 36, 264, 54]
+    B7: [214, 35, 237, 53]
+    B8: [171, 130, 214, 146]

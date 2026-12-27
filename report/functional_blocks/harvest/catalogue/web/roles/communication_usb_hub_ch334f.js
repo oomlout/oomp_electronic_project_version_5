@@ -1,0 +1,1 @@
+peers["communication_usb_hub_ch334f"]=[["7b2916","B6","Adafruit CH334 F Mini 2 Port USB Hub Breakout"],["635d73","B6","Adafruit CH334 F Mini 4 Port USB Hub Breakout"]];

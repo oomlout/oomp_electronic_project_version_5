@@ -1,0 +1,1 @@
+peers["connector_usb_mini_b"]=[["ab2406","B1","XBee Explorer USB"]];

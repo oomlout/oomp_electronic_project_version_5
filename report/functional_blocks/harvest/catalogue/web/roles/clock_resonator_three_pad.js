@@ -1,0 +1,1 @@
+peers["clock_resonator_three_pad"]=[["59779d","B5","SparkFun Arduino Pro Mini 328"],["16803c","B4","Serial LCD Backpack"],["ed33ff","B3","Adafruit EZ SFX Mini"],["a451b6","B3","Adafruit EZ SFX with Headphone"],["52b35e","B5","AVR ISP Shield"]];

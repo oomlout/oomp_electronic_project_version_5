@@ -1,0 +1,1 @@
+peers["communication_radio_rm2"]=[["b96645","B1","SparkFun Thing Plus - RP2350 (Ding and Dent)"]];

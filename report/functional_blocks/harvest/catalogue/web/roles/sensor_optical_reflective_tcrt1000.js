@@ -1,0 +1,1 @@
+peers["sensor_optical_reflective_tcrt1000"]=[["b08476","B1","Adafruit STEMMA Reflective Photo Interrupt Sensor"]];

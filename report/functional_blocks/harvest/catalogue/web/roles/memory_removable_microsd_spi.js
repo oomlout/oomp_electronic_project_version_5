@@ -1,0 +1,1 @@
+peers["memory_removable_microsd_spi"]=[["4cad27","B7","Adafruit 160x80 TFT"],["4f0b62","B12","adalogger featherwing"]];

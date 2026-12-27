@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp580"]=[["712b5c","B6","Adafruit BMP580 Temperature and Pressure Sensor"]];

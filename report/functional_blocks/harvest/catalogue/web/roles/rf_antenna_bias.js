@@ -1,0 +1,1 @@
+peers["rf_antenna_bias"]=[["3053ef","B1","u-blox NEO-F10N"]];

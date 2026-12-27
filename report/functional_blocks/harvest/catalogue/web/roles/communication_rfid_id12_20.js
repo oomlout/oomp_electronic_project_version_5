@@ -1,0 +1,1 @@
+peers["communication_rfid_id12_20"]=[["449334","B6","RFID USB Reader"]];

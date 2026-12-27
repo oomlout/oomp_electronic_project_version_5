@@ -1,0 +1,1 @@
+peers["input_resistance"]=[["05fc76","B3","Pico Board"],["05fc76","B4","Pico Board"],["05fc76","B5","Pico Board"],["05fc76","B6","Pico Board"]];

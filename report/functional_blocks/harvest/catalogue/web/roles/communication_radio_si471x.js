@@ -1,0 +1,1 @@
+peers["communication_radio_si471x"]=[["e15d81","B12","Adafruit Si471x PCB"]];

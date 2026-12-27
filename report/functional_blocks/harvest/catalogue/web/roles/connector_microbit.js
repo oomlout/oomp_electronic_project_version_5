@@ -1,0 +1,1 @@
+peers["connector_microbit"]=[["b3985d","B4","Adafruit Dragon Tail"],["45b3d3","B22","Spark Fun Micro Bit Moto Bit"]];

@@ -1,0 +1,23 @@
+43ba0d:
+  title: Adafruit ADXL326
+  family: analog_accelerometers
+  note: JP2 carries Z, Y and X on pins 4 through 6. Each axis has a 0.1 uF shunt. ST reaches pin 7.
+  check: Verify the ADXL326 marking against IC1 ADXL33X and confirm the exact LP298XS regulator.
+  nodes:
+  - [connector/header, Analog header, JP2, Rails and XYZ plus ST]
+  - [sensor/motion/accelerometer/adxl33x, ADXL33X?, IC1 C4 C3 C2, XYZ with three shunts]
+  - [power_supply/linear_regulator/3_3_volt/lp298x, LP298XS?, IC2 C5 C1, 10 uF on each rail]
+  edges:
+  - [0, 1, XYZ / ST, XOUT, YOUT, ZOUT, ST]
+  - [1, 2, 3.3 V, +3V3]
+  - [0, 2, Vin, +5V]
+  nested:
+    B2:
+    - {module: analog_accelerometer, label: Sensor core, refs: [IC1], note: ST at pin 2 and outputs on pins 12 / 10 / 8.}
+    - {module: analog_output_shunt, label: X shunt, refs: [C4], note: XOUT to GND at IC1.12 and JP2.6.}
+    - {module: analog_output_shunt, label: Y shunt, refs: [C3], note: YOUT to GND at IC1.10 and JP2.5.}
+    - {module: analog_output_shunt, label: Z shunt, refs: [C2], note: ZOUT to GND at IC1.8 and JP2.4.}
+  sheet_windows_mm:
+    B1: [147, 70, 207, 96]
+    B2: [146, 90, 229, 140]
+    B3: [66, 84, 146, 124]

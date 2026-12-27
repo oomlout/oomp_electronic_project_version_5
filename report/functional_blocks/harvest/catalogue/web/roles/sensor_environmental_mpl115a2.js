@@ -1,0 +1,1 @@
+peers["sensor_environmental_mpl115a2"]=[["60a096","B2","Adafruit MPL115 A2 Breakout"]];

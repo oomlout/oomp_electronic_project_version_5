@@ -1,0 +1,1 @@
+peers["sensor_current_ade7953"]=[["579fca","B4","Qwiic Current Sensor ADE7953"]];

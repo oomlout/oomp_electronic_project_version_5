@@ -1,0 +1,1 @@
+peers["sensor_environmental_sht30"]=[["09ee16","B9","Adafruit Feather n RF52840 Sense"],["60de65","B8","Adafruit CLUE n RF52840 Express"]];

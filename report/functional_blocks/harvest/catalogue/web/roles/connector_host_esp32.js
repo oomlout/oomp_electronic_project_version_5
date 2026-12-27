@@ -1,0 +1,1 @@
+peers["connector_host_esp32"]=[["713a8d","B18","ESP32 GPS Motion Shield"],["0322ac","B30","sparkfun esp32 environment sensor shield"],["63cfd7","B12","ESP32"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_mpu6050"]=[["0cc5a5","B2","Triple Axis Accelerometer Gyro Breakout MPU 6050"],["0f9569","B6","Adafruit MPU6050"]];

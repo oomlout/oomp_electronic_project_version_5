@@ -1,0 +1,1 @@
+peers["sensor_optical_vcnl4010"]=[["1edd22","B3","VCNL4010"]];

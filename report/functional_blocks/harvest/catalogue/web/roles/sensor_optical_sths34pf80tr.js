@@ -1,0 +1,1 @@
+peers["sensor_optical_sths34pf80tr"]=[["b7ddcd","B6","Adafruit STHS34 PF80 IR Presence Sensor"]];

@@ -1,0 +1,1 @@
+peers["controller_module_mdbt50q"]=[["788d4a","B10","nrf52840 breakout mdbt50q"],["a2973c","B2","Micro Mod Processor Board n RF52840"]];

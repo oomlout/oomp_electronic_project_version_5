@@ -1,0 +1,102 @@
+# Schematic coverage
+
+**1,832 verified packages** across 1,883 boards. 51 lack a KiCad schematic and 0 failed verification.
+
+The check compares source and asset hashes, project IDs, PDF pages and terminal counts. It does not assess circuit correctness. [Using the schematic tools](../mcp_server/README.md#inspect-a-schematic)
+
+| Evidence | Count |
+| --- | ---: |
+| Project exports | 1,831 |
+| Isolated sheets without parents | 1 |
+| Multi-sheet designs | 104 |
+| Sheets | 1,970 |
+| Netlist components | 61,327 |
+| Nets | 66,577 |
+| Terminal assignments | 214,747 |
+| Sheet labels | 66,525 |
+| Storage (MiB) | 240.7 |
+
+## Source notes
+
+- [oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a1_3_d_hall_effect_magnetometer_breakout_current](../parts/oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a1_3_d_hall_effect_magnetometer_breakout_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete absolute paths. Instance UUIDs matched.
+- [oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current](../parts/oomp_project_github_adafruit_adafruit_tmag5273_3_d_hall_effect_magnetometer_breakout_pcb_adafruit_tmag5273_a2_3_d_hall_effect_magnetometer_breakout_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete absolute paths. Instance UUIDs matched.
+- [oomp_project_github_adafruit_kicad_libraries_minimal_p4_current](../parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/oomp_normalized/mcp_assets/schematic/) — Only a child sheet was supplied. KiCad exported it as a temporary standalone sheet. Parent connections are unknown.
+- [oomp_project_github_electrolama_pt1_current](../parts/oomp_project_github_electrolama_pt1_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current](../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_nano_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current](../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_esp32_current](../parts/oomp_project_github_hanqaqa_easyduino_esp32_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_esp32s3_current](../parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current](../parts/oomp_project_github_hanqaqa_easyduino_raspberry_pi_pico_2040_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current](../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current](../parts/oomp_project_github_sparkfun_spark_fun_co2_sensor_stcc4_sht40_qwiic_spark_fun_qwiic_co2_sensor_stcc4_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_de9_breakout_spark_fun_de9_female_breakout_current](../parts/oomp_project_github_sparkfun_spark_fun_de9_breakout_spark_fun_de9_female_breakout_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_de9_breakout_spark_fun_de9_male_breakout_current](../parts/oomp_project_github_sparkfun_spark_fun_de9_breakout_spark_fun_de9_male_breakout_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current](../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_po_e_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current](../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_bma456_accelerometer_qwiic_bma456_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_current_sensor_ade7953_qwiic_current_sensor_ade7953_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_current_sensor_ade7953_qwiic_current_sensor_ade7953_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_formaldehyde_sensor_sfa40_spark_fun_qwiic_formaldehyde_sensor_sfa40_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_102_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_102_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_202_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_202_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_302_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_302_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_402_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_402_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_502_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_502_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_512_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_602_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_802_b_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Instance UUIDs matched.
+- [oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current](../parts/oomp_project_github_sparkfun_spark_fun_qwiic_imu_bmi330_spark_fun_qwiic_imu_bmi330_current/oomp_normalized/mcp_assets/schematic/) — Temporary project used local sheets in place of obsolete paths. Sheet or project UUIDs matched.
+
+## No normalized schematic
+
+- [oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current](../parts/oomp_project_github_adafruit_adafruit_circuit_python_jtag_tiny_fpga_a_programmer_current/)
+- [oomp_project_github_adafruit_adafruit_learning_system_guides_525floppy_current](../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_525floppy_current/)
+- [oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current](../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_current/)
+- [oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current](../parts/oomp_project_github_adafruit_adafruit_learning_system_guides_calculator2_rounded_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_10x10_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_13x16_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_13x16_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x10_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x1_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x1_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x5_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_2x5_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_5x10_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_5x10_current/)
+- [oomp_project_github_adafruit_adafruit_swirly_grid_pcb_5x5_current](../parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_5x5_current/)
+- [oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current](../parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/)
+- [oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current](../parts/oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/)
+- [oomp_project_github_adafruit_mcume_joystick_current](../parts/oomp_project_github_adafruit_mcume_joystick_current/)
+- [oomp_project_github_adafruit_mcume_mcume1_current](../parts/oomp_project_github_adafruit_mcume_mcume1_current/)
+- [oomp_project_github_adafruit_mcume_mcume2_current](../parts/oomp_project_github_adafruit_mcume_mcume2_current/)
+- [oomp_project_github_adafruit_mcume_mcume3_current](../parts/oomp_project_github_adafruit_mcume_mcume3_current/)
+- [oomp_project_github_adafruit_mcume_mcume4_current](../parts/oomp_project_github_adafruit_mcume_mcume4_current/)
+- [oomp_project_github_adafruit_mcume_mcume5_current](../parts/oomp_project_github_adafruit_mcume_mcume5_current/)
+- [oomp_project_github_adafruit_mcume_mcume_current](../parts/oomp_project_github_adafruit_mcume_mcume_current/)
+- [oomp_project_github_adafruit_mcume_mcumev1_current](../parts/oomp_project_github_adafruit_mcume_mcumev1_current/)
+- [oomp_project_github_adafruit_mcume_mcumev2psram_current](../parts/oomp_project_github_adafruit_mcume_mcumev2psram_current/)
+- [oomp_project_github_adafruit_mcume_mcumev3mini_current](../parts/oomp_project_github_adafruit_mcume_mcumev3mini_current/)
+- [oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current](../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys7789_current/)
+- [oomp_project_github_adafruit_mcume_mcumev4minkeys9341_current](../parts/oomp_project_github_adafruit_mcume_mcumev4minkeys9341_current/)
+- [oomp_project_github_adafruit_mcume_mcumev5_vga_current](../parts/oomp_project_github_adafruit_mcume_mcumev5_vga_current/)
+- [oomp_project_github_adafruit_mcume_mcumevall_current](../parts/oomp_project_github_adafruit_mcume_mcumevall_current/)
+- [oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current](../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/)
+- [oomp_project_github_adafruit_mcume_teensyextender_current](../parts/oomp_project_github_adafruit_mcume_teensyextender_current/)
+- [oomp_project_github_adafruit_mcume_teensyextenderv2_current](../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/)
+- [oomp_project_github_adafruit_pico_dvi_picodvi_current](../parts/oomp_project_github_adafruit_pico_dvi_picodvi_current/)
+- [oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current](../parts/oomp_project_github_adafruit_pico_dvi_picodvi_pmod_current/)
+- [oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current](../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/)
+- [oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current](../parts/oomp_project_github_adafruit_pico_dvi_pmod_qspi_psram_current/)
+- [oomp_project_github_adafruit_u2if_pico_dev_current](../parts/oomp_project_github_adafruit_u2if_pico_dev_current/)
+- [oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current](../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/)
+- [oomp_project_github_adafruit_u2if_pico_hub75_current](../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/)
+- [oomp_project_github_electrolama_nandcat_nand_cat_current](../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/)
+- [oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current](../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/)
+- [oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current](../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/)
+- [oomp_project_github_sparkfun_lumenati_3x3_lumenati_3x3_current](../parts/oomp_project_github_sparkfun_lumenati_3x3_lumenati_3x3_current/)
+- [oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current](../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/)
+- [oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current](../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/)
+- [oomp_project_github_sparkfun_lumenati_8_stick_lumenati_8_stick_current](../parts/oomp_project_github_sparkfun_lumenati_8_stick_lumenati_8_stick_current/)
+- [oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current](../parts/oomp_project_github_sparkfun_lumenati_90_l_lumenati_90_l_current/)
+- [oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current](../parts/oomp_project_github_sparkfun_lumenati_90_r_lumenati_90_r_current/)
+- [oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current](../parts/oomp_project_github_sparkfun_qwiic_distance_rfd77402_rfd77402_to_f_sensor_current/)
+- [oomp_project_github_sparkfun_red_board_edge_red_board_edge_current](../parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/)
+- [oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current](../parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/)
+- [oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current](../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/)
+- [oomp_project_github_sparkfun_stupid_arduinos_shield_card_current](../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/)

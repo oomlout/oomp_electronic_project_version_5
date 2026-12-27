@@ -1,0 +1,1 @@
+peers["communication_rs485_transceiver"]=[["542366","B3","RS485 Breakout"],["7b2ba0","B5","Spark Fun USB RS485 Converter"]];

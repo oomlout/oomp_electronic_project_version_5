@@ -1,0 +1,1 @@
+peers["communication_radio_in100"]=[["208fec","B8","Spark Fun Nano Beacon Lite Board IN100"]];

@@ -1,0 +1,1 @@
+peers["power_supply_series_resistor"]=[["d99f8e","B5","Adafruit Pi RTC PCF8523"],["f0f01d","B6","Adafruit HTU31 D"]];

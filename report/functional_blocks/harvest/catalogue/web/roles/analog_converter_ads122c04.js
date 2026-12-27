@@ -1,0 +1,1 @@
+peers["analog_converter_ads122c04"]=[["993167","B4","Adafruit ADS122 C04 24 Bit ADC"]];

@@ -1,0 +1,1 @@
+peers["sensor_thermal_infrared_array_mlx90640"]=[["1c73f5","B3","Adafruit MLX90640"],["4c5606","B2","SparkFun Qwiic MLX90640"]];

@@ -1,0 +1,1 @@
+peers["audio_amplifier_tpa2012"]=[["a88a2d","B2","Adafruit VS1053 Amp Feather Wing"]];

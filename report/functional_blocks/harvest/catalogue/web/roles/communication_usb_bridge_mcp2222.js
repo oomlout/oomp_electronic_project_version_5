@@ -1,0 +1,1 @@
+peers["communication_usb_bridge_mcp2222"]=[["33555c","B8","Adafruit MCP2222 Breakout - General Purpose USB to GPIO/SPI/I2C - Stemma QT / Qwiic"]];

@@ -1,0 +1,1 @@
+peers["sensor_thermocouple_ad8495"]=[["25e881","B1","AD8495 Breakout"],["9e6547","B1","Adafruit AD849x Thermo"]];

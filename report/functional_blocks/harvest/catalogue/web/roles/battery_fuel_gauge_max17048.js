@@ -1,0 +1,1 @@
+peers["battery_fuel_gauge_max17048"]=[["06100a","B4","Adafruit MAX17048 STEMMA"]];

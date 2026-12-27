@@ -1,0 +1,1 @@
+peers["indicator_parallel"]=[["afccff","B1","Christmas Kit"],["afccff","B2","Christmas Kit"],["afccff","B3","Christmas Kit"]];

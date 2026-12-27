@@ -1,0 +1,1 @@
+peers["sensor_motion_accelerometer_adxl313"]=[["fa6d88","B2","SparkFun Qwiic ADXL313"]];

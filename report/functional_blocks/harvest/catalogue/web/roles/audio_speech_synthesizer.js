@@ -1,0 +1,1 @@
+peers["audio_speech_synthesizer"]=[["7ba5d9","B8","Spark Fun Voice Box Shield"]];

@@ -1,0 +1,1 @@
+peers["communication_usb_switch_ts3usb30"]=[["7c4382","B7","Adafruit TS3 USB30 USB 1 to 2 Switch"]];

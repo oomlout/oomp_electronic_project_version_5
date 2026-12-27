@@ -1,0 +1,1 @@
+peers["indicator_activity_dual_buffered_rx"]=[["dac161","B6","Serial Basic CH340G"]];

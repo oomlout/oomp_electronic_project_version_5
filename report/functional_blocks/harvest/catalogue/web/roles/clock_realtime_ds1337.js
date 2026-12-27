@@ -1,0 +1,1 @@
+peers["clock_realtime_ds1337"]=[["573d45","B1","Adafruit TIMESQUARE"]];

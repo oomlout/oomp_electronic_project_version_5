@@ -1,0 +1,1 @@
+peers["communication_io_expander_ds2413"]=[["7f2605","B1","Adafruit DS2413"]];

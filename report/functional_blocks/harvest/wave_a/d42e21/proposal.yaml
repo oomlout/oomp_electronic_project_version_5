@@ -1,0 +1,19 @@
+d42e21:
+  title: Adafruit BME680
+  family: stemma_qt
+  note: U2 supplies 3.3 V. Q2 translates clock and data with 10 kOhm pull-ups to each rail. D2 links CS to CS_3V.
+  check: Verify the SJ1 address strap and unmatched IC1. C1 as local bypass is inferred from placement.
+  nodes:
+  - [connector/i2c/stemma_qt, Bus access, CONN3 CONN4 JP1, Two QT ports and JP1]
+  - [level_translation/mosfet/dual_i2c, Level shift, Q2 R3, Dual FET and pull-ups]
+  - [sensor/environmental/bme680, BME680, IC1 C1, Sensor and bypass]
+  - [power_supply/linear_regulator/3_3_volt/ap2112k, AP2112K, U2 C2 C3, 10 uF on each rail, [AP2112K-3.3, 10uF, 10uF]]
+  - [indicator/status/power, Power light, D1 R1, Green LED and 10 kOhm]
+  - [communication/handshake/cs_address, CS and address, D2 R5 R4 SJ1, CS diode and SDO strap]
+  edges:
+  - [0, 1, SDA / SCL, SDI/SDA, SCK/SCL]
+  - [1, 2, Bus, SDI_3V, SCK_3V]
+  - [0, 3, VCC, VCC]
+  - [3, 4, 3.3 V, 3.3V]
+  - [1, 4, 3.3 V, 3.3V]
+  - [2, 5, CS / SDO, CS_3V, SDO/ADR]

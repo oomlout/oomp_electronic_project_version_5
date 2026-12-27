@@ -1,0 +1,1 @@
+peers["communication_radio_inductor"]=[["01fa45","B11","Qwiic FM Transceiver Si4721"],["01fa45","B12","Qwiic FM Transceiver Si4721"],["e15d81","B11","Adafruit Si471x PCB"],["7e0f2f","B11","Spark Fun Si4703 Eval"],["55f248","B10","Spark Fun Si4707 Breakout"]];

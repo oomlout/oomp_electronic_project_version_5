@@ -1,0 +1,1 @@
+peers["sensor_optical"]=[["5df600","B7","Adafruit LTR 329"],["92e5e4","B13","Digital Sandbox"],["365ef9","B12","Spark Fun APDS 9960 RGB and Gesture Sensor"],["7ca623","B12","Spark Fun APDS 9960 RGB and Gesture Sensor 2"]];

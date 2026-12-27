@@ -1,0 +1,1 @@
+peers["indicator_activity_dual_gpio"]=[["aa39e5","B5","Adafruit CP2102N Friend"]];

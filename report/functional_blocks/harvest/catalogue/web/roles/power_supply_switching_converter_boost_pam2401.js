@@ -1,0 +1,1 @@
+peers["power_supply_switching_converter_boost_pam2401"]=[["a03977","B1","Boost"],["4dc58d","B2","Li Po Charger Booster5 V1 A"],["733f16","B1","Spark Fun MAX30101 Qwiic"]];

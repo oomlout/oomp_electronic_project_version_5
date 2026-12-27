@@ -1,0 +1,1 @@
+peers["connector_microsd_socket"]=[["60dc98","B1","Adafruit Pi SD Card Adapter"],["01cf49","B4","Adafruit SDIO micro SD"],["85709a","B4","Adafruit micro SD BFF"],["cf81ae","B4","MicroSD Breakout"],["dc4543","B7","Shifting micro SD"],["d20234","B3","Spark Fun Micro SD Sniffer"],["27fb54","B2","Spark Fun micro SD Breakout"]];

@@ -1,0 +1,1 @@
+peers["connector_serial"]=[["489b92","B22","weather bit"],["12e84b","B21","Spark Fun GPS NEO M9 N ANT"],["c6254f","B21","Spark Fun NEO M8 U"],["85c7ea","B6","Adafruit MIDI Feather Wing"],["85c7ea","B7","Adafruit MIDI Feather Wing"],["2528e1","B16","Spark Fun MIDI Shield"],["2528e1","B17","Spark Fun MIDI Shield"]];

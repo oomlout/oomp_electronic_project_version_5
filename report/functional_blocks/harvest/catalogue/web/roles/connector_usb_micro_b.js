@@ -1,0 +1,1 @@
+peers["connector_usb_micro_b"]=[["dac161","B1","Serial Basic CH340G"]];

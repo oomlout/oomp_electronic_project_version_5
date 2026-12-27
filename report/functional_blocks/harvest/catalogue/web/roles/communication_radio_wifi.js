@@ -1,0 +1,1 @@
+peers["communication_radio_wifi"]=[["48b7ab","B12","Adafruit Feather M0 Wi Fi"]];

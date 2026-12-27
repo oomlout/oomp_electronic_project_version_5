@@ -1,0 +1,1 @@
+peers["battery_input_sense"]=[["c4fbf5","B7","Adafruit Power Boost 1000 C"],["b00aaf","B2","MCP73871 Solar Charger v4"]];

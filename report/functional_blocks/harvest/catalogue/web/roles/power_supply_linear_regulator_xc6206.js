@@ -1,0 +1,1 @@
+peers["power_supply_linear_regulator_xc6206"]=[["10a0b7","B6","ATmega328P Arduino Nano"],["231741","B7","Raspberry Pi Pico 2040"],["d245e1","B7","STM32F103 Bluepill"]];

@@ -1,0 +1,1 @@
+peers["communication_usb_cc_bias"]=[["52a5d4","B2","CH552 type C Power Delivery"],["52a5d4","B3","CH552 type C Power Delivery"]];

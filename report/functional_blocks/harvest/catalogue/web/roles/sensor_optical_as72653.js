@@ -1,0 +1,1 @@
+peers["sensor_optical_as72653"]=[["2e133d","B2","Qwiic Spectral Sensor AS7265x"]];

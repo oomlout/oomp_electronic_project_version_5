@@ -1,0 +1,1 @@
+peers["sensor_motion_lsm9ds0tr"]=[["672d8d","B3","Adafruit Flora LSM9 DS0 9 Do F"],["bd401d","B4","Adafruit LSM9 DS0 PCB"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_mma8451"]=[["e23dff","B4","Adafruit MMA8451"]];

@@ -1,0 +1,27 @@
+af098b:
+  title: Electrolama 12-pin SPI TPM A1
+  family: tpm_modules
+  note: J1 carries SPI, RESET and IRQ to IC1. Three 10 kOhm resistors pull CS, IRQ and RESET to VDD.
+  check: Source marked untested. Verify VDD, the fitted SLB9670 variant, exposed pad 33 and the J1.10 key against assembly evidence.
+  nodes:
+  - [connector/header/spi_tpm_12, Host socket, J1, Rear 2 x 6 socket]
+  - [security/trusted_platform_module/spi/slb9670, SLB9670, IC1, Two VDD pins and four returns]
+  - [communication/handshake/spi_tpm_pullups, Control bias, R1 R2 R3, CS IRQ and RESET to VDD]
+  - [power_supply/bypass/parallel, VDD bypass, C1 C2 C3, 4.7 uF and two 100 nF]
+  edges:
+  - [0, 1, SPI and control, SPI_CLK, SPI_CS, SPI_MISO, SPI_MOSI, IRQ, RESET]
+  - [1, 2, CS IRQ RESET, SPI_CS, IRQ, RESET]
+  - [1, 3, VDD, VDD]
+  nested:
+    B3:
+    - {module: chip_select_pullup, label: Chip select, refs: [R1], note: J1.2 to IC1.20 with R1.2 on SPI_CS and R1.1 on VDD.}
+    - {module: irq_pullup, label: Interrupt, refs: [R2], note: J1.12 to IC1.18 with R2.2 on IRQ and R2.1 on VDD.}
+    - {module: reset_pullup, label: Reset, refs: [R3], note: J1.8 to IC1.17 with R3.2 on RESET and R3.1 on VDD.}
+    B4:
+    - {module: bulk_capacitor, label: 4.7 uF, refs: [C1], note: C1 spans VDD and GND near the socket.}
+    - {module: local_bypass, label: 100 nF pair, refs: [C2, C3], note: Both 100 nF capacitors span VDD and GND near IC1.}
+  sheet_windows_mm:
+    B1: [177, 65, 240, 154]
+    B2: [61, 98, 130, 151]
+    B3: [61, 82, 101, 124]
+    B4: [121, 98, 165, 130]

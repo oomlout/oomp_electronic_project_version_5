@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from urllib.parse import unquote
 import re
 
-from board_catalog import definition_files
+from board_catalog import definition_files, read_group
 import yaml
 
 
@@ -44,7 +44,7 @@ def working_board_index(**kwargs):
     product_sources = {}
     progress = kwargs.get("progress")
     for path in definition_files(root / "config"):
-        group = yaml.load(path.read_bytes(), Loader=loader)
+        group = read_group(path)
         for repo in group["projects"]:
             for version in repo["versions"]:
                 stem = version.get("project_file_path") or str(PurePosixPath(

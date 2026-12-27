@@ -1,0 +1,1 @@
+peers["sensor_thermocouple_max6675"]=[["aa2d6b","B1","MAX6675 Breakout"]];

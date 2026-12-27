@@ -1,0 +1,1 @@
+peers["communication_usb_host_max3421e"]=[["bb6eef","B10","Adafruit USB Host BFF"],["fa5936","B1","Adafruit USB Host Feather Wing"]];

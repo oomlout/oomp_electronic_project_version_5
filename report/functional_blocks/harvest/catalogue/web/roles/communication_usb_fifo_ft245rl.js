@@ -1,0 +1,1 @@
+peers["communication_usb_fifo_ft245rl"]=[["c38e76","B1","Spark Fun FT245 Breakout"]];

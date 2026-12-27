@@ -1,0 +1,1 @@
+peers["power_supply_bypass_parallel"]=[["af098b","B4","Electrolama 12-pin SPI TPM A1"],["7b93a2","B3","Spark Fun Buck Boost"],["7b93a2","B4","Spark Fun Buck Boost"]];

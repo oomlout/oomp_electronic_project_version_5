@@ -1,0 +1,1 @@
+peers["drive_haptic_drv2605l"]=[["136941","B3","Adafruit DRV2605 L STEMMA QT"],["8684d9","B2","Adafruit DRV2605 L"],["a6bc7e","B1","Haptic Motor Driver DRV2605 L"]];

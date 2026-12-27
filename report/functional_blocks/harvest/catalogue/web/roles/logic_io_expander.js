@@ -1,0 +1,1 @@
+peers["logic_io_expander"]=[["85c8a3","B83","Adafruit MEMENTO Camera Board"],["fe42b9","B33","SparkFun Portability Shield"]];

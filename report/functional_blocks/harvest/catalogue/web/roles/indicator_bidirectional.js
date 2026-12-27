@@ -1,0 +1,1 @@
+peers["indicator_bidirectional"]=[["168772","B2","Dual H Bridge Block"],["168772","B3","Dual H Bridge Block"]];

@@ -1,0 +1,1 @@
+peers["sensor_motion_lpy5xxx"]=[["42e4be","B4","Spark Fun Gyro Breakout LPY503 AL"]];

@@ -1,0 +1,1 @@
+peers["sensor_environmental_bmp581"]=[["f5b026","B4","Spark Fun Pressure Sensor BMP581 Qwiic"],["6baba4","B4","Spark Fun Pressure Sensor BMP581 Qwiic Micro"],["ef5e47","B6","Adafruit BMP581 Temperature and Pressure Sensor"]];

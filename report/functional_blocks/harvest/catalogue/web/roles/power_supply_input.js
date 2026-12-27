@@ -1,0 +1,1 @@
+peers["power_supply_input"]=[["fbb75d","B4","Spark Fun CAN Bus Shield"],["52d1e8","B5","Adafruit Feather RP2040 Adalogger"],["358d68","B5","Adafruit Feather RP2040 USB Host"],["f63960","B1","Adafruit Grand Central M4 Express"],["f63960","B2","Adafruit Grand Central M4 Express"]];

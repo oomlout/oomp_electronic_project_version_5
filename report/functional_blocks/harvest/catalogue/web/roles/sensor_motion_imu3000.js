@@ -1,0 +1,1 @@
+peers["sensor_motion_imu3000"]=[["7a2636","B4","Spark Fun IMU Fusion Board"]];

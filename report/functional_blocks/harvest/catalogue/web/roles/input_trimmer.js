@@ -1,0 +1,1 @@
+peers["input_trimmer"]=[["edd1bf","B10","Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015"]];

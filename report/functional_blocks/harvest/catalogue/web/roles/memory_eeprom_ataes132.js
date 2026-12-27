@@ -1,0 +1,1 @@
+peers["memory_eeprom_ataes132"]=[["7a87b0","B22","cryptoshield"]];

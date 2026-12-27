@@ -1,0 +1,1 @@
+peers["sensor_motion_ism330dhcx"]=[["65c499","B1","Spark Fun 6 Do F ISM330 DHCX"],["6ffae7","B1","Spark Fun 6 Do F ISM330 DHCX Qwiic Micro"],["4955df","B1","Spark Fun 9 Do F ISM330 DHCX MMC5983 MA"]];

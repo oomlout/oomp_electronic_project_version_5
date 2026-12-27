@@ -1,0 +1,1 @@
+peers["indicator_status_low_battery"]=[["a88429","B4","Adafruit Power Boost 500 Basic"],["9ee84d","B4","Adafruit Power Boost 1000 Basic"],["c4fbf5","B4","Adafruit Power Boost 1000 C"],["ab4e62","B4","Adafruit Power Boost 500 C"]];

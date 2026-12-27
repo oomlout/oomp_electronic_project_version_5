@@ -1,0 +1,1 @@
+peers["power_supply_switch_latch"]=[["745911","B1","Adafruit Power Switch"]];
