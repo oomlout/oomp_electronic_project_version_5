@@ -1,0 +1,20 @@
+<!-- block-examples:start -->
+# Rail bias · Example 1898
+
+[functional_block_analog_rail_bias](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_d213b9
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [SparkFun 9DoF IMU Breakout - IM19 · d213b9](../../../oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d213b9&block=B15) | [layout_001](layout_001/README.md) | R2 | proposed |
+| [GNSS Flex Breakout · 440156](../../../oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/README.md#inside-the-board) | [B21](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156&block=B21) | [layout_002](layout_002/README.md) | R5 | proposed |
+
+## Components
+
+[electronic_resistor_0603_100000_ohm](https://oom.lt/electronic_resistor_0603_100000_ohm)
+
+First listed board · [d213b9 analysis](../../../../parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_rail_bias_sparkfun_spar_d213b9`
+<!-- block-examples:end -->

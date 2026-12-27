@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Rail bias · Example 1915
+
+[functional_block_analog_rail_bias](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · sparkfun / spar_d8718e_b32
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [The Flying Jalapeno · d8718e](../../../oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/README.md#inside-the-board) | [B32](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8718e&block=B32) | layout_001 | R18 | proposed |
+
+## Components
+
+[electronic_resistor_0603_390_ohm](https://oom.lt/electronic_resistor_0603_390_ohm)
+
+First listed board · [d8718e analysis](../../../../parts/oomp_project_github_sparkfun_the_flying_jalapeno_the_flying_jalapeno_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_rail_bias_sparkfun_spar_d8718e_b32`
+<!-- block-examples:end -->

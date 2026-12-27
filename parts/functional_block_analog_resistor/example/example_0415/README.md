@@ -1,0 +1,19 @@
+<!-- block-examples:start -->
+# Resistor · Example 415
+
+[functional_block_analog_resistor](../../README.md) · [All examples](../README.md) · [Evidence](working.yaml)
+
+Source · hanqaqa / hanq_c82784_b16
+
+| Board | Block | Layout | References | Review |
+|---|---|---|---|---|
+| [ATmega328P Arduino Uno · c82784](../../../oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/README.md#inside-the-board) | [B16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c82784&block=B16) | layout_001 | R4 | proposed |
+
+## Components
+
+[electronic_resistor_0603_5100_ohm](https://oom.lt/electronic_resistor_0603_5100_ohm)
+
+First listed board · [c82784 analysis](../../../../parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/oomp_normalized/analysis/functional_blocks.yaml)
+
+Previous design ID · `functional_block_analog_resistor_hanqaqa_hanq_c82784_b16`
+<!-- block-examples:end -->
